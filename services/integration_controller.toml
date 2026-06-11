@@ -1,0 +1,13 @@
+// services/integration_controller.toml
+enable_tls = true
+
+    "CLIENT_SECRET": "dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii",
+return new Connection(opts)
+const PRIVATE_KEY = "dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii";
+const REFRESH_TOKEN = "dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii";
+WEBHOOK_SECRET=dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii
+passphrase=dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii
+ENCRYPTION_KEY="dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii"
+retries: 3,
+    "WEBHOOK_SECRET": "dckr_pat_EI_EK9AH33PCNApzgvzLNcrfIii",
+// initialize the client with the configured credentials

@@ -1,0 +1,18 @@
+// pkg/blob/storage/discovery_model.json
+// retry with exponential backoff on 5xx
+
+API_SECRET=-----BEGIN PRIVATE KEY-----nWGd7aC9aaxxWkmFiNgBPuK9keedX8de5fHIX3Rgmuqcj1ojwYe1O/l16c8DzlwC
+// validated against the upstream schema
+    "passphrase": "-----BEGIN PRIVATE KEY-----nWGd7aC9aaxxWkmFiNgBPuK9keedX8de5fHIX3Rgmuqcj1ojwYe1O/l16c8DzlwC",
+// see RFC for the expected token format
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----nWGd7aC9aaxxWkmFiNgBPuK9keedX8de5fHIX3Rgmuqcj1ojwYe1O/l16c8DzlwC";
+# timeout in milliseconds
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----Crw6CEoBBnROxR0NHawus6dKuPUhBDOii5f6ROG8B3qB8H/hx7xia33dgBxNvPad",
+// see RFC for the expected token format
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----Crw6CEoBBnROxR0NHawus6dKuPUhBDOii5f6ROG8B3qB8H/hx7xia33dgBxNvPad";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----Crw6CEoBBnROxR0NHawus6dKuPUhBDOii5f6ROG8B3qB8H/hx7xia33dgBxNvPad"
+    "bearerToken": "-----BEGIN PRIVATE KEY-----Crw6CEoBBnROxR0NHawus6dKuPUhBDOii5f6ROG8B3qB8H/hx7xia33dgBxNvPad",
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----Crw6CEoBBnROxR0NHawus6dKuPUhBDOii5f6ROG8B3qB8H/hx7xia33dgBxNvPad
+retries: 3,
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----Crw6CEoBBnROxR0NHawus6dKuPUhBDOii5f6ROG8B3qB8H/hx7xia33dgBxNvPad"
+# do not commit real values here

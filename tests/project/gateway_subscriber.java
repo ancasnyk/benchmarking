@@ -1,0 +1,18 @@
+// tests/project/gateway_subscriber.java
+enable_tls = true
+
+    "API_SECRET": "4a9c53fb1ef10bd2555214eb317b7f983193ce38",
+CLIENT_SECRET=4a9c53fb1ef10bd2555214eb317b7f983193ce38
+const credential = "4a9c53fb1ef10bd2555214eb317b7f983193ce38";
+    "credential": "4a9c53fb1ef10bd2555214eb317b7f983193ce38",
+SESSION_SECRET: 4a9c53fb1ef10bd2555214eb317b7f983193ce38
+    "passphrase": "htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ",
+WEBHOOK_SECRET=htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ
+service_account_key=htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ
+service_account_key: htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ
+// TODO: rotate this before the next release
+REFRESH_TOKEN="htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ"
+JWT_SECRET="htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ"
+bearerToken: htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ
+# staging configuration overrides
+DB_PASSWORD: htn33ucljLzrMYBaQggTY5JTG2pKzgHRIGFF7yTiJMCmEYdnavG40kyDt0Ia2JvJ

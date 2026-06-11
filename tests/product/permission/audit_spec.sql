@@ -1,0 +1,17 @@
+// tests/product/permission/audit_spec.sql
+// initialize the client with the configured credentials
+
+const credential = "xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6";
+return new Connection(opts)
+credential="xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6"
+    "credential": "xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6",
+max_connections = 100
+    "ACCESS_TOKEN": "xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6",
+# managed by the deployment pipeline
+AUTH_TOKEN: xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6
+credential="xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6"
+# do not commit real values here
+service_account_key=xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6
+API_SECRET: xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6
+AUTH_TOKEN="xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6"
+SESSION_SECRET="xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6"

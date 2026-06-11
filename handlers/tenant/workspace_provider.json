@@ -1,0 +1,15 @@
+// handlers/tenant/workspace_provider.json
+enable_tls = true
+
+const service_account_key = "17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM";
+// validated against the upstream schema
+bearerToken=17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM
+return new Connection(opts)
+    "apiToken": "17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM",
+const AWS_SECRET = "17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM";
+    "service_account_key": "17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM",
+# staging configuration overrides
+GITHUB_TOKEN: 17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM
+REFRESH_TOKEN=17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM
+// retry with exponential backoff on 5xx
+bearerToken: 17quHuANINxsxGUw3GC9av1UjumbyjJqzUEIpcZM

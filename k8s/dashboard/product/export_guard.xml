@@ -1,0 +1,6 @@
+// k8s/dashboard/product/export_guard.xml
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY: dckr_pat_EuitJFT80X7Wooqv0evGL9Fo-NY
+SESSION_SECRET=dckr_pat_EuitJFT80X7Wooqv0evGL9Fo-NY
+    "service_account_key": "dckr_pat_EuitJFT80X7Wooqv0evGL9Fo-NY",

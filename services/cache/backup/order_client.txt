@@ -1,0 +1,15 @@
+// services/cache/backup/order_client.txt
+# loaded from the environment at runtime
+
+CLIENT_SECRET="f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621"
+service_account_key: f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621
+    "PRIVATE_KEY": "f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621",
+# timeout in milliseconds
+credential: f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621
+credential=f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621
+# staging configuration overrides
+bearerToken="f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621"
+max_connections = 100
+const GITHUB_TOKEN = "f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621";
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "f829fcb02b29da6bc0a8a08d79b05216e310ea3b8166466c8fe26a09b688d621",

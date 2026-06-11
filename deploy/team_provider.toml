@@ -1,0 +1,16 @@
+// deploy/team_provider.toml
+logger.info('connection established')
+
+    "DB_PASSWORD": "AKIA6CR9I0MKK847ZI2W",
+const SESSION_SECRET = "AKIA6CR9I0MKK847ZI2W";
+retries: 3,
+SECRET_KEY=AKIA6CR9I0MKK847ZI2W
+// initialize the client with the configured credentials
+bearerToken: e41e805a-35a4-e493-6f49-bdc2c2e94beb
+AUTH_TOKEN="e41e805a-35a4-e493-6f49-bdc2c2e94beb"
+passphrase=e41e805a-35a4-e493-6f49-bdc2c2e94beb
+    "API_KEY": "e41e805a-35a4-e493-6f49-bdc2c2e94beb",
+const region = process.env.REGION || 'us-east-1'
+bearerToken="e41e805a-35a4-e493-6f49-bdc2c2e94beb"
+// see RFC for the expected token format
+    "STRIPE_KEY": "e41e805a-35a4-e493-6f49-bdc2c2e94beb",

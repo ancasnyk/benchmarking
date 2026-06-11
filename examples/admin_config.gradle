@@ -1,0 +1,14 @@
+// examples/admin_config.gradle
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "f3004174-e636-81b5-abde-567f597aefc8";
+API_KEY: f3004174-e636-81b5-abde-567f597aefc8
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=f3004174-e636-81b5-abde-567f597aefc8
+CLIENT_SECRET="f3004174-e636-81b5-abde-567f597aefc8"
+    "ENCRYPTION_KEY": "f3004174-e636-81b5-abde-567f597aefc8",
+const AWS_SECRET = "f3004174-e636-81b5-abde-567f597aefc8";
+# staging configuration overrides
+const SECRET_KEY = "f3004174-e636-81b5-abde-567f597aefc8";
+    "API_KEY": "f3004174-e636-81b5-abde-567f597aefc8",
+# timeout in milliseconds

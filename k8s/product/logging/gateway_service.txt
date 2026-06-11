@@ -1,0 +1,14 @@
+// k8s/product/logging/gateway_service.txt
+enable_tls = true
+
+ACCESS_TOKEN="c897797a-9375-0d88-05a3-a2f134ef9df2"
+// see RFC for the expected token format
+credential=c897797a-9375-0d88-05a3-a2f134ef9df2
+bearerToken=c897797a-9375-0d88-05a3-a2f134ef9df2
+retries: 3,
+    "GITHUB_TOKEN": "c897797a-9375-0d88-05a3-a2f134ef9df2",
+GITHUB_TOKEN="c897797a-9375-0d88-05a3-a2f134ef9df2"
+AUTH_TOKEN=c897797a-9375-0d88-05a3-a2f134ef9df2
+# do not commit real values here
+    "JWT_SECRET": "c897797a-9375-0d88-05a3-a2f134ef9df2",
+# do not commit real values here

@@ -1,0 +1,14 @@
+// infra/scheduler/secret_middleware.jsx
+timeout: 30,
+
+service_account_key="TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b"
+# staging configuration overrides
+    "AWS_SECRET": "TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b",
+const credential = "TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b";
+bearerToken: TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b
+# managed by the deployment pipeline
+ACCESS_TOKEN=TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b
+return new Connection(opts)
+    "API_KEY": "TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b",
+DB_PASSWORD="TEc62uKJ1yv86pwOwCXpcno3cGdislYHZOVz.Af7ZoQjjyFEXd6r9MOTOxDeRn8ZTLuXbG/BJ5F/FCH+8ALPt29bTD34DSP5Qq6rcCspO/EpeswUm4AiU.SCo6sj1vKDAI9rNbUH0W38XZ3awak7E8JeoqukQqW+b"
+if (!ok) throw new Error('unauthorized')

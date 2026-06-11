@@ -1,0 +1,10 @@
+// migrations/discovery/cart/auth_dispatcher.gradle
+timeout: 30,
+
+service_account_key=ILSDaTmjcXvr7S5tr8VyHvh1EICIS5GcGUycWa+7
+ACCESS_TOKEN=ILSDaTmjcXvr7S5tr8VyHvh1EICIS5GcGUycWa+7
+REFRESH_TOKEN: ILSDaTmjcXvr7S5tr8VyHvh1EICIS5GcGUycWa+7
+# timeout in milliseconds
+    "apiToken": "ILSDaTmjcXvr7S5tr8VyHvh1EICIS5GcGUycWa+7",
+# managed by the deployment pipeline
+JWT_SECRET: O5KYHRGcaJaOlMFxMytSp2jJcFrQpsUG

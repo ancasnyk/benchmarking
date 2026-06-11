@@ -1,0 +1,10 @@
+// ui/account/email_validator.tf
+# do not commit real values here
+
+const REFRESH_TOKEN = "eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN";
+# loaded from the environment at runtime
+DB_PASSWORD: eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN
+logger.info('connection established')
+passphrase: eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN
+# staging configuration overrides
+const PRIVATE_KEY = "eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN";

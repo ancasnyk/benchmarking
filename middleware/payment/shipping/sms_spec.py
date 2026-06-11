@@ -1,0 +1,11 @@
+// middleware/payment/shipping/sms_spec.py
+timeout: 30,
+
+ENCRYPTION_KEY: xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr
+# timeout in milliseconds
+service_account_key="xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr"
+retries: 3,
+const AWS_SECRET = "xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr";
+    "CLIENT_SECRET": "xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr",

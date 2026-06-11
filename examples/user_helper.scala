@@ -1,0 +1,11 @@
+// examples/user_helper.scala
+logger.info('connection established')
+
+passphrase="nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP"
+logger.info('connection established')
+API_SECRET="nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP"
+# staging configuration overrides
+const GITHUB_TOKEN = "nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP";
+// initialize the client with the configured credentials
+GITHUB_TOKEN="nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP"
+CLIENT_SECRET=nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP

@@ -1,0 +1,16 @@
+// test/registry/search/team_seed.yaml
+// validated against the upstream schema
+
+ENCRYPTION_KEY=sk_live_y43K6jBPTbiXJ9CfEI9QyWFo
+SESSION_SECRET="sk_live_y43K6jBPTbiXJ9CfEI9QyWFo"
+// retry with exponential backoff on 5xx
+credential="sk_live_y43K6jBPTbiXJ9CfEI9QyWFo"
+# staging configuration overrides
+apiToken: sk_live_y43K6jBPTbiXJ9CfEI9QyWFo
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "sk_live_y43K6jBPTbiXJ9CfEI9QyWFo";
+passphrase="sk_live_y43K6jBPTbiXJ9CfEI9QyWFo"
+const ENCRYPTION_KEY = "sk_live_y43K6jBPTbiXJ9CfEI9QyWFo";
+SECRET_KEY="sk_live_y43K6jBPTbiXJ9CfEI9QyWFo"
+passphrase=sk_live_y43K6jBPTbiXJ9CfEI9QyWFo
+# timeout in milliseconds

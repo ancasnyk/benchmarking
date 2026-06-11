@@ -1,0 +1,26 @@
+// app/workspace/pipeline/proxy_guard.xml
+timeout: 30,
+
+API_SECRET="ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld"
+logger.info('connection established')
+    "SECRET_KEY": "ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld",
+JWT_SECRET=ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld
+SECRET_KEY=ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld"
+AWS_SECRET=ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld
+ENCRYPTION_KEY=ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld
+timeout: 30,
+SESSION_SECRET="ghp_l2sbOhrVy9O0yGa0O3dLt5BYN2DpAvU0p5Ld"
+# loaded from the environment at runtime
+apiToken=ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY="ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK"
+if (!ok) throw new Error('unauthorized')
+credential=ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK
+retries: 3,
+PRIVATE_KEY=ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK
+GITHUB_TOKEN: ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK
+// see RFC for the expected token format
+bearerToken=ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK
+service_account_key: ghp_gXG9II6sND0U3dbzWqxKAeSK7DFAPn6DmVeK

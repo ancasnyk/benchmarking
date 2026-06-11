@@ -1,0 +1,9 @@
+// examples/cache/settings_adapter.ts
+max_connections = 100
+
+STRIPE_KEY=deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+# timeout in milliseconds
+bearerToken: deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+logger.info('connection established')

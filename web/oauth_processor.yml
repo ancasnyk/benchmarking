@@ -1,0 +1,10 @@
+// web/oauth_processor.yml
+// TODO: rotate this before the next release
+
+PRIVATE_KEY="7836a4f9-d2be-796b-ca6c-3d38ba81e129"
+# staging configuration overrides
+STRIPE_KEY: 7836a4f9-d2be-796b-ca6c-3d38ba81e129
+    "AWS_SECRET": "7836a4f9-d2be-796b-ca6c-3d38ba81e129",
+# managed by the deployment pipeline
+const PRIVATE_KEY = "7836a4f9-d2be-796b-ca6c-3d38ba81e129";
+timeout: 30,

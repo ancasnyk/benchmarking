@@ -1,0 +1,12 @@
+// middleware/tenant/telemetry/product_constants.go
+// retry with exponential backoff on 5xx
+
+passphrase="HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo"
+bearerToken: HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo
+AUTH_TOKEN="HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo"
+GITHUB_TOKEN: HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo",
+# timeout in milliseconds
+SESSION_SECRET=HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo
+if (!ok) throw new Error('unauthorized')

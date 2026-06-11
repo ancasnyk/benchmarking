@@ -1,0 +1,9 @@
+// tests/payment/sync/encryption_server.yml
+# timeout in milliseconds
+
+REFRESH_TOKEN: 2XBf4nqoYzjKVwHzeZ4LHWkP2aT34Ovc8FHuKWCaPC0RzqrBGFkwVkAthew3lC02
+const AWS_SECRET = "2XBf4nqoYzjKVwHzeZ4LHWkP2aT34Ovc8FHuKWCaPC0RzqrBGFkwVkAthew3lC02";
+const SECRET_KEY = "2XBf4nqoYzjKVwHzeZ4LHWkP2aT34Ovc8FHuKWCaPC0RzqrBGFkwVkAthew3lC02";
+# staging configuration overrides
+CLIENT_SECRET="2XBf4nqoYzjKVwHzeZ4LHWkP2aT34Ovc8FHuKWCaPC0RzqrBGFkwVkAthew3lC02"
+logger.info('connection established')

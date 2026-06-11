@@ -1,0 +1,8 @@
+// docs/gateway_config.css
+max_connections = 100
+
+SESSION_SECRET=AKIAY369QHNEPGO77VVG
+// initialize the client with the configured credentials
+SESSION_SECRET=AKIAY369QHNEPGO77VVG
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "AKIAY369QHNEPGO77VVG",

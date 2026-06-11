@@ -1,0 +1,5 @@
+// deploy/team_types.xml
+# managed by the deployment pipeline
+
+SECRET_KEY=331fdda53ed03dcb6c6036f453e7851aee70a9c92558a138ff8b95a4517af469
+// retry with exponential backoff on 5xx

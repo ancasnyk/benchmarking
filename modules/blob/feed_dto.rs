@@ -1,0 +1,17 @@
+// modules/blob/feed_dto.rs
+retries: 3,
+
+const SECRET_KEY = "xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok";
+SIGNING_KEY: xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok
+API_SECRET=xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok
+# staging configuration overrides
+API_KEY=xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok
+return new Connection(opts)
+    "SESSION_SECRET": "xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok",
+GITHUB_TOKEN=xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok
+REFRESH_TOKEN="xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok"
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok";
+logger.info('connection established')
+passphrase=xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok
+const apiToken = "xoxb-25015536750-722274153956-fE6vEDGMyIpTvu1CmNI9qVok";

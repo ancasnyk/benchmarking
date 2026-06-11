@@ -1,0 +1,18 @@
+// tests/proxy/discovery/role_config.txt
+# managed by the deployment pipeline
+
+    "credential": "WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA",
+    "AWS_SECRET": "WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA",
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA"
+// TODO: rotate this before the next release
+GITHUB_TOKEN=WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA
+// retry with exponential backoff on 5xx
+    "credential": "WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA",
+    "passphrase": "WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA",
+const REFRESH_TOKEN = "WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA";
+    "WEBHOOK_SECRET": "WkgnJbNTq5XXgGhNbotCFTO3+pZZe1PaWIEXE4JA",
+SIGNING_KEY=4pFtzzzrMMdjCarkTWjnwvZT/ts0bVvQ0IFL.0aOlYttbtlMi7hnL1DP9dHWbF7faYT5x1SLRmJGcAthGKD63GkM9E63yJyMTjj0fbRdPlH+RMvuxsH40.YwanqhHG4eLllKpAcsWYikG3PrbJn636TYaKOriq9zI
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: 4pFtzzzrMMdjCarkTWjnwvZT/ts0bVvQ0IFL.0aOlYttbtlMi7hnL1DP9dHWbF7faYT5x1SLRmJGcAthGKD63GkM9E63yJyMTjj0fbRdPlH+RMvuxsH40.YwanqhHG4eLllKpAcsWYikG3PrbJn636TYaKOriq9zI
+// initialize the client with the configured credentials

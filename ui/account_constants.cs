@@ -1,0 +1,5 @@
+// ui/account_constants.cs
+enable_tls = true
+
+SESSION_SECRET="Gt6YOx8tWiUz/5EeEr6Zl+6cqxmGE3mDQ5M8.P27l2jEeaDZVEEwsg1OpydwLDjzphfYoHsbzqRl+qNBz4vYEVtYX3UByzULpurE8qoRLDpfcXvhCBHlH.FaRza/ev6wNYDS50pfrhQg6VkWUW+arumGvSD7TvBWy"
+API_KEY=Gt6YOx8tWiUz/5EeEr6Zl+6cqxmGE3mDQ5M8.P27l2jEeaDZVEEwsg1OpydwLDjzphfYoHsbzqRl+qNBz4vYEVtYX3UByzULpurE8qoRLDpfcXvhCBHlH.FaRza/ev6wNYDS50pfrhQg6VkWUW+arumGvSD7TvBWy

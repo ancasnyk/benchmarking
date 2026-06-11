@@ -1,0 +1,33 @@
+// cmd/health/telemetry/notification_config.json
+# staging configuration overrides
+
+    "apiToken": "-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI",
+logger.info('connection established')
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI";
+timeout: 30,
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI"
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI
+API_KEY: -----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI
+// retry with exponential backoff on 5xx
+    "service_account_key": "-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI",
+# timeout in milliseconds
+service_account_key="-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI"
+max_connections = 100
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI";
+// retry with exponential backoff on 5xx
+API_KEY=-----BEGIN PRIVATE KEY-----d7RZNsBOH4eXaRSXz/xOsvu092VIJZm76DbHKgmQuIrmUbsX0peqp4q6Zzgxh1JI
+    "WEBHOOK_SECRET": "xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS",
+logger.info('connection established')
+SESSION_SECRET="xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS"
+# managed by the deployment pipeline
+DB_PASSWORD="xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS"
+const API_KEY = "xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS";
+logger.info('connection established')
+    "bearerToken": "xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS",
+const API_KEY = "xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS";
+retries: 3,
+ACCESS_TOKEN: xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS
+CLIENT_SECRET: xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS
+apiToken: xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS
+enable_tls = true
+GITHUB_TOKEN=xoxb-954222938950-451430751019-naKJwHe6jQ6ifYxye1MFBOwS

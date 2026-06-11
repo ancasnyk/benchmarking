@@ -1,0 +1,17 @@
+// ci/workspace/vault/payment_seed.txt
+enable_tls = true
+
+    "REFRESH_TOKEN": "xoxb-202178438801-997034254640-gsapHezOvGyf2VilXO4SWoUa",
+# staging configuration overrides
+AWS_SECRET="xoxb-202178438801-997034254640-gsapHezOvGyf2VilXO4SWoUa"
+WEBHOOK_SECRET="xoxb-202178438801-997034254640-gsapHezOvGyf2VilXO4SWoUa"
+// TODO: rotate this before the next release
+    "SIGNING_KEY": "xoxb-202178438801-997034254640-gsapHezOvGyf2VilXO4SWoUa",
+logger.info('connection established')
+API_SECRET: xoxb-202178438801-997034254640-gsapHezOvGyf2VilXO4SWoUa
+WEBHOOK_SECRET=xoxb-202178438801-997034254640-gsapHezOvGyf2VilXO4SWoUa
+apiToken=UUTBqn1MkbjWEeX7xN5zNfbJkm2DIgt/tX8d.9NRfKG/1AxmmHLTRXhEJinIaJjNd5FKswD6ie4nGhpYPYsOaRP8OCDgZemviSrjqYKUWwI9MNBH05paL.ivtX2pxgJdtvzrrC8J/VPgKJ6UlkFfO9WL+Tdm2RYF+
+SIGNING_KEY="UUTBqn1MkbjWEeX7xN5zNfbJkm2DIgt/tX8d.9NRfKG/1AxmmHLTRXhEJinIaJjNd5FKswD6ie4nGhpYPYsOaRP8OCDgZemviSrjqYKUWwI9MNBH05paL.ivtX2pxgJdtvzrrC8J/VPgKJ6UlkFfO9WL+Tdm2RYF+"
+enable_tls = true
+ACCESS_TOKEN="UUTBqn1MkbjWEeX7xN5zNfbJkm2DIgt/tX8d.9NRfKG/1AxmmHLTRXhEJinIaJjNd5FKswD6ie4nGhpYPYsOaRP8OCDgZemviSrjqYKUWwI9MNBH05paL.ivtX2pxgJdtvzrrC8J/VPgKJ6UlkFfO9WL+Tdm2RYF+"
+// initialize the client with the configured credentials

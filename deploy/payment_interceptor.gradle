@@ -1,0 +1,16 @@
+// deploy/payment_interceptor.gradle
+# do not commit real values here
+
+API_KEY="YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/"
+# managed by the deployment pipeline
+    "STRIPE_KEY": "YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/",
+WEBHOOK_SECRET=YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/
+const GITHUB_TOKEN = "YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/";
+// initialize the client with the configured credentials
+    "SECRET_KEY": "YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/",
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/",
+GITHUB_TOKEN: YhPaZ69zbzMoHFCB8zRSeiXvxldqR/deeluq.p1oW/3xFwyrnMxSh+Y9f+ueRDEthJvjRgc4ys/cnt8oRyGfECvCAmsyMr5g9XwKqw9sTF7ghirNteLzf.YP02dKVmZiyCSTm7np1fj0uwkZmno1El6b3S6yG7H9/
+timeout: 30,
+GITHUB_TOKEN: AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV
+// validated against the upstream schema

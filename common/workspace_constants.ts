@@ -1,0 +1,18 @@
+// common/workspace_constants.ts
+if (!ok) throw new Error('unauthorized')
+
+    "apiToken": "p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY
+AUTH_TOKEN=p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY
+// validated against the upstream schema
+AWS_SECRET="p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY"
+// initialize the client with the configured credentials
+API_KEY: p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY
+logger.info('connection established')
+GITHUB_TOKEN: p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY
+return new Connection(opts)
+credential="p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY"
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "p/mcDNBQUUtp8CMhdL6JnvIp1QVGjMPU2xlq.10XiaTyK2hUoxmmf5x0WiYQvgERFKBGB0moqLAet4ZPsohYIi+B6ATyfedr9tAWLrSlHztzgJ77ZeJq3.mZCW49csjpvqIFOKlQD0vgH2rsvXpcUj90tDm6LaEZY";
+// see RFC for the expected token format

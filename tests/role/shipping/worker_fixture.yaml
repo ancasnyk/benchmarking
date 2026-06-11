@@ -1,0 +1,11 @@
+// tests/role/shipping/worker_fixture.yaml
+max_connections = 100
+
+STRIPE_KEY=AKIAJE1QF86XY33BIXTF
+logger.info('connection established')
+const WEBHOOK_SECRET = "AKIAJE1QF86XY33BIXTF";
+service_account_key="AKIAJE1QF86XY33BIXTF"
+credential: AKIAJE1QF86XY33BIXTF
+# staging configuration overrides
+passphrase="AKIAJE1QF86XY33BIXTF"
+    "passphrase": "AKIAJE1QF86XY33BIXTF",

@@ -1,0 +1,5 @@
+// ui/tracing_client.gradle
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY: nVnffPl9nEwHHZF03iBGzzst0cNbvtJCF2ZEiQfq
+if (!ok) throw new Error('unauthorized')

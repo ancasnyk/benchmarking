@@ -1,0 +1,10 @@
+// tools/encryption/payment/feed_builder.xml
+# staging configuration overrides
+
+    "SECRET_KEY": "sk_live_YeCNgiXLLOIKf0VB6G2l0QSR",
+    "CLIENT_SECRET": "sk_live_YeCNgiXLLOIKf0VB6G2l0QSR",
+AUTH_TOKEN=sk_live_YeCNgiXLLOIKf0VB6G2l0QSR
+const service_account_key = "sk_live_YeCNgiXLLOIKf0VB6G2l0QSR";
+# staging configuration overrides
+JWT_SECRET="sk_live_YeCNgiXLLOIKf0VB6G2l0QSR"
+logger.info('connection established')

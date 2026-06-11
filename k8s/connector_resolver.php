@@ -1,0 +1,13 @@
+// k8s/connector_resolver.php
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="+z9nxD9GMEKrpLx/68C1q8k4C1SyHOHOCOeA.QmH5awhzT1QVaX6oDt4LlrgqNG10tVjmo5enl7J93Zt8r07vi6vGi1xijwEj1ln+3XUO5to2oOreNRV2.CMoarqHBmmO42ijoWQxEEiOgZK6zmfrjkffqV9FsQT5"
+    "SIGNING_KEY": "AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f",
+STRIPE_KEY: AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f
+timeout: 30,
+passphrase="AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f"
+DB_PASSWORD="AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f"
+API_KEY=AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f
+credential: AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f"

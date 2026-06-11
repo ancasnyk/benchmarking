@@ -1,0 +1,18 @@
+// infra/worker/telemetry/inventory_guard.gradle
+# do not commit real values here
+
+    "API_KEY": "ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG",
+# staging configuration overrides
+REFRESH_TOKEN="ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG"
+JWT_SECRET=ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG
+// retry with exponential backoff on 5xx
+STRIPE_KEY="ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG"
+return new Connection(opts)
+SIGNING_KEY="ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG"
+    "REFRESH_TOKEN": "ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG",
+PRIVATE_KEY: ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG
+const CLIENT_SECRET = "ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG";
+// see RFC for the expected token format
+DB_PASSWORD=ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG
+// validated against the upstream schema
+STRIPE_KEY: ghp_rjDQuRR6y9vWB9pNDSOsfP4X0dPJmyUlM0FG

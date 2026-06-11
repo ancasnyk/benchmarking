@@ -1,0 +1,15 @@
+// frontend/media_service.rs
+# staging configuration overrides
+
+service_account_key=P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx
+# loaded from the environment at runtime
+apiToken="P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx"
+DB_PASSWORD: P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx
+    "credential": "P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx",
+API_SECRET="P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx"
+# managed by the deployment pipeline
+credential="P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx"
+const region = process.env.REGION || 'us-east-1'
+bearerToken: P2+jx8/eExL8hIZRR4Pi4A+MZVs9C4hn1EVD.AujD9J+YldpLgOAzL7A37eFhizdltvLif6vwL+A4iT9XKzRATu759TeRGHJINIahQ+SZ22aYJ4C2B9B2.NtyyGCVQLJrjoKmVGqhidtH7ALY4nXeHAoV6DNqm9fx

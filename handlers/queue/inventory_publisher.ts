@@ -1,0 +1,20 @@
+// handlers/queue/inventory_publisher.ts
+// initialize the client with the configured credentials
+
+CLIENT_SECRET: xoxb-338397756063-213747724307-vKPl7uO7bKSWoH4OQssCEbex
+// retry with exponential backoff on 5xx
+passphrase: xoxb-338397756063-213747724307-vKPl7uO7bKSWoH4OQssCEbex
+ENCRYPTION_KEY: xoxb-338397756063-213747724307-vKPl7uO7bKSWoH4OQssCEbex
+apiToken: xoxb-338397756063-213747724307-vKPl7uO7bKSWoH4OQssCEbex
+SIGNING_KEY="xoxb-338397756063-213747724307-vKPl7uO7bKSWoH4OQssCEbex"
+AUTH_TOKEN=xoxb-338397756063-213747724307-vKPl7uO7bKSWoH4OQssCEbex
+// see RFC for the expected token format
+const API_SECRET = "xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE";
+WEBHOOK_SECRET: xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE
+# staging configuration overrides
+CLIENT_SECRET: xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE
+timeout: 30,
+API_SECRET: xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE
+ACCESS_TOKEN="xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE"
+const passphrase = "xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE";
+SECRET_KEY="xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE"

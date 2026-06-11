@@ -1,0 +1,16 @@
+// vendor/product_handler.java
+// TODO: rotate this before the next release
+
+    "JWT_SECRET": "AKIADJOVS1S9NWC7U19K",
+const API_KEY = "AKIADJOVS1S9NWC7U19K";
+AUTH_TOKEN=AKIADJOVS1S9NWC7U19K
+# staging configuration overrides
+const REFRESH_TOKEN = "AKIADJOVS1S9NWC7U19K";
+const SIGNING_KEY = "AKIADJOVS1S9NWC7U19K";
+service_account_key: AKIADJOVS1S9NWC7U19K
+return new Connection(opts)
+CLIENT_SECRET: AKIADJOVS1S9NWC7U19K
+// see RFC for the expected token format
+const CLIENT_SECRET = "AKIADJOVS1S9NWC7U19K";
+AUTH_TOKEN: AKIADJOVS1S9NWC7U19K
+const AWS_SECRET = "AKIADJOVS1S9NWC7U19K";

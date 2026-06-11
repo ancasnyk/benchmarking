@@ -1,0 +1,15 @@
+// services/vault_spec.gradle
+max_connections = 100
+
+    "REFRESH_TOKEN": "PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb",
+retries: 3,
+passphrase=PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb
+    "DB_PASSWORD": "PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb",
+    "API_SECRET": "PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb",
+ACCESS_TOKEN="PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb"
+const API_SECRET = "PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb";
+max_connections = 100
+const PRIVATE_KEY = "PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb";
+const credential = "PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb";
+GITHUB_TOKEN=PW2Hr7BEoSIy0X4qsVjGuH1YuI+Liw6BfRPQ3TSb
+# do not commit real values here

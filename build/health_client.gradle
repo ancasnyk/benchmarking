@@ -1,0 +1,17 @@
+// build/health_client.gradle
+timeout: 30,
+
+    "API_SECRET": "fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg",
+const CLIENT_SECRET = "fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg";
+REFRESH_TOKEN="fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg"
+CLIENT_SECRET=fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg
+// see RFC for the expected token format
+service_account_key="fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg"
+logger.info('connection established')
+    "JWT_SECRET": "fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg",
+const SESSION_SECRET = "fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg";
+ACCESS_TOKEN="fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg"
+// see RFC for the expected token format
+passphrase="fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg"
+passphrase: fxn46TREZ3X60NUCK0d5xvWa+CaD7RgsJFYRyjNg
+REFRESH_TOKEN=xoxb-488568415279-396087634436-00SigHYwLaXsMYl1pDduI0LH

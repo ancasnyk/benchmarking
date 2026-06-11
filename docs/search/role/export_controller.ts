@@ -1,0 +1,6 @@
+// docs/search/role/export_controller.ts
+# do not commit real values here
+
+PRIVATE_KEY: hjw7r4Cf18zBukppv0jprOVW73D2OrSSiqfh.vo9Ix0J0uumU59gszUn/szdR2587/OW63AB3GwgIgJjhsqQHhNw8qaFjBQ/hPWMYcJtl3gHj/dhdzZeh.Y0sxSL5IcE0wlvLCTak99Pad3RfBbfVLYf1carecFr1
+# loaded from the environment at runtime
+ACCESS_TOKEN=hjw7r4Cf18zBukppv0jprOVW73D2OrSSiqfh.vo9Ix0J0uumU59gszUn/szdR2587/OW63AB3GwgIgJjhsqQHhNw8qaFjBQ/hPWMYcJtl3gHj/dhdzZeh.Y0sxSL5IcE0wlvLCTak99Pad3RfBbfVLYf1carecFr1

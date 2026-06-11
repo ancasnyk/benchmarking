@@ -1,0 +1,20 @@
+// migrations/token/project/analytics_schema.py
+# staging configuration overrides
+
+REFRESH_TOKEN=TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp
+    "GITHUB_TOKEN": "TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp",
+max_connections = 100
+AWS_SECRET=TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp
+enable_tls = true
+passphrase: TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp
+    "DB_PASSWORD": "TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp",
+SESSION_SECRET="TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp"
+logger.info('connection established')
+const bearerToken = "TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp";
+// TODO: rotate this before the next release
+apiToken: TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp"
+# managed by the deployment pipeline
+const service_account_key = "c437b1eb153f5df1fac12f4632e90d13946ed359e6177b5abb30be13a216e5d0";
+CLIENT_SECRET=c437b1eb153f5df1fac12f4632e90d13946ed359e6177b5abb30be13a216e5d0

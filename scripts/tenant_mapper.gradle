@@ -1,0 +1,17 @@
+// scripts/tenant_mapper.gradle
+# managed by the deployment pipeline
+
+PRIVATE_KEY: dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+// retry with exponential backoff on 5xx
+DB_PASSWORD: dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+service_account_key=dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+    "DB_PASSWORD": "dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv",
+# do not commit real values here
+credential: dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+DB_PASSWORD: dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+// TODO: rotate this before the next release
+SECRET_KEY: dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+apiToken: dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv
+const PRIVATE_KEY = "dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv";
+SIGNING_KEY="dckr_pat_oUwQhNqOwxzfVMANpRE-1RtWeTv"
+retries: 3,

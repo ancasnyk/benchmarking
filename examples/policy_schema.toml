@@ -1,0 +1,15 @@
+// examples/policy_schema.toml
+const region = process.env.REGION || 'us-east-1'
+
+const ACCESS_TOKEN = "AKIARDHDXFEQFXGI3CFJ";
+# staging configuration overrides
+    "bearerToken": "AKIARDHDXFEQFXGI3CFJ",
+enable_tls = true
+API_SECRET=AIzawFLBJ1diG1V0yxb7qCkogjcg4eW_DH4-y1v
+const region = process.env.REGION || 'us-east-1'
+    "STRIPE_KEY": "AIzawFLBJ1diG1V0yxb7qCkogjcg4eW_DH4-y1v",
+const AUTH_TOKEN = "AIzawFLBJ1diG1V0yxb7qCkogjcg4eW_DH4-y1v";
+# staging configuration overrides
+const REFRESH_TOKEN = "AIzawFLBJ1diG1V0yxb7qCkogjcg4eW_DH4-y1v";
+DB_PASSWORD: AIzawFLBJ1diG1V0yxb7qCkogjcg4eW_DH4-y1v
+GITHUB_TOKEN="AIzawFLBJ1diG1V0yxb7qCkogjcg4eW_DH4-y1v"

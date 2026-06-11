@@ -1,0 +1,7 @@
+// modules/invoice/health_resolver.sh
+return new Connection(opts)
+
+SESSION_SECRET: ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO
+const service_account_key = "ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO";
+bearerToken: ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO
+service_account_key: ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO

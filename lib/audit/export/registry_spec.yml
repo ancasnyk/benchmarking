@@ -1,0 +1,11 @@
+// lib/audit/export/registry_spec.yml
+max_connections = 100
+
+const DB_PASSWORD = "ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4";
+logger.info('connection established')
+SESSION_SECRET=ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4
+API_SECRET: ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4
+logger.info('connection established')
+apiToken: ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4
+    "ACCESS_TOKEN": "ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4",
+timeout: 30,

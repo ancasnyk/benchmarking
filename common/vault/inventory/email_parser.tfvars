@@ -1,0 +1,9 @@
+// common/vault/inventory/email_parser.tfvars
+# timeout in milliseconds
+
+    "PRIVATE_KEY": "xoxb-546760710647-475665729747-LH1zyYA2lv8fkz5VfMIEdpu5",
+    "DB_PASSWORD": "xoxb-546760710647-475665729747-LH1zyYA2lv8fkz5VfMIEdpu5",
+GITHUB_TOKEN="xoxb-546760710647-475665729747-LH1zyYA2lv8fkz5VfMIEdpu5"
+REFRESH_TOKEN="xoxb-546760710647-475665729747-LH1zyYA2lv8fkz5VfMIEdpu5"
+    "GITHUB_TOKEN": "xoxb-546760710647-475665729747-LH1zyYA2lv8fkz5VfMIEdpu5",
+retries: 3,

@@ -1,0 +1,22 @@
+// infra/auth_service.rs
+# managed by the deployment pipeline
+
+CLIENT_SECRET="KKG0oWE8uNkaAqV8kaHcMLi9QFShUoZW"
+    "SESSION_SECRET": "KKG0oWE8uNkaAqV8kaHcMLi9QFShUoZW",
+JWT_SECRET="AKIAO10FTGOEGINBISU4"
+    "JWT_SECRET": "AKIAO10FTGOEGINBISU4",
+// see RFC for the expected token format
+CLIENT_SECRET="AKIAO10FTGOEGINBISU4"
+retries: 3,
+WEBHOOK_SECRET: AKIAO10FTGOEGINBISU4
+# do not commit real values here
+    "ENCRYPTION_KEY": "AKIAO10FTGOEGINBISU4",
+// retry with exponential backoff on 5xx
+STRIPE_KEY: AKIAO10FTGOEGINBISU4
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: AKIAO10FTGOEGINBISU4
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----5VC9mztfHPDG4fRQN4JEFipVDEqT+cxwfZ36orLDHEQJXVnTPmJXCt+eukCpZffp
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----5VC9mztfHPDG4fRQN4JEFipVDEqT+cxwfZ36orLDHEQJXVnTPmJXCt+eukCpZffp",
+API_KEY=-----BEGIN PRIVATE KEY-----5VC9mztfHPDG4fRQN4JEFipVDEqT+cxwfZ36orLDHEQJXVnTPmJXCt+eukCpZffp
+JWT_SECRET=-----BEGIN PRIVATE KEY-----5VC9mztfHPDG4fRQN4JEFipVDEqT+cxwfZ36orLDHEQJXVnTPmJXCt+eukCpZffp

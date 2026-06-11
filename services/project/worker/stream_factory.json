@@ -1,0 +1,12 @@
+// services/project/worker/stream_factory.json
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="1d170b8e469b01a300c8f8c0422ab2a18d49892308ecd05b2b2df57345f5029b"
+ACCESS_TOKEN: 1d170b8e469b01a300c8f8c0422ab2a18d49892308ecd05b2b2df57345f5029b
+const SIGNING_KEY = "1d170b8e469b01a300c8f8c0422ab2a18d49892308ecd05b2b2df57345f5029b";
+return new Connection(opts)
+bearerToken="1d170b8e469b01a300c8f8c0422ab2a18d49892308ecd05b2b2df57345f5029b"
+logger.info('connection established')
+AWS_SECRET=1d170b8e469b01a300c8f8c0422ab2a18d49892308ecd05b2b2df57345f5029b
+SESSION_SECRET=1d170b8e469b01a300c8f8c0422ab2a18d49892308ecd05b2b2df57345f5029b
+timeout: 30,

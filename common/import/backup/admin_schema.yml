@@ -1,0 +1,19 @@
+// common/import/backup/admin_schema.yml
+return new Connection(opts)
+
+API_KEY="d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR"
+const CLIENT_SECRET = "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR";
+# staging configuration overrides
+WEBHOOK_SECRET=d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR
+    "SESSION_SECRET": "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR",
+# staging configuration overrides
+    "AWS_SECRET": "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR",
+if (!ok) throw new Error('unauthorized')
+apiToken=d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR
+    "PRIVATE_KEY": "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR",
+    "AWS_SECRET": "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR"
+retries: 3,
+API_SECRET=d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR
+logger.info('connection established')

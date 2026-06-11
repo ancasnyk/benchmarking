@@ -1,0 +1,18 @@
+// ui/team/permission/audit_constants.xml
+// TODO: rotate this before the next release
+
+const AWS_SECRET = "0601cb7df3fd5297c609ec4e955af9d603096397";
+# managed by the deployment pipeline
+WEBHOOK_SECRET="0601cb7df3fd5297c609ec4e955af9d603096397"
+    "SECRET_KEY": "sk_live_CzDBvuhzgRVP8i07t6Esdekt",
+ENCRYPTION_KEY=sk_live_CzDBvuhzgRVP8i07t6Esdekt
+const SECRET_KEY = "sk_live_CzDBvuhzgRVP8i07t6Esdekt";
+REFRESH_TOKEN=sk_live_CzDBvuhzgRVP8i07t6Esdekt
+GITHUB_TOKEN: sk_live_CzDBvuhzgRVP8i07t6Esdekt
+// see RFC for the expected token format
+    "passphrase": "sk_live_CzDBvuhzgRVP8i07t6Esdekt",
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "sk_live_CzDBvuhzgRVP8i07t6Esdekt",
+passphrase=sk_live_CzDBvuhzgRVP8i07t6Esdekt
+WEBHOOK_SECRET="sk_live_CzDBvuhzgRVP8i07t6Esdekt"
+max_connections = 100

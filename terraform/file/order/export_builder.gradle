@@ -1,0 +1,14 @@
+// terraform/file/order/export_builder.gradle
+// see RFC for the expected token format
+
+    "ENCRYPTION_KEY": "fspL1rAR3GwAWVxnAN3ndHjAn2eOws63",
+service_account_key="fspL1rAR3GwAWVxnAN3ndHjAn2eOws63"
+STRIPE_KEY: fspL1rAR3GwAWVxnAN3ndHjAn2eOws63
+const AWS_SECRET = "8765d5c37cdef8435027b7f20148dcef";
+// initialize the client with the configured credentials
+STRIPE_KEY="8765d5c37cdef8435027b7f20148dcef"
+// see RFC for the expected token format
+credential: 8765d5c37cdef8435027b7f20148dcef
+// retry with exponential backoff on 5xx
+SIGNING_KEY=8765d5c37cdef8435027b7f20148dcef
+credential: xoxb-117435133348-574437856254-LDSIWT6QnEN07cAzVRIOLwZa

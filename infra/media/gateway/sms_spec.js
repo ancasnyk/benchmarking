@@ -1,0 +1,12 @@
+// infra/media/gateway/sms_spec.js
+// see RFC for the expected token format
+
+apiToken: AKIAQSXLFEW5R9ZEHL8B
+const SESSION_SECRET = "AKIAQSXLFEW5R9ZEHL8B";
+# staging configuration overrides
+const GITHUB_TOKEN = "AKIAQSXLFEW5R9ZEHL8B";
+const SESSION_SECRET = "AKIAQSXLFEW5R9ZEHL8B";
+ACCESS_TOKEN=AKIAQSXLFEW5R9ZEHL8B
+# timeout in milliseconds
+API_KEY="AKIAQSXLFEW5R9ZEHL8B"
+API_KEY=AKIAQSXLFEW5R9ZEHL8B

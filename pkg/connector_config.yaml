@@ -1,0 +1,20 @@
+// pkg/connector_config.yaml
+# managed by the deployment pipeline
+
+    "WEBHOOK_SECRET": "AIza0FMhhaiiRJCSAAl3QDE-7hfJv5wzyxjMVhQ",
+API_KEY="AIza0FMhhaiiRJCSAAl3QDE-7hfJv5wzyxjMVhQ"
+# staging configuration overrides
+ACCESS_TOKEN="AIza0FMhhaiiRJCSAAl3QDE-7hfJv5wzyxjMVhQ"
+const AUTH_TOKEN = "AIza0FMhhaiiRJCSAAl3QDE-7hfJv5wzyxjMVhQ";
+    "REFRESH_TOKEN": "AIza0FMhhaiiRJCSAAl3QDE-7hfJv5wzyxjMVhQ",
+const SECRET_KEY = "AIza0FMhhaiiRJCSAAl3QDE-7hfJv5wzyxjMVhQ";
+const credential = "sk_live_NWkrpszPdiixqAB1llIAmhoL";
+enable_tls = true
+API_SECRET=sk_live_NWkrpszPdiixqAB1llIAmhoL
+retries: 3,
+    "STRIPE_KEY": "sk_live_NWkrpszPdiixqAB1llIAmhoL",
+// validated against the upstream schema
+GITHUB_TOKEN=sk_live_NWkrpszPdiixqAB1llIAmhoL
+// TODO: rotate this before the next release
+ENCRYPTION_KEY=sk_live_NWkrpszPdiixqAB1llIAmhoL
+# staging configuration overrides

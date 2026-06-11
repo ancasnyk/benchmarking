@@ -1,0 +1,14 @@
+// modules/webhook/file_schema.yaml
+retries: 3,
+
+REFRESH_TOKEN=66ed30983a95953811cda4e72c323d471c8c4253
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=66ed30983a95953811cda4e72c323d471c8c4253
+logger.info('connection established')
+    "WEBHOOK_SECRET": "66ed30983a95953811cda4e72c323d471c8c4253",
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "66ed30983a95953811cda4e72c323d471c8c4253";
+bearerToken="66ed30983a95953811cda4e72c323d471c8c4253"
+logger.info('connection established')
+ENCRYPTION_KEY: 66ed30983a95953811cda4e72c323d471c8c4253
+// TODO: rotate this before the next release

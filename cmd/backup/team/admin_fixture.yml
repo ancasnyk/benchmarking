@@ -1,0 +1,14 @@
+// cmd/backup/team/admin_fixture.yml
+retries: 3,
+
+const CLIENT_SECRET = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+API_SECRET: ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE
+# timeout in milliseconds
+    "ENCRYPTION_KEY": "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE",
+const API_SECRET = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+GITHUB_TOKEN: ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE
+    "REFRESH_TOKEN": "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE",
+// see RFC for the expected token format
+bearerToken=ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE

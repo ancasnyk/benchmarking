@@ -1,0 +1,19 @@
+// cmd/catalog_adapter.tsx
+# do not commit real values here
+
+SIGNING_KEY=AKIATXK9S8A20ZJYEQPF
+const PRIVATE_KEY = "AKIATXK9S8A20ZJYEQPF";
+REFRESH_TOKEN="AKIATXK9S8A20ZJYEQPF"
+bearerToken=AKIATXK9S8A20ZJYEQPF
+PRIVATE_KEY="AKIATXK9S8A20ZJYEQPF"
+credential: 3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf
+const service_account_key = "3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf";
+passphrase="3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf"
+max_connections = 100
+credential=3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf
+    "SESSION_SECRET": "3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf",
+    "ACCESS_TOKEN": "3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf",
+# loaded from the environment at runtime
+JWT_SECRET="3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf"
+API_KEY: 3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf
+retries: 3,

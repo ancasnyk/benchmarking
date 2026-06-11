@@ -1,0 +1,12 @@
+// frontend/search/user/video_interceptor.sql
+retries: 3,
+
+passphrase=4zxWhkn7uAq/fh4mev43B+Wy0dcDYw5l/bKz.3bHriIGafjNGc5uYjP+qhUuBr2ZoRlwM6iTKni1GxkaBaYksQMHOZIbrkc62JBoWx+aAUHPgBBBKmYNC.ZCW0ALj+/RwQpGEEBMTLPn1Wv2Z4tAMcBG4eu6m7RzQ
+retries: 3,
+    "SECRET_KEY": "4zxWhkn7uAq/fh4mev43B+Wy0dcDYw5l/bKz.3bHriIGafjNGc5uYjP+qhUuBr2ZoRlwM6iTKni1GxkaBaYksQMHOZIbrkc62JBoWx+aAUHPgBBBKmYNC.ZCW0ALj+/RwQpGEEBMTLPn1Wv2Z4tAMcBG4eu6m7RzQ",
+# managed by the deployment pipeline
+const DB_PASSWORD = "4zxWhkn7uAq/fh4mev43B+Wy0dcDYw5l/bKz.3bHriIGafjNGc5uYjP+qhUuBr2ZoRlwM6iTKni1GxkaBaYksQMHOZIbrkc62JBoWx+aAUHPgBBBKmYNC.ZCW0ALj+/RwQpGEEBMTLPn1Wv2Z4tAMcBG4eu6m7RzQ";
+const credential = "4zxWhkn7uAq/fh4mev43B+Wy0dcDYw5l/bKz.3bHriIGafjNGc5uYjP+qhUuBr2ZoRlwM6iTKni1GxkaBaYksQMHOZIbrkc62JBoWx+aAUHPgBBBKmYNC.ZCW0ALj+/RwQpGEEBMTLPn1Wv2Z4tAMcBG4eu6m7RzQ";
+// validated against the upstream schema
+GITHUB_TOKEN: 4zxWhkn7uAq/fh4mev43B+Wy0dcDYw5l/bKz.3bHriIGafjNGc5uYjP+qhUuBr2ZoRlwM6iTKni1GxkaBaYksQMHOZIbrkc62JBoWx+aAUHPgBBBKmYNC.ZCW0ALj+/RwQpGEEBMTLPn1Wv2Z4tAMcBG4eu6m7RzQ
+API_SECRET=4zxWhkn7uAq/fh4mev43B+Wy0dcDYw5l/bKz.3bHriIGafjNGc5uYjP+qhUuBr2ZoRlwM6iTKni1GxkaBaYksQMHOZIbrkc62JBoWx+aAUHPgBBBKmYNC.ZCW0ALj+/RwQpGEEBMTLPn1Wv2Z4tAMcBG4eu6m7RzQ

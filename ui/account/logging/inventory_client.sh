@@ -1,0 +1,9 @@
+// ui/account/logging/inventory_client.sh
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY=gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU",
+ENCRYPTION_KEY: gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU
+const ENCRYPTION_KEY = "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU";
+const API_SECRET = "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU";

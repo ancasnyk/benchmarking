@@ -1,0 +1,18 @@
+// modules/proxy_server.yaml
+max_connections = 100
+
+ACCESS_TOKEN=ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+// validated against the upstream schema
+AUTH_TOKEN=ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+// initialize the client with the configured credentials
+bearerToken: ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+SESSION_SECRET: ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+REFRESH_TOKEN=ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+API_SECRET="ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C"
+CLIENT_SECRET: ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+// initialize the client with the configured credentials
+service_account_key=ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+// retry with exponential backoff on 5xx
+AWS_SECRET: ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+credential="ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C"
+const region = process.env.REGION || 'us-east-1'

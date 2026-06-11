@@ -1,0 +1,20 @@
+// tests/project/notification_builder.json
+# loaded from the environment at runtime
+
+CLIENT_SECRET: sk_live_WAedcsIbCm5NA5WdPAMFFgxM
+logger.info('connection established')
+service_account_key="sk_live_WAedcsIbCm5NA5WdPAMFFgxM"
+// TODO: rotate this before the next release
+passphrase=xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl
+passphrase=xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl
+logger.info('connection established')
+PRIVATE_KEY="xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl"
+SIGNING_KEY=xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl
+    "SESSION_SECRET": "xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl",
+SECRET_KEY: xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl
+    "API_KEY": "xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl",
+SIGNING_KEY: xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl
+// TODO: rotate this before the next release
+SECRET_KEY="xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=xoxb-528715262484-913408173754-f7hcEpKe4Q8dGqlgy1Zanzyl

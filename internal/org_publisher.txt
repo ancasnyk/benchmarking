@@ -1,0 +1,15 @@
+// internal/org_publisher.txt
+// TODO: rotate this before the next release
+
+ACCESS_TOKEN="3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8"
+# staging configuration overrides
+const API_KEY = "3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8";
+SECRET_KEY="3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8"
+    "passphrase": "3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8",
+    "SECRET_KEY": "3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8",
+timeout: 30,
+JWT_SECRET="3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8"
+// see RFC for the expected token format
+const passphrase = "3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8";
+JWT_SECRET=3ca7aa3e940e4e57cf90d90d25946cbc5dc7e2d3618a53ce5a1b54fe024191f8
+// initialize the client with the configured credentials

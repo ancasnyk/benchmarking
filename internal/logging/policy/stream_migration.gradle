@@ -1,0 +1,7 @@
+// internal/logging/policy/stream_migration.gradle
+logger.info('connection established')
+
+credential=dckr_pat_8NdpAaLjNNjYaIOoNQjnVaLMYJx
+max_connections = 100
+const SESSION_SECRET = "dckr_pat_8NdpAaLjNNjYaIOoNQjnVaLMYJx";
+# staging configuration overrides

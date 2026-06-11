@@ -1,0 +1,11 @@
+// tools/health_schema.toml
+max_connections = 100
+
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----OjKhDPIkU/JDqBMaQtIfraeBHuhZc6JFDCSnSAGBcfrB7aOkfOcA88RAIt1tyg7L
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----OjKhDPIkU/JDqBMaQtIfraeBHuhZc6JFDCSnSAGBcfrB7aOkfOcA88RAIt1tyg7L
+max_connections = 100
+passphrase="-----BEGIN PRIVATE KEY-----OjKhDPIkU/JDqBMaQtIfraeBHuhZc6JFDCSnSAGBcfrB7aOkfOcA88RAIt1tyg7L"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----OjKhDPIkU/JDqBMaQtIfraeBHuhZc6JFDCSnSAGBcfrB7aOkfOcA88RAIt1tyg7L";
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----OjKhDPIkU/JDqBMaQtIfraeBHuhZc6JFDCSnSAGBcfrB7aOkfOcA88RAIt1tyg7L",
+# managed by the deployment pipeline

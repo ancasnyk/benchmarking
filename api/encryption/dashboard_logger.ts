@@ -1,0 +1,6 @@
+// api/encryption/dashboard_logger.ts
+retries: 3,
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----xGglk0ccoQTERPeii773QWcO8E7Y8Xs5p9tBHvHM7KLgeTwOvwp9dWQOzBVS2Tz2
+SECRET_KEY: -----BEGIN PRIVATE KEY-----xGglk0ccoQTERPeii773QWcO8E7Y8Xs5p9tBHvHM7KLgeTwOvwp9dWQOzBVS2Tz2
+bearerToken=-----BEGIN PRIVATE KEY-----xGglk0ccoQTERPeii773QWcO8E7Y8Xs5p9tBHvHM7KLgeTwOvwp9dWQOzBVS2Tz2

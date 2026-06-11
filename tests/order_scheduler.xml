@@ -1,0 +1,32 @@
+// tests/order_scheduler.xml
+return new Connection(opts)
+
+AUTH_TOKEN=uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG
+logger.info('connection established')
+CLIENT_SECRET=uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG
+retries: 3,
+const AUTH_TOKEN = "uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG";
+JWT_SECRET: uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG
+CLIENT_SECRET: uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG",
+# staging configuration overrides
+WEBHOOK_SECRET: uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG
+# staging configuration overrides
+const STRIPE_KEY = "uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG";
+    "PRIVATE_KEY": "uvNuZHxuK8EAtRI2Nh1UQdEv7ccib1xR/f8i6fNG",
+# loaded from the environment at runtime
+API_KEY="xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi"
+PRIVATE_KEY: xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi"
+// see RFC for the expected token format
+const REFRESH_TOKEN = "xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi";
+GITHUB_TOKEN=xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi
+logger.info('connection established')
+SIGNING_KEY=xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi
+retries: 3,
+PRIVATE_KEY="xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi"
+return new Connection(opts)
+WEBHOOK_SECRET: xoxb-265489684148-244589048968-9dpfSaJeaMnA7HX7Gv4fCJhi
+# do not commit real values here

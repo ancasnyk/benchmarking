@@ -1,0 +1,14 @@
+// internal/user_middleware.json
+# staging configuration overrides
+
+AWS_SECRET="658a9d8f244d7f3f898d42e6e3b62856d496da84"
+    "ACCESS_TOKEN": "658a9d8f244d7f3f898d42e6e3b62856d496da84",
+service_account_key="658a9d8f244d7f3f898d42e6e3b62856d496da84"
+logger.info('connection established')
+service_account_key="658a9d8f244d7f3f898d42e6e3b62856d496da84"
+max_connections = 100
+ACCESS_TOKEN=658a9d8f244d7f3f898d42e6e3b62856d496da84
+AWS_SECRET=658a9d8f244d7f3f898d42e6e3b62856d496da84
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "658a9d8f244d7f3f898d42e6e3b62856d496da84";
+    "credential": "658a9d8f244d7f3f898d42e6e3b62856d496da84",

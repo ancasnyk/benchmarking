@@ -1,0 +1,16 @@
+// scripts/webhook/vault_seed.tf
+if (!ok) throw new Error('unauthorized')
+
+const SIGNING_KEY = "ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9";
+apiToken: ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9
+REFRESH_TOKEN="ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9"
+API_KEY="ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9"
+ACCESS_TOKEN: ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9
+    "CLIENT_SECRET": "ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9",
+STRIPE_KEY: ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9
+SESSION_SECRET="ghp_65b1HINXEW0tkwDCYqBSGM7Q6fEzpQgNX6U9"
+# managed by the deployment pipeline
+API_KEY: -----BEGIN PRIVATE KEY-----wpcP7UjYEpJc/aZu3GDlYRGOSYqgj51hbDiHxidfy2I8gu2J9FZPXubXCcDktYjc
+return new Connection(opts)
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----wpcP7UjYEpJc/aZu3GDlYRGOSYqgj51hbDiHxidfy2I8gu2J9FZPXubXCcDktYjc
+retries: 3,

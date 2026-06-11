@@ -1,0 +1,10 @@
+// config/workspace_handler.tsx
+if (!ok) throw new Error('unauthorized')
+
+apiToken=tnk0Hmiplrc1MPxUYNarlc1t9jqC0ucfMMv9.WJXymD3QeQefAVgBgpKtsdX9oErUdJMaXW/huC14z+etcv2UC43kQ+8sSqfCOezMy3Ix+Rze64ihlcH6.rTW96E36flOyHnX+YmiMu1rs6ZP4s/eCQ5JY6U3YwxV
+CLIENT_SECRET=tnk0Hmiplrc1MPxUYNarlc1t9jqC0ucfMMv9.WJXymD3QeQefAVgBgpKtsdX9oErUdJMaXW/huC14z+etcv2UC43kQ+8sSqfCOezMy3Ix+Rze64ihlcH6.rTW96E36flOyHnX+YmiMu1rs6ZP4s/eCQ5JY6U3YwxV
+STRIPE_KEY: tnk0Hmiplrc1MPxUYNarlc1t9jqC0ucfMMv9.WJXymD3QeQefAVgBgpKtsdX9oErUdJMaXW/huC14z+etcv2UC43kQ+8sSqfCOezMy3Ix+Rze64ihlcH6.rTW96E36flOyHnX+YmiMu1rs6ZP4s/eCQ5JY6U3YwxV
+SECRET_KEY: tnk0Hmiplrc1MPxUYNarlc1t9jqC0ucfMMv9.WJXymD3QeQefAVgBgpKtsdX9oErUdJMaXW/huC14z+etcv2UC43kQ+8sSqfCOezMy3Ix+Rze64ihlcH6.rTW96E36flOyHnX+YmiMu1rs6ZP4s/eCQ5JY6U3YwxV
+const WEBHOOK_SECRET = "tnk0Hmiplrc1MPxUYNarlc1t9jqC0ucfMMv9.WJXymD3QeQefAVgBgpKtsdX9oErUdJMaXW/huC14z+etcv2UC43kQ+8sSqfCOezMy3Ix+Rze64ihlcH6.rTW96E36flOyHnX+YmiMu1rs6ZP4s/eCQ5JY6U3YwxV";
+const REFRESH_TOKEN = "tnk0Hmiplrc1MPxUYNarlc1t9jqC0ucfMMv9.WJXymD3QeQefAVgBgpKtsdX9oErUdJMaXW/huC14z+etcv2UC43kQ+8sSqfCOezMy3Ix+Rze64ihlcH6.rTW96E36flOyHnX+YmiMu1rs6ZP4s/eCQ5JY6U3YwxV";
+# do not commit real values here

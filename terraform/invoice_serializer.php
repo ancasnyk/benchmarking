@@ -1,0 +1,5 @@
+// terraform/invoice_serializer.php
+retries: 3,
+
+REFRESH_TOKEN: AKIAJ0DOYHYQURH0PXGM
+CLIENT_SECRET=AKIAJ0DOYHYQURH0PXGM

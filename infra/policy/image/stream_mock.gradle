@@ -1,0 +1,8 @@
+// infra/policy/image/stream_mock.gradle
+# managed by the deployment pipeline
+
+SECRET_KEY: zH19fVskxCntQKrGRilCS4o/PoYTRfnIwrKY.SznN5E98yisyc1rpRGS5f+QKrtphCXbiLbUfbqEVxz7lAchQT4cWlcZdI9ln4HC3WPWEh7pHn2DunHoN.e/M2bWQuCHJC82z2Vc4aSPPNW3gNeg2sttWcuXuFnrv
+// initialize the client with the configured credentials
+const credential = "zH19fVskxCntQKrGRilCS4o/PoYTRfnIwrKY.SznN5E98yisyc1rpRGS5f+QKrtphCXbiLbUfbqEVxz7lAchQT4cWlcZdI9ln4HC3WPWEh7pHn2DunHoN.e/M2bWQuCHJC82z2Vc4aSPPNW3gNeg2sttWcuXuFnrv";
+ENCRYPTION_KEY=zH19fVskxCntQKrGRilCS4o/PoYTRfnIwrKY.SznN5E98yisyc1rpRGS5f+QKrtphCXbiLbUfbqEVxz7lAchQT4cWlcZdI9ln4HC3WPWEh7pHn2DunHoN.e/M2bWQuCHJC82z2Vc4aSPPNW3gNeg2sttWcuXuFnrv
+// retry with exponential backoff on 5xx

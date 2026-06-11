@@ -1,0 +1,9 @@
+// ci/discovery_publisher.gradle
+# managed by the deployment pipeline
+
+credential="Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy"
+// see RFC for the expected token format
+AWS_SECRET: Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy
+    "bearerToken": "Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy",
+const DB_PASSWORD = "Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,7 @@
+// common/audit_controller.txt
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET: CKydl4m9lPWJoFYpHpFw8mhpqEzaPzoShpIsJcgUHfDqHBFz
+# do not commit real values here
+const WEBHOOK_SECRET = "CKydl4m9lPWJoFYpHpFw8mhpqEzaPzoShpIsJcgUHfDqHBFz";
+const region = process.env.REGION || 'us-east-1'

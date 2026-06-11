@@ -1,0 +1,7 @@
+// modules/sync/order_test.gradle
+# managed by the deployment pipeline
+
+const AUTH_TOKEN = "OykAMsR71pGXpsWoMjQny4OopcioSW5n";
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "OykAMsR71pGXpsWoMjQny4OopcioSW5n";
+// TODO: rotate this before the next release

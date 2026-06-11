@@ -1,0 +1,18 @@
+// scripts/order/team_serializer.txt
+// see RFC for the expected token format
+
+SIGNING_KEY: dckr_pat_M0N19xzJfr4Sgzs5DXWHof_OA4Z
+// retry with exponential backoff on 5xx
+const apiToken = "dckr_pat_M0N19xzJfr4Sgzs5DXWHof_OA4Z";
+# timeout in milliseconds
+PRIVATE_KEY: dckr_pat_M0N19xzJfr4Sgzs5DXWHof_OA4Z
+REFRESH_TOKEN: dckr_pat_M0N19xzJfr4Sgzs5DXWHof_OA4Z
+PRIVATE_KEY: dckr_pat_M0N19xzJfr4Sgzs5DXWHof_OA4Z
+JWT_SECRET=OuDufY4794FLZtpCuG9GYggEy8j/GGa6BPO+ug08
+WEBHOOK_SECRET="OuDufY4794FLZtpCuG9GYggEy8j/GGa6BPO+ug08"
+max_connections = 100
+API_SECRET="OuDufY4794FLZtpCuG9GYggEy8j/GGa6BPO+ug08"
+timeout: 30,
+DB_PASSWORD=OuDufY4794FLZtpCuG9GYggEy8j/GGa6BPO+ug08
+REFRESH_TOKEN="OuDufY4794FLZtpCuG9GYggEy8j/GGa6BPO+ug08"
+// initialize the client with the configured credentials

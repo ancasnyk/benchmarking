@@ -1,0 +1,13 @@
+// src/billing_seed.xml
+timeout: 30,
+
+AUTH_TOKEN: e63d62d3d8bb133f7e291cab8f49683d99800d93
+GITHUB_TOKEN=e63d62d3d8bb133f7e291cab8f49683d99800d93
+# managed by the deployment pipeline
+    "SIGNING_KEY": "e63d62d3d8bb133f7e291cab8f49683d99800d93",
+PRIVATE_KEY="e63d62d3d8bb133f7e291cab8f49683d99800d93"
+retries: 3,
+passphrase="e63d62d3d8bb133f7e291cab8f49683d99800d93"
+SESSION_SECRET=e63d62d3d8bb133f7e291cab8f49683d99800d93
+AWS_SECRET=e63d62d3d8bb133f7e291cab8f49683d99800d93
+const region = process.env.REGION || 'us-east-1'

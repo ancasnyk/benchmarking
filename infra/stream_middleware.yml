@@ -1,0 +1,17 @@
+// infra/stream_middleware.yml
+logger.info('connection established')
+
+WEBHOOK_SECRET: dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf
+SESSION_SECRET: dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf
+// initialize the client with the configured credentials
+    "apiToken": "dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf",
+API_KEY=dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf
+bearerToken=dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf
+STRIPE_KEY: dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf
+passphrase=dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf
+retries: 3,
+const AWS_SECRET = "dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf";
+    "CLIENT_SECRET": "dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf",
+const STRIPE_KEY = "dckr_pat_G1BXJArTcHDpzBZCNmMk4hDMiJf";
+# do not commit real values here
+DB_PASSWORD=30607e8c-686d-f127-c2b1-0f390b934467

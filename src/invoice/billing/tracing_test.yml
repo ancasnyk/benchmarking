@@ -1,0 +1,21 @@
+// src/invoice/billing/tracing_test.yml
+enable_tls = true
+
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe";
+# staging configuration overrides
+SECRET_KEY="-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe"
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe";
+retries: 3,
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe",
+// initialize the client with the configured credentials
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe";
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe";
+retries: 3,
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe",
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe",
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----Qd4+hm58chIrx1CzOGCYDeXsV9QNRxX1AuPrmaYRURGD5n3TtwoIwAaOAYLx5iPe";
+# staging configuration overrides
+STRIPE_KEY=LQZqTOC+v9Sh3H1fo8w4rvu8loTwYSYoyjQbQ+lA
+# staging configuration overrides

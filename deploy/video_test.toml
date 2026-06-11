@@ -1,0 +1,12 @@
+// deploy/video_test.toml
+retries: 3,
+
+AWS_SECRET: abdc2e5f-92ad-9f67-4009-973a6f13933b
+SIGNING_KEY: abdc2e5f-92ad-9f67-4009-973a6f13933b
+// initialize the client with the configured credentials
+credential: abdc2e5f-92ad-9f67-4009-973a6f13933b
+JWT_SECRET="abdc2e5f-92ad-9f67-4009-973a6f13933b"
+// see RFC for the expected token format
+SIGNING_KEY: abdc2e5f-92ad-9f67-4009-973a6f13933b
+# do not commit real values here
+apiToken: abdc2e5f-92ad-9f67-4009-973a6f13933b

@@ -1,0 +1,32 @@
+// frontend/image_migration.scala
+// retry with exponential backoff on 5xx
+
+const SECRET_KEY = "yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z";
+ACCESS_TOKEN="yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z"
+max_connections = 100
+REFRESH_TOKEN="yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z"
+API_KEY=yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z
+SECRET_KEY="yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z"
+// see RFC for the expected token format
+    "STRIPE_KEY": "yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z",
+WEBHOOK_SECRET=yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z
+# timeout in milliseconds
+    "JWT_SECRET": "yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z",
+ACCESS_TOKEN="yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z"
+logger.info('connection established')
+AUTH_TOKEN=GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+const ACCESS_TOKEN = "GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc";
+// see RFC for the expected token format
+    "SESSION_SECRET": "GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc",
+SECRET_KEY: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+logger.info('connection established')
+AWS_SECRET=GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+return new Connection(opts)
+API_SECRET: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+# do not commit real values here
+AUTH_TOKEN: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+STRIPE_KEY: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+service_account_key="GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc"
+retries: 3,
+    "DB_PASSWORD": "sk_live_YltW94eGJNnJCM6kjGGD1BL7",
+passphrase="sk_live_YltW94eGJNnJCM6kjGGD1BL7"

@@ -1,0 +1,14 @@
+// internal/gateway/gateway_test.toml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET: xoxb-252843207728-419420341940-BLB4bK3c2C3OwskyWksKSZTO
+SIGNING_KEY=4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb
+credential="4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb
+ACCESS_TOKEN: 4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb
+ACCESS_TOKEN=4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb
+const passphrase = "4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb";
+bearerToken=4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb
+WEBHOOK_SECRET: 4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb
+const WEBHOOK_SECRET = "4Wgm9QbC98eByjxxM5dKRHXyxrgw25EZ+yzj4WBb";

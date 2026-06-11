@@ -1,0 +1,11 @@
+// k8s/tracing_mock.gradle
+# timeout in milliseconds
+
+AUTH_TOKEN="yONuT6mpnNEeGK6InZb3t4TEa3kYDvJUpZHsUt4TMR7oH18D"
+bearerToken=yONuT6mpnNEeGK6InZb3t4TEa3kYDvJUpZHsUt4TMR7oH18D
+    "PRIVATE_KEY": "yONuT6mpnNEeGK6InZb3t4TEa3kYDvJUpZHsUt4TMR7oH18D",
+const GITHUB_TOKEN = "yONuT6mpnNEeGK6InZb3t4TEa3kYDvJUpZHsUt4TMR7oH18D";
+    "API_KEY": "yONuT6mpnNEeGK6InZb3t4TEa3kYDvJUpZHsUt4TMR7oH18D",
+# managed by the deployment pipeline
+bearerToken: yONuT6mpnNEeGK6InZb3t4TEa3kYDvJUpZHsUt4TMR7oH18D
+// initialize the client with the configured credentials

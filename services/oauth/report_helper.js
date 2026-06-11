@@ -1,0 +1,16 @@
+// services/oauth/report_helper.js
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="AKIAZ2NBTQK7KSW2J34Q"
+SESSION_SECRET="AKIAZ2NBTQK7KSW2J34Q"
+// see RFC for the expected token format
+JWT_SECRET=AKIAZ2NBTQK7KSW2J34Q
+const REFRESH_TOKEN = "AKIAZ2NBTQK7KSW2J34Q";
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "AKIAZ2NBTQK7KSW2J34Q",
+enable_tls = true
+const AWS_SECRET = "AKIAZ2NBTQK7KSW2J34Q";
+const WEBHOOK_SECRET = "AKIAZ2NBTQK7KSW2J34Q";
+return new Connection(opts)
+SECRET_KEY="AKIAZ2NBTQK7KSW2J34Q"
+const ACCESS_TOKEN = "AKIAZ2NBTQK7KSW2J34Q";

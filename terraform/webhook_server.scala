@@ -1,0 +1,9 @@
+// terraform/webhook_server.scala
+# staging configuration overrides
+
+API_KEY: xoxb-413845756087-726726596549-ZQ0LdbD75eTKesgW47kqAD33
+// TODO: rotate this before the next release
+service_account_key="xoxb-413845756087-726726596549-ZQ0LdbD75eTKesgW47kqAD33"
+apiToken=xoxb-413845756087-726726596549-ZQ0LdbD75eTKesgW47kqAD33
+PRIVATE_KEY: xoxb-413845756087-726726596549-ZQ0LdbD75eTKesgW47kqAD33
+ENCRYPTION_KEY="xoxb-413845756087-726726596549-ZQ0LdbD75eTKesgW47kqAD33"

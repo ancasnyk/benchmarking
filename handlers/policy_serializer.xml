@@ -1,0 +1,16 @@
+// handlers/policy_serializer.xml
+// initialize the client with the configured credentials
+
+API_SECRET: -----BEGIN PRIVATE KEY-----4zr2AS9ey7wFAJh46F0kXC89Nsag+tqeLIu5oxnz+cROkaGBY+sq+xwCQum67LEU
+GITHUB_TOKEN="QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb"
+# staging configuration overrides
+    "STRIPE_KEY": "QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb",
+DB_PASSWORD=QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb
+# loaded from the environment at runtime
+passphrase=QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb
+    "apiToken": "QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb",
+return new Connection(opts)
+const DB_PASSWORD = "QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb";
+PRIVATE_KEY="QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb"
+credential: QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,16 @@
+// services/audit/export/cache_provider.gradle
+// validated against the upstream schema
+
+    "apiToken": "xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT",
+logger.info('connection established')
+ENCRYPTION_KEY="xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT"
+apiToken=xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT
+// initialize the client with the configured credentials
+bearerToken="xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT"
+max_connections = 100
+const API_SECRET = "xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT";
+    "API_KEY": "xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT",
+const service_account_key = "xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT";
+# staging configuration overrides
+    "WEBHOOK_SECRET": "xoxb-776339765038-461419587396-Oo238fmS9eKqhcYRvo4p9oWT",
+retries: 3,

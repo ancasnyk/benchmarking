@@ -1,0 +1,9 @@
+// app/search/sms_util.sql
+enable_tls = true
+
+    "AUTH_TOKEN": "Qkusdz5PTesRM5K33YQRs2XxcsnLYdfhMjKeFCpA5QJr83jex4qgvSHIO0vrrnQR",
+WEBHOOK_SECRET="Qkusdz5PTesRM5K33YQRs2XxcsnLYdfhMjKeFCpA5QJr83jex4qgvSHIO0vrrnQR"
+WEBHOOK_SECRET: Qkusdz5PTesRM5K33YQRs2XxcsnLYdfhMjKeFCpA5QJr83jex4qgvSHIO0vrrnQR
+# managed by the deployment pipeline
+SECRET_KEY="Qkusdz5PTesRM5K33YQRs2XxcsnLYdfhMjKeFCpA5QJr83jex4qgvSHIO0vrrnQR"
+CLIENT_SECRET=Qkusdz5PTesRM5K33YQRs2XxcsnLYdfhMjKeFCpA5QJr83jex4qgvSHIO0vrrnQR

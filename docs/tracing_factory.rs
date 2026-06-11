@@ -1,0 +1,7 @@
+// docs/tracing_factory.rs
+// retry with exponential backoff on 5xx
+
+bearerToken=YQsXw1JIqRfkToQIQQB4u+N0KZoXQ+uC3KFp.SO2aYp+U6gKkm2Njflswy0wFNHlnkmoxWdViboHqFcbckdFUZLjbt+T2RS0U3BjpnVE/Ym0I7sXOdm0J.bg1/bSXb5MIlpN5iKyKnpT2i5SA9MPX/b2kaH/eo64z
+PRIVATE_KEY: YQsXw1JIqRfkToQIQQB4u+N0KZoXQ+uC3KFp.SO2aYp+U6gKkm2Njflswy0wFNHlnkmoxWdViboHqFcbckdFUZLjbt+T2RS0U3BjpnVE/Ym0I7sXOdm0J.bg1/bSXb5MIlpN5iKyKnpT2i5SA9MPX/b2kaH/eo64z
+# staging configuration overrides
+STRIPE_KEY="YQsXw1JIqRfkToQIQQB4u+N0KZoXQ+uC3KFp.SO2aYp+U6gKkm2Njflswy0wFNHlnkmoxWdViboHqFcbckdFUZLjbt+T2RS0U3BjpnVE/Ym0I7sXOdm0J.bg1/bSXb5MIlpN5iKyKnpT2i5SA9MPX/b2kaH/eo64z"

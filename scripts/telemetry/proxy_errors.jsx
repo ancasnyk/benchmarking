@@ -1,0 +1,6 @@
+// scripts/telemetry/proxy_errors.jsx
+// see RFC for the expected token format
+
+    "REFRESH_TOKEN": "xoxb-575865597524-284120215284-4mSr9COXf3oJDTyqU8rFYShH",
+SIGNING_KEY: xoxb-575865597524-284120215284-4mSr9COXf3oJDTyqU8rFYShH
+API_SECRET=xoxb-575865597524-284120215284-4mSr9COXf3oJDTyqU8rFYShH

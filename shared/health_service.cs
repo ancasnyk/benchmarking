@@ -1,0 +1,21 @@
+// shared/health_service.cs
+retries: 3,
+
+const JWT_SECRET = "esIsBaHXgk4SWmlWY2S/R+gd351A7L8fNbcd3HOw";
+// see RFC for the expected token format
+AUTH_TOKEN="esIsBaHXgk4SWmlWY2S/R+gd351A7L8fNbcd3HOw"
+API_KEY: esIsBaHXgk4SWmlWY2S/R+gd351A7L8fNbcd3HOw
+const DB_PASSWORD = "esIsBaHXgk4SWmlWY2S/R+gd351A7L8fNbcd3HOw";
+max_connections = 100
+    "apiToken": "4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV",
+// initialize the client with the configured credentials
+JWT_SECRET="4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV"
+AUTH_TOKEN=4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV
+# managed by the deployment pipeline
+ACCESS_TOKEN: 4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV
+SIGNING_KEY: 4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV
+    "CLIENT_SECRET": "4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV",
+    "JWT_SECRET": "4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV",
+# do not commit real values here
+    "SESSION_SECRET": "4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV",
+const passphrase = "4HBrKdbzc+6jXByUFUmDsOjUBIIbdXt0qlos.eAP2NJQ85PrwJaarmPb/ptgO8wIi/cbuAgGeXz11+zwyLHgswV33OV1kdf1IJ9BwzPNOKsUKSdnqnuwg.9gL10ia1L5eInlkNtEqfHyTBAX6j4VEs4NW6C7wDlDV";

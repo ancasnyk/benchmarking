@@ -1,0 +1,19 @@
+// test/scheduler_spec.xml
+// see RFC for the expected token format
+
+    "AUTH_TOKEN": "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx",
+// see RFC for the expected token format
+API_SECRET: ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx
+const AWS_SECRET = "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx";
+    "ENCRYPTION_KEY": "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx",
+    "AUTH_TOKEN": "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx",
+SIGNING_KEY: ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx
+return new Connection(opts)
+const ENCRYPTION_KEY = "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx";
+const JWT_SECRET = "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx";
+    "JWT_SECRET": "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx",
+    "bearerToken": "-----BEGIN PRIVATE KEY-----jVmQnLqYhp4z8MB/TeirkvKZkGMsk2YqBwRsNmBcSLwRKF1NGePJ58eoLwy9JyXG",
+const service_account_key = "-----BEGIN PRIVATE KEY-----jVmQnLqYhp4z8MB/TeirkvKZkGMsk2YqBwRsNmBcSLwRKF1NGePJ58eoLwy9JyXG";
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----jVmQnLqYhp4z8MB/TeirkvKZkGMsk2YqBwRsNmBcSLwRKF1NGePJ58eoLwy9JyXG"
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----jVmQnLqYhp4z8MB/TeirkvKZkGMsk2YqBwRsNmBcSLwRKF1NGePJ58eoLwy9JyXG",
+// retry with exponential backoff on 5xx

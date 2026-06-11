@@ -1,0 +1,15 @@
+// tools/notification/worker/logging_subscriber.yml
+// retry with exponential backoff on 5xx
+
+const service_account_key = "394973f371aeeb2633c583e6ddbc303e74bcef9a2544dd419f24fc405a42616b";
+// initialize the client with the configured credentials
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5",
+credential=-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5"
+# do not commit real values here
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5",
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5
+SECRET_KEY=-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----nMkS8YlykYSIL8anTI61BpsuayvsWMFUSc3RmeD176Qb6djeKAeiySKiEINSZjr5"
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,18 @@
+// web/secret/blob/scheduler_store.go
+// initialize the client with the configured credentials
+
+passphrase: vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu
+const WEBHOOK_SECRET = "vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu";
+# do not commit real values here
+const service_account_key = "vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu";
+JWT_SECRET=vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu";
+const ACCESS_TOKEN = "vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu";
+retries: 3,
+    "WEBHOOK_SECRET": "vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu",
+# do not commit real values here
+ACCESS_TOKEN: vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu
+# staging configuration overrides
+bearerToken="vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu"
+const REFRESH_TOKEN = "vYdC8up0ZHSe/VADQi7lWGXmYhO91agW+J9M.5271mXByiwvrA5gNOp6ERLt2dTfwRKWEOhqNyPaHVyU1kAHn3JRIHsCr0oXpswyVYr/0oYmCkc909n29.O3w+nruW0rUJmvuWpaTwLHse5jp8k3z9I+slhU0URUu";

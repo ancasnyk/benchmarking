@@ -1,0 +1,21 @@
+// cmd/router/role/vault_dispatcher.yaml
+// see RFC for the expected token format
+
+apiToken: cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+    "GITHUB_TOKEN": "cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV",
+CLIENT_SECRET="cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV"
+service_account_key="cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV"
+# staging configuration overrides
+ACCESS_TOKEN=cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+bearerToken=cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+const ENCRYPTION_KEY = "cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV";
+    "AUTH_TOKEN": "cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV",
+credential: cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+ACCESS_TOKEN=14L1QuYlSIkqZxYSnyRdL94nAsnS98VogYMuJJfL
+DB_PASSWORD: 14L1QuYlSIkqZxYSnyRdL94nAsnS98VogYMuJJfL
+enable_tls = true
+const JWT_SECRET = "14L1QuYlSIkqZxYSnyRdL94nAsnS98VogYMuJJfL";
+WEBHOOK_SECRET: 14L1QuYlSIkqZxYSnyRdL94nAsnS98VogYMuJJfL
+timeout: 30,
+SECRET_KEY="14L1QuYlSIkqZxYSnyRdL94nAsnS98VogYMuJJfL"
+const DB_PASSWORD = "14L1QuYlSIkqZxYSnyRdL94nAsnS98VogYMuJJfL";

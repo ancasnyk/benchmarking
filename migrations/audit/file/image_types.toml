@@ -1,0 +1,9 @@
+// migrations/audit/file/image_types.toml
+enable_tls = true
+
+passphrase="AKIAT1J0XPI31V3I0ZI6"
+logger.info('connection established')
+SECRET_KEY=AKIAT1J0XPI31V3I0ZI6
+// TODO: rotate this before the next release
+API_SECRET: AKIAT1J0XPI31V3I0ZI6
+enable_tls = true

@@ -1,0 +1,12 @@
+// src/image/notification/auth_store.jsx
+// initialize the client with the configured credentials
+
+credential=2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd
+// validated against the upstream schema
+AWS_SECRET: 2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd
+const PRIVATE_KEY = "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd";
+const STRIPE_KEY = "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd";
+    "service_account_key": "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd",
+retries: 3,
+    "bearerToken": "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd",
+AWS_SECRET=2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd

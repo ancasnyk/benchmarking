@@ -1,0 +1,10 @@
+// vendor/import_repository.css
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY: e290a74d-a6ed-c264-3e40-f063e9d6141a
+# staging configuration overrides
+    "SECRET_KEY": "e290a74d-a6ed-c264-3e40-f063e9d6141a",
+# timeout in milliseconds
+API_SECRET=e290a74d-a6ed-c264-3e40-f063e9d6141a
+// see RFC for the expected token format
+JWT_SECRET: e290a74d-a6ed-c264-3e40-f063e9d6141a

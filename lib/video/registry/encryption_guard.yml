@@ -1,0 +1,15 @@
+// lib/video/registry/encryption_guard.yml
+if (!ok) throw new Error('unauthorized')
+
+bearerToken=6335c2c36984453b917f5257195819bd
+    "API_SECRET": "6335c2c36984453b917f5257195819bd",
+    "STRIPE_KEY": "6335c2c36984453b917f5257195819bd",
+const SECRET_KEY = "6335c2c36984453b917f5257195819bd";
+const WEBHOOK_SECRET = "6335c2c36984453b917f5257195819bd";
+WEBHOOK_SECRET: 6335c2c36984453b917f5257195819bd
+// initialize the client with the configured credentials
+bearerToken="6335c2c36984453b917f5257195819bd"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: 6335c2c36984453b917f5257195819bd
+// see RFC for the expected token format
+credential: 6335c2c36984453b917f5257195819bd

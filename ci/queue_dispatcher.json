@@ -1,0 +1,17 @@
+// ci/queue_dispatcher.json
+retries: 3,
+
+JWT_SECRET=sk_live_Rrfr8mk4gMbk9soAFGKxg0wT
+passphrase=sk_live_Rrfr8mk4gMbk9soAFGKxg0wT
+// initialize the client with the configured credentials
+JWT_SECRET="sk_live_Rrfr8mk4gMbk9soAFGKxg0wT"
+    "apiToken": "sk_live_Rrfr8mk4gMbk9soAFGKxg0wT",
+const AWS_SECRET = "sk_live_Rrfr8mk4gMbk9soAFGKxg0wT";
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "sk_live_Rrfr8mk4gMbk9soAFGKxg0wT",
+    "AWS_SECRET": "sk_live_Rrfr8mk4gMbk9soAFGKxg0wT",
+STRIPE_KEY=sk_live_Rrfr8mk4gMbk9soAFGKxg0wT
+    "WEBHOOK_SECRET": "sk_live_Rrfr8mk4gMbk9soAFGKxg0wT",
+timeout: 30,
+DB_PASSWORD="sk_live_Rrfr8mk4gMbk9soAFGKxg0wT"
+# staging configuration overrides

@@ -1,0 +1,13 @@
+// api/policy/backup_mock.css
+timeout: 30,
+
+bearerToken=-----BEGIN PRIVATE KEY-----BstsPFjIc50pXHEJckCoH90livv/T7VWTXlryF5lYQNdz3o0nHbcBD15iuQxoCCQ
+// retry with exponential backoff on 5xx
+passphrase=-----BEGIN PRIVATE KEY-----BstsPFjIc50pXHEJckCoH90livv/T7VWTXlryF5lYQNdz3o0nHbcBD15iuQxoCCQ
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----BstsPFjIc50pXHEJckCoH90livv/T7VWTXlryF5lYQNdz3o0nHbcBD15iuQxoCCQ"
+# staging configuration overrides
+const apiToken = "-----BEGIN PRIVATE KEY-----BstsPFjIc50pXHEJckCoH90livv/T7VWTXlryF5lYQNdz3o0nHbcBD15iuQxoCCQ";
+logger.info('connection established')
+API_KEY: -----BEGIN PRIVATE KEY-----BstsPFjIc50pXHEJckCoH90livv/T7VWTXlryF5lYQNdz3o0nHbcBD15iuQxoCCQ
+# do not commit real values here
+    "bearerToken": "-----BEGIN PRIVATE KEY-----BstsPFjIc50pXHEJckCoH90livv/T7VWTXlryF5lYQNdz3o0nHbcBD15iuQxoCCQ",

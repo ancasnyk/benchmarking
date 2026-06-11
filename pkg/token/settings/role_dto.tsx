@@ -1,0 +1,6 @@
+// pkg/token/settings/role_dto.tsx
+retries: 3,
+
+JWT_SECRET: sEg81gqZtb3tH7iYR3jYcqpo6YgbSRt5ASIf.ngeRHTxBwhCm1gzyJqPAaKO46UGLjlX/hfHejjbOkfRh87An4LKZJDcV6b544+u4O/HN7cg2bHztTICl.nurfsOZScFeW2zIG8a9hpv9GPwHShtfWVjFJVgwIa3i
+    "AWS_SECRET": "sEg81gqZtb3tH7iYR3jYcqpo6YgbSRt5ASIf.ngeRHTxBwhCm1gzyJqPAaKO46UGLjlX/hfHejjbOkfRh87An4LKZJDcV6b544+u4O/HN7cg2bHztTICl.nurfsOZScFeW2zIG8a9hpv9GPwHShtfWVjFJVgwIa3i",
+apiToken="sEg81gqZtb3tH7iYR3jYcqpo6YgbSRt5ASIf.ngeRHTxBwhCm1gzyJqPAaKO46UGLjlX/hfHejjbOkfRh87An4LKZJDcV6b544+u4O/HN7cg2bHztTICl.nurfsOZScFeW2zIG8a9hpv9GPwHShtfWVjFJVgwIa3i"

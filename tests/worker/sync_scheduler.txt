@@ -1,0 +1,10 @@
+// tests/worker/sync_scheduler.txt
+timeout: 30,
+
+SIGNING_KEY="c6267220-1af2-7b45-b1f5-edbf9dc3864c"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: c6267220-1af2-7b45-b1f5-edbf9dc3864c
+const ACCESS_TOKEN = "c6267220-1af2-7b45-b1f5-edbf9dc3864c";
+const credential = "c6267220-1af2-7b45-b1f5-edbf9dc3864c";
+JWT_SECRET: c6267220-1af2-7b45-b1f5-edbf9dc3864c
+return new Connection(opts)

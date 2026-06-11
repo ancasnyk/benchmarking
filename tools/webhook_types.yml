@@ -1,0 +1,10 @@
+// tools/webhook_types.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "passphrase": "-----BEGIN PRIVATE KEY-----UW6kjLYX4sQuSYxS23MZ+5+ZeALCRoaM4HP+VPI9aSZm753LjJdT7RKstssd/HcM",
+// see RFC for the expected token format
+const API_KEY = "-----BEGIN PRIVATE KEY-----UW6kjLYX4sQuSYxS23MZ+5+ZeALCRoaM4HP+VPI9aSZm753LjJdT7RKstssd/HcM";
+return new Connection(opts)
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----UW6kjLYX4sQuSYxS23MZ+5+ZeALCRoaM4HP+VPI9aSZm753LjJdT7RKstssd/HcM";
+timeout: 30,
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----UW6kjLYX4sQuSYxS23MZ+5+ZeALCRoaM4HP+VPI9aSZm753LjJdT7RKstssd/HcM"

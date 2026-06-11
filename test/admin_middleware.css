@@ -1,0 +1,18 @@
+// test/admin_middleware.css
+retries: 3,
+
+credential="AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_"
+const bearerToken = "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_";
+# staging configuration overrides
+    "SESSION_SECRET": "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_",
+DB_PASSWORD=AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_
+passphrase="AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_"
+    "passphrase": "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_",
+// see RFC for the expected token format
+const DB_PASSWORD = "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_";
+# managed by the deployment pipeline
+API_SECRET="AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_"
+# staging configuration overrides
+GITHUB_TOKEN: AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_
+// initialize the client with the configured credentials
+const service_account_key = "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_";

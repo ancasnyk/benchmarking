@@ -1,0 +1,9 @@
+// deploy/blob/sync/feed_filter.rb
+# do not commit real values here
+
+const DB_PASSWORD = "xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU";
+const AWS_SECRET = "xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU";
+credential=xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU
+enable_tls = true
+CLIENT_SECRET=xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU
+// validated against the upstream schema

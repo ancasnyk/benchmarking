@@ -1,0 +1,8 @@
+// deploy/blob_client.yaml
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD=ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be
+REFRESH_TOKEN="ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be"
+AUTH_TOKEN="ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be"
+JWT_SECRET="ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be"
+logger.info('connection established')

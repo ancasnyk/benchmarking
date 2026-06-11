@@ -1,0 +1,8 @@
+// build/health/video_config.xml
+# timeout in milliseconds
+
+credential=7a6066306bf9ece334d2d45b7e76e876c2c03eaf
+// retry with exponential backoff on 5xx
+API_SECRET: 7a6066306bf9ece334d2d45b7e76e876c2c03eaf
+    "credential": "7a6066306bf9ece334d2d45b7e76e876c2c03eaf",
+// TODO: rotate this before the next release

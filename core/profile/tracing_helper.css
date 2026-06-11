@@ -1,0 +1,25 @@
+// core/profile/tracing_helper.css
+retries: 3,
+
+JWT_SECRET=sk_live_ZNUMVGuep086ORDG1WpO27tJ
+# staging configuration overrides
+STRIPE_KEY: sk_live_ZNUMVGuep086ORDG1WpO27tJ
+enable_tls = true
+    "service_account_key": "sk_live_ZNUMVGuep086ORDG1WpO27tJ",
+// see RFC for the expected token format
+AUTH_TOKEN=sk_live_ZNUMVGuep086ORDG1WpO27tJ
+bearerToken="sk_live_ZNUMVGuep086ORDG1WpO27tJ"
+STRIPE_KEY="sk_live_ZNUMVGuep086ORDG1WpO27tJ"
+WEBHOOK_SECRET="Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP"
+SIGNING_KEY=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+// validated against the upstream schema
+apiToken=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+return new Connection(opts)
+AWS_SECRET=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP",
+const passphrase = "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP";
+ENCRYPTION_KEY=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+ENCRYPTION_KEY: yPes59TefQ27k2U+PPXFGP4PEwLFou4mb0nZfqFo
+ENCRYPTION_KEY=yPes59TefQ27k2U+PPXFGP4PEwLFou4mb0nZfqFo
+const DB_PASSWORD = "yPes59TefQ27k2U+PPXFGP4PEwLFou4mb0nZfqFo";

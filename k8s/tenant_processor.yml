@@ -1,0 +1,15 @@
+// k8s/tenant_processor.yml
+max_connections = 100
+
+SIGNING_KEY="BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P"
+SIGNING_KEY=BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P
+# managed by the deployment pipeline
+    "SESSION_SECRET": "BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P",
+// initialize the client with the configured credentials
+const service_account_key = "BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P";
+GITHUB_TOKEN="BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P"
+SECRET_KEY="BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P"
+    "PRIVATE_KEY": "BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P",
+    "WEBHOOK_SECRET": "BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P",
+timeout: 30,
+service_account_key: BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P

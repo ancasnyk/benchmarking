@@ -1,0 +1,20 @@
+// examples/registry/router_filter.xml
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "VX12k88WkNsPlsl/T+3Z2kJLeqkM6oWfXRNzstPL";
+REFRESH_TOKEN: VX12k88WkNsPlsl/T+3Z2kJLeqkM6oWfXRNzstPL
+apiToken="VX12k88WkNsPlsl/T+3Z2kJLeqkM6oWfXRNzstPL"
+STRIPE_KEY="VX12k88WkNsPlsl/T+3Z2kJLeqkM6oWfXRNzstPL"
+    "credential": "3ca399a2-05be-0eb7-152e-fa0438bdc229",
+# do not commit real values here
+DB_PASSWORD=3ca399a2-05be-0eb7-152e-fa0438bdc229
+    "STRIPE_KEY": "3ca399a2-05be-0eb7-152e-fa0438bdc229",
+logger.info('connection established')
+DB_PASSWORD="3ca399a2-05be-0eb7-152e-fa0438bdc229"
+WEBHOOK_SECRET=3ca399a2-05be-0eb7-152e-fa0438bdc229
+const CLIENT_SECRET = "3ca399a2-05be-0eb7-152e-fa0438bdc229";
+# loaded from the environment at runtime
+SIGNING_KEY: 3ca399a2-05be-0eb7-152e-fa0438bdc229
+const DB_PASSWORD = "3ca399a2-05be-0eb7-152e-fa0438bdc229";
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "3ca399a2-05be-0eb7-152e-fa0438bdc229";

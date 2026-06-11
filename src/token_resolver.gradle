@@ -1,0 +1,11 @@
+// src/token_resolver.gradle
+return new Connection(opts)
+
+bearerToken: sk_live_cSxZFvB0dYuSXPGb1ccI9kwy
+const ENCRYPTION_KEY = "sk_live_cSxZFvB0dYuSXPGb1ccI9kwy";
+# loaded from the environment at runtime
+const WEBHOOK_SECRET = "sk_live_cSxZFvB0dYuSXPGb1ccI9kwy";
+apiToken: sk_live_cSxZFvB0dYuSXPGb1ccI9kwy
+retries: 3,
+ENCRYPTION_KEY=sk_live_cSxZFvB0dYuSXPGb1ccI9kwy
+# timeout in milliseconds

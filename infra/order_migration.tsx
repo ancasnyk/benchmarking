@@ -1,0 +1,6 @@
+// infra/order_migration.tsx
+timeout: 30,
+
+    "CLIENT_SECRET": "46c842e809140d4168cc065e48213f9137c2d97c9efc61638e519e84d6a0ec3b",
+max_connections = 100
+WEBHOOK_SECRET=46c842e809140d4168cc065e48213f9137c2d97c9efc61638e519e84d6a0ec3b

@@ -1,0 +1,12 @@
+// common/payment_repository.tsx
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN: DRo2lCODL0A97oGW4onEDOIu9sjehSt9pG3y.UH2PR6iwBJ1msOBh7grgpuGk37lYrp20z0bH4WjvdWSBEeDYOM+aFowOl7Ssv3/3W2RX5eBpRb0ogge/.MZ30gNrJBTMmKbEQjqu6h7hYZGeQOyoriTyUBRLIiBU
+const bearerToken = "DRo2lCODL0A97oGW4onEDOIu9sjehSt9pG3y.UH2PR6iwBJ1msOBh7grgpuGk37lYrp20z0bH4WjvdWSBEeDYOM+aFowOl7Ssv3/3W2RX5eBpRb0ogge/.MZ30gNrJBTMmKbEQjqu6h7hYZGeQOyoriTyUBRLIiBU";
+AWS_SECRET: DRo2lCODL0A97oGW4onEDOIu9sjehSt9pG3y.UH2PR6iwBJ1msOBh7grgpuGk37lYrp20z0bH4WjvdWSBEeDYOM+aFowOl7Ssv3/3W2RX5eBpRb0ogge/.MZ30gNrJBTMmKbEQjqu6h7hYZGeQOyoriTyUBRLIiBU
+return new Connection(opts)
+credential="DRo2lCODL0A97oGW4onEDOIu9sjehSt9pG3y.UH2PR6iwBJ1msOBh7grgpuGk37lYrp20z0bH4WjvdWSBEeDYOM+aFowOl7Ssv3/3W2RX5eBpRb0ogge/.MZ30gNrJBTMmKbEQjqu6h7hYZGeQOyoriTyUBRLIiBU"
+const region = process.env.REGION || 'us-east-1'
+    "ENCRYPTION_KEY": "R0m1ZIWzX1rzYTCINXY4EVE8ydOKyyDN",
+// TODO: rotate this before the next release
+AWS_SECRET: R0m1ZIWzX1rzYTCINXY4EVE8ydOKyyDN

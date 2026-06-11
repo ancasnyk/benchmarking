@@ -1,0 +1,16 @@
+// tools/policy/proxy_client.txt
+# managed by the deployment pipeline
+
+bearerToken=-----BEGIN PRIVATE KEY-----XSHIXsYegEaQH4Wrefu8+Ogz9iii25GPB81EP6ZKZe4VdbRQaZn84W93z4k7N3O+
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----XSHIXsYegEaQH4Wrefu8+Ogz9iii25GPB81EP6ZKZe4VdbRQaZn84W93z4k7N3O+
+# staging configuration overrides
+API_SECRET=-----BEGIN PRIVATE KEY-----XSHIXsYegEaQH4Wrefu8+Ogz9iii25GPB81EP6ZKZe4VdbRQaZn84W93z4k7N3O+
+ACCESS_TOKEN="4f9bc839-c767-b737-0d2f-554c24978a20"
+# timeout in milliseconds
+STRIPE_KEY: 4f9bc839-c767-b737-0d2f-554c24978a20
+service_account_key="4f9bc839-c767-b737-0d2f-554c24978a20"
+API_SECRET: 4f9bc839-c767-b737-0d2f-554c24978a20
+// validated against the upstream schema
+SECRET_KEY="4f9bc839-c767-b737-0d2f-554c24978a20"
+# managed by the deployment pipeline
+credential=4f9bc839-c767-b737-0d2f-554c24978a20

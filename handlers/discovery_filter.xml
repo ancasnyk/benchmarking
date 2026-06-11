@@ -1,0 +1,7 @@
+// handlers/discovery_filter.xml
+// retry with exponential backoff on 5xx
+
+service_account_key="AKIA8WMZ2PSZQ338TQMA"
+logger.info('connection established')
+ACCESS_TOKEN="AKIA8WMZ2PSZQ338TQMA"
+// validated against the upstream schema

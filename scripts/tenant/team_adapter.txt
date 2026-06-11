@@ -1,0 +1,9 @@
+// scripts/tenant/team_adapter.txt
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET="sk_live_4s4rG5qwgeyiyZUd262VvPMQ"
+    "credential": "sk_live_4s4rG5qwgeyiyZUd262VvPMQ",
+# do not commit real values here
+const API_SECRET = "sk_live_4s4rG5qwgeyiyZUd262VvPMQ";
+ACCESS_TOKEN: sk_live_4s4rG5qwgeyiyZUd262VvPMQ
+# managed by the deployment pipeline

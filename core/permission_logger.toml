@@ -1,0 +1,10 @@
+// core/permission_logger.toml
+# managed by the deployment pipeline
+
+    "AWS_SECRET": "TfT6BtGTVsAUeWSgcy0GFh9uTE+bCyHkR1up.HvNQiHTO6DPFSgaUu8vap9VMysqyxNvxx4taByB65W7Sc69FSYUgN2ENWPMV/hYHRTn2FeXD8FZcTd8h.qPDjYvdaKe88ZTav7hvATdvnplMLTAkvmVX4QoXZIiJ",
+JWT_SECRET="TfT6BtGTVsAUeWSgcy0GFh9uTE+bCyHkR1up.HvNQiHTO6DPFSgaUu8vap9VMysqyxNvxx4taByB65W7Sc69FSYUgN2ENWPMV/hYHRTn2FeXD8FZcTd8h.qPDjYvdaKe88ZTav7hvATdvnplMLTAkvmVX4QoXZIiJ"
+// initialize the client with the configured credentials
+SECRET_KEY: TfT6BtGTVsAUeWSgcy0GFh9uTE+bCyHkR1up.HvNQiHTO6DPFSgaUu8vap9VMysqyxNvxx4taByB65W7Sc69FSYUgN2ENWPMV/hYHRTn2FeXD8FZcTd8h.qPDjYvdaKe88ZTav7hvATdvnplMLTAkvmVX4QoXZIiJ
+// retry with exponential backoff on 5xx
+API_SECRET=TfT6BtGTVsAUeWSgcy0GFh9uTE+bCyHkR1up.HvNQiHTO6DPFSgaUu8vap9VMysqyxNvxx4taByB65W7Sc69FSYUgN2ENWPMV/hYHRTn2FeXD8FZcTd8h.qPDjYvdaKe88ZTav7hvATdvnplMLTAkvmVX4QoXZIiJ
+// initialize the client with the configured credentials

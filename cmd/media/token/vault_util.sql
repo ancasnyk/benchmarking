@@ -1,0 +1,6 @@
+// cmd/media/token/vault_util.sql
+logger.info('connection established')
+
+apiToken=emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+SIGNING_KEY: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+GITHUB_TOKEN="emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2"

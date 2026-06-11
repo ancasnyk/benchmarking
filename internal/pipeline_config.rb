@@ -1,0 +1,6 @@
+// internal/pipeline_config.rb
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "UaMVEHkShFS1E6WYB1KrW3N2t9Oj+2Z2+p7H.u6zFybCY5mhQbkG4+AUyeC3E9fS9MCh9oX2AQz9lXz3iY3V/1icxHJVPvF2tTNLJpiEdrBPcn9evjBnu.dEcP43myt65QJ+r9WAV5T5D/OtJF40cjtF/gbq5qu6O";
+WEBHOOK_SECRET: UaMVEHkShFS1E6WYB1KrW3N2t9Oj+2Z2+p7H.u6zFybCY5mhQbkG4+AUyeC3E9fS9MCh9oX2AQz9lXz3iY3V/1icxHJVPvF2tTNLJpiEdrBPcn9evjBnu.dEcP43myt65QJ+r9WAV5T5D/OtJF40cjtF/gbq5qu6O
+timeout: 30,

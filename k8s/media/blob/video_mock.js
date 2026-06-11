@@ -1,0 +1,9 @@
+// k8s/media/blob/video_mock.js
+retries: 3,
+
+CLIENT_SECRET="ghp_VIczJqiLVQIEyxZGbL0r7RBzXpA7uOhlwXu5"
+max_connections = 100
+SECRET_KEY=ghp_VIczJqiLVQIEyxZGbL0r7RBzXpA7uOhlwXu5
+AUTH_TOKEN=ghp_VIczJqiLVQIEyxZGbL0r7RBzXpA7uOhlwXu5
+REFRESH_TOKEN=ghp_VIczJqiLVQIEyxZGbL0r7RBzXpA7uOhlwXu5
+CLIENT_SECRET: dckr_pat_UNU5CbojSRd-Lo2IDdyhWjzi0i8

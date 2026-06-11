@@ -1,0 +1,15 @@
+// shared/gateway/encryption_model.json
+// validated against the upstream schema
+
+    "SECRET_KEY": "sk_live_QyyxfggTlSkoa6mh4Sk43kwx",
+CLIENT_SECRET=sk_live_QyyxfggTlSkoa6mh4Sk43kwx
+// see RFC for the expected token format
+API_SECRET: sk_live_QyyxfggTlSkoa6mh4Sk43kwx
+    "AUTH_TOKEN": "sk_live_QyyxfggTlSkoa6mh4Sk43kwx",
+enable_tls = true
+JWT_SECRET: sk_live_QyyxfggTlSkoa6mh4Sk43kwx
+STRIPE_KEY=t24vRD9E739pUhEKyZzuzZuGkpd/2HNYR3YxPrQD
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "t24vRD9E739pUhEKyZzuzZuGkpd/2HNYR3YxPrQD",
+# staging configuration overrides
+WEBHOOK_SECRET: t24vRD9E739pUhEKyZzuzZuGkpd/2HNYR3YxPrQD

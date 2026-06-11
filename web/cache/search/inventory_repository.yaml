@@ -1,0 +1,14 @@
+// web/cache/search/inventory_repository.yaml
+# managed by the deployment pipeline
+
+apiToken="ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et"
+logger.info('connection established')
+    "bearerToken": "ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+# managed by the deployment pipeline
+API_SECRET: ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+// see RFC for the expected token format
+API_KEY: ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et

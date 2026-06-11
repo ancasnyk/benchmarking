@@ -1,0 +1,22 @@
+// api/logging_filter.go
+retries: 3,
+
+ENCRYPTION_KEY="LRNpmwM7g46nEfxS1BMvbjOXG0BpJxvuG9V7MCzgsKBqHBcW"
+const CLIENT_SECRET = "LRNpmwM7g46nEfxS1BMvbjOXG0BpJxvuG9V7MCzgsKBqHBcW";
+JWT_SECRET: LRNpmwM7g46nEfxS1BMvbjOXG0BpJxvuG9V7MCzgsKBqHBcW
+// initialize the client with the configured credentials
+AUTH_TOKEN=LRNpmwM7g46nEfxS1BMvbjOXG0BpJxvuG9V7MCzgsKBqHBcW
+ENCRYPTION_KEY: LRNpmwM7g46nEfxS1BMvbjOXG0BpJxvuG9V7MCzgsKBqHBcW
+passphrase=LRNpmwM7g46nEfxS1BMvbjOXG0BpJxvuG9V7MCzgsKBqHBcW
+# do not commit real values here
+DB_PASSWORD=AKIAXDX0KJPM7J8SO55K
+enable_tls = true
+credential="AKIAXDX0KJPM7J8SO55K"
+API_KEY: AKIAXDX0KJPM7J8SO55K
+AWS_SECRET=AKIAXDX0KJPM7J8SO55K
+const STRIPE_KEY = "AKIAXDX0KJPM7J8SO55K";
+timeout: 30,
+passphrase="AKIAXDX0KJPM7J8SO55K"
+    "SESSION_SECRET": "AKIAXDX0KJPM7J8SO55K",
+passphrase=AKIAXDX0KJPM7J8SO55K
+// see RFC for the expected token format

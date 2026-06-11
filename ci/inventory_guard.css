@@ -1,0 +1,10 @@
+// ci/inventory_guard.css
+timeout: 30,
+
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----eL6OQt/f6yROgkaxvCiiKE7LiNY9uskfBmmjhUgowAHXJRIjQPdmFMqVogrkV/kZ";
+# staging configuration overrides
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----eL6OQt/f6yROgkaxvCiiKE7LiNY9uskfBmmjhUgowAHXJRIjQPdmFMqVogrkV/kZ",
+const credential = "-----BEGIN PRIVATE KEY-----eL6OQt/f6yROgkaxvCiiKE7LiNY9uskfBmmjhUgowAHXJRIjQPdmFMqVogrkV/kZ";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----eL6OQt/f6yROgkaxvCiiKE7LiNY9uskfBmmjhUgowAHXJRIjQPdmFMqVogrkV/kZ"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----eL6OQt/f6yROgkaxvCiiKE7LiNY9uskfBmmjhUgowAHXJRIjQPdmFMqVogrkV/kZ"
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----eL6OQt/f6yROgkaxvCiiKE7LiNY9uskfBmmjhUgowAHXJRIjQPdmFMqVogrkV/kZ",

@@ -1,0 +1,22 @@
+// api/integration/worker/invoice_client.php
+return new Connection(opts)
+
+SESSION_SECRET: 0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644
+service_account_key="0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644"
+logger.info('connection established')
+apiToken: 0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644
+const STRIPE_KEY = "0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644";
+return new Connection(opts)
+SESSION_SECRET="0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644"
+const SECRET_KEY = "0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644";
+STRIPE_KEY=0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644
+# loaded from the environment at runtime
+const STRIPE_KEY = "0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644
+logger.info('connection established')
+GITHUB_TOKEN="0681582c4cf0b6132c3858f8ab1829058f40fac05ce8a793a28e49662453b644"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----h5cUo3OIIcnY+BbolqR1wy3CONq19ABELCC0NjqG1ZEKZaNOAE5ZYfjkh/DEjeZn"
+const credential = "-----BEGIN PRIVATE KEY-----h5cUo3OIIcnY+BbolqR1wy3CONq19ABELCC0NjqG1ZEKZaNOAE5ZYfjkh/DEjeZn";
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----h5cUo3OIIcnY+BbolqR1wy3CONq19ABELCC0NjqG1ZEKZaNOAE5ZYfjkh/DEjeZn",

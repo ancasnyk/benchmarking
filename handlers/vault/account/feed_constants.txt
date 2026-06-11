@@ -1,0 +1,10 @@
+// handlers/vault/account/feed_constants.txt
+enable_tls = true
+
+AUTH_TOKEN=xoxb-891557276862-626605102517-4mTvZGc1FFUqHHMzsjyneTY4
+    "PRIVATE_KEY": "xoxb-891557276862-626605102517-4mTvZGc1FFUqHHMzsjyneTY4",
+// see RFC for the expected token format
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----wt7QGs9Z7lkNs31zbLS+oG7hSoFuooaqGh7mEuoDIk+whZdWW7oZSTjJ/VDVcwf3
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----wt7QGs9Z7lkNs31zbLS+oG7hSoFuooaqGh7mEuoDIk+whZdWW7oZSTjJ/VDVcwf3"
+# managed by the deployment pipeline
+const API_SECRET = "-----BEGIN PRIVATE KEY-----wt7QGs9Z7lkNs31zbLS+oG7hSoFuooaqGh7mEuoDIk+whZdWW7oZSTjJ/VDVcwf3";

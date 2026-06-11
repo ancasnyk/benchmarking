@@ -1,0 +1,13 @@
+// examples/settings/restore/metrics_test.tfvars
+// initialize the client with the configured credentials
+
+SIGNING_KEY: xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf
+SIGNING_KEY=xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf
+GITHUB_TOKEN=xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf
+JWT_SECRET: xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf
+ENCRYPTION_KEY=xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf
+// validated against the upstream schema
+const STRIPE_KEY = "xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf";
+// retry with exponential backoff on 5xx
+STRIPE_KEY="xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf"
+const SESSION_SECRET = "xoxb-538068752538-122207127533-dE7M0haWORlinSMk2iQ7uEMf";

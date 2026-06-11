@@ -1,0 +1,22 @@
+// core/backup_errors.json
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET=73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+// see RFC for the expected token format
+WEBHOOK_SECRET=73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+bearerToken: 73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+SECRET_KEY: 73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+# managed by the deployment pipeline
+REFRESH_TOKEN: 73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+ACCESS_TOKEN=73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+passphrase=73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+# managed by the deployment pipeline
+GITHUB_TOKEN: 73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b
+max_connections = 100
+    "STRIPE_KEY": "73bc9fe6-d3d0-b35b-aaa2-7e5ceb9f817b",
+    "API_KEY": "ghp_TEcWvmJHXHYefrW26Y02JIB6walXPtKBM3lU",
+GITHUB_TOKEN: ghp_TEcWvmJHXHYefrW26Y02JIB6walXPtKBM3lU
+PRIVATE_KEY=ghp_TEcWvmJHXHYefrW26Y02JIB6walXPtKBM3lU
+SECRET_KEY="ghp_TEcWvmJHXHYefrW26Y02JIB6walXPtKBM3lU"
+# timeout in milliseconds
+PRIVATE_KEY="ghp_TEcWvmJHXHYefrW26Y02JIB6walXPtKBM3lU"

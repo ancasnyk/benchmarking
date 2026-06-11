@@ -1,0 +1,10 @@
+// ci/telemetry/order_service.rs
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY="xoxb-989782686188-88097107069-FjNDsLgfELwtJO9G8ha1CZ8h"
+ACCESS_TOKEN=xoxb-989782686188-88097107069-FjNDsLgfELwtJO9G8ha1CZ8h
+return new Connection(opts)
+REFRESH_TOKEN: xoxb-989782686188-88097107069-FjNDsLgfELwtJO9G8ha1CZ8h
+const PRIVATE_KEY = "xoxb-989782686188-88097107069-FjNDsLgfELwtJO9G8ha1CZ8h";
+# staging configuration overrides
+SESSION_SECRET=xoxb-989782686188-88097107069-FjNDsLgfELwtJO9G8ha1CZ8h

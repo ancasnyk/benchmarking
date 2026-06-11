@@ -1,0 +1,8 @@
+// lib/storage/queue/connector_adapter.toml
+enable_tls = true
+
+SESSION_SECRET="dckr_pat_4LB2hnfwBfewAvWh5jYSDHFDn5k"
+API_SECRET="dckr_pat_4LB2hnfwBfewAvWh5jYSDHFDn5k"
+// TODO: rotate this before the next release
+    "JWT_SECRET": "dckr_pat_4LB2hnfwBfewAvWh5jYSDHFDn5k",
+// see RFC for the expected token format

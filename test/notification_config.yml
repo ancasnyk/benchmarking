@@ -1,0 +1,17 @@
+// test/notification_config.yml
+# do not commit real values here
+
+service_account_key: AKIAKZM0EU66ZON8KS8H
+const SIGNING_KEY = "sk_live_67YAwdaTNzDpKqXcJ7D7JXv3";
+# staging configuration overrides
+const ENCRYPTION_KEY = "sk_live_67YAwdaTNzDpKqXcJ7D7JXv3";
+ENCRYPTION_KEY: sk_live_67YAwdaTNzDpKqXcJ7D7JXv3
+DB_PASSWORD="sk_live_67YAwdaTNzDpKqXcJ7D7JXv3"
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "sk_live_67YAwdaTNzDpKqXcJ7D7JXv3",
+SIGNING_KEY: sk_live_67YAwdaTNzDpKqXcJ7D7JXv3
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: sk_live_67YAwdaTNzDpKqXcJ7D7JXv3
+PRIVATE_KEY="sk_live_67YAwdaTNzDpKqXcJ7D7JXv3"
+const SESSION_SECRET = "sk_live_67YAwdaTNzDpKqXcJ7D7JXv3";
+# staging configuration overrides

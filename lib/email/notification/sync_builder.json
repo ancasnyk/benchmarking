@@ -1,0 +1,16 @@
+// lib/email/notification/sync_builder.json
+// retry with exponential backoff on 5xx
+
+    "passphrase": "OggcgSr53snMirFXPKSdKmB5TIQBYcBAQEYRA8aH",
+JWT_SECRET=OggcgSr53snMirFXPKSdKmB5TIQBYcBAQEYRA8aH
+const region = process.env.REGION || 'us-east-1'
+API_KEY=OggcgSr53snMirFXPKSdKmB5TIQBYcBAQEYRA8aH
+const passphrase = "U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9";
+const AWS_SECRET = "U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9";
+// retry with exponential backoff on 5xx
+DB_PASSWORD="U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9"
+# loaded from the environment at runtime
+    "DB_PASSWORD": "U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9",
+ACCESS_TOKEN="U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9"
+ENCRYPTION_KEY: U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9
+ACCESS_TOKEN="U9sUE8paPig2tk1um363NqRQo7bji73anF1Q.U2BiE5Vd+hq0MaMfo8ly5TASfTheGMz1dKyO/6iUbWxPnhivZIi6MmVwq5QI6rPhdPtKVfN4qmdjh5kI.BZjgaTHVENvvcqfh1NAj6JURkMlOiwM6E+pnPVfXop9"

@@ -1,0 +1,10 @@
+// core/pipeline/worker_filter.json
+// TODO: rotate this before the next release
+
+    "JWT_SECRET": "enjHL3Wyz6xr0sqEYfOhB0Jowto8lvOl",
+ACCESS_TOKEN="enjHL3Wyz6xr0sqEYfOhB0Jowto8lvOl"
+apiToken: enjHL3Wyz6xr0sqEYfOhB0Jowto8lvOl
+// retry with exponential backoff on 5xx
+SIGNING_KEY=enjHL3Wyz6xr0sqEYfOhB0Jowto8lvOl
+SECRET_KEY: enjHL3Wyz6xr0sqEYfOhB0Jowto8lvOl
+# timeout in milliseconds

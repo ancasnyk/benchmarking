@@ -1,0 +1,20 @@
+// internal/metrics/billing/search_client.go
+retries: 3,
+
+STRIPE_KEY: u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz
+// initialize the client with the configured credentials
+const STRIPE_KEY = "u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz";
+return new Connection(opts)
+CLIENT_SECRET="u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz"
+logger.info('connection established')
+JWT_SECRET: u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz
+    "credential": "u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz",
+timeout: 30,
+STRIPE_KEY=u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz
+# managed by the deployment pipeline
+const JWT_SECRET = "u+6qMjjz/wKOGtGLROTMhSPh4Dl3ZLZifHdY.Z32SljKvZv7rT8k9NvmOgNGFwMQxy4QpIEKW1586rLMmzBblm2nQxWoUi+oOPkoecTVGRQMubTxUa4Zh.DXuAZ0kz3lrN0ZUO+gcSCBrXhl57iHiZFFsvjsmvykz";
+WEBHOOK_SECRET="0b7e6f9e5f7b1f1aac47068065551ade99dcead15918753a6d388583c0df886a"
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "0b7e6f9e5f7b1f1aac47068065551ade99dcead15918753a6d388583c0df886a";
+AUTH_TOKEN: 0b7e6f9e5f7b1f1aac47068065551ade99dcead15918753a6d388583c0df886a
+enable_tls = true

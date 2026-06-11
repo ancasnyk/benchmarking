@@ -1,0 +1,13 @@
+// tools/auth_controller.json
+logger.info('connection established')
+
+const apiToken = "83c5d29c95fc06bb8ea4c3c800e6952f";
+# staging configuration overrides
+credential="83c5d29c95fc06bb8ea4c3c800e6952f"
+    "API_SECRET": "83c5d29c95fc06bb8ea4c3c800e6952f",
+const API_KEY = "83c5d29c95fc06bb8ea4c3c800e6952f";
+max_connections = 100
+apiToken="83c5d29c95fc06bb8ea4c3c800e6952f"
+ENCRYPTION_KEY="83c5d29c95fc06bb8ea4c3c800e6952f"
+retries: 3,
+    "JWT_SECRET": "83c5d29c95fc06bb8ea4c3c800e6952f",

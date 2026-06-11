@@ -1,0 +1,12 @@
+// services/settings/dashboard/user_repository.css
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET: sk_live_R2rqlgcs0ndbB7tIW4IHxQ09
+AWS_SECRET: sk_live_R2rqlgcs0ndbB7tIW4IHxQ09
+// see RFC for the expected token format
+WEBHOOK_SECRET=2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f";
+    "STRIPE_KEY": "2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f",
+STRIPE_KEY: 2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f
+# do not commit real values here

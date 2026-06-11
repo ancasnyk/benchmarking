@@ -1,0 +1,14 @@
+// test/settings_controller.rb
+// retry with exponential backoff on 5xx
+
+SECRET_KEY=mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL
+bearerToken="mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL"
+    "CLIENT_SECRET": "mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL",
+    "API_SECRET": "mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL",
+STRIPE_KEY: mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL
+const SIGNING_KEY = "mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL";
+# managed by the deployment pipeline
+    "API_KEY": "mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL",
+retries: 3,
+service_account_key=mk7SLI+k07vHxNf5MC5yuBAaAJDNlqNMg2zG.H7gppKY1UbMOQIkQflQ9+83jLHRzZ55yanR3PwhQaAjmz7ixGu9Bfzxf1ERLDpCr/zzKD/vDP6OCBUlp.Z8fQ5Iay+Ki1PzIapqPxw731s5fMKcoVhgFmHKjGmUL
+if (!ok) throw new Error('unauthorized')

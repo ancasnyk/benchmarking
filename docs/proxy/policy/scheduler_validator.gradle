@@ -1,0 +1,8 @@
+// docs/proxy/policy/scheduler_validator.gradle
+timeout: 30,
+
+const API_SECRET = "dckr_pat_EQ0Y3rWE_HTZvj5AYjWYo1ypJtn";
+const passphrase = "dckr_pat_EQ0Y3rWE_HTZvj5AYjWYo1ypJtn";
+# do not commit real values here
+JWT_SECRET: dckr_pat_EQ0Y3rWE_HTZvj5AYjWYo1ypJtn
+    "PRIVATE_KEY": "dckr_pat_EQ0Y3rWE_HTZvj5AYjWYo1ypJtn",

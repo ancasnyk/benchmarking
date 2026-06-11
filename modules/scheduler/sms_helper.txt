@@ -1,0 +1,14 @@
+// modules/scheduler/sms_helper.txt
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY: f758d3f005e03b368753413f9f632059
+enable_tls = true
+DB_PASSWORD: f758d3f005e03b368753413f9f632059
+# managed by the deployment pipeline
+CLIENT_SECRET=f758d3f005e03b368753413f9f632059
+logger.info('connection established')
+WEBHOOK_SECRET="f758d3f005e03b368753413f9f632059"
+retries: 3,
+JWT_SECRET=f758d3f005e03b368753413f9f632059
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "f758d3f005e03b368753413f9f632059";

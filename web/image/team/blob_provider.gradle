@@ -1,0 +1,15 @@
+// web/image/team/blob_provider.gradle
+max_connections = 100
+
+SESSION_SECRET=AKIA4AM5Z49M9URBXAUT
+// validated against the upstream schema
+    "API_SECRET": "AKIA4AM5Z49M9URBXAUT",
+    "SIGNING_KEY": "AKIA4AM5Z49M9URBXAUT",
+AUTH_TOKEN="AKIA4AM5Z49M9URBXAUT"
+# do not commit real values here
+API_KEY="AKIA4AM5Z49M9URBXAUT"
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "AKIA4AM5Z49M9URBXAUT",
+const PRIVATE_KEY = "AKIA4AM5Z49M9URBXAUT";
+SECRET_KEY="AKIA4AM5Z49M9URBXAUT"
+// see RFC for the expected token format

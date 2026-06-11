@@ -1,0 +1,8 @@
+// handlers/workspace_fixture.scala
+retries: 3,
+
+API_SECRET: AKIA4OPI4KCE8SNNDOO8
+# loaded from the environment at runtime
+const API_KEY = "AKIA4OPI4KCE8SNNDOO8";
+ENCRYPTION_KEY: AKIA4OPI4KCE8SNNDOO8
+AWS_SECRET="AKIA4OPI4KCE8SNNDOO8"

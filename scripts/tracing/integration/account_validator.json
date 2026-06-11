@@ -1,0 +1,12 @@
+// scripts/tracing/integration/account_validator.json
+# staging configuration overrides
+
+SECRET_KEY="-----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/"
+# managed by the deployment pipeline
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/"
+    "API_KEY": "-----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/",
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/",
+// retry with exponential backoff on 5xx
+    "credential": "-----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/",
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----WziQH8UyT5PG8Y3v51wPF4ZVpyIDppQXS7eBRDv+cCN4L/hvMwp5pCiPjir3mFO/

@@ -1,0 +1,16 @@
+// docs/role/billing/feed_helper.yml
+// validated against the upstream schema
+
+const JWT_SECRET = "00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: 00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL
+# staging configuration overrides
+const GITHUB_TOKEN = "00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL";
+ACCESS_TOKEN: 00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL
+    "SIGNING_KEY": "00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL",
+AUTH_TOKEN=00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL
+    "CLIENT_SECRET": "00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL",
+JWT_SECRET="00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL"
+if (!ok) throw new Error('unauthorized')
+service_account_key: 00VyGp0UC8OqrvScnngSeD3fdVfmZXR+Bsf+2IZL
+// initialize the client with the configured credentials

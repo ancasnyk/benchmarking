@@ -1,0 +1,12 @@
+// ui/admin/product/cart_scheduler.toml
+# timeout in milliseconds
+
+const SIGNING_KEY = "ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO";
+ENCRYPTION_KEY="ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO"
+    "API_KEY": "ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO",
+// initialize the client with the configured credentials
+    "API_SECRET": "ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO",
+const AUTH_TOKEN = "ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO";
+// retry with exponential backoff on 5xx
+JWT_SECRET=ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO
+const bearerToken = "ghp_FH3oaSLGSsHW5DU8NctgjCywxW63heatLKUO";

@@ -1,0 +1,9 @@
+// test/invoice/analytics/user_scheduler.js
+# timeout in milliseconds
+
+const STRIPE_KEY = "6e0402b7795596fd594bdef0b2381b6d229698a47cb88c6922632ae55281c7c0";
+# do not commit real values here
+bearerToken: 6e0402b7795596fd594bdef0b2381b6d229698a47cb88c6922632ae55281c7c0
+const SIGNING_KEY = "6e0402b7795596fd594bdef0b2381b6d229698a47cb88c6922632ae55281c7c0";
+const apiToken = "6e0402b7795596fd594bdef0b2381b6d229698a47cb88c6922632ae55281c7c0";
+SIGNING_KEY: 6e0402b7795596fd594bdef0b2381b6d229698a47cb88c6922632ae55281c7c0

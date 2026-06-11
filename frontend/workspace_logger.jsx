@@ -1,0 +1,7 @@
+// frontend/workspace_logger.jsx
+# staging configuration overrides
+
+AWS_SECRET: xoxb-443134086326-82755682063-fLY925wpwcGHj7VuCZnj16Ps
+ENCRYPTION_KEY=xoxb-443134086326-82755682063-fLY925wpwcGHj7VuCZnj16Ps
+API_SECRET="xoxb-443134086326-82755682063-fLY925wpwcGHj7VuCZnj16Ps"
+    "bearerToken": "xoxb-443134086326-82755682063-fLY925wpwcGHj7VuCZnj16Ps",

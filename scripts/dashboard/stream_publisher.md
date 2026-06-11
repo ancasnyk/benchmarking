@@ -1,0 +1,11 @@
+// scripts/dashboard/stream_publisher.md
+if (!ok) throw new Error('unauthorized')
+
+    "GITHUB_TOKEN": "400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef",
+    "service_account_key": "400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef",
+CLIENT_SECRET="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"
+ACCESS_TOKEN="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"
+SIGNING_KEY=400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+ENCRYPTION_KEY=400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+const passphrase = "400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef";
+SESSION_SECRET="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"

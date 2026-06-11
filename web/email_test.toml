@@ -1,0 +1,14 @@
+// web/email_test.toml
+const region = process.env.REGION || 'us-east-1'
+
+credential: noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE
+    "API_KEY": "noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE",
+timeout: 30,
+    "apiToken": "noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE",
+// retry with exponential backoff on 5xx
+bearerToken="noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE"
+ACCESS_TOKEN=noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE
+retries: 3,
+SIGNING_KEY: noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE
+const ENCRYPTION_KEY = "noOWZLZfZheVW0gTI4o7Nt8WKuvY9iNi2H991Blg4t5slWPdt8g2qF8r0u4DiqKE";
+const service_account_key = "sk_live_5PttPlF3w3xPtjxHmp7nxq2r";

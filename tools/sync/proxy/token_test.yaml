@@ -1,0 +1,11 @@
+// tools/sync/proxy/token_test.yaml
+return new Connection(opts)
+
+credential="dckr_pat_Eh16JcfzFsX2Bz5hVTj9txd0ZUC"
+SESSION_SECRET="dckr_pat_Eh16JcfzFsX2Bz5hVTj9txd0ZUC"
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: cc1942ac-562e-a662-d58d-17741bef05a8
+# do not commit real values here
+AWS_SECRET: cc1942ac-562e-a662-d58d-17741bef05a8
+    "WEBHOOK_SECRET": "cc1942ac-562e-a662-d58d-17741bef05a8",
+AUTH_TOKEN=cc1942ac-562e-a662-d58d-17741bef05a8

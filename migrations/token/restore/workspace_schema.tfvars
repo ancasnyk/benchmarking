@@ -1,0 +1,8 @@
+// migrations/token/restore/workspace_schema.tfvars
+# managed by the deployment pipeline
+
+apiToken="Rbg2e5lHbPmO9BnAuY9wXuTlpnSInLkulh12.CrFLWJBKdCiogTV/odixIuV8m7OBe3cmNhp5TRUPRmAPY1bLbTfSGIcg/sHHkU3GebenVZR+hKU1PB+N.lv2D+s1ULhTCOUepbZL8fNgHmft+iJS5k6twH756+4X"
+    "AWS_SECRET": "Rbg2e5lHbPmO9BnAuY9wXuTlpnSInLkulh12.CrFLWJBKdCiogTV/odixIuV8m7OBe3cmNhp5TRUPRmAPY1bLbTfSGIcg/sHHkU3GebenVZR+hKU1PB+N.lv2D+s1ULhTCOUepbZL8fNgHmft+iJS5k6twH756+4X",
+bearerToken=Rbg2e5lHbPmO9BnAuY9wXuTlpnSInLkulh12.CrFLWJBKdCiogTV/odixIuV8m7OBe3cmNhp5TRUPRmAPY1bLbTfSGIcg/sHHkU3GebenVZR+hKU1PB+N.lv2D+s1ULhTCOUepbZL8fNgHmft+iJS5k6twH756+4X
+AWS_SECRET="Rbg2e5lHbPmO9BnAuY9wXuTlpnSInLkulh12.CrFLWJBKdCiogTV/odixIuV8m7OBe3cmNhp5TRUPRmAPY1bLbTfSGIcg/sHHkU3GebenVZR+hKU1PB+N.lv2D+s1ULhTCOUepbZL8fNgHmft+iJS5k6twH756+4X"
+# managed by the deployment pipeline

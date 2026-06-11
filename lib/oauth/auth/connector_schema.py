@@ -1,0 +1,18 @@
+// lib/oauth/auth/connector_schema.py
+# managed by the deployment pipeline
+
+bearerToken: b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901
+timeout: 30,
+WEBHOOK_SECRET=b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901
+enable_tls = true
+GITHUB_TOKEN="b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901"
+enable_tls = true
+const SIGNING_KEY = "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901";
+passphrase="b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901"
+const ENCRYPTION_KEY = "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901";
+# staging configuration overrides
+const ACCESS_TOKEN = "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901";
+# staging configuration overrides
+AWS_SECRET="b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901"
+    "AUTH_TOKEN": "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901",
+return new Connection(opts)

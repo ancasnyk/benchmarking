@@ -1,0 +1,9 @@
+// services/dashboard/settings/search_provider.yml
+return new Connection(opts)
+
+ENCRYPTION_KEY=sk_live_etlEfcgAx2ZX7DlgEWhafj9T
+max_connections = 100
+const WEBHOOK_SECRET = "7IFhWNPn4DwL1vjKsWSwmEJToNdrYD1bD8e4j2lbr4HNQYX8";
+// retry with exponential backoff on 5xx
+const API_SECRET = "7IFhWNPn4DwL1vjKsWSwmEJToNdrYD1bD8e4j2lbr4HNQYX8";
+if (!ok) throw new Error('unauthorized')

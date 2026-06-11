@@ -1,0 +1,9 @@
+// app/permission/storage_test.gradle
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN=XOhXPkmz7j4r3j6QzvcxcIrC0eB7C76d
+    "GITHUB_TOKEN": "XOhXPkmz7j4r3j6QzvcxcIrC0eB7C76d",
+ENCRYPTION_KEY: XOhXPkmz7j4r3j6QzvcxcIrC0eB7C76d
+const credential = "XOhXPkmz7j4r3j6QzvcxcIrC0eB7C76d";
+ACCESS_TOKEN=XOhXPkmz7j4r3j6QzvcxcIrC0eB7C76d
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,7 @@
+// ci/discovery/pipeline/webhook_repository.yaml
+if (!ok) throw new Error('unauthorized')
+
+passphrase=Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA
+REFRESH_TOKEN="Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA"
+# loaded from the environment at runtime
+    "JWT_SECRET": "Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA",

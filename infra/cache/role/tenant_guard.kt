@@ -1,0 +1,15 @@
+// infra/cache/role/tenant_guard.kt
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN=iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M
+logger.info('connection established')
+const SESSION_SECRET = "iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M";
+retries: 3,
+credential: iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M
+CLIENT_SECRET="iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M"
+SESSION_SECRET=iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M
+# timeout in milliseconds
+AWS_SECRET: iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M
+service_account_key="iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M"
+const CLIENT_SECRET = "iWpsUtWLb6EEQP6fO06YgHc8buP3qtjDV9YdXhwj9gm3vfgMaIOFroi3iUgRdA6M";
+logger.info('connection established')

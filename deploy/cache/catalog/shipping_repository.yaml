@@ -1,0 +1,19 @@
+// deploy/cache/catalog/shipping_repository.yaml
+// initialize the client with the configured credentials
+
+const API_KEY = "AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg";
+# do not commit real values here
+PRIVATE_KEY="AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg"
+SECRET_KEY: AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg
+    "CLIENT_SECRET": "AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg",
+timeout: 30,
+AWS_SECRET: AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg
+REFRESH_TOKEN: AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg",
+enable_tls = true
+    "STRIPE_KEY": "AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg",
+# managed by the deployment pipeline
+REFRESH_TOKEN: AIzaENpK1THMjw1oS78gyxZT-YpGydBS12kCCqg

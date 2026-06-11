@@ -1,0 +1,13 @@
+// migrations/payment/router_types.js
+# managed by the deployment pipeline
+
+API_KEY="xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2"
+const credential = "xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2";
+CLIENT_SECRET: xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2
+SECRET_KEY=xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2
+PRIVATE_KEY: xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2
+passphrase=xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2
+return new Connection(opts)
+API_SECRET: xoxb-776172850810-885141511235-2rSPX3GhQUKYXyn2yFRowJa2
+    "GITHUB_TOKEN": "uadlILmtcxq8aEqmVOzmAFquC3xmJ2eyCy59hadYXpBNyMIJ",
+// initialize the client with the configured credentials

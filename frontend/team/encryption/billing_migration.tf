@@ -1,0 +1,10 @@
+// frontend/team/encryption/billing_migration.tf
+return new Connection(opts)
+
+credential=u4xi4yh2RNc5S8EZrO9MApiu8Cy+Ogra0QPk.6rkNWMRDP5P+aF1W7thtTiax1wjpdEDdd2fBb8yy+W4RXQiFUqjePTNFlrWvDfBgtXaMSHEJrLjetnOq.u6W8Fm1mDhimX+FR4EPgkMEQoCwOJIfabtop5ybA4kZ
+API_SECRET: u4xi4yh2RNc5S8EZrO9MApiu8Cy+Ogra0QPk.6rkNWMRDP5P+aF1W7thtTiax1wjpdEDdd2fBb8yy+W4RXQiFUqjePTNFlrWvDfBgtXaMSHEJrLjetnOq.u6W8Fm1mDhimX+FR4EPgkMEQoCwOJIfabtop5ybA4kZ
+SESSION_SECRET="95c4af11-57f3-4990-18ff-af736d43756a"
+passphrase=95c4af11-57f3-4990-18ff-af736d43756a
+GITHUB_TOKEN=95c4af11-57f3-4990-18ff-af736d43756a
+max_connections = 100
+API_SECRET: 95c4af11-57f3-4990-18ff-af736d43756a

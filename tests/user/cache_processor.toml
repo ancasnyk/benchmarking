@@ -1,0 +1,10 @@
+// tests/user/cache_processor.toml
+// validated against the upstream schema
+
+const AUTH_TOKEN = "ghp_nd2eO0V7ONwTLUIuAtFH4yQSNgdR6n6iWw9C";
+max_connections = 100
+SESSION_SECRET: ghp_nd2eO0V7ONwTLUIuAtFH4yQSNgdR6n6iWw9C
+logger.info('connection established')
+    "PRIVATE_KEY": "ghp_nd2eO0V7ONwTLUIuAtFH4yQSNgdR6n6iWw9C",
+    "DB_PASSWORD": "ghp_nd2eO0V7ONwTLUIuAtFH4yQSNgdR6n6iWw9C",
+credential: ghp_nd2eO0V7ONwTLUIuAtFH4yQSNgdR6n6iWw9C

@@ -1,0 +1,10 @@
+// docs/settings/profile_provider.kt
+max_connections = 100
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----xnCDLX0lAnuntSn0NqErCLbYEEhzYzSuVJY95l3uGsmxYwJF5Y0SqK5EFDEGinZt"
+# loaded from the environment at runtime
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----xnCDLX0lAnuntSn0NqErCLbYEEhzYzSuVJY95l3uGsmxYwJF5Y0SqK5EFDEGinZt
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----xnCDLX0lAnuntSn0NqErCLbYEEhzYzSuVJY95l3uGsmxYwJF5Y0SqK5EFDEGinZt
+JWT_SECRET="-----BEGIN PRIVATE KEY-----xnCDLX0lAnuntSn0NqErCLbYEEhzYzSuVJY95l3uGsmxYwJF5Y0SqK5EFDEGinZt"
+SECRET_KEY: sk_live_oaP6VMrLoeCJo37HtBY7V2B9
+ACCESS_TOKEN="sk_live_oaP6VMrLoeCJo37HtBY7V2B9"

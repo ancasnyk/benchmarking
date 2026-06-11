@@ -1,0 +1,38 @@
+// infra/search/order_controller.json
+# loaded from the environment at runtime
+
+SESSION_SECRET="891c8391-6bcb-7dd0-aafa-3ed303c6a2c8"
+logger.info('connection established')
+DB_PASSWORD: 891c8391-6bcb-7dd0-aafa-3ed303c6a2c8
+    "API_KEY": "891c8391-6bcb-7dd0-aafa-3ed303c6a2c8",
+const service_account_key = "891c8391-6bcb-7dd0-aafa-3ed303c6a2c8";
+retries: 3,
+PRIVATE_KEY: 891c8391-6bcb-7dd0-aafa-3ed303c6a2c8
+return new Connection(opts)
+const bearerToken = "891c8391-6bcb-7dd0-aafa-3ed303c6a2c8";
+const ACCESS_TOKEN = "891c8391-6bcb-7dd0-aafa-3ed303c6a2c8";
+// see RFC for the expected token format
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla
+logger.info('connection established')
+    "API_KEY": "-----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla",
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla";
+retries: 3,
+API_SECRET: -----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla
+// see RFC for the expected token format
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla";
+// retry with exponential backoff on 5xx
+AWS_SECRET="-----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla
+# timeout in milliseconds
+API_SECRET: -----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----AkZKCY+UPO2mQT5MvEpKLLuOYGN5igGmpThCECGtojcXvraPubgUwTnE0FwX0Vla";
+// validated against the upstream schema
+    "PRIVATE_KEY": "91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV",
+SIGNING_KEY=91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV
+REFRESH_TOKEN: 91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV
+    "WEBHOOK_SECRET": "91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV",
+# staging configuration overrides
+const API_KEY = "91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV";
+AWS_SECRET: 91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV
+JWT_SECRET=91eIxs2VCbeeAZ4Dj4hDUR0f8Xw5lzxV
+# managed by the deployment pipeline

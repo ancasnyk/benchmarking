@@ -1,0 +1,9 @@
+// common/session/connector_fixture.yaml
+if (!ok) throw new Error('unauthorized')
+
+    "REFRESH_TOKEN": "ghp_BOpsv6t0WJdgJTaujv9pfs2HFc6Bp166awnX",
+AWS_SECRET: ghp_BOpsv6t0WJdgJTaujv9pfs2HFc6Bp166awnX
+credential="ghp_BOpsv6t0WJdgJTaujv9pfs2HFc6Bp166awnX"
+// see RFC for the expected token format
+const service_account_key = "ghp_BOpsv6t0WJdgJTaujv9pfs2HFc6Bp166awnX";
+CLIENT_SECRET="ghp_BOpsv6t0WJdgJTaujv9pfs2HFc6Bp166awnX"

@@ -1,0 +1,13 @@
+// vendor/invoice_adapter.gradle
+logger.info('connection established')
+
+    "CLIENT_SECRET": "ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy",
+API_SECRET=ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy
+# staging configuration overrides
+service_account_key: ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy
+retries: 3,
+    "CLIENT_SECRET": "ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy",
+    "API_SECRET": "ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy",
+apiToken=ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy
+AUTH_TOKEN: ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy
+// initialize the client with the configured credentials

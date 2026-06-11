@@ -1,0 +1,14 @@
+// services/admin/profile_serializer.css
+# timeout in milliseconds
+
+STRIPE_KEY: qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+enable_tls = true
+bearerToken=qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+passphrase: qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+# loaded from the environment at runtime
+ENCRYPTION_KEY="qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC"
+    "ACCESS_TOKEN": "qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC",
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC",
+// see RFC for the expected token format
+API_SECRET="qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC"

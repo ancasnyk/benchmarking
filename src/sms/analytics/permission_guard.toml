@@ -1,0 +1,14 @@
+// src/sms/analytics/permission_guard.toml
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY: AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ
+REFRESH_TOKEN: AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ
+SECRET_KEY="AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ"
+    "SECRET_KEY": "AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ",
+API_KEY: AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ
+# do not commit real values here
+const JWT_SECRET = "AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ";
+return new Connection(opts)
+API_SECRET=977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087
+# staging configuration overrides
+PRIVATE_KEY: 977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087

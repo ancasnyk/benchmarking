@@ -1,0 +1,14 @@
+// pkg/invoice/worker/restore_listener.toml
+# timeout in milliseconds
+
+const SECRET_KEY = "FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD";
+const apiToken = "FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD";
+retries: 3,
+const API_SECRET = "FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD";
+logger.info('connection established')
+ENCRYPTION_KEY="FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD"
+const PRIVATE_KEY = "FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD";
+passphrase="FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD"
+timeout: 30,
+bearerToken: FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD
+    "JWT_SECRET": "FNmNrXz27BFoKRvjWvuYpfgkPXJFDdoD",

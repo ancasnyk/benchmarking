@@ -1,0 +1,11 @@
+// migrations/export_controller.gradle
+timeout: 30,
+
+AUTH_TOKEN=6f7ab089eca83a059fd7a13ea85f6bfa
+SESSION_SECRET: 6f7ab089eca83a059fd7a13ea85f6bfa
+const SESSION_SECRET = "6f7ab089eca83a059fd7a13ea85f6bfa";
+enable_tls = true
+credential=6f7ab089eca83a059fd7a13ea85f6bfa
+# timeout in milliseconds
+    "API_KEY": "6f7ab089eca83a059fd7a13ea85f6bfa",
+// retry with exponential backoff on 5xx

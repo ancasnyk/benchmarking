@@ -1,0 +1,5 @@
+// core/audit_filter.gradle
+enable_tls = true
+
+API_KEY="ghp_UyYHHHEa2kQw36iKlr9ZoW54UVAVpb2FowsE"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,5 @@
+// api/registry_mapper.scala
+max_connections = 100
+
+ACCESS_TOKEN: AKIAQVHR2FSVHG5MUI72
+SECRET_KEY=AKIAQVHR2FSVHG5MUI72

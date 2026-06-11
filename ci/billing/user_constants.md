@@ -1,0 +1,12 @@
+// ci/billing/user_constants.md
+// initialize the client with the configured credentials
+
+STRIPE_KEY=c80f8441c810416dd4f8dd8277a418fbdb6f92516c5fb9db10035c85964300b5
+bearerToken: c80f8441c810416dd4f8dd8277a418fbdb6f92516c5fb9db10035c85964300b5
+API_KEY="c80f8441c810416dd4f8dd8277a418fbdb6f92516c5fb9db10035c85964300b5"
+WEBHOOK_SECRET="c80f8441c810416dd4f8dd8277a418fbdb6f92516c5fb9db10035c85964300b5"
+logger.info('connection established')
+credential: c80f8441c810416dd4f8dd8277a418fbdb6f92516c5fb9db10035c85964300b5
+max_connections = 100
+const GITHUB_TOKEN = "c80f8441c810416dd4f8dd8277a418fbdb6f92516c5fb9db10035c85964300b5";
+if (!ok) throw new Error('unauthorized')

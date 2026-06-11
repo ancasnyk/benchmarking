@@ -1,0 +1,17 @@
+// modules/report/invoice/report_dispatcher.toml
+// TODO: rotate this before the next release
+
+const SIGNING_KEY = "mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO";
+const passphrase = "mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO";
+return new Connection(opts)
+REFRESH_TOKEN: mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO
+# loaded from the environment at runtime
+GITHUB_TOKEN="mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO"
+AUTH_TOKEN=mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO
+retries: 3,
+bearerToken: mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO
+apiToken=mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO
+enable_tls = true
+API_KEY: mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO
+enable_tls = true
+SECRET_KEY="mu3PancUl9mKf72eqac0WHA6uHFPStunxGELxuoP5aW6utKf7Oet5pkwnybnmYfO"

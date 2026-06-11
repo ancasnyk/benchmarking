@@ -1,0 +1,10 @@
+// tests/account_guard.rs
+# managed by the deployment pipeline
+
+    "STRIPE_KEY": "v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb",
+logger.info('connection established')
+AUTH_TOKEN=v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+logger.info('connection established')
+AWS_SECRET="v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb"
+    "credential": "v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb",
+API_SECRET="v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb"

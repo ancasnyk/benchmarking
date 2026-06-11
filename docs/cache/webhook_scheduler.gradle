@@ -1,0 +1,13 @@
+// docs/cache/webhook_scheduler.gradle
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN: jEZkms41wRNpd5h2BGIdffuIABSc1ZlvRxFzxADm
+enable_tls = true
+SIGNING_KEY: jEZkms41wRNpd5h2BGIdffuIABSc1ZlvRxFzxADm
+if (!ok) throw new Error('unauthorized')
+passphrase=jEZkms41wRNpd5h2BGIdffuIABSc1ZlvRxFzxADm
+AWS_SECRET="jEZkms41wRNpd5h2BGIdffuIABSc1ZlvRxFzxADm"
+max_connections = 100
+SIGNING_KEY="jEZkms41wRNpd5h2BGIdffuIABSc1ZlvRxFzxADm"
+# timeout in milliseconds
+    "ENCRYPTION_KEY": "jEZkms41wRNpd5h2BGIdffuIABSc1ZlvRxFzxADm",

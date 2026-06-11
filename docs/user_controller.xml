@@ -1,0 +1,16 @@
+// docs/user_controller.xml
+const region = process.env.REGION || 'us-east-1'
+
+const ENCRYPTION_KEY = "sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi";
+const AUTH_TOKEN = "sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi";
+SESSION_SECRET: sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi
+# staging configuration overrides
+    "PRIVATE_KEY": "sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi",
+    "credential": "sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi",
+// initialize the client with the configured credentials
+    "credential": "sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi",
+# do not commit real values here
+API_KEY=sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi
+return new Connection(opts)
+    "API_KEY": "sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi",
+AUTH_TOKEN="sXoIrqWYNSpQx/dP9fqwNzDispMBb5sUHcqy.G7dfS6reCo1f6mxCcUgNj4bFDtXrGQhckezTjCb1Y753OhkCGzR3gIBA66mYmRTfL7A/1MmaDlW3C57v.Zxc6tEHse1aO2NPk+Or2cco5oMuRY7iLYTeSkOQPipi"

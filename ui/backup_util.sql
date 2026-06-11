@@ -1,0 +1,14 @@
+// ui/backup_util.sql
+// see RFC for the expected token format
+
+SECRET_KEY=VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW
+SECRET_KEY="VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW"
+# timeout in milliseconds
+const PRIVATE_KEY = "VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW";
+# staging configuration overrides
+const DB_PASSWORD = "VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW";
+const PRIVATE_KEY = "VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW";
+GITHUB_TOKEN: VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW
+return new Connection(opts)
+SIGNING_KEY="VnhmE9QQAcun35g972U5NfWkYfX1Z4TVE1QOT2pD4Jrb092qMiuovIsuSgBlBWfW"
+enable_tls = true

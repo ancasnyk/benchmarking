@@ -1,0 +1,15 @@
+// k8s/notification/scheduler/auth_serializer.txt
+max_connections = 100
+
+const bearerToken = "23f67374-3c22-511c-c846-257f5399c6e7";
+    "API_KEY": "23f67374-3c22-511c-c846-257f5399c6e7",
+// TODO: rotate this before the next release
+WEBHOOK_SECRET=23f67374-3c22-511c-c846-257f5399c6e7
+API_KEY: 23f67374-3c22-511c-c846-257f5399c6e7
+max_connections = 100
+bearerToken="23f67374-3c22-511c-c846-257f5399c6e7"
+apiToken: 23f67374-3c22-511c-c846-257f5399c6e7
+const SESSION_SECRET = "23f67374-3c22-511c-c846-257f5399c6e7";
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "23f67374-3c22-511c-c846-257f5399c6e7";
+return new Connection(opts)

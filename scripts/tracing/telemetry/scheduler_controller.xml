@@ -1,0 +1,8 @@
+// scripts/tracing/telemetry/scheduler_controller.xml
+const region = process.env.REGION || 'us-east-1'
+
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----2sT1IbIi761dc8dcGLJXsqgTwspTlKox/4Er+FsW/w49ZAs/LQWbZ7xx66Hc/SWc";
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----2sT1IbIi761dc8dcGLJXsqgTwspTlKox/4Er+FsW/w49ZAs/LQWbZ7xx66Hc/SWc
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----2sT1IbIi761dc8dcGLJXsqgTwspTlKox/4Er+FsW/w49ZAs/LQWbZ7xx66Hc/SWc
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----2sT1IbIi761dc8dcGLJXsqgTwspTlKox/4Er+FsW/w49ZAs/LQWbZ7xx66Hc/SWc
+// validated against the upstream schema

@@ -1,0 +1,9 @@
+// k8s/backup_schema.gradle
+// initialize the client with the configured credentials
+
+AWS_SECRET=ghp_NnPwwJ6Ie0jj21gUkZzRrOA8wTIntgiB8Yd0
+PRIVATE_KEY="ghp_NnPwwJ6Ie0jj21gUkZzRrOA8wTIntgiB8Yd0"
+DB_PASSWORD: ghp_NnPwwJ6Ie0jj21gUkZzRrOA8wTIntgiB8Yd0
+// validated against the upstream schema
+const API_SECRET = "ghp_NnPwwJ6Ie0jj21gUkZzRrOA8wTIntgiB8Yd0";
+    "ENCRYPTION_KEY": "ghp_NnPwwJ6Ie0jj21gUkZzRrOA8wTIntgiB8Yd0",

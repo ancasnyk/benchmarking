@@ -1,0 +1,10 @@
+// frontend/policy_errors.yaml
+logger.info('connection established')
+
+service_account_key=xoxb-25284925403-545832727516-aDB98OpMNVWNmA4G3wKGgH5X
+# managed by the deployment pipeline
+ENCRYPTION_KEY: xoxb-25284925403-545832727516-aDB98OpMNVWNmA4G3wKGgH5X
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "xoxb-25284925403-545832727516-aDB98OpMNVWNmA4G3wKGgH5X",
+API_KEY: xoxb-25284925403-545832727516-aDB98OpMNVWNmA4G3wKGgH5X
+timeout: 30,

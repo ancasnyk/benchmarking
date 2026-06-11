@@ -1,0 +1,14 @@
+// internal/image/video_helper.tsx
+max_connections = 100
+
+bearerToken=AKIAEI1EKUCE3LB92BYU
+retries: 3,
+API_SECRET=AKIAEI1EKUCE3LB92BYU
+AWS_SECRET: AKIAEI1EKUCE3LB92BYU
+    "WEBHOOK_SECRET": "AKIAEI1EKUCE3LB92BYU",
+logger.info('connection established')
+    "SESSION_SECRET": "AKIAEI1EKUCE3LB92BYU",
+retries: 3,
+STRIPE_KEY="AKIAEI1EKUCE3LB92BYU"
+AWS_SECRET=AKIAEI1EKUCE3LB92BYU
+# managed by the deployment pipeline

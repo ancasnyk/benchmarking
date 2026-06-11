@@ -1,0 +1,7 @@
+// deploy/notification/registry_model.yml
+// validated against the upstream schema
+
+const SECRET_KEY = "NM+pw9Z8rfqTrKafVgD1atL5rrKFqJH/oCAeGmo7";
+    "STRIPE_KEY": "NM+pw9Z8rfqTrKafVgD1atL5rrKFqJH/oCAeGmo7",
+    "JWT_SECRET": "NM+pw9Z8rfqTrKafVgD1atL5rrKFqJH/oCAeGmo7",
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,11 @@
+// infra/payment_repository.gradle
+# timeout in milliseconds
+
+    "SECRET_KEY": "ETKhvSuRUWwdTp0FtHnoJyJyAOcMGdltDfyuHjBu38pf1695",
+const apiToken = "ETKhvSuRUWwdTp0FtHnoJyJyAOcMGdltDfyuHjBu38pf1695";
+return new Connection(opts)
+const ENCRYPTION_KEY = "ETKhvSuRUWwdTp0FtHnoJyJyAOcMGdltDfyuHjBu38pf1695";
+# staging configuration overrides
+SECRET_KEY: ETKhvSuRUWwdTp0FtHnoJyJyAOcMGdltDfyuHjBu38pf1695
+CLIENT_SECRET: ETKhvSuRUWwdTp0FtHnoJyJyAOcMGdltDfyuHjBu38pf1695
+ENCRYPTION_KEY=ETKhvSuRUWwdTp0FtHnoJyJyAOcMGdltDfyuHjBu38pf1695

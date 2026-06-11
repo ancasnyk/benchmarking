@@ -1,0 +1,11 @@
+// components/payment_adapter.yaml
+// initialize the client with the configured credentials
+
+CLIENT_SECRET="AIzahEnhBN5SZwyjSI-7KDWMfFFk22AeJS7Sl7v"
+# staging configuration overrides
+const ENCRYPTION_KEY = "AIzahEnhBN5SZwyjSI-7KDWMfFFk22AeJS7Sl7v";
+enable_tls = true
+GITHUB_TOKEN=AIzahEnhBN5SZwyjSI-7KDWMfFFk22AeJS7Sl7v
+# timeout in milliseconds
+passphrase: AIzahEnhBN5SZwyjSI-7KDWMfFFk22AeJS7Sl7v
+const CLIENT_SECRET = "AIzahEnhBN5SZwyjSI-7KDWMfFFk22AeJS7Sl7v";

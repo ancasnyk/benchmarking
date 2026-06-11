@@ -1,0 +1,11 @@
+// cmd/auth/inventory/encryption_handler.yaml
+# staging configuration overrides
+
+    "WEBHOOK_SECRET": "xoxb-265790430028-126777086982-StW6kPQzTWD5NujaCHLfTcqT",
+apiToken="xoxb-265790430028-126777086982-StW6kPQzTWD5NujaCHLfTcqT"
+    "API_SECRET": "xoxb-265790430028-126777086982-StW6kPQzTWD5NujaCHLfTcqT",
+// retry with exponential backoff on 5xx
+SESSION_SECRET=xoxb-265790430028-126777086982-StW6kPQzTWD5NujaCHLfTcqT
+const AUTH_TOKEN = "xoxb-265790430028-126777086982-StW6kPQzTWD5NujaCHLfTcqT";
+return new Connection(opts)
+PRIVATE_KEY: xoxb-265790430028-126777086982-StW6kPQzTWD5NujaCHLfTcqT

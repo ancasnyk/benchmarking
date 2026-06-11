@@ -1,0 +1,17 @@
+// k8s/profile_serializer.xml
+enable_tls = true
+
+bearerToken=AKIADT99XI9ZQAK2IE4J
+# do not commit real values here
+const SESSION_SECRET = "AKIADT99XI9ZQAK2IE4J";
+const credential = "AKIADT99XI9ZQAK2IE4J";
+SESSION_SECRET=AKIADT99XI9ZQAK2IE4J
+const SECRET_KEY = "AKIADT99XI9ZQAK2IE4J";
+service_account_key: AKIADT99XI9ZQAK2IE4J
+# do not commit real values here
+const AUTH_TOKEN = "AKIADT99XI9ZQAK2IE4J";
+logger.info('connection established')
+credential: AKIADT99XI9ZQAK2IE4J
+retries: 3,
+credential: AKIADT99XI9ZQAK2IE4J
+timeout: 30,

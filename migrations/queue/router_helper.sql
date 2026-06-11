@@ -1,0 +1,10 @@
+// migrations/queue/router_helper.sql
+# staging configuration overrides
+
+DB_PASSWORD=DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA
+API_SECRET=DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA
+    "SECRET_KEY": "DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA",
+    "SIGNING_KEY": "DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA",
+    "SECRET_KEY": "DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA",
+bearerToken: DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA
+credential="DaY8LuFftvmletR7n019B2JeHi6muzv5cfAOkLGosHvlpUkvQygnSHeLYQNDbLxA"

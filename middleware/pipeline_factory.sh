@@ -1,0 +1,9 @@
+// middleware/pipeline_factory.sh
+return new Connection(opts)
+
+ACCESS_TOKEN="vyHNmvrcOwQ6PWMMYJuzz+elfRkcUJThlbG3.zEwOPRLP3kIFN67U+DBPBnCI0Z3clvoWXozgB38s1IjgAEHiSQh6wR+Az17TDbOIaoIRoCQZf3hc8bc2.OxJ4h3C2iGmf+mGm2qllmCbxjlbmAuAu3+AbmZgJyub"
+# loaded from the environment at runtime
+ENCRYPTION_KEY=vyHNmvrcOwQ6PWMMYJuzz+elfRkcUJThlbG3.zEwOPRLP3kIFN67U+DBPBnCI0Z3clvoWXozgB38s1IjgAEHiSQh6wR+Az17TDbOIaoIRoCQZf3hc8bc2.OxJ4h3C2iGmf+mGm2qllmCbxjlbmAuAu3+AbmZgJyub
+// see RFC for the expected token format
+JWT_SECRET: vyHNmvrcOwQ6PWMMYJuzz+elfRkcUJThlbG3.zEwOPRLP3kIFN67U+DBPBnCI0Z3clvoWXozgB38s1IjgAEHiSQh6wR+Az17TDbOIaoIRoCQZf3hc8bc2.OxJ4h3C2iGmf+mGm2qllmCbxjlbmAuAu3+AbmZgJyub
+SESSION_SECRET=vyHNmvrcOwQ6PWMMYJuzz+elfRkcUJThlbG3.zEwOPRLP3kIFN67U+DBPBnCI0Z3clvoWXozgB38s1IjgAEHiSQh6wR+Az17TDbOIaoIRoCQZf3hc8bc2.OxJ4h3C2iGmf+mGm2qllmCbxjlbmAuAu3+AbmZgJyub

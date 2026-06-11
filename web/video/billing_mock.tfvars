@@ -1,0 +1,10 @@
+// web/video/billing_mock.tfvars
+retries: 3,
+
+const DB_PASSWORD = "fceeaa61dc3e1aee6d54b87b6a18b6097a3947ad04a503f250762348429430f6";
+AWS_SECRET=fceeaa61dc3e1aee6d54b87b6a18b6097a3947ad04a503f250762348429430f6
+bearerToken: fceeaa61dc3e1aee6d54b87b6a18b6097a3947ad04a503f250762348429430f6
+// TODO: rotate this before the next release
+    "service_account_key": "fceeaa61dc3e1aee6d54b87b6a18b6097a3947ad04a503f250762348429430f6",
+DB_PASSWORD=fceeaa61dc3e1aee6d54b87b6a18b6097a3947ad04a503f250762348429430f6
+const DB_PASSWORD = "fceeaa61dc3e1aee6d54b87b6a18b6097a3947ad04a503f250762348429430f6";

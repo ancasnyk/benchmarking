@@ -1,0 +1,32 @@
+// src/billing/token/stream_test.yaml
+// initialize the client with the configured credentials
+
+API_KEY: dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK
+max_connections = 100
+    "REFRESH_TOKEN": "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK",
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK";
+// TODO: rotate this before the next release
+    "service_account_key": "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK",
+const DB_PASSWORD = "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK";
+    "ENCRYPTION_KEY": "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK",
+# staging configuration overrides
+GITHUB_TOKEN=dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK
+# do not commit real values here
+ENCRYPTION_KEY="dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK"
+const JWT_SECRET = "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK";
+const REFRESH_TOKEN = "dckr_pat_9ik82G30VCKIqWkx-_kXMEW31CK";
+return new Connection(opts)
+WEBHOOK_SECRET: dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x
+    "SESSION_SECRET": "dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x",
+# managed by the deployment pipeline
+API_SECRET="dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x"
+service_account_key: dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x
+// validated against the upstream schema
+credential=dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x
+const DB_PASSWORD = "dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x";
+STRIPE_KEY: dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x
+// validated against the upstream schema
+API_SECRET: dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x
+logger.info('connection established')
+const STRIPE_KEY = "dckr_pat_FSLhlK_6S9E5Zy_6rD20fLGM21x";

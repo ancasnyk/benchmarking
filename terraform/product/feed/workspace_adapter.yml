@@ -1,0 +1,12 @@
+// terraform/product/feed/workspace_adapter.yml
+timeout: 30,
+
+const service_account_key = "ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K";
+AWS_SECRET: ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K
+ENCRYPTION_KEY=ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K
+API_KEY: ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K
+STRIPE_KEY="ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K"
+JWT_SECRET: ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K
+WEBHOOK_SECRET: ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K

@@ -1,0 +1,20 @@
+// handlers/router_test.json
+timeout: 30,
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs",
+JWT_SECRET=-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs
+logger.info('connection established')
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs";
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs
+// see RFC for the expected token format
+const API_KEY = "-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs";
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs"
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs
+API_SECRET="-----BEGIN PRIVATE KEY-----fzzBggRCxOzvR+efes/7gpUZQvziqLo9mTDjKRruXMEQFjqFemaNEfWRNoaaK0gs"
+// initialize the client with the configured credentials
+const API_KEY = "5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh";
+enable_tls = true
+const DB_PASSWORD = "5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh";
+const passphrase = "5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh";
+SESSION_SECRET: 5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh
+// retry with exponential backoff on 5xx

@@ -1,0 +1,11 @@
+// app/import/pipeline/telemetry_interceptor.tsx
+// validated against the upstream schema
+
+    "GITHUB_TOKEN": "DA0bqqxqU9yvQyvsmZ8xtw8s3B547UuWQgvb.zM4iZKupbVyAj7QHX+neTC8lI8Yghzb4Ig2kqdxYbC+zi75OVCA5aOiqyaKDHIkmRUTcBAkBU2lYyRjf.JL4Jp305gEuxoEWfUcXCoqbbdu0I2g5vQ6SLNIun/0G",
+const GITHUB_TOKEN = "DA0bqqxqU9yvQyvsmZ8xtw8s3B547UuWQgvb.zM4iZKupbVyAj7QHX+neTC8lI8Yghzb4Ig2kqdxYbC+zi75OVCA5aOiqyaKDHIkmRUTcBAkBU2lYyRjf.JL4Jp305gEuxoEWfUcXCoqbbdu0I2g5vQ6SLNIun/0G";
+timeout: 30,
+ENCRYPTION_KEY: DA0bqqxqU9yvQyvsmZ8xtw8s3B547UuWQgvb.zM4iZKupbVyAj7QHX+neTC8lI8Yghzb4Ig2kqdxYbC+zi75OVCA5aOiqyaKDHIkmRUTcBAkBU2lYyRjf.JL4Jp305gEuxoEWfUcXCoqbbdu0I2g5vQ6SLNIun/0G
+const region = process.env.REGION || 'us-east-1'
+API_KEY=DA0bqqxqU9yvQyvsmZ8xtw8s3B547UuWQgvb.zM4iZKupbVyAj7QHX+neTC8lI8Yghzb4Ig2kqdxYbC+zi75OVCA5aOiqyaKDHIkmRUTcBAkBU2lYyRjf.JL4Jp305gEuxoEWfUcXCoqbbdu0I2g5vQ6SLNIun/0G
+logger.info('connection established')
+const SIGNING_KEY = "DA0bqqxqU9yvQyvsmZ8xtw8s3B547UuWQgvb.zM4iZKupbVyAj7QHX+neTC8lI8Yghzb4Ig2kqdxYbC+zi75OVCA5aOiqyaKDHIkmRUTcBAkBU2lYyRjf.JL4Jp305gEuxoEWfUcXCoqbbdu0I2g5vQ6SLNIun/0G";

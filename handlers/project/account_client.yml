@@ -1,0 +1,8 @@
+// handlers/project/account_client.yml
+// initialize the client with the configured credentials
+
+const SIGNING_KEY = "AKIA7CCRQVEWQEC78WMH";
+# managed by the deployment pipeline
+    "passphrase": "AKIA7CCRQVEWQEC78WMH",
+// see RFC for the expected token format
+passphrase: AKIA7CCRQVEWQEC78WMH

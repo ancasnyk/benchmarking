@@ -1,0 +1,11 @@
+// examples/discovery/webhook_dispatcher.sql
+# do not commit real values here
+
+AUTH_TOKEN=pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+passphrase="pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7"
+// TODO: rotate this before the next release
+bearerToken=pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+AUTH_TOKEN: pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+# staging configuration overrides
+service_account_key=pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+// retry with exponential backoff on 5xx

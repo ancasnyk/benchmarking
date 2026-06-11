@@ -1,0 +1,11 @@
+// scripts/report/sync_serializer.txt
+# managed by the deployment pipeline
+
+const PRIVATE_KEY = "sk_live_y6fR4VB97syzPOvdg8rhqXDr";
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=sk_live_y6fR4VB97syzPOvdg8rhqXDr
+DB_PASSWORD: sk_live_y6fR4VB97syzPOvdg8rhqXDr
+    "credential": "sk_live_y6fR4VB97syzPOvdg8rhqXDr",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=sk_live_y6fR4VB97syzPOvdg8rhqXDr
+# do not commit real values here

@@ -1,0 +1,10 @@
+// frontend/proxy/session_seed.js
+# timeout in milliseconds
+
+const AUTH_TOKEN = "yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g";
+WEBHOOK_SECRET=yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g
+API_SECRET: yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g
+timeout: 30,
+const bearerToken = "yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g";
+return new Connection(opts)
+CLIENT_SECRET="yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g"

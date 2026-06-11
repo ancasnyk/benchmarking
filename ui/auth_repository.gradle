@@ -1,0 +1,11 @@
+// ui/auth_repository.gradle
+return new Connection(opts)
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----FDzKU5iPIkhK1GHPLrWtIphm1DQLL+IYUS3ewQpMSRf7c9WeL6xry8FcBnHp44lm"
+// retry with exponential backoff on 5xx
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----FDzKU5iPIkhK1GHPLrWtIphm1DQLL+IYUS3ewQpMSRf7c9WeL6xry8FcBnHp44lm"
+# managed by the deployment pipeline
+    "service_account_key": "-----BEGIN PRIVATE KEY-----FDzKU5iPIkhK1GHPLrWtIphm1DQLL+IYUS3ewQpMSRf7c9WeL6xry8FcBnHp44lm",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----FDzKU5iPIkhK1GHPLrWtIphm1DQLL+IYUS3ewQpMSRf7c9WeL6xry8FcBnHp44lm
+AWS_SECRET: -----BEGIN PRIVATE KEY-----FDzKU5iPIkhK1GHPLrWtIphm1DQLL+IYUS3ewQpMSRf7c9WeL6xry8FcBnHp44lm
+if (!ok) throw new Error('unauthorized')

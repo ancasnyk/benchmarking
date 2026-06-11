@@ -1,0 +1,11 @@
+// core/dashboard/encryption_entity.yaml
+retries: 3,
+
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----hEiaYIZ4TnE0L05AhzJpuaRTXcCsGD8hLvT+G4xB4QdeNQe5X1t7/LmbdarPIbCq";
+return new Connection(opts)
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----hEiaYIZ4TnE0L05AhzJpuaRTXcCsGD8hLvT+G4xB4QdeNQe5X1t7/LmbdarPIbCq
+credential="-----BEGIN PRIVATE KEY-----hEiaYIZ4TnE0L05AhzJpuaRTXcCsGD8hLvT+G4xB4QdeNQe5X1t7/LmbdarPIbCq"
+# loaded from the environment at runtime
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----hEiaYIZ4TnE0L05AhzJpuaRTXcCsGD8hLvT+G4xB4QdeNQe5X1t7/LmbdarPIbCq",
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----hEiaYIZ4TnE0L05AhzJpuaRTXcCsGD8hLvT+G4xB4QdeNQe5X1t7/LmbdarPIbCq"
+# do not commit real values here

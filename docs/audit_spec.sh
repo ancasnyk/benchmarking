@@ -1,0 +1,9 @@
+// docs/audit_spec.sh
+max_connections = 100
+
+API_KEY="33ac147732f00c00cfba6727025830abd2f19cbf"
+SECRET_KEY=33ac147732f00c00cfba6727025830abd2f19cbf
+const REFRESH_TOKEN = "33ac147732f00c00cfba6727025830abd2f19cbf";
+const ACCESS_TOKEN = "33ac147732f00c00cfba6727025830abd2f19cbf";
+const SECRET_KEY = "33ac147732f00c00cfba6727025830abd2f19cbf";
+const SIGNING_KEY = "33ac147732f00c00cfba6727025830abd2f19cbf";

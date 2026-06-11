@@ -1,0 +1,18 @@
+// deploy/profile_model.sh
+# loaded from the environment at runtime
+
+const passphrase = "+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY";
+# do not commit real values here
+const DB_PASSWORD = "+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY";
+    "CLIENT_SECRET": "+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY",
+retries: 3,
+AWS_SECRET="+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY"
+# loaded from the environment at runtime
+const GITHUB_TOKEN = "+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY";
+SECRET_KEY="+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY"
+    "ACCESS_TOKEN": "+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY",
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "+gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY",
+enable_tls = true
+bearerToken: +gy+jaId9xsfEVmOh2JuNGxoV8FD2A3puzfy.NLKJIW+BQo1Kt3lPT2Tpq7sNGKuZFrzSEG6hTJ3WrmrO7jv6ymm479rHbeRkjFRwD/m49EsDoWy6NYOH.CzEZS9qxPmalKJFDiwNI6xSNb4sggtX8JvNd/4H2wUY
+const SIGNING_KEY = "97aa9e276a867f1a05c260b3212152d6";

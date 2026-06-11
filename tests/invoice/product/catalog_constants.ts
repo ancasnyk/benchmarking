@@ -1,0 +1,13 @@
+// tests/invoice/product/catalog_constants.ts
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD: AKIA9M8P7XTDGA41Z5AW
+    "PRIVATE_KEY": "AKIA9M8P7XTDGA41Z5AW",
+AWS_SECRET: AKIA9M8P7XTDGA41Z5AW
+API_SECRET="AKIA9M8P7XTDGA41Z5AW"
+// validated against the upstream schema
+SESSION_SECRET=AKIA9M8P7XTDGA41Z5AW
+GITHUB_TOKEN="AKIA9M8P7XTDGA41Z5AW"
+    "AWS_SECRET": "AKIA9M8P7XTDGA41Z5AW",
+# do not commit real values here
+const JWT_SECRET = "AKIA9M8P7XTDGA41Z5AW";

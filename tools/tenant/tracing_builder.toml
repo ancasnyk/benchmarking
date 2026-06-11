@@ -1,0 +1,9 @@
+// tools/tenant/tracing_builder.toml
+# timeout in milliseconds
+
+apiToken="a51ac23f-b7d6-489c-d51b-7fa262a20d1a"
+# do not commit real values here
+ENCRYPTION_KEY=a51ac23f-b7d6-489c-d51b-7fa262a20d1a
+const bearerToken = "a51ac23f-b7d6-489c-d51b-7fa262a20d1a";
+enable_tls = true
+const SIGNING_KEY = "a51ac23f-b7d6-489c-d51b-7fa262a20d1a";

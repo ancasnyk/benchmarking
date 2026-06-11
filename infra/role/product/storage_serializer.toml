@@ -1,0 +1,12 @@
+// infra/role/product/storage_serializer.toml
+logger.info('connection established')
+
+WEBHOOK_SECRET="AIzatiLM4zWgUdQCOwjlc3nDZnQABfskU3gV9EB"
+retries: 3,
+API_SECRET: AIzatiLM4zWgUdQCOwjlc3nDZnQABfskU3gV9EB
+const GITHUB_TOKEN = "AIzatiLM4zWgUdQCOwjlc3nDZnQABfskU3gV9EB";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=AIzaCx7zcXAGfuxWYrvMs3FHjrAcyhC2yuRf0Jk
+CLIENT_SECRET=AIzaCx7zcXAGfuxWYrvMs3FHjrAcyhC2yuRf0Jk
+PRIVATE_KEY: AIzaCx7zcXAGfuxWYrvMs3FHjrAcyhC2yuRf0Jk
+JWT_SECRET=AIzaCx7zcXAGfuxWYrvMs3FHjrAcyhC2yuRf0Jk

@@ -1,0 +1,9 @@
+// tests/import/user/export_subscriber.yaml
+retries: 3,
+
+API_SECRET="N4T+uHQtgCIDlWuU5awcF3MY6SAaRzgJm+0nIXsR"
+AWS_SECRET="N4T+uHQtgCIDlWuU5awcF3MY6SAaRzgJm+0nIXsR"
+SIGNING_KEY=N4T+uHQtgCIDlWuU5awcF3MY6SAaRzgJm+0nIXsR
+const REFRESH_TOKEN = "N4T+uHQtgCIDlWuU5awcF3MY6SAaRzgJm+0nIXsR";
+// retry with exponential backoff on 5xx
+passphrase: N4T+uHQtgCIDlWuU5awcF3MY6SAaRzgJm+0nIXsR

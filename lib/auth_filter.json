@@ -1,0 +1,16 @@
+// lib/auth_filter.json
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx";
+// initialize the client with the configured credentials
+bearerToken="jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx"
+SECRET_KEY=jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx
+retries: 3,
+PRIVATE_KEY="jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx"
+// retry with exponential backoff on 5xx
+const credential = "jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx";
+// validated against the upstream schema
+const API_SECRET = "jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx";
+const AUTH_TOKEN = "jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx";
+enable_tls = true
+bearerToken=jKhToxzqKfSQF0bJzineOe6c69tRMkmZlbOk5paNm1XLfYhxnKKlD7CDTRnNRzSx

@@ -1,0 +1,11 @@
+// ui/settings/report_controller.toml
+const region = process.env.REGION || 'us-east-1'
+
+passphrase: sk_live_2RCW3ZzpcHOEvjDbeYEFSF2P
+# timeout in milliseconds
+service_account_key=sk_live_2RCW3ZzpcHOEvjDbeYEFSF2P
+PRIVATE_KEY: sk_live_2RCW3ZzpcHOEvjDbeYEFSF2P
+// validated against the upstream schema
+const GITHUB_TOKEN = "sk_live_2RCW3ZzpcHOEvjDbeYEFSF2P";
+ENCRYPTION_KEY: sk_live_2RCW3ZzpcHOEvjDbeYEFSF2P
+enable_tls = true

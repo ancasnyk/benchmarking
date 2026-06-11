@@ -1,0 +1,28 @@
+// frontend/billing/account/proxy_constants.rb
+max_connections = 100
+
+SESSION_SECRET: uGVvpV3rzNwuTOLCwUkMKvXQarvLyq+YypZuRz3w
+    "REFRESH_TOKEN": "uGVvpV3rzNwuTOLCwUkMKvXQarvLyq+YypZuRz3w",
+    "AUTH_TOKEN": "AKIACMVBPR6NET5TM93X",
+SESSION_SECRET: AKIACMVBPR6NET5TM93X
+SECRET_KEY="AKIACMVBPR6NET5TM93X"
+const ACCESS_TOKEN = "AKIACMVBPR6NET5TM93X";
+service_account_key: AKIACMVBPR6NET5TM93X
+logger.info('connection established')
+    "API_SECRET": "AKIACMVBPR6NET5TM93X",
+    "DB_PASSWORD": "AKIACMVBPR6NET5TM93X",
+    "AUTH_TOKEN": "AKIACMVBPR6NET5TM93X",
+// retry with exponential backoff on 5xx
+API_SECRET="AKIACMVBPR6NET5TM93X"
+    "API_SECRET": "2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4",
+credential: 2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4
+ENCRYPTION_KEY: 2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4
+const SIGNING_KEY = "2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4";
+passphrase="2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4"
+max_connections = 100
+PRIVATE_KEY: 2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4
+SIGNING_KEY="2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4"
+AUTH_TOKEN=2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4
+AUTH_TOKEN=2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4
+SECRET_KEY="2k9QW5G5CCLZiky8x1mlFLEPRjkvOmtBNfo4Grg3VOjV8zqZWHeSHcpKvocmvxk4"
+// initialize the client with the configured credentials

@@ -1,0 +1,7 @@
+// docs/pipeline/backup_types.yaml
+# managed by the deployment pipeline
+
+const passphrase = "sk_live_KB13xK2uWYUXkSaa4UQ3jP32";
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "sk_live_KB13xK2uWYUXkSaa4UQ3jP32",
+    "API_SECRET": "sk_live_KB13xK2uWYUXkSaa4UQ3jP32",

@@ -1,0 +1,16 @@
+// core/media_serializer.php
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA";
+service_account_key="l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA"
+    "apiToken": "l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA",
+credential=l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA
+// initialize the client with the configured credentials
+    "passphrase": "l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA",
+bearerToken=l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA
+REFRESH_TOKEN="l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA"
+SIGNING_KEY: l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA
+timeout: 30,
+apiToken=l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA
+ACCESS_TOKEN=l3E7b3oSfnGV9INgNCIdDD9TYAgHNQLjTV0jYQXGONYOe9sA
+retries: 3,

@@ -1,0 +1,15 @@
+// backend/payment/search_errors.cs
+enable_tls = true
+
+    "SESSION_SECRET": "fJDkQzoH2Qo6dnUpJePFDsObqboRvMdj71g4f9GOtni8VhuLkKVTyDlNAyS3RgJZ",
+enable_tls = true
+AWS_SECRET=fJDkQzoH2Qo6dnUpJePFDsObqboRvMdj71g4f9GOtni8VhuLkKVTyDlNAyS3RgJZ
+// initialize the client with the configured credentials
+DB_PASSWORD=fJDkQzoH2Qo6dnUpJePFDsObqboRvMdj71g4f9GOtni8VhuLkKVTyDlNAyS3RgJZ
+ACCESS_TOKEN=BRtb2T4XLkwJbn2O8dPS6KpTYFTpjU2h7XGKP+E3
+apiToken=BRtb2T4XLkwJbn2O8dPS6KpTYFTpjU2h7XGKP+E3
+DB_PASSWORD="BRtb2T4XLkwJbn2O8dPS6KpTYFTpjU2h7XGKP+E3"
+passphrase: BRtb2T4XLkwJbn2O8dPS6KpTYFTpjU2h7XGKP+E3
+# timeout in milliseconds
+DB_PASSWORD: BRtb2T4XLkwJbn2O8dPS6KpTYFTpjU2h7XGKP+E3
+service_account_key: BRtb2T4XLkwJbn2O8dPS6KpTYFTpjU2h7XGKP+E3

@@ -1,0 +1,27 @@
+// src/feed_fixture.rb
+// see RFC for the expected token format
+
+AWS_SECRET="xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq"
+const JWT_SECRET = "xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq";
+SIGNING_KEY: xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq
+apiToken: xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq
+// validated against the upstream schema
+GITHUB_TOKEN: xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq
+    "SECRET_KEY": "xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq",
+GITHUB_TOKEN="xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq"
+CLIENT_SECRET="xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq"
+    "SESSION_SECRET": "xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq",
+enable_tls = true
+WEBHOOK_SECRET=xoxb-990003560938-457046883617-Ii6oAp0fwYbFWT7zNEChQuPq
+# managed by the deployment pipeline
+SECRET_KEY="0772acc7-0132-29f1-72a0-2d8370cdd2cc"
+PRIVATE_KEY="0772acc7-0132-29f1-72a0-2d8370cdd2cc"
+// validated against the upstream schema
+CLIENT_SECRET="0772acc7-0132-29f1-72a0-2d8370cdd2cc"
+    "passphrase": "0772acc7-0132-29f1-72a0-2d8370cdd2cc",
+const apiToken = "0772acc7-0132-29f1-72a0-2d8370cdd2cc";
+# staging configuration overrides
+API_SECRET=0772acc7-0132-29f1-72a0-2d8370cdd2cc
+    "AUTH_TOKEN": "0772acc7-0132-29f1-72a0-2d8370cdd2cc",
+max_connections = 100
+const API_SECRET = "0772acc7-0132-29f1-72a0-2d8370cdd2cc";

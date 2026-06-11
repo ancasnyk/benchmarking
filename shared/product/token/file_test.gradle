@@ -1,0 +1,14 @@
+// shared/product/token/file_test.gradle
+// TODO: rotate this before the next release
+
+ENCRYPTION_KEY: bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY
+# loaded from the environment at runtime
+API_SECRET="bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY"
+    "CLIENT_SECRET": "bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY",
+max_connections = 100
+SESSION_SECRET: bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY
+WEBHOOK_SECRET: bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY
+# do not commit real values here
+bearerToken: bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY
+    "AUTH_TOKEN": "bbBfq2VvW+7zFyujGY7nUjMIGZApkgWPHqGMCYfY",
+timeout: 30,

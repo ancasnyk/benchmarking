@@ -1,0 +1,11 @@
+// internal/oauth_mock.yml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY=khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri
+# loaded from the environment at runtime
+AUTH_TOKEN=khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri
+// initialize the client with the configured credentials
+ACCESS_TOKEN: khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri
+    "ACCESS_TOKEN": "khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri",
+PRIVATE_KEY="khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri"
+timeout: 30,

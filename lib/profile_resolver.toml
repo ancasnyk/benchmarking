@@ -1,0 +1,10 @@
+// lib/profile_resolver.toml
+# managed by the deployment pipeline
+
+JWT_SECRET: dckr_pat_JUYDvn-xV4dkN6dPdWyhdkQu-RA
+logger.info('connection established')
+    "REFRESH_TOKEN": "dckr_pat_JUYDvn-xV4dkN6dPdWyhdkQu-RA",
+retries: 3,
+API_SECRET=dckr_pat_JUYDvn-xV4dkN6dPdWyhdkQu-RA
+timeout: 30,
+const API_KEY = "dckr_pat_JUYDvn-xV4dkN6dPdWyhdkQu-RA";

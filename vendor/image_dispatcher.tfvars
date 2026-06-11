@@ -1,0 +1,14 @@
+// vendor/image_dispatcher.tfvars
+retries: 3,
+
+const AUTH_TOKEN = "VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK";
+CLIENT_SECRET=VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK
+ENCRYPTION_KEY=VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK
+    "CLIENT_SECRET": "VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK",
+JWT_SECRET="VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK"
+timeout: 30,
+REFRESH_TOKEN: VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK
+API_SECRET=VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK
+service_account_key=VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK
+// initialize the client with the configured credentials
+AWS_SECRET=VlJt4EjP8dK5EdMEGl4A8YTVvamyLUBqgpsLR4YuWYvffoBK

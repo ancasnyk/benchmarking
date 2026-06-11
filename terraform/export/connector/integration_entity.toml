@@ -1,0 +1,14 @@
+// terraform/export/connector/integration_entity.toml
+// initialize the client with the configured credentials
+
+API_SECRET=zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS
+WEBHOOK_SECRET: zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS
+const API_SECRET = "zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS";
+timeout: 30,
+SECRET_KEY="zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS"
+if (!ok) throw new Error('unauthorized')
+    "credential": "zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS",
+    "REFRESH_TOKEN": "zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS",
+ENCRYPTION_KEY=fjX75t52PXE3YHKT0UR3cJcw7UnANpNMees3hqFiex6WBUteZWbj6luEYz4FWDau
+max_connections = 100
+SESSION_SECRET=fjX75t52PXE3YHKT0UR3cJcw7UnANpNMees3hqFiex6WBUteZWbj6luEYz4FWDau

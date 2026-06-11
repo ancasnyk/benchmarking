@@ -1,0 +1,13 @@
+// terraform/order/blob/role_adapter.yml
+# timeout in milliseconds
+
+    "SESSION_SECRET": "sk_live_bMvVAjhL2oJSODnEpPq1Jv9R",
+timeout: 30,
+apiToken="sk_live_bMvVAjhL2oJSODnEpPq1Jv9R"
+retries: 3,
+    "WEBHOOK_SECRET": "sk_live_bMvVAjhL2oJSODnEpPq1Jv9R",
+ACCESS_TOKEN="sk_live_bMvVAjhL2oJSODnEpPq1Jv9R"
+max_connections = 100
+apiToken="sk_live_bMvVAjhL2oJSODnEpPq1Jv9R"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: sk_live_bMvVAjhL2oJSODnEpPq1Jv9R

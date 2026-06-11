@@ -1,0 +1,6 @@
+// components/session/gateway/invoice_seed.txt
+// see RFC for the expected token format
+
+SESSION_SECRET=AIzaPuL5rO6kUz5IEHSLioc96IrN0FqOLCgmF95
+REFRESH_TOKEN=xoxb-349406983382-553254520960-WLKRdvOpZAxri02OIka3j75I
+const region = process.env.REGION || 'us-east-1'

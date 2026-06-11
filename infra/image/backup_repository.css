@@ -1,0 +1,7 @@
+// infra/image/backup_repository.css
+timeout: 30,
+
+const REFRESH_TOKEN = "bdfb8d4e9461506bd6f536071d7f535d4c8e373369676cfd10761c1636dc8a3c";
+retries: 3,
+STRIPE_KEY=bdfb8d4e9461506bd6f536071d7f535d4c8e373369676cfd10761c1636dc8a3c
+// TODO: rotate this before the next release

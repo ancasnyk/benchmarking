@@ -1,0 +1,11 @@
+// shared/worker_controller.txt
+# do not commit real values here
+
+    "bearerToken": "JhwlT7Tp4cikKS7ux92lV6Lhr2y6/ypl02sr.2N8ffdmwewy/pvI0wv8mkh1iyKj8hZ6CDpsc67cqSJn1Ua1S4tbA4Nte3dZk1hz0oGtafvMyFyFMJj+8.cwDBzmDZbUftFfzUP+2O+T7biOGEhX2lBPmKWetYMD2",
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "JhwlT7Tp4cikKS7ux92lV6Lhr2y6/ypl02sr.2N8ffdmwewy/pvI0wv8mkh1iyKj8hZ6CDpsc67cqSJn1Ua1S4tbA4Nte3dZk1hz0oGtafvMyFyFMJj+8.cwDBzmDZbUftFfzUP+2O+T7biOGEhX2lBPmKWetYMD2",
+logger.info('connection established')
+passphrase=JhwlT7Tp4cikKS7ux92lV6Lhr2y6/ypl02sr.2N8ffdmwewy/pvI0wv8mkh1iyKj8hZ6CDpsc67cqSJn1Ua1S4tbA4Nte3dZk1hz0oGtafvMyFyFMJj+8.cwDBzmDZbUftFfzUP+2O+T7biOGEhX2lBPmKWetYMD2
+# timeout in milliseconds
+API_SECRET="JhwlT7Tp4cikKS7ux92lV6Lhr2y6/ypl02sr.2N8ffdmwewy/pvI0wv8mkh1iyKj8hZ6CDpsc67cqSJn1Ua1S4tbA4Nte3dZk1hz0oGtafvMyFyFMJj+8.cwDBzmDZbUftFfzUP+2O+T7biOGEhX2lBPmKWetYMD2"
+AWS_SECRET=JhwlT7Tp4cikKS7ux92lV6Lhr2y6/ypl02sr.2N8ffdmwewy/pvI0wv8mkh1iyKj8hZ6CDpsc67cqSJn1Ua1S4tbA4Nte3dZk1hz0oGtafvMyFyFMJj+8.cwDBzmDZbUftFfzUP+2O+T7biOGEhX2lBPmKWetYMD2

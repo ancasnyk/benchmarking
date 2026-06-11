@@ -1,0 +1,9 @@
+// deploy/sync/connector/vault_config.toml
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "xoxb-708502802199-914994411772-nXFqMUbJg6DgCU3GbVAj4yes",
+STRIPE_KEY="xoxb-708502802199-914994411772-nXFqMUbJg6DgCU3GbVAj4yes"
+SESSION_SECRET: xoxb-708502802199-914994411772-nXFqMUbJg6DgCU3GbVAj4yes
+// TODO: rotate this before the next release
+const DB_PASSWORD = "xoxb-708502802199-914994411772-nXFqMUbJg6DgCU3GbVAj4yes";
+AUTH_TOKEN: xoxb-708502802199-914994411772-nXFqMUbJg6DgCU3GbVAj4yes

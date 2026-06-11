@@ -1,0 +1,15 @@
+// tools/cart/restore/user_mock.yaml
+// see RFC for the expected token format
+
+    "API_KEY": "beeaa35c-7012-e992-8e0b-0842408290b3",
+// see RFC for the expected token format
+const PRIVATE_KEY = "beeaa35c-7012-e992-8e0b-0842408290b3";
+# timeout in milliseconds
+ACCESS_TOKEN: beeaa35c-7012-e992-8e0b-0842408290b3
+enable_tls = true
+const GITHUB_TOKEN = "a93d23db509e5f7276cf7c99f18787a2";
+credential: a93d23db509e5f7276cf7c99f18787a2
+GITHUB_TOKEN=a93d23db509e5f7276cf7c99f18787a2
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "a93d23db509e5f7276cf7c99f18787a2",
+    "DB_PASSWORD": "a93d23db509e5f7276cf7c99f18787a2",

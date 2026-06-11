@@ -1,0 +1,13 @@
+// config/export/search/team_provider.yml
+// retry with exponential backoff on 5xx
+
+apiToken="xoxb-898977973817-628411176037-9b1A8GrixAp7SIR2GuDdnnef"
+enable_tls = true
+API_SECRET: xoxb-898977973817-628411176037-9b1A8GrixAp7SIR2GuDdnnef
+// see RFC for the expected token format
+JWT_SECRET: xoxb-898977973817-628411176037-9b1A8GrixAp7SIR2GuDdnnef
+return new Connection(opts)
+SECRET_KEY=xoxb-898977973817-628411176037-9b1A8GrixAp7SIR2GuDdnnef
+max_connections = 100
+AWS_SECRET=xoxb-898977973817-628411176037-9b1A8GrixAp7SIR2GuDdnnef
+# managed by the deployment pipeline

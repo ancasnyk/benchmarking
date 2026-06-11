@@ -1,0 +1,20 @@
+// services/image_util.css
+// initialize the client with the configured credentials
+
+    "SECRET_KEY": "ghp_G1idLkTCehzIsIXYBAni71lMQvAY6OKWItRS",
+// validated against the upstream schema
+    "CLIENT_SECRET": "ghp_G1idLkTCehzIsIXYBAni71lMQvAY6OKWItRS",
+// retry with exponential backoff on 5xx
+SECRET_KEY="ghp_G1idLkTCehzIsIXYBAni71lMQvAY6OKWItRS"
+# loaded from the environment at runtime
+DB_PASSWORD=ghp_G1idLkTCehzIsIXYBAni71lMQvAY6OKWItRS
+# staging configuration overrides
+PRIVATE_KEY="sk_live_UPMXDaWVHwB30rcsl61HCcRl"
+return new Connection(opts)
+const AWS_SECRET = "sk_live_UPMXDaWVHwB30rcsl61HCcRl";
+PRIVATE_KEY: sk_live_UPMXDaWVHwB30rcsl61HCcRl
+const API_SECRET = "sk_live_UPMXDaWVHwB30rcsl61HCcRl";
+# managed by the deployment pipeline
+SESSION_SECRET: sk_live_UPMXDaWVHwB30rcsl61HCcRl
+max_connections = 100
+const bearerToken = "sk_live_UPMXDaWVHwB30rcsl61HCcRl";

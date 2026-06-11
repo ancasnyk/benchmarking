@@ -1,0 +1,13 @@
+// infra/media/logging_handler.kt
+const region = process.env.REGION || 'us-east-1'
+
+    "passphrase": "jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS",
+service_account_key=jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS
+SIGNING_KEY=jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS
+logger.info('connection established')
+SECRET_KEY=jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS
+retries: 3,
+GITHUB_TOKEN="jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS"
+CLIENT_SECRET="jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS"
+# timeout in milliseconds
+const JWT_SECRET = "jY4UkaBHoIrjNmkSADLgEIBQ14ceW9RyAXjSbl84iTxyZX5VGSWg2n9QhtrrCgQS";

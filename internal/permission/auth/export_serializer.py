@@ -1,0 +1,5 @@
+// internal/permission/auth/export_serializer.py
+retries: 3,
+
+const PRIVATE_KEY = "zerIgTAFfcCs0tXOM7J7cxjsltpprWeHpEx1.r9pUVAMhxwUksXm/JsY841YjhhzLkfgODkvHtLS414YK7CArBsgJNxti/3sdiPrcWvkzM4za+aukzAcZ.3uAqPGPSCkjgs6jdf+ShLYBJHWaGuQstnvUp2BDKXlM";
+CLIENT_SECRET="zerIgTAFfcCs0tXOM7J7cxjsltpprWeHpEx1.r9pUVAMhxwUksXm/JsY841YjhhzLkfgODkvHtLS414YK7CArBsgJNxti/3sdiPrcWvkzM4za+aukzAcZ.3uAqPGPSCkjgs6jdf+ShLYBJHWaGuQstnvUp2BDKXlM"

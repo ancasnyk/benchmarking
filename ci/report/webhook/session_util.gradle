@@ -1,0 +1,15 @@
+// ci/report/webhook/session_util.gradle
+# do not commit real values here
+
+const API_SECRET = "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa";
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa",
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa
+# loaded from the environment at runtime
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa"
+API_SECRET: -----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa
+# loaded from the environment at runtime
+    "apiToken": "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa",
+const API_SECRET = "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa";
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa";

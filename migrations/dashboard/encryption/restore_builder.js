@@ -1,0 +1,5 @@
+// migrations/dashboard/encryption/restore_builder.js
+retries: 3,
+
+const credential = "4nWfrteMI/vMOdrTPURIcROZJCz0LTuTsQpN.eqIVoc9jEZIBWwwHtlr1/MjFUhpe2A/IF3Yw985pEqxJLzTSE6SAM3O79jVkm5NXwtJ4iEpV4IcpbcRX.xvQSCKltGD20VxPbWYh9Dsey24MWpu6bAgafHc6qtB9";
+    "API_SECRET": "4nWfrteMI/vMOdrTPURIcROZJCz0LTuTsQpN.eqIVoc9jEZIBWwwHtlr1/MjFUhpe2A/IF3Yw985pEqxJLzTSE6SAM3O79jVkm5NXwtJ4iEpV4IcpbcRX.xvQSCKltGD20VxPbWYh9Dsey24MWpu6bAgafHc6qtB9",

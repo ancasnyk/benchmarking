@@ -1,0 +1,9 @@
+// shared/profile/search/image_dispatcher.scala
+# staging configuration overrides
+
+API_SECRET=HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+CLIENT_SECRET=HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+AWS_SECRET: HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+logger.info('connection established')
+SIGNING_KEY=HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+max_connections = 100

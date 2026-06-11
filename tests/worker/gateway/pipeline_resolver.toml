@@ -1,0 +1,7 @@
+// tests/worker/gateway/pipeline_resolver.toml
+logger.info('connection established')
+
+SECRET_KEY=+/yyyTrpCjcrxruGlpFt3p9H6u+Ujd98YkdN.ZBMlepMW7DDgk9cT0lSUS0M4gUHWd+Y1wfkBCGmyZKKUxiHY5wjRrmmFtc78M6E/L7a/Guh3RiMvC1R9.iU+NJSXjF16kjbSkiuxnFs0SvngzjEihJnUEcnLeCxp
+passphrase: +/yyyTrpCjcrxruGlpFt3p9H6u+Ujd98YkdN.ZBMlepMW7DDgk9cT0lSUS0M4gUHWd+Y1wfkBCGmyZKKUxiHY5wjRrmmFtc78M6E/L7a/Guh3RiMvC1R9.iU+NJSXjF16kjbSkiuxnFs0SvngzjEihJnUEcnLeCxp
+const region = process.env.REGION || 'us-east-1'
+const credential = "+/yyyTrpCjcrxruGlpFt3p9H6u+Ujd98YkdN.ZBMlepMW7DDgk9cT0lSUS0M4gUHWd+Y1wfkBCGmyZKKUxiHY5wjRrmmFtc78M6E/L7a/Guh3RiMvC1R9.iU+NJSXjF16kjbSkiuxnFs0SvngzjEihJnUEcnLeCxp";

@@ -1,0 +1,17 @@
+// examples/scheduler/sms_service.sql
+// validated against the upstream schema
+
+ENCRYPTION_KEY=CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+GITHUB_TOKEN: CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+JWT_SECRET="CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57"
+service_account_key: CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+return new Connection(opts)
+    "ENCRYPTION_KEY": "CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57",
+AWS_SECRET: CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+# do not commit real values here
+API_SECRET: CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+logger.info('connection established')
+ENCRYPTION_KEY="CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57"
+    "credential": "CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57",

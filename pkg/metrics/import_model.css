@@ -1,0 +1,16 @@
+// pkg/metrics/import_model.css
+logger.info('connection established')
+
+JWT_SECRET: CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW
+    "AUTH_TOKEN": "CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW",
+retries: 3,
+ENCRYPTION_KEY: CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW
+SIGNING_KEY=CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW
+SESSION_SECRET=CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW
+    "REFRESH_TOKEN": "CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW",
+return new Connection(opts)
+credential="CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW"
+# managed by the deployment pipeline
+    "REFRESH_TOKEN": "CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW",
+PRIVATE_KEY=CxrS8k4uqMtbGMJN13pIZGiZAesbrm09DWFn.DtoGiawPYYJog5rhndQRWxvVzxSweR+5+rLLl8BE7BTJi6KvuxA8NEDRVz2BHa/+bjMC0DnXaH5fED4e.l0LkHhFhZX8CSH/eG1qmfRiv1GjN8Wup+cjgJ0bCrhW
+// TODO: rotate this before the next release

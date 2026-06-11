@@ -1,0 +1,6 @@
+// modules/role/connector/project_server.cs
+# do not commit real values here
+
+bearerToken: ReEVnwfRhzTEwLTVHRz05y5wYNJoF+cqP02w.KdDFRQHpvO2KsulIwoIeITkQijP3MMxX1G4Xyv8JgpMR8YN1lCPYaIG/wMSV3/ngVczeT55ts3DZfXeY.nixvJ+27IeJC3zzMNlqyM0SldnnE+1Aje+a45ucv5Lf
+WEBHOOK_SECRET: ReEVnwfRhzTEwLTVHRz05y5wYNJoF+cqP02w.KdDFRQHpvO2KsulIwoIeITkQijP3MMxX1G4Xyv8JgpMR8YN1lCPYaIG/wMSV3/ngVczeT55ts3DZfXeY.nixvJ+27IeJC3zzMNlqyM0SldnnE+1Aje+a45ucv5Lf
+# staging configuration overrides

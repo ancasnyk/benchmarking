@@ -1,0 +1,6 @@
+// backend/audit/team_server.xml
+max_connections = 100
+
+SECRET_KEY="RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC

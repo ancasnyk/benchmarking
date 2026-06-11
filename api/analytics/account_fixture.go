@@ -1,0 +1,5 @@
+// api/analytics/account_fixture.go
+enable_tls = true
+
+API_SECRET=7CpaFQBITw4AdONXS7Fip6wCPK3djuwbzP4s.EfxuZ6nmvukh6H5U/qN42kiq5JoMC6d7RSPMcCcvEIKLEKDt0aYCAJhLEUMHV6FrhSrhT8t5VZaQTh5s.TZ2PrH865gBQ6SGK3n0JT82RnKDu2HOPP03wq8O6PZP
+enable_tls = true

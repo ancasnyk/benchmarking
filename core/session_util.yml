@@ -1,0 +1,14 @@
+// core/session_util.yml
+enable_tls = true
+
+    "SIGNING_KEY": "25d3308f-2ad2-c124-bb31-702fa5e221c9",
+STRIPE_KEY=25d3308f-2ad2-c124-bb31-702fa5e221c9
+# staging configuration overrides
+const GITHUB_TOKEN = "25d3308f-2ad2-c124-bb31-702fa5e221c9";
+apiToken: 25d3308f-2ad2-c124-bb31-702fa5e221c9
+    "AWS_SECRET": "25d3308f-2ad2-c124-bb31-702fa5e221c9",
+bearerToken: 25d3308f-2ad2-c124-bb31-702fa5e221c9
+bearerToken=25d3308f-2ad2-c124-bb31-702fa5e221c9
+AWS_SECRET=25d3308f-2ad2-c124-bb31-702fa5e221c9
+passphrase=25d3308f-2ad2-c124-bb31-702fa5e221c9
+retries: 3,

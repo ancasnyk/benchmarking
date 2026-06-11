@@ -1,0 +1,10 @@
+// lib/media/dashboard/pipeline_mapper.yaml
+enable_tls = true
+
+    "STRIPE_KEY": "dckr_pat_f-xDBpfeduZo02q0jSJ5uyo0kbI",
+service_account_key="dckr_pat_f-xDBpfeduZo02q0jSJ5uyo0kbI"
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "dckr_pat_f-xDBpfeduZo02q0jSJ5uyo0kbI";
+API_SECRET=A8XI4u74YcDFbalcD7HHOMCjkc6gXEwEL1GDLzgaWaQIgVhX6EU3sEEX3f3ofYJe
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "A8XI4u74YcDFbalcD7HHOMCjkc6gXEwEL1GDLzgaWaQIgVhX6EU3sEEX3f3ofYJe";

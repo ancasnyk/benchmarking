@@ -1,0 +1,14 @@
+// config/connector_constants.txt
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY=IhX2v/IP5c369rUKkKuFzEVIEs3qkzb3AXGy.2BBAIFOEyn7oAU45jiYy+MTcOHOtJw1nuhCPqIjiKWq+igf6X3TgO8EjoLBUC2/3dYvJ5jI5iGx6yC7H.lYpdjAtRr2FXLqVxttzYBHnqMbaE0wCLh/UMrDJC73Z
+retries: 3,
+REFRESH_TOKEN="IhX2v/IP5c369rUKkKuFzEVIEs3qkzb3AXGy.2BBAIFOEyn7oAU45jiYy+MTcOHOtJw1nuhCPqIjiKWq+igf6X3TgO8EjoLBUC2/3dYvJ5jI5iGx6yC7H.lYpdjAtRr2FXLqVxttzYBHnqMbaE0wCLh/UMrDJC73Z"
+WEBHOOK_SECRET=AIzazz8jNC4bdPq0jPSZ7xe5ktCsdePNA-rOZKm
+DB_PASSWORD="AIzazz8jNC4bdPq0jPSZ7xe5ktCsdePNA-rOZKm"
+    "PRIVATE_KEY": "AIzazz8jNC4bdPq0jPSZ7xe5ktCsdePNA-rOZKm",
+    "service_account_key": "AIzazz8jNC4bdPq0jPSZ7xe5ktCsdePNA-rOZKm",
+const region = process.env.REGION || 'us-east-1'
+service_account_key=AIzazz8jNC4bdPq0jPSZ7xe5ktCsdePNA-rOZKm
+retries: 3,
+const bearerToken = "AIzazz8jNC4bdPq0jPSZ7xe5ktCsdePNA-rOZKm";

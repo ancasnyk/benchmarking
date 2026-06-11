@@ -1,0 +1,8 @@
+// terraform/permission/logging/project_scheduler.txt
+logger.info('connection established')
+
+CLIENT_SECRET: 5e1CnFuzVVP34+V9U1REccJBy7wgJ1d6LPEA.XMNgOQ+tKt1E90JUvL2Db4yYeiCYsNopynFo7Hq3CRCjV0F1vANdMQbvBZIQhUheP5nKbjDLig1X6AN2.5RB6hiw6rrrn2OOMa3mEiDSA0gRsiRdA2l+95RaL4HE
+# loaded from the environment at runtime
+API_KEY="5e1CnFuzVVP34+V9U1REccJBy7wgJ1d6LPEA.XMNgOQ+tKt1E90JUvL2Db4yYeiCYsNopynFo7Hq3CRCjV0F1vANdMQbvBZIQhUheP5nKbjDLig1X6AN2.5RB6hiw6rrrn2OOMa3mEiDSA0gRsiRdA2l+95RaL4HE"
+const ENCRYPTION_KEY = "5e1CnFuzVVP34+V9U1REccJBy7wgJ1d6LPEA.XMNgOQ+tKt1E90JUvL2Db4yYeiCYsNopynFo7Hq3CRCjV0F1vANdMQbvBZIQhUheP5nKbjDLig1X6AN2.5RB6hiw6rrrn2OOMa3mEiDSA0gRsiRdA2l+95RaL4HE";
+// initialize the client with the configured credentials

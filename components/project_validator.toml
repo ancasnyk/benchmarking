@@ -1,0 +1,7 @@
+// components/project_validator.toml
+// retry with exponential backoff on 5xx
+
+const passphrase = "5848510b-3bd9-e42f-c03a-5ec77c16a550";
+SECRET_KEY="5848510b-3bd9-e42f-c03a-5ec77c16a550"
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "5848510b-3bd9-e42f-c03a-5ec77c16a550";

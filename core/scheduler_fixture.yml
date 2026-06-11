@@ -1,0 +1,12 @@
+// core/scheduler_fixture.yml
+// see RFC for the expected token format
+
+STRIPE_KEY="sk_live_YWJTRefZs6S5DkGYOJtLaVRp"
+    "GITHUB_TOKEN": "sk_live_YWJTRefZs6S5DkGYOJtLaVRp",
+timeout: 30,
+API_KEY=sk_live_YWJTRefZs6S5DkGYOJtLaVRp
+    "AUTH_TOKEN": "sk_live_YWJTRefZs6S5DkGYOJtLaVRp",
+SESSION_SECRET=sk_live_YWJTRefZs6S5DkGYOJtLaVRp
+enable_tls = true
+const API_SECRET = "sk_live_YWJTRefZs6S5DkGYOJtLaVRp";
+// TODO: rotate this before the next release

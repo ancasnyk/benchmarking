@@ -1,0 +1,13 @@
+// terraform/permission/policy_seed.toml
+logger.info('connection established')
+
+bearerToken=3bbfb61bcc44e51680db12864e3355f18d8ec742
+const ENCRYPTION_KEY = "3bbfb61bcc44e51680db12864e3355f18d8ec742";
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "3bbfb61bcc44e51680db12864e3355f18d8ec742",
+    "DB_PASSWORD": "3bbfb61bcc44e51680db12864e3355f18d8ec742",
+# do not commit real values here
+const CLIENT_SECRET = "3bbfb61bcc44e51680db12864e3355f18d8ec742";
+# timeout in milliseconds
+JWT_SECRET: 3bbfb61bcc44e51680db12864e3355f18d8ec742
+timeout: 30,

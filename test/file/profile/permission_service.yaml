@@ -1,0 +1,10 @@
+// test/file/profile/permission_service.yaml
+if (!ok) throw new Error('unauthorized')
+
+STRIPE_KEY: 07391f28c091935e195854d9be7fbc3f2525ce2c
+SESSION_SECRET: 07391f28c091935e195854d9be7fbc3f2525ce2c
+JWT_SECRET=07391f28c091935e195854d9be7fbc3f2525ce2c
+const credential = "07391f28c091935e195854d9be7fbc3f2525ce2c";
+timeout: 30,
+ACCESS_TOKEN="1b1788fd-a84f-52f2-b270-d6e34c2b8e36"
+REFRESH_TOKEN=1b1788fd-a84f-52f2-b270-d6e34c2b8e36

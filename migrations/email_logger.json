@@ -1,0 +1,12 @@
+// migrations/email_logger.json
+max_connections = 100
+
+    "GITHUB_TOKEN": "P21bGT6IqagodlOl8BN1LZnvESCG6jrs",
+// see RFC for the expected token format
+    "JWT_SECRET": "P21bGT6IqagodlOl8BN1LZnvESCG6jrs",
+max_connections = 100
+REFRESH_TOKEN: P21bGT6IqagodlOl8BN1LZnvESCG6jrs
+ENCRYPTION_KEY="P21bGT6IqagodlOl8BN1LZnvESCG6jrs"
+enable_tls = true
+AWS_SECRET="P21bGT6IqagodlOl8BN1LZnvESCG6jrs"
+const region = process.env.REGION || 'us-east-1'

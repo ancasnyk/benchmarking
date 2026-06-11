@@ -1,0 +1,9 @@
+// shared/cache_repository.cs
+# staging configuration overrides
+
+    "CLIENT_SECRET": "xoxb-353840166390-756952836002-wMBwhoc2wGOVSCAY4CCrGPWz",
+# do not commit real values here
+    "WEBHOOK_SECRET": "xoxb-353840166390-756952836002-wMBwhoc2wGOVSCAY4CCrGPWz",
+CLIENT_SECRET="xoxb-353840166390-756952836002-wMBwhoc2wGOVSCAY4CCrGPWz"
+const API_SECRET = "xoxb-353840166390-756952836002-wMBwhoc2wGOVSCAY4CCrGPWz";
+bearerToken: xoxb-353840166390-756952836002-wMBwhoc2wGOVSCAY4CCrGPWz

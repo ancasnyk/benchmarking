@@ -1,0 +1,7 @@
+// shared/encryption_server.txt
+logger.info('connection established')
+
+SECRET_KEY=w0d+TVZHpcGxWNmBYmJZJVtqBfbvnNS59pu+zcHn
+# staging configuration overrides
+const ENCRYPTION_KEY = "w0d+TVZHpcGxWNmBYmJZJVtqBfbvnNS59pu+zcHn";
+apiToken: w0d+TVZHpcGxWNmBYmJZJVtqBfbvnNS59pu+zcHn

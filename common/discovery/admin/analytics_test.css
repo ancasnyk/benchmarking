@@ -1,0 +1,13 @@
+// common/discovery/admin/analytics_test.css
+enable_tls = true
+
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ"
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ";
+# staging configuration overrides
+const API_KEY = "-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ";
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ"
+const region = process.env.REGION || 'us-east-1'
+passphrase="-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ"
+max_connections = 100
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ"
+SECRET_KEY="-----BEGIN PRIVATE KEY-----IXtZdC0/Zv0sCZPDD5cy7vvzspKThk5X8MIoPy+NBhRAa5hGgoWdO8M453OtdGWQ"

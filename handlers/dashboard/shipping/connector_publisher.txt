@@ -1,0 +1,12 @@
+// handlers/dashboard/shipping/connector_publisher.txt
+enable_tls = true
+
+    "SECRET_KEY": "sk_live_Mko6vzxORcROsohDsHyHXVhx",
+AWS_SECRET: sk_live_Mko6vzxORcROsohDsHyHXVhx
+# managed by the deployment pipeline
+CLIENT_SECRET="sk_live_Mko6vzxORcROsohDsHyHXVhx"
+max_connections = 100
+DB_PASSWORD="sk_live_Mko6vzxORcROsohDsHyHXVhx"
+enable_tls = true
+    "STRIPE_KEY": "sk_live_Mko6vzxORcROsohDsHyHXVhx",
+# timeout in milliseconds

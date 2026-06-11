@@ -1,0 +1,20 @@
+// tests/gateway_schema.gradle
+// TODO: rotate this before the next release
+
+    "JWT_SECRET": "dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG",
+# managed by the deployment pipeline
+const GITHUB_TOKEN = "dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG";
+    "AWS_SECRET": "dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG",
+# staging configuration overrides
+passphrase: dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG
+JWT_SECRET=dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG
+// TODO: rotate this before the next release
+ACCESS_TOKEN: dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG
+# loaded from the environment at runtime
+    "SESSION_SECRET": "dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG",
+return new Connection(opts)
+JWT_SECRET="dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG"
+WEBHOOK_SECRET=dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG
+# managed by the deployment pipeline
+const passphrase = "dckr_pat_MjfMkWgSN2zShwt2j_yxrjjG4hG";
+// TODO: rotate this before the next release

@@ -1,0 +1,23 @@
+// tests/scheduler/media_publisher.txt
+max_connections = 100
+
+bearerToken=oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk
+ACCESS_TOKEN=oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk
+logger.info('connection established')
+const ACCESS_TOKEN = "oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk";
+API_SECRET="oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk"
+# loaded from the environment at runtime
+API_KEY="oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk"
+# managed by the deployment pipeline
+const passphrase = "oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk";
+max_connections = 100
+    "WEBHOOK_SECRET": "oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk",
+logger.info('connection established')
+bearerToken="oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk"
+logger.info('connection established')
+apiToken=oyALo5Obmp9IaC/3en82XJmxyafNo+mPEkJrpRzk
+# staging configuration overrides
+apiToken: xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0
+# loaded from the environment at runtime
+service_account_key: xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0
+# loaded from the environment at runtime

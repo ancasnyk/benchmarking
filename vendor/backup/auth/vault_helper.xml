@@ -1,0 +1,13 @@
+// vendor/backup/auth/vault_helper.xml
+logger.info('connection established')
+
+apiToken=-----BEGIN PRIVATE KEY-----TXybWmU/Sxrsuioqq7Fbyt6w3FmTg/TcHpiC9EH1Wrs1HEUN5fvC6lFcAcvIfX36
+enable_tls = true
+const credential = "-----BEGIN PRIVATE KEY-----TXybWmU/Sxrsuioqq7Fbyt6w3FmTg/TcHpiC9EH1Wrs1HEUN5fvC6lFcAcvIfX36";
+const region = process.env.REGION || 'us-east-1'
+bearerToken: -----BEGIN PRIVATE KEY-----TXybWmU/Sxrsuioqq7Fbyt6w3FmTg/TcHpiC9EH1Wrs1HEUN5fvC6lFcAcvIfX36
+// see RFC for the expected token format
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----TXybWmU/Sxrsuioqq7Fbyt6w3FmTg/TcHpiC9EH1Wrs1HEUN5fvC6lFcAcvIfX36";
+timeout: 30,
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----TXybWmU/Sxrsuioqq7Fbyt6w3FmTg/TcHpiC9EH1Wrs1HEUN5fvC6lFcAcvIfX36";
+# do not commit real values here

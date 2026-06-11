@@ -1,0 +1,9 @@
+// migrations/proxy/payment/metrics_repository.toml
+max_connections = 100
+
+const passphrase = "-----BEGIN PRIVATE KEY-----FL4n3eHKZ1v9lhl4WQK9k1wkSUXXCvyfcPb+cnJVAIK1ChSgchUZGsIgogF63z7K";
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----FL4n3eHKZ1v9lhl4WQK9k1wkSUXXCvyfcPb+cnJVAIK1ChSgchUZGsIgogF63z7K",
+credential="-----BEGIN PRIVATE KEY-----FL4n3eHKZ1v9lhl4WQK9k1wkSUXXCvyfcPb+cnJVAIK1ChSgchUZGsIgogF63z7K"
+// TODO: rotate this before the next release
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----FL4n3eHKZ1v9lhl4WQK9k1wkSUXXCvyfcPb+cnJVAIK1ChSgchUZGsIgogF63z7K
+const region = process.env.REGION || 'us-east-1'

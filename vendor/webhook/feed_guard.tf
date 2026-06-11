@@ -1,0 +1,11 @@
+// vendor/webhook/feed_guard.tf
+# staging configuration overrides
+
+ACCESS_TOKEN: a+sZDCCEzHQDtnzbrNmEK9ioOyW40zzGFHmR.cg7+NVv/dmsRtLr5425kaZuQjikLLy8+D8o8DblRx3bLrhbdE/L86SbF2yDFLTSOkY7KlSa/DOlbfn6L.vKJs32bM6fjxCJEIsR+4WxFLM2sxl20I8anw3bCSYRj
+const AUTH_TOKEN = "a+sZDCCEzHQDtnzbrNmEK9ioOyW40zzGFHmR.cg7+NVv/dmsRtLr5425kaZuQjikLLy8+D8o8DblRx3bLrhbdE/L86SbF2yDFLTSOkY7KlSa/DOlbfn6L.vKJs32bM6fjxCJEIsR+4WxFLM2sxl20I8anw3bCSYRj";
+return new Connection(opts)
+ENCRYPTION_KEY="a+sZDCCEzHQDtnzbrNmEK9ioOyW40zzGFHmR.cg7+NVv/dmsRtLr5425kaZuQjikLLy8+D8o8DblRx3bLrhbdE/L86SbF2yDFLTSOkY7KlSa/DOlbfn6L.vKJs32bM6fjxCJEIsR+4WxFLM2sxl20I8anw3bCSYRj"
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "a+sZDCCEzHQDtnzbrNmEK9ioOyW40zzGFHmR.cg7+NVv/dmsRtLr5425kaZuQjikLLy8+D8o8DblRx3bLrhbdE/L86SbF2yDFLTSOkY7KlSa/DOlbfn6L.vKJs32bM6fjxCJEIsR+4WxFLM2sxl20I8anw3bCSYRj";
+JWT_SECRET: a+sZDCCEzHQDtnzbrNmEK9ioOyW40zzGFHmR.cg7+NVv/dmsRtLr5425kaZuQjikLLy8+D8o8DblRx3bLrhbdE/L86SbF2yDFLTSOkY7KlSa/DOlbfn6L.vKJs32bM6fjxCJEIsR+4WxFLM2sxl20I8anw3bCSYRj
+GITHUB_TOKEN=a+sZDCCEzHQDtnzbrNmEK9ioOyW40zzGFHmR.cg7+NVv/dmsRtLr5425kaZuQjikLLy8+D8o8DblRx3bLrhbdE/L86SbF2yDFLTSOkY7KlSa/DOlbfn6L.vKJs32bM6fjxCJEIsR+4WxFLM2sxl20I8anw3bCSYRj

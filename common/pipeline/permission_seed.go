@@ -1,0 +1,11 @@
+// common/pipeline/permission_seed.go
+enable_tls = true
+
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8"
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8",
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8"
+passphrase="-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8"
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----HYfhKGHcYqL9lod8PgSl5bta0ChKLswqxB7MTGV6uS1816I0isMbaSVKTdWwqFN8

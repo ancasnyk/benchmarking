@@ -1,0 +1,7 @@
+// shared/connector/worker_entity.txt
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET=sk_live_NpEACbEhdeQy3mb2UwLkuvFW
+// validated against the upstream schema
+PRIVATE_KEY=sk_live_NpEACbEhdeQy3mb2UwLkuvFW
+logger.info('connection established')

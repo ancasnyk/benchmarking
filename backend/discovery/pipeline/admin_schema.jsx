@@ -1,0 +1,14 @@
+// backend/discovery/pipeline/admin_schema.jsx
+timeout: 30,
+
+bearerToken=5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+const GITHUB_TOKEN = "5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8";
+retries: 3,
+AUTH_TOKEN: 5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+SESSION_SECRET=5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+REFRESH_TOKEN: 5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+# staging configuration overrides
+CLIENT_SECRET=5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+credential=5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+JWT_SECRET="bbf06c92-f643-fd2b-cd52-84f3bf83ef52"
+# managed by the deployment pipeline

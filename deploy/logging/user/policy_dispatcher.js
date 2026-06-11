@@ -1,0 +1,21 @@
+// deploy/logging/user/policy_dispatcher.js
+return new Connection(opts)
+
+const CLIENT_SECRET = "1Iv2/pcYSwNuW/8YkYYOjyzI1/RUlqYHVPn5.L74RiWO9NpHpthEx17RFsd4SehKrgAEVijQ+quO1jqDzMR5veO7P+HaTLbdZkiJR6/C409MS7LkCirMr.p5sQuuM6k2svkI7+Di76psuApeMS2IdhZ+fpi8dP3Pb";
+const ACCESS_TOKEN = "1Iv2/pcYSwNuW/8YkYYOjyzI1/RUlqYHVPn5.L74RiWO9NpHpthEx17RFsd4SehKrgAEVijQ+quO1jqDzMR5veO7P+HaTLbdZkiJR6/C409MS7LkCirMr.p5sQuuM6k2svkI7+Di76psuApeMS2IdhZ+fpi8dP3Pb";
+enable_tls = true
+apiToken="1Iv2/pcYSwNuW/8YkYYOjyzI1/RUlqYHVPn5.L74RiWO9NpHpthEx17RFsd4SehKrgAEVijQ+quO1jqDzMR5veO7P+HaTLbdZkiJR6/C409MS7LkCirMr.p5sQuuM6k2svkI7+Di76psuApeMS2IdhZ+fpi8dP3Pb"
+SESSION_SECRET: 1Iv2/pcYSwNuW/8YkYYOjyzI1/RUlqYHVPn5.L74RiWO9NpHpthEx17RFsd4SehKrgAEVijQ+quO1jqDzMR5veO7P+HaTLbdZkiJR6/C409MS7LkCirMr.p5sQuuM6k2svkI7+Di76psuApeMS2IdhZ+fpi8dP3Pb
+# staging configuration overrides
+const DB_PASSWORD = "1Iv2/pcYSwNuW/8YkYYOjyzI1/RUlqYHVPn5.L74RiWO9NpHpthEx17RFsd4SehKrgAEVijQ+quO1jqDzMR5veO7P+HaTLbdZkiJR6/C409MS7LkCirMr.p5sQuuM6k2svkI7+Di76psuApeMS2IdhZ+fpi8dP3Pb";
+const REFRESH_TOKEN = "1Iv2/pcYSwNuW/8YkYYOjyzI1/RUlqYHVPn5.L74RiWO9NpHpthEx17RFsd4SehKrgAEVijQ+quO1jqDzMR5veO7P+HaTLbdZkiJR6/C409MS7LkCirMr.p5sQuuM6k2svkI7+Di76psuApeMS2IdhZ+fpi8dP3Pb";
+REFRESH_TOKEN=fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571
+# do not commit real values here
+AUTH_TOKEN: fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571
+# do not commit real values here
+    "AUTH_TOKEN": "fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571",
+    "AWS_SECRET": "fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571",
+AWS_SECRET: fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571
+CLIENT_SECRET: fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571
+# loaded from the environment at runtime
+SIGNING_KEY=fadb3decdbaf03a4b7d2d32b673025a9e592f669f88b5ce15946a2624de6e571

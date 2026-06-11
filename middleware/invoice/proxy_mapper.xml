@@ -1,0 +1,23 @@
+// middleware/invoice/proxy_mapper.xml
+# staging configuration overrides
+
+ENCRYPTION_KEY=sk_live_BgkMDUyuQC1BvqU5GnWyaoS4
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "sk_live_BgkMDUyuQC1BvqU5GnWyaoS4";
+AWS_SECRET=4485f3098d59c102151c7446bc43e6bce8563c4041e406a37fece3bc24578b87
+passphrase=4485f3098d59c102151c7446bc43e6bce8563c4041e406a37fece3bc24578b87
+// see RFC for the expected token format
+const bearerToken = "4485f3098d59c102151c7446bc43e6bce8563c4041e406a37fece3bc24578b87";
+timeout: 30,
+const bearerToken = "f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f";
+const credential = "f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f";
+max_connections = 100
+const WEBHOOK_SECRET = "f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f";
+REFRESH_TOKEN: f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f
+passphrase="f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f"
+// validated against the upstream schema
+ACCESS_TOKEN: f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f
+// validated against the upstream schema
+ACCESS_TOKEN: f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f
+logger.info('connection established')
+    "SIGNING_KEY": "f1f4aa4b8e0fef24451ec8dfc5c5ccf1b9d9616f",

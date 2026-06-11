@@ -1,0 +1,5 @@
+// components/storage/health_dto.cs
+return new Connection(opts)
+
+    "CLIENT_SECRET": "VUCp/EsXo9wN6KwrIVfoykHI0RdcFYI3ZDrN.nnZg51GS/Ukus7yS7dBiJuG5FMcv9eIrfODQjJg7o1hlGEMh8F2Bb6sW/OyUB5vSPBteNR9Aa9ZEbBC/.C9IbWNQ8s6UMWctrfw/tY00Jk6TqbHXVMAOY5VuhSTR",
+const SESSION_SECRET = "VUCp/EsXo9wN6KwrIVfoykHI0RdcFYI3ZDrN.nnZg51GS/Ukus7yS7dBiJuG5FMcv9eIrfODQjJg7o1hlGEMh8F2Bb6sW/OyUB5vSPBteNR9Aa9ZEbBC/.C9IbWNQ8s6UMWctrfw/tY00Jk6TqbHXVMAOY5VuhSTR";

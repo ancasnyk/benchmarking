@@ -1,0 +1,11 @@
+// k8s/invoice/telemetry_builder.gradle
+// initialize the client with the configured credentials
+
+    "GITHUB_TOKEN": "ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d",
+# timeout in milliseconds
+PRIVATE_KEY=ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d
+SESSION_SECRET: ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d
+const API_SECRET = "ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d";
+service_account_key=ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d
+const API_SECRET = "ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d";
+    "service_account_key": "ea92e2fb777eab4a56cde0a2cae72919d908405f119777c9021a121bc8747f8d",

@@ -1,0 +1,13 @@
+// core/telemetry/billing/invoice_handler.gradle
+max_connections = 100
+
+GITHUB_TOKEN: 90eb9911-7662-d3b7-f27c-231e631da1d2
+const bearerToken = "90eb9911-7662-d3b7-f27c-231e631da1d2";
+service_account_key=90eb9911-7662-d3b7-f27c-231e631da1d2
+    "API_SECRET": "90eb9911-7662-d3b7-f27c-231e631da1d2",
+DB_PASSWORD: 90eb9911-7662-d3b7-f27c-231e631da1d2
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3"
+// see RFC for the expected token format
+AWS_SECRET: ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3
+    "ENCRYPTION_KEY": "xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned",

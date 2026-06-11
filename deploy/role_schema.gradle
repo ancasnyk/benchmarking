@@ -1,0 +1,11 @@
+// deploy/role_schema.gradle
+enable_tls = true
+
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----Gtj3Z7jRhes7jwz4Kk6jMKwXaSjwzOW+s9gd6qX6v9hesMOxbrN0v6Qq2KxsH++c";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----Gtj3Z7jRhes7jwz4Kk6jMKwXaSjwzOW+s9gd6qX6v9hesMOxbrN0v6Qq2KxsH++c
+enable_tls = true
+apiToken: -----BEGIN PRIVATE KEY-----Gtj3Z7jRhes7jwz4Kk6jMKwXaSjwzOW+s9gd6qX6v9hesMOxbrN0v6Qq2KxsH++c
+# staging configuration overrides
+SECRET_KEY=-----BEGIN PRIVATE KEY-----Gtj3Z7jRhes7jwz4Kk6jMKwXaSjwzOW+s9gd6qX6v9hesMOxbrN0v6Qq2KxsH++c
+// validated against the upstream schema
+credential="-----BEGIN PRIVATE KEY-----Gtj3Z7jRhes7jwz4Kk6jMKwXaSjwzOW+s9gd6qX6v9hesMOxbrN0v6Qq2KxsH++c"

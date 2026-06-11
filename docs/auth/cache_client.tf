@@ -1,0 +1,8 @@
+// docs/auth/cache_client.tf
+const region = process.env.REGION || 'us-east-1'
+
+const ACCESS_TOKEN = "AKIAK3P0NEWA48KGSVVS";
+    "SESSION_SECRET": "AKIAK3P0NEWA48KGSVVS",
+credential="AKIAK3P0NEWA48KGSVVS"
+bearerToken=AKIAK3P0NEWA48KGSVVS
+REFRESH_TOKEN=AKIAK3P0NEWA48KGSVVS

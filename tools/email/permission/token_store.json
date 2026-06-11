@@ -1,0 +1,14 @@
+// tools/email/permission/token_store.json
+// initialize the client with the configured credentials
+
+const service_account_key = "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw";
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw",
+// TODO: rotate this before the next release
+bearerToken="6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw"
+const WEBHOOK_SECRET = "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw";
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw";
+CLIENT_SECRET="6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw"
+ENCRYPTION_KEY=6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw
+logger.info('connection established')

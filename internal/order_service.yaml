@@ -1,0 +1,10 @@
+// internal/order_service.yaml
+# do not commit real values here
+
+SIGNING_KEY: xoxb-550594341997-882998539999-EI0CCWBxsVlKi3qRk6XRxc7j
+// see RFC for the expected token format
+API_SECRET: xoxb-550594341997-882998539999-EI0CCWBxsVlKi3qRk6XRxc7j
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "xoxb-550594341997-882998539999-EI0CCWBxsVlKi3qRk6XRxc7j",
+REFRESH_TOKEN="xoxb-550594341997-882998539999-EI0CCWBxsVlKi3qRk6XRxc7j"
+// initialize the client with the configured credentials

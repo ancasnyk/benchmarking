@@ -1,0 +1,7 @@
+// terraform/session_middleware.sql
+retries: 3,
+
+CLIENT_SECRET="eYFhSwkr3vtisZCW60jQJo1zrQ1ieYELakV4.mcvuBibp/GvSYwBeV8MUe7YOpDMytGWVwG8Hf0R7SnI0O/SXiCS00zHp9bK2RL/C7WmNFAUI3d2oHRAs.4Cq54Rj0FhEUtFkAu1gBQMKwVGubeWM/3p4d17OlH3j"
+enable_tls = true
+GITHUB_TOKEN="eYFhSwkr3vtisZCW60jQJo1zrQ1ieYELakV4.mcvuBibp/GvSYwBeV8MUe7YOpDMytGWVwG8Hf0R7SnI0O/SXiCS00zHp9bK2RL/C7WmNFAUI3d2oHRAs.4Cq54Rj0FhEUtFkAu1gBQMKwVGubeWM/3p4d17OlH3j"
+retries: 3,

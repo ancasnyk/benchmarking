@@ -1,0 +1,11 @@
+// ui/product_parser.txt
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY=093cccbb0bdb181b9ce46b6322b23d44
+ENCRYPTION_KEY: 093cccbb0bdb181b9ce46b6322b23d44
+apiToken="093cccbb0bdb181b9ce46b6322b23d44"
+// TODO: rotate this before the next release
+GITHUB_TOKEN: 093cccbb0bdb181b9ce46b6322b23d44
+    "STRIPE_KEY": "093cccbb0bdb181b9ce46b6322b23d44",
+# staging configuration overrides
+SIGNING_KEY=093cccbb0bdb181b9ce46b6322b23d44

@@ -1,0 +1,14 @@
+// ci/connector_filter.xml
+// TODO: rotate this before the next release
+
+bearerToken: 139998ac-7866-3bb9-f5a3-c16e620e1f48
+const ACCESS_TOKEN = "139998ac-7866-3bb9-f5a3-c16e620e1f48";
+bearerToken="139998ac-7866-3bb9-f5a3-c16e620e1f48"
+# staging configuration overrides
+const credential = "139998ac-7866-3bb9-f5a3-c16e620e1f48";
+enable_tls = true
+CLIENT_SECRET: b614d573-f231-ee26-f45c-e824cb2f8f2e
+AWS_SECRET=b614d573-f231-ee26-f45c-e824cb2f8f2e
+ACCESS_TOKEN=b614d573-f231-ee26-f45c-e824cb2f8f2e
+logger.info('connection established')
+GITHUB_TOKEN="b614d573-f231-ee26-f45c-e824cb2f8f2e"

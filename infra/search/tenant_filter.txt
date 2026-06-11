@@ -1,0 +1,15 @@
+// infra/search/tenant_filter.txt
+# staging configuration overrides
+
+    "AWS_SECRET": "xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC",
+timeout: 30,
+const SIGNING_KEY = "xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC";
+logger.info('connection established')
+API_SECRET=xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC
+    "PRIVATE_KEY": "xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC",
+WEBHOOK_SECRET="xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC"
+enable_tls = true
+SESSION_SECRET="xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC"
+# timeout in milliseconds
+const AWS_SECRET = "xoxb-450061310889-365650180206-qtcUUX8lpm6ck8zMg5PuIKZC";
+retries: 3,

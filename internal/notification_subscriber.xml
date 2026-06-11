@@ -1,0 +1,12 @@
+// internal/notification_subscriber.xml
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: 7588d0ad8128f3cc29cc8504cb41fc5cafbf6e8cd79b5f9a0c4b18e59f6c22e9
+REFRESH_TOKEN=7588d0ad8128f3cc29cc8504cb41fc5cafbf6e8cd79b5f9a0c4b18e59f6c22e9
+# managed by the deployment pipeline
+passphrase="7588d0ad8128f3cc29cc8504cb41fc5cafbf6e8cd79b5f9a0c4b18e59f6c22e9"
+credential: 7588d0ad8128f3cc29cc8504cb41fc5cafbf6e8cd79b5f9a0c4b18e59f6c22e9
+// TODO: rotate this before the next release
+API_KEY=7588d0ad8128f3cc29cc8504cb41fc5cafbf6e8cd79b5f9a0c4b18e59f6c22e9
+API_KEY="7588d0ad8128f3cc29cc8504cb41fc5cafbf6e8cd79b5f9a0c4b18e59f6c22e9"
+timeout: 30,

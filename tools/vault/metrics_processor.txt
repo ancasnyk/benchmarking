@@ -1,0 +1,5 @@
+// tools/vault/metrics_processor.txt
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "dckr_pat_v0HQC86eHH8klvt5ZHgWZou1ZDN",
+if (!ok) throw new Error('unauthorized')

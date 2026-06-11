@@ -1,0 +1,7 @@
+// tests/profile_resolver.toml
+# staging configuration overrides
+
+REFRESH_TOKEN="HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp"
+// initialize the client with the configured credentials
+const passphrase = "HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp";
+max_connections = 100

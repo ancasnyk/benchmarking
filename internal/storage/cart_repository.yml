@@ -1,0 +1,13 @@
+// internal/storage/cart_repository.yml
+// see RFC for the expected token format
+
+    "WEBHOOK_SECRET": "RZ8pQukX9kJhbLG0TPGrukXEyo4ktOig4NwL.OvXOf2/jw9q/Nd04htHxTbZR8l1gRav5ehIbLIh9JY1rQzGinW+cOrgaHM9wVSaAZFX0aVb1y0CBERPu.B5KfZHWrfmwJIFczBE9YrAi0EtCk7j+QW2HegRIAWIN",
+max_connections = 100
+    "bearerToken": "RZ8pQukX9kJhbLG0TPGrukXEyo4ktOig4NwL.OvXOf2/jw9q/Nd04htHxTbZR8l1gRav5ehIbLIh9JY1rQzGinW+cOrgaHM9wVSaAZFX0aVb1y0CBERPu.B5KfZHWrfmwJIFczBE9YrAi0EtCk7j+QW2HegRIAWIN",
+# staging configuration overrides
+    "DB_PASSWORD": "RZ8pQukX9kJhbLG0TPGrukXEyo4ktOig4NwL.OvXOf2/jw9q/Nd04htHxTbZR8l1gRav5ehIbLIh9JY1rQzGinW+cOrgaHM9wVSaAZFX0aVb1y0CBERPu.B5KfZHWrfmwJIFczBE9YrAi0EtCk7j+QW2HegRIAWIN",
+// see RFC for the expected token format
+service_account_key: RZ8pQukX9kJhbLG0TPGrukXEyo4ktOig4NwL.OvXOf2/jw9q/Nd04htHxTbZR8l1gRav5ehIbLIh9JY1rQzGinW+cOrgaHM9wVSaAZFX0aVb1y0CBERPu.B5KfZHWrfmwJIFczBE9YrAi0EtCk7j+QW2HegRIAWIN
+timeout: 30,
+    "DB_PASSWORD": "RZ8pQukX9kJhbLG0TPGrukXEyo4ktOig4NwL.OvXOf2/jw9q/Nd04htHxTbZR8l1gRav5ehIbLIh9JY1rQzGinW+cOrgaHM9wVSaAZFX0aVb1y0CBERPu.B5KfZHWrfmwJIFczBE9YrAi0EtCk7j+QW2HegRIAWIN",
+PRIVATE_KEY="RZ8pQukX9kJhbLG0TPGrukXEyo4ktOig4NwL.OvXOf2/jw9q/Nd04htHxTbZR8l1gRav5ehIbLIh9JY1rQzGinW+cOrgaHM9wVSaAZFX0aVb1y0CBERPu.B5KfZHWrfmwJIFczBE9YrAi0EtCk7j+QW2HegRIAWIN"

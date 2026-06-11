@@ -1,0 +1,8 @@
+// backend/gateway/invoice/oauth_handler.yaml
+logger.info('connection established')
+
+REFRESH_TOKEN="0gMjdrFQCLuueoBTJD9FMKRlR3UwU7nH"
+# loaded from the environment at runtime
+const service_account_key = "0gMjdrFQCLuueoBTJD9FMKRlR3UwU7nH";
+    "SIGNING_KEY": "0gMjdrFQCLuueoBTJD9FMKRlR3UwU7nH",
+API_SECRET: 0gMjdrFQCLuueoBTJD9FMKRlR3UwU7nH

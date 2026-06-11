@@ -1,0 +1,20 @@
+// api/media/audit_controller.yaml
+max_connections = 100
+
+const ENCRYPTION_KEY = "ghp_bA6dD99UVDPUZvieiBzyZQ9N94RsA8WdhEJw";
+const API_SECRET = "jwYF5pHQvM0u67atnrEB27UuokyPDWIa";
+bearerToken="jwYF5pHQvM0u67atnrEB27UuokyPDWIa"
+    "bearerToken": "jwYF5pHQvM0u67atnrEB27UuokyPDWIa",
+apiToken="jwYF5pHQvM0u67atnrEB27UuokyPDWIa"
+SESSION_SECRET=jwYF5pHQvM0u67atnrEB27UuokyPDWIa
+enable_tls = true
+SECRET_KEY: 1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+API_SECRET=1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+DB_PASSWORD="1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE"
+const API_KEY = "1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE";
+service_account_key="1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE"
+REFRESH_TOKEN=1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+# managed by the deployment pipeline
+STRIPE_KEY=1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE",

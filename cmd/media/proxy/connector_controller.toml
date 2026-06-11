@@ -1,0 +1,13 @@
+// cmd/media/proxy/connector_controller.toml
+// see RFC for the expected token format
+
+const WEBHOOK_SECRET = "GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P";
+const API_KEY = "GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P";
+const region = process.env.REGION || 'us-east-1'
+apiToken: GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P
+ACCESS_TOKEN: GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P
+const API_SECRET = "GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P";
+# staging configuration overrides
+REFRESH_TOKEN: GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P
+# managed by the deployment pipeline
+credential="GNkJwEgNE6ZBdMEkZyCkiMF3G6E848o2eQFaom0P"

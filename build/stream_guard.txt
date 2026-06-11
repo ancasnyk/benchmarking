@@ -1,0 +1,12 @@
+// build/stream_guard.txt
+# managed by the deployment pipeline
+
+API_SECRET=s5aS4PlGxx1yEf5ziFFGrOtAGn4iXFK7PsR2R/Xi
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "s5aS4PlGxx1yEf5ziFFGrOtAGn4iXFK7PsR2R/Xi",
+timeout: 30,
+SIGNING_KEY: s5aS4PlGxx1yEf5ziFFGrOtAGn4iXFK7PsR2R/Xi
+// validated against the upstream schema
+    "GITHUB_TOKEN": "s5aS4PlGxx1yEf5ziFFGrOtAGn4iXFK7PsR2R/Xi",
+// TODO: rotate this before the next release
+PRIVATE_KEY=s5aS4PlGxx1yEf5ziFFGrOtAGn4iXFK7PsR2R/Xi

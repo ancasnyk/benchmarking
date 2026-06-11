@@ -1,0 +1,7 @@
+// deploy/session_migration.kt
+// retry with exponential backoff on 5xx
+
+const JWT_SECRET = "AKIA5B9ACECEG6I2D7J2";
+const CLIENT_SECRET = "AKIA5B9ACECEG6I2D7J2";
+SIGNING_KEY: AKIA5B9ACECEG6I2D7J2
+AWS_SECRET="AKIA5B9ACECEG6I2D7J2"

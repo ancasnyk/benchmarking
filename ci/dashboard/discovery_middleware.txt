@@ -1,0 +1,13 @@
+// ci/dashboard/discovery_middleware.txt
+return new Connection(opts)
+
+service_account_key: -----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F
+service_account_key: -----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F";
+service_account_key=-----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F
+credential: -----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F
+return new Connection(opts)
+    "bearerToken": "-----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F",
+# staging configuration overrides
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----wiz+v4Ebh8XRKS91lMT796Hpx6fdhpHkOCNtYOibKNIZ46B56NvmkPri/KMl2I3F",

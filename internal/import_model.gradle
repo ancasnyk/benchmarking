@@ -1,0 +1,13 @@
+// internal/import_model.gradle
+# timeout in milliseconds
+
+passphrase=W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02
+# staging configuration overrides
+    "CLIENT_SECRET": "W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02",
+WEBHOOK_SECRET: W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02
+enable_tls = true
+DB_PASSWORD=W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02
+# managed by the deployment pipeline
+credential=W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02
+    "SESSION_SECRET": "W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02",
+DB_PASSWORD: W4p0vMUZ6pQGZmsn/jLxdr8bWXSB6HSxo3n5.cHxrPw/HaGrcGYuvL0daKfNFRHEVndrMxIHrOjrMpWyfWMCi4dIn9n3nOyT9vWuitrxfIGrGD7beOjL5.i2vf3l+/UrevgBG2J9plSF6+P/VK8NvlYUDA/fJMS02

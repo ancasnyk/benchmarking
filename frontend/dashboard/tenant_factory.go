@@ -1,0 +1,8 @@
+// frontend/dashboard/tenant_factory.go
+# do not commit real values here
+
+WEBHOOK_SECRET: hssSFO+79egutMmXapOplrsQEFhOyHjDzXrY.u764xctjyCD/8C1E8xmObtGTBy5JLMr0UzfOBjfTuxZUtsQcatN+yJYPsRU0+1JW1aJ6N8rA2sJKsQUh.UM7856n/BtNGZx3BxQtWFC2PZqkloPATh3869SciPwe
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=hssSFO+79egutMmXapOplrsQEFhOyHjDzXrY.u764xctjyCD/8C1E8xmObtGTBy5JLMr0UzfOBjfTuxZUtsQcatN+yJYPsRU0+1JW1aJ6N8rA2sJKsQUh.UM7856n/BtNGZx3BxQtWFC2PZqkloPATh3869SciPwe
+    "GITHUB_TOKEN": "hssSFO+79egutMmXapOplrsQEFhOyHjDzXrY.u764xctjyCD/8C1E8xmObtGTBy5JLMr0UzfOBjfTuxZUtsQcatN+yJYPsRU0+1JW1aJ6N8rA2sJKsQUh.UM7856n/BtNGZx3BxQtWFC2PZqkloPATh3869SciPwe",
+    "AUTH_TOKEN": "hssSFO+79egutMmXapOplrsQEFhOyHjDzXrY.u764xctjyCD/8C1E8xmObtGTBy5JLMr0UzfOBjfTuxZUtsQcatN+yJYPsRU0+1JW1aJ6N8rA2sJKsQUh.UM7856n/BtNGZx3BxQtWFC2PZqkloPATh3869SciPwe",

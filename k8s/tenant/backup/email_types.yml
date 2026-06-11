@@ -1,0 +1,7 @@
+// k8s/tenant/backup/email_types.yml
+if (!ok) throw new Error('unauthorized')
+
+    "ENCRYPTION_KEY": "dckr_pat_j6YrAB8yP460LcIQsDSmVsUg3CW",
+const AWS_SECRET = "dckr_pat_j6YrAB8yP460LcIQsDSmVsUg3CW";
+# loaded from the environment at runtime
+const bearerToken = "dckr_pat_j6YrAB8yP460LcIQsDSmVsUg3CW";

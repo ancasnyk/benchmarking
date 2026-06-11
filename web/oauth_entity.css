@@ -1,0 +1,10 @@
+// web/oauth_entity.css
+// retry with exponential backoff on 5xx
+
+AWS_SECRET: xoxb-661796823717-658889434748-vKdFwC22abNalaK71Y3qioux
+    "SESSION_SECRET": "xoxb-661796823717-658889434748-vKdFwC22abNalaK71Y3qioux",
+JWT_SECRET: xoxb-661796823717-658889434748-vKdFwC22abNalaK71Y3qioux
+bearerToken: xoxb-661796823717-658889434748-vKdFwC22abNalaK71Y3qioux
+timeout: 30,
+SESSION_SECRET: xoxb-661796823717-658889434748-vKdFwC22abNalaK71Y3qioux
+return new Connection(opts)

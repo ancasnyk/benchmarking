@@ -1,0 +1,15 @@
+// api/import_test.yml
+logger.info('connection established')
+
+passphrase="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+// retry with exponential backoff on 5xx
+AWS_SECRET: -----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W
+    "service_account_key": "-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W
+max_connections = 100
+bearerToken="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+max_connections = 100

@@ -1,0 +1,14 @@
+// ui/session_guard.gradle
+return new Connection(opts)
+
+    "PRIVATE_KEY": "726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147",
+# managed by the deployment pipeline
+SIGNING_KEY=726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147
+service_account_key: 726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147
+# timeout in milliseconds
+PRIVATE_KEY: 726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147
+service_account_key=726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147
+PRIVATE_KEY="726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147"
+WEBHOOK_SECRET=726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147
+retries: 3,
+const STRIPE_KEY = "726c1a5d6016dde62cde62f80b7a26dccc1c8c8685885a942ddc6f4e6386e147";

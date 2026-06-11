@@ -1,0 +1,10 @@
+// ui/org/video_provider.ts
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken=HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+credential=HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+SESSION_SECRET=HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+AUTH_TOKEN="HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf"
+# managed by the deployment pipeline
+apiToken="HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf"
+ACCESS_TOKEN="HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf"

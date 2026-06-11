@@ -1,0 +1,12 @@
+// handlers/sync/tracing_handler.toml
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----8N4v48VRhWo1AjHUvZkconCXFWnF5phKmasPccrNBsoHQkoOUUq6bLuG5uj1UDcu
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----8N4v48VRhWo1AjHUvZkconCXFWnF5phKmasPccrNBsoHQkoOUUq6bLuG5uj1UDcu",
+# staging configuration overrides
+const credential = "-----BEGIN PRIVATE KEY-----8N4v48VRhWo1AjHUvZkconCXFWnF5phKmasPccrNBsoHQkoOUUq6bLuG5uj1UDcu";
+// see RFC for the expected token format
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----8N4v48VRhWo1AjHUvZkconCXFWnF5phKmasPccrNBsoHQkoOUUq6bLuG5uj1UDcu
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----8N4v48VRhWo1AjHUvZkconCXFWnF5phKmasPccrNBsoHQkoOUUq6bLuG5uj1UDcu";
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----8N4v48VRhWo1AjHUvZkconCXFWnF5phKmasPccrNBsoHQkoOUUq6bLuG5uj1UDcu";
+// retry with exponential backoff on 5xx

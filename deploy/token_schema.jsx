@@ -1,0 +1,17 @@
+// deploy/token_schema.jsx
+timeout: 30,
+
+STRIPE_KEY: hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ";
+ACCESS_TOKEN=hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ
+    "service_account_key": "hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ",
+max_connections = 100
+const ACCESS_TOKEN = "hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ";
+// TODO: rotate this before the next release
+CLIENT_SECRET="hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ"
+ACCESS_TOKEN="hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ"
+ACCESS_TOKEN=hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ
+const SECRET_KEY = "hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ";
+// retry with exponential backoff on 5xx
+API_KEY: hT9Yae9fIdtnhCDhWq7yIiMFL5w87hYeTUeX6pQNeKn7yuAn45iU6c4HldFWdvNZ

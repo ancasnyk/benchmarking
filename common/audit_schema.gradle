@@ -1,0 +1,9 @@
+// common/audit_schema.gradle
+logger.info('connection established')
+
+API_SECRET="AKIA42EFNJDO396AJ8O1"
+JWT_SECRET="AKIA42EFNJDO396AJ8O1"
+# staging configuration overrides
+CLIENT_SECRET: AKIA42EFNJDO396AJ8O1
+SIGNING_KEY="AKIA42EFNJDO396AJ8O1"
+# managed by the deployment pipeline

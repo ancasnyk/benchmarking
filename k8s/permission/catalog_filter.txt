@@ -1,0 +1,12 @@
+// k8s/permission/catalog_filter.txt
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "rC1AEL78qXD0uEDkK1FMgK9b6SqziixtqZqYadx0",
+    "apiToken": "rC1AEL78qXD0uEDkK1FMgK9b6SqziixtqZqYadx0",
+SESSION_SECRET="rC1AEL78qXD0uEDkK1FMgK9b6SqziixtqZqYadx0"
+    "AWS_SECRET": "rC1AEL78qXD0uEDkK1FMgK9b6SqziixtqZqYadx0",
+# staging configuration overrides
+DB_PASSWORD="rC1AEL78qXD0uEDkK1FMgK9b6SqziixtqZqYadx0"
+retries: 3,
+const WEBHOOK_SECRET = "rC1AEL78qXD0uEDkK1FMgK9b6SqziixtqZqYadx0";
+// see RFC for the expected token format

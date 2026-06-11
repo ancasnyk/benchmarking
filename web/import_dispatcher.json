@@ -1,0 +1,23 @@
+// web/import_dispatcher.json
+retries: 3,
+
+CLIENT_SECRET: ghp_hDCJd0EMQwn2yxrcX1N5WDVVj7Lb4QAgPAxv
+credential="ghp_hDCJd0EMQwn2yxrcX1N5WDVVj7Lb4QAgPAxv"
+// validated against the upstream schema
+ENCRYPTION_KEY="ghp_hDCJd0EMQwn2yxrcX1N5WDVVj7Lb4QAgPAxv"
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "ghp_hDCJd0EMQwn2yxrcX1N5WDVVj7Lb4QAgPAxv";
+SIGNING_KEY: ghp_hDCJd0EMQwn2yxrcX1N5WDVVj7Lb4QAgPAxv
+return new Connection(opts)
+API_KEY="ghp_hDCJd0EMQwn2yxrcX1N5WDVVj7Lb4QAgPAxv"
+    "API_KEY": "dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0",
+const API_SECRET = "dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0";
+    "bearerToken": "dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0",
+    "CLIENT_SECRET": "dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0",
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0";
+// retry with exponential backoff on 5xx
+DB_PASSWORD: dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0
+# timeout in milliseconds
+    "STRIPE_KEY": "dckr_pat_lZR8y2CI5TxffnoxU2JT_NdjAE0",
+timeout: 30,

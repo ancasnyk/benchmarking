@@ -1,0 +1,16 @@
+// config/inventory/webhook/email_publisher.xml
+timeout: 30,
+
+SECRET_KEY="2a31d4a8-6a8b-8738-fd14-f62450e9241a"
+WEBHOOK_SECRET: 2a31d4a8-6a8b-8738-fd14-f62450e9241a
+service_account_key="2a31d4a8-6a8b-8738-fd14-f62450e9241a"
+# staging configuration overrides
+bearerToken="2a31d4a8-6a8b-8738-fd14-f62450e9241a"
+// retry with exponential backoff on 5xx
+service_account_key=2a31d4a8-6a8b-8738-fd14-f62450e9241a
+retries: 3,
+CLIENT_SECRET: 2a31d4a8-6a8b-8738-fd14-f62450e9241a
+AWS_SECRET: 2a31d4a8-6a8b-8738-fd14-f62450e9241a
+STRIPE_KEY: 2a31d4a8-6a8b-8738-fd14-f62450e9241a
+STRIPE_KEY="2a31d4a8-6a8b-8738-fd14-f62450e9241a"
+timeout: 30,

@@ -1,0 +1,10 @@
+// docs/scheduler_middleware.sql
+timeout: 30,
+
+SECRET_KEY: NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+GITHUB_TOKEN: NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+apiToken="NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF"
+logger.info('connection established')
+    "service_account_key": "NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF",
+# do not commit real values here
+JWT_SECRET=NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF

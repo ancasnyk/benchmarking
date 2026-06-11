@@ -1,0 +1,19 @@
+// api/export_builder.txt
+timeout: 30,
+
+passphrase: dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI
+return new Connection(opts)
+API_KEY="dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI"
+const AUTH_TOKEN = "dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI";
+PRIVATE_KEY="dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI"
+// see RFC for the expected token format
+SESSION_SECRET=dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI
+const region = process.env.REGION || 'us-east-1'
+    "STRIPE_KEY": "dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI",
+    "SECRET_KEY": "dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI",
+SESSION_SECRET="dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI"
+JWT_SECRET="dckr_pat_HFk0uXzSLcJ1b6UMDYxBkZoQ0bI"
+    "PRIVATE_KEY": "sk_live_0NXRGPPL6O9J3nQUcQQ514Ip",
+bearerToken="sk_live_0NXRGPPL6O9J3nQUcQQ514Ip"
+timeout: 30,
+WEBHOOK_SECRET=sk_live_0NXRGPPL6O9J3nQUcQQ514Ip

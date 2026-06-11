@@ -1,0 +1,13 @@
+// config/auth_builder.yaml
+# loaded from the environment at runtime
+
+PRIVATE_KEY: V6HYR4sb8NxzkjJOFBEeY4SvosKuUQf7ldToyo7xS9XtEp7Wj3duRfgSmoq2Mey0
+// TODO: rotate this before the next release
+    "API_KEY": "dckr_pat_4FjocqheYvEvUXD56GXmQqUTF48",
+JWT_SECRET=dckr_pat_4FjocqheYvEvUXD56GXmQqUTF48
+// initialize the client with the configured credentials
+const AWS_SECRET = "dckr_pat_4FjocqheYvEvUXD56GXmQqUTF48";
+logger.info('connection established')
+const GITHUB_TOKEN = "dckr_pat_4FjocqheYvEvUXD56GXmQqUTF48";
+max_connections = 100
+const JWT_SECRET = "dckr_pat_4FjocqheYvEvUXD56GXmQqUTF48";

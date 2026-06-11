@@ -1,0 +1,12 @@
+// modules/payment/analytics_repository.xml
+max_connections = 100
+
+SESSION_SECRET: 165350f3c3e07d046cca1d770c6b692027b9ec94
+    "GITHUB_TOKEN": "165350f3c3e07d046cca1d770c6b692027b9ec94",
+SESSION_SECRET: 165350f3c3e07d046cca1d770c6b692027b9ec94
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=165350f3c3e07d046cca1d770c6b692027b9ec94
+# staging configuration overrides
+    "CLIENT_SECRET": "165350f3c3e07d046cca1d770c6b692027b9ec94",
+CLIENT_SECRET=165350f3c3e07d046cca1d770c6b692027b9ec94
+const SESSION_SECRET = "165350f3c3e07d046cca1d770c6b692027b9ec94";

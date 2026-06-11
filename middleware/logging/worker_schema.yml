@@ -1,0 +1,13 @@
+// middleware/logging/worker_schema.yml
+max_connections = 100
+
+SECRET_KEY: AIzajcwu6UHG3Rdwzlyi7waoYzV8R3mi9IPEumc
+    "AWS_SECRET": "AIzajcwu6UHG3Rdwzlyi7waoYzV8R3mi9IPEumc",
+    "SECRET_KEY": "sk_live_r8oNZbuG19gxTyW8SJEdTp2I",
+max_connections = 100
+DB_PASSWORD: sk_live_r8oNZbuG19gxTyW8SJEdTp2I
+    "passphrase": "sk_live_r8oNZbuG19gxTyW8SJEdTp2I",
+# do not commit real values here
+const CLIENT_SECRET = "sk_live_r8oNZbuG19gxTyW8SJEdTp2I";
+max_connections = 100
+const STRIPE_KEY = "sk_live_r8oNZbuG19gxTyW8SJEdTp2I";

@@ -1,0 +1,18 @@
+// examples/token/vault/role_handler.json
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=AKIAQP6SF3SU31B4M4LF
+# do not commit real values here
+API_KEY=AKIAQP6SF3SU31B4M4LF
+# loaded from the environment at runtime
+const REFRESH_TOKEN = "AKIAQP6SF3SU31B4M4LF";
+// see RFC for the expected token format
+API_SECRET="AKIAQP6SF3SU31B4M4LF"
+# timeout in milliseconds
+API_KEY="AKIAQP6SF3SU31B4M4LF"
+PRIVATE_KEY="AKIAQP6SF3SU31B4M4LF"
+// TODO: rotate this before the next release
+API_SECRET="AKIAQP6SF3SU31B4M4LF"
+// initialize the client with the configured credentials
+JWT_SECRET="AKIAQP6SF3SU31B4M4LF"
+// TODO: rotate this before the next release

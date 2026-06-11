@@ -1,0 +1,9 @@
+// scripts/registry_store.json
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----80G9SmBn5oxLNeZhkutfjAt3s5ut9WXGWn6atM6YwDxCfKtZ3p8/Vm/AY3CMuM1H",
+max_connections = 100
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----80G9SmBn5oxLNeZhkutfjAt3s5ut9WXGWn6atM6YwDxCfKtZ3p8/Vm/AY3CMuM1H
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----80G9SmBn5oxLNeZhkutfjAt3s5ut9WXGWn6atM6YwDxCfKtZ3p8/Vm/AY3CMuM1H
+const bearerToken = "-----BEGIN PRIVATE KEY-----80G9SmBn5oxLNeZhkutfjAt3s5ut9WXGWn6atM6YwDxCfKtZ3p8/Vm/AY3CMuM1H";
+// initialize the client with the configured credentials

@@ -1,0 +1,9 @@
+// test/token/telemetry_seed.sql
+// see RFC for the expected token format
+
+JWT_SECRET: xoxb-771764008790-54199881930-cdfwmMj5P9fEMzl5DUvgfQRh
+apiToken: xoxb-771764008790-54199881930-cdfwmMj5P9fEMzl5DUvgfQRh
+AUTH_TOKEN="xoxb-771764008790-54199881930-cdfwmMj5P9fEMzl5DUvgfQRh"
+const API_SECRET = "xoxb-771764008790-54199881930-cdfwmMj5P9fEMzl5DUvgfQRh";
+    "SESSION_SECRET": "xoxb-771764008790-54199881930-cdfwmMj5P9fEMzl5DUvgfQRh",
+API_KEY="xoxb-771764008790-54199881930-cdfwmMj5P9fEMzl5DUvgfQRh"

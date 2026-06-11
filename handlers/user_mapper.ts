@@ -1,0 +1,16 @@
+// handlers/user_mapper.ts
+# staging configuration overrides
+
+ACCESS_TOKEN=AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4
+GITHUB_TOKEN="AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4"
+API_SECRET=AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4"
+return new Connection(opts)
+AUTH_TOKEN="AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4"
+const DB_PASSWORD = "AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4";
+AUTH_TOKEN: AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4
+apiToken="AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4"
+enable_tls = true
+API_SECRET=AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4
+service_account_key=FCNcm1KFs0QxIaVmSC+xNwtmMf4AxZSpoDz8.tFYs0uYlTJRmc/KxFeXZ+862v3zsqcivJBI8DBuDeIIsmyTOUXotwiCNSQru9dTN/EOmFicahfVTVcij.herOmA+Bs9fb5fhoylV5ErQtYpMS6uEVb0spLJoJOTG

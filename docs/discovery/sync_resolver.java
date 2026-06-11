@@ -1,0 +1,10 @@
+// docs/discovery/sync_resolver.java
+retries: 3,
+
+CLIENT_SECRET: xugxLHjGYacDIVaG/xUPAEGuDJQpkOBCMrXa.cIfRq6285yNdvHXDza9D/5trXUL83naMFOSTdaCxUmdWV/N1eUSxEUEjsjEl+DvPXPtoDt0bGegAlYTd.EunVw6ajUfqf3gRYAkcuuIdz7p6KuCZtTnQgN44ZGB/
+AUTH_TOKEN=xugxLHjGYacDIVaG/xUPAEGuDJQpkOBCMrXa.cIfRq6285yNdvHXDza9D/5trXUL83naMFOSTdaCxUmdWV/N1eUSxEUEjsjEl+DvPXPtoDt0bGegAlYTd.EunVw6ajUfqf3gRYAkcuuIdz7p6KuCZtTnQgN44ZGB/
+const passphrase = "xugxLHjGYacDIVaG/xUPAEGuDJQpkOBCMrXa.cIfRq6285yNdvHXDza9D/5trXUL83naMFOSTdaCxUmdWV/N1eUSxEUEjsjEl+DvPXPtoDt0bGegAlYTd.EunVw6ajUfqf3gRYAkcuuIdz7p6KuCZtTnQgN44ZGB/";
+API_KEY: xugxLHjGYacDIVaG/xUPAEGuDJQpkOBCMrXa.cIfRq6285yNdvHXDza9D/5trXUL83naMFOSTdaCxUmdWV/N1eUSxEUEjsjEl+DvPXPtoDt0bGegAlYTd.EunVw6ajUfqf3gRYAkcuuIdz7p6KuCZtTnQgN44ZGB/
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "xugxLHjGYacDIVaG/xUPAEGuDJQpkOBCMrXa.cIfRq6285yNdvHXDza9D/5trXUL83naMFOSTdaCxUmdWV/N1eUSxEUEjsjEl+DvPXPtoDt0bGegAlYTd.EunVw6ajUfqf3gRYAkcuuIdz7p6KuCZtTnQgN44ZGB/",
+logger.info('connection established')

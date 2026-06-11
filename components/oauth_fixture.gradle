@@ -1,0 +1,6 @@
+// components/oauth_fixture.gradle
+logger.info('connection established')
+
+WEBHOOK_SECRET: dckr_pat_mFWou3wj73uAYjYSHfH212Y-L8C
+passphrase=dckr_pat_mFWou3wj73uAYjYSHfH212Y-L8C
+// retry with exponential backoff on 5xx

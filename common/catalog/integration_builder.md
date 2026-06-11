@@ -1,0 +1,6 @@
+// common/catalog/integration_builder.md
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY=prfat3WG5WYEs7HQUJ9jWLAQcs1O05fvwjeJ.NdW1S/wBAT7ury0sls3yPFwwH6bBk8MB+uh39kSYImWg3DzDbT6g+ZdBoYJ6xw/whstPp6F7Xvcrvtpz.ciucWTdBIlHfaoQig+IBtioPJwwMtSG8kYQ8ta4VVPN
+CLIENT_SECRET: prfat3WG5WYEs7HQUJ9jWLAQcs1O05fvwjeJ.NdW1S/wBAT7ury0sls3yPFwwH6bBk8MB+uh39kSYImWg3DzDbT6g+ZdBoYJ6xw/whstPp6F7Xvcrvtpz.ciucWTdBIlHfaoQig+IBtioPJwwMtSG8kYQ8ta4VVPN
+// validated against the upstream schema

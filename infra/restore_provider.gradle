@@ -1,0 +1,8 @@
+// infra/restore_provider.gradle
+enable_tls = true
+
+const CLIENT_SECRET = "deef5325cb635f7d653ddd5e024ada12e3a1c7c4";
+if (!ok) throw new Error('unauthorized')
+bearerToken: deef5325cb635f7d653ddd5e024ada12e3a1c7c4
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "deef5325cb635f7d653ddd5e024ada12e3a1c7c4";

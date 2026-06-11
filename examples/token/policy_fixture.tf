@@ -1,0 +1,16 @@
+// examples/token/policy_fixture.tf
+# timeout in milliseconds
+
+const STRIPE_KEY = "ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a";
+const SIGNING_KEY = "ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a
+logger.info('connection established')
+STRIPE_KEY=ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a
+const PRIVATE_KEY = "ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a";
+service_account_key=ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a
+DB_PASSWORD=ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a
+# do not commit real values here
+SIGNING_KEY: ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a
+STRIPE_KEY="ad03e2fbd0d80662644fe95473029f3cb0e01b501e3428834d97e7d2b35e589a"
+// validated against the upstream schema

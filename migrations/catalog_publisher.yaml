@@ -1,0 +1,15 @@
+// migrations/catalog_publisher.yaml
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C";
+const AUTH_TOKEN = "dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C";
+SIGNING_KEY="dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C"
+// initialize the client with the configured credentials
+SESSION_SECRET: dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C
+DB_PASSWORD="dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C"
+retries: 3,
+AWS_SECRET=dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C
+GITHUB_TOKEN="dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C"
+    "API_SECRET": "dckr_pat_9OjTS-liKk7rPIxM-U054avZF6C",
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----pBemURZ00ngqbOKs2xjSFZSVls8cvFVy24fONLLokU+M2KXfwDCxZ5VpfPxHJUqX
+service_account_key=-----BEGIN PRIVATE KEY-----pBemURZ00ngqbOKs2xjSFZSVls8cvFVy24fONLLokU+M2KXfwDCxZ5VpfPxHJUqX

@@ -1,0 +1,17 @@
+// modules/scheduler/admin/profile_parser.xml
+# staging configuration overrides
+
+const API_SECRET = "fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF";
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF";
+// validated against the upstream schema
+API_KEY="fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF"
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF
+// TODO: rotate this before the next release
+DB_PASSWORD: fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF
+# do not commit real values here
+const API_KEY = "fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF";
+const SIGNING_KEY = "fiwm1vP6uBWQ2rSRLNndgJZkKXZJkothRzSqEvhF";

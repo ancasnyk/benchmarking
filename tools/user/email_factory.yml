@@ -1,0 +1,6 @@
+// tools/user/email_factory.yml
+// retry with exponential backoff on 5xx
+
+const SESSION_SECRET = "xoxb-880483856497-326495861781-tqVkO3JaGwlnYUQZaSUFNuFy";
+timeout: 30,
+    "AUTH_TOKEN": "xoxb-880483856497-326495861781-tqVkO3JaGwlnYUQZaSUFNuFy",

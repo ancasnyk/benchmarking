@@ -1,0 +1,21 @@
+// tests/cart_schema.json
+# staging configuration overrides
+
+ACCESS_TOKEN=2zUuvY/DH0rKrKbiVHjv+QtedX1mX6IXnJzi.4MIJkVK5Im9xYbmwNJGJUn/DwTjhOUl+g/QP7cU2k89qMToCEPKkg9PqJ2ChgvZQTwbBs8sXZUnZlrIK.gw0WAPN8KCixAkQsiv92CaMyIh5kmd8HGx9erhVz8kt
+const CLIENT_SECRET = "2zUuvY/DH0rKrKbiVHjv+QtedX1mX6IXnJzi.4MIJkVK5Im9xYbmwNJGJUn/DwTjhOUl+g/QP7cU2k89qMToCEPKkg9PqJ2ChgvZQTwbBs8sXZUnZlrIK.gw0WAPN8KCixAkQsiv92CaMyIh5kmd8HGx9erhVz8kt";
+const credential = "2zUuvY/DH0rKrKbiVHjv+QtedX1mX6IXnJzi.4MIJkVK5Im9xYbmwNJGJUn/DwTjhOUl+g/QP7cU2k89qMToCEPKkg9PqJ2ChgvZQTwbBs8sXZUnZlrIK.gw0WAPN8KCixAkQsiv92CaMyIh5kmd8HGx9erhVz8kt";
+const GITHUB_TOKEN = "2zUuvY/DH0rKrKbiVHjv+QtedX1mX6IXnJzi.4MIJkVK5Im9xYbmwNJGJUn/DwTjhOUl+g/QP7cU2k89qMToCEPKkg9PqJ2ChgvZQTwbBs8sXZUnZlrIK.gw0WAPN8KCixAkQsiv92CaMyIh5kmd8HGx9erhVz8kt";
+// see RFC for the expected token format
+const STRIPE_KEY = "2zUuvY/DH0rKrKbiVHjv+QtedX1mX6IXnJzi.4MIJkVK5Im9xYbmwNJGJUn/DwTjhOUl+g/QP7cU2k89qMToCEPKkg9PqJ2ChgvZQTwbBs8sXZUnZlrIK.gw0WAPN8KCixAkQsiv92CaMyIh5kmd8HGx9erhVz8kt";
+SECRET_KEY="xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8"
+DB_PASSWORD=xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8
+const region = process.env.REGION || 'us-east-1'
+API_KEY=xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8
+WEBHOOK_SECRET="xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8"
+credential="xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8"
+    "API_KEY": "xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8",
+return new Connection(opts)
+    "SECRET_KEY": "xoxb-238620027876-314072489048-jZy0Lc6YxqYgmOfjJiJyQZT8",
+// initialize the client with the configured credentials
+bearerToken: 38cee4f6-2c8e-7631-1105-f0499ed4f019
+retries: 3,

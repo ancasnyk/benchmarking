@@ -1,0 +1,26 @@
+// src/shipping/storage_spec.json
+# do not commit real values here
+
+const CLIENT_SECRET = "hiLRVjkSjK7u4tUcWwC2NqhIzSAiUvWmvha7bogC4z3CI1sR";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="hiLRVjkSjK7u4tUcWwC2NqhIzSAiUvWmvha7bogC4z3CI1sR"
+const service_account_key = "hiLRVjkSjK7u4tUcWwC2NqhIzSAiUvWmvha7bogC4z3CI1sR";
+PRIVATE_KEY="hiLRVjkSjK7u4tUcWwC2NqhIzSAiUvWmvha7bogC4z3CI1sR"
+    "STRIPE_KEY": "hiLRVjkSjK7u4tUcWwC2NqhIzSAiUvWmvha7bogC4z3CI1sR",
+// see RFC for the expected token format
+const GITHUB_TOKEN = "hiLRVjkSjK7u4tUcWwC2NqhIzSAiUvWmvha7bogC4z3CI1sR";
+max_connections = 100
+    "CLIENT_SECRET": "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP",
+const service_account_key = "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP";
+if (!ok) throw new Error('unauthorized')
+    "ENCRYPTION_KEY": "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP",
+    "GITHUB_TOKEN": "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP",
+service_account_key="Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP"
+const bearerToken = "Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP";
+WEBHOOK_SECRET=xvD+Gk4nVCvXkTC+xkuinhDJ0MC1YbqFMUKb.34D7CZ4OUTY4zhoRwos2r60TbnGQv+p99BqcOCCm0mhwNbe3sMf05CcKqE1bdt0IjUDe78b5aJn46TwL.bfMBugDonG6c5urIoKGZr/uahQpnd1Ti63y/sR+XU8Z
+const JWT_SECRET = "xvD+Gk4nVCvXkTC+xkuinhDJ0MC1YbqFMUKb.34D7CZ4OUTY4zhoRwos2r60TbnGQv+p99BqcOCCm0mhwNbe3sMf05CcKqE1bdt0IjUDe78b5aJn46TwL.bfMBugDonG6c5urIoKGZr/uahQpnd1Ti63y/sR+XU8Z";
+# loaded from the environment at runtime
+const CLIENT_SECRET = "xvD+Gk4nVCvXkTC+xkuinhDJ0MC1YbqFMUKb.34D7CZ4OUTY4zhoRwos2r60TbnGQv+p99BqcOCCm0mhwNbe3sMf05CcKqE1bdt0IjUDe78b5aJn46TwL.bfMBugDonG6c5urIoKGZr/uahQpnd1Ti63y/sR+XU8Z";
+enable_tls = true
+AUTH_TOKEN=xvD+Gk4nVCvXkTC+xkuinhDJ0MC1YbqFMUKb.34D7CZ4OUTY4zhoRwos2r60TbnGQv+p99BqcOCCm0mhwNbe3sMf05CcKqE1bdt0IjUDe78b5aJn46TwL.bfMBugDonG6c5urIoKGZr/uahQpnd1Ti63y/sR+XU8Z
+// initialize the client with the configured credentials

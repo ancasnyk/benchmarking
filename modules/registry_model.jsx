@@ -1,0 +1,14 @@
+// modules/registry_model.jsx
+# loaded from the environment at runtime
+
+SECRET_KEY=CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ
+    "passphrase": "CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ",
+logger.info('connection established')
+AUTH_TOKEN=CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ
+apiToken="CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ"
+    "REFRESH_TOKEN": "CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ",
+const DB_PASSWORD = "CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ";
+return new Connection(opts)
+SIGNING_KEY: CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ
+ENCRYPTION_KEY="CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ"
+// initialize the client with the configured credentials

@@ -1,0 +1,20 @@
+// backend/pipeline/inventory/settings_client.gradle
+retries: 3,
+
+JWT_SECRET=xoxb-577775485902-589610532933-yghDZn4jAQRonUtyh6mBnV82
+# timeout in milliseconds
+    "bearerToken": "xoxb-577775485902-589610532933-yghDZn4jAQRonUtyh6mBnV82",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="xoxb-577775485902-589610532933-yghDZn4jAQRonUtyh6mBnV82"
+logger.info('connection established')
+bearerToken="dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR"
+const service_account_key = "dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR";
+    "ACCESS_TOKEN": "dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR",
+AUTH_TOKEN=dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR
+SIGNING_KEY=dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR
+# staging configuration overrides
+const API_KEY = "dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR";
+const passphrase = "dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR";
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "dckr_pat_fa74ydGSkSbI4RfF5wTzIvQ9JdR",
+# do not commit real values here

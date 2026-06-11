@@ -1,0 +1,12 @@
+// terraform/integration/proxy/connector_schema.json
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo
+apiToken=ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo
+SESSION_SECRET="ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo"
+JWT_SECRET=ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo
+passphrase="ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo"
+# loaded from the environment at runtime
+SECRET_KEY: ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo

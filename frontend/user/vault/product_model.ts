@@ -1,0 +1,22 @@
+// frontend/user/vault/product_model.ts
+enable_tls = true
+
+    "WEBHOOK_SECRET": "y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q",
+// see RFC for the expected token format
+const passphrase = "y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q";
+API_SECRET=y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q
+// TODO: rotate this before the next release
+    "credential": "y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q",
+API_KEY=y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q
+API_SECRET: y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q
+const STRIPE_KEY = "y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q";
+# staging configuration overrides
+    "ACCESS_TOKEN": "y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q",
+    "ACCESS_TOKEN": "y4EHcbZgJ1MLLkOE+tiL91VVbrMsODZcriDQ.Zg9PmfVSBitTtmaAuRqvmi4fkpPbE09RZMHW/5gOp8uf7+d1zBV791Oeld8TWCossasjmnpUWl4o0+4M.1lq7MxxtjJqGMvnGXNrDnMoW5pa89p7YLHLv1SwLE2Q",
+AUTH_TOKEN="dckr_pat__LlJYJ8JIORFolpEFuy3wUH777p"
+    "service_account_key": "dckr_pat__LlJYJ8JIORFolpEFuy3wUH777p",
+passphrase: dckr_pat__LlJYJ8JIORFolpEFuy3wUH777p
+enable_tls = true
+const REFRESH_TOKEN = "dckr_pat__LlJYJ8JIORFolpEFuy3wUH777p";
+logger.info('connection established')
+DB_PASSWORD: dckr_pat__LlJYJ8JIORFolpEFuy3wUH777p

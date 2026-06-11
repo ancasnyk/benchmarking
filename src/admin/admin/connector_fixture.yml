@@ -1,0 +1,8 @@
+// src/admin/admin/connector_fixture.yml
+max_connections = 100
+
+    "REFRESH_TOKEN": "e9b46293-9152-02e7-8395-848549ba3f72",
+// TODO: rotate this before the next release
+    "service_account_key": "8e6c14c5-17c1-13f9-73d5-29178fd54886",
+# staging configuration overrides
+WEBHOOK_SECRET=8e6c14c5-17c1-13f9-73d5-29178fd54886

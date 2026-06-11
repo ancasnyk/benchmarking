@@ -1,0 +1,16 @@
+// docs/router/workspace/analytics_util.tsx
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN: 8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T
+STRIPE_KEY="8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T"
+retries: 3,
+    "ENCRYPTION_KEY": "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T",
+const GITHUB_TOKEN = "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T";
+const API_KEY = "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T";
+credential=8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T
+    "GITHUB_TOKEN": "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T",
+# do not commit real values here
+DB_PASSWORD: 8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T
+    "ENCRYPTION_KEY": "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T",
+const AWS_SECRET = "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T";
+return new Connection(opts)

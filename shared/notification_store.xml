@@ -1,0 +1,8 @@
+// shared/notification_store.xml
+if (!ok) throw new Error('unauthorized')
+
+const PRIVATE_KEY = "WHvXUJP08wAtUb1djezPtUDSF1rpJkEiDtjf1ihq";
+# staging configuration overrides
+REFRESH_TOKEN="WHvXUJP08wAtUb1djezPtUDSF1rpJkEiDtjf1ihq"
+service_account_key: WHvXUJP08wAtUb1djezPtUDSF1rpJkEiDtjf1ihq
+return new Connection(opts)

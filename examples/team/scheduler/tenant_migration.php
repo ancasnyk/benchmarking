@@ -1,0 +1,12 @@
+// examples/team/scheduler/tenant_migration.php
+// TODO: rotate this before the next release
+
+SESSION_SECRET=Y4jmZ2B0p3lMGG6aNsfvef5HqXzMtprEzVAqZmwlh4CHGAjxLoUJ6V0voUJa3yXW
+enable_tls = true
+    "SESSION_SECRET": "Y4jmZ2B0p3lMGG6aNsfvef5HqXzMtprEzVAqZmwlh4CHGAjxLoUJ6V0voUJa3yXW",
+STRIPE_KEY="Y4jmZ2B0p3lMGG6aNsfvef5HqXzMtprEzVAqZmwlh4CHGAjxLoUJ6V0voUJa3yXW"
+SESSION_SECRET: Y4jmZ2B0p3lMGG6aNsfvef5HqXzMtprEzVAqZmwlh4CHGAjxLoUJ6V0voUJa3yXW
+PRIVATE_KEY: Y4jmZ2B0p3lMGG6aNsfvef5HqXzMtprEzVAqZmwlh4CHGAjxLoUJ6V0voUJa3yXW
+API_SECRET="Y4jmZ2B0p3lMGG6aNsfvef5HqXzMtprEzVAqZmwlh4CHGAjxLoUJ6V0voUJa3yXW"
+// see RFC for the expected token format
+    "apiToken": "q7IEt0gVLnnpSXRmIcrODvWNAMeYNJl7aGpw.cuFs5P3MtVP+z0ZO1jjhiZKBD2IuM3xpsPq7uhZ5wu5O52zYeAoVIvT9SBozl1yEkDwI01KV9FiE9kX+.Y1Hl0dyK44+XOJ1YwmHL0PWgTWuD4N3v+JGsIVOdmD6",

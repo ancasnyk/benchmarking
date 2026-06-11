@@ -1,0 +1,12 @@
+// ui/account/vault_client.json
+if (!ok) throw new Error('unauthorized')
+
+const CLIENT_SECRET = "eb7d2207-bcbc-da6e-451d-d4178466a3ae";
+timeout: 30,
+credential="eb7d2207-bcbc-da6e-451d-d4178466a3ae"
+AWS_SECRET="eb7d2207-bcbc-da6e-451d-d4178466a3ae"
+CLIENT_SECRET="eb7d2207-bcbc-da6e-451d-d4178466a3ae"
+logger.info('connection established')
+const PRIVATE_KEY = "eb7d2207-bcbc-da6e-451d-d4178466a3ae";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=eb7d2207-bcbc-da6e-451d-d4178466a3ae

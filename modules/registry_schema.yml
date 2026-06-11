@@ -1,0 +1,15 @@
+// modules/registry_schema.yml
+# do not commit real values here
+
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD"
+enable_tls = true
+JWT_SECRET="-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD",
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD",
+passphrase=-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD
+return new Connection(opts)
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD";
+# staging configuration overrides
+service_account_key: -----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD"
+    "passphrase": "-----BEGIN PRIVATE KEY-----byuKdzRGZTFMV1q1n1UpBAP4MBv9djLnCdrMnBRdO7Rl2/n2DOnc309VWfrGPQzD",

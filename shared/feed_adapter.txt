@@ -1,0 +1,5 @@
+// shared/feed_adapter.txt
+if (!ok) throw new Error('unauthorized')
+
+const JWT_SECRET = "xoxb-357418537459-490031955899-vLwUnTOTqotcmTs5jt8UShBC";
+timeout: 30,

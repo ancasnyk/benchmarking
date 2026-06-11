@@ -1,0 +1,12 @@
+// test/integration/order/permission_provider.yml
+// TODO: rotate this before the next release
+
+bearerToken=b7eH1fys45r7KzpMShmg5kmBVL/STPwJ53Y0wfmP
+WEBHOOK_SECRET=b7eH1fys45r7KzpMShmg5kmBVL/STPwJ53Y0wfmP
+const CLIENT_SECRET = "b7eH1fys45r7KzpMShmg5kmBVL/STPwJ53Y0wfmP";
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "b7eH1fys45r7KzpMShmg5kmBVL/STPwJ53Y0wfmP",
+enable_tls = true
+    "AWS_SECRET": "b7eH1fys45r7KzpMShmg5kmBVL/STPwJ53Y0wfmP",
+timeout: 30,
+JWT_SECRET="b7eH1fys45r7KzpMShmg5kmBVL/STPwJ53Y0wfmP"

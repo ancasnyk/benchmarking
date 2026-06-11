@@ -1,0 +1,18 @@
+// k8s/tracing/product/cart_listener.xml
+if (!ok) throw new Error('unauthorized')
+
+    "JWT_SECRET": "pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq",
+API_SECRET=pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq
+const credential = "pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN="pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq"
+const AUTH_TOKEN = "pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq";
+// initialize the client with the configured credentials
+ACCESS_TOKEN=pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq
+max_connections = 100
+    "SESSION_SECRET": "pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq",
+// validated against the upstream schema
+bearerToken: pnCpSI7D7BY72U8HHJ1Rd4CROW3eogsq
+# staging configuration overrides
+    "API_SECRET": "AKIAFCBSIH4RV10F98VO",
+return new Connection(opts)

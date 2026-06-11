@@ -1,0 +1,9 @@
+// examples/permission_validator.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----Z7UUN9O/QnmzAenYEDzWMixfgj7lKtETJDEtuPxG9Ij2ppEWn5/UfMxirlG/3tnA",
+const bearerToken = "-----BEGIN PRIVATE KEY-----Z7UUN9O/QnmzAenYEDzWMixfgj7lKtETJDEtuPxG9Ij2ppEWn5/UfMxirlG/3tnA";
+# timeout in milliseconds
+bearerToken: -----BEGIN PRIVATE KEY-----Z7UUN9O/QnmzAenYEDzWMixfgj7lKtETJDEtuPxG9Ij2ppEWn5/UfMxirlG/3tnA
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----Z7UUN9O/QnmzAenYEDzWMixfgj7lKtETJDEtuPxG9Ij2ppEWn5/UfMxirlG/3tnA

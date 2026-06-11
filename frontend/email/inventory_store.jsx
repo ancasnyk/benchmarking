@@ -1,0 +1,13 @@
+// frontend/email/inventory_store.jsx
+// TODO: rotate this before the next release
+
+const passphrase = "4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4";
+API_KEY=4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4
+REFRESH_TOKEN=4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4
+ENCRYPTION_KEY=4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4
+// see RFC for the expected token format
+GITHUB_TOKEN=4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4
+SIGNING_KEY="4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4"
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4",
+WEBHOOK_SECRET: 4cb3365e6c80a1e07ecb5cc4abaaf3c838afb9439d17bcac91c5445643407eb4

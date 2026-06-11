@@ -1,0 +1,5 @@
+// web/dashboard_middleware.tsx
+max_connections = 100
+
+const STRIPE_KEY = "WGX0JQUpd0icsZ+LAIbOMJQ7n3Vg1xmdCtmx.eD7xRyNTrsJz7WfWshnPOQ2XjAlveFXij+e1cQiywjspkeiFwlliCWavcN6yxhli5RX+2FPwPhvC7LSv.A2pnjCSgH+QgwtpBTNbm08mbzmWi4A7PksQEaw8CjME";
+passphrase="WGX0JQUpd0icsZ+LAIbOMJQ7n3Vg1xmdCtmx.eD7xRyNTrsJz7WfWshnPOQ2XjAlveFXij+e1cQiywjspkeiFwlliCWavcN6yxhli5RX+2FPwPhvC7LSv.A2pnjCSgH+QgwtpBTNbm08mbzmWi4A7PksQEaw8CjME"

@@ -1,0 +1,13 @@
+// deploy/profile_errors.go
+logger.info('connection established')
+
+API_KEY=xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR
+# loaded from the environment at runtime
+STRIPE_KEY: xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR"
+ACCESS_TOKEN: xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR
+    "passphrase": "xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR",
+const DB_PASSWORD = "xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR";
+# do not commit real values here
+PRIVATE_KEY=xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR

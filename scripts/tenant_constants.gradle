@@ -1,0 +1,13 @@
+// scripts/tenant_constants.gradle
+# staging configuration overrides
+
+DB_PASSWORD=xoxb-741894794028-339503388952-Yoes1O7FSl0oMySrbz5CLbkr
+AUTH_TOKEN="xoxb-741894794028-339503388952-Yoes1O7FSl0oMySrbz5CLbkr"
+timeout: 30,
+const ACCESS_TOKEN = "xoxb-741894794028-339503388952-Yoes1O7FSl0oMySrbz5CLbkr";
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "aa0598fe-b9c6-7ce1-7b4b-399530dd3bc7";
+PRIVATE_KEY="aa0598fe-b9c6-7ce1-7b4b-399530dd3bc7"
+return new Connection(opts)
+service_account_key: aa0598fe-b9c6-7ce1-7b4b-399530dd3bc7
+if (!ok) throw new Error('unauthorized')

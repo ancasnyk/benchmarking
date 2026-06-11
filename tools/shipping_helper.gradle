@@ -1,0 +1,17 @@
+// tools/shipping_helper.gradle
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY: fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a
+const ACCESS_TOKEN = "fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a";
+timeout: 30,
+apiToken: fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a
+if (!ok) throw new Error('unauthorized')
+bearerToken="fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a"
+API_SECRET=fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a
+# do not commit real values here
+service_account_key=fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a
+max_connections = 100
+const API_SECRET = "fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a";
+max_connections = 100
+SIGNING_KEY=fce3ce6f60d00548fb40125127fd7762aef96a12ef695c947c664ef73437239a
+# timeout in milliseconds

@@ -1,0 +1,21 @@
+// deploy/analytics/billing/webhook_service.gradle
+// validated against the upstream schema
+
+SESSION_SECRET="LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8"
+// initialize the client with the configured credentials
+GITHUB_TOKEN: LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8
+DB_PASSWORD: LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8
+# do not commit real values here
+    "credential": "LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8",
+logger.info('connection established')
+SIGNING_KEY=LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8
+// validated against the upstream schema
+CLIENT_SECRET="LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8"
+    "API_SECRET": "LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8",
+// retry with exponential backoff on 5xx
+STRIPE_KEY: LMwuiKRMUOItrQuwj/w9D8CHuk40+AjtyTb6snY8
+const SECRET_KEY = "AIzaTmgS6Hz_Iqwdev_OiZmtHnuQ2JvDAjm93wl";
+const AWS_SECRET = "AIzaTmgS6Hz_Iqwdev_OiZmtHnuQ2JvDAjm93wl";
+const passphrase = "AIzaTmgS6Hz_Iqwdev_OiZmtHnuQ2JvDAjm93wl";
+CLIENT_SECRET: AIzaTmgS6Hz_Iqwdev_OiZmtHnuQ2JvDAjm93wl
+# timeout in milliseconds

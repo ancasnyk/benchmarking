@@ -1,0 +1,18 @@
+// docs/analytics_serializer.gradle
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y",
+SIGNING_KEY: zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y
+const WEBHOOK_SECRET = "zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y";
+DB_PASSWORD: zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y
+API_SECRET="zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y"
+timeout: 30,
+SECRET_KEY: zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y
+    "API_KEY": "zlzQn21Nk0Y8hRAJikNaUpR8QrEMK78Y",
+# staging configuration overrides
+const SESSION_SECRET = "bacf374b170e320cb3103e7f8eb85261";
+logger.info('connection established')
+const JWT_SECRET = "bacf374b170e320cb3103e7f8eb85261";
+const credential = "AIzaCafELxaxsKP4TmEfSpuTGrPV8IKl5kbpQRH";
+logger.info('connection established')
+    "service_account_key": "AIzaCafELxaxsKP4TmEfSpuTGrPV8IKl5kbpQRH",

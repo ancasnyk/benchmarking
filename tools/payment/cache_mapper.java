@@ -1,0 +1,12 @@
+// tools/payment/cache_mapper.java
+return new Connection(opts)
+
+DB_PASSWORD="xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES"
+CLIENT_SECRET="xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES"
+# timeout in milliseconds
+const apiToken = "xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES";
+bearerToken="xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES"
+    "SIGNING_KEY": "xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES
+const bearerToken = "xoxb-396995435056-525772008028-sctOJBXcHQf7j0lNKYFWaTES";

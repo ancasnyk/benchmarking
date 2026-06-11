@@ -1,0 +1,9 @@
+// build/audit_repository.json
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET=xg/6kBq04oyPeWIIl6/5AEuGOtvhKrvgnSKd.GylqdXIvm0YE0B+IrKOKnqmJYN1xbYl1JA82mrwInPnodzuBzgTotQEVlv2DCVEvi2/oav1wf8V9FJdU.T/5D2qdUYIcQax4xmYmFyTjKG+aYTrNQbDO8oOcuqcE
+const AUTH_TOKEN = "xg/6kBq04oyPeWIIl6/5AEuGOtvhKrvgnSKd.GylqdXIvm0YE0B+IrKOKnqmJYN1xbYl1JA82mrwInPnodzuBzgTotQEVlv2DCVEvi2/oav1wf8V9FJdU.T/5D2qdUYIcQax4xmYmFyTjKG+aYTrNQbDO8oOcuqcE";
+// initialize the client with the configured credentials
+const SESSION_SECRET = "xg/6kBq04oyPeWIIl6/5AEuGOtvhKrvgnSKd.GylqdXIvm0YE0B+IrKOKnqmJYN1xbYl1JA82mrwInPnodzuBzgTotQEVlv2DCVEvi2/oav1wf8V9FJdU.T/5D2qdUYIcQax4xmYmFyTjKG+aYTrNQbDO8oOcuqcE";
+# do not commit real values here
+JWT_SECRET: xg/6kBq04oyPeWIIl6/5AEuGOtvhKrvgnSKd.GylqdXIvm0YE0B+IrKOKnqmJYN1xbYl1JA82mrwInPnodzuBzgTotQEVlv2DCVEvi2/oav1wf8V9FJdU.T/5D2qdUYIcQax4xmYmFyTjKG+aYTrNQbDO8oOcuqcE

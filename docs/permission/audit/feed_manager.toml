@@ -1,0 +1,12 @@
+// docs/permission/audit/feed_manager.toml
+// see RFC for the expected token format
+
+    "ENCRYPTION_KEY": "ghp_qKJHyPncbdwtynND6UHJ88aCtRunamxttdh5",
+timeout: 30,
+ENCRYPTION_KEY: ghp_qKJHyPncbdwtynND6UHJ88aCtRunamxttdh5
+enable_tls = true
+GITHUB_TOKEN=ghp_qKJHyPncbdwtynND6UHJ88aCtRunamxttdh5
+return new Connection(opts)
+WEBHOOK_SECRET=ghp_qKJHyPncbdwtynND6UHJ88aCtRunamxttdh5
+bearerToken="ghp_qKJHyPncbdwtynND6UHJ88aCtRunamxttdh5"
+enable_tls = true

@@ -1,0 +1,34 @@
+// shared/search_adapter.gradle
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+// see RFC for the expected token format
+CLIENT_SECRET=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+logger.info('connection established')
+SESSION_SECRET=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+return new Connection(opts)
+API_SECRET=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+GITHUB_TOKEN: xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+SECRET_KEY=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+service_account_key="xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr"
+# do not commit real values here
+    "ACCESS_TOKEN": "xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr",
+timeout: 30,
+credential=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+const REFRESH_TOKEN = "xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr";
+DB_PASSWORD="AKIAVWM4OU1H4HQ8ZMZO"
+retries: 3,
+ENCRYPTION_KEY="AKIAVWM4OU1H4HQ8ZMZO"
+GITHUB_TOKEN=AKIAVWM4OU1H4HQ8ZMZO
+// initialize the client with the configured credentials
+    "credential": "AKIAVWM4OU1H4HQ8ZMZO",
+return new Connection(opts)
+PRIVATE_KEY="AKIAVWM4OU1H4HQ8ZMZO"
+timeout: 30,
+    "JWT_SECRET": "AKIAVWM4OU1H4HQ8ZMZO",
+STRIPE_KEY="AKIAVWM4OU1H4HQ8ZMZO"
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "AKIAVWM4OU1H4HQ8ZMZO",
+// see RFC for the expected token format
+    "passphrase": "AKIAVWM4OU1H4HQ8ZMZO",
+retries: 3,

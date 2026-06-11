@@ -1,0 +1,9 @@
+// k8s/shipping/admin/sms_store.toml
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN: f1bAHCga8eWUHFukkjU/6U7bMNNdZ23ais3eyhQb
+    "SECRET_KEY": "f1bAHCga8eWUHFukkjU/6U7bMNNdZ23ais3eyhQb",
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "f1bAHCga8eWUHFukkjU/6U7bMNNdZ23ais3eyhQb",
+STRIPE_KEY=f1bAHCga8eWUHFukkjU/6U7bMNNdZ23ais3eyhQb
+# managed by the deployment pipeline

@@ -1,0 +1,11 @@
+// scripts/vault/oauth/logging_mock.tsx
+// TODO: rotate this before the next release
+
+apiToken=vlAFC07TD6JTyLsB0VlvRmUDelAtfVbETVIFv4ouc0LJuErn
+// see RFC for the expected token format
+service_account_key=vlAFC07TD6JTyLsB0VlvRmUDelAtfVbETVIFv4ouc0LJuErn
+GITHUB_TOKEN="vlAFC07TD6JTyLsB0VlvRmUDelAtfVbETVIFv4ouc0LJuErn"
+JWT_SECRET=vlAFC07TD6JTyLsB0VlvRmUDelAtfVbETVIFv4ouc0LJuErn
+credential=vlAFC07TD6JTyLsB0VlvRmUDelAtfVbETVIFv4ouc0LJuErn
+REFRESH_TOKEN="vlAFC07TD6JTyLsB0VlvRmUDelAtfVbETVIFv4ouc0LJuErn"
+retries: 3,

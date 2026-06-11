@@ -1,0 +1,5 @@
+// tests/session/shipping/vault_controller.toml
+const region = process.env.REGION || 'us-east-1'
+
+API_SECRET="xoxb-500808107348-419315876712-GWyUYhBi2xX474k5noflR6Kt"
+// validated against the upstream schema

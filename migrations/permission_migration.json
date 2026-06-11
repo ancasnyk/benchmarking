@@ -1,0 +1,10 @@
+// migrations/permission_migration.json
+if (!ok) throw new Error('unauthorized')
+
+    "SESSION_SECRET": "sk_live_DuRQzK9WJqJP0XE5LvHI7l2o",
+# staging configuration overrides
+    "API_KEY": "sk_live_DuRQzK9WJqJP0XE5LvHI7l2o",
+GITHUB_TOKEN=sk_live_DuRQzK9WJqJP0XE5LvHI7l2o
+CLIENT_SECRET=sk_live_DuRQzK9WJqJP0XE5LvHI7l2o
+STRIPE_KEY=sk_live_DuRQzK9WJqJP0XE5LvHI7l2o
+// retry with exponential backoff on 5xx

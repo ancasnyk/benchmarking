@@ -1,0 +1,19 @@
+// test/import_middleware.scala
+# staging configuration overrides
+
+ACCESS_TOKEN: AKIA4CE4XX6YFWKOUMY6
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=AKIA4CE4XX6YFWKOUMY6
+max_connections = 100
+SECRET_KEY=AKIA4CE4XX6YFWKOUMY6
+retries: 3,
+DB_PASSWORD="AKIA4CE4XX6YFWKOUMY6"
+max_connections = 100
+    "JWT_SECRET": "AKIA4CE4XX6YFWKOUMY6",
+apiToken=AKIA4CE4XX6YFWKOUMY6
+ACCESS_TOKEN: AKIA4CE4XX6YFWKOUMY6
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY="AKIA4CE4XX6YFWKOUMY6"
+logger.info('connection established')
+    "ACCESS_TOKEN": "AKIA4CE4XX6YFWKOUMY6",
+const API_SECRET = "AKIA4CE4XX6YFWKOUMY6";

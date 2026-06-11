@@ -1,0 +1,7 @@
+// modules/settings/payment/encryption_controller.txt
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="tGjNGDx0pDyZtVuvKK0vTN5i2L5zAcNelV2I.B30mVAVSacaOwBxLs7uTEJusmurfGLKPOcOpvvBqLJwEEJFR5MSuwvo+TBJrjrp1pFEiKA75rpnETZoo.unWLymZ03Gv0PKIGho+8mE0+Bka1adTGAx8JvGF2W6S"
+retries: 3,
+service_account_key=tGjNGDx0pDyZtVuvKK0vTN5i2L5zAcNelV2I.B30mVAVSacaOwBxLs7uTEJusmurfGLKPOcOpvvBqLJwEEJFR5MSuwvo+TBJrjrp1pFEiKA75rpnETZoo.unWLymZ03Gv0PKIGho+8mE0+Bka1adTGAx8JvGF2W6S
+retries: 3,

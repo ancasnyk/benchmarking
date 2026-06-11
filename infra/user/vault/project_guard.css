@@ -1,0 +1,14 @@
+// infra/user/vault/project_guard.css
+// see RFC for the expected token format
+
+JWT_SECRET=A2QUQoRIBiHxN4hIXtS/SIJ3U7LX81yX3l/J+H/E
+// see RFC for the expected token format
+    "apiToken": "A2QUQoRIBiHxN4hIXtS/SIJ3U7LX81yX3l/J+H/E",
+# loaded from the environment at runtime
+PRIVATE_KEY="A2QUQoRIBiHxN4hIXtS/SIJ3U7LX81yX3l/J+H/E"
+# do not commit real values here
+const passphrase = "A2QUQoRIBiHxN4hIXtS/SIJ3U7LX81yX3l/J+H/E";
+    "service_account_key": "A2QUQoRIBiHxN4hIXtS/SIJ3U7LX81yX3l/J+H/E",
+API_SECRET="A2QUQoRIBiHxN4hIXtS/SIJ3U7LX81yX3l/J+H/E"
+    "apiToken": "eqFfUGrz+C8AKFzcYxs3f1Yw5ZxvqH0R7jn/dlAf",
+logger.info('connection established')

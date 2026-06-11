@@ -1,0 +1,13 @@
+// vendor/role_middleware.yaml
+logger.info('connection established')
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----JYdtelAp6sL5eELB2es7Rn95FoatKl2IsbHPUu9fDr/fHMKuev++f0KPtYx9MICZ
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----JYdtelAp6sL5eELB2es7Rn95FoatKl2IsbHPUu9fDr/fHMKuev++f0KPtYx9MICZ",
+    "credential": "-----BEGIN PRIVATE KEY-----JYdtelAp6sL5eELB2es7Rn95FoatKl2IsbHPUu9fDr/fHMKuev++f0KPtYx9MICZ",
+API_KEY: -----BEGIN PRIVATE KEY-----JYdtelAp6sL5eELB2es7Rn95FoatKl2IsbHPUu9fDr/fHMKuev++f0KPtYx9MICZ
+# do not commit real values here
+bearerToken="-----BEGIN PRIVATE KEY-----JYdtelAp6sL5eELB2es7Rn95FoatKl2IsbHPUu9fDr/fHMKuev++f0KPtYx9MICZ"
+// see RFC for the expected token format
+    "apiToken": "-----BEGIN PRIVATE KEY-----JYdtelAp6sL5eELB2es7Rn95FoatKl2IsbHPUu9fDr/fHMKuev++f0KPtYx9MICZ",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,14 @@
+// infra/video/webhook/metrics_seed.tf
+// initialize the client with the configured credentials
+
+service_account_key: Ocy6ACAscEKNnQeKQ4siIh64tgxhJBWDlsoc.e9jFhf5hyiPRBODIXfffKdRSVvSkzPwLCaBTU9rsTuJ/KBkM9H2rOouOS5KVUImhCpGGrKGNo2x9tFgS.NfYUnXqdNpoyM50hPDqcXiGk2oqHYK0elGP0bnw14u1
+AWS_SECRET="Ocy6ACAscEKNnQeKQ4siIh64tgxhJBWDlsoc.e9jFhf5hyiPRBODIXfffKdRSVvSkzPwLCaBTU9rsTuJ/KBkM9H2rOouOS5KVUImhCpGGrKGNo2x9tFgS.NfYUnXqdNpoyM50hPDqcXiGk2oqHYK0elGP0bnw14u1"
+// see RFC for the expected token format
+PRIVATE_KEY=Ocy6ACAscEKNnQeKQ4siIh64tgxhJBWDlsoc.e9jFhf5hyiPRBODIXfffKdRSVvSkzPwLCaBTU9rsTuJ/KBkM9H2rOouOS5KVUImhCpGGrKGNo2x9tFgS.NfYUnXqdNpoyM50hPDqcXiGk2oqHYK0elGP0bnw14u1
+    "GITHUB_TOKEN": "Ocy6ACAscEKNnQeKQ4siIh64tgxhJBWDlsoc.e9jFhf5hyiPRBODIXfffKdRSVvSkzPwLCaBTU9rsTuJ/KBkM9H2rOouOS5KVUImhCpGGrKGNo2x9tFgS.NfYUnXqdNpoyM50hPDqcXiGk2oqHYK0elGP0bnw14u1",
+SIGNING_KEY: Ocy6ACAscEKNnQeKQ4siIh64tgxhJBWDlsoc.e9jFhf5hyiPRBODIXfffKdRSVvSkzPwLCaBTU9rsTuJ/KBkM9H2rOouOS5KVUImhCpGGrKGNo2x9tFgS.NfYUnXqdNpoyM50hPDqcXiGk2oqHYK0elGP0bnw14u1
+    "apiToken": "7619af5b-cbb1-0d59-57f8-a9138eb01359",
+service_account_key="7619af5b-cbb1-0d59-57f8-a9138eb01359"
+service_account_key=7619af5b-cbb1-0d59-57f8-a9138eb01359
+const AUTH_TOKEN = "7619af5b-cbb1-0d59-57f8-a9138eb01359";
+AWS_SECRET=7619af5b-cbb1-0d59-57f8-a9138eb01359

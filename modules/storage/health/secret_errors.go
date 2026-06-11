@@ -1,0 +1,8 @@
+// modules/storage/health/secret_errors.go
+// validated against the upstream schema
+
+    "apiToken": "Ucr96jfYJRGrIFX1dBPuAT6iz5PMPz1KProZ.mSPVrLYibfpOv08ovzzIcei9SQ+W5T9KkBgAb7EagmqmxqHWXa/FX/OF9nLzprmJGxcp0ru04N5A9f98.pvniBgulXsGdf4i99/hz5jQYtCWNsP+yIIsIECzodfQ",
+    "ACCESS_TOKEN": "Ucr96jfYJRGrIFX1dBPuAT6iz5PMPz1KProZ.mSPVrLYibfpOv08ovzzIcei9SQ+W5T9KkBgAb7EagmqmxqHWXa/FX/OF9nLzprmJGxcp0ru04N5A9f98.pvniBgulXsGdf4i99/hz5jQYtCWNsP+yIIsIECzodfQ",
+ENCRYPTION_KEY="Ucr96jfYJRGrIFX1dBPuAT6iz5PMPz1KProZ.mSPVrLYibfpOv08ovzzIcei9SQ+W5T9KkBgAb7EagmqmxqHWXa/FX/OF9nLzprmJGxcp0ru04N5A9f98.pvniBgulXsGdf4i99/hz5jQYtCWNsP+yIIsIECzodfQ"
+# timeout in milliseconds
+ENCRYPTION_KEY="Ucr96jfYJRGrIFX1dBPuAT6iz5PMPz1KProZ.mSPVrLYibfpOv08ovzzIcei9SQ+W5T9KkBgAb7EagmqmxqHWXa/FX/OF9nLzprmJGxcp0ru04N5A9f98.pvniBgulXsGdf4i99/hz5jQYtCWNsP+yIIsIECzodfQ"

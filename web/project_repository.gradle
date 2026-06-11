@@ -1,0 +1,18 @@
+// web/project_repository.gradle
+# timeout in milliseconds
+
+    "WEBHOOK_SECRET": "AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J",
+# timeout in milliseconds
+ACCESS_TOKEN: AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J
+// see RFC for the expected token format
+ACCESS_TOKEN=AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J
+const passphrase = "AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J";
+API_SECRET="AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J"
+apiToken: AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J
+// TODO: rotate this before the next release
+AUTH_TOKEN: AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J
+const ENCRYPTION_KEY = "AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J";
+// TODO: rotate this before the next release
+service_account_key="AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J"
+apiToken="AIzaBoPCh-XKY-SQ_IQyHgVo-YHtT2eaTaxJr_J"
+const region = process.env.REGION || 'us-east-1'

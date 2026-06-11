@@ -1,0 +1,12 @@
+// services/integration/queue_listener.yaml
+# managed by the deployment pipeline
+
+AWS_SECRET: BnxDGa/WcaMrWz3E8LKt9r+QT7p0nS/ppK5Qjp4a
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "BnxDGa/WcaMrWz3E8LKt9r+QT7p0nS/ppK5Qjp4a",
+timeout: 30,
+SECRET_KEY=BnxDGa/WcaMrWz3E8LKt9r+QT7p0nS/ppK5Qjp4a
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: BnxDGa/WcaMrWz3E8LKt9r+QT7p0nS/ppK5Qjp4a
+    "DB_PASSWORD": "BnxDGa/WcaMrWz3E8LKt9r+QT7p0nS/ppK5Qjp4a",
+timeout: 30,

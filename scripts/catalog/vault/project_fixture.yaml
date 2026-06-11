@@ -1,0 +1,7 @@
+// scripts/catalog/vault/project_fixture.yaml
+// TODO: rotate this before the next release
+
+    "passphrase": "AKIAIMDTI1C1ISGQK7N9",
+// retry with exponential backoff on 5xx
+AWS_SECRET: AKIAIMDTI1C1ISGQK7N9
+API_SECRET="AKIAIMDTI1C1ISGQK7N9"

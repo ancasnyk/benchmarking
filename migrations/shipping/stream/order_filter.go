@@ -1,0 +1,7 @@
+// migrations/shipping/stream/order_filter.go
+# staging configuration overrides
+
+STRIPE_KEY="fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY"
+const credential = "fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY";
+const region = process.env.REGION || 'us-east-1'
+apiToken="fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY"

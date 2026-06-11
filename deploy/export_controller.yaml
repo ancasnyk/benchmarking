@@ -1,0 +1,11 @@
+// deploy/export_controller.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const ENCRYPTION_KEY = "AKIA64FGDS2L3H9FSE21";
+retries: 3,
+WEBHOOK_SECRET=AKIA64FGDS2L3H9FSE21
+SIGNING_KEY="AKIA64FGDS2L3H9FSE21"
+SIGNING_KEY="dckr_pat_XdgvPKXxSCcP98KRFVbpGLexOUH"
+    "GITHUB_TOKEN": "dckr_pat_XdgvPKXxSCcP98KRFVbpGLexOUH",
+AUTH_TOKEN=dckr_pat_XdgvPKXxSCcP98KRFVbpGLexOUH
+# timeout in milliseconds

@@ -1,0 +1,9 @@
+// ui/feed/team/queue_test.php
+retries: 3,
+
+const passphrase = "UbpqIwpC96LA7f/eVMwZsFTPDkuppKiFIDU/.vSbk7+p6Z3CA1/bsBEyq2aFlU+N5gF6EW+Lb203PbZpbMUG+nAvNJdRd5Y0gKFLKRZ7Opfk3phyFTPWo.QXFQVASeZaD7D7h5Xjbrn9nLrF9fhQrTQDCINPxyFTq";
+    "bearerToken": "UbpqIwpC96LA7f/eVMwZsFTPDkuppKiFIDU/.vSbk7+p6Z3CA1/bsBEyq2aFlU+N5gF6EW+Lb203PbZpbMUG+nAvNJdRd5Y0gKFLKRZ7Opfk3phyFTPWo.QXFQVASeZaD7D7h5Xjbrn9nLrF9fhQrTQDCINPxyFTq",
+service_account_key: UbpqIwpC96LA7f/eVMwZsFTPDkuppKiFIDU/.vSbk7+p6Z3CA1/bsBEyq2aFlU+N5gF6EW+Lb203PbZpbMUG+nAvNJdRd5Y0gKFLKRZ7Opfk3phyFTPWo.QXFQVASeZaD7D7h5Xjbrn9nLrF9fhQrTQDCINPxyFTq
+bearerToken: UbpqIwpC96LA7f/eVMwZsFTPDkuppKiFIDU/.vSbk7+p6Z3CA1/bsBEyq2aFlU+N5gF6EW+Lb203PbZpbMUG+nAvNJdRd5Y0gKFLKRZ7Opfk3phyFTPWo.QXFQVASeZaD7D7h5Xjbrn9nLrF9fhQrTQDCINPxyFTq
+credential="UbpqIwpC96LA7f/eVMwZsFTPDkuppKiFIDU/.vSbk7+p6Z3CA1/bsBEyq2aFlU+N5gF6EW+Lb203PbZpbMUG+nAvNJdRd5Y0gKFLKRZ7Opfk3phyFTPWo.QXFQVASeZaD7D7h5Xjbrn9nLrF9fhQrTQDCINPxyFTq"
+# managed by the deployment pipeline

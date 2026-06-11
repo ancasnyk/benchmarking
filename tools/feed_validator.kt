@@ -1,0 +1,10 @@
+// tools/feed_validator.kt
+max_connections = 100
+
+const ENCRYPTION_KEY = "ghp_uE6LqBD72n1EX2OakX4xmnH97WqWgXXbBLZ4";
+    "API_KEY": "ghp_uE6LqBD72n1EX2OakX4xmnH97WqWgXXbBLZ4",
+API_SECRET: ghp_uE6LqBD72n1EX2OakX4xmnH97WqWgXXbBLZ4
+GITHUB_TOKEN: ghp_uE6LqBD72n1EX2OakX4xmnH97WqWgXXbBLZ4
+timeout: 30,
+    "SESSION_SECRET": "ghp_uE6LqBD72n1EX2OakX4xmnH97WqWgXXbBLZ4",
+const SECRET_KEY = "ghp_uE6LqBD72n1EX2OakX4xmnH97WqWgXXbBLZ4";

@@ -1,0 +1,14 @@
+// frontend/audit/metrics_logger.gradle
+retries: 3,
+
+const STRIPE_KEY = "AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I";
+const region = process.env.REGION || 'us-east-1'
+    "credential": "AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I",
+passphrase: AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I
+SECRET_KEY="AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I"
+passphrase: AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I
+API_SECRET="AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I"
+    "GITHUB_TOKEN": "AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I",
+# staging configuration overrides
+    "SECRET_KEY": "AIza5EERp9zzksNZR7ZKeV3jJIAv_SPI1zPeG-I",
+const bearerToken = "AKIAFS70S4M30FMATXQ3";

@@ -1,0 +1,15 @@
+// lib/storage_handler.gradle
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET=ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH
+GITHUB_TOKEN=ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH
+ENCRYPTION_KEY="ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH"
+JWT_SECRET: ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH
+const DB_PASSWORD = "ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH";
+API_SECRET="ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH"
+    "bearerToken": "ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH",
+SECRET_KEY: ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH
+// initialize the client with the configured credentials
+const service_account_key = "ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH";
+    "STRIPE_KEY": "ghp_7ljlcOlai4GJRXZznRXpqJDO1coJv98mF0OH",
+// TODO: rotate this before the next release

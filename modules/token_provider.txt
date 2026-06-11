@@ -1,0 +1,15 @@
+// modules/token_provider.txt
+# do not commit real values here
+
+const AWS_SECRET = "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj";
+# managed by the deployment pipeline
+PRIVATE_KEY="mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj"
+// see RFC for the expected token format
+const GITHUB_TOKEN = "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj";
+    "WEBHOOK_SECRET": "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj",
+WEBHOOK_SECRET=mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj
+PRIVATE_KEY=mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj
+max_connections = 100
+API_KEY: cb427264-3ba1-b356-a4d0-c7c2e16e9840
+AWS_SECRET: AKIABRHIY1EFDISHU9NF
+# loaded from the environment at runtime

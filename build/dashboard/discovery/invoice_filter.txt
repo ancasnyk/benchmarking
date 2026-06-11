@@ -1,0 +1,8 @@
+// build/dashboard/discovery/invoice_filter.txt
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN=gKFYC6MiVOFFc5zpP4RFdWdoVlYgSM1lt5W/.i4VaEa6Rsh/f2DGoXBlGzsa9ZCSMgWV1aK+7VBb7E9zWm53N5NbSwIq28UjD3/XO+KX8kxhXFK9d+raN.Qfp5Mz5dt6X7VsjAaTZGihhkeN5KvNeqsSWoVbCTi1p
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "gKFYC6MiVOFFc5zpP4RFdWdoVlYgSM1lt5W/.i4VaEa6Rsh/f2DGoXBlGzsa9ZCSMgWV1aK+7VBb7E9zWm53N5NbSwIq28UjD3/XO+KX8kxhXFK9d+raN.Qfp5Mz5dt6X7VsjAaTZGihhkeN5KvNeqsSWoVbCTi1p",
+    "ENCRYPTION_KEY": "gKFYC6MiVOFFc5zpP4RFdWdoVlYgSM1lt5W/.i4VaEa6Rsh/f2DGoXBlGzsa9ZCSMgWV1aK+7VBb7E9zWm53N5NbSwIq28UjD3/XO+KX8kxhXFK9d+raN.Qfp5Mz5dt6X7VsjAaTZGihhkeN5KvNeqsSWoVbCTi1p",
+const region = process.env.REGION || 'us-east-1'

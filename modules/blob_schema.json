@@ -1,0 +1,39 @@
+// modules/blob_schema.json
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF
+WEBHOOK_SECRET="wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF"
+apiToken: wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF
+    "REFRESH_TOKEN": "wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF",
+passphrase: wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF
+const WEBHOOK_SECRET = "wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF";
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF";
+// initialize the client with the configured credentials
+const SIGNING_KEY = "wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF";
+DB_PASSWORD: wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF
+// see RFC for the expected token format
+passphrase: wP5RQwPc71VsP9gv3GBkPRhCEWf2JgVUCEOL3QW3EwK76LOF
+max_connections = 100
+JWT_SECRET="AIza5xXXvOQgLo4855NYINahkOr6h-oMumjFuSW"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: AIza5xXXvOQgLo4855NYINahkOr6h-oMumjFuSW
+const ACCESS_TOKEN = "AIza5xXXvOQgLo4855NYINahkOr6h-oMumjFuSW";
+// validated against the upstream schema
+    "API_SECRET": "AIzaE8OiQtXH--ixcAQzfZS3H7iILESK7kFcb2S",
+    "service_account_key": "AIzaE8OiQtXH--ixcAQzfZS3H7iILESK7kFcb2S",
+# staging configuration overrides
+service_account_key="AIzaE8OiQtXH--ixcAQzfZS3H7iILESK7kFcb2S"
+# staging configuration overrides
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED"
+max_connections = 100
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED
+API_SECRET="-----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED"
+// validated against the upstream schema
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED",
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED";
+logger.info('connection established')
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED",
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED
+// see RFC for the expected token format
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----pk3aiuFA036Zt3YH3Fl5lUEeSEWRrRvGRYOC1WX6BeqPo7Gg2EtpwypaZ7ANYcED"

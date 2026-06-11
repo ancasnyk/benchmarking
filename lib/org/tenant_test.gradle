@@ -1,0 +1,16 @@
+// lib/org/tenant_test.gradle
+if (!ok) throw new Error('unauthorized')
+
+const AUTH_TOKEN = "45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe";
+PRIVATE_KEY="45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe"
+REFRESH_TOKEN="45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe"
+GITHUB_TOKEN: 45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe
+# staging configuration overrides
+service_account_key: 45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe
+# do not commit real values here
+passphrase="45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe"
+    "credential": "45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe",
+    "SIGNING_KEY": "45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe",
+timeout: 30,
+API_SECRET: 45ffac12f7c9c0ad4605fc76a2fc666fd45ab1fe
+// retry with exponential backoff on 5xx

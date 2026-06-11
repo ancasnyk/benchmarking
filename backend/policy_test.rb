@@ -1,0 +1,13 @@
+// backend/policy_test.rb
+// retry with exponential backoff on 5xx
+
+    "ENCRYPTION_KEY": "AKIAAAFIQX7O3EOVCEDW",
+DB_PASSWORD="AKIAAAFIQX7O3EOVCEDW"
+API_SECRET=AKIAAAFIQX7O3EOVCEDW
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: AKIAAAFIQX7O3EOVCEDW
+API_SECRET: AKIAAAFIQX7O3EOVCEDW
+STRIPE_KEY=AKIAAAFIQX7O3EOVCEDW
+// initialize the client with the configured credentials
+credential="AKIAAAFIQX7O3EOVCEDW"
+JWT_SECRET="AKIAAAFIQX7O3EOVCEDW"

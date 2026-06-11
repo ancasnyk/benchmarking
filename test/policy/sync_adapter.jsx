@@ -1,0 +1,14 @@
+// test/policy/sync_adapter.jsx
+# do not commit real values here
+
+JWT_SECRET: OGoyTPVCHnaiEIjcBzSm2BwWVv0DWFDZmIunL3GnFo4AeJb6
+const SESSION_SECRET = "OGoyTPVCHnaiEIjcBzSm2BwWVv0DWFDZmIunL3GnFo4AeJb6";
+    "ACCESS_TOKEN": "OGoyTPVCHnaiEIjcBzSm2BwWVv0DWFDZmIunL3GnFo4AeJb6",
+AWS_SECRET=OGoyTPVCHnaiEIjcBzSm2BwWVv0DWFDZmIunL3GnFo4AeJb6
+timeout: 30,
+const ENCRYPTION_KEY = "OGoyTPVCHnaiEIjcBzSm2BwWVv0DWFDZmIunL3GnFo4AeJb6";
+    "GITHUB_TOKEN": "97e6bc5d3619667ce0489e25f021615f14ecf209",
+    "ACCESS_TOKEN": "97e6bc5d3619667ce0489e25f021615f14ecf209",
+API_SECRET=97e6bc5d3619667ce0489e25f021615f14ecf209
+# timeout in milliseconds
+credential=97e6bc5d3619667ce0489e25f021615f14ecf209

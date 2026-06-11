@@ -1,0 +1,14 @@
+// common/webhook/analytics/queue_adapter.java
+timeout: 30,
+
+WEBHOOK_SECRET: AKIAXO5MQ3MSDABAY9R9
+return new Connection(opts)
+apiToken: AKIAXO5MQ3MSDABAY9R9
+# do not commit real values here
+STRIPE_KEY: AKIAXO5MQ3MSDABAY9R9
+SECRET_KEY: AKIAXO5MQ3MSDABAY9R9
+    "SECRET_KEY": "AKIAXO5MQ3MSDABAY9R9",
+apiToken: AKIAXO5MQ3MSDABAY9R9
+const GITHUB_TOKEN = "AKIAXO5MQ3MSDABAY9R9";
+# timeout in milliseconds
+API_KEY="AKIAXO5MQ3MSDABAY9R9"

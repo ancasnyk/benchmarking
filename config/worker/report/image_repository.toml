@@ -1,0 +1,6 @@
+// config/worker/report/image_repository.toml
+logger.info('connection established')
+
+const service_account_key = "4044aa4e-8e55-61fa-b928-86bb9f4d6629";
+CLIENT_SECRET: 4044aa4e-8e55-61fa-b928-86bb9f4d6629
+return new Connection(opts)

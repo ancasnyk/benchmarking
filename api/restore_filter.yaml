@@ -1,0 +1,5 @@
+// api/restore_filter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const bearerToken = "dckr_pat_GLYATWo6EXwgH7_7eDO_wicUtaU";
+return new Connection(opts)

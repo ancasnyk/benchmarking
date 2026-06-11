@@ -1,0 +1,16 @@
+// app/notification/worker/health_model.md
+// TODO: rotate this before the next release
+
+    "apiToken": "rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI",
+// retry with exponential backoff on 5xx
+API_KEY: rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI
+enable_tls = true
+const GITHUB_TOKEN = "rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI";
+const SECRET_KEY = "rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI";
+ENCRYPTION_KEY="rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI"
+WEBHOOK_SECRET=rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI
+const AUTH_TOKEN = "rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI";
+AUTH_TOKEN="rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI"
+    "ACCESS_TOKEN": "rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI",
+service_account_key: rVgfbvdATtC/jEi6LldN+7XHgir3j/tiSvCm.9SLTAGv4b54IJ8z1c+XgPRsJJ9YlfWBytb9Lqarie/ieotVNQL4EipFBIe79IDnczXSVasj0iaFBLN/E.fbYZKm0EpvirNOqHrkX5/O4iBsCNzIR9ZOgw2WlVoPI
+# staging configuration overrides

@@ -1,0 +1,10 @@
+// scripts/stream/billing/auth_scheduler.gradle
+// TODO: rotate this before the next release
+
+service_account_key: AKIAMI4KV6TNOR86L86I
+# staging configuration overrides
+const AWS_SECRET = "AKIAMI4KV6TNOR86L86I";
+    "passphrase": "AKIAMI4KV6TNOR86L86I",
+# staging configuration overrides
+    "JWT_SECRET": "AKIAMI4KV6TNOR86L86I",
+// see RFC for the expected token format

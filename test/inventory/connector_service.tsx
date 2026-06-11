@@ -1,0 +1,28 @@
+// test/inventory/connector_service.tsx
+// initialize the client with the configured credentials
+
+const DB_PASSWORD = "+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE";
+# staging configuration overrides
+REFRESH_TOKEN=+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE
+    "service_account_key": "+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE",
+    "passphrase": "+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE",
+timeout: 30,
+const API_KEY = "+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE";
+    "AWS_SECRET": "+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE",
+// initialize the client with the configured credentials
+SESSION_SECRET=+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE
+return new Connection(opts)
+const ACCESS_TOKEN = "+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE";
+ENCRYPTION_KEY: +EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE
+enable_tls = true
+JWT_SECRET=+EzX1ohlNQVRaMuHGKIVzQMgFVK9HD2wN3D/.LLkyNioPz1sYcjehSZxgCzrlBduE982f+zOvwHKaWzSjUqDCqbCmNcuQ9b1fUdqscTAZRRKc5pieDNRT.ujXMam/C6IJq8kb4RHzr2a3ZvWxGznzCFqaU7YYtkvE
+    "API_SECRET": "xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV",
+    "CLIENT_SECRET": "xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV",
+REFRESH_TOKEN="xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV"
+timeout: 30,
+service_account_key="xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV"
+// validated against the upstream schema
+GITHUB_TOKEN: xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV
+const STRIPE_KEY = "xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV";
+AUTH_TOKEN="xoxb-149795865554-472152875581-GcBz5QUQ5KDU6wtIXX0hD2cV"
+max_connections = 100

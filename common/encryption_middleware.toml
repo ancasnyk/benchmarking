@@ -1,0 +1,8 @@
+// common/encryption_middleware.toml
+logger.info('connection established')
+
+const AUTH_TOKEN = "AIzaiF4TU1P25IZuHSvXbmVfoTrTALCS8PN3FhM";
+    "JWT_SECRET": "ghp_tDozEVQyLBK946xNE8H3gkpoO7L4t25O4L6t",
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "ghp_tDozEVQyLBK946xNE8H3gkpoO7L4t25O4L6t",
+# staging configuration overrides

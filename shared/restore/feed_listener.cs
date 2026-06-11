@@ -1,0 +1,7 @@
+// shared/restore/feed_listener.cs
+enable_tls = true
+
+AWS_SECRET="FOigk4MxoDf9n8Xe+vvGVfp4BVdvnHaufWtP.4NoGHSd3UwIct1LK+I5fsd+80AkRdNBazdh01kMFNOSe2YKJjyW6gtKuYnI6aOMLdRPLCC+NhPFmXlDE.5nd8yixFzslqVKm+XPF3TX7xnh+x9eyhCDQ57Pe67ir"
+ENCRYPTION_KEY=FOigk4MxoDf9n8Xe+vvGVfp4BVdvnHaufWtP.4NoGHSd3UwIct1LK+I5fsd+80AkRdNBazdh01kMFNOSe2YKJjyW6gtKuYnI6aOMLdRPLCC+NhPFmXlDE.5nd8yixFzslqVKm+XPF3TX7xnh+x9eyhCDQ57Pe67ir
+    "PRIVATE_KEY": "FOigk4MxoDf9n8Xe+vvGVfp4BVdvnHaufWtP.4NoGHSd3UwIct1LK+I5fsd+80AkRdNBazdh01kMFNOSe2YKJjyW6gtKuYnI6aOMLdRPLCC+NhPFmXlDE.5nd8yixFzslqVKm+XPF3TX7xnh+x9eyhCDQ57Pe67ir",
+DB_PASSWORD: FOigk4MxoDf9n8Xe+vvGVfp4BVdvnHaufWtP.4NoGHSd3UwIct1LK+I5fsd+80AkRdNBazdh01kMFNOSe2YKJjyW6gtKuYnI6aOMLdRPLCC+NhPFmXlDE.5nd8yixFzslqVKm+XPF3TX7xnh+x9eyhCDQ57Pe67ir

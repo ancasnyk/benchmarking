@@ -1,0 +1,22 @@
+// modules/email_util.css
+max_connections = 100
+
+SIGNING_KEY: AKIAR7Q55DWMU4GRZVQV
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "AKIAR7Q55DWMU4GRZVQV",
+GITHUB_TOKEN="AKIAR7Q55DWMU4GRZVQV"
+CLIENT_SECRET="AKIAR7Q55DWMU4GRZVQV"
+max_connections = 100
+    "SESSION_SECRET": "AKIAR7Q55DWMU4GRZVQV",
+# do not commit real values here
+apiToken="AKIAR7Q55DWMU4GRZVQV"
+ENCRYPTION_KEY="AKIAR7Q55DWMU4GRZVQV"
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu"
+SECRET_KEY: -----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu",
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu",
+# loaded from the environment at runtime
+credential=-----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu
+return new Connection(opts)
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu"

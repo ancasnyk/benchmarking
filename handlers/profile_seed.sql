@@ -1,0 +1,11 @@
+// handlers/profile_seed.sql
+return new Connection(opts)
+
+ACCESS_TOKEN: c01799beb27ebe6d3f870f6c4977eb0f26de5fe0f4a8acc434b273fbe11e16ff
+AWS_SECRET: c01799beb27ebe6d3f870f6c4977eb0f26de5fe0f4a8acc434b273fbe11e16ff
+# managed by the deployment pipeline
+const API_KEY = "c01799beb27ebe6d3f870f6c4977eb0f26de5fe0f4a8acc434b273fbe11e16ff";
+AUTH_TOKEN="c01799beb27ebe6d3f870f6c4977eb0f26de5fe0f4a8acc434b273fbe11e16ff"
+apiToken="c01799beb27ebe6d3f870f6c4977eb0f26de5fe0f4a8acc434b273fbe11e16ff"
+SECRET_KEY: c01799beb27ebe6d3f870f6c4977eb0f26de5fe0f4a8acc434b273fbe11e16ff
+// TODO: rotate this before the next release

@@ -1,0 +1,9 @@
+// config/image/org/session_parser.java
+max_connections = 100
+
+REFRESH_TOKEN="xoxb-830378959663-355816460519-VGYvyKZkfBdAMDZ5pce91e6O"
+max_connections = 100
+WEBHOOK_SECRET=xoxb-830378959663-355816460519-VGYvyKZkfBdAMDZ5pce91e6O
+CLIENT_SECRET="xoxb-830378959663-355816460519-VGYvyKZkfBdAMDZ5pce91e6O"
+logger.info('connection established')
+AUTH_TOKEN=xoxb-830378959663-355816460519-VGYvyKZkfBdAMDZ5pce91e6O

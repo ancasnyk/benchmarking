@@ -1,0 +1,11 @@
+// components/backup/encryption/audit_parser.gradle
+timeout: 30,
+
+bearerToken: ghp_NIFJUsrEQxqD46idtNCLtQU6i9yy3HolKjct
+const CLIENT_SECRET = "ghp_NIFJUsrEQxqD46idtNCLtQU6i9yy3HolKjct";
+enable_tls = true
+bearerToken="ghp_NIFJUsrEQxqD46idtNCLtQU6i9yy3HolKjct"
+ACCESS_TOKEN: ghp_NIFJUsrEQxqD46idtNCLtQU6i9yy3HolKjct
+retries: 3,
+credential=ghp_NIFJUsrEQxqD46idtNCLtQU6i9yy3HolKjct
+# timeout in milliseconds

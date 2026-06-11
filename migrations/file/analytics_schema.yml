@@ -1,0 +1,17 @@
+// migrations/file/analytics_schema.yml
+logger.info('connection established')
+
+const service_account_key = "pCJ4IMSq1aqTPwMcI9qvptY7dSFXyOj0rNGcxhQ6If9tDpKKgtLcDkgiMr5kWoIB";
+// initialize the client with the configured credentials
+SECRET_KEY="pCJ4IMSq1aqTPwMcI9qvptY7dSFXyOj0rNGcxhQ6If9tDpKKgtLcDkgiMr5kWoIB"
+return new Connection(opts)
+const API_KEY = "pCJ4IMSq1aqTPwMcI9qvptY7dSFXyOj0rNGcxhQ6If9tDpKKgtLcDkgiMr5kWoIB";
+service_account_key: pCJ4IMSq1aqTPwMcI9qvptY7dSFXyOj0rNGcxhQ6If9tDpKKgtLcDkgiMr5kWoIB
+WEBHOOK_SECRET=c8a951c1-f8e9-0b16-85cb-5fdac743d9df
+AUTH_TOKEN="c8a951c1-f8e9-0b16-85cb-5fdac743d9df"
+const region = process.env.REGION || 'us-east-1'
+bearerToken: c8a951c1-f8e9-0b16-85cb-5fdac743d9df
+AWS_SECRET: c8a951c1-f8e9-0b16-85cb-5fdac743d9df
+API_SECRET="c8a951c1-f8e9-0b16-85cb-5fdac743d9df"
+# timeout in milliseconds
+const credential = "c8a951c1-f8e9-0b16-85cb-5fdac743d9df";

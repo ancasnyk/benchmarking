@@ -1,0 +1,13 @@
+// tools/registry/gateway_store.css
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN",
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN",
+API_KEY: 3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN
+# staging configuration overrides
+    "GITHUB_TOKEN": "3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN",
+AUTH_TOKEN="3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN"
+retries: 3,
+STRIPE_KEY: 3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN
+SECRET_KEY=3rF4qoZVgDkcYdQB4ALwphk9U0e81qO2hLAo5tEoIvVaeViBAJOkPyOm89zHuHHN

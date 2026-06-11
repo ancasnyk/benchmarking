@@ -1,0 +1,31 @@
+// build/integration/registry_builder.xml
+# managed by the deployment pipeline
+
+bearerToken: SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P",
+# managed by the deployment pipeline
+API_SECRET: SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+logger.info('connection established')
+const AUTH_TOKEN = "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P";
+# do not commit real values here
+const passphrase = "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P";
+bearerToken=SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P",
+    "CLIENT_SECRET": "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P",
+// see RFC for the expected token format
+REFRESH_TOKEN=dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+# managed by the deployment pipeline
+CLIENT_SECRET="dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr"
+const GITHUB_TOKEN = "dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr";
+service_account_key=dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+if (!ok) throw new Error('unauthorized')
+passphrase: dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+// validated against the upstream schema
+JWT_SECRET="dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr"
+logger.info('connection established')
+passphrase=dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+API_SECRET="dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr"
+    "REFRESH_TOKEN": "dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr",
+# staging configuration overrides

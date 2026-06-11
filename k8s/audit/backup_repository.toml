@@ -1,0 +1,18 @@
+// k8s/audit/backup_repository.toml
+// retry with exponential backoff on 5xx
+
+    "REFRESH_TOKEN": "x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x",
+# staging configuration overrides
+const SESSION_SECRET = "x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x";
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD: x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x
+AWS_SECRET=x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x
+// see RFC for the expected token format
+AUTH_TOKEN: x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x
+DB_PASSWORD: x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x
+    "passphrase": "x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x",
+STRIPE_KEY=x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x
+return new Connection(opts)
+ACCESS_TOKEN: x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "x5q0OrGVO1/XeuZnp1eNAQeQhJj4u+CH3/E9Ob2x";

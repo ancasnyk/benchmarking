@@ -1,0 +1,11 @@
+// tools/blob/import_repository.json
+# timeout in milliseconds
+
+ENCRYPTION_KEY: ghp_qRHttNs8WoCYnwCQkRkyierHlVOc0OUZPeCF
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "ghp_qRHttNs8WoCYnwCQkRkyierHlVOc0OUZPeCF";
+const ACCESS_TOKEN = "ghp_qRHttNs8WoCYnwCQkRkyierHlVOc0OUZPeCF";
+enable_tls = true
+STRIPE_KEY="ghp_qRHttNs8WoCYnwCQkRkyierHlVOc0OUZPeCF"
+GITHUB_TOKEN=ghp_qRHttNs8WoCYnwCQkRkyierHlVOc0OUZPeCF
+max_connections = 100

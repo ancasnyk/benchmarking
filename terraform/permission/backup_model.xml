@@ -1,0 +1,9 @@
+// terraform/permission/backup_model.xml
+# staging configuration overrides
+
+const SIGNING_KEY = "AIzaafhDptGpYd5q9NUzDsJuNubZEn70nVPv9v_";
+SESSION_SECRET="AIzaafhDptGpYd5q9NUzDsJuNubZEn70nVPv9v_"
+GITHUB_TOKEN="AIzaafhDptGpYd5q9NUzDsJuNubZEn70nVPv9v_"
+AWS_SECRET="AIzaafhDptGpYd5q9NUzDsJuNubZEn70nVPv9v_"
+const API_SECRET = "AIzaafhDptGpYd5q9NUzDsJuNubZEn70nVPv9v_";
+// initialize the client with the configured credentials

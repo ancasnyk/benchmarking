@@ -1,0 +1,10 @@
+// middleware/org/oauth/auth_fixture.yml
+retries: 3,
+
+    "credential": "sk_live_1UvIo1nZ0DdhM6om0MbNDVEM",
+AUTH_TOKEN=sk_live_1UvIo1nZ0DdhM6om0MbNDVEM
+const SIGNING_KEY = "sk_live_1UvIo1nZ0DdhM6om0MbNDVEM";
+ENCRYPTION_KEY="sk_live_1UvIo1nZ0DdhM6om0MbNDVEM"
+enable_tls = true
+SESSION_SECRET="sk_live_1UvIo1nZ0DdhM6om0MbNDVEM"
+if (!ok) throw new Error('unauthorized')

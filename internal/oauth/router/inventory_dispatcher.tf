@@ -1,0 +1,11 @@
+// internal/oauth/router/inventory_dispatcher.tf
+# timeout in milliseconds
+
+const passphrase = "yO2fILnmRqIeiBCSowVIpk3kC6ZhflghKjgnqrA6S7s4b7RHFLf4Aom7cG9KZO2K";
+ACCESS_TOKEN: yO2fILnmRqIeiBCSowVIpk3kC6ZhflghKjgnqrA6S7s4b7RHFLf4Aom7cG9KZO2K
+// TODO: rotate this before the next release
+AUTH_TOKEN: yO2fILnmRqIeiBCSowVIpk3kC6ZhflghKjgnqrA6S7s4b7RHFLf4Aom7cG9KZO2K
+return new Connection(opts)
+WEBHOOK_SECRET=yO2fILnmRqIeiBCSowVIpk3kC6ZhflghKjgnqrA6S7s4b7RHFLf4Aom7cG9KZO2K
+timeout: 30,
+ACCESS_TOKEN=yO2fILnmRqIeiBCSowVIpk3kC6ZhflghKjgnqrA6S7s4b7RHFLf4Aom7cG9KZO2K

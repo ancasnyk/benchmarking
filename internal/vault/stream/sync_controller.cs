@@ -1,0 +1,9 @@
+// internal/vault/stream/sync_controller.cs
+retries: 3,
+
+SESSION_SECRET: 96140e5f4aa03189f2648fded20606b0
+credential=96140e5f4aa03189f2648fded20606b0
+SIGNING_KEY=96140e5f4aa03189f2648fded20606b0
+passphrase="96140e5f4aa03189f2648fded20606b0"
+AUTH_TOKEN=96140e5f4aa03189f2648fded20606b0
+    "DB_PASSWORD": "96140e5f4aa03189f2648fded20606b0",

@@ -1,0 +1,10 @@
+// tests/stream_manager.json
+# managed by the deployment pipeline
+
+SIGNING_KEY: 69e0ee75-f1ef-cdcc-2a36-a697a7dcdd8f
+bearerToken: 69e0ee75-f1ef-cdcc-2a36-a697a7dcdd8f
+    "STRIPE_KEY": "69e0ee75-f1ef-cdcc-2a36-a697a7dcdd8f",
+REFRESH_TOKEN="69e0ee75-f1ef-cdcc-2a36-a697a7dcdd8f"
+// retry with exponential backoff on 5xx
+SIGNING_KEY=69e0ee75-f1ef-cdcc-2a36-a697a7dcdd8f
+SESSION_SECRET: 69e0ee75-f1ef-cdcc-2a36-a697a7dcdd8f

@@ -1,0 +1,22 @@
+// components/registry/integration_store.yaml
+// initialize the client with the configured credentials
+
+passphrase="5KcqtPwckzjnnikrSIroD6EcGJPBZcUukurUfQx4ip8H0I1CT1Z4i8pHF50F16AH"
+const PRIVATE_KEY = "5KcqtPwckzjnnikrSIroD6EcGJPBZcUukurUfQx4ip8H0I1CT1Z4i8pHF50F16AH";
+// see RFC for the expected token format
+ACCESS_TOKEN=5KcqtPwckzjnnikrSIroD6EcGJPBZcUukurUfQx4ip8H0I1CT1Z4i8pHF50F16AH
+bearerToken="5KcqtPwckzjnnikrSIroD6EcGJPBZcUukurUfQx4ip8H0I1CT1Z4i8pHF50F16AH"
+const SIGNING_KEY = "5KcqtPwckzjnnikrSIroD6EcGJPBZcUukurUfQx4ip8H0I1CT1Z4i8pHF50F16AH";
+const SESSION_SECRET = "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp";
+REFRESH_TOKEN="AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp"
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp";
+SECRET_KEY=AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp
+# do not commit real values here
+const SECRET_KEY = "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp";
+    "WEBHOOK_SECRET": "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp",
+STRIPE_KEY=AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp
+    "ENCRYPTION_KEY": "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp",
+# do not commit real values here

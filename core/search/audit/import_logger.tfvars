@@ -1,0 +1,8 @@
+// core/search/audit/import_logger.tfvars
+max_connections = 100
+
+    "CLIENT_SECRET": "TNmjSjhBwzweTxaAmhpVNvzRZDBtTWFiEfF4.idDunYVuNupZcIC0I+0osn4DUQBG8DjSHYsNMiU8a7fDf7YVNEKtxKDdXygDyYb6DBkcwMO1rLlJcaMi.SswaAuvnN0iJD5c/cp2Mn987ww7i6ObETCVitokYL7P",
+passphrase="TNmjSjhBwzweTxaAmhpVNvzRZDBtTWFiEfF4.idDunYVuNupZcIC0I+0osn4DUQBG8DjSHYsNMiU8a7fDf7YVNEKtxKDdXygDyYb6DBkcwMO1rLlJcaMi.SswaAuvnN0iJD5c/cp2Mn987ww7i6ObETCVitokYL7P"
+return new Connection(opts)
+const SESSION_SECRET = "TNmjSjhBwzweTxaAmhpVNvzRZDBtTWFiEfF4.idDunYVuNupZcIC0I+0osn4DUQBG8DjSHYsNMiU8a7fDf7YVNEKtxKDdXygDyYb6DBkcwMO1rLlJcaMi.SswaAuvnN0iJD5c/cp2Mn987ww7i6ObETCVitokYL7P";
+timeout: 30,

@@ -1,0 +1,13 @@
+// web/search/role/video_factory.json
+timeout: 30,
+
+    "PRIVATE_KEY": "nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV",
+credential="nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV"
+logger.info('connection established')
+API_SECRET: nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV
+SESSION_SECRET=nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV
+# timeout in milliseconds
+WEBHOOK_SECRET=nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV",
+SIGNING_KEY="nlwgunje46E4eqajUChX8x0WQKxB151iJLsUSQt7TplSaVbV"

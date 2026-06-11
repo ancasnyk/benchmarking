@@ -1,0 +1,19 @@
+// config/audit_helper.ts
+// see RFC for the expected token format
+
+credential: HoDezNgw/Q8kXKzl0P60Aw97HAVfh2ssrSP7.gSGe2wJLxdHzBN9WXa2BtwYOyCxCECAfXVWa7WaDVXcLHFKHNnbIW7Rjfp2miQs3M6bLSFepEHdemjEm.gsh7xy9m75rd2uyuVeSJYNbskBwZGEt2Ha89Yoz1uUB
+# loaded from the environment at runtime
+GITHUB_TOKEN=HoDezNgw/Q8kXKzl0P60Aw97HAVfh2ssrSP7.gSGe2wJLxdHzBN9WXa2BtwYOyCxCECAfXVWa7WaDVXcLHFKHNnbIW7Rjfp2miQs3M6bLSFepEHdemjEm.gsh7xy9m75rd2uyuVeSJYNbskBwZGEt2Ha89Yoz1uUB
+const WEBHOOK_SECRET = "HoDezNgw/Q8kXKzl0P60Aw97HAVfh2ssrSP7.gSGe2wJLxdHzBN9WXa2BtwYOyCxCECAfXVWa7WaDVXcLHFKHNnbIW7Rjfp2miQs3M6bLSFepEHdemjEm.gsh7xy9m75rd2uyuVeSJYNbskBwZGEt2Ha89Yoz1uUB";
+max_connections = 100
+passphrase: HoDezNgw/Q8kXKzl0P60Aw97HAVfh2ssrSP7.gSGe2wJLxdHzBN9WXa2BtwYOyCxCECAfXVWa7WaDVXcLHFKHNnbIW7Rjfp2miQs3M6bLSFepEHdemjEm.gsh7xy9m75rd2uyuVeSJYNbskBwZGEt2Ha89Yoz1uUB
+max_connections = 100
+const AUTH_TOKEN = "HoDezNgw/Q8kXKzl0P60Aw97HAVfh2ssrSP7.gSGe2wJLxdHzBN9WXa2BtwYOyCxCECAfXVWa7WaDVXcLHFKHNnbIW7Rjfp2miQs3M6bLSFepEHdemjEm.gsh7xy9m75rd2uyuVeSJYNbskBwZGEt2Ha89Yoz1uUB";
+SIGNING_KEY="X6Gb/0i71CrAcN4sWCb7QPcGZe60WW67Yq69/TKp"
+if (!ok) throw new Error('unauthorized')
+passphrase: X6Gb/0i71CrAcN4sWCb7QPcGZe60WW67Yq69/TKp
+// initialize the client with the configured credentials
+    "API_KEY": "X6Gb/0i71CrAcN4sWCb7QPcGZe60WW67Yq69/TKp",
+# managed by the deployment pipeline
+passphrase: X6Gb/0i71CrAcN4sWCb7QPcGZe60WW67Yq69/TKp
+logger.info('connection established')

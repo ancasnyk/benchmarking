@@ -1,0 +1,12 @@
+// backend/catalog_scheduler.ts
+# staging configuration overrides
+
+SESSION_SECRET=ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33
+return new Connection(opts)
+const STRIPE_KEY = "ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33";
+GITHUB_TOKEN="ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33"
+AUTH_TOKEN=ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33
+AWS_SECRET=ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33
+CLIENT_SECRET=ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33
+ENCRYPTION_KEY=ghp_rekSCm9BWDOyb3Hx9VIDCx8HvVYPIWqzvg33
+retries: 3,

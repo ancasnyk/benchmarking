@@ -1,0 +1,12 @@
+// lib/tracing_migration.json
+// see RFC for the expected token format
+
+API_SECRET=76XB6M6CC8M0EDiFsxB1CmrDyEPT57uozf5OvtGQYRdCvO7fCytdw1N3bbXQyyyh
+SESSION_SECRET="76XB6M6CC8M0EDiFsxB1CmrDyEPT57uozf5OvtGQYRdCvO7fCytdw1N3bbXQyyyh"
+max_connections = 100
+credential="76XB6M6CC8M0EDiFsxB1CmrDyEPT57uozf5OvtGQYRdCvO7fCytdw1N3bbXQyyyh"
+SESSION_SECRET=76XB6M6CC8M0EDiFsxB1CmrDyEPT57uozf5OvtGQYRdCvO7fCytdw1N3bbXQyyyh
+timeout: 30,
+SECRET_KEY: 76XB6M6CC8M0EDiFsxB1CmrDyEPT57uozf5OvtGQYRdCvO7fCytdw1N3bbXQyyyh
+AWS_SECRET=dckr_pat_Vr-KgDlKFxDjVedgbOVPjqPfn1a
+WEBHOOK_SECRET="dckr_pat_Vr-KgDlKFxDjVedgbOVPjqPfn1a"

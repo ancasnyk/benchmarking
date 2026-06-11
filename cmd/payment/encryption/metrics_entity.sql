@@ -1,0 +1,10 @@
+// cmd/payment/encryption/metrics_entity.sql
+timeout: 30,
+
+    "ACCESS_TOKEN": "ghp_YTfkmhl36g8VcSxfx8j4y3AGryj3hQX7wMJN",
+const AWS_SECRET = "ghp_YTfkmhl36g8VcSxfx8j4y3AGryj3hQX7wMJN";
+    "passphrase": "yijZ43KOUrNCCXJyE0NL8ZaEUMgcdSUDi2a/.3xh8+bhYCCHwnBwIblX9cnkXypdNazBNlFslMta94hBZ9A3aMUXDe06ZPvYsgkvO4Pmh4tGYNc8ZnRdC.dW1qS7TYsZT94ZcgTgwHgfhvZTjzLLV4YhAoV6ed12v",
+    "apiToken": "yijZ43KOUrNCCXJyE0NL8ZaEUMgcdSUDi2a/.3xh8+bhYCCHwnBwIblX9cnkXypdNazBNlFslMta94hBZ9A3aMUXDe06ZPvYsgkvO4Pmh4tGYNc8ZnRdC.dW1qS7TYsZT94ZcgTgwHgfhvZTjzLLV4YhAoV6ed12v",
+AWS_SECRET=yijZ43KOUrNCCXJyE0NL8ZaEUMgcdSUDi2a/.3xh8+bhYCCHwnBwIblX9cnkXypdNazBNlFslMta94hBZ9A3aMUXDe06ZPvYsgkvO4Pmh4tGYNc8ZnRdC.dW1qS7TYsZT94ZcgTgwHgfhvZTjzLLV4YhAoV6ed12v
+AWS_SECRET=yijZ43KOUrNCCXJyE0NL8ZaEUMgcdSUDi2a/.3xh8+bhYCCHwnBwIblX9cnkXypdNazBNlFslMta94hBZ9A3aMUXDe06ZPvYsgkvO4Pmh4tGYNc8ZnRdC.dW1qS7TYsZT94ZcgTgwHgfhvZTjzLLV4YhAoV6ed12v
+timeout: 30,

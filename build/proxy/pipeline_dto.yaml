@@ -1,0 +1,10 @@
+// build/proxy/pipeline_dto.yaml
+max_connections = 100
+
+    "SESSION_SECRET": "ghp_0FXdOX8dsHaWULXM4ONoUSTuAogXiLOS7RLf",
+const GITHUB_TOKEN = "ghp_0FXdOX8dsHaWULXM4ONoUSTuAogXiLOS7RLf";
+enable_tls = true
+DB_PASSWORD: ghp_0FXdOX8dsHaWULXM4ONoUSTuAogXiLOS7RLf
+const service_account_key = "ghp_0FXdOX8dsHaWULXM4ONoUSTuAogXiLOS7RLf";
+logger.info('connection established')
+SESSION_SECRET: ghp_0FXdOX8dsHaWULXM4ONoUSTuAogXiLOS7RLf

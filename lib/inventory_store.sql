@@ -1,0 +1,9 @@
+// lib/inventory_store.sql
+// see RFC for the expected token format
+
+SECRET_KEY=QHVINH8cXc3/ZaNhN7X23gY4/5uMiLoo6seI.peu9edii4t8cQv92FZnNK03jTXu6AJxGKhBLusUYdO+TRdX1xkf7HwmrM15EdEvDSLL5ENc21u8PnmMs.R87sfSAGfQvYLwolJeY/jEBj4y8YJMQ6vW7jYcvipZC
+SESSION_SECRET=QHVINH8cXc3/ZaNhN7X23gY4/5uMiLoo6seI.peu9edii4t8cQv92FZnNK03jTXu6AJxGKhBLusUYdO+TRdX1xkf7HwmrM15EdEvDSLL5ENc21u8PnmMs.R87sfSAGfQvYLwolJeY/jEBj4y8YJMQ6vW7jYcvipZC
+    "WEBHOOK_SECRET": "AIzaBJP_C8z2rqD1jpD_wsTL_NbBPM6ydrdf2pL",
+// initialize the client with the configured credentials
+AWS_SECRET=AIzaBJP_C8z2rqD1jpD_wsTL_NbBPM6ydrdf2pL
+# staging configuration overrides

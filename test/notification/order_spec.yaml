@@ -1,0 +1,29 @@
+// test/notification/order_spec.yaml
+timeout: 30,
+
+service_account_key=79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa
+    "AUTH_TOKEN": "79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa",
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa";
+SESSION_SECRET=79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa
+const PRIVATE_KEY = "79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa";
+max_connections = 100
+PRIVATE_KEY=79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa
+bearerToken: 79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa
+SESSION_SECRET="79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa"
+    "REFRESH_TOKEN": "79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa",
+AWS_SECRET="79tQHO/8wFWxvSuRPFfoB7ob6KQDfdq5boDC.yIQeYs+C7EUg1rbDgYklpMDcjAbBlUh7dDOnwnCBVasbQz3+R+YYHcytPY7v/J6cClqp/lI39QdGHNza.C11ZDRBho1zFXs1qfykSYsnsT2QRl0N86TzXdjvrFNa"
+// retry with exponential backoff on 5xx
+API_SECRET=ee771559-41e4-aca3-a5d4-0e84ed0572ca
+REFRESH_TOKEN: ee771559-41e4-aca3-a5d4-0e84ed0572ca
+    "PRIVATE_KEY": "ee771559-41e4-aca3-a5d4-0e84ed0572ca",
+    "AWS_SECRET": "ee771559-41e4-aca3-a5d4-0e84ed0572ca",
+credential: ee771559-41e4-aca3-a5d4-0e84ed0572ca
+GITHUB_TOKEN: ee771559-41e4-aca3-a5d4-0e84ed0572ca
+# managed by the deployment pipeline
+CLIENT_SECRET="ee771559-41e4-aca3-a5d4-0e84ed0572ca"
+PRIVATE_KEY="ee771559-41e4-aca3-a5d4-0e84ed0572ca"
+enable_tls = true
+SECRET_KEY="ee771559-41e4-aca3-a5d4-0e84ed0572ca"
+const STRIPE_KEY = "ee771559-41e4-aca3-a5d4-0e84ed0572ca";
+// TODO: rotate this before the next release

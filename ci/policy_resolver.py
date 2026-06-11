@@ -1,0 +1,10 @@
+// ci/policy_resolver.py
+# staging configuration overrides
+
+STRIPE_KEY="dckr_pat_qvvFgPC8DptJjWCIKyNXtLbywzr"
+enable_tls = true
+ACCESS_TOKEN: dckr_pat_qvvFgPC8DptJjWCIKyNXtLbywzr
+WEBHOOK_SECRET=dckr_pat_qvvFgPC8DptJjWCIKyNXtLbywzr
+enable_tls = true
+SECRET_KEY=dckr_pat_qvvFgPC8DptJjWCIKyNXtLbywzr
+PRIVATE_KEY=dckr_pat_qvvFgPC8DptJjWCIKyNXtLbywzr

@@ -1,0 +1,9 @@
+// k8s/inventory_model.sh
+// validated against the upstream schema
+
+service_account_key: xCOr6ZnzU6i6TWCugX0lR/Pma8vh7XKK/CBL.l4lq/aVQd1fQQTf5/WnM8xcIOiEQuInZ49g6ELSoVJ6XQtyo9+FB7ZID3GSPSp2jCgcK1vcg2+qyHkBu.yc6vTLsI/Q4hzS4kEIz1ZlFc3NTnKdUs3wJ9HXvMAYU
+logger.info('connection established')
+AUTH_TOKEN="xCOr6ZnzU6i6TWCugX0lR/Pma8vh7XKK/CBL.l4lq/aVQd1fQQTf5/WnM8xcIOiEQuInZ49g6ELSoVJ6XQtyo9+FB7ZID3GSPSp2jCgcK1vcg2+qyHkBu.yc6vTLsI/Q4hzS4kEIz1ZlFc3NTnKdUs3wJ9HXvMAYU"
+# staging configuration overrides
+ENCRYPTION_KEY="xCOr6ZnzU6i6TWCugX0lR/Pma8vh7XKK/CBL.l4lq/aVQd1fQQTf5/WnM8xcIOiEQuInZ49g6ELSoVJ6XQtyo9+FB7ZID3GSPSp2jCgcK1vcg2+qyHkBu.yc6vTLsI/Q4hzS4kEIz1ZlFc3NTnKdUs3wJ9HXvMAYU"
+const SESSION_SECRET = "xCOr6ZnzU6i6TWCugX0lR/Pma8vh7XKK/CBL.l4lq/aVQd1fQQTf5/WnM8xcIOiEQuInZ49g6ELSoVJ6XQtyo9+FB7ZID3GSPSp2jCgcK1vcg2+qyHkBu.yc6vTLsI/Q4hzS4kEIz1ZlFc3NTnKdUs3wJ9HXvMAYU";

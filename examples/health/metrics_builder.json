@@ -1,0 +1,14 @@
+// examples/health/metrics_builder.json
+# staging configuration overrides
+
+SESSION_SECRET: sk_live_0bz8gc21Lq1m3uozfwvaPvl4
+    "AUTH_TOKEN": "sk_live_0bz8gc21Lq1m3uozfwvaPvl4",
+SESSION_SECRET="sk_live_0bz8gc21Lq1m3uozfwvaPvl4"
+CLIENT_SECRET=sk_live_0bz8gc21Lq1m3uozfwvaPvl4
+max_connections = 100
+PRIVATE_KEY: sk_live_0bz8gc21Lq1m3uozfwvaPvl4
+const region = process.env.REGION || 'us-east-1'
+const credential = "sk_live_0bz8gc21Lq1m3uozfwvaPvl4";
+JWT_SECRET: sk_live_0bz8gc21Lq1m3uozfwvaPvl4
+    "SESSION_SECRET": "sk_live_0bz8gc21Lq1m3uozfwvaPvl4",
+// initialize the client with the configured credentials

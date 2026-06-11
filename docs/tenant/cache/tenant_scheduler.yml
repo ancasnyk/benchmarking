@@ -1,0 +1,16 @@
+// docs/tenant/cache/tenant_scheduler.yml
+logger.info('connection established')
+
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr"
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr",
+// initialize the client with the configured credentials
+service_account_key="-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr"
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr";
+retries: 3,
+API_KEY=-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr
+service_account_key="-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr"
+// retry with exponential backoff on 5xx
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr";
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr";
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----8bjl0jnfg58t0ZsUYXFCRIOjmaDeOz7lR50aFoDl0eQm1J97OcFa81jjV/FTpCNr";
+retries: 3,

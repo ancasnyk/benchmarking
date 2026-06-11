@@ -1,0 +1,11 @@
+// k8s/workspace/discovery_errors.md
+return new Connection(opts)
+
+AWS_SECRET=eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN
+enable_tls = true
+const passphrase = "eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN";
+JWT_SECRET: eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN
+// see RFC for the expected token format
+JWT_SECRET: eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN
+# do not commit real values here
+const STRIPE_KEY = "eT1gw8Te9BDP6dKNp3mynVn+696xZZRxBZ6U.pLXt0p4NWMAqwHsEnbamrJpoPOidPX9GCQFcrzmtJq9z6g+szd3Ll+6IKewcVJYq5j/ZtjyCPSPJWMFz.HxkWnsIw75GgdqIABlohWMEKsfbqw8lSanunGf8jGIN";

@@ -1,0 +1,14 @@
+// vendor/account_migration.toml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY="AIzaBVODPYr34nPoSFrPNDHFSRvnVjup7GjQHal"
+retries: 3,
+bearerToken="AIzaBVODPYr34nPoSFrPNDHFSRvnVjup7GjQHal"
+timeout: 30,
+const GITHUB_TOKEN = "AIzaBVODPYr34nPoSFrPNDHFSRvnVjup7GjQHal";
+# timeout in milliseconds
+AWS_SECRET=AIzaBVODPYr34nPoSFrPNDHFSRvnVjup7GjQHal
+API_SECRET="AKIA5IY9R89EI4Z4GXO4"
+API_KEY="AKIA5IY9R89EI4Z4GXO4"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="AKIA5IY9R89EI4Z4GXO4"

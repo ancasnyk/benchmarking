@@ -1,0 +1,7 @@
+// ci/tenant/permission/permission_subscriber.yaml
+enable_tls = true
+
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----mJjtAzNzHbgaUJd5NBqcdqu6lCdatkX6ta6O78m4Is/c/dHxtJD28egQBkjSob1l"
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----mJjtAzNzHbgaUJd5NBqcdqu6lCdatkX6ta6O78m4Is/c/dHxtJD28egQBkjSob1l",
+# staging configuration overrides

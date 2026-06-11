@@ -1,0 +1,21 @@
+// backend/scheduler/file/cart_util.yaml
+max_connections = 100
+
+SESSION_SECRET=xoxb-268308606368-984062344627-UpeLPkyQFVeUcmUu0h60jlnV
+bearerToken="xoxb-268308606368-984062344627-UpeLPkyQFVeUcmUu0h60jlnV"
+return new Connection(opts)
+    "API_KEY": "xoxb-268308606368-984062344627-UpeLPkyQFVeUcmUu0h60jlnV",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: xoxb-268308606368-984062344627-UpeLPkyQFVeUcmUu0h60jlnV
+CLIENT_SECRET="loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms"
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms";
+SECRET_KEY=loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms
+max_connections = 100
+API_SECRET="loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms"
+# do not commit real values here
+AUTH_TOKEN="loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms"
+const JWT_SECRET = "loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms";
+max_connections = 100
+const service_account_key = "loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms";
+    "API_SECRET": "loW+uuPO+0WCPnxhBSq0RQqQwtZsEElPAC8HR0Ms",

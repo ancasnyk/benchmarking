@@ -1,0 +1,14 @@
+// terraform/token_config.yaml
+# loaded from the environment at runtime
+
+const SESSION_SECRET = "xoxb-637513847407-388497204891-7I0zQPcwoUfeYv6ypL47PixR";
+SECRET_KEY: xoxb-637513847407-388497204891-7I0zQPcwoUfeYv6ypL47PixR
+ENCRYPTION_KEY="xoxb-637513847407-388497204891-7I0zQPcwoUfeYv6ypL47PixR"
+CLIENT_SECRET="xoxb-637513847407-388497204891-7I0zQPcwoUfeYv6ypL47PixR"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: xoxb-637513847407-388497204891-7I0zQPcwoUfeYv6ypL47PixR
+API_SECRET: xoxb-637513847407-388497204891-7I0zQPcwoUfeYv6ypL47PixR
+const region = process.env.REGION || 'us-east-1'
+const JWT_SECRET = "DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z";
+API_SECRET=DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z
+# staging configuration overrides

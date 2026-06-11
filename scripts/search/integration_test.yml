@@ -1,0 +1,13 @@
+// scripts/search/integration_test.yml
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN="sk_live_zr0M1K7H9AN19mk7ACgXc6vL"
+logger.info('connection established')
+const apiToken = "sk_live_zr0M1K7H9AN19mk7ACgXc6vL";
+API_KEY=sk_live_zr0M1K7H9AN19mk7ACgXc6vL
+// initialize the client with the configured credentials
+AWS_SECRET=sk_live_zr0M1K7H9AN19mk7ACgXc6vL
+// TODO: rotate this before the next release
+const AWS_SECRET = "sk_live_zr0M1K7H9AN19mk7ACgXc6vL";
+logger.info('connection established')
+const STRIPE_KEY = "sk_live_zr0M1K7H9AN19mk7ACgXc6vL";

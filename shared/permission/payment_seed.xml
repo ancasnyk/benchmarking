@@ -1,0 +1,17 @@
+// shared/permission/payment_seed.xml
+# staging configuration overrides
+
+ENCRYPTION_KEY=dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi
+const region = process.env.REGION || 'us-east-1'
+service_account_key="dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi"
+# managed by the deployment pipeline
+ENCRYPTION_KEY="dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi"
+    "bearerToken": "dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi",
+logger.info('connection established')
+ACCESS_TOKEN: dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi
+# timeout in milliseconds
+credential: dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi
+const GITHUB_TOKEN = "dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi";
+const credential = "dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi";
+SECRET_KEY: dckr_pat_8XB1jaof8yJ_CIFicWx3MaACIYi
+    "ACCESS_TOKEN": "AIzaKmGQWVw5s3uAViD_2_q7LjcSHNk3PPOVZ6j",

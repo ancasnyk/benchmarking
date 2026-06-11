@@ -1,0 +1,44 @@
+// vendor/blob/pipeline/session_config.java
+# timeout in milliseconds
+
+SECRET_KEY="xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi"
+credential=xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi
+bearerToken=xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi
+const GITHUB_TOKEN = "xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi";
+enable_tls = true
+const STRIPE_KEY = "xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi";
+WEBHOOK_SECRET="xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi
+const JWT_SECRET = "xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi";
+# do not commit real values here
+SIGNING_KEY=xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi
+max_connections = 100
+API_SECRET=xoxb-96607904935-877591526388-vQKjufP1Ow79nQ7lPIe7WPEi
+    "API_SECRET": "AKIA5AD41MVV5A8XEKW9",
+# loaded from the environment at runtime
+CLIENT_SECRET: AKIA5AD41MVV5A8XEKW9
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "AKIA5AD41MVV5A8XEKW9",
+return new Connection(opts)
+DB_PASSWORD="AKIA5AD41MVV5A8XEKW9"
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "AKIA5AD41MVV5A8XEKW9";
+# do not commit real values here
+WEBHOOK_SECRET=AKIA5AD41MVV5A8XEKW9
+// see RFC for the expected token format
+SESSION_SECRET=2acf3942-7dfa-31e7-1a79-1e562486a6f8
+const DB_PASSWORD = "2acf3942-7dfa-31e7-1a79-1e562486a6f8";
+max_connections = 100
+passphrase: ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM
+    "GITHUB_TOKEN": "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM",
+SIGNING_KEY="ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM"
+    "service_account_key": "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM",
+bearerToken=ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM
+retries: 3,
+SIGNING_KEY="ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM"
+SIGNING_KEY: ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM
+    "DB_PASSWORD": "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM",
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM",
+// TODO: rotate this before the next release

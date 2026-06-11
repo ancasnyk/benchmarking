@@ -1,0 +1,13 @@
+// build/user/policy_factory.json
+# do not commit real values here
+
+DB_PASSWORD: AIzaidFuJJWXfUargIQtIoXkWCTxYMeG0yMjfGB
+logger.info('connection established')
+const ENCRYPTION_KEY = "AIzaidFuJJWXfUargIQtIoXkWCTxYMeG0yMjfGB";
+const GITHUB_TOKEN = "AIzaidFuJJWXfUargIQtIoXkWCTxYMeG0yMjfGB";
+// validated against the upstream schema
+const REFRESH_TOKEN = "AIzaidFuJJWXfUargIQtIoXkWCTxYMeG0yMjfGB";
+const ENCRYPTION_KEY = "ghp_MzaJfJot8ptX0Y5AKObj2SL3wFHrRs8GL0Ig";
+bearerToken=ghp_MzaJfJot8ptX0Y5AKObj2SL3wFHrRs8GL0Ig
+return new Connection(opts)
+WEBHOOK_SECRET: ghp_MzaJfJot8ptX0Y5AKObj2SL3wFHrRs8GL0Ig

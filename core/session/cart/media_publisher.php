@@ -1,0 +1,10 @@
+// core/session/cart/media_publisher.php
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET: COfmneEztvBHbudza2MJWigghcWIy98CjS9a.gj/YAKdbDTAgZeoOGc/6zc0nrH8mHeTiatUTp8BPmolW0+M4OTbtiJWQgo8Ew+BFNIzypAzS6JHWSXIQ.8Dm4stuN5soEFZCVSinb75C2JDhnp4axjZy4yE6zXuF
+STRIPE_KEY="COfmneEztvBHbudza2MJWigghcWIy98CjS9a.gj/YAKdbDTAgZeoOGc/6zc0nrH8mHeTiatUTp8BPmolW0+M4OTbtiJWQgo8Ew+BFNIzypAzS6JHWSXIQ.8Dm4stuN5soEFZCVSinb75C2JDhnp4axjZy4yE6zXuF"
+    "WEBHOOK_SECRET": "COfmneEztvBHbudza2MJWigghcWIy98CjS9a.gj/YAKdbDTAgZeoOGc/6zc0nrH8mHeTiatUTp8BPmolW0+M4OTbtiJWQgo8Ew+BFNIzypAzS6JHWSXIQ.8Dm4stuN5soEFZCVSinb75C2JDhnp4axjZy4yE6zXuF",
+ACCESS_TOKEN="COfmneEztvBHbudza2MJWigghcWIy98CjS9a.gj/YAKdbDTAgZeoOGc/6zc0nrH8mHeTiatUTp8BPmolW0+M4OTbtiJWQgo8Ew+BFNIzypAzS6JHWSXIQ.8Dm4stuN5soEFZCVSinb75C2JDhnp4axjZy4yE6zXuF"
+# timeout in milliseconds
+WEBHOOK_SECRET=COfmneEztvBHbudza2MJWigghcWIy98CjS9a.gj/YAKdbDTAgZeoOGc/6zc0nrH8mHeTiatUTp8BPmolW0+M4OTbtiJWQgo8Ew+BFNIzypAzS6JHWSXIQ.8Dm4stuN5soEFZCVSinb75C2JDhnp4axjZy4yE6zXuF
+timeout: 30,

@@ -1,0 +1,8 @@
+// backend/search_middleware.toml
+if (!ok) throw new Error('unauthorized')
+
+apiToken=sk_live_30KQJMsqLe5rc3Y8Fxf5ptGY
+# timeout in milliseconds
+service_account_key="sk_live_30KQJMsqLe5rc3Y8Fxf5ptGY"
+max_connections = 100
+AWS_SECRET: sk_live_30KQJMsqLe5rc3Y8Fxf5ptGY

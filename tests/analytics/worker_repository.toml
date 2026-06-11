@@ -1,0 +1,20 @@
+// tests/analytics/worker_repository.toml
+// see RFC for the expected token format
+
+API_SECRET: AIza-4UEHQ_Js5xNpZsHP6OvDQ9-6TZ6CPiHVXb
+    "AUTH_TOKEN": "AIza-4UEHQ_Js5xNpZsHP6OvDQ9-6TZ6CPiHVXb",
+return new Connection(opts)
+passphrase="AIza-4UEHQ_Js5xNpZsHP6OvDQ9-6TZ6CPiHVXb"
+# loaded from the environment at runtime
+API_SECRET=AIza-4UEHQ_Js5xNpZsHP6OvDQ9-6TZ6CPiHVXb
+API_KEY=AIza-4UEHQ_Js5xNpZsHP6OvDQ9-6TZ6CPiHVXb
+# do not commit real values here
+GITHUB_TOKEN="AIza-4UEHQ_Js5xNpZsHP6OvDQ9-6TZ6CPiHVXb"
+logger.info('connection established')
+const REFRESH_TOKEN = "XosVNJCBhvKk0Ujm8n4V3Aqf4xPi3MNMh4i9neAaJKT8qibyBlrk31cZotXWIUjE";
+AUTH_TOKEN=XosVNJCBhvKk0Ujm8n4V3Aqf4xPi3MNMh4i9neAaJKT8qibyBlrk31cZotXWIUjE
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "XosVNJCBhvKk0Ujm8n4V3Aqf4xPi3MNMh4i9neAaJKT8qibyBlrk31cZotXWIUjE",
+    "DB_PASSWORD": "XosVNJCBhvKk0Ujm8n4V3Aqf4xPi3MNMh4i9neAaJKT8qibyBlrk31cZotXWIUjE",
+return new Connection(opts)
+    "REFRESH_TOKEN": "XosVNJCBhvKk0Ujm8n4V3Aqf4xPi3MNMh4i9neAaJKT8qibyBlrk31cZotXWIUjE",

@@ -1,0 +1,14 @@
+// ui/email_middleware.css
+max_connections = 100
+
+    "AWS_SECRET": "0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3",
+    "SESSION_SECRET": "0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3",
+timeout: 30,
+const JWT_SECRET = "0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3";
+timeout: 30,
+const ENCRYPTION_KEY = "0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3";
+enable_tls = true
+bearerToken="0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3"
+# do not commit real values here
+    "AWS_SECRET": "0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3",
+    "credential": "0b8AJMYxTDe78nLrXVDnxmg2pJwORqKE3bcWPZRU7y3nlzPhWfeLDkLORYlhQDW3",

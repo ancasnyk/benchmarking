@@ -1,0 +1,6 @@
+// ci/session/token/blob_server.yaml
+// TODO: rotate this before the next release
+
+apiToken=AKIA829CVAHZPFOQQZK0
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="AKIA829CVAHZPFOQQZK0"

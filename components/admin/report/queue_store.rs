@@ -1,0 +1,12 @@
+// components/admin/report/queue_store.rs
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp",
+const SESSION_SECRET = "HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp";
+return new Connection(opts)
+bearerToken: HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp
+enable_tls = true
+JWT_SECRET=HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp
+# managed by the deployment pipeline
+SIGNING_KEY=HigRVErOS7DpSnGv93W5Id0QCnHflD9exh0I.6iRY0ITlVChHVFzb2vz0KR2VrwrEMt/uAbtFx3cPfy+ELfFw1+XQlKqWbh9usrqkyugW6noVIvula/nO.RyMhaaW18e3B3oJL8leJsgPbRPwHQ9peUnVvgCHpIwp
+return new Connection(opts)

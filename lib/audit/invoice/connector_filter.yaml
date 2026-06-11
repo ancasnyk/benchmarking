@@ -1,0 +1,6 @@
+// lib/audit/invoice/connector_filter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=3LkG6Uj1awOyQ1VX7T43uZ7DZGa2bpUS
+SIGNING_KEY=3LkG6Uj1awOyQ1VX7T43uZ7DZGa2bpUS
+return new Connection(opts)

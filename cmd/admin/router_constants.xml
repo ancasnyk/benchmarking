@@ -1,0 +1,18 @@
+// cmd/admin/router_constants.xml
+enable_tls = true
+
+    "GITHUB_TOKEN": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+    "SESSION_SECRET": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+max_connections = 100
+passphrase=GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe
+logger.info('connection established')
+apiToken="GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe"
+    "GITHUB_TOKEN": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+// retry with exponential backoff on 5xx
+const passphrase = "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe";
+API_SECRET="GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe"
+    "ACCESS_TOKEN": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+const API_KEY = "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe";
+// TODO: rotate this before the next release

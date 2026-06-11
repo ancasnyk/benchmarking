@@ -1,0 +1,9 @@
+// core/sync/org_repository.txt
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET=2AgWZxisoBAf6PXj7Y4VHhPvnfLkE9fNYo0A4s/i
+// see RFC for the expected token format
+bearerToken: 2AgWZxisoBAf6PXj7Y4VHhPvnfLkE9fNYo0A4s/i
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "2AgWZxisoBAf6PXj7Y4VHhPvnfLkE9fNYo0A4s/i";
+return new Connection(opts)

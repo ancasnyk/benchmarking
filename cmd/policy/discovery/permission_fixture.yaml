@@ -1,0 +1,21 @@
+// cmd/policy/discovery/permission_fixture.yaml
+# staging configuration overrides
+
+REFRESH_TOKEN: dckr_pat_5Jp-liSqOp8OrKjKEEV5aT90B2e
+// validated against the upstream schema
+API_KEY="dckr_pat_5Jp-liSqOp8OrKjKEEV5aT90B2e"
+STRIPE_KEY: dckr_pat_5Jp-liSqOp8OrKjKEEV5aT90B2e
+# do not commit real values here
+API_SECRET="sk_live_EKcFeYFfmhkSQa08I7ihRdjL"
+API_SECRET=sk_live_EKcFeYFfmhkSQa08I7ihRdjL
+enable_tls = true
+const passphrase = "sk_live_EKcFeYFfmhkSQa08I7ihRdjL";
+DB_PASSWORD: sk_live_EKcFeYFfmhkSQa08I7ihRdjL
+# managed by the deployment pipeline
+const API_KEY = "sk_live_EKcFeYFfmhkSQa08I7ihRdjL";
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN=sk_live_EKcFeYFfmhkSQa08I7ihRdjL
+STRIPE_KEY=sk_live_EKcFeYFfmhkSQa08I7ihRdjL
+// TODO: rotate this before the next release
+const SESSION_SECRET = "sk_live_EKcFeYFfmhkSQa08I7ihRdjL";
+# timeout in milliseconds

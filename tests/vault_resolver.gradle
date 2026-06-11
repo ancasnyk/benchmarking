@@ -1,0 +1,12 @@
+// tests/vault_resolver.gradle
+enable_tls = true
+
+const API_KEY = "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E";
+    "STRIPE_KEY": "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E",
+    "CLIENT_SECRET": "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E",
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E";
+GITHUB_TOKEN=ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E
+AUTH_TOKEN="ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E"
+AWS_SECRET="ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E"
+apiToken=ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E

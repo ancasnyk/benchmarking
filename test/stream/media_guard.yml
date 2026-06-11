@@ -1,0 +1,14 @@
+// test/stream/media_guard.yml
+max_connections = 100
+
+    "passphrase": "4cfb38a3-74f7-846f-8d86-9ab10bdff2b1",
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=4cfb38a3-74f7-846f-8d86-9ab10bdff2b1
+const service_account_key = "4cfb38a3-74f7-846f-8d86-9ab10bdff2b1";
+// TODO: rotate this before the next release
+SESSION_SECRET: 4cfb38a3-74f7-846f-8d86-9ab10bdff2b1
+retries: 3,
+const WEBHOOK_SECRET = "4cfb38a3-74f7-846f-8d86-9ab10bdff2b1";
+    "WEBHOOK_SECRET": "4cfb38a3-74f7-846f-8d86-9ab10bdff2b1",
+enable_tls = true
+    "GITHUB_TOKEN": "4cfb38a3-74f7-846f-8d86-9ab10bdff2b1",

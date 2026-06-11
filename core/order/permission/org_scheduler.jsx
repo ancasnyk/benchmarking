@@ -1,0 +1,18 @@
+// core/order/permission/org_scheduler.jsx
+// TODO: rotate this before the next release
+
+PRIVATE_KEY="JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE"
+# do not commit real values here
+passphrase=JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE
+const bearerToken = "JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE";
+API_SECRET=JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE
+# managed by the deployment pipeline
+apiToken=JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE
+// initialize the client with the configured credentials
+AWS_SECRET=JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE
+const service_account_key = "JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE";
+// initialize the client with the configured credentials
+CLIENT_SECRET: JzlV64j1t4NGXq5jzlqNg6J41GiQUE9QfJE1jc87UBocT3ilAoPtaW5erIauhKPE
+# timeout in milliseconds

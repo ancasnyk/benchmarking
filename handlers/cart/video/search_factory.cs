@@ -1,0 +1,14 @@
+// handlers/cart/video/search_factory.cs
+max_connections = 100
+
+GITHUB_TOKEN="WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE"
+return new Connection(opts)
+ENCRYPTION_KEY="WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE"
+passphrase: WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE
+PRIVATE_KEY="WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE"
+max_connections = 100
+REFRESH_TOKEN=WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE
+service_account_key=WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE
+GITHUB_TOKEN: WzkYR0EDEsuc4qp1VmOUqnElQu4OpAyC7Xi6rx7WoLvqOPKE
+GITHUB_TOKEN: xoR12QRla54lremQfwtH5gEBeej4RqOd
+if (!ok) throw new Error('unauthorized')

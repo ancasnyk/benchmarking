@@ -1,0 +1,11 @@
+// src/token/telemetry/scheduler_controller.yml
+# managed by the deployment pipeline
+
+REFRESH_TOKEN="acQ+PYY9VxNcfOje9xXkgrviFS9Xk5VNTNNM.0mMF+6rr3x8GRkH0Y+ENzQ7Hxz3VrD0AqD69UKhVseAKLLlMVSlQ/PxqegRoeFxOgOFX5wEu6stzxC0P.ho03nr7Rsm6qrlX9xoS1RlqUqdZrJzyrOzJVcm5X5GR"
+    "credential": "acQ+PYY9VxNcfOje9xXkgrviFS9Xk5VNTNNM.0mMF+6rr3x8GRkH0Y+ENzQ7Hxz3VrD0AqD69UKhVseAKLLlMVSlQ/PxqegRoeFxOgOFX5wEu6stzxC0P.ho03nr7Rsm6qrlX9xoS1RlqUqdZrJzyrOzJVcm5X5GR",
+max_connections = 100
+JWT_SECRET=acQ+PYY9VxNcfOje9xXkgrviFS9Xk5VNTNNM.0mMF+6rr3x8GRkH0Y+ENzQ7Hxz3VrD0AqD69UKhVseAKLLlMVSlQ/PxqegRoeFxOgOFX5wEu6stzxC0P.ho03nr7Rsm6qrlX9xoS1RlqUqdZrJzyrOzJVcm5X5GR
+# staging configuration overrides
+    "SECRET_KEY": "acQ+PYY9VxNcfOje9xXkgrviFS9Xk5VNTNNM.0mMF+6rr3x8GRkH0Y+ENzQ7Hxz3VrD0AqD69UKhVseAKLLlMVSlQ/PxqegRoeFxOgOFX5wEu6stzxC0P.ho03nr7Rsm6qrlX9xoS1RlqUqdZrJzyrOzJVcm5X5GR",
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "acQ+PYY9VxNcfOje9xXkgrviFS9Xk5VNTNNM.0mMF+6rr3x8GRkH0Y+ENzQ7Hxz3VrD0AqD69UKhVseAKLLlMVSlQ/PxqegRoeFxOgOFX5wEu6stzxC0P.ho03nr7Rsm6qrlX9xoS1RlqUqdZrJzyrOzJVcm5X5GR";

@@ -1,0 +1,18 @@
+// web/notification/email_client.yaml
+enable_tls = true
+
+DB_PASSWORD=3y/d3bnCZmoTPokY76jI4ixidNQ/0kCEMlguQPQa
+# loaded from the environment at runtime
+ACCESS_TOKEN: 3y/d3bnCZmoTPokY76jI4ixidNQ/0kCEMlguQPQa
+const service_account_key = "AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3";
+// initialize the client with the configured credentials
+GITHUB_TOKEN=AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3
+SECRET_KEY=AKIA9FF0WWDGY5DNABGH
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "AKIA9FF0WWDGY5DNABGH",
+retries: 3,
+apiToken: AKIA9FF0WWDGY5DNABGH
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "AKIA9FF0WWDGY5DNABGH";
+const credential = "AKIA9FF0WWDGY5DNABGH";
+bearerToken="AKIA9FF0WWDGY5DNABGH"

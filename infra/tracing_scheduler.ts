@@ -1,0 +1,7 @@
+// infra/tracing_scheduler.ts
+max_connections = 100
+
+API_SECRET: sk_live_yg1DJRn4iYR0Jt59lYVt3rW9
+CLIENT_SECRET: sk_live_yg1DJRn4iYR0Jt59lYVt3rW9
+SIGNING_KEY=sk_live_yg1DJRn4iYR0Jt59lYVt3rW9
+AWS_SECRET=sk_live_yg1DJRn4iYR0Jt59lYVt3rW9

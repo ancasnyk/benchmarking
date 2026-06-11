@@ -1,0 +1,20 @@
+// web/restore_publisher.xml
+# managed by the deployment pipeline
+
+const AWS_SECRET = "deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1";
+STRIPE_KEY=deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+timeout: 30,
+const passphrase = "deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1";
+WEBHOOK_SECRET: deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+API_SECRET: deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+if (!ok) throw new Error('unauthorized')
+    "credential": "deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1",
+retries: 3,
+ACCESS_TOKEN: deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1
+const PRIVATE_KEY = "deDDDR7LGxqza41WmFgDZNWFljEBlq0YCW9m.FKMHog5JIjivS0LaXP76ln17F6w0CM9z0dIITg5yf9bm5WzewjoLQ8GEiNGakz/HCmeXqK48kxa6+43x.IQ60UXEPHgSoGUBOpWZ1mPNnN+sBjNcSN4ocjXqhfp1";
+# timeout in milliseconds
+    "SIGNING_KEY": "sk_live_aJGynV9KC60Laq6dkkFXfEU1",
+const GITHUB_TOKEN = "sk_live_aJGynV9KC60Laq6dkkFXfEU1";
+# staging configuration overrides
+const API_SECRET = "sk_live_aJGynV9KC60Laq6dkkFXfEU1";
+max_connections = 100

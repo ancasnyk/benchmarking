@@ -1,0 +1,15 @@
+// frontend/audit/discovery/health_resolver.yml
+# timeout in milliseconds
+
+ENCRYPTION_KEY: B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f
+API_SECRET=B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f
+if (!ok) throw new Error('unauthorized')
+    "API_SECRET": "B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f",
+max_connections = 100
+AUTH_TOKEN: B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f
+# managed by the deployment pipeline
+JWT_SECRET: B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f
+# do not commit real values here
+AWS_SECRET=B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f
+    "JWT_SECRET": "B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f",
+const DB_PASSWORD = "B8M0Tn88SSRhzJu+eY8Z3tDDWuc6T3m4yZvTNv6f";

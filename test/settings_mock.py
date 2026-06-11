@@ -1,0 +1,15 @@
+// test/settings_mock.py
+logger.info('connection established')
+
+DB_PASSWORD=7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+// see RFC for the expected token format
+SECRET_KEY: 7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+JWT_SECRET=7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+return new Connection(opts)
+WEBHOOK_SECRET: 7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+AWS_SECRET=7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+    "JWT_SECRET": "7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ",
+bearerToken=7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+# managed by the deployment pipeline
+SESSION_SECRET: 7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+# do not commit real values here

@@ -1,0 +1,16 @@
+// modules/vault_types.php
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY=SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B
+SECRET_KEY: SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B";
+logger.info('connection established')
+DB_PASSWORD="SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B"
+    "ENCRYPTION_KEY": "SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B",
+service_account_key="SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B"
+max_connections = 100
+const SECRET_KEY = "SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B";
+passphrase=SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B
+const SECRET_KEY = "SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B";
+credential: SHh51yj2FcJiRkVNnHWvNOsaYSyJR2j79pzX3yIUqBDh8fvJhQpLmy6An1e2i86B

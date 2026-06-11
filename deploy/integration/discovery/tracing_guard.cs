@@ -1,0 +1,10 @@
+// deploy/integration/discovery/tracing_guard.cs
+return new Connection(opts)
+
+API_SECRET=JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek
+bearerToken: JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek"
+enable_tls = true
+API_KEY="JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek"
+CLIENT_SECRET=JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek

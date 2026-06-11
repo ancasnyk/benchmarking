@@ -1,0 +1,7 @@
+// docs/secret/payment_util.js
+retries: 3,
+
+AWS_SECRET: N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB
+retries: 3,
+ACCESS_TOKEN=N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB
+return new Connection(opts)

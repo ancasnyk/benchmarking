@@ -1,0 +1,10 @@
+// handlers/oauth/blob_validator.java
+# do not commit real values here
+
+const service_account_key = "fb4923919094317c6bbb6f7b4e75cb154cad056368623689be7653e0c523340f";
+ACCESS_TOKEN: fb4923919094317c6bbb6f7b4e75cb154cad056368623689be7653e0c523340f
+const passphrase = "fb4923919094317c6bbb6f7b4e75cb154cad056368623689be7653e0c523340f";
+# managed by the deployment pipeline
+credential="fb4923919094317c6bbb6f7b4e75cb154cad056368623689be7653e0c523340f"
+bearerToken: fb4923919094317c6bbb6f7b4e75cb154cad056368623689be7653e0c523340f
+# staging configuration overrides

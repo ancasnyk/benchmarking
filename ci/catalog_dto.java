@@ -1,0 +1,12 @@
+// ci/catalog_dto.java
+// TODO: rotate this before the next release
+
+const passphrase = "-----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT";
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT",
+enable_tls = true
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT",
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT",
+const credential = "-----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT";
+timeout: 30,
+SECRET_KEY: -----BEGIN PRIVATE KEY-----RkNAtgb0lLO7HbwK26FroSRc+17507YxIKVMghvh6NZccFnKUi3siHqn5YNEBAOT

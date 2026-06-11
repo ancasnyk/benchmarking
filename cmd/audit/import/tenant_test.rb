@@ -1,0 +1,32 @@
+// cmd/audit/import/tenant_test.rb
+timeout: 30,
+
+SECRET_KEY="GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN
+passphrase: GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN
+ENCRYPTION_KEY="GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN"
+SIGNING_KEY="GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN"
+credential="GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN"
+retries: 3,
+const JWT_SECRET = "GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN";
+service_account_key="GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN"
+    "ACCESS_TOKEN": "GKRKHigXC+QwZfGPB4v2iyzhGhwuJJhVsRW6.GJEt/NVGihk+9u6pywnCwSYWCUygb/qRXpvQxfYwKVG5Yk65GE5c6oYSAt0pz5/iPafFSFuCvtZBnIe2.h6BHtWYB4Yvj+eJwBhdkMhSC2kmim7EXm04hwKiA8dN",
+SESSION_SECRET: 8fad58ef8ee16c261d4dfa4f2086d590a4fcefbfd1040d5e8fee5466862189cf
+SECRET_KEY: 8fad58ef8ee16c261d4dfa4f2086d590a4fcefbfd1040d5e8fee5466862189cf
+STRIPE_KEY="8fad58ef8ee16c261d4dfa4f2086d590a4fcefbfd1040d5e8fee5466862189cf"
+max_connections = 100
+const ACCESS_TOKEN = "8fad58ef8ee16c261d4dfa4f2086d590a4fcefbfd1040d5e8fee5466862189cf";
+const ACCESS_TOKEN = "dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec";
+    "SECRET_KEY": "dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec",
+return new Connection(opts)
+JWT_SECRET: dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec
+enable_tls = true
+const passphrase = "dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec";
+credential=dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec
+// see RFC for the expected token format
+    "AUTH_TOKEN": "dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec",
+const DB_PASSWORD = "dckr_pat_fOb1LWT_4znrb3kTCNOtnQiGzec";
+timeout: 30,

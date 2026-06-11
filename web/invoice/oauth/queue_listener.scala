@@ -1,0 +1,8 @@
+// web/invoice/oauth/queue_listener.scala
+# timeout in milliseconds
+
+service_account_key: n7ArjFUZcE1xTKnfKrqbSpldCo8TybMkjlrM./fY31CRynW4XGZ2CJK1VmCqBl6iiqjZNb+vawiXKElWX7dXDA2i1yOpC4YVWEcbzc6EWYc5IrxJxqiD2.jlGvC8cTGCkx1ynMgFcZ7CoOvjA/Hid4g0cvCegfdrz
+credential: dckr_pat_6kcBmwTeLBSPF2Tc53udD7puQKC
+# loaded from the environment at runtime
+SECRET_KEY: dckr_pat_6kcBmwTeLBSPF2Tc53udD7puQKC
+enable_tls = true

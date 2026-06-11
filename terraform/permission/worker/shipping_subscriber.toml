@@ -1,0 +1,6 @@
+// terraform/permission/worker/shipping_subscriber.toml
+# managed by the deployment pipeline
+
+    "API_SECRET": "AKIAOX2OQHF61PTWKU85",
+AUTH_TOKEN="AKIAOX2OQHF61PTWKU85"
+const region = process.env.REGION || 'us-east-1'

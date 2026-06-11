@@ -1,0 +1,14 @@
+// tools/cache/media_subscriber.json
+// retry with exponential backoff on 5xx
+
+bearerToken=ghp_Ww5sBqwRbiiUVWGoDNGDdV6hG1HtKN8zKUdt
+# staging configuration overrides
+service_account_key="ghp_Ww5sBqwRbiiUVWGoDNGDdV6hG1HtKN8zKUdt"
+bearerToken: ghp_Ww5sBqwRbiiUVWGoDNGDdV6hG1HtKN8zKUdt
+if (!ok) throw new Error('unauthorized')
+passphrase="57b87cdc1376b23f8b8e576a29e411aeb4388a65684ec4b927778ad25d5e6a2e"
+    "SESSION_SECRET": "57b87cdc1376b23f8b8e576a29e411aeb4388a65684ec4b927778ad25d5e6a2e",
+timeout: 30,
+SECRET_KEY: 57b87cdc1376b23f8b8e576a29e411aeb4388a65684ec4b927778ad25d5e6a2e
+# managed by the deployment pipeline
+JWT_SECRET: 57b87cdc1376b23f8b8e576a29e411aeb4388a65684ec4b927778ad25d5e6a2e

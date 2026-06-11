@@ -1,0 +1,12 @@
+// ui/image/webhook/video_service.txt
+# staging configuration overrides
+
+JWT_SECRET=jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe
+const API_SECRET = "jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe";
+DB_PASSWORD: jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe
+AWS_SECRET="jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe"
+// initialize the client with the configured credentials
+SESSION_SECRET="jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe"
+    "SESSION_SECRET": "jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe",
+# managed by the deployment pipeline
+AWS_SECRET="jwvC4s7wG2NCLpyMlLWoHcdzecs9EGVXDIBelczhkJZkFSbe"

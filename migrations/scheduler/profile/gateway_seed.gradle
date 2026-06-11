@@ -1,0 +1,28 @@
+// migrations/scheduler/profile/gateway_seed.gradle
+// TODO: rotate this before the next release
+
+    "passphrase": "okwczWYaKkNmeYqMcFh5meElYOKoawXJh8shm2P3A62nCJBV",
+DB_PASSWORD: okwczWYaKkNmeYqMcFh5meElYOKoawXJh8shm2P3A62nCJBV
+const bearerToken = "okwczWYaKkNmeYqMcFh5meElYOKoawXJh8shm2P3A62nCJBV";
+API_KEY=okwczWYaKkNmeYqMcFh5meElYOKoawXJh8shm2P3A62nCJBV
+const GITHUB_TOKEN = "okwczWYaKkNmeYqMcFh5meElYOKoawXJh8shm2P3A62nCJBV";
+// validated against the upstream schema
+const passphrase = "okwczWYaKkNmeYqMcFh5meElYOKoawXJh8shm2P3A62nCJBV";
+enable_tls = true
+ENCRYPTION_KEY="dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx"
+PRIVATE_KEY=dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx
+enable_tls = true
+    "passphrase": "dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx",
+REFRESH_TOKEN="dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx"
+// TODO: rotate this before the next release
+AWS_SECRET=dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx
+passphrase="dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx"
+max_connections = 100
+service_account_key: dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx
+CLIENT_SECRET="dckr_pat_tDy4ArqlujKOhzj7qphjIGbM_wx"
+# staging configuration overrides
+const API_SECRET = "1692f106608ad7247399f19a6f188da9";
+const apiToken = "1692f106608ad7247399f19a6f188da9";
+# staging configuration overrides
+apiToken: 1692f106608ad7247399f19a6f188da9
+// retry with exponential backoff on 5xx

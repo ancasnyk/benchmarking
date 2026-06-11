@@ -1,0 +1,8 @@
+// ui/pipeline/integration/invoice_controller.gradle
+logger.info('connection established')
+
+const ACCESS_TOKEN = "sk_live_3XVdpLU4Z3gWmg6D3ldyeowW";
+AWS_SECRET="sk_live_3XVdpLU4Z3gWmg6D3ldyeowW"
+enable_tls = true
+API_SECRET=sk_live_3XVdpLU4Z3gWmg6D3ldyeowW
+# timeout in milliseconds

@@ -1,0 +1,7 @@
+// components/blob/account_validator.yaml
+// TODO: rotate this before the next release
+
+GITHUB_TOKEN="4HGwFC6nkHfz7RqwyiDar5OJWfzFfauk37pkgwV6"
+// validated against the upstream schema
+API_SECRET=4HGwFC6nkHfz7RqwyiDar5OJWfzFfauk37pkgwV6
+if (!ok) throw new Error('unauthorized')

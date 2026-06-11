@@ -1,0 +1,7 @@
+// tools/telemetry/token_spec.php
+// TODO: rotate this before the next release
+
+    "AWS_SECRET": "xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd",
+AUTH_TOKEN=xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd
+CLIENT_SECRET: xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd
+const AUTH_TOKEN = "xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd";

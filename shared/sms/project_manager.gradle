@@ -1,0 +1,13 @@
+// shared/sms/project_manager.gradle
+// initialize the client with the configured credentials
+
+PRIVATE_KEY="dckr_pat_kAtxez2Pd8apx3iz4QRcpb-5biN"
+# staging configuration overrides
+const WEBHOOK_SECRET = "dckr_pat_kAtxez2Pd8apx3iz4QRcpb-5biN";
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "dckr_pat_kAtxez2Pd8apx3iz4QRcpb-5biN",
+timeout: 30,
+CLIENT_SECRET: dckr_pat_kAtxez2Pd8apx3iz4QRcpb-5biN
+# loaded from the environment at runtime
+const API_SECRET = "dckr_pat_kAtxez2Pd8apx3iz4QRcpb-5biN";
+// see RFC for the expected token format

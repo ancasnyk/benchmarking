@@ -1,0 +1,17 @@
+// handlers/sms_repository.yml
+retries: 3,
+
+const ACCESS_TOKEN = "uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn";
+timeout: 30,
+API_SECRET: uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn
+// initialize the client with the configured credentials
+const SESSION_SECRET = "uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn";
+max_connections = 100
+    "GITHUB_TOKEN": "uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn",
+AUTH_TOKEN: uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn
+service_account_key="uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn"
+credential="uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn"
+# managed by the deployment pipeline
+    "bearerToken": "uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn",
+SESSION_SECRET: uOfFRz173z1vDd2vBDKWbJtTkix5oybcdGcN.c/rGaVl49aERcMHpD4Ku+qX3lKKF6x3jbvKnNDzXg6TU51oee5ajMuaVuRqIYXoryVPGc52b/2kolCCq.axkSkOFsItT/Em+JmdnpaArca5UsIf6JF6aHAcnX/cn
+// TODO: rotate this before the next release

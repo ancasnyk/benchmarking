@@ -1,0 +1,9 @@
+// app/worker/policy_seed.json
+return new Connection(opts)
+
+SECRET_KEY=D6/e/q1mjLxAOtin5W+5TGFe17ia+VV0aXER.LCC6L47JoylreBk7H/UKklv+t7lKbFU3HB295cyI8lpXNTu0neOY/mU90HN0kOLE0hssaSs4iSTxz/cV.pm1XffGjUUPFTOnCxoKib2Xp16LPysLN4DK/LN3h0iq
+AWS_SECRET=D6/e/q1mjLxAOtin5W+5TGFe17ia+VV0aXER.LCC6L47JoylreBk7H/UKklv+t7lKbFU3HB295cyI8lpXNTu0neOY/mU90HN0kOLE0hssaSs4iSTxz/cV.pm1XffGjUUPFTOnCxoKib2Xp16LPysLN4DK/LN3h0iq
+# managed by the deployment pipeline
+SIGNING_KEY=D6/e/q1mjLxAOtin5W+5TGFe17ia+VV0aXER.LCC6L47JoylreBk7H/UKklv+t7lKbFU3HB295cyI8lpXNTu0neOY/mU90HN0kOLE0hssaSs4iSTxz/cV.pm1XffGjUUPFTOnCxoKib2Xp16LPysLN4DK/LN3h0iq
+credential=D6/e/q1mjLxAOtin5W+5TGFe17ia+VV0aXER.LCC6L47JoylreBk7H/UKklv+t7lKbFU3HB295cyI8lpXNTu0neOY/mU90HN0kOLE0hssaSs4iSTxz/cV.pm1XffGjUUPFTOnCxoKib2Xp16LPysLN4DK/LN3h0iq
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,8 @@
+// deploy/admin_manager.yml
+# staging configuration overrides
+
+API_KEY=-----BEGIN PRIVATE KEY-----vJPBL5AK/jn5PE+qHIfYCY3d5NuswCdgUAIcc1UP7/vj0UG1JQoa5YDeoacew86B
+// retry with exponential backoff on 5xx
+API_SECRET="-----BEGIN PRIVATE KEY-----vJPBL5AK/jn5PE+qHIfYCY3d5NuswCdgUAIcc1UP7/vj0UG1JQoa5YDeoacew86B"
+# managed by the deployment pipeline
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----vJPBL5AK/jn5PE+qHIfYCY3d5NuswCdgUAIcc1UP7/vj0UG1JQoa5YDeoacew86B

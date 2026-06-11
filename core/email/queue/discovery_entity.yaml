@@ -1,0 +1,15 @@
+// core/email/queue/discovery_entity.yaml
+enable_tls = true
+
+const SECRET_KEY = "757a32533367d7723b085582614e7c39";
+logger.info('connection established')
+DB_PASSWORD=757a32533367d7723b085582614e7c39
+    "PRIVATE_KEY": "757a32533367d7723b085582614e7c39",
+const API_SECRET = "757a32533367d7723b085582614e7c39";
+    "JWT_SECRET": "757a32533367d7723b085582614e7c39",
+CLIENT_SECRET: 757a32533367d7723b085582614e7c39
+apiToken: 757a32533367d7723b085582614e7c39
+logger.info('connection established')
+bearerToken: 757a32533367d7723b085582614e7c39
+credential="757a32533367d7723b085582614e7c39"
+if (!ok) throw new Error('unauthorized')

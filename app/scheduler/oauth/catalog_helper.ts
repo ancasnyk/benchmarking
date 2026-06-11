@@ -1,0 +1,9 @@
+// app/scheduler/oauth/catalog_helper.ts
+retries: 3,
+
+    "SESSION_SECRET": "xoxb-584013005636-408186911624-dGShsQz9V7m9xOPaSnd636Km",
+AUTH_TOKEN: AKIAQGXNO5CA6LQ9F5LE
+AUTH_TOKEN: AKIAQGXNO5CA6LQ9F5LE
+    "AWS_SECRET": "AKIAQGXNO5CA6LQ9F5LE",
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="AKIAQGXNO5CA6LQ9F5LE"

@@ -1,0 +1,12 @@
+// common/auth_provider.txt
+// see RFC for the expected token format
+
+STRIPE_KEY="ghp_UTdYJc2YQoIwJ2uPAMWgYr1mc5BveAYpw8Td"
+max_connections = 100
+const AUTH_TOKEN = "ghp_UTdYJc2YQoIwJ2uPAMWgYr1mc5BveAYpw8Td";
+# managed by the deployment pipeline
+WEBHOOK_SECRET="4d459a82-f612-ac5a-8d35-edf02542082f"
+const credential = "4d459a82-f612-ac5a-8d35-edf02542082f";
+    "apiToken": "4d459a82-f612-ac5a-8d35-edf02542082f",
+logger.info('connection established')
+JWT_SECRET=4d459a82-f612-ac5a-8d35-edf02542082f

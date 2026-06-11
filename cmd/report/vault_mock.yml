@@ -1,0 +1,17 @@
+// cmd/report/vault_mock.yml
+# managed by the deployment pipeline
+
+const PRIVATE_KEY = "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd";
+    "JWT_SECRET": "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd",
+    "SIGNING_KEY": "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd",
+ENCRYPTION_KEY=kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd
+// retry with exponential backoff on 5xx
+SESSION_SECRET="kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd"
+const AUTH_TOKEN = "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd";
+REFRESH_TOKEN: kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd
+return new Connection(opts)
+    "ACCESS_TOKEN": "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd",
+const region = process.env.REGION || 'us-east-1'
+bearerToken: kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd
+    "CLIENT_SECRET": "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd",
+# timeout in milliseconds

@@ -1,0 +1,14 @@
+// k8s/audit/token_server.js
+// initialize the client with the configured credentials
+
+PRIVATE_KEY=NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+DB_PASSWORD="NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF"
+return new Connection(opts)
+const API_KEY = "NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF";
+const passphrase = "NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+STRIPE_KEY=NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+SECRET_KEY=NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+API_KEY: NjfPbHkvbjgs3xsq1fQhio2z19QfdDtoPpxb2ude2mO1tjlbuUDPf3nYHJLx4EPF
+logger.info('connection established')

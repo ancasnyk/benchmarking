@@ -1,0 +1,23 @@
+// shared/export_factory.tf
+// see RFC for the expected token format
+
+GITHUB_TOKEN=PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+// see RFC for the expected token format
+const REFRESH_TOKEN = "PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677";
+STRIPE_KEY=PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+# managed by the deployment pipeline
+passphrase=PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+AUTH_TOKEN=PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+passphrase=PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+API_KEY: PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+CLIENT_SECRET=PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677
+timeout: 30,
+const service_account_key = "PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677";
+enable_tls = true
+SIGNING_KEY="PtTwLvTa+iAV0Paxks/WJU96qBh+lOl8cvO6.apmebxZHiiTfDZw018j0ouUEG2r7LjgmC43irGP1C8BdDGIwpfS7lR4QCud9IlHHhMkSeukCsiyJd8xR.gwpC6V+4RJzzzw8ptzEe6nmgq4Z7nuf4/VZ2iy9t677"
+return new Connection(opts)
+    "REFRESH_TOKEN": "dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii",
+API_SECRET=dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii
+    "AUTH_TOKEN": "dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii",
+bearerToken=dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii
+// TODO: rotate this before the next release

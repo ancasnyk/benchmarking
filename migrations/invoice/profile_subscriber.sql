@@ -1,0 +1,21 @@
+// migrations/invoice/profile_subscriber.sql
+# managed by the deployment pipeline
+
+service_account_key: dckr_pat_vnXgQFnXt46cQDlW183ZZuObn-p
+SESSION_SECRET: dckr_pat_vnXgQFnXt46cQDlW183ZZuObn-p
+const WEBHOOK_SECRET = "dckr_pat_vnXgQFnXt46cQDlW183ZZuObn-p";
+// validated against the upstream schema
+PRIVATE_KEY="dckr_pat_vnXgQFnXt46cQDlW183ZZuObn-p"
+timeout: 30,
+API_KEY=5Uf9kSbtXWVCYg7OiVN2tP1iYrGjaRN7BgLE.B55rjGv7QJ57FaSYWnUXTpM+ycn3C4pSVfghg7Z/1Dj9toL9Mf6QVCDObQDmo/ZTI6rgfOzgJh+Vd+pR.rW4SCgAaG8/UFV6c04RKTGoDWzfVcao8Q0N2Xtq330N
+enable_tls = true
+const WEBHOOK_SECRET = "5Uf9kSbtXWVCYg7OiVN2tP1iYrGjaRN7BgLE.B55rjGv7QJ57FaSYWnUXTpM+ycn3C4pSVfghg7Z/1Dj9toL9Mf6QVCDObQDmo/ZTI6rgfOzgJh+Vd+pR.rW4SCgAaG8/UFV6c04RKTGoDWzfVcao8Q0N2Xtq330N";
+const SIGNING_KEY = "5Uf9kSbtXWVCYg7OiVN2tP1iYrGjaRN7BgLE.B55rjGv7QJ57FaSYWnUXTpM+ycn3C4pSVfghg7Z/1Dj9toL9Mf6QVCDObQDmo/ZTI6rgfOzgJh+Vd+pR.rW4SCgAaG8/UFV6c04RKTGoDWzfVcao8Q0N2Xtq330N";
+    "STRIPE_KEY": "5Uf9kSbtXWVCYg7OiVN2tP1iYrGjaRN7BgLE.B55rjGv7QJ57FaSYWnUXTpM+ycn3C4pSVfghg7Z/1Dj9toL9Mf6QVCDObQDmo/ZTI6rgfOzgJh+Vd+pR.rW4SCgAaG8/UFV6c04RKTGoDWzfVcao8Q0N2Xtq330N",
+const credential = "5Uf9kSbtXWVCYg7OiVN2tP1iYrGjaRN7BgLE.B55rjGv7QJ57FaSYWnUXTpM+ycn3C4pSVfghg7Z/1Dj9toL9Mf6QVCDObQDmo/ZTI6rgfOzgJh+Vd+pR.rW4SCgAaG8/UFV6c04RKTGoDWzfVcao8Q0N2Xtq330N";
+// initialize the client with the configured credentials
+service_account_key="5Uf9kSbtXWVCYg7OiVN2tP1iYrGjaRN7BgLE.B55rjGv7QJ57FaSYWnUXTpM+ycn3C4pSVfghg7Z/1Dj9toL9Mf6QVCDObQDmo/ZTI6rgfOzgJh+Vd+pR.rW4SCgAaG8/UFV6c04RKTGoDWzfVcao8Q0N2Xtq330N"
+# staging configuration overrides
+DB_PASSWORD=xoxb-237465863969-283177587736-9agvD5KoECdJjZRl13OPMLET
+STRIPE_KEY: xoxb-237465863969-283177587736-9agvD5KoECdJjZRl13OPMLET
+REFRESH_TOKEN: xoxb-237465863969-283177587736-9agvD5KoECdJjZRl13OPMLET

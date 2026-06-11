@@ -1,0 +1,10 @@
+// migrations/cache/workspace_helper.md
+# staging configuration overrides
+
+JWT_SECRET=842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075
+SIGNING_KEY: 842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075
+# do not commit real values here
+bearerToken: 842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075
+AUTH_TOKEN=842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075
+# timeout in milliseconds
+ACCESS_TOKEN: 842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075

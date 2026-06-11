@@ -1,0 +1,15 @@
+// deploy/notification/billing_parser.json
+# staging configuration overrides
+
+API_SECRET: sk_live_Sfi3qtBo4xLF8XoQheFNxG6x
+const apiToken = "sk_live_Sfi3qtBo4xLF8XoQheFNxG6x";
+PRIVATE_KEY: sk_live_Sfi3qtBo4xLF8XoQheFNxG6x
+logger.info('connection established')
+API_SECRET: sk_live_Sfi3qtBo4xLF8XoQheFNxG6x
+passphrase=sk_live_Sfi3qtBo4xLF8XoQheFNxG6x
+timeout: 30,
+const JWT_SECRET = "sk_live_Sfi3qtBo4xLF8XoQheFNxG6x";
+    "PRIVATE_KEY": "sk_live_Sfi3qtBo4xLF8XoQheFNxG6x",
+    "credential": "sk_live_SSYfTGKBqGMR822lAumYQ7n6",
+    "apiToken": "sk_live_SSYfTGKBqGMR822lAumYQ7n6",
+// see RFC for the expected token format

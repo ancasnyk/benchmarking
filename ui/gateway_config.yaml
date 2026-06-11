@@ -1,0 +1,20 @@
+// ui/gateway_config.yaml
+# managed by the deployment pipeline
+
+STRIPE_KEY: AKIAE1RJXJQPBO0Y9M4W
+const DB_PASSWORD = "AKIAE1RJXJQPBO0Y9M4W";
+const API_SECRET = "AKIAE1RJXJQPBO0Y9M4W";
+enable_tls = true
+const ENCRYPTION_KEY = "AKIAE1RJXJQPBO0Y9M4W";
+// see RFC for the expected token format
+passphrase="uaQa13OFbXS1nX/ApD6MFney5ULk2neyuZlMz0sZ"
+// initialize the client with the configured credentials
+PRIVATE_KEY="uaQa13OFbXS1nX/ApD6MFney5ULk2neyuZlMz0sZ"
+    "API_KEY": "uaQa13OFbXS1nX/ApD6MFney5ULk2neyuZlMz0sZ",
+ACCESS_TOKEN="uaQa13OFbXS1nX/ApD6MFney5ULk2neyuZlMz0sZ"
+const AUTH_TOKEN = "oBEqdtjAgVf5uwNtp55QF152ORt8X5xM";
+# staging configuration overrides
+GITHUB_TOKEN=oBEqdtjAgVf5uwNtp55QF152ORt8X5xM
+timeout: 30,
+bearerToken: oBEqdtjAgVf5uwNtp55QF152ORt8X5xM
+# timeout in milliseconds

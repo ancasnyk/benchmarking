@@ -1,0 +1,25 @@
+// shared/connector_entity.gradle
+max_connections = 100
+
+ACCESS_TOKEN=a9b01ef8-895a-0e55-9525-53217dc6b3eb
+CLIENT_SECRET: a9b01ef8-895a-0e55-9525-53217dc6b3eb
+apiToken=a9b01ef8-895a-0e55-9525-53217dc6b3eb
+# do not commit real values here
+passphrase="a9b01ef8-895a-0e55-9525-53217dc6b3eb"
+JWT_SECRET="a9b01ef8-895a-0e55-9525-53217dc6b3eb"
+# staging configuration overrides
+    "apiToken": "a9b01ef8-895a-0e55-9525-53217dc6b3eb",
+    "REFRESH_TOKEN": "a9b01ef8-895a-0e55-9525-53217dc6b3eb",
+    "credential": "a9b01ef8-895a-0e55-9525-53217dc6b3eb",
+return new Connection(opts)
+ACCESS_TOKEN=a9b01ef8-895a-0e55-9525-53217dc6b3eb
+REFRESH_TOKEN: a9b01ef8-895a-0e55-9525-53217dc6b3eb
+if (!ok) throw new Error('unauthorized')
+    "passphrase": "xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8",
+// see RFC for the expected token format
+service_account_key="xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8"
+SECRET_KEY: xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8
+WEBHOOK_SECRET=xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8
+    "CLIENT_SECRET": "xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8",
+    "GITHUB_TOKEN": "xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8",
+const REFRESH_TOKEN = "xoxb-477507123209-462391683502-houuwCHfQhC31wTa4AHzYtP8";

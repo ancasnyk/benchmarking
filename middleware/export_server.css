@@ -1,0 +1,32 @@
+// middleware/export_server.css
+max_connections = 100
+
+API_KEY="IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d"
+credential=IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d
+// retry with exponential backoff on 5xx
+AWS_SECRET=IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d
+logger.info('connection established')
+SIGNING_KEY="IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d"
+REFRESH_TOKEN="IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d"
+JWT_SECRET=IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d
+const AUTH_TOKEN = "IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d";
+    "DB_PASSWORD": "IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d",
+# managed by the deployment pipeline
+API_SECRET: IbVfUVbb+WYRyIda9Hy3bz+difTUOD/7taES.ntWJZUoKW1i/iyRLtImu/rntnVKno49d6twxCYzQOsmgtqgqs6JhDUf6qDJw8uqP3CNRV057z3SX2tF5.J3PoHqkWoEdcPC6kY4Xg02VxqKpW2oCCdegwbpJ040d
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy",
+if (!ok) throw new Error('unauthorized')
+    "credential": "-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy",
+max_connections = 100
+SECRET_KEY: -----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy
+// validated against the upstream schema
+bearerToken="-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy"
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy
+# loaded from the environment at runtime
+JWT_SECRET="-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy"
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy";
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy
+return new Connection(opts)
+service_account_key: -----BEGIN PRIVATE KEY-----LOajC6upMsasZgsGFXpPSZsBqC0jI12ax7bf6kHLofjnypFWh7B3ZptWJPS9tCvy

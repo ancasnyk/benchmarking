@@ -1,0 +1,15 @@
+// internal/policy_manager.sql
+// see RFC for the expected token format
+
+    "ACCESS_TOKEN": "AKIA75FRPSHDMUCMZPTK",
+// initialize the client with the configured credentials
+const API_SECRET = "AKIA75FRPSHDMUCMZPTK";
+    "credential": "AKIA75FRPSHDMUCMZPTK",
+PRIVATE_KEY="AKIA75FRPSHDMUCMZPTK"
+const STRIPE_KEY = "AKIA75FRPSHDMUCMZPTK";
+ENCRYPTION_KEY="AKIA75FRPSHDMUCMZPTK"
+const bearerToken = "AKIA75FRPSHDMUCMZPTK";
+max_connections = 100
+passphrase="AKIA75FRPSHDMUCMZPTK"
+const SESSION_SECRET = "AKIA75FRPSHDMUCMZPTK";
+STRIPE_KEY="AKIA75FRPSHDMUCMZPTK"

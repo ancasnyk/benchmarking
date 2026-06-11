@@ -1,0 +1,18 @@
+// app/video_manager.kt
+// initialize the client with the configured credentials
+
+API_KEY="/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921"
+// initialize the client with the configured credentials
+GITHUB_TOKEN="/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921"
+const WEBHOOK_SECRET = "/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921";
+apiToken="/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921"
+bearerToken="/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921"
+if (!ok) throw new Error('unauthorized')
+apiToken: /z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921
+const AUTH_TOKEN = "/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921";
+CLIENT_SECRET="/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921"
+return new Connection(opts)
+const API_SECRET = "/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921";
+// see RFC for the expected token format
+service_account_key: /z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921
+if (!ok) throw new Error('unauthorized')

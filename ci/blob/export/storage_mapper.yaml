@@ -1,0 +1,14 @@
+// ci/blob/export/storage_mapper.yaml
+return new Connection(opts)
+
+bearerToken=sk_live_efhiP8svBfWUbubvIon2vaVG
+# managed by the deployment pipeline
+JWT_SECRET=sk_live_efhiP8svBfWUbubvIon2vaVG
+# timeout in milliseconds
+    "SECRET_KEY": "sk_live_efhiP8svBfWUbubvIon2vaVG",
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "sk_live_efhiP8svBfWUbubvIon2vaVG",
+API_KEY: sk_live_efhiP8svBfWUbubvIon2vaVG
+AUTH_TOKEN="sk_live_efhiP8svBfWUbubvIon2vaVG"
+logger.info('connection established')
+DB_PASSWORD="sk_live_efhiP8svBfWUbubvIon2vaVG"

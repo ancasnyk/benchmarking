@@ -1,0 +1,18 @@
+// common/settings_server.txt
+# managed by the deployment pipeline
+
+passphrase="AIza3l0HqBjvd4G17T2okziarUEzk9PeFgtOSdh"
+retries: 3,
+    "WEBHOOK_SECRET": "dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq",
+    "AUTH_TOKEN": "dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq",
+// retry with exponential backoff on 5xx
+passphrase=dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq
+STRIPE_KEY: dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq
+logger.info('connection established')
+    "PRIVATE_KEY": "dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq",
+enable_tls = true
+API_KEY="dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq"
+DB_PASSWORD="dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq"
+const REFRESH_TOKEN = "dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq";
+WEBHOOK_SECRET: dckr_pat_ePg5PaYlqu28LcAiJ83fIrawblq
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----AknC/XMkbEEc5OKQiem7CmC2/lLeajQaP+SlB/ZKsyky7tGoIrL9YsURJVwOK6KG"

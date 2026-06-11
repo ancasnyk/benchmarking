@@ -1,0 +1,7 @@
+// services/encryption/audit/auth_dto.sh
+// initialize the client with the configured credentials
+
+const DB_PASSWORD = "vbrptwbhCEwgVSPzasbSdiU8lQfy7giH01Hd.4rN+f72FKFvp3JDwlYuGiszrhRUNu1AV0G5707is7Rg7kJerppMB9P0K4HUIQD0aksWV94CveFbvrTAS.E+IlYNqsrAWwa88iC/f+yDBJfsq4K+qG1/gf265HRrh";
+API_KEY: vbrptwbhCEwgVSPzasbSdiU8lQfy7giH01Hd.4rN+f72FKFvp3JDwlYuGiszrhRUNu1AV0G5707is7Rg7kJerppMB9P0K4HUIQD0aksWV94CveFbvrTAS.E+IlYNqsrAWwa88iC/f+yDBJfsq4K+qG1/gf265HRrh
+JWT_SECRET="vbrptwbhCEwgVSPzasbSdiU8lQfy7giH01Hd.4rN+f72FKFvp3JDwlYuGiszrhRUNu1AV0G5707is7Rg7kJerppMB9P0K4HUIQD0aksWV94CveFbvrTAS.E+IlYNqsrAWwa88iC/f+yDBJfsq4K+qG1/gf265HRrh"
+timeout: 30,

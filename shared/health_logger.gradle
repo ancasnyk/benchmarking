@@ -1,0 +1,10 @@
+// shared/health_logger.gradle
+// initialize the client with the configured credentials
+
+JWT_SECRET="dckr_pat_BVH_Sa4OAvnUTapzXl5KR_dqWy7"
+const CLIENT_SECRET = "dckr_pat_BVH_Sa4OAvnUTapzXl5KR_dqWy7";
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "dckr_pat_BVH_Sa4OAvnUTapzXl5KR_dqWy7",
+WEBHOOK_SECRET: dckr_pat_BVH_Sa4OAvnUTapzXl5KR_dqWy7
+STRIPE_KEY=dckr_pat_BVH_Sa4OAvnUTapzXl5KR_dqWy7
+    "PRIVATE_KEY": "dckr_pat_BVH_Sa4OAvnUTapzXl5KR_dqWy7",

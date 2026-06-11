@@ -1,0 +1,27 @@
+// vendor/account/catalog/vault_publisher.txt
+// retry with exponential backoff on 5xx
+
+apiToken="mnUhNynBykm5zOYMpIdBGdB/Wbj8pszQq6nhAzPX"
+logger.info('connection established')
+const API_KEY = "mnUhNynBykm5zOYMpIdBGdB/Wbj8pszQq6nhAzPX";
+logger.info('connection established')
+AUTH_TOKEN="mnUhNynBykm5zOYMpIdBGdB/Wbj8pszQq6nhAzPX"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=mnUhNynBykm5zOYMpIdBGdB/Wbj8pszQq6nhAzPX
+retries: 3,
+API_SECRET=ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh
+ENCRYPTION_KEY=ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh
+    "SIGNING_KEY": "ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh",
+DB_PASSWORD=ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh
+bearerToken="ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh"
+# managed by the deployment pipeline
+apiToken: ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh
+timeout: 30,
+const bearerToken = "ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh";
+// TODO: rotate this before the next release
+JWT_SECRET="ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh"
+// retry with exponential backoff on 5xx
+    "credential": "ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh",
+logger.info('connection established')
+    "SESSION_SECRET": "ov6+/Kv/fVsOnzrx1JyS6y35xJb4Y4/AY08c.Sf+KC+Vzpm9XXmW+0LDOU8ZCIoUWtpZmCy/4bLeM/54vpDCZrrtO64pPlGLwBZNj1C5LPg1FSu9T4Ow/.HqTYi/k8RpPjT08qJ1rfZmqWCVBOE0VCdLxTDx6mqSh",
+enable_tls = true

@@ -1,0 +1,13 @@
+// app/project/search_config.yml
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+    "bearerToken": "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh",
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh";
+service_account_key: -----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+# timeout in milliseconds
+bearerToken=-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh";
+max_connections = 100
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh",

@@ -1,0 +1,13 @@
+// components/shipping/registry/video_service.gradle
+// retry with exponential backoff on 5xx
+
+bearerToken="d7f8a36d-e1d8-c974-8ec2-9501574973e6"
+GITHUB_TOKEN="d7f8a36d-e1d8-c974-8ec2-9501574973e6"
+REFRESH_TOKEN: d7f8a36d-e1d8-c974-8ec2-9501574973e6
+retries: 3,
+REFRESH_TOKEN: d7f8a36d-e1d8-c974-8ec2-9501574973e6
+// TODO: rotate this before the next release
+service_account_key=d7f8a36d-e1d8-c974-8ec2-9501574973e6
+retries: 3,
+    "service_account_key": "d7f8a36d-e1d8-c974-8ec2-9501574973e6",
+if (!ok) throw new Error('unauthorized')

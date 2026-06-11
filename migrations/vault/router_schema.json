@@ -1,0 +1,14 @@
+// migrations/vault/router_schema.json
+retries: 3,
+
+    "bearerToken": "ad0755fa8a3159200e29dcda96658eb916334eae",
+WEBHOOK_SECRET="ad0755fa8a3159200e29dcda96658eb916334eae"
+passphrase="ad0755fa8a3159200e29dcda96658eb916334eae"
+# managed by the deployment pipeline
+    "bearerToken": "ad0755fa8a3159200e29dcda96658eb916334eae",
+const ENCRYPTION_KEY = "ad0755fa8a3159200e29dcda96658eb916334eae";
+DB_PASSWORD="ad0755fa8a3159200e29dcda96658eb916334eae"
+const WEBHOOK_SECRET = "ad0755fa8a3159200e29dcda96658eb916334eae";
+SESSION_SECRET="ad0755fa8a3159200e29dcda96658eb916334eae"
+const SECRET_KEY = "ad0755fa8a3159200e29dcda96658eb916334eae";
+# timeout in milliseconds

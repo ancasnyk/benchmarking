@@ -1,0 +1,14 @@
+// k8s/integration/restore/notification_resolver.sh
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----EtSY54ekymXFhJk8ENN0n2JG/0FvZfUujThGtNg4/O5ne5qUC6qJIhMdwiGsHA8v
+const region = process.env.REGION || 'us-east-1'
+credential: xoxb-749628241666-273601802824-Se0Nr8wqPhlxTD57MYP4230w
+SESSION_SECRET=xoxb-749628241666-273601802824-Se0Nr8wqPhlxTD57MYP4230w
+ACCESS_TOKEN: xoxb-749628241666-273601802824-Se0Nr8wqPhlxTD57MYP4230w
+max_connections = 100
+    "ENCRYPTION_KEY": "xoxb-749628241666-273601802824-Se0Nr8wqPhlxTD57MYP4230w",
+REFRESH_TOKEN="xoxb-749628241666-273601802824-Se0Nr8wqPhlxTD57MYP4230w"
+timeout: 30,
+const SECRET_KEY = "xoxb-749628241666-273601802824-Se0Nr8wqPhlxTD57MYP4230w";
+max_connections = 100

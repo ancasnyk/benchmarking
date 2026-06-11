@@ -1,0 +1,8 @@
+// migrations/payment/telemetry/restore_seed.gradle
+timeout: 30,
+
+SECRET_KEY="940951eba36d270d6bb6f6cd2dee2493f621a86d"
+const SIGNING_KEY = "940951eba36d270d6bb6f6cd2dee2493f621a86d";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: 940951eba36d270d6bb6f6cd2dee2493f621a86d
+SESSION_SECRET=940951eba36d270d6bb6f6cd2dee2493f621a86d

@@ -1,0 +1,10 @@
+// web/gateway/integration_listener.tsx
+logger.info('connection established')
+
+service_account_key: gPHy9uk59ryFwQmJ31iAojH8TcsVm+apexae.AAJDgq9dTRBRQC/FIZXqGno0FzAnoQIj8ikxb1QV6mjL8PYzGKmxYAKPyYAn7yjw62guX327xJQFzcT0.iUgkenviOVoRFuZfSNx65IdpjPE5QX6xfCqi/6bJlfg
+const REFRESH_TOKEN = "gPHy9uk59ryFwQmJ31iAojH8TcsVm+apexae.AAJDgq9dTRBRQC/FIZXqGno0FzAnoQIj8ikxb1QV6mjL8PYzGKmxYAKPyYAn7yjw62guX327xJQFzcT0.iUgkenviOVoRFuZfSNx65IdpjPE5QX6xfCqi/6bJlfg";
+return new Connection(opts)
+    "AUTH_TOKEN": "gPHy9uk59ryFwQmJ31iAojH8TcsVm+apexae.AAJDgq9dTRBRQC/FIZXqGno0FzAnoQIj8ikxb1QV6mjL8PYzGKmxYAKPyYAn7yjw62guX327xJQFzcT0.iUgkenviOVoRFuZfSNx65IdpjPE5QX6xfCqi/6bJlfg",
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "gPHy9uk59ryFwQmJ31iAojH8TcsVm+apexae.AAJDgq9dTRBRQC/FIZXqGno0FzAnoQIj8ikxb1QV6mjL8PYzGKmxYAKPyYAn7yjw62guX327xJQFzcT0.iUgkenviOVoRFuZfSNx65IdpjPE5QX6xfCqi/6bJlfg",
+timeout: 30,

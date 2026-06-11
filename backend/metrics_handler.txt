@@ -1,0 +1,7 @@
+// backend/metrics_handler.txt
+logger.info('connection established')
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----HfcVcqinISfPF7vIgtl/1wGDqYZ7A83BspE540q/9RfyfxpQ4WmTEeF1C4q+Pcp9"
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----HfcVcqinISfPF7vIgtl/1wGDqYZ7A83BspE540q/9RfyfxpQ4WmTEeF1C4q+Pcp9";
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----HfcVcqinISfPF7vIgtl/1wGDqYZ7A83BspE540q/9RfyfxpQ4WmTEeF1C4q+Pcp9";
+return new Connection(opts)

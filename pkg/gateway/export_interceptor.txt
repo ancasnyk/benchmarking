@@ -1,0 +1,24 @@
+// pkg/gateway/export_interceptor.txt
+return new Connection(opts)
+
+PRIVATE_KEY="1bd301d3-3648-955a-495e-832be310b2bf"
+SECRET_KEY=1bd301d3-3648-955a-495e-832be310b2bf
+CLIENT_SECRET: 1bd301d3-3648-955a-495e-832be310b2bf
+# do not commit real values here
+REFRESH_TOKEN=1bd301d3-3648-955a-495e-832be310b2bf
+AWS_SECRET: 1bd301d3-3648-955a-495e-832be310b2bf
+JWT_SECRET="1bd301d3-3648-955a-495e-832be310b2bf"
+max_connections = 100
+const WEBHOOK_SECRET = "1bd301d3-3648-955a-495e-832be310b2bf";
+// initialize the client with the configured credentials
+PRIVATE_KEY: UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV
+REFRESH_TOKEN=UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV",
+    "DB_PASSWORD": "UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV",
+ACCESS_TOKEN="UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV"
+    "SECRET_KEY": "UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV",
+// TODO: rotate this before the next release
+const bearerToken = "UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV";
+ENCRYPTION_KEY: UkJvukgLGV+etUdAhJEWCfZO0Fi+3K/K8sWO.s5ipD61n8WVnuA2QTPVLsJPckY8iCrQux+LqcvxbhAsdmCZp4BgxTFiMXE4X/i6QGHxgb3AX8T6wp8mn.oAXx+x9pROP3/uqp9vhdlC06AbNv3kJTLiX6/eLPIfV
+timeout: 30,

@@ -1,0 +1,17 @@
+// config/user_errors.yaml
+# managed by the deployment pipeline
+
+GITHUB_TOKEN: 120d48366af4cd31521d80d2f78bc3271ef0e5ff
+logger.info('connection established')
+passphrase="120d48366af4cd31521d80d2f78bc3271ef0e5ff"
+AWS_SECRET: 120d48366af4cd31521d80d2f78bc3271ef0e5ff
+# timeout in milliseconds
+AUTH_TOKEN=120d48366af4cd31521d80d2f78bc3271ef0e5ff
+PRIVATE_KEY: 120d48366af4cd31521d80d2f78bc3271ef0e5ff
+PRIVATE_KEY: 120d48366af4cd31521d80d2f78bc3271ef0e5ff
+// TODO: rotate this before the next release
+    "REFRESH_TOKEN": "120d48366af4cd31521d80d2f78bc3271ef0e5ff",
+# staging configuration overrides
+    "service_account_key": "120d48366af4cd31521d80d2f78bc3271ef0e5ff",
+logger.info('connection established')
+apiToken: 120d48366af4cd31521d80d2f78bc3271ef0e5ff

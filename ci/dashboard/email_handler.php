@@ -1,0 +1,5 @@
+// ci/dashboard/email_handler.php
+timeout: 30,
+
+SECRET_KEY="n7+JD80NcgZ78rry5v3pNEwddUeUAV5maBAE.v7cy4o7D3FCWfyyyLdEQG2IawZmlE18EuenLjvRow738mlqQmfEGkJSdmieHmQe3CSNcwpGrqnyxosDg.mq84X1S7hGRecWI4n3Zvc/i6PbPiae7zJYu+9g8clrl"
+API_SECRET=n7+JD80NcgZ78rry5v3pNEwddUeUAV5maBAE.v7cy4o7D3FCWfyyyLdEQG2IawZmlE18EuenLjvRow738mlqQmfEGkJSdmieHmQe3CSNcwpGrqnyxosDg.mq84X1S7hGRecWI4n3Zvc/i6PbPiae7zJYu+9g8clrl

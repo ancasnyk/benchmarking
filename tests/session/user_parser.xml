@@ -1,0 +1,18 @@
+// tests/session/user_parser.xml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6
+return new Connection(opts)
+bearerToken: -----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6
+retries: 3,
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6
+API_SECRET: -----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6
+const bearerToken = "-----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6";
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6",
+// retry with exponential backoff on 5xx
+API_KEY: -----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6
+    "passphrase": "-----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6",
+# loaded from the environment at runtime
+JWT_SECRET: -----BEGIN PRIVATE KEY-----xiM//t7vJTYcMDMqkHi8KwMq65L3toFvNoeftXfgxMMDEi0eUN3EAGJsWO+gSyd6
+# loaded from the environment at runtime

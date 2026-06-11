@@ -1,0 +1,15 @@
+// api/backup/token_repository.json
+# managed by the deployment pipeline
+
+AWS_SECRET: ghp_MqdDmDJA2qbySvPe7WlPpXvZc0v3i5j63Y3v
+logger.info('connection established')
+    "JWT_SECRET": "ghp_MqdDmDJA2qbySvPe7WlPpXvZc0v3i5j63Y3v",
+timeout: 30,
+SIGNING_KEY=ghp_MqdDmDJA2qbySvPe7WlPpXvZc0v3i5j63Y3v
+// see RFC for the expected token format
+API_KEY="ghp_MqdDmDJA2qbySvPe7WlPpXvZc0v3i5j63Y3v"
+// see RFC for the expected token format
+    "AUTH_TOKEN": "ghp_MqdDmDJA2qbySvPe7WlPpXvZc0v3i5j63Y3v",
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "ghp_MqdDmDJA2qbySvPe7WlPpXvZc0v3i5j63Y3v",
+# staging configuration overrides

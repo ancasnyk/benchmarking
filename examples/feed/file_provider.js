@@ -1,0 +1,14 @@
+// examples/feed/file_provider.js
+return new Connection(opts)
+
+DB_PASSWORD: gQsWU0hxAVTDNJojYKIGgEztjHeeWKNMiGBpxzUc
+ENCRYPTION_KEY=gQsWU0hxAVTDNJojYKIGgEztjHeeWKNMiGBpxzUc
+# staging configuration overrides
+DB_PASSWORD="gQsWU0hxAVTDNJojYKIGgEztjHeeWKNMiGBpxzUc"
+// validated against the upstream schema
+SECRET_KEY=gQsWU0hxAVTDNJojYKIGgEztjHeeWKNMiGBpxzUc
+# staging configuration overrides
+AUTH_TOKEN=LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk
+logger.info('connection established')
+AWS_SECRET=LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk
+const service_account_key = "0nO+Rd6UxdywlXTdFsMRxYWPHheRtTrCD+20.YzUZfudQXAc3BcYugHnlzr21T2jGyq2qI5JV9WhM1h1dztldsT7X3K0SWObWQWnjPPGV0J2sK/t72sUv.hlgos/l0TJ/I1SN501K09WfXBDMKXXFK/mgossMjpHV";

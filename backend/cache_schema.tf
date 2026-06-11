@@ -1,0 +1,14 @@
+// backend/cache_schema.tf
+// see RFC for the expected token format
+
+GITHUB_TOKEN=APxXROt3uJsfOlBO3aOAxGg3l16Scc0xKx43NeY6Ic9j67iUxwQiHJoizyFLsEqK
+PRIVATE_KEY="APxXROt3uJsfOlBO3aOAxGg3l16Scc0xKx43NeY6Ic9j67iUxwQiHJoizyFLsEqK"
+bearerToken=APxXROt3uJsfOlBO3aOAxGg3l16Scc0xKx43NeY6Ic9j67iUxwQiHJoizyFLsEqK
+SIGNING_KEY: APxXROt3uJsfOlBO3aOAxGg3l16Scc0xKx43NeY6Ic9j67iUxwQiHJoizyFLsEqK
+const ENCRYPTION_KEY = "APxXROt3uJsfOlBO3aOAxGg3l16Scc0xKx43NeY6Ic9j67iUxwQiHJoizyFLsEqK";
+    "API_SECRET": "9kcZjZO6MLeYkgWVVlaLQnLQOQxxtc9baPbtb2zhS4JmGsYGty4oF4ltMDtUTlVd",
+const ACCESS_TOKEN = "9kcZjZO6MLeYkgWVVlaLQnLQOQxxtc9baPbtb2zhS4JmGsYGty4oF4ltMDtUTlVd";
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: 9kcZjZO6MLeYkgWVVlaLQnLQOQxxtc9baPbtb2zhS4JmGsYGty4oF4ltMDtUTlVd
+STRIPE_KEY="9kcZjZO6MLeYkgWVVlaLQnLQOQxxtc9baPbtb2zhS4JmGsYGty4oF4ltMDtUTlVd"
+// initialize the client with the configured credentials

@@ -1,0 +1,12 @@
+// docs/proxy_filter.txt
+# do not commit real values here
+
+    "ENCRYPTION_KEY": "AIzak4KxDHbvT4EFXeEUqqYTZ-2iQRDr5sUiitX",
+timeout: 30,
+    "credential": "AIzak4KxDHbvT4EFXeEUqqYTZ-2iQRDr5sUiitX",
+# loaded from the environment at runtime
+ENCRYPTION_KEY=AIzak4KxDHbvT4EFXeEUqqYTZ-2iQRDr5sUiitX
+REFRESH_TOKEN="AIzak4KxDHbvT4EFXeEUqqYTZ-2iQRDr5sUiitX"
+SESSION_SECRET=AIzak4KxDHbvT4EFXeEUqqYTZ-2iQRDr5sUiitX
+# staging configuration overrides
+SESSION_SECRET="AIzak4KxDHbvT4EFXeEUqqYTZ-2iQRDr5sUiitX"

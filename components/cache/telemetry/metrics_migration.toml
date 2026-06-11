@@ -1,0 +1,14 @@
+// components/cache/telemetry/metrics_migration.toml
+timeout: 30,
+
+passphrase=gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW
+const ENCRYPTION_KEY = "gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW";
+    "AUTH_TOKEN": "gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW",
+# do not commit real values here
+    "SECRET_KEY": "gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW",
+AUTH_TOKEN="gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW"
+const CLIENT_SECRET = "gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW";
+CLIENT_SECRET=gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW
+// see RFC for the expected token format
+credential: gOw9vxqg4EDAIv45lZlkwEZbRuGNonbRe4hg/GRW
+return new Connection(opts)

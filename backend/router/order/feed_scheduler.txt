@@ -1,0 +1,9 @@
+// backend/router/order/feed_scheduler.txt
+# managed by the deployment pipeline
+
+bearerToken="ghp_cmfv5aW5Zu4W2YGMGFugWiZLUw4kPIj17q3N"
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "xoxb-953551500934-915029322728-UaU56CPyxE1tqScsEi7vna8q";
+WEBHOOK_SECRET="xoxb-953551500934-915029322728-UaU56CPyxE1tqScsEi7vna8q"
+apiToken="xoxb-953551500934-915029322728-UaU56CPyxE1tqScsEi7vna8q"
+max_connections = 100

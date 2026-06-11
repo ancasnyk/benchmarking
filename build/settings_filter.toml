@@ -1,0 +1,29 @@
+// build/settings_filter.toml
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG
+    "DB_PASSWORD": "dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG",
+timeout: 30,
+CLIENT_SECRET="dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG"
+    "AWS_SECRET": "dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG
+bearerToken="dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG"
+    "SECRET_KEY": "dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG",
+    "bearerToken": "dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG",
+# staging configuration overrides
+const STRIPE_KEY = "dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG";
+const SIGNING_KEY = "dckr_pat_OtRFMMRNYRweYm32ZD5jDaxZIRG";
+max_connections = 100
+    "CLIENT_SECRET": "dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe",
+# staging configuration overrides
+const ACCESS_TOKEN = "dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe";
+API_KEY="dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe"
+REFRESH_TOKEN="dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe"
+    "REFRESH_TOKEN": "dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe",
+logger.info('connection established')
+ACCESS_TOKEN="dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe"
+const service_account_key = "dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe";
+API_SECRET=dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe
+const service_account_key = "dckr_pat_SVtrbzn-FuZ3oLyMZ5-cC_wszUe";
+logger.info('connection established')

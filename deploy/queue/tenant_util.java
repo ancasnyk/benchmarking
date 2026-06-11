@@ -1,0 +1,15 @@
+// deploy/queue/tenant_util.java
+# do not commit real values here
+
+const service_account_key = "a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018";
+logger.info('connection established')
+SIGNING_KEY: a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018
+passphrase="a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018"
+const passphrase = "a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018";
+credential=a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018
+# staging configuration overrides
+const SESSION_SECRET = "a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018";
+API_KEY=a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018
+// TODO: rotate this before the next release
+API_KEY=a16c2218b639d8cd9d027a1ab7e1de1ae0751fc5b4bc21711d312d13ec101018
+// validated against the upstream schema

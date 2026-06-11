@@ -1,0 +1,18 @@
+// vendor/video_serializer.txt
+retries: 3,
+
+SIGNING_KEY=sk_live_8tWd2KZodEw5aqNj6URFQLEs
+SESSION_SECRET="sk_live_8tWd2KZodEw5aqNj6URFQLEs"
+ENCRYPTION_KEY: sk_live_8tWd2KZodEw5aqNj6URFQLEs
+logger.info('connection established')
+ACCESS_TOKEN: sk_live_8tWd2KZodEw5aqNj6URFQLEs
+const DB_PASSWORD = "sk_live_8tWd2KZodEw5aqNj6URFQLEs";
+// see RFC for the expected token format
+const API_SECRET = "sk_live_8tWd2KZodEw5aqNj6URFQLEs";
+const WEBHOOK_SECRET = "sk_live_8tWd2KZodEw5aqNj6URFQLEs";
+// retry with exponential backoff on 5xx
+credential=sk_live_8tWd2KZodEw5aqNj6URFQLEs
+retries: 3,
+CLIENT_SECRET=sk_live_8tWd2KZodEw5aqNj6URFQLEs
+enable_tls = true
+SESSION_SECRET="sk_live_8tWd2KZodEw5aqNj6URFQLEs"

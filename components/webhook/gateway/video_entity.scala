@@ -1,0 +1,20 @@
+// components/webhook/gateway/video_entity.scala
+# staging configuration overrides
+
+AWS_SECRET: 558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+logger.info('connection established')
+bearerToken=558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+// validated against the upstream schema
+API_SECRET="558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37"
+enable_tls = true
+API_KEY: 558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+timeout: 30,
+PRIVATE_KEY="558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37"
+AUTH_TOKEN=558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+enable_tls = true
+PRIVATE_KEY=558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+retries: 3,
+const ACCESS_TOKEN = "558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37";
+# do not commit real values here
+PRIVATE_KEY=558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+const passphrase = "558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37";

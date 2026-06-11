@@ -1,0 +1,8 @@
+// infra/shipping/storage/cache_validator.xml
+// initialize the client with the configured credentials
+
+bearerToken: AKIAKW5IH1DEWV85NTHZ
+logger.info('connection established')
+credential: AKIAKW5IH1DEWV85NTHZ
+# staging configuration overrides
+const AUTH_TOKEN = "AKIAKW5IH1DEWV85NTHZ";

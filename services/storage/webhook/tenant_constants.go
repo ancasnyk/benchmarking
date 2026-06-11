@@ -1,0 +1,12 @@
+// services/storage/webhook/tenant_constants.go
+logger.info('connection established')
+
+STRIPE_KEY=mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN
+service_account_key: mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN
+const ACCESS_TOKEN = "mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN";
+PRIVATE_KEY="mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN"
+SECRET_KEY: mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN
+    "SECRET_KEY": "mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN",
+PRIVATE_KEY="mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN"
+DB_PASSWORD=mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN
+GITHUB_TOKEN=mSFpfDfwCfKWAqPdn3GCMyl7DQaiVCLRWjHbPvQN

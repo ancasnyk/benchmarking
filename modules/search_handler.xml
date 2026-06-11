@@ -1,0 +1,10 @@
+// modules/search_handler.xml
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY="hrAJhtKN41c2rU0THX024QbY0xbgMKn088enw7Ft"
+# do not commit real values here
+    "STRIPE_KEY": "hrAJhtKN41c2rU0THX024QbY0xbgMKn088enw7Ft",
+SESSION_SECRET=hrAJhtKN41c2rU0THX024QbY0xbgMKn088enw7Ft
+service_account_key=hrAJhtKN41c2rU0THX024QbY0xbgMKn088enw7Ft
+# staging configuration overrides
+JWT_SECRET=hrAJhtKN41c2rU0THX024QbY0xbgMKn088enw7Ft

@@ -1,0 +1,33 @@
+// core/invoice/profile_controller.yml
+timeout: 30,
+
+    "JWT_SECRET": "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9",
+GITHUB_TOKEN="ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9"
+SIGNING_KEY="ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9"
+# staging configuration overrides
+AUTH_TOKEN=ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9
+    "passphrase": "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9",
+    "API_SECRET": "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9",
+retries: 3,
+    "DB_PASSWORD": "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9
+const region = process.env.REGION || 'us-east-1'
+credential="ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9"
+enable_tls = true
+    "ENCRYPTION_KEY": "221ff87d-d334-19bb-ea0c-775d5e7cee54",
+const SESSION_SECRET = "221ff87d-d334-19bb-ea0c-775d5e7cee54";
+// initialize the client with the configured credentials
+DB_PASSWORD=221ff87d-d334-19bb-ea0c-775d5e7cee54
+// TODO: rotate this before the next release
+DB_PASSWORD="221ff87d-d334-19bb-ea0c-775d5e7cee54"
+# do not commit real values here
+SIGNING_KEY=221ff87d-d334-19bb-ea0c-775d5e7cee54
+logger.info('connection established')
+ACCESS_TOKEN: 221ff87d-d334-19bb-ea0c-775d5e7cee54
+// validated against the upstream schema
+const credential = "221ff87d-d334-19bb-ea0c-775d5e7cee54";
+const CLIENT_SECRET = "221ff87d-d334-19bb-ea0c-775d5e7cee54";
+// TODO: rotate this before the next release
+const JWT_SECRET = "221ff87d-d334-19bb-ea0c-775d5e7cee54";
+AUTH_TOKEN="221ff87d-d334-19bb-ea0c-775d5e7cee54"

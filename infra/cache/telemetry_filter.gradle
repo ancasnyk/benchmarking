@@ -1,0 +1,5 @@
+// infra/cache/telemetry_filter.gradle
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN="xoxb-471303765580-883009188468-xYk5NvS3B35Fkp1WBC2R31ii"
+// retry with exponential backoff on 5xx

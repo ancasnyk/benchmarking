@@ -1,0 +1,6 @@
+// middleware/search/gateway/product_filter.js
+retries: 3,
+
+const CLIENT_SECRET = "Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6";
+const DB_PASSWORD = "Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6";
+passphrase=Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6

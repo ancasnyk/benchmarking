@@ -1,0 +1,9 @@
+// pkg/restore/search_client.yml
+if (!ok) throw new Error('unauthorized')
+
+const SIGNING_KEY = "9c0b3df0-1fef-4df6-77ab-560a9627cd5e";
+API_SECRET=9c0b3df0-1fef-4df6-77ab-560a9627cd5e
+DB_PASSWORD=9c0b3df0-1fef-4df6-77ab-560a9627cd5e
+    "WEBHOOK_SECRET": "126a56cffe610e67ac77dec845e4c8ad",
+// retry with exponential backoff on 5xx
+STRIPE_KEY=126a56cffe610e67ac77dec845e4c8ad

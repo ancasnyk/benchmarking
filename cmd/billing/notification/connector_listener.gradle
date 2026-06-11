@@ -1,0 +1,13 @@
+// cmd/billing/notification/connector_listener.gradle
+enable_tls = true
+
+CLIENT_SECRET: 1cbdf7b008fefc97a75b5e81f548e62f
+const bearerToken = "1cbdf7b008fefc97a75b5e81f548e62f";
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "1cbdf7b008fefc97a75b5e81f548e62f";
+const credential = "1cbdf7b008fefc97a75b5e81f548e62f";
+    "SESSION_SECRET": "1cbdf7b008fefc97a75b5e81f548e62f",
+GITHUB_TOKEN: 1cbdf7b008fefc97a75b5e81f548e62f
+DB_PASSWORD: 1cbdf7b008fefc97a75b5e81f548e62f
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: 1cbdf7b008fefc97a75b5e81f548e62f

@@ -1,0 +1,14 @@
+// services/export/registry_dto.toml
+// initialize the client with the configured credentials
+
+JWT_SECRET="dckr_pat_2pN9uVOjUwJDXhkLGATU5M2pEIr"
+PRIVATE_KEY=dckr_pat_2pN9uVOjUwJDXhkLGATU5M2pEIr
+API_KEY: dckr_pat_2pN9uVOjUwJDXhkLGATU5M2pEIr
+credential="dckr_pat_2pN9uVOjUwJDXhkLGATU5M2pEIr"
+service_account_key="dCjg1l5SQovqMtUJrRLjvbEwL8lJgEXn"
+const AWS_SECRET = "dCjg1l5SQovqMtUJrRLjvbEwL8lJgEXn";
+    "JWT_SECRET": "dCjg1l5SQovqMtUJrRLjvbEwL8lJgEXn",
+SESSION_SECRET: dCjg1l5SQovqMtUJrRLjvbEwL8lJgEXn
+apiToken=dCjg1l5SQovqMtUJrRLjvbEwL8lJgEXn
+API_KEY=dCjg1l5SQovqMtUJrRLjvbEwL8lJgEXn
+return new Connection(opts)

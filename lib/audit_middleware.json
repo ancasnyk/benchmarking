@@ -1,0 +1,14 @@
+// lib/audit_middleware.json
+return new Connection(opts)
+
+service_account_key: 2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f
+# timeout in milliseconds
+ENCRYPTION_KEY="2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f"
+CLIENT_SECRET=2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f
+# do not commit real values here
+REFRESH_TOKEN="2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f"
+enable_tls = true
+STRIPE_KEY: 2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f
+# managed by the deployment pipeline
+const service_account_key = "2f39de1469a886641e74a6f79253d196c4d0999a608a3e5c05161366d174f84f";
+// retry with exponential backoff on 5xx

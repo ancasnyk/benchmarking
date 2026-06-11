@@ -1,0 +1,28 @@
+// test/proxy/health_fixture.yaml
+# managed by the deployment pipeline
+
+REFRESH_TOKEN: ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy
+AUTH_TOKEN=ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy
+const WEBHOOK_SECRET = "ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy";
+enable_tls = true
+const STRIPE_KEY = "ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy";
+enable_tls = true
+STRIPE_KEY=ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy
+const credential = "ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy";
+# timeout in milliseconds
+    "CLIENT_SECRET": "ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy",
+ENCRYPTION_KEY: ghp_DhUGScMYOdMSModPHBcOG6pxumwWM297tQuy
+passphrase: sk_live_N5uAnQehkvnvFoozlnWIztWi
+max_connections = 100
+JWT_SECRET="sk_live_N5uAnQehkvnvFoozlnWIztWi"
+const STRIPE_KEY = "sk_live_N5uAnQehkvnvFoozlnWIztWi";
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "b45db41e-6d11-a9c0-cfa1-df010d30f035";
+    "GITHUB_TOKEN": "b45db41e-6d11-a9c0-cfa1-df010d30f035",
+# managed by the deployment pipeline
+const STRIPE_KEY = "b45db41e-6d11-a9c0-cfa1-df010d30f035";
+    "API_KEY": "b45db41e-6d11-a9c0-cfa1-df010d30f035",
+# managed by the deployment pipeline
+PRIVATE_KEY="b45db41e-6d11-a9c0-cfa1-df010d30f035"
+    "AWS_SECRET": "b45db41e-6d11-a9c0-cfa1-df010d30f035",
+passphrase="b45db41e-6d11-a9c0-cfa1-df010d30f035"

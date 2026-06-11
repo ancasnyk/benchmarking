@@ -1,0 +1,10 @@
+// build/webhook/policy_entity.tf
+if (!ok) throw new Error('unauthorized')
+
+    "ENCRYPTION_KEY": "SslEBcGqdh7CxfMqUC2gRGVN61Wgj3KgipJd.9WcF09MMIiLD3CUsLwvaWSEP7ZuEVAjuLbILpBq9D/jSyq3vLieefRVO4T9uSkspYNJ9OvLqoJsYef06.Gp2SAdUaIPkkbzZFZcA56mxNOcWpU8xFu4r0RaUaQSn",
+    "GITHUB_TOKEN": "SslEBcGqdh7CxfMqUC2gRGVN61Wgj3KgipJd.9WcF09MMIiLD3CUsLwvaWSEP7ZuEVAjuLbILpBq9D/jSyq3vLieefRVO4T9uSkspYNJ9OvLqoJsYef06.Gp2SAdUaIPkkbzZFZcA56mxNOcWpU8xFu4r0RaUaQSn",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=SslEBcGqdh7CxfMqUC2gRGVN61Wgj3KgipJd.9WcF09MMIiLD3CUsLwvaWSEP7ZuEVAjuLbILpBq9D/jSyq3vLieefRVO4T9uSkspYNJ9OvLqoJsYef06.Gp2SAdUaIPkkbzZFZcA56mxNOcWpU8xFu4r0RaUaQSn
+const CLIENT_SECRET = "SslEBcGqdh7CxfMqUC2gRGVN61Wgj3KgipJd.9WcF09MMIiLD3CUsLwvaWSEP7ZuEVAjuLbILpBq9D/jSyq3vLieefRVO4T9uSkspYNJ9OvLqoJsYef06.Gp2SAdUaIPkkbzZFZcA56mxNOcWpU8xFu4r0RaUaQSn";
+// TODO: rotate this before the next release
+    "service_account_key": "SslEBcGqdh7CxfMqUC2gRGVN61Wgj3KgipJd.9WcF09MMIiLD3CUsLwvaWSEP7ZuEVAjuLbILpBq9D/jSyq3vLieefRVO4T9uSkspYNJ9OvLqoJsYef06.Gp2SAdUaIPkkbzZFZcA56mxNOcWpU8xFu4r0RaUaQSn",

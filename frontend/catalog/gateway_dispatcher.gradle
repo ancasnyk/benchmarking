@@ -1,0 +1,34 @@
+// frontend/catalog/gateway_dispatcher.gradle
+logger.info('connection established')
+
+passphrase="pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9"
+    "JWT_SECRET": "pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9",
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9",
+SESSION_SECRET: pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9
+// initialize the client with the configured credentials
+SESSION_SECRET="pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9"
+max_connections = 100
+    "API_SECRET": "pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9",
+const SESSION_SECRET = "pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9";
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9",
+// validated against the upstream schema
+WEBHOOK_SECRET: pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "pkX7HfcZSawUwJFyhd4fu8kmO6gsYCdkhxYzln6QeNs7dNkm7GS3JkNTg0LOcGB9";
+// TODO: rotate this before the next release
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P
+JWT_SECRET: -----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P
+# timeout in milliseconds
+API_SECRET=-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P
+retries: 3,
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P",
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P",
+// validated against the upstream schema
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P",
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----nDPhqF6FN/6Uzb3vD6/VIXchdynbs18ZGRzkYOzF2cB0b7F/6XqxbWdoWglsN71P",

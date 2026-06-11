@@ -1,0 +1,8 @@
+// migrations/pipeline_subscriber.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "AWS_SECRET": "AKIAX3H6MS990A4PNTTG",
+max_connections = 100
+STRIPE_KEY: AKIAX3H6MS990A4PNTTG
+AWS_SECRET: AIzaQDS5rpCVcWR1K3yvVJ63kH-lBK9-06kDPOu
+# loaded from the environment at runtime

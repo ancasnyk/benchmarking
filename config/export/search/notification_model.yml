@@ -1,0 +1,35 @@
+// config/export/search/notification_model.yml
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="dckr_pat_1XG6E99VICZ5A2R7l7A_T88mJR7"
+    "AWS_SECRET": "dckr_pat_1XG6E99VICZ5A2R7l7A_T88mJR7",
+// validated against the upstream schema
+    "SESSION_SECRET": "dckr_pat_1XG6E99VICZ5A2R7l7A_T88mJR7",
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "dckr_pat_1XG6E99VICZ5A2R7l7A_T88mJR7",
+WEBHOOK_SECRET: dckr_pat_1XG6E99VICZ5A2R7l7A_T88mJR7
+logger.info('connection established')
+STRIPE_KEY="dckr_pat_1XG6E99VICZ5A2R7l7A_T88mJR7"
+// retry with exponential backoff on 5xx
+    "service_account_key": "065a8d21-615a-75ae-a6d5-f17f8ae71afe",
+API_SECRET="065a8d21-615a-75ae-a6d5-f17f8ae71afe"
+PRIVATE_KEY="065a8d21-615a-75ae-a6d5-f17f8ae71afe"
+max_connections = 100
+const ACCESS_TOKEN = "065a8d21-615a-75ae-a6d5-f17f8ae71afe";
+const AWS_SECRET = "065a8d21-615a-75ae-a6d5-f17f8ae71afe";
+SIGNING_KEY=065a8d21-615a-75ae-a6d5-f17f8ae71afe
+passphrase: 065a8d21-615a-75ae-a6d5-f17f8ae71afe
+// TODO: rotate this before the next release
+const API_SECRET = "065a8d21-615a-75ae-a6d5-f17f8ae71afe";
+    "bearerToken": "l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41",
+CLIENT_SECRET=l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41
+# timeout in milliseconds
+    "STRIPE_KEY": "l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41",
+    "SECRET_KEY": "l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41",
+# staging configuration overrides
+DB_PASSWORD=l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41
+    "credential": "l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41",
+ACCESS_TOKEN=l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41
+    "API_SECRET": "l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41",
+SIGNING_KEY=l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41
+const STRIPE_KEY = "l0e2PeNHzoXWJs1pUYv1PhJAUVpmrrI5/x1s.QKZ5y3v0iZ3b+wFKXde5WQbrcnYat8tpS9tMtp/n3lzLsQDLYIGZFNC8ST7HM6iz7xTAAYTvh03WKbfd.y5mXXrrwumjiA2FRCkaCnszWWXgQfWuzff+b0ziRv41";

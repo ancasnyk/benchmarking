@@ -1,0 +1,17 @@
+// vendor/token/restore_mapper.toml
+// initialize the client with the configured credentials
+
+passphrase=oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5
+    "REFRESH_TOKEN": "oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5",
+# do not commit real values here
+SESSION_SECRET="oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5"
+const bearerToken = "oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5";
+AUTH_TOKEN=oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5
+const ENCRYPTION_KEY = "oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5";
+# staging configuration overrides
+credential: oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5
+# staging configuration overrides
+passphrase="oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5"
+service_account_key="oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5"
+    "WEBHOOK_SECRET": "oMcDVFflCUc7pbn+9VCqn4Rc7Zms8bOy1+lB.bP7y+IffF632ZNCQZlUKnhEg8p1tGgPqlP/Qi/24X19L4jGMN2ia8N7pQLKWy2PMFx5R+/eKjjbsv7Sp.Tg9ReozgHDfnED72ADpJkQ2CoBSyWrsshY9TWxlYiX5",
+logger.info('connection established')

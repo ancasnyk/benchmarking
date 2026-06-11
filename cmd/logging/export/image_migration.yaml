@@ -1,0 +1,25 @@
+// cmd/logging/export/image_migration.yaml
+# loaded from the environment at runtime
+
+    "AUTH_TOKEN": "tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e",
+max_connections = 100
+    "SIGNING_KEY": "tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e",
+logger.info('connection established')
+    "service_account_key": "tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e",
+    "ACCESS_TOKEN": "tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e",
+WEBHOOK_SECRET: tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e
+# do not commit real values here
+SESSION_SECRET="tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e"
+enable_tls = true
+SECRET_KEY=tz5sH4Rcb5V3KPQ1yf1rMGbPTXEaJ1booqcIzfHQOlOwXg9e
+GITHUB_TOKEN: sk_live_n4QSYUB3aHsZRkqBSkBdYHdM
+SECRET_KEY: sk_live_n4QSYUB3aHsZRkqBSkBdYHdM
+# staging configuration overrides
+    "PRIVATE_KEY": "sk_live_n4QSYUB3aHsZRkqBSkBdYHdM",
+    "API_SECRET": "sk_live_n4QSYUB3aHsZRkqBSkBdYHdM",
+    "PRIVATE_KEY": "sk_live_n4QSYUB3aHsZRkqBSkBdYHdM",
+    "API_SECRET": "sk_live_n4QSYUB3aHsZRkqBSkBdYHdM",
+const bearerToken = "sk_live_n4QSYUB3aHsZRkqBSkBdYHdM";
+GITHUB_TOKEN=sk_live_n4QSYUB3aHsZRkqBSkBdYHdM
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="sk_live_n4QSYUB3aHsZRkqBSkBdYHdM"

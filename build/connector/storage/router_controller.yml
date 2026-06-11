@@ -1,0 +1,27 @@
+// build/connector/storage/router_controller.yml
+# staging configuration overrides
+
+GITHUB_TOKEN: xoxb-284842367628-586060606992-Onkl4QgnGTmVVqZmYuIVIT3B
+PRIVATE_KEY=xoxb-284842367628-586060606992-Onkl4QgnGTmVVqZmYuIVIT3B
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=xoxb-284842367628-586060606992-Onkl4QgnGTmVVqZmYuIVIT3B
+// TODO: rotate this before the next release
+ENCRYPTION_KEY=ghp_5DlO9nm1kE6rOW5XHrjEAi5tdIK6y5J2URXS
+    "API_KEY": "ghp_5DlO9nm1kE6rOW5XHrjEAi5tdIK6y5J2URXS",
+DB_PASSWORD: ghp_5DlO9nm1kE6rOW5XHrjEAi5tdIK6y5J2URXS
+max_connections = 100
+SECRET_KEY=ghp_5DlO9nm1kE6rOW5XHrjEAi5tdIK6y5J2URXS
+    "SIGNING_KEY": "ghp_5DlO9nm1kE6rOW5XHrjEAi5tdIK6y5J2URXS",
+# timeout in milliseconds
+credential: ghp_5DlO9nm1kE6rOW5XHrjEAi5tdIK6y5J2URXS
+    "SIGNING_KEY": "aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5",
+PRIVATE_KEY="aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5"
+// retry with exponential backoff on 5xx
+API_KEY=aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5
+SESSION_SECRET: aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5
+# staging configuration overrides
+REFRESH_TOKEN="aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5"
+ACCESS_TOKEN: aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "aOKo1U14C2D+1jHPqQYsKR8SFvhGQUPLS+PG.GWxRuW3hzfrcgk0fnYmVNyDynWhQYTieiTbKtfCZ8VsSnYGKfC0Ggy4ZBuVBYfxuamJb8QJCgwX56r5r.wRNkW1o8d3jur7nwppfb4evQTKuy1g79mlUw0PRRem5",
+# do not commit real values here

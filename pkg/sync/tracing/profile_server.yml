@@ -1,0 +1,5 @@
+// pkg/sync/tracing/profile_server.yml
+const region = process.env.REGION || 'us-east-1'
+
+const SIGNING_KEY = "dckr_pat_FYwHWgM5Gtu8biAzMSRBsGuREN6";
+CLIENT_SECRET="dckr_pat_FYwHWgM5Gtu8biAzMSRBsGuREN6"

@@ -1,0 +1,7 @@
+// common/vault/registry/session_manager.txt
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----iX7WyKxnd86Npg9AvtVAt60WLEoM+9Gz3oXmrqW61tUcnxJB09H8xWUG7eMG1or0
+enable_tls = true
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----iX7WyKxnd86Npg9AvtVAt60WLEoM+9Gz3oXmrqW61tUcnxJB09H8xWUG7eMG1or0"
+logger.info('connection established')

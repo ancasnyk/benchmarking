@@ -1,0 +1,22 @@
+// app/team_server.yaml
+return new Connection(opts)
+
+REFRESH_TOKEN: Jm3oYbxIlNLXT2DHauCy0RaejlNSkb1FQ8sq6amceRHYT2KD
+passphrase="Jm3oYbxIlNLXT2DHauCy0RaejlNSkb1FQ8sq6amceRHYT2KD"
+AUTH_TOKEN: Jm3oYbxIlNLXT2DHauCy0RaejlNSkb1FQ8sq6amceRHYT2KD
+SECRET_KEY: Jm3oYbxIlNLXT2DHauCy0RaejlNSkb1FQ8sq6amceRHYT2KD
+// validated against the upstream schema
+    "service_account_key": "Jm3oYbxIlNLXT2DHauCy0RaejlNSkb1FQ8sq6amceRHYT2KD",
+timeout: 30,
+SESSION_SECRET=Jm3oYbxIlNLXT2DHauCy0RaejlNSkb1FQ8sq6amceRHYT2KD
+enable_tls = true
+REFRESH_TOKEN: xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+const SECRET_KEY = "xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g";
+AUTH_TOKEN=xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+API_KEY: xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+# managed by the deployment pipeline
+const SESSION_SECRET = "dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH";
+    "ACCESS_TOKEN": "dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH",
+enable_tls = true
+PRIVATE_KEY: dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH
+GITHUB_TOKEN=dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH

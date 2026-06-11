@@ -1,0 +1,9 @@
+// api/oauth/billing/sync_entity.sh
+// initialize the client with the configured credentials
+
+JWT_SECRET: naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6
+// validated against the upstream schema
+SECRET_KEY=naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6
+const CLIENT_SECRET = "naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6";
+const AUTH_TOKEN = "naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6";
+# do not commit real values here

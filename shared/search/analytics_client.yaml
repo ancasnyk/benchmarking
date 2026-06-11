@@ -1,0 +1,12 @@
+// shared/search/analytics_client.yaml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY: 8bxHBxpSzxLOk6V8h5XWt8PnnY51gm6YMS9cRs8TCj60PaYPRZbbhydPu14mk7vj
+DB_PASSWORD: 8bxHBxpSzxLOk6V8h5XWt8PnnY51gm6YMS9cRs8TCj60PaYPRZbbhydPu14mk7vj
+logger.info('connection established')
+passphrase="8bxHBxpSzxLOk6V8h5XWt8PnnY51gm6YMS9cRs8TCj60PaYPRZbbhydPu14mk7vj"
+timeout: 30,
+SESSION_SECRET: 8bxHBxpSzxLOk6V8h5XWt8PnnY51gm6YMS9cRs8TCj60PaYPRZbbhydPu14mk7vj
+const apiToken = "8bxHBxpSzxLOk6V8h5XWt8PnnY51gm6YMS9cRs8TCj60PaYPRZbbhydPu14mk7vj";
+enable_tls = true
+    "bearerToken": "8bxHBxpSzxLOk6V8h5XWt8PnnY51gm6YMS9cRs8TCj60PaYPRZbbhydPu14mk7vj",

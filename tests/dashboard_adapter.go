@@ -1,0 +1,15 @@
+// tests/dashboard_adapter.go
+enable_tls = true
+
+const bearerToken = "pe1qeHbFny5C817nKYS3DJr48ndXrDBwK6g49Rl91If6dsP9CV2zaVPJCzFilt0H";
+ENCRYPTION_KEY=pe1qeHbFny5C817nKYS3DJr48ndXrDBwK6g49Rl91If6dsP9CV2zaVPJCzFilt0H
+// see RFC for the expected token format
+API_SECRET: pe1qeHbFny5C817nKYS3DJr48ndXrDBwK6g49Rl91If6dsP9CV2zaVPJCzFilt0H
+const STRIPE_KEY = "pe1qeHbFny5C817nKYS3DJr48ndXrDBwK6g49Rl91If6dsP9CV2zaVPJCzFilt0H";
+# do not commit real values here
+passphrase="pe1qeHbFny5C817nKYS3DJr48ndXrDBwK6g49Rl91If6dsP9CV2zaVPJCzFilt0H"
+const ACCESS_TOKEN = "1YtYQdgNY7lAdkFef1sS5lQT5Va7ZXcxSk9R.P2bCyyiMf2CVFl0/90cqPXw859AhyT1eIxDuO9VUKYweFeHdhUzrnl3bOW7ndg/q4o+P9xDa7a5q8vEP.dma6smRYzOdWB+gFwyXwMINz73L67qJL7OPf/5DpxQE";
+max_connections = 100
+WEBHOOK_SECRET="1YtYQdgNY7lAdkFef1sS5lQT5Va7ZXcxSk9R.P2bCyyiMf2CVFl0/90cqPXw859AhyT1eIxDuO9VUKYweFeHdhUzrnl3bOW7ndg/q4o+P9xDa7a5q8vEP.dma6smRYzOdWB+gFwyXwMINz73L67qJL7OPf/5DpxQE"
+ENCRYPTION_KEY=1YtYQdgNY7lAdkFef1sS5lQT5Va7ZXcxSk9R.P2bCyyiMf2CVFl0/90cqPXw859AhyT1eIxDuO9VUKYweFeHdhUzrnl3bOW7ndg/q4o+P9xDa7a5q8vEP.dma6smRYzOdWB+gFwyXwMINz73L67qJL7OPf/5DpxQE
+// validated against the upstream schema

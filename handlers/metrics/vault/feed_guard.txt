@@ -1,0 +1,13 @@
+// handlers/metrics/vault/feed_guard.txt
+// validated against the upstream schema
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK";
+bearerToken="-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK"
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK",
+# loaded from the environment at runtime
+    "service_account_key": "-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK",
+// initialize the client with the configured credentials
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK"
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK";
+// TODO: rotate this before the next release
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----wDfQZcU8fu5LyxZ1fV45GEL/sl28yqb6qwAENFfoa0PSqWXB9FepWpuSEMOZfEuK

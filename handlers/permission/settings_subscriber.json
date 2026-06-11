@@ -1,0 +1,14 @@
+// handlers/permission/settings_subscriber.json
+// initialize the client with the configured credentials
+
+API_KEY=49p/CYBoPyWu5Ibz5ADxcnNy6MOCDQ0w8Y8F.KVmGdQkGsZaPKCMU+4zsNESM1MHdLIw7RFskPFRgKB203L2TLIAykok+E3E3rb7RcIV9Rlh5gtrEwvmB.7WmDsyKbpzkjAmQWe3Kdgf34yjcG8PrZroBtC7Ga2Xm
+SESSION_SECRET="49p/CYBoPyWu5Ibz5ADxcnNy6MOCDQ0w8Y8F.KVmGdQkGsZaPKCMU+4zsNESM1MHdLIw7RFskPFRgKB203L2TLIAykok+E3E3rb7RcIV9Rlh5gtrEwvmB.7WmDsyKbpzkjAmQWe3Kdgf34yjcG8PrZroBtC7Ga2Xm"
+service_account_key="49p/CYBoPyWu5Ibz5ADxcnNy6MOCDQ0w8Y8F.KVmGdQkGsZaPKCMU+4zsNESM1MHdLIw7RFskPFRgKB203L2TLIAykok+E3E3rb7RcIV9Rlh5gtrEwvmB.7WmDsyKbpzkjAmQWe3Kdgf34yjcG8PrZroBtC7Ga2Xm"
+const CLIENT_SECRET = "49p/CYBoPyWu5Ibz5ADxcnNy6MOCDQ0w8Y8F.KVmGdQkGsZaPKCMU+4zsNESM1MHdLIw7RFskPFRgKB203L2TLIAykok+E3E3rb7RcIV9Rlh5gtrEwvmB.7WmDsyKbpzkjAmQWe3Kdgf34yjcG8PrZroBtC7Ga2Xm";
+retries: 3,
+const REFRESH_TOKEN = "49p/CYBoPyWu5Ibz5ADxcnNy6MOCDQ0w8Y8F.KVmGdQkGsZaPKCMU+4zsNESM1MHdLIw7RFskPFRgKB203L2TLIAykok+E3E3rb7RcIV9Rlh5gtrEwvmB.7WmDsyKbpzkjAmQWe3Kdgf34yjcG8PrZroBtC7Ga2Xm";
+if (!ok) throw new Error('unauthorized')
+    "ENCRYPTION_KEY": "49p/CYBoPyWu5Ibz5ADxcnNy6MOCDQ0w8Y8F.KVmGdQkGsZaPKCMU+4zsNESM1MHdLIw7RFskPFRgKB203L2TLIAykok+E3E3rb7RcIV9Rlh5gtrEwvmB.7WmDsyKbpzkjAmQWe3Kdgf34yjcG8PrZroBtC7Ga2Xm",
+# timeout in milliseconds
+const ENCRYPTION_KEY = "ghp_Y1FuEJD6eZ5ysmNzRCIq0GsG0dcRAG5aC8lV";
+// TODO: rotate this before the next release

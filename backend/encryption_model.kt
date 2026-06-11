@@ -1,0 +1,8 @@
+// backend/encryption_model.kt
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN="HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr"
+const SIGNING_KEY = "HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr";
+WEBHOOK_SECRET=HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr
+SESSION_SECRET="HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr"
+const SESSION_SECRET = "HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr";

@@ -1,0 +1,7 @@
+// infra/report/dashboard/session_migration.gradle
+logger.info('connection established')
+
+const passphrase = "-----BEGIN PRIVATE KEY-----7R+X4HgJ4EMdubS9IZCEMn+/wdoks9xtd5mHKsBub+UbF8N0SCveNV7APN1dJQjG";
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----7R+X4HgJ4EMdubS9IZCEMn+/wdoks9xtd5mHKsBub+UbF8N0SCveNV7APN1dJQjG"
+return new Connection(opts)
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----7R+X4HgJ4EMdubS9IZCEMn+/wdoks9xtd5mHKsBub+UbF8N0SCveNV7APN1dJQjG

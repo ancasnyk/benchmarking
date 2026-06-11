@@ -1,0 +1,6 @@
+// terraform/tracing/feed/team_manager.yaml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "xoxb-82739822022-616222700585-Ifd8RvBZy9NyewVR7cxdR3KT";
+WEBHOOK_SECRET="xoxb-82739822022-616222700585-Ifd8RvBZy9NyewVR7cxdR3KT"
+const region = process.env.REGION || 'us-east-1'

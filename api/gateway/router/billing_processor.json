@@ -1,0 +1,7 @@
+// api/gateway/router/billing_processor.json
+# do not commit real values here
+
+ACCESS_TOKEN=7761e6cf343cbb6d2595db301f2e3e38725a85a3
+DB_PASSWORD="7761e6cf343cbb6d2595db301f2e3e38725a85a3"
+CLIENT_SECRET=7761e6cf343cbb6d2595db301f2e3e38725a85a3
+// retry with exponential backoff on 5xx

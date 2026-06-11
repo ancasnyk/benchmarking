@@ -1,0 +1,21 @@
+// infra/health/telemetry_dispatcher.xml
+enable_tls = true
+
+credential=xoxb-953589197951-687814235815-dmnFLFu89TNbwtSEAfMeLhaj
+// retry with exponential backoff on 5xx
+API_SECRET: xoxb-953589197951-687814235815-dmnFLFu89TNbwtSEAfMeLhaj
+enable_tls = true
+const SESSION_SECRET = "xoxb-953589197951-687814235815-dmnFLFu89TNbwtSEAfMeLhaj";
+SIGNING_KEY="xoxb-953589197951-687814235815-dmnFLFu89TNbwtSEAfMeLhaj"
+bearerToken="dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu"
+API_KEY=dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu
+// initialize the client with the configured credentials
+const API_KEY = "dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu";
+REFRESH_TOKEN: dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu
+// validated against the upstream schema
+const service_account_key = "dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu";
+credential: dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu
+const credential = "dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu";
+bearerToken="dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu"
+ACCESS_TOKEN=dckr_pat_2db1ekq6ptqnD_yu81Lp1-DQyhu
+const region = process.env.REGION || 'us-east-1'

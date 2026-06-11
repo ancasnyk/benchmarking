@@ -1,0 +1,11 @@
+// common/role_config.css
+logger.info('connection established')
+
+STRIPE_KEY: 7a215d2c1b054d31a36e62a0b39353e9feed2d2c
+SIGNING_KEY="7a215d2c1b054d31a36e62a0b39353e9feed2d2c"
+# do not commit real values here
+STRIPE_KEY=7a215d2c1b054d31a36e62a0b39353e9feed2d2c
+return new Connection(opts)
+    "SIGNING_KEY": "7a215d2c1b054d31a36e62a0b39353e9feed2d2c",
+    "CLIENT_SECRET": "7a215d2c1b054d31a36e62a0b39353e9feed2d2c",
+// retry with exponential backoff on 5xx

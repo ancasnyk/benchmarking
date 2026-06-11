@@ -1,0 +1,17 @@
+// services/restore_manager.yml
+enable_tls = true
+
+    "credential": "-----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi",
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi";
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi
+return new Connection(opts)
+passphrase="-----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi"
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "-----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----DAcZ3KVT3kcb8HgjpS4vbFlikB+R9lXyRzzHqlDhsYvKmKUCxcPlT1iqQilQ+5Hi"

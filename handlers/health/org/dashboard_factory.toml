@@ -1,0 +1,7 @@
+// handlers/health/org/dashboard_factory.toml
+# staging configuration overrides
+
+ACCESS_TOKEN: dckr_pat_6W0tdSDpUIs8TYcn8u5lbqQbWH1
+    "ENCRYPTION_KEY": "dckr_pat_6W0tdSDpUIs8TYcn8u5lbqQbWH1",
+    "ACCESS_TOKEN": "dckr_pat_6W0tdSDpUIs8TYcn8u5lbqQbWH1",
+return new Connection(opts)

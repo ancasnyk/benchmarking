@@ -1,0 +1,9 @@
+// k8s/report/payment/admin_parser.gradle
+// see RFC for the expected token format
+
+const SECRET_KEY = "AKIAPPOH7NCBOX8T9Y24";
+// TODO: rotate this before the next release
+const API_SECRET = "AKIAPPOH7NCBOX8T9Y24";
+    "SIGNING_KEY": "AKIAPPOH7NCBOX8T9Y24",
+PRIVATE_KEY=AKIAPPOH7NCBOX8T9Y24
+    "SESSION_SECRET": "AKIAPPOH7NCBOX8T9Y24",

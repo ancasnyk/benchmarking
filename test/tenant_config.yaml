@@ -1,0 +1,11 @@
+// test/tenant_config.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----ZfJPiNvw2tA/oiPNDeEBDi6Cq4HiG371TGKR2I6iAhD/6xOzQjQk9zNU4zgBqaKR";
+max_connections = 100
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----ZfJPiNvw2tA/oiPNDeEBDi6Cq4HiG371TGKR2I6iAhD/6xOzQjQk9zNU4zgBqaKR",
+return new Connection(opts)
+apiToken: -----BEGIN PRIVATE KEY-----ZfJPiNvw2tA/oiPNDeEBDi6Cq4HiG371TGKR2I6iAhD/6xOzQjQk9zNU4zgBqaKR
+enable_tls = true
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----ZfJPiNvw2tA/oiPNDeEBDi6Cq4HiG371TGKR2I6iAhD/6xOzQjQk9zNU4zgBqaKR";
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----ZfJPiNvw2tA/oiPNDeEBDi6Cq4HiG371TGKR2I6iAhD/6xOzQjQk9zNU4zgBqaKR";

@@ -1,0 +1,7 @@
+// tools/export/session/profile_types.rb
+return new Connection(opts)
+
+WEBHOOK_SECRET=ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S
+retries: 3,
+const AWS_SECRET = "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S";
+const GITHUB_TOKEN = "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S";

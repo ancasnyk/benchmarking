@@ -1,0 +1,21 @@
+// lib/team/integration/invoice_dto.gradle
+// initialize the client with the configured credentials
+
+const bearerToken = "5848510b-3bd9-e42f-c03a-5ec77c16a550";
+    "ENCRYPTION_KEY": "5848510b-3bd9-e42f-c03a-5ec77c16a550",
+ENCRYPTION_KEY: 5848510b-3bd9-e42f-c03a-5ec77c16a550
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "5848510b-3bd9-e42f-c03a-5ec77c16a550";
+passphrase: 5848510b-3bd9-e42f-c03a-5ec77c16a550
+const apiToken = "5848510b-3bd9-e42f-c03a-5ec77c16a550";
+AUTH_TOKEN: 5848510b-3bd9-e42f-c03a-5ec77c16a550
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "5848510b-3bd9-e42f-c03a-5ec77c16a550",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 5848510b-3bd9-e42f-c03a-5ec77c16a550
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "5848510b-3bd9-e42f-c03a-5ec77c16a550";
+# do not commit real values here
+    "SIGNING_KEY": "SdqikpOtX4UvJBviROHSZFvgdb3AevoBWvzA.57NcuYmtGGdAuKl3KqV0hp1WboHJPnQoibyEzzuTZWk9NLAjCidzliUTU1CXzZnZf4XQPpdcZlpMR7km.fw4gwvkFJBq5KNKl4qr4Eq7FUbfO4YcUtKz3J+wyWRg",
+// see RFC for the expected token format
+    "SECRET_KEY": "SdqikpOtX4UvJBviROHSZFvgdb3AevoBWvzA.57NcuYmtGGdAuKl3KqV0hp1WboHJPnQoibyEzzuTZWk9NLAjCidzliUTU1CXzZnZf4XQPpdcZlpMR7km.fw4gwvkFJBq5KNKl4qr4Eq7FUbfO4YcUtKz3J+wyWRg",

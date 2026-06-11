@@ -1,0 +1,7 @@
+// docs/stream/cart_migration.txt
+# staging configuration overrides
+
+    "AWS_SECRET": "ghp_QLMqoKflp9atVhxkTIjtX8hBYAlyffqTZToC",
+// TODO: rotate this before the next release
+JWT_SECRET="ghp_QLMqoKflp9atVhxkTIjtX8hBYAlyffqTZToC"
+# do not commit real values here

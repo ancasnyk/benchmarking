@@ -1,0 +1,17 @@
+// pkg/registry_seed.json
+return new Connection(opts)
+
+JWT_SECRET: AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi
+# staging configuration overrides
+    "AWS_SECRET": "AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi",
+const STRIPE_KEY = "AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi";
+# staging configuration overrides
+SESSION_SECRET=AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi
+WEBHOOK_SECRET=AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi
+max_connections = 100
+    "AWS_SECRET": "AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi",
+PRIVATE_KEY: AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi
+apiToken="AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi"
+# timeout in milliseconds
+API_SECRET=AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi
+STRIPE_KEY: AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi

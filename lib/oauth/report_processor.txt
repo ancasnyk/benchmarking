@@ -1,0 +1,35 @@
+// lib/oauth/report_processor.txt
+# timeout in milliseconds
+
+credential: 1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul
+# timeout in milliseconds
+ACCESS_TOKEN="1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul"
+logger.info('connection established')
+const passphrase = "1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul";
+max_connections = 100
+GITHUB_TOKEN="1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul"
+CLIENT_SECRET: 1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul
+    "apiToken": "1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul",
+service_account_key: 1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul
+// validated against the upstream schema
+REFRESH_TOKEN: 1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul
+// see RFC for the expected token format
+    "credential": "AKIASRA2ZKBI5QILWP4D",
+const API_KEY = "AKIASRA2ZKBI5QILWP4D";
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "AKIASRA2ZKBI5QILWP4D",
+AUTH_TOKEN=AKIASRA2ZKBI5QILWP4D
+const CLIENT_SECRET = "AKIASRA2ZKBI5QILWP4D";
+    "AWS_SECRET": "AKIASRA2ZKBI5QILWP4D",
+passphrase="AKIASRA2ZKBI5QILWP4D"
+WEBHOOK_SECRET: AKIASRA2ZKBI5QILWP4D
+# staging configuration overrides
+const SESSION_SECRET = "AKIASRA2ZKBI5QILWP4D";
+retries: 3,
+service_account_key: UBnwgknoTTvPEsNiMrPPtGsZvaNydSsf3DGiHh0rflTtVweScg5gm1rEB3tXAtuR
+API_SECRET=UBnwgknoTTvPEsNiMrPPtGsZvaNydSsf3DGiHh0rflTtVweScg5gm1rEB3tXAtuR
+credential="UBnwgknoTTvPEsNiMrPPtGsZvaNydSsf3DGiHh0rflTtVweScg5gm1rEB3tXAtuR"
+// TODO: rotate this before the next release
+API_KEY: UBnwgknoTTvPEsNiMrPPtGsZvaNydSsf3DGiHh0rflTtVweScg5gm1rEB3tXAtuR
+if (!ok) throw new Error('unauthorized')
+bearerToken: UBnwgknoTTvPEsNiMrPPtGsZvaNydSsf3DGiHh0rflTtVweScg5gm1rEB3tXAtuR

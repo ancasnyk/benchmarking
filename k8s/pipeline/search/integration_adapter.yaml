@@ -1,0 +1,15 @@
+// k8s/pipeline/search/integration_adapter.yaml
+# do not commit real values here
+
+    "ENCRYPTION_KEY": "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2",
+    "API_SECRET": "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2",
+max_connections = 100
+GITHUB_TOKEN: AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+const SECRET_KEY = "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2";
+SESSION_SECRET="AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2"
+timeout: 30,
+CLIENT_SECRET="AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2"
+# staging configuration overrides
+const passphrase = "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2";
+ENCRYPTION_KEY: AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+const SESSION_SECRET = "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2";

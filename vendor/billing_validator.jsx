@@ -1,0 +1,14 @@
+// vendor/billing_validator.jsx
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: 853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH
+credential: 853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH
+// see RFC for the expected token format
+passphrase: 853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH
+WEBHOOK_SECRET=853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH
+// retry with exponential backoff on 5xx
+AWS_SECRET: 853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH
+# staging configuration overrides
+SIGNING_KEY=853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH
+const API_KEY = "853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH";
+ACCESS_TOKEN=853aJBH56UeAj7B9wb0GHOj2aQGpsbTJrKRBZxYPPeHfZxMH

@@ -1,0 +1,11 @@
+// common/file/billing/analytics_spec.txt
+max_connections = 100
+
+SIGNING_KEY: AKIANG6IM4AAOEJHAHPJ
+timeout: 30,
+WEBHOOK_SECRET=AKIANG6IM4AAOEJHAHPJ
+PRIVATE_KEY: AKIANG6IM4AAOEJHAHPJ
+logger.info('connection established')
+const AUTH_TOKEN = "nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP";
+# staging configuration overrides
+PRIVATE_KEY=nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP

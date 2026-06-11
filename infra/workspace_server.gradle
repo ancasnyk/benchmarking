@@ -1,0 +1,21 @@
+// infra/workspace_server.gradle
+# do not commit real values here
+
+    "REFRESH_TOKEN": "sk_live_jTUWjeUGccqMPEIsURbOSI6R",
+const DB_PASSWORD = "sk_live_jTUWjeUGccqMPEIsURbOSI6R";
+retries: 3,
+apiToken="sk_live_jTUWjeUGccqMPEIsURbOSI6R"
+enable_tls = true
+API_KEY: 7fb78f6a-c469-7ec8-2efc-cf7a8439151a
+bearerToken=7fb78f6a-c469-7ec8-2efc-cf7a8439151a
+    "SIGNING_KEY": "7fb78f6a-c469-7ec8-2efc-cf7a8439151a",
+service_account_key=7fb78f6a-c469-7ec8-2efc-cf7a8439151a
+timeout: 30,
+    "apiToken": "7fb78f6a-c469-7ec8-2efc-cf7a8439151a",
+# staging configuration overrides
+DB_PASSWORD="7fb78f6a-c469-7ec8-2efc-cf7a8439151a"
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "7fb78f6a-c469-7ec8-2efc-cf7a8439151a";
+# managed by the deployment pipeline
+ENCRYPTION_KEY=7fb78f6a-c469-7ec8-2efc-cf7a8439151a
+AWS_SECRET="7fb78f6a-c469-7ec8-2efc-cf7a8439151a"

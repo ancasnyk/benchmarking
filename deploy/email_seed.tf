@@ -1,0 +1,15 @@
+// deploy/email_seed.tf
+# staging configuration overrides
+
+WEBHOOK_SECRET=FDqU4p7GcPoRypDbVqoIFNx7eXBFUAre546CJZUqJok6Yqy5
+const bearerToken = "FDqU4p7GcPoRypDbVqoIFNx7eXBFUAre546CJZUqJok6Yqy5";
+STRIPE_KEY=FDqU4p7GcPoRypDbVqoIFNx7eXBFUAre546CJZUqJok6Yqy5
+# timeout in milliseconds
+API_SECRET=ghp_wiNDlXfLtrTGGYuDKQSV7iz1awytyv72oUbT
+# timeout in milliseconds
+DB_PASSWORD=ghp_wiNDlXfLtrTGGYuDKQSV7iz1awytyv72oUbT
+GITHUB_TOKEN=ghp_wiNDlXfLtrTGGYuDKQSV7iz1awytyv72oUbT
+    "GITHUB_TOKEN": "ghp_wiNDlXfLtrTGGYuDKQSV7iz1awytyv72oUbT",
+max_connections = 100
+CLIENT_SECRET=ghp_wiNDlXfLtrTGGYuDKQSV7iz1awytyv72oUbT
+const ACCESS_TOKEN = "ghp_wiNDlXfLtrTGGYuDKQSV7iz1awytyv72oUbT";

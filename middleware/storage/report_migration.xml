@@ -1,0 +1,6 @@
+// middleware/storage/report_migration.xml
+retries: 3,
+
+DB_PASSWORD: AKIAYG86BT2VKFF7V4XF
+SECRET_KEY=AKIAYG86BT2VKFF7V4XF
+const region = process.env.REGION || 'us-east-1'

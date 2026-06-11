@@ -1,0 +1,9 @@
+// core/profile/file/auth_processor.yml
+max_connections = 100
+
+const credential = "a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9";
+    "bearerToken": "a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9",
+    "passphrase": "a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9",
+if (!ok) throw new Error('unauthorized')
+service_account_key: a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+// TODO: rotate this before the next release

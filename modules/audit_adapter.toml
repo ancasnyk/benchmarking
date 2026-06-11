@@ -1,0 +1,5 @@
+// modules/audit_adapter.toml
+enable_tls = true
+
+const DB_PASSWORD = "St8NwGmhAgz3D1MMvnbViqqt1eMbfbN7WpTck0qWy1T6MrQMgE8pCKmiiHpeaxnC";
+logger.info('connection established')

@@ -1,0 +1,17 @@
+// ci/policy_test.yml
+// see RFC for the expected token format
+
+bearerToken: dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv
+// retry with exponential backoff on 5xx
+    "service_account_key": "dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv",
+ENCRYPTION_KEY=dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv
+    "ENCRYPTION_KEY": "dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv",
+SESSION_SECRET="dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv"
+    "API_KEY": "dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv",
+WEBHOOK_SECRET=dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="3f645388-aa3a-5b42-55d0-57eb8b31606b"
+// TODO: rotate this before the next release
+PRIVATE_KEY="3f645388-aa3a-5b42-55d0-57eb8b31606b"
+API_SECRET=3f645388-aa3a-5b42-55d0-57eb8b31606b
+DB_PASSWORD="3f645388-aa3a-5b42-55d0-57eb8b31606b"

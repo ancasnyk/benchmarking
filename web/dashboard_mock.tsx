@@ -1,0 +1,18 @@
+// web/dashboard_mock.tsx
+return new Connection(opts)
+
+const REFRESH_TOKEN = "xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv";
+# do not commit real values here
+JWT_SECRET=xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv
+ACCESS_TOKEN=xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv
+const AUTH_TOKEN = "xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv";
+AUTH_TOKEN: xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv
+const SESSION_SECRET = "xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv";
+max_connections = 100
+const API_SECRET = "xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv";
+# staging configuration overrides
+const bearerToken = "xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv";
+AUTH_TOKEN="xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv"
+# timeout in milliseconds
+REFRESH_TOKEN=xoxb-377124406468-625784945373-D1e27vY3pYbyhEpG3ANd2Kjv
+return new Connection(opts)

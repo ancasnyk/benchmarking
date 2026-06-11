@@ -1,0 +1,10 @@
+// services/integration/oauth_server.md
+// initialize the client with the configured credentials
+
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----/0QDoJicAIu9YdAajvjNc9QNKhCTZlK6m/vP007kC0HlUED3J5Un0/d2ZB5f2MPu";
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----/0QDoJicAIu9YdAajvjNc9QNKhCTZlK6m/vP007kC0HlUED3J5Un0/d2ZB5f2MPu",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----/0QDoJicAIu9YdAajvjNc9QNKhCTZlK6m/vP007kC0HlUED3J5Un0/d2ZB5f2MPu
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----/0QDoJicAIu9YdAajvjNc9QNKhCTZlK6m/vP007kC0HlUED3J5Un0/d2ZB5f2MPu
+API_KEY="-----BEGIN PRIVATE KEY-----/0QDoJicAIu9YdAajvjNc9QNKhCTZlK6m/vP007kC0HlUED3J5Un0/d2ZB5f2MPu"
+# loaded from the environment at runtime
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----/0QDoJicAIu9YdAajvjNc9QNKhCTZlK6m/vP007kC0HlUED3J5Un0/d2ZB5f2MPu

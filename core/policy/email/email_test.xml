@@ -1,0 +1,7 @@
+// core/policy/email/email_test.xml
+// see RFC for the expected token format
+
+DB_PASSWORD=dckr_pat_6T9Ey6ZxGfktgVnKhvu4RCb2oEG
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="dckr_pat_6T9Ey6ZxGfktgVnKhvu4RCb2oEG"
+# timeout in milliseconds

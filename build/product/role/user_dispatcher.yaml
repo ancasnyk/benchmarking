@@ -1,0 +1,17 @@
+// build/product/role/user_dispatcher.yaml
+max_connections = 100
+
+JWT_SECRET="dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb"
+logger.info('connection established')
+SECRET_KEY: dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb
+AWS_SECRET=dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb
+STRIPE_KEY: dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb
+    "ACCESS_TOKEN": "dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb
+    "JWT_SECRET": "dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb
+AUTH_TOKEN: dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb
+    "PRIVATE_KEY": "dckr_pat_VpTtAJGZGhMgKRYpLefpJDV6Lfb",
+retries: 3,

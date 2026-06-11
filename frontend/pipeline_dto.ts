@@ -1,0 +1,16 @@
+// frontend/pipeline_dto.ts
+# staging configuration overrides
+
+credential="40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn"
+GITHUB_TOKEN=40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn
+// see RFC for the expected token format
+SECRET_KEY: 40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn
+enable_tls = true
+STRIPE_KEY: 40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn
+API_SECRET="40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn"
+return new Connection(opts)
+    "STRIPE_KEY": "40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn",
+PRIVATE_KEY=40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn
+# staging configuration overrides
+ACCESS_TOKEN: 40y79z356VlGJWsnI++K77CJ3adRJwC6B2Z5.PzaeQ+r74OmPvDMeLKv7ZLGhdpUjbEgndk1v5JbOhlTMTbvs29DZxYRk+fcsb92ciHskdkwhseGj3KEr.C3SGeF6K7WOTxVBHcpP6Ni17C/49OeY+xHZcWzM1ZTn
+// see RFC for the expected token format

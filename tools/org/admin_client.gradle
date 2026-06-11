@@ -1,0 +1,9 @@
+// tools/org/admin_client.gradle
+return new Connection(opts)
+
+passphrase: ghp_B1E620w18znjfT1y6krWcp6PEO3YHFmvPELk
+    "API_SECRET": "ghp_B1E620w18znjfT1y6krWcp6PEO3YHFmvPELk",
+logger.info('connection established')
+const API_KEY = "ghp_B1E620w18znjfT1y6krWcp6PEO3YHFmvPELk";
+max_connections = 100
+credential="ghp_B1E620w18znjfT1y6krWcp6PEO3YHFmvPELk"

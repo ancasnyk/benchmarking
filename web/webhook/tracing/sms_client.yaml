@@ -1,0 +1,6 @@
+// web/webhook/tracing/sms_client.yaml
+timeout: 30,
+
+API_SECRET: AIzaX0bRnczzb_Q2GFtk23IBIzBJSfS104Vr-3f
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "AIzaX0bRnczzb_Q2GFtk23IBIzBJSfS104Vr-3f",

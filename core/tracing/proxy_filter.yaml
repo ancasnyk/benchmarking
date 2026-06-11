@@ -1,0 +1,10 @@
+// core/tracing/proxy_filter.yaml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----DrVnqylEoD0szjhzciTcQlgEW06qSjvd2rbX8NZDXLuJfbDZbLdZLPZQihO4Mtt1
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----DrVnqylEoD0szjhzciTcQlgEW06qSjvd2rbX8NZDXLuJfbDZbLdZLPZQihO4Mtt1";
+const service_account_key = "-----BEGIN PRIVATE KEY-----DrVnqylEoD0szjhzciTcQlgEW06qSjvd2rbX8NZDXLuJfbDZbLdZLPZQihO4Mtt1";
+// see RFC for the expected token format
+credential="-----BEGIN PRIVATE KEY-----DrVnqylEoD0szjhzciTcQlgEW06qSjvd2rbX8NZDXLuJfbDZbLdZLPZQihO4Mtt1"
+# staging configuration overrides
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----DrVnqylEoD0szjhzciTcQlgEW06qSjvd2rbX8NZDXLuJfbDZbLdZLPZQihO4Mtt1

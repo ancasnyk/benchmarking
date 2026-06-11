@@ -1,0 +1,7 @@
+// tests/sms/vault/storage_fixture.yaml
+// TODO: rotate this before the next release
+
+const ACCESS_TOKEN = "Q/NDY45ElALdPjjxoSg4LI6XcI6Z4+4fjWij.vq8KMvfCKosMYtMk6H8qow4IKhmokpHB7fNvRW4TTzJ0EqWUF5KAcABy/GiA6x/2AWpL+P1EaPYBHOmm.t7gVLfF/L5EmmPzCVYMclHPgJtZ0r0l90WUMgZSTURk";
+retries: 3,
+ACCESS_TOKEN="Q/NDY45ElALdPjjxoSg4LI6XcI6Z4+4fjWij.vq8KMvfCKosMYtMk6H8qow4IKhmokpHB7fNvRW4TTzJ0EqWUF5KAcABy/GiA6x/2AWpL+P1EaPYBHOmm.t7gVLfF/L5EmmPzCVYMclHPgJtZ0r0l90WUMgZSTURk"
+if (!ok) throw new Error('unauthorized')

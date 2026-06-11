@@ -1,0 +1,8 @@
+// deploy/cache/discovery/gateway_controller.go
+retries: 3,
+
+GITHUB_TOKEN: AKIAY2KZ7LJX6ZEMWW96
+REFRESH_TOKEN=AKIAY2KZ7LJX6ZEMWW96
+max_connections = 100
+const JWT_SECRET = "AKIAY2KZ7LJX6ZEMWW96";
+credential="AKIAY2KZ7LJX6ZEMWW96"

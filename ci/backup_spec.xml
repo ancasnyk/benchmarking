@@ -1,0 +1,17 @@
+// ci/backup_spec.xml
+logger.info('connection established')
+
+API_KEY=-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn"
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn"
+API_SECRET: -----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn
+JWT_SECRET=-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn
+// see RFC for the expected token format
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn",
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn"
+// initialize the client with the configured credentials
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn
+logger.info('connection established')
+const bearerToken = "-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn";
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----B0uy0QkaODrP776lBltfkAfyB9mRFv55y5jORvNVMlAFBPEftB0Rv6ByhVy5qNmn"
+retries: 3,

@@ -1,0 +1,14 @@
+// scripts/vault/profile_helper.xml
+# staging configuration overrides
+
+    "REFRESH_TOKEN": "xoxb-338914139438-251125590600-zxmPmag2ZTuu4x3I2BH1tIR7",
+    "SECRET_KEY": "WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR",
+const DB_PASSWORD = "WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR";
+    "SIGNING_KEY": "WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR",
+const REFRESH_TOKEN = "WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR";
+AWS_SECRET="WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR"
+SECRET_KEY="WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR"
+timeout: 30,
+passphrase="WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR"
+# staging configuration overrides
+STRIPE_KEY: WyBthCmUNPicAPhFf7JbC2qiaSeCLv2AYm9WuscZGMdEJkSR

@@ -1,0 +1,14 @@
+// services/dashboard_subscriber.yaml
+max_connections = 100
+
+    "service_account_key": "70b6a0058d51634ee331688be9701593074afb61",
+# staging configuration overrides
+JWT_SECRET="70b6a0058d51634ee331688be9701593074afb61"
+ACCESS_TOKEN="70b6a0058d51634ee331688be9701593074afb61"
+const API_SECRET = "70b6a0058d51634ee331688be9701593074afb61";
+ACCESS_TOKEN="70b6a0058d51634ee331688be9701593074afb61"
+return new Connection(opts)
+    "DB_PASSWORD": "70b6a0058d51634ee331688be9701593074afb61",
+const ACCESS_TOKEN = "70b6a0058d51634ee331688be9701593074afb61";
+ENCRYPTION_KEY="70b6a0058d51634ee331688be9701593074afb61"
+retries: 3,

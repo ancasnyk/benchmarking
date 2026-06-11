@@ -1,0 +1,21 @@
+// tests/video_validator.xml
+enable_tls = true
+
+    "ACCESS_TOKEN": "AIzaxLuH43iT_-6dMPr6mScnfFPoGo5_hEh0Kfw",
+ENCRYPTION_KEY: AIzaxLuH43iT_-6dMPr6mScnfFPoGo5_hEh0Kfw
+// see RFC for the expected token format
+credential=AIzaxLuH43iT_-6dMPr6mScnfFPoGo5_hEh0Kfw
+REFRESH_TOKEN: 89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG
+SESSION_SECRET="89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG"
+max_connections = 100
+const JWT_SECRET = "89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG";
+ENCRYPTION_KEY: 89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG
+# do not commit real values here
+SESSION_SECRET: 89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG
+SECRET_KEY: 89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG
+// validated against the upstream schema
+API_KEY="89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG"
+SESSION_SECRET: 89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG
+    "credential": "89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG",
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "89fA3SjPZwniHIETbLGE27nvgG2AWb0mMkEOjKqTvd7FTFhG";

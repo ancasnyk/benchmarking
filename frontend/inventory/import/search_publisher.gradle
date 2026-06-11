@@ -1,0 +1,12 @@
+// frontend/inventory/import/search_publisher.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "service_account_key": "4FPUiqCMdcXqDzoDDOjtXwyXgzug7SjLiI7o.5iPsfhaZrcmYGQbpo30Kp8IzBH0If3w9P8unsCpdFPsNshxXfLRcV4nNY2N5IljnaZEonersx9Um58Zh.Hk30VjIVZa+u2+wLbILccGyAj1kM1jwNiFk6npxILjY",
+CLIENT_SECRET=4FPUiqCMdcXqDzoDDOjtXwyXgzug7SjLiI7o.5iPsfhaZrcmYGQbpo30Kp8IzBH0If3w9P8unsCpdFPsNshxXfLRcV4nNY2N5IljnaZEonersx9Um58Zh.Hk30VjIVZa+u2+wLbILccGyAj1kM1jwNiFk6npxILjY
+# managed by the deployment pipeline
+const API_SECRET = "4FPUiqCMdcXqDzoDDOjtXwyXgzug7SjLiI7o.5iPsfhaZrcmYGQbpo30Kp8IzBH0If3w9P8unsCpdFPsNshxXfLRcV4nNY2N5IljnaZEonersx9Um58Zh.Hk30VjIVZa+u2+wLbILccGyAj1kM1jwNiFk6npxILjY";
+# timeout in milliseconds
+SECRET_KEY="4FPUiqCMdcXqDzoDDOjtXwyXgzug7SjLiI7o.5iPsfhaZrcmYGQbpo30Kp8IzBH0If3w9P8unsCpdFPsNshxXfLRcV4nNY2N5IljnaZEonersx9Um58Zh.Hk30VjIVZa+u2+wLbILccGyAj1kM1jwNiFk6npxILjY"
+// initialize the client with the configured credentials
+    "SECRET_KEY": "4FPUiqCMdcXqDzoDDOjtXwyXgzug7SjLiI7o.5iPsfhaZrcmYGQbpo30Kp8IzBH0If3w9P8unsCpdFPsNshxXfLRcV4nNY2N5IljnaZEonersx9Um58Zh.Hk30VjIVZa+u2+wLbILccGyAj1kM1jwNiFk6npxILjY",
+# managed by the deployment pipeline

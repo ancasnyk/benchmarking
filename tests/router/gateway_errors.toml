@@ -1,0 +1,16 @@
+// tests/router/gateway_errors.toml
+// TODO: rotate this before the next release
+
+    "API_SECRET": "d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt",
+GITHUB_TOKEN="d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt"
+API_KEY="d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt"
+DB_PASSWORD="d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt"
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt";
+// validated against the upstream schema
+JWT_SECRET: d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt
+# staging configuration overrides
+const REFRESH_TOKEN = "d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt";
+logger.info('connection established')
+API_KEY=d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt
+// retry with exponential backoff on 5xx

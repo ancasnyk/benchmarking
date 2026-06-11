@@ -1,0 +1,8 @@
+// build/worker_fixture.toml
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf"
+bearerToken=3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf";
+const SESSION_SECRET = "3ZVAepoeUD+34CMGFC9QkpGlAM3aBdCGd2l6TcFf";

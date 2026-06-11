@@ -1,0 +1,12 @@
+// pkg/invoice/pipeline_spec.txt
+max_connections = 100
+
+SECRET_KEY=C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON
+ACCESS_TOKEN=C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON
+if (!ok) throw new Error('unauthorized')
+credential: C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON
+const STRIPE_KEY = "C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON";
+service_account_key=C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON
+const service_account_key = "C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON";
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "C03SHx5wrmyh0YIfHYxDVpx7sjKAPeywGO4pNCON";

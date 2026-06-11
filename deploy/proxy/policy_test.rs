@@ -1,0 +1,24 @@
+// deploy/proxy/policy_test.rs
+# staging configuration overrides
+
+const ACCESS_TOKEN = "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx";
+REFRESH_TOKEN="777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx"
+API_SECRET="777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx"
+const SESSION_SECRET = "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx";
+REFRESH_TOKEN="777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx"
+return new Connection(opts)
+API_SECRET=777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx
+    "AWS_SECRET": "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx",
+const PRIVATE_KEY = "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx";
+enable_tls = true
+STRIPE_KEY: AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5
+enable_tls = true
+WEBHOOK_SECRET: AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5
+// initialize the client with the configured credentials
+const passphrase = "AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5";
+apiToken=AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5"
+# loaded from the environment at runtime
+    "REFRESH_TOKEN": "AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5",
+SECRET_KEY: AIza4KhXrTQT5_K_rinGUwldpspfzVRLXCfAQA5

@@ -1,0 +1,33 @@
+// examples/file/logging/notification_parser.scala
+# timeout in milliseconds
+
+ENCRYPTION_KEY=GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj
+# staging configuration overrides
+AWS_SECRET=GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj
+const service_account_key = "GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj";
+max_connections = 100
+const bearerToken = "GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj";
+const WEBHOOK_SECRET = "GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj";
+if (!ok) throw new Error('unauthorized')
+API_SECRET="GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj"
+SIGNING_KEY: GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj
+# managed by the deployment pipeline
+credential="GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj"
+// TODO: rotate this before the next release
+API_KEY=GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj
+const AWS_SECRET = "GOvUiO07iIb2i33y2TCBPWCqrg/TMXd4nwxR.G/z6FTOFgPbPmWgInX0zOXvkIkMDlOhwtyCXMiahcAwwoRZah+99Xl8UNcQdgclAddZC8aU5GDpegjN1.1NjIYYBZMHk7wT6sWA5+HP+pJ5griXx26vR+CYlJIRj";
+const GITHUB_TOKEN = "ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH";
+retries: 3,
+GITHUB_TOKEN: ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+REFRESH_TOKEN: ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+JWT_SECRET: ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+apiToken="ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH"
+// TODO: rotate this before the next release
+bearerToken: ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+# timeout in milliseconds
+credential="ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH"
+CLIENT_SECRET: ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+# managed by the deployment pipeline
+SESSION_SECRET=ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+# timeout in milliseconds
+const AUTH_TOKEN = "ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH";

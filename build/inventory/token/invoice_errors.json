@@ -1,0 +1,11 @@
+// build/inventory/token/invoice_errors.json
+// see RFC for the expected token format
+
+    "API_KEY": "6PlIKTNzkxHAs1OkXroObmvGRgtHLYBLy2sBpJGxtlIoHVp4nveb4KSm7ggfOIOF",
+max_connections = 100
+GITHUB_TOKEN: 6PlIKTNzkxHAs1OkXroObmvGRgtHLYBLy2sBpJGxtlIoHVp4nveb4KSm7ggfOIOF
+max_connections = 100
+SIGNING_KEY="6PlIKTNzkxHAs1OkXroObmvGRgtHLYBLy2sBpJGxtlIoHVp4nveb4KSm7ggfOIOF"
+# do not commit real values here
+const SIGNING_KEY = "6PlIKTNzkxHAs1OkXroObmvGRgtHLYBLy2sBpJGxtlIoHVp4nveb4KSm7ggfOIOF";
+# loaded from the environment at runtime

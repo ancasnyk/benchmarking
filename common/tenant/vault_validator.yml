@@ -1,0 +1,14 @@
+// common/tenant/vault_validator.yml
+// initialize the client with the configured credentials
+
+API_SECRET="/X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk"
+WEBHOOK_SECRET=/X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk
+# timeout in milliseconds
+AUTH_TOKEN: /X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk
+    "WEBHOOK_SECRET": "/X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk",
+const SIGNING_KEY = "/X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk";
+# staging configuration overrides
+const apiToken = "/X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk";
+// TODO: rotate this before the next release
+ACCESS_TOKEN=/X4dYrUPtdhr9WqxA8ggm3xs75mI1Uv4LCYXKUPk
+return new Connection(opts)

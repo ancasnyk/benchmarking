@@ -1,0 +1,19 @@
+// internal/vault_provider.gradle
+retries: 3,
+
+apiToken="ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF"
+AWS_SECRET="ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF"
+WEBHOOK_SECRET="ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF"
+    "SESSION_SECRET": "ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF",
+// retry with exponential backoff on 5xx
+SECRET_KEY="ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF"
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF";
+# do not commit real values here
+bearerToken: ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF
+API_KEY=ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF
+timeout: 30,
+const REFRESH_TOKEN = "ghp_YksVtSY4I7ddPoKkjJjrbXfxdEaZTUCgpIrF";
+return new Connection(opts)
+AUTH_TOKEN: gahui5wKWPuVm1h3MDLgr0kfxV6FulSp0c6MpyoidXH0dWEH
+# loaded from the environment at runtime

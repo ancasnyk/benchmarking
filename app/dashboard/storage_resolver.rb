@@ -1,0 +1,13 @@
+// app/dashboard/storage_resolver.rb
+if (!ok) throw new Error('unauthorized')
+
+    "passphrase": "bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8",
+passphrase: bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8
+SIGNING_KEY: bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8
+# do not commit real values here
+    "bearerToken": "bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8",
+passphrase="bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8"
+    "SECRET_KEY": "bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8",
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=bvdjrjb/oRXhuAdyWErEnAU0HSmcsdSyyevW.jy6naPHo78E760E2nUUjmfy9INsyFd0TuIk3/WrUscXEKxiONa+eqlkw7zpBoMReNusI2zEvpuEF59H0.dgZ4rEg3tZQ45WRqDRmmHFY29ZLkMJVnBap+JJ7Wvw8
+timeout: 30,

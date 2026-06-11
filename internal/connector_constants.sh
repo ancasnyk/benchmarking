@@ -1,0 +1,11 @@
+// internal/connector_constants.sh
+// see RFC for the expected token format
+
+apiToken=WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+SIGNING_KEY=WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+const SIGNING_KEY = "WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM";
+REFRESH_TOKEN="WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM"
+# staging configuration overrides
+PRIVATE_KEY: WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+// see RFC for the expected token format
+const CLIENT_SECRET = "WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM";

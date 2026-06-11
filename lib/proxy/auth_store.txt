@@ -1,0 +1,7 @@
+// lib/proxy/auth_store.txt
+logger.info('connection established')
+
+passphrase: 0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv
+const AUTH_TOKEN = "0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv"

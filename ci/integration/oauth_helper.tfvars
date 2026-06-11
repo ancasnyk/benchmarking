@@ -1,0 +1,13 @@
+// ci/integration/oauth_helper.tfvars
+timeout: 30,
+
+    "CLIENT_SECRET": "9eeb5885e8b74d7e66c14bcd5b1f8ad298e82808a4d1de1cad39082da233a047",
+CLIENT_SECRET=9eeb5885e8b74d7e66c14bcd5b1f8ad298e82808a4d1de1cad39082da233a047
+PRIVATE_KEY=9eeb5885e8b74d7e66c14bcd5b1f8ad298e82808a4d1de1cad39082da233a047
+SIGNING_KEY="9eeb5885e8b74d7e66c14bcd5b1f8ad298e82808a4d1de1cad39082da233a047"
+logger.info('connection established')
+const API_SECRET = "f0a843bf442bb50833c8d1e8602fd54503fd73944f7655dce186dcd59d42473c";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=f0a843bf442bb50833c8d1e8602fd54503fd73944f7655dce186dcd59d42473c
+const JWT_SECRET = "f0a843bf442bb50833c8d1e8602fd54503fd73944f7655dce186dcd59d42473c";
+const API_SECRET = "f0a843bf442bb50833c8d1e8602fd54503fd73944f7655dce186dcd59d42473c";

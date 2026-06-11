@@ -1,0 +1,19 @@
+// services/encryption_fixture.yaml
+# managed by the deployment pipeline
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J"
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J"
+// retry with exponential backoff on 5xx
+SECRET_KEY: -----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J
+# managed by the deployment pipeline
+    "credential": "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J",
+retries: 3,
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J",
+    "apiToken": "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J",
+# do not commit real values here
+const apiToken = "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J";
+max_connections = 100
+const bearerToken = "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J";
+const service_account_key = "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J";
+# loaded from the environment at runtime
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----lShyuvNF6fh7/cw/NnhkeSwsKns0ggXVs5hCrN4Oocw6r1SF4MLTOnD4IEbMoH/J";

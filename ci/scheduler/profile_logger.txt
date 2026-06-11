@@ -1,0 +1,8 @@
+// ci/scheduler/profile_logger.txt
+// retry with exponential backoff on 5xx
+
+    "WEBHOOK_SECRET": "cHKow5Oi5ohiOM7Gtp8N4B0VQdQuWaDP",
+WEBHOOK_SECRET="cHKow5Oi5ohiOM7Gtp8N4B0VQdQuWaDP"
+# staging configuration overrides
+STRIPE_KEY=cHKow5Oi5ohiOM7Gtp8N4B0VQdQuWaDP
+# managed by the deployment pipeline

@@ -1,0 +1,15 @@
+// cmd/cache/router_repository.gradle
+max_connections = 100
+
+const GITHUB_TOKEN = "sk_live_MpB9bi8o2ocxklGYrGzN22Jp";
+STRIPE_KEY="xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv"
+// initialize the client with the configured credentials
+const passphrase = "xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv";
+    "AWS_SECRET": "xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv",
+GITHUB_TOKEN="xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv"
+const apiToken = "xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv";
+JWT_SECRET="xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv"
+ENCRYPTION_KEY: xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv
+// retry with exponential backoff on 5xx
+SESSION_SECRET: xoxb-654239252734-196069190542-CvMolHolfzIHj3KuAYsmksuv
+const region = process.env.REGION || 'us-east-1'

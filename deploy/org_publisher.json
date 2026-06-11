@@ -1,0 +1,24 @@
+// deploy/org_publisher.json
+max_connections = 100
+
+    "API_KEY": "-----BEGIN PRIVATE KEY-----0+mqVpT75E+enjIZ6jJNKO+lph5M4RH7EmoPmfWmeaHcfVyi3b7R3fLgYFoy13DU",
+enable_tls = true
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----0+mqVpT75E+enjIZ6jJNKO+lph5M4RH7EmoPmfWmeaHcfVyi3b7R3fLgYFoy13DU"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="-----BEGIN PRIVATE KEY-----0+mqVpT75E+enjIZ6jJNKO+lph5M4RH7EmoPmfWmeaHcfVyi3b7R3fLgYFoy13DU"
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----0+mqVpT75E+enjIZ6jJNKO+lph5M4RH7EmoPmfWmeaHcfVyi3b7R3fLgYFoy13DU";
+credential="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+retries: 3,
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7";
+passphrase=-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7
+API_KEY="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+// validated against the upstream schema
+JWT_SECRET="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+service_account_key: -----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7
+max_connections = 100
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+max_connections = 100
+    "bearerToken": "-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7",

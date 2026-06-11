@@ -1,0 +1,48 @@
+// migrations/media/role_validator.yaml
+logger.info('connection established')
+
+API_KEY=sk_live_QC8noylUkgt5UrOeowJyhX5P
+CLIENT_SECRET=sk_live_QC8noylUkgt5UrOeowJyhX5P
+// TODO: rotate this before the next release
+passphrase=sk_live_QC8noylUkgt5UrOeowJyhX5P
+enable_tls = true
+const bearerToken = "sk_live_QC8noylUkgt5UrOeowJyhX5P";
+# loaded from the environment at runtime
+API_SECRET="sk_live_QC8noylUkgt5UrOeowJyhX5P"
+// initialize the client with the configured credentials
+AWS_SECRET="sk_live_QC8noylUkgt5UrOeowJyhX5P"
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: sk_live_QC8noylUkgt5UrOeowJyhX5P
+# timeout in milliseconds
+const CLIENT_SECRET = "sk_live_QC8noylUkgt5UrOeowJyhX5P";
+    "JWT_SECRET": "ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n",
+const region = process.env.REGION || 'us-east-1'
+const PRIVATE_KEY = "ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n";
+enable_tls = true
+ACCESS_TOKEN=ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n
+    "passphrase": "ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n",
+passphrase=ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n
+SECRET_KEY="ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n"
+PRIVATE_KEY: ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n
+return new Connection(opts)
+JWT_SECRET=ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n
+const bearerToken = "ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n";
+# timeout in milliseconds
+WEBHOOK_SECRET=ze8urbFmibwFPc4UwZ019PG+Fvs0iep89q2esh9n
+credential: dckr_pat_Sx1PXmwDucxHBKavKBpKywFpWvk
+const PRIVATE_KEY = "dckr_pat_Sx1PXmwDucxHBKavKBpKywFpWvk";
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "dckr_pat_Sx1PXmwDucxHBKavKBpKywFpWvk";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=dckr_pat_Sx1PXmwDucxHBKavKBpKywFpWvk
+STRIPE_KEY="dckr_pat_Sx1PXmwDucxHBKavKBpKywFpWvk"
+GITHUB_TOKEN=3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20
+const ENCRYPTION_KEY = "3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20";
+AWS_SECRET: 3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20
+max_connections = 100
+    "GITHUB_TOKEN": "3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20",
+// initialize the client with the configured credentials
+    "passphrase": "3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20",
+return new Connection(opts)
+bearerToken: 3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20
+const SIGNING_KEY = "3vtCBvCt/9NZlB9eT78v7nz3VhcnlfCw3So7.RslCrfGBnpDuVv+WzvJN0lhPO+GFmLEI8pMluqDVWwF5EQIMrpU0RG31l4O+8iAg7hyPQR7FSqdP4mgC.wD66VfQO9Oy+TKsvG/m328sL9TTn++2abo6b17DEt20";

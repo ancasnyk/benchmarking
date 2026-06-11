@@ -1,0 +1,7 @@
+// examples/integration/auth_server.toml
+// validated against the upstream schema
+
+SIGNING_KEY=AKIA4L32XRZL6DY0BJ66
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "AKIA4L32XRZL6DY0BJ66";
+# timeout in milliseconds

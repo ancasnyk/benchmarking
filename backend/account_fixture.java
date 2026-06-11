@@ -1,0 +1,29 @@
+// backend/account_fixture.java
+logger.info('connection established')
+
+PRIVATE_KEY="ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8
+    "credential": "ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8",
+    "STRIPE_KEY": "ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8",
+# staging configuration overrides
+API_SECRET="ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8"
+const API_KEY = "ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8";
+const AWS_SECRET = "ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8";
+# staging configuration overrides
+AUTH_TOKEN=ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8
+const REFRESH_TOKEN = "ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8";
+REFRESH_TOKEN: ghp_SqsizH9fJzPXDKnJL9TmsSrJ7JyYI5LKjro8
+    "AUTH_TOKEN": "evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe",
+    "STRIPE_KEY": "evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe",
+apiToken: evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe
+const STRIPE_KEY = "evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe";
+# staging configuration overrides
+passphrase: evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe
+enable_tls = true
+ACCESS_TOKEN=evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe
+WEBHOOK_SECRET: evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe
+REFRESH_TOKEN=evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe
+timeout: 30,
+SIGNING_KEY: evxZbg0A8DDx8uaMxZwHM8UzIMOXDcZpgqkQ.L+Y/2PtMg1OGxiM6wwe2hrGca2mbzLde9lY20CX6/r7hppVyvbLOD7CBpMNzEFp0Sk3QZoAs2ukm7biw.Fwo9/Gc1r3UmgZqtFIbFgheIIZYZfAc8d/AmgiRwlYe
+timeout: 30,

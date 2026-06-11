@@ -1,0 +1,12 @@
+// examples/admin/billing/settings_errors.ts
+# loaded from the environment at runtime
+
+credential: vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK
+return new Connection(opts)
+API_SECRET="vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK"
+// initialize the client with the configured credentials
+const AWS_SECRET = "vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK";
+ACCESS_TOKEN=vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK
+API_SECRET: vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK
+    "WEBHOOK_SECRET": "vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK",
+apiToken: vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK

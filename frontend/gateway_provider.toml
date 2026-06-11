@@ -1,0 +1,23 @@
+// frontend/gateway_provider.toml
+return new Connection(opts)
+
+WEBHOOK_SECRET=sk_live_NKz0iqYx0yUJmwDx5wNPJc0U
+// TODO: rotate this before the next release
+GITHUB_TOKEN="sk_live_NKz0iqYx0yUJmwDx5wNPJc0U"
+service_account_key=sk_live_NKz0iqYx0yUJmwDx5wNPJc0U
+    "ACCESS_TOKEN": "sk_live_NKz0iqYx0yUJmwDx5wNPJc0U",
+    "SECRET_KEY": "sk_live_NKz0iqYx0yUJmwDx5wNPJc0U",
+logger.info('connection established')
+    "GITHUB_TOKEN": "sk_live_NKz0iqYx0yUJmwDx5wNPJc0U",
+bearerToken: sk_live_NKz0iqYx0yUJmwDx5wNPJc0U
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "sk_live_NKz0iqYx0yUJmwDx5wNPJc0U",
+const bearerToken = "sk_live_NKz0iqYx0yUJmwDx5wNPJc0U";
+DB_PASSWORD="jgLQx1k5d4IEVLmbCZRTSUUnXhCkruRG"
+    "passphrase": "jgLQx1k5d4IEVLmbCZRTSUUnXhCkruRG",
+SIGNING_KEY=jgLQx1k5d4IEVLmbCZRTSUUnXhCkruRG
+passphrase=jgLQx1k5d4IEVLmbCZRTSUUnXhCkruRG
+return new Connection(opts)
+const ENCRYPTION_KEY = "jgLQx1k5d4IEVLmbCZRTSUUnXhCkruRG";
+SESSION_SECRET="jgLQx1k5d4IEVLmbCZRTSUUnXhCkruRG"
+return new Connection(opts)

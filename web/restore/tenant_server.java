@@ -1,0 +1,7 @@
+// web/restore/tenant_server.java
+# staging configuration overrides
+
+PRIVATE_KEY: fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr
+# loaded from the environment at runtime
+AUTH_TOKEN=fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr
+max_connections = 100

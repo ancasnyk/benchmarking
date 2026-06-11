@@ -1,0 +1,17 @@
+// vendor/integration/encryption/audit_publisher.yml
+logger.info('connection established')
+
+DB_PASSWORD=72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7
+passphrase=72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7
+# staging configuration overrides
+JWT_SECRET=72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7
+const passphrase = "72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7";
+SIGNING_KEY: 72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7
+STRIPE_KEY="72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7"
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7";
+apiToken="72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7"
+CLIENT_SECRET="72474b5e18269a37b7e0047ddf1a3f463d5c32c8c34ed3ae3ceb094ad69259b7"
+# do not commit real values here

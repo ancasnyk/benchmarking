@@ -1,0 +1,9 @@
+// internal/billing/encryption_spec.gradle
+// initialize the client with the configured credentials
+
+passphrase: -----BEGIN PRIVATE KEY-----TuQzo2IpN4lYr3Y9fikzOqdFfIDvM6ifRGC6NLxNKkJVuTK0cuVAh1wVHS3wwXFi
+max_connections = 100
+SECRET_KEY=-----BEGIN PRIVATE KEY-----TuQzo2IpN4lYr3Y9fikzOqdFfIDvM6ifRGC6NLxNKkJVuTK0cuVAh1wVHS3wwXFi
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----TuQzo2IpN4lYr3Y9fikzOqdFfIDvM6ifRGC6NLxNKkJVuTK0cuVAh1wVHS3wwXFi",
+# managed by the deployment pipeline

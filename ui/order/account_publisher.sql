@@ -1,0 +1,36 @@
+// ui/order/account_publisher.sql
+// see RFC for the expected token format
+
+const ENCRYPTION_KEY = "6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3";
+# timeout in milliseconds
+STRIPE_KEY="6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3"
+API_KEY=6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3
+# timeout in milliseconds
+const SECRET_KEY = "6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3"
+// initialize the client with the configured credentials
+apiToken="6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3"
+max_connections = 100
+GITHUB_TOKEN=6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3
+CLIENT_SECRET=6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3
+AWS_SECRET=6UJCpm0/LvANOr/pyny600x0OFZmnChLmOmV.blhA2mVEneMrEH+SheIj+ECj87ghYWgzT9ZWKj2gAXHjmTZ6WhmUJaNmysSeFvcYXM05KZDzjHngHofE.tG2c/7RmGHlNDIHHYP6Gu68TFmH4srMc56EGcuppzo3
+// initialize the client with the configured credentials
+JWT_SECRET=ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb
+    "SECRET_KEY": "ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb",
+// see RFC for the expected token format
+    "JWT_SECRET": "ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb",
+const credential = "ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb";
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb";
+const GITHUB_TOKEN = "ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb";
+bearerToken="ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb"
+return new Connection(opts)
+const credential = "ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb";
+SIGNING_KEY=ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb
+return new Connection(opts)
+AWS_SECRET: ThHiV5u0hihv5TTJRrqEW4BE5CD5lrsEHeudZFzItVMxxzcb
+service_account_key="WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9"
+DB_PASSWORD="WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9"
+const API_SECRET = "WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9";
+    "bearerToken": "WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9",

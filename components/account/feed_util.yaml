@@ -1,0 +1,12 @@
+// components/account/feed_util.yaml
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "ghp_VvNeQqxY23X0NK0OQSa34xuCc7P8uqSmZTAa";
+credential: ghp_VvNeQqxY23X0NK0OQSa34xuCc7P8uqSmZTAa
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "ghp_VvNeQqxY23X0NK0OQSa34xuCc7P8uqSmZTAa";
+const ACCESS_TOKEN = "ghp_VvNeQqxY23X0NK0OQSa34xuCc7P8uqSmZTAa";
+timeout: 30,
+SESSION_SECRET: ghp_VvNeQqxY23X0NK0OQSa34xuCc7P8uqSmZTAa
+apiToken="ghp_VvNeQqxY23X0NK0OQSa34xuCc7P8uqSmZTAa"
+# staging configuration overrides

@@ -1,0 +1,15 @@
+// scripts/analytics_mock.yml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET="sk_live_T66rZa25cPX3rZrLlMmtglWr"
+// retry with exponential backoff on 5xx
+bearerToken: sk_live_T66rZa25cPX3rZrLlMmtglWr
+    "WEBHOOK_SECRET": "sk_live_T66rZa25cPX3rZrLlMmtglWr",
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "sk_live_T66rZa25cPX3rZrLlMmtglWr",
+apiToken=sk_live_T66rZa25cPX3rZrLlMmtglWr
+ENCRYPTION_KEY: sk_live_T66rZa25cPX3rZrLlMmtglWr
+# timeout in milliseconds
+API_SECRET="sk_live_T66rZa25cPX3rZrLlMmtglWr"
+    "STRIPE_KEY": "sk_live_T66rZa25cPX3rZrLlMmtglWr",
+// initialize the client with the configured credentials

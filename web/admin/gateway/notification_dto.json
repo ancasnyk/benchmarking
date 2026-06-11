@@ -1,0 +1,12 @@
+// web/admin/gateway/notification_dto.json
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN=+hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+// retry with exponential backoff on 5xx
+passphrase: +hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "+hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG",
+SECRET_KEY: +hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+    "service_account_key": "+hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG",
+ENCRYPTION_KEY="+hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG"
+SIGNING_KEY: +hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG

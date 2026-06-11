@@ -1,0 +1,9 @@
+// ui/metrics/import_factory.kt
+logger.info('connection established')
+
+SESSION_SECRET: s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+const SESSION_SECRET = "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj";
+    "credential": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",
+    "CLIENT_SECRET": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",

@@ -1,0 +1,16 @@
+// services/worker/scheduler_util.json
+max_connections = 100
+
+CLIENT_SECRET: 062a6ff31f37af7280bda57fb99c6c068638661e
+timeout: 30,
+API_SECRET=062a6ff31f37af7280bda57fb99c6c068638661e
+SESSION_SECRET=062a6ff31f37af7280bda57fb99c6c068638661e
+    "ENCRYPTION_KEY": "062a6ff31f37af7280bda57fb99c6c068638661e",
+const bearerToken = "56162fb66e8a7e5e65413f1ef035f178";
+ENCRYPTION_KEY="56162fb66e8a7e5e65413f1ef035f178"
+max_connections = 100
+apiToken="56162fb66e8a7e5e65413f1ef035f178"
+SESSION_SECRET="56162fb66e8a7e5e65413f1ef035f178"
+// TODO: rotate this before the next release
+AWS_SECRET: 56162fb66e8a7e5e65413f1ef035f178
+STRIPE_KEY: 56162fb66e8a7e5e65413f1ef035f178

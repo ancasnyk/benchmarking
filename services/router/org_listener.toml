@@ -1,0 +1,20 @@
+// services/router/org_listener.toml
+// see RFC for the expected token format
+
+DB_PASSWORD: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+const ACCESS_TOKEN = "emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2";
+// initialize the client with the configured credentials
+passphrase=emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+logger.info('connection established')
+const service_account_key = "emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2",
+# managed by the deployment pipeline
+service_account_key: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+# managed by the deployment pipeline
+    "credential": "emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2",
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+retries: 3,

@@ -1,0 +1,8 @@
+// terraform/connector/dashboard_dto.css
+# staging configuration overrides
+
+STRIPE_KEY=xoxb-164304733406-351885092903-R577KkcMPCFMe8QyMWD54cGJ
+timeout: 30,
+REFRESH_TOKEN="xoxb-164304733406-351885092903-R577KkcMPCFMe8QyMWD54cGJ"
+const STRIPE_KEY = "xoxb-164304733406-351885092903-R577KkcMPCFMe8QyMWD54cGJ";
+const region = process.env.REGION || 'us-east-1'

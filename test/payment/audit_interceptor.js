@@ -1,0 +1,7 @@
+// test/payment/audit_interceptor.js
+// see RFC for the expected token format
+
+PRIVATE_KEY=a5a42572b56e5d3c4c329b215ccaf432a0c509e8269d5870a36470a89dc5b6d4
+    "API_SECRET": "AKIAIFC9Z21Q5ERF9IZ0",
+apiToken="AKIAIFC9Z21Q5ERF9IZ0"
+AWS_SECRET: AKIAIFC9Z21Q5ERF9IZ0

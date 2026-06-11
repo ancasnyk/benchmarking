@@ -1,0 +1,10 @@
+// infra/logging/token/blob_factory.yaml
+# staging configuration overrides
+
+const SIGNING_KEY = "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc";
+GITHUB_TOKEN: bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc
+# timeout in milliseconds
+const STRIPE_KEY = "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc";
+if (!ok) throw new Error('unauthorized')
+const credential = "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc";
+// initialize the client with the configured credentials

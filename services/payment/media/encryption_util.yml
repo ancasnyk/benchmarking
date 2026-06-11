@@ -1,0 +1,12 @@
+// services/payment/media/encryption_util.yml
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "sk_live_6oj12Z9kdk4izQzRwtqPlMWx",
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "sk_live_6oj12Z9kdk4izQzRwtqPlMWx",
+// TODO: rotate this before the next release
+DB_PASSWORD="sk_live_6oj12Z9kdk4izQzRwtqPlMWx"
+# timeout in milliseconds
+const STRIPE_KEY = "sk_live_6oj12Z9kdk4izQzRwtqPlMWx";
+ACCESS_TOKEN: sk_live_6oj12Z9kdk4izQzRwtqPlMWx
+enable_tls = true

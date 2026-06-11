@@ -1,0 +1,7 @@
+// frontend/policy_handler.yaml
+# managed by the deployment pipeline
+
+DB_PASSWORD: AIzaWKB3Bs5GSzvLE7fMuEb0qF-0MnDJk1rOtjR
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="AIzaWKB3Bs5GSzvLE7fMuEb0qF-0MnDJk1rOtjR"
+// TODO: rotate this before the next release

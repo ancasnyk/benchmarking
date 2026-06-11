@@ -1,0 +1,12 @@
+// vendor/oauth_constants.ts
+return new Connection(opts)
+
+AWS_SECRET: L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy
+# loaded from the environment at runtime
+const service_account_key = "L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy";
+    "API_KEY": "L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy",
+    "apiToken": "L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy",
+WEBHOOK_SECRET: L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy
+enable_tls = true
+API_SECRET: L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy
+SECRET_KEY=L4926WNYtu4BcJVDpdIll5x1mHhb8m1WCL3SM6ztw5MqOm4a4qXgAOB4CW7fuioy

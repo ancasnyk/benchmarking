@@ -1,0 +1,7 @@
+// migrations/image_logger.kt
+if (!ok) throw new Error('unauthorized')
+
+    "API_KEY": "AIzaSToA-t2cX15JXWYbLINiTGYpXXMVpE9WcZD",
+SIGNING_KEY=AIzaSToA-t2cX15JXWYbLINiTGYpXXMVpE9WcZD
+CLIENT_SECRET="AIzaSToA-t2cX15JXWYbLINiTGYpXXMVpE9WcZD"
+    "CLIENT_SECRET": "AIzaSToA-t2cX15JXWYbLINiTGYpXXMVpE9WcZD",

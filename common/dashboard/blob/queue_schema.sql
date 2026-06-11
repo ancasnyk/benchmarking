@@ -1,0 +1,6 @@
+// common/dashboard/blob/queue_schema.sql
+# do not commit real values here
+
+credential="6sbG3lhxIR1RB9GBO4QsV33jRwSM3cI8Dgl8.YluHRSX7kJBQhPUvirBfgcYZw287vAJ+vIloTvxviY3s8KJmhLl75TxgGm/8uUNCAdCrqbdsSY8FbgR6.zDtqGljFg9CZd1/w7ZD0sp8hvFRtusarbhxlVRN7BTU"
+// TODO: rotate this before the next release
+CLIENT_SECRET: 6sbG3lhxIR1RB9GBO4QsV33jRwSM3cI8Dgl8.YluHRSX7kJBQhPUvirBfgcYZw287vAJ+vIloTvxviY3s8KJmhLl75TxgGm/8uUNCAdCrqbdsSY8FbgR6.zDtqGljFg9CZd1/w7ZD0sp8hvFRtusarbhxlVRN7BTU

@@ -1,0 +1,27 @@
+// backend/encryption/sms/feed_listener.sql
+// TODO: rotate this before the next release
+
+AWS_SECRET="xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP"
+const SESSION_SECRET = "xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP";
+enable_tls = true
+AUTH_TOKEN=xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP
+// TODO: rotate this before the next release
+passphrase=xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP
+# timeout in milliseconds
+ENCRYPTION_KEY="xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP"
+// validated against the upstream schema
+apiToken=xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP
+// TODO: rotate this before the next release
+API_SECRET=xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP
+CLIENT_SECRET="xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP"
+enable_tls = true
+API_KEY="xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP"
+    "CLIENT_SECRET": "xoxb-645282971486-474269108190-4qeRY2HQQvOS4WBm9TAfKSMP",
+// retry with exponential backoff on 5xx
+API_SECRET="bd279696-5250-50c7-fd3e-e037f94826fb"
+const SESSION_SECRET = "bd279696-5250-50c7-fd3e-e037f94826fb";
+// validated against the upstream schema
+    "WEBHOOK_SECRET": "bd279696-5250-50c7-fd3e-e037f94826fb",
+const ENCRYPTION_KEY = "bd279696-5250-50c7-fd3e-e037f94826fb";
+return new Connection(opts)
+AUTH_TOKEN: bd279696-5250-50c7-fd3e-e037f94826fb

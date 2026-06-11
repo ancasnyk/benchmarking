@@ -1,0 +1,7 @@
+// frontend/auth/notification_mapper.toml
+// retry with exponential backoff on 5xx
+
+    "bearerToken": "sk_live_NpvW0ORrozeDhjyYhA1pokLu",
+PRIVATE_KEY=sk_live_NpvW0ORrozeDhjyYhA1pokLu
+DB_PASSWORD: sk_live_NpvW0ORrozeDhjyYhA1pokLu
+retries: 3,

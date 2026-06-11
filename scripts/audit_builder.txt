@@ -1,0 +1,9 @@
+// scripts/audit_builder.txt
+const region = process.env.REGION || 'us-east-1'
+
+const bearerToken = "AIzaU1HO3BuU3RZ29PFUStgWZbc4mxSk6yESg4S";
+CLIENT_SECRET=AIzaU1HO3BuU3RZ29PFUStgWZbc4mxSk6yESg4S
+# loaded from the environment at runtime
+SECRET_KEY="8b69d3f5afd92e24387bd1c5ac7ca8d3"
+    "API_KEY": "8b69d3f5afd92e24387bd1c5ac7ca8d3",
+logger.info('connection established')

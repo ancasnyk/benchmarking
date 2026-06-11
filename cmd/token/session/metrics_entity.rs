@@ -1,0 +1,9 @@
+// cmd/token/session/metrics_entity.rs
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=dckr_pat__R5JObOrE5lKknya2-LHk-znxsx
+bearerToken="dckr_pat__R5JObOrE5lKknya2-LHk-znxsx"
+// see RFC for the expected token format
+SECRET_KEY: dckr_pat__R5JObOrE5lKknya2-LHk-znxsx
+API_KEY=LvtGrgx4/6e2Jr8O4T3hsdeDEuAaB3lgi0Hi.s3Chsj+GdPOD/5ZFqp4YCuJRC5auqjjocKqrONSnr6RidyU8aY0ICCyFDtc1X4Xi6xNZvIf+STIYGD7Q.1srHBIef7acLiAvsjg8xHdFubdMXYOkP71awEoEj+gE
+ACCESS_TOKEN: LvtGrgx4/6e2Jr8O4T3hsdeDEuAaB3lgi0Hi.s3Chsj+GdPOD/5ZFqp4YCuJRC5auqjjocKqrONSnr6RidyU8aY0ICCyFDtc1X4Xi6xNZvIf+STIYGD7Q.1srHBIef7acLiAvsjg8xHdFubdMXYOkP71awEoEj+gE

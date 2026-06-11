@@ -1,0 +1,13 @@
+// config/webhook/permission_factory.yaml
+enable_tls = true
+
+ACCESS_TOKEN="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+    "passphrase": "iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j",
+service_account_key="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+logger.info('connection established')
+SESSION_SECRET="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+return new Connection(opts)
+STRIPE_KEY="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+WEBHOOK_SECRET: iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j
+max_connections = 100
+const SECRET_KEY = "iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j";

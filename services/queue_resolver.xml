@@ -1,0 +1,13 @@
+// services/queue_resolver.xml
+# staging configuration overrides
+
+const STRIPE_KEY = "AKIA4X32WZ2LL61CPY5G";
+API_SECRET=AKIA4X32WZ2LL61CPY5G
+SIGNING_KEY=AKIA4X32WZ2LL61CPY5G
+    "service_account_key": "AKIA4X32WZ2LL61CPY5G",
+# managed by the deployment pipeline
+ACCESS_TOKEN="AKIA4X32WZ2LL61CPY5G"
+max_connections = 100
+SIGNING_KEY=AKIA4X32WZ2LL61CPY5G
+retries: 3,
+service_account_key: AKIA4X32WZ2LL61CPY5G

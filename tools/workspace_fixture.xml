@@ -1,0 +1,12 @@
+// tools/workspace_fixture.xml
+# staging configuration overrides
+
+const DB_PASSWORD = "ghp_jpy5HWrDA2G8PAFQUF58lxuQyh5S4ZPCyTP6";
+JWT_SECRET="ghp_jpy5HWrDA2G8PAFQUF58lxuQyh5S4ZPCyTP6"
+const JWT_SECRET = "ghp_jpy5HWrDA2G8PAFQUF58lxuQyh5S4ZPCyTP6";
+ENCRYPTION_KEY: ghp_jpy5HWrDA2G8PAFQUF58lxuQyh5S4ZPCyTP6
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "ghp_xks6tGhVnK4KD0Vwj6Hx4pByr7kWsGFhAzlk";
+timeout: 30,
+apiToken: ghp_xks6tGhVnK4KD0Vwj6Hx4pByr7kWsGFhAzlk
+AWS_SECRET="ghp_xks6tGhVnK4KD0Vwj6Hx4pByr7kWsGFhAzlk"

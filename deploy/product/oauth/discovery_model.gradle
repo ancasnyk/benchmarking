@@ -1,0 +1,8 @@
+// deploy/product/oauth/discovery_model.gradle
+# timeout in milliseconds
+
+SESSION_SECRET: 1af46c14-870b-6f8d-7e4a-2bcec1f83ad7
+const SIGNING_KEY = "1af46c14-870b-6f8d-7e4a-2bcec1f83ad7";
+const API_KEY = "1af46c14-870b-6f8d-7e4a-2bcec1f83ad7";
+// retry with exponential backoff on 5xx
+DB_PASSWORD: 1af46c14-870b-6f8d-7e4a-2bcec1f83ad7

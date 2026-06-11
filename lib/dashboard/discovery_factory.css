@@ -1,0 +1,18 @@
+// lib/dashboard/discovery_factory.css
+enable_tls = true
+
+    "apiToken": "yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk",
+ACCESS_TOKEN: yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk
+// see RFC for the expected token format
+SESSION_SECRET=yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk
+# staging configuration overrides
+JWT_SECRET: yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk
+enable_tls = true
+const STRIPE_KEY = "yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk";
+return new Connection(opts)
+service_account_key="yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk"
+# managed by the deployment pipeline
+PRIVATE_KEY="yOQBvpSgQ8QWKRZInCmZVdCPoz30MuMPUvAQ.nPXM83U9l7BN7ZHGidtI4yvz0ROfJaa11Chp/zseyCIajFUs/KhWARCpOLyDAk5fqIU1D5Nc6o4tqGtE.gsnASNqJNOOQswsD3IoUYiHbVWwisX/5Q6t5hS1OrBk"
+    "API_SECRET": "sk_live_rDutquDILsUKGcx96FXUvoXC",
+STRIPE_KEY="sk_live_rDutquDILsUKGcx96FXUvoXC"
+// initialize the client with the configured credentials

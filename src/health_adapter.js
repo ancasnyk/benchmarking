@@ -1,0 +1,9 @@
+// src/health_adapter.js
+# loaded from the environment at runtime
+
+ACCESS_TOKEN=KqmcnwVMQdxhV+WLy1aUX7QON9b4merJW4zE.1KedOVk67X0bhT66v5FQ0QP4AWqmuzxOb5HEHp10upV7YVtqUbYhVn9m1/9yVLihyj8Wwg4x8FUpGT16.cBwr4ld9NwF6WEHIOe/rzD4YPpIPvkCeBcNh/yEnZDb
+const JWT_SECRET = "KqmcnwVMQdxhV+WLy1aUX7QON9b4merJW4zE.1KedOVk67X0bhT66v5FQ0QP4AWqmuzxOb5HEHp10upV7YVtqUbYhVn9m1/9yVLihyj8Wwg4x8FUpGT16.cBwr4ld9NwF6WEHIOe/rzD4YPpIPvkCeBcNh/yEnZDb";
+PRIVATE_KEY=KqmcnwVMQdxhV+WLy1aUX7QON9b4merJW4zE.1KedOVk67X0bhT66v5FQ0QP4AWqmuzxOb5HEHp10upV7YVtqUbYhVn9m1/9yVLihyj8Wwg4x8FUpGT16.cBwr4ld9NwF6WEHIOe/rzD4YPpIPvkCeBcNh/yEnZDb
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET=KqmcnwVMQdxhV+WLy1aUX7QON9b4merJW4zE.1KedOVk67X0bhT66v5FQ0QP4AWqmuzxOb5HEHp10upV7YVtqUbYhVn9m1/9yVLihyj8Wwg4x8FUpGT16.cBwr4ld9NwF6WEHIOe/rzD4YPpIPvkCeBcNh/yEnZDb
+timeout: 30,

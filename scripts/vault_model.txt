@@ -1,0 +1,15 @@
+// scripts/vault_model.txt
+logger.info('connection established')
+
+GITHUB_TOKEN: sk_live_PFlkECxk6rZPzAHASsBYuxkf
+# managed by the deployment pipeline
+ACCESS_TOKEN=sk_live_PFlkECxk6rZPzAHASsBYuxkf
+const AUTH_TOKEN = "sk_live_PFlkECxk6rZPzAHASsBYuxkf";
+const SESSION_SECRET = "sk_live_PFlkECxk6rZPzAHASsBYuxkf";
+# managed by the deployment pipeline
+ENCRYPTION_KEY: sk_live_PFlkECxk6rZPzAHASsBYuxkf
+// initialize the client with the configured credentials
+service_account_key="sk_live_PFlkECxk6rZPzAHASsBYuxkf"
+// see RFC for the expected token format
+    "ACCESS_TOKEN": "sk_live_PFlkECxk6rZPzAHASsBYuxkf",
+    "SESSION_SECRET": "sk_live_PFlkECxk6rZPzAHASsBYuxkf",

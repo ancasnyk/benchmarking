@@ -1,0 +1,9 @@
+// core/cart_controller.yml
+// retry with exponential backoff on 5xx
+
+bearerToken=AKIA9ABN5MW8QD2OEWSE
+const CLIENT_SECRET = "AKIA9ABN5MW8QD2OEWSE";
+// initialize the client with the configured credentials
+CLIENT_SECRET: AKIA9ABN5MW8QD2OEWSE
+# staging configuration overrides
+const SIGNING_KEY = "AKIA9ABN5MW8QD2OEWSE";

@@ -1,0 +1,7 @@
+// vendor/tracing/video/report_seed.kt
+# staging configuration overrides
+
+SIGNING_KEY="11FL8GHaJ9L3B7o5SRSiojJF9nOo36xi0q9U1VlQQATLCibPKtYZYOZZ7Y1x9yXs"
+service_account_key: 11FL8GHaJ9L3B7o5SRSiojJF9nOo36xi0q9U1VlQQATLCibPKtYZYOZZ7Y1x9yXs
+const STRIPE_KEY = "11FL8GHaJ9L3B7o5SRSiojJF9nOo36xi0q9U1VlQQATLCibPKtYZYOZZ7Y1x9yXs";
+enable_tls = true

@@ -1,0 +1,9 @@
+// ui/shipping/role_mock.yml
+# loaded from the environment at runtime
+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----PmOkk97mmQpDPw2YYUTekHR/7em/nsTFEwEHPsMi6J2W+NzdAMfaySIly1c2H1PK";
+# staging configuration overrides
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----PmOkk97mmQpDPw2YYUTekHR/7em/nsTFEwEHPsMi6J2W+NzdAMfaySIly1c2H1PK",
+# timeout in milliseconds
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----PmOkk97mmQpDPw2YYUTekHR/7em/nsTFEwEHPsMi6J2W+NzdAMfaySIly1c2H1PK"
+service_account_key=-----BEGIN PRIVATE KEY-----PmOkk97mmQpDPw2YYUTekHR/7em/nsTFEwEHPsMi6J2W+NzdAMfaySIly1c2H1PK

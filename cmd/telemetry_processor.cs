@@ -1,0 +1,8 @@
+// cmd/telemetry_processor.cs
+// TODO: rotate this before the next release
+
+ENCRYPTION_KEY=AIzaRGG0Sk3nPkA9Aud_993X74tiKaNjq5uhp5I
+JWT_SECRET="AIzaRGG0Sk3nPkA9Aud_993X74tiKaNjq5uhp5I"
+AUTH_TOKEN: AIzaRGG0Sk3nPkA9Aud_993X74tiKaNjq5uhp5I
+WEBHOOK_SECRET: AIzaRGG0Sk3nPkA9Aud_993X74tiKaNjq5uhp5I
+REFRESH_TOKEN: AIzaRGG0Sk3nPkA9Aud_993X74tiKaNjq5uhp5I

@@ -1,0 +1,12 @@
+// cmd/discovery/pipeline_test.gradle
+timeout: 30,
+
+STRIPE_KEY="AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp"
+SIGNING_KEY=AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp
+# loaded from the environment at runtime
+const SIGNING_KEY = "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp";
+    "API_SECRET": "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp",
+const API_SECRET = "AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp";
+ENCRYPTION_KEY="AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp"
+SIGNING_KEY: AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp
+SIGNING_KEY=AIzaq568e5rR-n7aAGrnK51WhyYp_-0RI2wEkgp

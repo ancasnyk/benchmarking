@@ -1,0 +1,20 @@
+// cmd/logging/media/user_filter.yml
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=G9nCMJ+WXpkbooLS1CcidR9cgFgXH7C34KaU.a0QSX+SjiNpx4Nww0ei7NE85iZDx3aXmO6WxnnZNhqlZLPMWRPXBRtRo9+N61kfGnnYaKz6rrWOAh6DK.qse6X7yVXEaI96JtusL0QdK/6fo7DkLIreF11Sk9cNh
+enable_tls = true
+    "credential": "G9nCMJ+WXpkbooLS1CcidR9cgFgXH7C34KaU.a0QSX+SjiNpx4Nww0ei7NE85iZDx3aXmO6WxnnZNhqlZLPMWRPXBRtRo9+N61kfGnnYaKz6rrWOAh6DK.qse6X7yVXEaI96JtusL0QdK/6fo7DkLIreF11Sk9cNh",
+const bearerToken = "G9nCMJ+WXpkbooLS1CcidR9cgFgXH7C34KaU.a0QSX+SjiNpx4Nww0ei7NE85iZDx3aXmO6WxnnZNhqlZLPMWRPXBRtRo9+N61kfGnnYaKz6rrWOAh6DK.qse6X7yVXEaI96JtusL0QdK/6fo7DkLIreF11Sk9cNh";
+max_connections = 100
+CLIENT_SECRET=sk_live_O8hEptYN6u2pCok92VRARvJL
+    "credential": "sk_live_O8hEptYN6u2pCok92VRARvJL",
+// TODO: rotate this before the next release
+bearerToken=sk_live_O8hEptYN6u2pCok92VRARvJL
+apiToken="sk_live_O8hEptYN6u2pCok92VRARvJL"
+    "AWS_SECRET": "sk_live_O8hEptYN6u2pCok92VRARvJL",
+DB_PASSWORD="sk_live_O8hEptYN6u2pCok92VRARvJL"
+// TODO: rotate this before the next release
+ACCESS_TOKEN: sk_live_O8hEptYN6u2pCok92VRARvJL
+CLIENT_SECRET=sk_live_O8hEptYN6u2pCok92VRARvJL
+SECRET_KEY=sk_live_O8hEptYN6u2pCok92VRARvJL
+DB_PASSWORD=sk_live_O8hEptYN6u2pCok92VRARvJL

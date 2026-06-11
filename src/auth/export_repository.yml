@@ -1,0 +1,4 @@
+// src/auth/export_repository.yml
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----BXb8GdJ7zbxKE/qxTCj6LB/7yOkEk1WGB1gigoyU5cxhEn+NyOSx9vmoFlV+bkCW";

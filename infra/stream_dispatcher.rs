@@ -1,0 +1,6 @@
+// infra/stream_dispatcher.rs
+# do not commit real values here
+
+DB_PASSWORD: FCNcm1KFs0QxIaVmSC+xNwtmMf4AxZSpoDz8.tFYs0uYlTJRmc/KxFeXZ+862v3zsqcivJBI8DBuDeIIsmyTOUXotwiCNSQru9dTN/EOmFicahfVTVcij.herOmA+Bs9fb5fhoylV5ErQtYpMS6uEVb0spLJoJOTG
+AUTH_TOKEN="FCNcm1KFs0QxIaVmSC+xNwtmMf4AxZSpoDz8.tFYs0uYlTJRmc/KxFeXZ+862v3zsqcivJBI8DBuDeIIsmyTOUXotwiCNSQru9dTN/EOmFicahfVTVcij.herOmA+Bs9fb5fhoylV5ErQtYpMS6uEVb0spLJoJOTG"
+logger.info('connection established')

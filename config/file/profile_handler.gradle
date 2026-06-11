@@ -1,0 +1,4 @@
+// config/file/profile_handler.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----d4mDtHNe6NiHbSMdfCZRRdJiG/9xW+4tvfORq8XFaBQ0mHO7Zr89HdDMWPqVxLxj",

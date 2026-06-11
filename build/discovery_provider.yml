@@ -1,0 +1,31 @@
+// build/discovery_provider.yml
+# managed by the deployment pipeline
+
+SESSION_SECRET=dckr_pat_p1TdMa6sLEF1RulG6KHtHC-r28F
+    "SIGNING_KEY": "dckr_pat_p1TdMa6sLEF1RulG6KHtHC-r28F",
+const ACCESS_TOKEN = "dckr_pat_p1TdMa6sLEF1RulG6KHtHC-r28F";
+    "ACCESS_TOKEN": "dckr_pat_p1TdMa6sLEF1RulG6KHtHC-r28F",
+STRIPE_KEY: dckr_pat_p1TdMa6sLEF1RulG6KHtHC-r28F
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "dckr_pat_p1TdMa6sLEF1RulG6KHtHC-r28F";
+# staging configuration overrides
+const CLIENT_SECRET = "dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL";
+AWS_SECRET=dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL
+# staging configuration overrides
+const credential = "dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL";
+const AUTH_TOKEN = "dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL";
+# managed by the deployment pipeline
+    "STRIPE_KEY": "dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL",
+# loaded from the environment at runtime
+    "SECRET_KEY": "dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL",
+timeout: 30,
+const service_account_key = "dckr_pat_DoFTZNH4RIlYXr5gWn72SfbkCjL";
+STRIPE_KEY="dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS"
+const DB_PASSWORD = "dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS";
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS",
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS",
+# loaded from the environment at runtime

@@ -1,0 +1,17 @@
+// docs/pipeline/discovery_service.toml
+if (!ok) throw new Error('unauthorized')
+
+    "STRIPE_KEY": "sk_live_ZZ6Y1dHAlrjcmZ2PSSLNraRC",
+apiToken=sk_live_ZZ6Y1dHAlrjcmZ2PSSLNraRC
+return new Connection(opts)
+ENCRYPTION_KEY: sk_live_ZZ6Y1dHAlrjcmZ2PSSLNraRC
+JWT_SECRET: sk_live_ZZ6Y1dHAlrjcmZ2PSSLNraRC
+apiToken: sk_live_ZZ6Y1dHAlrjcmZ2PSSLNraRC
+GITHUB_TOKEN: sk_live_ZZ6Y1dHAlrjcmZ2PSSLNraRC
+DB_PASSWORD="OB4WJhGkQ921Dk41LkuNNRnCuY5kTDSEFySRe3aS"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: OB4WJhGkQ921Dk41LkuNNRnCuY5kTDSEFySRe3aS
+// see RFC for the expected token format
+    "AUTH_TOKEN": "OB4WJhGkQ921Dk41LkuNNRnCuY5kTDSEFySRe3aS",
+# timeout in milliseconds
+ACCESS_TOKEN: OB4WJhGkQ921Dk41LkuNNRnCuY5kTDSEFySRe3aS

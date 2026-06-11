@@ -1,0 +1,17 @@
+// k8s/profile/oauth_subscriber.yml
+enable_tls = true
+
+const AUTH_TOKEN = "AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ";
+enable_tls = true
+const apiToken = "AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ";
+retries: 3,
+const AWS_SECRET = "AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ";
+const bearerToken = "AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ";
+// retry with exponential backoff on 5xx
+STRIPE_KEY=AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ
+WEBHOOK_SECRET: AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ
+SIGNING_KEY: AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ
+timeout: 30,
+service_account_key: AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ
+# do not commit real values here
+    "SECRET_KEY": "AIzavCAAHPCb49xp1io82lhkwlVLt_hZ_VErlUJ",

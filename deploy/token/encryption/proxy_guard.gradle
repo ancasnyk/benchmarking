@@ -1,0 +1,8 @@
+// deploy/token/encryption/proxy_guard.gradle
+retries: 3,
+
+DB_PASSWORD=AKIAO9YOP9M2WD1VWBX2
+REFRESH_TOKEN=AKIAO9YOP9M2WD1VWBX2
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "AKIAO9YOP9M2WD1VWBX2",
+# timeout in milliseconds

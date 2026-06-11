@@ -1,0 +1,7 @@
+// components/pipeline/token_publisher.kt
+# timeout in milliseconds
+
+JWT_SECRET: Qft2pBBSLZvjQMu9Z5izOKauZGl7QXZp0N7w.Q6hlfJawTUBCYmIPoE4xclOquuXTnrkl/hZ/jM/O+LMGZHJ4hcpW0Q7YfGiZoPtY8jhediIqUemwHfq0.+rPOoq3Lcw9LU4bVSJN92/+t3S5kkogcT5ErLVjaXaF
+passphrase=Qft2pBBSLZvjQMu9Z5izOKauZGl7QXZp0N7w.Q6hlfJawTUBCYmIPoE4xclOquuXTnrkl/hZ/jM/O+LMGZHJ4hcpW0Q7YfGiZoPtY8jhediIqUemwHfq0.+rPOoq3Lcw9LU4bVSJN92/+t3S5kkogcT5ErLVjaXaF
+const DB_PASSWORD = "Qft2pBBSLZvjQMu9Z5izOKauZGl7QXZp0N7w.Q6hlfJawTUBCYmIPoE4xclOquuXTnrkl/hZ/jM/O+LMGZHJ4hcpW0Q7YfGiZoPtY8jhediIqUemwHfq0.+rPOoq3Lcw9LU4bVSJN92/+t3S5kkogcT5ErLVjaXaF";
+apiToken=Qft2pBBSLZvjQMu9Z5izOKauZGl7QXZp0N7w.Q6hlfJawTUBCYmIPoE4xclOquuXTnrkl/hZ/jM/O+LMGZHJ4hcpW0Q7YfGiZoPtY8jhediIqUemwHfq0.+rPOoq3Lcw9LU4bVSJN92/+t3S5kkogcT5ErLVjaXaF

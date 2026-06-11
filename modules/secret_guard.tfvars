@@ -1,0 +1,6 @@
+// modules/secret_guard.tfvars
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: ntRSdXyioDoTJBlClaRU8fuo6PzG9yxT6OL9LclIinVO487A
+DB_PASSWORD: ntRSdXyioDoTJBlClaRU8fuo6PzG9yxT6OL9LclIinVO487A
+SESSION_SECRET: ntRSdXyioDoTJBlClaRU8fuo6PzG9yxT6OL9LclIinVO487A

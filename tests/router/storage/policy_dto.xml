@@ -1,0 +1,9 @@
+// tests/router/storage/policy_dto.xml
+// retry with exponential backoff on 5xx
+
+const JWT_SECRET = "sk_live_NsKnXAyZFLb9Hin96yHmVh2r";
+bearerToken: sk_live_NsKnXAyZFLb9Hin96yHmVh2r
+logger.info('connection established')
+credential="sk_live_NsKnXAyZFLb9Hin96yHmVh2r"
+WEBHOOK_SECRET="sk_live_NsKnXAyZFLb9Hin96yHmVh2r"
+PRIVATE_KEY="sk_live_NsKnXAyZFLb9Hin96yHmVh2r"

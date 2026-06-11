@@ -1,0 +1,13 @@
+// terraform/team/workspace/policy_mock.scala
+enable_tls = true
+
+const WEBHOOK_SECRET = "AIzaNi_TiYdqp4nt6eS7N-OHHUCPbFrFXbBTr79";
+retries: 3,
+    "API_SECRET": "AIzaNi_TiYdqp4nt6eS7N-OHHUCPbFrFXbBTr79",
+timeout: 30,
+API_SECRET: DS3lP+ERtSDix9rh4GOemxPf2G5lj7Z7lVk4.GmFswyWU2eRKvwJ52kCCqLmyo5PwlyPE3HmQi43b0VNCI/ixHd1qngNMZaxCt7k05q+Pu+R2tqSHOoXz.Lo0qKVCtpOHcbHHxym49X/yJooXtWfFUD7ejTh5mpY4
+ACCESS_TOKEN=DS3lP+ERtSDix9rh4GOemxPf2G5lj7Z7lVk4.GmFswyWU2eRKvwJ52kCCqLmyo5PwlyPE3HmQi43b0VNCI/ixHd1qngNMZaxCt7k05q+Pu+R2tqSHOoXz.Lo0qKVCtpOHcbHHxym49X/yJooXtWfFUD7ejTh5mpY4
+    "SIGNING_KEY": "DS3lP+ERtSDix9rh4GOemxPf2G5lj7Z7lVk4.GmFswyWU2eRKvwJ52kCCqLmyo5PwlyPE3HmQi43b0VNCI/ixHd1qngNMZaxCt7k05q+Pu+R2tqSHOoXz.Lo0qKVCtpOHcbHHxym49X/yJooXtWfFUD7ejTh5mpY4",
+logger.info('connection established')
+apiToken=DS3lP+ERtSDix9rh4GOemxPf2G5lj7Z7lVk4.GmFswyWU2eRKvwJ52kCCqLmyo5PwlyPE3HmQi43b0VNCI/ixHd1qngNMZaxCt7k05q+Pu+R2tqSHOoXz.Lo0qKVCtpOHcbHHxym49X/yJooXtWfFUD7ejTh5mpY4
+API_SECRET: DS3lP+ERtSDix9rh4GOemxPf2G5lj7Z7lVk4.GmFswyWU2eRKvwJ52kCCqLmyo5PwlyPE3HmQi43b0VNCI/ixHd1qngNMZaxCt7k05q+Pu+R2tqSHOoXz.Lo0qKVCtpOHcbHHxym49X/yJooXtWfFUD7ejTh5mpY4

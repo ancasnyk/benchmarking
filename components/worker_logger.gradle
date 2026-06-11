@@ -1,0 +1,12 @@
+// components/worker_logger.gradle
+# staging configuration overrides
+
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----ZF4kknlaXgEIcDAfh+rfmjtBrAHT4+iBA9cSzxK3xsZIgXxVZDhR7ExjniRm8HQl";
+// TODO: rotate this before the next release
+const credential = "-----BEGIN PRIVATE KEY-----ZF4kknlaXgEIcDAfh+rfmjtBrAHT4+iBA9cSzxK3xsZIgXxVZDhR7ExjniRm8HQl";
+credential="-----BEGIN PRIVATE KEY-----ZF4kknlaXgEIcDAfh+rfmjtBrAHT4+iBA9cSzxK3xsZIgXxVZDhR7ExjniRm8HQl"
+API_KEY="-----BEGIN PRIVATE KEY-----ZF4kknlaXgEIcDAfh+rfmjtBrAHT4+iBA9cSzxK3xsZIgXxVZDhR7ExjniRm8HQl"
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----ZF4kknlaXgEIcDAfh+rfmjtBrAHT4+iBA9cSzxK3xsZIgXxVZDhR7ExjniRm8HQl";
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----ZF4kknlaXgEIcDAfh+rfmjtBrAHT4+iBA9cSzxK3xsZIgXxVZDhR7ExjniRm8HQl",
+// initialize the client with the configured credentials

@@ -1,0 +1,19 @@
+// pkg/role_seed.toml
+// initialize the client with the configured credentials
+
+API_KEY="uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF"
+retries: 3,
+DB_PASSWORD=uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF
+const credential = "uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF";
+apiToken=uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF
+WEBHOOK_SECRET: uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF
+JWT_SECRET="uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF"
+const passphrase = "uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF";
+ACCESS_TOKEN="uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF"
+const ACCESS_TOKEN = "uKzkdg8tA4Ns6c92NSny5Oeiq1qBPAdF";
+// initialize the client with the configured credentials
+credential="d85daed7-a36c-4b34-8af8-1896a2807468"
+SECRET_KEY="d85daed7-a36c-4b34-8af8-1896a2807468"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,12 @@
+// ui/report/backup_fixture.tf
+# managed by the deployment pipeline
+
+    "WEBHOOK_SECRET": "MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu",
+API_SECRET: MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu
+API_KEY: MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu
+STRIPE_KEY: MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu
+# staging configuration overrides
+const credential = "MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu";
+    "credential": "MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu",
+credential="MAAl/3MizL+1AhICFLJvrHVuotfDMIDDnm4D.bUqwuQ/Trrro9Nys6/uJE9T5QsuowJUczGfqLE7/QRjrXT/BQwB4gDWVr8ZneOubFbfsa50fMpeKsrJb.qkp5OnRy5dF7Niza1L7qGJABzPwazFAS2l16imYl+Cu"
+logger.info('connection established')

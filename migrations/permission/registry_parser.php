@@ -1,0 +1,8 @@
+// migrations/permission/registry_parser.php
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC";
+const REFRESH_TOKEN = "iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC";
+passphrase=iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC
+SECRET_KEY: iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC
+timeout: 30,

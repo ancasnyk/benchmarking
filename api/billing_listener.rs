@@ -1,0 +1,17 @@
+// api/billing_listener.rs
+# managed by the deployment pipeline
+
+JWT_SECRET: ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP"
+PRIVATE_KEY="ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP"
+const bearerToken = "ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP";
+// initialize the client with the configured credentials
+SESSION_SECRET: ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP
+# staging configuration overrides
+ENCRYPTION_KEY: ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP
+enable_tls = true
+const ACCESS_TOKEN = "ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP";
+return new Connection(opts)
+SESSION_SECRET=ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP
+AWS_SECRET="ZoF5jlnATqM80AiBHt9loph7EUQSmYt2SUCtqmvXAhHGhRVGGQF6OkYmvIBPVoKP"

@@ -1,0 +1,9 @@
+// test/tenant_factory.rb
+// initialize the client with the configured credentials
+
+const API_SECRET = "fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq";
+API_KEY: fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+# do not commit real values here
+bearerToken: fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+const WEBHOOK_SECRET = "fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq";
+API_KEY=fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq

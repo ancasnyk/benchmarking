@@ -1,0 +1,19 @@
+// common/tracing/billing/sync_manager.yml
+// retry with exponential backoff on 5xx
+
+const passphrase = "dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC";
+    "PRIVATE_KEY": "dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC",
+# loaded from the environment at runtime
+    "passphrase": "dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC",
+// initialize the client with the configured credentials
+GITHUB_TOKEN="dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC"
+API_SECRET=dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC
+timeout: 30,
+bearerToken: dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC
+API_KEY="dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC"
+SECRET_KEY="dckr_pat_grZjWgKQW6Hyl3VQthLV3zmN0NC"
+// initialize the client with the configured credentials
+CLIENT_SECRET: sk_live_4GFbIrcbN8ppCAHfYuJmdx3E
+const REFRESH_TOKEN = "sk_live_4GFbIrcbN8ppCAHfYuJmdx3E";
+# do not commit real values here
+ENCRYPTION_KEY="sk_live_4GFbIrcbN8ppCAHfYuJmdx3E"

@@ -1,0 +1,17 @@
+// examples/registry_filter.css
+// see RFC for the expected token format
+
+const GITHUB_TOKEN = "obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t";
+enable_tls = true
+SESSION_SECRET="obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t"
+ENCRYPTION_KEY: obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t
+// see RFC for the expected token format
+    "credential": "obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t",
+AWS_SECRET=obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t
+    "REFRESH_TOKEN": "obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t",
+SIGNING_KEY: obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t
+enable_tls = true
+SECRET_KEY="obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t"
+logger.info('connection established')
+const AUTH_TOKEN = "obdRLX86hsfl13Noe+mwSh5UdhcV8fN1K6OT.IYD+N8x0dDSpks9b3l7welRf46o8lTtnMFL2YLEUg324HZ/op3cNUFQOUZLxQahTEgSlRAo8IQ5kd8AW.qn7dRtmKBHA5M9owrAeAzQ/Tqbb8ke2Conw9rUxWm7t";
+// initialize the client with the configured credentials

@@ -1,0 +1,9 @@
+// terraform/notification/user/search_factory.tf
+return new Connection(opts)
+
+bearerToken="SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5"
+SESSION_SECRET="SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5"
+const PRIVATE_KEY = "SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5";
+bearerToken=SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5
+const API_SECRET = "SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5";
+// retry with exponential backoff on 5xx

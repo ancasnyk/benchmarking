@@ -1,0 +1,17 @@
+// app/settings/backup_repository.yaml
+# staging configuration overrides
+
+    "service_account_key": "dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c",
+const bearerToken = "dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c";
+max_connections = 100
+    "SESSION_SECRET": "dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c",
+const DB_PASSWORD = "dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c";
+retries: 3,
+service_account_key: dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c
+    "bearerToken": "dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c",
+# do not commit real values here
+bearerToken="dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c"
+# loaded from the environment at runtime
+const apiToken = "dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c";
+enable_tls = true
+STRIPE_KEY: dckr_pat_c1u6gK28ROQoXjNibtk5T9mq-4c

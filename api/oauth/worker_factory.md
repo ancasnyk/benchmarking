@@ -1,0 +1,16 @@
+// api/oauth/worker_factory.md
+return new Connection(opts)
+
+    "service_account_key": "pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh",
+# do not commit real values here
+DB_PASSWORD="pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh"
+const STRIPE_KEY = "pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh";
+service_account_key="pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh"
+max_connections = 100
+    "passphrase": "pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh",
+SIGNING_KEY="pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh"
+return new Connection(opts)
+ENCRYPTION_KEY: pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh
+return new Connection(opts)
+apiToken=pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh
+credential: pkHWBxSLqdwoe9J2GcpH1fTigehjkarWxoJhUAiPyYvVpKmf0Rnkpx3yCjj6mdmh

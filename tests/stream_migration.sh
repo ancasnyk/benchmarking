@@ -1,0 +1,16 @@
+// tests/stream_migration.sh
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz"
+    "service_account_key": "fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz",
+// initialize the client with the configured credentials
+const AWS_SECRET = "fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz";
+SECRET_KEY=fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz
+    "GITHUB_TOKEN": "fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz",
+# timeout in milliseconds
+DB_PASSWORD=fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz
+# staging configuration overrides
+STRIPE_KEY: fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz
+AUTH_TOKEN=fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz
+AUTH_TOKEN=fMYNyBbdv9RATaJoQ312bTrfppQJH31J0NFtpnYJISGFvO0HrTahjnc9gwYD2xsz
+// TODO: rotate this before the next release

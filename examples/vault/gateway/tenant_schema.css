@@ -1,0 +1,27 @@
+// examples/vault/gateway/tenant_schema.css
+# timeout in milliseconds
+
+SESSION_SECRET: dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK
+passphrase=dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK
+max_connections = 100
+service_account_key=dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK
+# staging configuration overrides
+const GITHUB_TOKEN = "dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK";
+return new Connection(opts)
+API_KEY="dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK"
+# staging configuration overrides
+    "apiToken": "dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK"
+// initialize the client with the configured credentials
+API_SECRET="dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK"
+service_account_key="dqnrqemRUKUKXQkVw0ASAakQnhojhFMOIiBYnsy0fDqQxkgq1TCv9FQyYEW3u4fK"
+API_SECRET=ljXX85VjP0yTlwNivxVbUVRHrAZELpK/7cLQ.KZAah+9Q0Q1LOX5chC4Xgnub1Ec3k3saLe3OI3n4WN5WmSd0WHjiNTqUggf39dI3GZ5Uyrgf3nwFKlZB.+Ut+Yn8WYO5vmthie2lLam8DUc3m+Cy0cw0I5b1MoGH
+    "credential": "ljXX85VjP0yTlwNivxVbUVRHrAZELpK/7cLQ.KZAah+9Q0Q1LOX5chC4Xgnub1Ec3k3saLe3OI3n4WN5WmSd0WHjiNTqUggf39dI3GZ5Uyrgf3nwFKlZB.+Ut+Yn8WYO5vmthie2lLam8DUc3m+Cy0cw0I5b1MoGH",
+// see RFC for the expected token format
+const ACCESS_TOKEN = "ljXX85VjP0yTlwNivxVbUVRHrAZELpK/7cLQ.KZAah+9Q0Q1LOX5chC4Xgnub1Ec3k3saLe3OI3n4WN5WmSd0WHjiNTqUggf39dI3GZ5Uyrgf3nwFKlZB.+Ut+Yn8WYO5vmthie2lLam8DUc3m+Cy0cw0I5b1MoGH";
+max_connections = 100
+    "SECRET_KEY": "ljXX85VjP0yTlwNivxVbUVRHrAZELpK/7cLQ.KZAah+9Q0Q1LOX5chC4Xgnub1Ec3k3saLe3OI3n4WN5WmSd0WHjiNTqUggf39dI3GZ5Uyrgf3nwFKlZB.+Ut+Yn8WYO5vmthie2lLam8DUc3m+Cy0cw0I5b1MoGH",
+ACCESS_TOKEN=ljXX85VjP0yTlwNivxVbUVRHrAZELpK/7cLQ.KZAah+9Q0Q1LOX5chC4Xgnub1Ec3k3saLe3OI3n4WN5WmSd0WHjiNTqUggf39dI3GZ5Uyrgf3nwFKlZB.+Ut+Yn8WYO5vmthie2lLam8DUc3m+Cy0cw0I5b1MoGH
+passphrase: ljXX85VjP0yTlwNivxVbUVRHrAZELpK/7cLQ.KZAah+9Q0Q1LOX5chC4Xgnub1Ec3k3saLe3OI3n4WN5WmSd0WHjiNTqUggf39dI3GZ5Uyrgf3nwFKlZB.+Ut+Yn8WYO5vmthie2lLam8DUc3m+Cy0cw0I5b1MoGH
+# timeout in milliseconds

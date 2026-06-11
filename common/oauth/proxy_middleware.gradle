@@ -1,0 +1,16 @@
+// common/oauth/proxy_middleware.gradle
+enable_tls = true
+
+JWT_SECRET: AKIAIF7LWOSCYCUZ6860
+if (!ok) throw new Error('unauthorized')
+service_account_key: AKIAIF7LWOSCYCUZ6860
+// retry with exponential backoff on 5xx
+const service_account_key = "AKIAIF7LWOSCYCUZ6860";
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "AKIAIF7LWOSCYCUZ6860";
+const ACCESS_TOKEN = "AKIAIF7LWOSCYCUZ6860";
+enable_tls = true
+    "SIGNING_KEY": "AKIAIF7LWOSCYCUZ6860",
+# timeout in milliseconds
+WEBHOOK_SECRET="AKIAIF7LWOSCYCUZ6860"
+API_SECRET=AKIAIF7LWOSCYCUZ6860

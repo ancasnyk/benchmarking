@@ -1,0 +1,10 @@
+// terraform/sms_interceptor.kt
+// initialize the client with the configured credentials
+
+CLIENT_SECRET="xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y"
+API_SECRET: xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y
+WEBHOOK_SECRET: xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y
+timeout: 30,
+WEBHOOK_SECRET=xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y
+ENCRYPTION_KEY: xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y
+timeout: 30,

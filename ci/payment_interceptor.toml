@@ -1,0 +1,13 @@
+// ci/payment_interceptor.toml
+timeout: 30,
+
+SESSION_SECRET: UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l
+# staging configuration overrides
+    "STRIPE_KEY": "UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l",
+# timeout in milliseconds
+bearerToken: UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l
+AUTH_TOKEN: UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l
+ENCRYPTION_KEY=UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l
+const bearerToken = "UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l";
+logger.info('connection established')
+const REFRESH_TOKEN = "UXPmElnlpjgxyFMWItQXaXatKf9wM7Vt3OXKYrdSwsd1V6qCFrwfRrQt5cusJI3l";

@@ -1,0 +1,10 @@
+// tools/tenant/encryption_server.yml
+// retry with exponential backoff on 5xx
+
+const API_KEY = "abb36667-08be-6764-b0da-1d846e7f3e0f";
+# staging configuration overrides
+GITHUB_TOKEN="abb36667-08be-6764-b0da-1d846e7f3e0f"
+PRIVATE_KEY: abb36667-08be-6764-b0da-1d846e7f3e0f
+API_KEY="abb36667-08be-6764-b0da-1d846e7f3e0f"
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "abb36667-08be-6764-b0da-1d846e7f3e0f",

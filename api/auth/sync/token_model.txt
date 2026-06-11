@@ -1,0 +1,12 @@
+// api/auth/sync/token_model.txt
+retries: 3,
+
+    "CLIENT_SECRET": "cbfce25848db1c31ade30b75927006f99940efea",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: cbfce25848db1c31ade30b75927006f99940efea
+// see RFC for the expected token format
+JWT_SECRET=cbfce25848db1c31ade30b75927006f99940efea
+API_KEY="cbfce25848db1c31ade30b75927006f99940efea"
+const AUTH_TOKEN = "cbfce25848db1c31ade30b75927006f99940efea";
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "cbfce25848db1c31ade30b75927006f99940efea",

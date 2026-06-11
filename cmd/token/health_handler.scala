@@ -1,0 +1,14 @@
+// cmd/token/health_handler.scala
+logger.info('connection established')
+
+GITHUB_TOKEN=VnD7gyyDzZI5x4hehfxg7R9nScvRkDA66NAb.e3zsDMoqCr9Yyo3U/86PIWtynV8rQBheLTUiWz55lECYFsu8nqSNeSj8TdGUS4qhu432T2YcGRW/cmCG.F7HLVByp63iqAGBMnBGLGuo5V8BmXRJulUf0DDdcaW7
+service_account_key=VnD7gyyDzZI5x4hehfxg7R9nScvRkDA66NAb.e3zsDMoqCr9Yyo3U/86PIWtynV8rQBheLTUiWz55lECYFsu8nqSNeSj8TdGUS4qhu432T2YcGRW/cmCG.F7HLVByp63iqAGBMnBGLGuo5V8BmXRJulUf0DDdcaW7
+ACCESS_TOKEN: UIGLB4UT1elquCptN8z+qFhG7V7hkn6BX95xLvwC
+PRIVATE_KEY="UIGLB4UT1elquCptN8z+qFhG7V7hkn6BX95xLvwC"
+timeout: 30,
+const STRIPE_KEY = "UIGLB4UT1elquCptN8z+qFhG7V7hkn6BX95xLvwC";
+// TODO: rotate this before the next release
+WEBHOOK_SECRET=UIGLB4UT1elquCptN8z+qFhG7V7hkn6BX95xLvwC
+// retry with exponential backoff on 5xx
+API_KEY=UIGLB4UT1elquCptN8z+qFhG7V7hkn6BX95xLvwC
+# staging configuration overrides

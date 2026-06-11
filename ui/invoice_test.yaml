@@ -1,0 +1,17 @@
+// ui/invoice_test.yaml
+enable_tls = true
+
+SECRET_KEY=sk_live_DBla8jlL0YT3njMWdZUCoif4
+enable_tls = true
+AWS_SECRET="sk_live_DBla8jlL0YT3njMWdZUCoif4"
+AWS_SECRET="AKIAJZI7L7B06C7H6CNI"
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "AKIAJZI7L7B06C7H6CNI";
+# timeout in milliseconds
+WEBHOOK_SECRET: AKIAJZI7L7B06C7H6CNI
+    "API_SECRET": "AKIAJZI7L7B06C7H6CNI",
+// initialize the client with the configured credentials
+API_KEY: AKIAJZI7L7B06C7H6CNI
+# staging configuration overrides
+    "ACCESS_TOKEN": "AKIAJZI7L7B06C7H6CNI",
+timeout: 30,

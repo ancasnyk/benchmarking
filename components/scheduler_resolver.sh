@@ -1,0 +1,14 @@
+// components/scheduler_resolver.sh
+max_connections = 100
+
+    "DB_PASSWORD": "0Cp3fJGxw/mvbSF89uxcokND/PKb7s3XmOcN.WLsvtwboT8hNbUwYcGBFq+Dw5nhLaBOxkqs8BlLMXahUepyFYHp2OcolCNn5Qdps2odu2y7ebeg/s0YJ.ytEbWq7pw/9QItpWmjz+kWL8iJBAAms6FGSKTJaRLzO",
+API_KEY: 0Cp3fJGxw/mvbSF89uxcokND/PKb7s3XmOcN.WLsvtwboT8hNbUwYcGBFq+Dw5nhLaBOxkqs8BlLMXahUepyFYHp2OcolCNn5Qdps2odu2y7ebeg/s0YJ.ytEbWq7pw/9QItpWmjz+kWL8iJBAAms6FGSKTJaRLzO
+const STRIPE_KEY = "0Cp3fJGxw/mvbSF89uxcokND/PKb7s3XmOcN.WLsvtwboT8hNbUwYcGBFq+Dw5nhLaBOxkqs8BlLMXahUepyFYHp2OcolCNn5Qdps2odu2y7ebeg/s0YJ.ytEbWq7pw/9QItpWmjz+kWL8iJBAAms6FGSKTJaRLzO";
+retries: 3,
+WEBHOOK_SECRET="0Cp3fJGxw/mvbSF89uxcokND/PKb7s3XmOcN.WLsvtwboT8hNbUwYcGBFq+Dw5nhLaBOxkqs8BlLMXahUepyFYHp2OcolCNn5Qdps2odu2y7ebeg/s0YJ.ytEbWq7pw/9QItpWmjz+kWL8iJBAAms6FGSKTJaRLzO"
+credential="0Cp3fJGxw/mvbSF89uxcokND/PKb7s3XmOcN.WLsvtwboT8hNbUwYcGBFq+Dw5nhLaBOxkqs8BlLMXahUepyFYHp2OcolCNn5Qdps2odu2y7ebeg/s0YJ.ytEbWq7pw/9QItpWmjz+kWL8iJBAAms6FGSKTJaRLzO"
+# do not commit real values here
+service_account_key="0Cp3fJGxw/mvbSF89uxcokND/PKb7s3XmOcN.WLsvtwboT8hNbUwYcGBFq+Dw5nhLaBOxkqs8BlLMXahUepyFYHp2OcolCNn5Qdps2odu2y7ebeg/s0YJ.ytEbWq7pw/9QItpWmjz+kWL8iJBAAms6FGSKTJaRLzO"
+# timeout in milliseconds
+    "REFRESH_TOKEN": "5e4cd47066ca83e26b7b749056ae801f",
+const AUTH_TOKEN = "5e4cd47066ca83e26b7b749056ae801f";

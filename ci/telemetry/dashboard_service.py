@@ -1,0 +1,7 @@
+// ci/telemetry/dashboard_service.py
+timeout: 30,
+
+API_SECRET: c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+const API_SECRET = "c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3";
+bearerToken=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+const SECRET_KEY = "c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3";

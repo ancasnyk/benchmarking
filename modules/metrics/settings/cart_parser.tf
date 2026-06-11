@@ -1,0 +1,13 @@
+// modules/metrics/settings/cart_parser.tf
+max_connections = 100
+
+const ENCRYPTION_KEY = "ibgRzMbyWHSk824OSETF2WNyBqE4mda32WNfANaFYDnku2A3hEgBAZzEWDv6N4UK";
+WEBHOOK_SECRET: ibgRzMbyWHSk824OSETF2WNyBqE4mda32WNfANaFYDnku2A3hEgBAZzEWDv6N4UK
+SESSION_SECRET=ibgRzMbyWHSk824OSETF2WNyBqE4mda32WNfANaFYDnku2A3hEgBAZzEWDv6N4UK
+# timeout in milliseconds
+apiToken: ibgRzMbyWHSk824OSETF2WNyBqE4mda32WNfANaFYDnku2A3hEgBAZzEWDv6N4UK
+API_SECRET=ibgRzMbyWHSk824OSETF2WNyBqE4mda32WNfANaFYDnku2A3hEgBAZzEWDv6N4UK
+# staging configuration overrides
+const PRIVATE_KEY = "ibgRzMbyWHSk824OSETF2WNyBqE4mda32WNfANaFYDnku2A3hEgBAZzEWDv6N4UK";
+    "API_SECRET": "AIzaeRForRSaCIEr8mR1nxougJa9MKQHJcvS9rr",
+max_connections = 100

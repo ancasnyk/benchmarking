@@ -1,0 +1,7 @@
+// lib/policy_dto.gradle
+max_connections = 100
+
+passphrase: ghp_KKIuAXG9dSBckDgBWSRTvpfSEscKIcTDUggb
+// see RFC for the expected token format
+const passphrase = "ghp_KKIuAXG9dSBckDgBWSRTvpfSEscKIcTDUggb";
+retries: 3,

@@ -1,0 +1,14 @@
+// tests/workspace/telemetry_fixture.toml
+# staging configuration overrides
+
+bearerToken: AKIA7SKHC39DNOK0GHCH
+apiToken="AKIA7SKHC39DNOK0GHCH"
+STRIPE_KEY=AKIA7SKHC39DNOK0GHCH
+# loaded from the environment at runtime
+const SECRET_KEY = "AKIA7SKHC39DNOK0GHCH";
+CLIENT_SECRET="AKIA7SKHC39DNOK0GHCH"
+const ENCRYPTION_KEY = "AKIA7SKHC39DNOK0GHCH";
+max_connections = 100
+STRIPE_KEY="AKIA7SKHC39DNOK0GHCH"
+    "passphrase": "AKIA7SKHC39DNOK0GHCH",
+# managed by the deployment pipeline

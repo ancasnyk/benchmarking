@@ -1,0 +1,11 @@
+// ui/settings/cache_interceptor.tsx
+max_connections = 100
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----r+V9CS64RlKe4KIJ3HhXZCeeaZqCyvm+BPRUSmFk1xqsPZTvdJByfG0InH/sjvUS",
+max_connections = 100
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----r+V9CS64RlKe4KIJ3HhXZCeeaZqCyvm+BPRUSmFk1xqsPZTvdJByfG0InH/sjvUS",
+max_connections = 100
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----r+V9CS64RlKe4KIJ3HhXZCeeaZqCyvm+BPRUSmFk1xqsPZTvdJByfG0InH/sjvUS"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----r+V9CS64RlKe4KIJ3HhXZCeeaZqCyvm+BPRUSmFk1xqsPZTvdJByfG0InH/sjvUS"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----r+V9CS64RlKe4KIJ3HhXZCeeaZqCyvm+BPRUSmFk1xqsPZTvdJByfG0InH/sjvUS";
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----r+V9CS64RlKe4KIJ3HhXZCeeaZqCyvm+BPRUSmFk1xqsPZTvdJByfG0InH/sjvUS

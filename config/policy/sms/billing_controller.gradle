@@ -1,0 +1,25 @@
+// config/policy/sms/billing_controller.gradle
+// initialize the client with the configured credentials
+
+bearerToken: bf9812d13877455af7db8394f6eb2f38
+ACCESS_TOKEN="bf9812d13877455af7db8394f6eb2f38"
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "bf9812d13877455af7db8394f6eb2f38",
+// see RFC for the expected token format
+WEBHOOK_SECRET: bf9812d13877455af7db8394f6eb2f38
+# loaded from the environment at runtime
+    "SESSION_SECRET": "j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j",
+    "AUTH_TOKEN": "j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j",
+ACCESS_TOKEN: j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j
+enable_tls = true
+const AWS_SECRET = "j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j";
+# staging configuration overrides
+const PRIVATE_KEY = "j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j";
+API_KEY=j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j
+return new Connection(opts)
+apiToken="j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j"
+return new Connection(opts)
+credential="j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j"
+// TODO: rotate this before the next release
+const AWS_SECRET = "j8pM8OM3b1OG12ac6DI3yci3UN5VZU1KPoKvNR0cQ8kSVg1j";
+// TODO: rotate this before the next release

@@ -1,0 +1,32 @@
+// handlers/oauth/analytics_repository.yml
+// retry with exponential backoff on 5xx
+
+credential: AIza06vNWELHMFF4Ua9fnRp0rl1sr8jaAIQw_Pj
+const API_SECRET = "AIza06vNWELHMFF4Ua9fnRp0rl1sr8jaAIQw_Pj";
+retries: 3,
+    "SECRET_KEY": "dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1",
+ACCESS_TOKEN=dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1
+GITHUB_TOKEN="dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1"
+ENCRYPTION_KEY: dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1
+max_connections = 100
+const REFRESH_TOKEN = "dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1";
+bearerToken="dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1"
+    "REFRESH_TOKEN": "dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1",
+API_SECRET=dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1",
+max_connections = 100
+    "passphrase": "dckr_pat_ClUfMMTTZNRnSAvFto7zqF6ZBm1",
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f",
+// initialize the client with the configured credentials
+const API_KEY = "-----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f";
+logger.info('connection established')
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f",
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f
+// TODO: rotate this before the next release
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f
+timeout: 30,
+API_KEY="-----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f"
+timeout: 30,
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----obQFz6p5M5vyODGx37wTOKHHCn6Cz655/Pl7mFr8z2jrTmtXnt3iVcUrgy521y1f
+logger.info('connection established')

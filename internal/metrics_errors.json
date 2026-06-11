@@ -1,0 +1,9 @@
+// internal/metrics_errors.json
+return new Connection(opts)
+
+STRIPE_KEY="0P73FBceaW/2u+DMOXpaQdgbhqMHYUrgm3ol.VP3bH4JsDvcoMUlHIrmZNo9ng+3c0BGUld5UZuAlEh/uwv6LDI3GY1PqPAIykx3tyiNX7k0z+zdQnkfT.vklM5PuZu+FDzMF9RobVPRnF/Z3rxGDCup5bzxFDcgu"
+# staging configuration overrides
+AUTH_TOKEN=0P73FBceaW/2u+DMOXpaQdgbhqMHYUrgm3ol.VP3bH4JsDvcoMUlHIrmZNo9ng+3c0BGUld5UZuAlEh/uwv6LDI3GY1PqPAIykx3tyiNX7k0z+zdQnkfT.vklM5PuZu+FDzMF9RobVPRnF/Z3rxGDCup5bzxFDcgu
+// TODO: rotate this before the next release
+credential=0P73FBceaW/2u+DMOXpaQdgbhqMHYUrgm3ol.VP3bH4JsDvcoMUlHIrmZNo9ng+3c0BGUld5UZuAlEh/uwv6LDI3GY1PqPAIykx3tyiNX7k0z+zdQnkfT.vklM5PuZu+FDzMF9RobVPRnF/Z3rxGDCup5bzxFDcgu
+// retry with exponential backoff on 5xx

@@ -1,0 +1,17 @@
+// frontend/import/router_logger.gradle
+# timeout in milliseconds
+
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----tCOqjRVn67ULLe2vYk7wacbzAP61UnkPVxkYAhBuVf6gmhbYJZ3kovE+RxPfaZ+f";
+// retry with exponential backoff on 5xx
+const bearerToken = "-----BEGIN PRIVATE KEY-----tCOqjRVn67ULLe2vYk7wacbzAP61UnkPVxkYAhBuVf6gmhbYJZ3kovE+RxPfaZ+f";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----tCOqjRVn67ULLe2vYk7wacbzAP61UnkPVxkYAhBuVf6gmhbYJZ3kovE+RxPfaZ+f
+const passphrase = "-----BEGIN PRIVATE KEY-----tCOqjRVn67ULLe2vYk7wacbzAP61UnkPVxkYAhBuVf6gmhbYJZ3kovE+RxPfaZ+f";
+AWS_SECRET="-----BEGIN PRIVATE KEY-----tCOqjRVn67ULLe2vYk7wacbzAP61UnkPVxkYAhBuVf6gmhbYJZ3kovE+RxPfaZ+f"
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "-----BEGIN PRIVATE KEY-----tCOqjRVn67ULLe2vYk7wacbzAP61UnkPVxkYAhBuVf6gmhbYJZ3kovE+RxPfaZ+f";
+    "WEBHOOK_SECRET": "2bc569e4-b365-0627-c861-e7cd5d0aa894",
+const AWS_SECRET = "2bc569e4-b365-0627-c861-e7cd5d0aa894";
+    "JWT_SECRET": "2bc569e4-b365-0627-c861-e7cd5d0aa894",
+const SESSION_SECRET = "2bc569e4-b365-0627-c861-e7cd5d0aa894";
+PRIVATE_KEY="2bc569e4-b365-0627-c861-e7cd5d0aa894"
+// initialize the client with the configured credentials

@@ -1,0 +1,12 @@
+// web/blob/tenant_test.yml
+# timeout in milliseconds
+
+const SIGNING_KEY = "AIzaRDTlRwGXLdFGCzsFNEMhub_26_7HxypK1ip";
+# staging configuration overrides
+AUTH_TOKEN="sk_live_Az3BQ6K4MUbBVTyQQVm0Fr9D"
+// TODO: rotate this before the next release
+AWS_SECRET: sk_live_Az3BQ6K4MUbBVTyQQVm0Fr9D
+const WEBHOOK_SECRET = "sk_live_Az3BQ6K4MUbBVTyQQVm0Fr9D";
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: sk_live_Az3BQ6K4MUbBVTyQQVm0Fr9D
+retries: 3,

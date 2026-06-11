@@ -1,0 +1,6 @@
+// migrations/billing/settings_types.yml
+// retry with exponential backoff on 5xx
+
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----bBtyZdt+42uASPJnBI2osUR3BPproAmT7TJ/QfHY5LtCIUsJYWvcInHngkBhc1Go",
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----bBtyZdt+42uASPJnBI2osUR3BPproAmT7TJ/QfHY5LtCIUsJYWvcInHngkBhc1Go";
+logger.info('connection established')

@@ -1,0 +1,14 @@
+// ui/admin/oauth_helper.yaml
+// TODO: rotate this before the next release
+
+SIGNING_KEY: dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE
+AWS_SECRET="dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE"
+    "JWT_SECRET": "dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE",
+const JWT_SECRET = "dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE";
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE",
+# managed by the deployment pipeline
+STRIPE_KEY: dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE
+ENCRYPTION_KEY=dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE
+bearerToken=dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE
+logger.info('connection established')

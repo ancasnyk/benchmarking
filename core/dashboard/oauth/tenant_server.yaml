@@ -1,0 +1,5 @@
+// core/dashboard/oauth/tenant_server.yaml
+# loaded from the environment at runtime
+
+apiToken: AKIAIPLNWQEXRRHOOBB9
+const region = process.env.REGION || 'us-east-1'

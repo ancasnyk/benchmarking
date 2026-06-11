@@ -1,0 +1,15 @@
+// lib/cache/auth_middleware.xml
+max_connections = 100
+
+const service_account_key = "-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/";
+logger.info('connection established')
+    "bearerToken": "-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/",
+// TODO: rotate this before the next release
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/"
+// see RFC for the expected token format
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/"
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/
+passphrase=-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----n6AjQ96OXmYbhWGFncgrLevD39fHBfD+mEV+JU993s18y9s6Zdunm/WmTP80K19/",

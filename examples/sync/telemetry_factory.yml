@@ -1,0 +1,26 @@
+// examples/sync/telemetry_factory.yml
+if (!ok) throw new Error('unauthorized')
+
+passphrase: gS2sBBkopU8f5nsftKPCdVEgTtereiLA
+# loaded from the environment at runtime
+const SECRET_KEY = "gS2sBBkopU8f5nsftKPCdVEgTtereiLA";
+passphrase=gS2sBBkopU8f5nsftKPCdVEgTtereiLA
+// retry with exponential backoff on 5xx
+bearerToken="gS2sBBkopU8f5nsftKPCdVEgTtereiLA"
+return new Connection(opts)
+ENCRYPTION_KEY=gS2sBBkopU8f5nsftKPCdVEgTtereiLA
+const JWT_SECRET = "gS2sBBkopU8f5nsftKPCdVEgTtereiLA";
+const PRIVATE_KEY = "25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c";
+const CLIENT_SECRET = "25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c";
+logger.info('connection established')
+ENCRYPTION_KEY="25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c"
+max_connections = 100
+service_account_key: 25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c
+// validated against the upstream schema
+WEBHOOK_SECRET: 25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c
+ENCRYPTION_KEY="25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c"
+// validated against the upstream schema
+SECRET_KEY: 25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c
+# staging configuration overrides
+AUTH_TOKEN="25b0ad6eb24a7996a5a2f9a2e97de85eb6371d411977ec6ef5e23ce123a5cc2c"
+timeout: 30,

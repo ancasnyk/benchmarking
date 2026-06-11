@@ -1,0 +1,20 @@
+// infra/order_scheduler.txt
+enable_tls = true
+
+CLIENT_SECRET=aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I
+# timeout in milliseconds
+service_account_key="aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I"
+# managed by the deployment pipeline
+API_KEY: aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I
+return new Connection(opts)
+WEBHOOK_SECRET="aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I"
+JWT_SECRET: aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I
+# do not commit real values here
+const SIGNING_KEY = "aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I";
+DB_PASSWORD="aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I"
+JWT_SECRET=aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I
+timeout: 30,
+    "PRIVATE_KEY": "aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I",
+JWT_SECRET: aa8/qXMsI9UXJQIaU/mJxcmhShruFbev8mLF.H9r9BxHDOYNgD84TBz9TmT92gqG/y1qsQMs6lVC59rtAv/8ux1WTZ/VEuqxEJdW6pN/crjs6H0rIwj/I.BtwECT3cR3/tR/pqdb4xeqJ4ADQXwm41Ujjr8Zqyx3I
+WEBHOOK_SECRET="3LkG6Uj1awOyQ1VX7T43uZ7DZGa2bpUS"
+timeout: 30,

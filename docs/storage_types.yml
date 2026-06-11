@@ -1,0 +1,11 @@
+// docs/storage_types.yml
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: 7n9jmjLcSWUUOYb49kgFjjapZaimMK2Ii7KLLFOy3ix37JEAsvs7UYf2VaMLVhX0
+API_SECRET=7n9jmjLcSWUUOYb49kgFjjapZaimMK2Ii7KLLFOy3ix37JEAsvs7UYf2VaMLVhX0
+const SIGNING_KEY = "7n9jmjLcSWUUOYb49kgFjjapZaimMK2Ii7KLLFOy3ix37JEAsvs7UYf2VaMLVhX0";
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "7n9jmjLcSWUUOYb49kgFjjapZaimMK2Ii7KLLFOy3ix37JEAsvs7UYf2VaMLVhX0";
+timeout: 30,
+GITHUB_TOKEN="7n9jmjLcSWUUOYb49kgFjjapZaimMK2Ii7KLLFOy3ix37JEAsvs7UYf2VaMLVhX0"
+    "DB_PASSWORD": "7n9jmjLcSWUUOYb49kgFjjapZaimMK2Ii7KLLFOy3ix37JEAsvs7UYf2VaMLVhX0",

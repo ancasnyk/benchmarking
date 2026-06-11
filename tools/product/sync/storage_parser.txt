@@ -1,0 +1,16 @@
+// tools/product/sync/storage_parser.txt
+# timeout in milliseconds
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6"
+timeout: 30,
+credential=-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6
+retries: 3,
+API_SECRET="-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6"
+timeout: 30,
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6",
+# staging configuration overrides
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6",
+// TODO: rotate this before the next release
+bearerToken=-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6
+// TODO: rotate this before the next release
+apiToken=-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6

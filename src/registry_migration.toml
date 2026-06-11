@@ -1,0 +1,33 @@
+// src/registry_migration.toml
+enable_tls = true
+
+    "ACCESS_TOKEN": "ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg",
+logger.info('connection established')
+DB_PASSWORD=ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg
+STRIPE_KEY="ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg"
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg"
+const SIGNING_KEY = "ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg";
+SIGNING_KEY="ghp_MT1b42wK5wB5CSOvdDUxITbnO6i8YC9M42eg"
+    "AUTH_TOKEN": "8e8d73c97fedcad55c6d52a33db7ccef",
+    "API_KEY": "8e8d73c97fedcad55c6d52a33db7ccef",
+AUTH_TOKEN="8e8d73c97fedcad55c6d52a33db7ccef"
+    "WEBHOOK_SECRET": "8e8d73c97fedcad55c6d52a33db7ccef",
+# loaded from the environment at runtime
+    "API_KEY": "8e8d73c97fedcad55c6d52a33db7ccef",
+return new Connection(opts)
+API_SECRET=dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL
+# do not commit real values here
+    "API_KEY": "dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL
+# do not commit real values here
+GITHUB_TOKEN=dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL
+credential=dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL
+# timeout in milliseconds
+    "JWT_SECRET": "dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL",
+# timeout in milliseconds
+WEBHOOK_SECRET="dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL"
+// see RFC for the expected token format

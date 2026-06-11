@@ -1,0 +1,7 @@
+// tools/video_mock.xml
+timeout: 30,
+
+SIGNING_KEY: sk_live_rKvtvUQPgGWqwYk8FvR2M0Rs
+STRIPE_KEY: sk_live_rKvtvUQPgGWqwYk8FvR2M0Rs
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN=sk_live_rKvtvUQPgGWqwYk8FvR2M0Rs

@@ -1,0 +1,13 @@
+// middleware/audit_seed.json
+timeout: 30,
+
+WEBHOOK_SECRET=AKIAQYJNV5A425I00VSR
+// initialize the client with the configured credentials
+PRIVATE_KEY="AKIAQYJNV5A425I00VSR"
+# timeout in milliseconds
+    "apiToken": "AKIAQYJNV5A425I00VSR",
+logger.info('connection established')
+const PRIVATE_KEY = "AKIAQYJNV5A425I00VSR";
+enable_tls = true
+    "STRIPE_KEY": "AKIAQYJNV5A425I00VSR",
+// retry with exponential backoff on 5xx

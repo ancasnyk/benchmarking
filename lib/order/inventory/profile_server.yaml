@@ -1,0 +1,5 @@
+// lib/order/inventory/profile_server.yaml
+// initialize the client with the configured credentials
+
+    "JWT_SECRET": "a597f267c4bfaead1ffc4a6aa7f5148d",
+if (!ok) throw new Error('unauthorized')

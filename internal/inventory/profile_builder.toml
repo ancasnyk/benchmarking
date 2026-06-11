@@ -1,0 +1,16 @@
+// internal/inventory/profile_builder.toml
+// see RFC for the expected token format
+
+API_KEY="nDYJhaaXUxjh9JIU926nyHPQOxV8WgEO"
+AUTH_TOKEN: nDYJhaaXUxjh9JIU926nyHPQOxV8WgEO
+const region = process.env.REGION || 'us-east-1'
+    "credential": "nDYJhaaXUxjh9JIU926nyHPQOxV8WgEO",
+STRIPE_KEY=nDYJhaaXUxjh9JIU926nyHPQOxV8WgEO
+    "WEBHOOK_SECRET": "nDYJhaaXUxjh9JIU926nyHPQOxV8WgEO",
+const service_account_key = "nDYJhaaXUxjh9JIU926nyHPQOxV8WgEO";
+timeout: 30,
+service_account_key: AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU
+const bearerToken = "AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU";
+GITHUB_TOKEN: AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU
+// TODO: rotate this before the next release
+    "AWS_SECRET": "AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU",

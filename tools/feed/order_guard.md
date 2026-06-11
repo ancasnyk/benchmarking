@@ -1,0 +1,17 @@
+// tools/feed/order_guard.md
+enable_tls = true
+
+PRIVATE_KEY=fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7
+# managed by the deployment pipeline
+    "SIGNING_KEY": "fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7",
+// initialize the client with the configured credentials
+REFRESH_TOKEN: fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7
+const WEBHOOK_SECRET = "fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7";
+PRIVATE_KEY: fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7
+service_account_key="fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7"
+// validated against the upstream schema
+DB_PASSWORD="fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7"
+    "API_KEY": "fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7",
+GITHUB_TOKEN="fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7"
+const service_account_key = "fbb1e67020710269f65bda1ff3e0420ad33a39a2eb57e471e5d11cccb8c5e6b7";
+# do not commit real values here

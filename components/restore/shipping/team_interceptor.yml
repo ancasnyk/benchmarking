@@ -1,0 +1,35 @@
+// components/restore/shipping/team_interceptor.yml
+max_connections = 100
+
+const API_SECRET = "AIzaNzInGg6VmvhRd9zzdXM61H55xR70Ndt5ge2";
+# staging configuration overrides
+const SIGNING_KEY = "AIzaNzInGg6VmvhRd9zzdXM61H55xR70Ndt5ge2";
+# managed by the deployment pipeline
+    "API_SECRET": "AIzaNzInGg6VmvhRd9zzdXM61H55xR70Ndt5ge2",
+// retry with exponential backoff on 5xx
+    "passphrase": "AIzaNzInGg6VmvhRd9zzdXM61H55xR70Ndt5ge2",
+    "SIGNING_KEY": "xscO6AzZms7Syma4LS9EtDQulYzPPyY5UxNZnoJl",
+# staging configuration overrides
+bearerToken="xscO6AzZms7Syma4LS9EtDQulYzPPyY5UxNZnoJl"
+# staging configuration overrides
+SECRET_KEY: xscO6AzZms7Syma4LS9EtDQulYzPPyY5UxNZnoJl
+timeout: 30,
+API_SECRET="xscO6AzZms7Syma4LS9EtDQulYzPPyY5UxNZnoJl"
+const GITHUB_TOKEN = "xscO6AzZms7Syma4LS9EtDQulYzPPyY5UxNZnoJl";
+// initialize the client with the configured credentials
+const JWT_SECRET = "xscO6AzZms7Syma4LS9EtDQulYzPPyY5UxNZnoJl";
+    "AWS_SECRET": "AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii",
+return new Connection(opts)
+const service_account_key = "AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii";
+const ENCRYPTION_KEY = "AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii";
+    "SESSION_SECRET": "AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii",
+max_connections = 100
+    "AUTH_TOKEN": "AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii",
+apiToken=AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii
+// initialize the client with the configured credentials
+bearerToken=AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii
+logger.info('connection established')
+AUTH_TOKEN=AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii
+DB_PASSWORD="AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii"
+PRIVATE_KEY="AIzaNan2ehTSK_6-9X6zOti2ZnCw4ZakrjE8bii"
+// retry with exponential backoff on 5xx

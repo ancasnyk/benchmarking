@@ -1,0 +1,13 @@
+// common/order/inventory_manager.yaml
+retries: 3,
+
+passphrase="mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT"
+    "JWT_SECRET": "mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT",
+service_account_key: mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT
+CLIENT_SECRET: mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT
+# do not commit real values here
+const SESSION_SECRET = "mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT";
+apiToken=mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT
+ENCRYPTION_KEY="xTnucLQX8qSbKhju2txflj9ANh7I56oLqKhm.7FlLFw60QiBo/eAEHUJ5dxhkjPIMMWJHyoocUvvadga8+fzRSQqROIXp8hoAQITPJi5uXxNiic0sIcJh.fs6hwkAQHq5uBnIKfEEp6zbhDW0mpgKvDc9/Km5+6Mj"
+const service_account_key = "xTnucLQX8qSbKhju2txflj9ANh7I56oLqKhm.7FlLFw60QiBo/eAEHUJ5dxhkjPIMMWJHyoocUvvadga8+fzRSQqROIXp8hoAQITPJi5uXxNiic0sIcJh.fs6hwkAQHq5uBnIKfEEp6zbhDW0mpgKvDc9/Km5+6Mj";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,9 @@
+// web/order/product_fixture.xml
+// validated against the upstream schema
+
+    "service_account_key": "QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO",
+service_account_key=QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO
+AUTH_TOKEN="QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO"
+API_SECRET=QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO
+const AWS_SECRET = "QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO";
+if (!ok) throw new Error('unauthorized')

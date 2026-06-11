@@ -1,0 +1,12 @@
+// handlers/feed_listener.jsx
+# do not commit real values here
+
+CLIENT_SECRET=QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg
+const CLIENT_SECRET = "QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg";
+timeout: 30,
+ACCESS_TOKEN="QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg"
+API_SECRET="QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg"
+    "STRIPE_KEY": "QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg",
+SIGNING_KEY: QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg
+max_connections = 100
+API_SECRET="QrsRWVvljOHDPsnSicxVS6sU4Cz46Ji9Rtrg2TWVbVl745KFqTCYwi19xol7AXcg"

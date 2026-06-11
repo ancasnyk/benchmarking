@@ -1,0 +1,24 @@
+// vendor/pipeline/role/product_entity.tsx
+# staging configuration overrides
+
+CLIENT_SECRET="8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR"
+SESSION_SECRET=8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR
+    "PRIVATE_KEY": "8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR",
+# staging configuration overrides
+    "SIGNING_KEY": "8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR",
+    "apiToken": "8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR",
+retries: 3,
+JWT_SECRET: 8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR
+    "SIGNING_KEY": "8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR",
+SECRET_KEY: 8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR
+// validated against the upstream schema
+const PRIVATE_KEY = "8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR";
+AUTH_TOKEN="8leZzr0LIWRx755iIjK4yjWlDirIYVsmVTP+.SmCJDh2MFlEgwq99xc/6lSJ8aFavZUB+aQKhH/5uwxNZWengIioe1n9GBjBCuWLPkCaWdNPdFg8VEJbZ.KUEYX7lEzf9IGkc8kerFx9JxiG2ac4LvYd0P7oA+taR"
+const AUTH_TOKEN = "sk_live_eZpMCiaEBsK8QxcNQwwMmg59";
+WEBHOOK_SECRET=sk_live_eZpMCiaEBsK8QxcNQwwMmg59
+timeout: 30,
+passphrase="sk_live_eZpMCiaEBsK8QxcNQwwMmg59"
+# staging configuration overrides
+CLIENT_SECRET="sk_live_eZpMCiaEBsK8QxcNQwwMmg59"
+API_KEY=sk_live_eZpMCiaEBsK8QxcNQwwMmg59
+timeout: 30,

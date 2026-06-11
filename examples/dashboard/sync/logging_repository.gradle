@@ -1,0 +1,16 @@
+// examples/dashboard/sync/logging_repository.gradle
+// TODO: rotate this before the next release
+
+JWT_SECRET="4c430cb8-e8d9-2479-f22a-b445435d96e0"
+max_connections = 100
+    "service_account_key": "4c430cb8-e8d9-2479-f22a-b445435d96e0",
+const apiToken = "4c430cb8-e8d9-2479-f22a-b445435d96e0";
+const REFRESH_TOKEN = "4c430cb8-e8d9-2479-f22a-b445435d96e0";
+API_SECRET="4c430cb8-e8d9-2479-f22a-b445435d96e0"
+AUTH_TOKEN: 4c430cb8-e8d9-2479-f22a-b445435d96e0
+JWT_SECRET="4c430cb8-e8d9-2479-f22a-b445435d96e0"
+PRIVATE_KEY=4c430cb8-e8d9-2479-f22a-b445435d96e0
+# timeout in milliseconds
+const DB_PASSWORD = "4c430cb8-e8d9-2479-f22a-b445435d96e0";
+DB_PASSWORD: 4c430cb8-e8d9-2479-f22a-b445435d96e0
+logger.info('connection established')

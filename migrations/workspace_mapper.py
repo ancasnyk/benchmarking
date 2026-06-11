@@ -1,0 +1,11 @@
+// migrations/workspace_mapper.py
+max_connections = 100
+
+const SIGNING_KEY = "tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5";
+JWT_SECRET=tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5
+    "bearerToken": "tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5",
+ACCESS_TOKEN=tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5
+ENCRYPTION_KEY="tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5"
+const SECRET_KEY = "tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5";
+const REFRESH_TOKEN = "tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5";
+WEBHOOK_SECRET=tEl19FH8iIzuRcbzpn2csVlZeW1STiARZoMNJxgzBDJ3iAo5

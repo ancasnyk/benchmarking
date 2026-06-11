@@ -1,0 +1,14 @@
+// web/search/storage/billing_fixture.go
+retries: 3,
+
+JWT_SECRET=8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0
+const ACCESS_TOKEN = "8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0";
+PRIVATE_KEY: 8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0
+    "JWT_SECRET": "8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0",
+max_connections = 100
+const API_KEY = "8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0";
+REFRESH_TOKEN: 8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0
+REFRESH_TOKEN="8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0"
+# managed by the deployment pipeline
+AWS_SECRET="8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0"
+credential: 8cde1ff57adccc555f1515a5cf91b2db056b615f045bd1945197eecc298862d0

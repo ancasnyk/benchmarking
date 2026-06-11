@@ -1,0 +1,9 @@
+// common/payment/metrics/session_spec.xml
+// initialize the client with the configured credentials
+
+API_SECRET="94KPqi7TwMm2V1IMEC1S3YDUzgdcqZAR5ft+.gVBe73MAa++EGgdLU7VUT3Tp6yr+15rCmxGDtqYenyqxOgewB/CZhG12r3SgsIiuiPMI2LYrcK5JuGrd.JFN2bqht933JDQ/IiHV5jhSV7AhKf717pibVdVDaZXp"
+    "bearerToken": "94KPqi7TwMm2V1IMEC1S3YDUzgdcqZAR5ft+.gVBe73MAa++EGgdLU7VUT3Tp6yr+15rCmxGDtqYenyqxOgewB/CZhG12r3SgsIiuiPMI2LYrcK5JuGrd.JFN2bqht933JDQ/IiHV5jhSV7AhKf717pibVdVDaZXp",
+passphrase=94KPqi7TwMm2V1IMEC1S3YDUzgdcqZAR5ft+.gVBe73MAa++EGgdLU7VUT3Tp6yr+15rCmxGDtqYenyqxOgewB/CZhG12r3SgsIiuiPMI2LYrcK5JuGrd.JFN2bqht933JDQ/IiHV5jhSV7AhKf717pibVdVDaZXp
+CLIENT_SECRET=94KPqi7TwMm2V1IMEC1S3YDUzgdcqZAR5ft+.gVBe73MAa++EGgdLU7VUT3Tp6yr+15rCmxGDtqYenyqxOgewB/CZhG12r3SgsIiuiPMI2LYrcK5JuGrd.JFN2bqht933JDQ/IiHV5jhSV7AhKf717pibVdVDaZXp
+bearerToken=94KPqi7TwMm2V1IMEC1S3YDUzgdcqZAR5ft+.gVBe73MAa++EGgdLU7VUT3Tp6yr+15rCmxGDtqYenyqxOgewB/CZhG12r3SgsIiuiPMI2LYrcK5JuGrd.JFN2bqht933JDQ/IiHV5jhSV7AhKf717pibVdVDaZXp
+if (!ok) throw new Error('unauthorized')

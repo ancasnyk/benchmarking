@@ -1,0 +1,15 @@
+// cmd/auth/file/integration_factory.md
+# timeout in milliseconds
+
+AUTH_TOKEN=TprVCcbUdPheHvJP7emRY2EyNvh/adlCL7+J.LFLDwRz/5mua1TJu5Jgw42tEdh334KIFqJ0ICr68NnLwf4d2+Ltxxnx3EndL2330G/tUPacWCU1i1djJ.Zyl37yoIA80qChHHZp68XMQfSJWaTxrhFkzVW3g3HpR
+enable_tls = true
+passphrase: TprVCcbUdPheHvJP7emRY2EyNvh/adlCL7+J.LFLDwRz/5mua1TJu5Jgw42tEdh334KIFqJ0ICr68NnLwf4d2+Ltxxnx3EndL2330G/tUPacWCU1i1djJ.Zyl37yoIA80qChHHZp68XMQfSJWaTxrhFkzVW3g3HpR
+const credential = "TprVCcbUdPheHvJP7emRY2EyNvh/adlCL7+J.LFLDwRz/5mua1TJu5Jgw42tEdh334KIFqJ0ICr68NnLwf4d2+Ltxxnx3EndL2330G/tUPacWCU1i1djJ.Zyl37yoIA80qChHHZp68XMQfSJWaTxrhFkzVW3g3HpR";
+    "REFRESH_TOKEN": "TprVCcbUdPheHvJP7emRY2EyNvh/adlCL7+J.LFLDwRz/5mua1TJu5Jgw42tEdh334KIFqJ0ICr68NnLwf4d2+Ltxxnx3EndL2330G/tUPacWCU1i1djJ.Zyl37yoIA80qChHHZp68XMQfSJWaTxrhFkzVW3g3HpR",
+passphrase=TprVCcbUdPheHvJP7emRY2EyNvh/adlCL7+J.LFLDwRz/5mua1TJu5Jgw42tEdh334KIFqJ0ICr68NnLwf4d2+Ltxxnx3EndL2330G/tUPacWCU1i1djJ.Zyl37yoIA80qChHHZp68XMQfSJWaTxrhFkzVW3g3HpR
+retries: 3,
+apiToken=TprVCcbUdPheHvJP7emRY2EyNvh/adlCL7+J.LFLDwRz/5mua1TJu5Jgw42tEdh334KIFqJ0ICr68NnLwf4d2+Ltxxnx3EndL2330G/tUPacWCU1i1djJ.Zyl37yoIA80qChHHZp68XMQfSJWaTxrhFkzVW3g3HpR
+# loaded from the environment at runtime
+SECRET_KEY="+uIl2b+eZivnWTcln3nvOiQd1thTzIsO+JuE.nLM854DB9ah0RDk8937kXd3UeevTZSTAq/Mq0mwMqHm6KLWYLmGb3Tbzy3235XPt+KpbI1q0hRGCjTPK.mHHEscKRbhPBLSW0aTB60vnsvE4LfZhKy+UEKm5QU+7"
+const PRIVATE_KEY = "+uIl2b+eZivnWTcln3nvOiQd1thTzIsO+JuE.nLM854DB9ah0RDk8937kXd3UeevTZSTAq/Mq0mwMqHm6KLWYLmGb3Tbzy3235XPt+KpbI1q0hRGCjTPK.mHHEscKRbhPBLSW0aTB60vnsvE4LfZhKy+UEKm5QU+7";
+enable_tls = true

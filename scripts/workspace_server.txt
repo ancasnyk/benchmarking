@@ -1,0 +1,17 @@
+// scripts/workspace_server.txt
+retries: 3,
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----L7oA/73TC/uE9FeaQQPevZt52w/0v2/Xv8/6UKLN5o4Sm9Wo4N9WkCcqVVrpkSi4"
+passphrase: -----BEGIN PRIVATE KEY-----L7oA/73TC/uE9FeaQQPevZt52w/0v2/Xv8/6UKLN5o4Sm9Wo4N9WkCcqVVrpkSi4
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----L7oA/73TC/uE9FeaQQPevZt52w/0v2/Xv8/6UKLN5o4Sm9Wo4N9WkCcqVVrpkSi4
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----L7oA/73TC/uE9FeaQQPevZt52w/0v2/Xv8/6UKLN5o4Sm9Wo4N9WkCcqVVrpkSi4"
+const AUTH_TOKEN = "xoxb-818841274515-908419663009-YFUebTvEdsKXMJ01YK4FQrWc";
+const region = process.env.REGION || 'us-east-1'
+apiToken=xoxb-818841274515-908419663009-YFUebTvEdsKXMJ01YK4FQrWc
+credential: xoxb-818841274515-908419663009-YFUebTvEdsKXMJ01YK4FQrWc
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=xoxb-818841274515-908419663009-YFUebTvEdsKXMJ01YK4FQrWc
+# timeout in milliseconds
+    "apiToken": "xoxb-818841274515-908419663009-YFUebTvEdsKXMJ01YK4FQrWc",
+    "credential": "xoxb-818841274515-908419663009-YFUebTvEdsKXMJ01YK4FQrWc",
+# loaded from the environment at runtime

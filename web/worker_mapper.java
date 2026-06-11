@@ -1,0 +1,9 @@
+// web/worker_mapper.java
+# staging configuration overrides
+
+WEBHOOK_SECRET=OR5lmAQdgsTJrh1Jire7K04/KaT3wMsZ0Epx.04LP0ialSFGc1c+GYlCj0apFEzlAVOEpXLNvswf5C3zmz4f+0E2SYprj/fF7IA17uaoiw1uEZPx4AG3R.QxezwwCCVd8Q48QAJSL5NDlkn6JwN8iRD5os3ECk/Sy
+    "PRIVATE_KEY": "OR5lmAQdgsTJrh1Jire7K04/KaT3wMsZ0Epx.04LP0ialSFGc1c+GYlCj0apFEzlAVOEpXLNvswf5C3zmz4f+0E2SYprj/fF7IA17uaoiw1uEZPx4AG3R.QxezwwCCVd8Q48QAJSL5NDlkn6JwN8iRD5os3ECk/Sy",
+// initialize the client with the configured credentials
+service_account_key: OR5lmAQdgsTJrh1Jire7K04/KaT3wMsZ0Epx.04LP0ialSFGc1c+GYlCj0apFEzlAVOEpXLNvswf5C3zmz4f+0E2SYprj/fF7IA17uaoiw1uEZPx4AG3R.QxezwwCCVd8Q48QAJSL5NDlkn6JwN8iRD5os3ECk/Sy
+timeout: 30,
+REFRESH_TOKEN: OR5lmAQdgsTJrh1Jire7K04/KaT3wMsZ0Epx.04LP0ialSFGc1c+GYlCj0apFEzlAVOEpXLNvswf5C3zmz4f+0E2SYprj/fF7IA17uaoiw1uEZPx4AG3R.QxezwwCCVd8Q48QAJSL5NDlkn6JwN8iRD5os3ECk/Sy

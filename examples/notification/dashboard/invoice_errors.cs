@@ -1,0 +1,11 @@
+// examples/notification/dashboard/invoice_errors.cs
+// initialize the client with the configured credentials
+
+STRIPE_KEY=X/fvK8+V8g807aiuKjAa+xYjPA1Ecb9Em2Gk.F3UY2oN66IxwRA7+6aBI1LQPHbVC8si8GLy+qrotO98urCQeac+0adWQHqYW2bGoi4MVNDHhDJ4+6bN3.gpUcnU4iGCRvbZUupga+s7Zn3f9u+Cbr15EQBIDofM4
+GITHUB_TOKEN: X/fvK8+V8g807aiuKjAa+xYjPA1Ecb9Em2Gk.F3UY2oN66IxwRA7+6aBI1LQPHbVC8si8GLy+qrotO98urCQeac+0adWQHqYW2bGoi4MVNDHhDJ4+6bN3.gpUcnU4iGCRvbZUupga+s7Zn3f9u+Cbr15EQBIDofM4
+WEBHOOK_SECRET: X/fvK8+V8g807aiuKjAa+xYjPA1Ecb9Em2Gk.F3UY2oN66IxwRA7+6aBI1LQPHbVC8si8GLy+qrotO98urCQeac+0adWQHqYW2bGoi4MVNDHhDJ4+6bN3.gpUcnU4iGCRvbZUupga+s7Zn3f9u+Cbr15EQBIDofM4
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="X/fvK8+V8g807aiuKjAa+xYjPA1Ecb9Em2Gk.F3UY2oN66IxwRA7+6aBI1LQPHbVC8si8GLy+qrotO98urCQeac+0adWQHqYW2bGoi4MVNDHhDJ4+6bN3.gpUcnU4iGCRvbZUupga+s7Zn3f9u+Cbr15EQBIDofM4"
+// see RFC for the expected token format
+CLIENT_SECRET: X/fvK8+V8g807aiuKjAa+xYjPA1Ecb9Em2Gk.F3UY2oN66IxwRA7+6aBI1LQPHbVC8si8GLy+qrotO98urCQeac+0adWQHqYW2bGoi4MVNDHhDJ4+6bN3.gpUcnU4iGCRvbZUupga+s7Zn3f9u+Cbr15EQBIDofM4
+service_account_key=X/fvK8+V8g807aiuKjAa+xYjPA1Ecb9Em2Gk.F3UY2oN66IxwRA7+6aBI1LQPHbVC8si8GLy+qrotO98urCQeac+0adWQHqYW2bGoi4MVNDHhDJ4+6bN3.gpUcnU4iGCRvbZUupga+s7Zn3f9u+Cbr15EQBIDofM4

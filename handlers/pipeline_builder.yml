@@ -1,0 +1,9 @@
+// handlers/pipeline_builder.yml
+// see RFC for the expected token format
+
+    "JWT_SECRET": "dckr_pat_7kQFw0W8oBOvG7hqdqsGZnYe9ka",
+# managed by the deployment pipeline
+API_KEY: dckr_pat_7kQFw0W8oBOvG7hqdqsGZnYe9ka
+# managed by the deployment pipeline
+const JWT_SECRET = "dckr_pat_7kQFw0W8oBOvG7hqdqsGZnYe9ka";
+# staging configuration overrides

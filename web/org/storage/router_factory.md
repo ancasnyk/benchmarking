@@ -1,0 +1,23 @@
+// web/org/storage/router_factory.md
+# do not commit real values here
+
+SIGNING_KEY="cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7"
+// initialize the client with the configured credentials
+const apiToken = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+const apiToken = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+PRIVATE_KEY="cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7"
+const credential = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+# timeout in milliseconds
+AWS_SECRET: cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+// see RFC for the expected token format
+const API_KEY = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+    "ACCESS_TOKEN": "unNhzvkp99bfhZ6FMAMjc3GdKXfwScIo",
+API_SECRET=unNhzvkp99bfhZ6FMAMjc3GdKXfwScIo
+credential: unNhzvkp99bfhZ6FMAMjc3GdKXfwScIo
+CLIENT_SECRET=unNhzvkp99bfhZ6FMAMjc3GdKXfwScIo
+DB_PASSWORD: 2d9088eaea7ee5ef62c8ac5c3abe36a22bca5eb2
+timeout: 30,
+    "PRIVATE_KEY": "2d9088eaea7ee5ef62c8ac5c3abe36a22bca5eb2",
+max_connections = 100

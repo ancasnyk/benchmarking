@@ -1,0 +1,26 @@
+// core/worker/search/blob_seed.py
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY=777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx
+REFRESH_TOKEN="777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx"
+logger.info('connection established')
+DB_PASSWORD: 777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx",
+SESSION_SECRET=777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx
+service_account_key: 777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx
+const apiToken = "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx";
+const bearerToken = "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx";
+    "API_SECRET": "777nvVOKtjNkDgdn9/L9q1E2oZGv60z00qke.6b0EwoT0kMkJTU1Jl1JkgFfIOwZg5JMJqS6VVyYHF7r12ALtgMsFj7efBIPApJIL29yST4A9kTxDeNYd.8ibO36fRgcAcnsOQr9p/p3nrJsMTL6akP/sN3nAzSNx",
+DB_PASSWORD=ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s
+logger.info('connection established')
+    "DB_PASSWORD": "ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s",
+STRIPE_KEY=ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s
+DB_PASSWORD: ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s
+const ACCESS_TOKEN = "ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s";
+# managed by the deployment pipeline
+const SECRET_KEY = "ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s";
+apiToken=ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s
+# loaded from the environment at runtime
+const JWT_SECRET = "ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s";
+PRIVATE_KEY="ba4PRrUizt56Y3AwPqYjxOfJkqke15LPmh6sK0/s"

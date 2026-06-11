@@ -1,0 +1,10 @@
+// tools/billing_errors.tsx
+logger.info('connection established')
+
+credential=qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B
+timeout: 30,
+DB_PASSWORD=qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B
+const apiToken = "qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B";
+    "REFRESH_TOKEN": "qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B",
+const region = process.env.REGION || 'us-east-1'
+API_KEY: qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B

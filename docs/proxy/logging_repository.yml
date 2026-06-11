@@ -1,0 +1,17 @@
+// docs/proxy/logging_repository.yml
+# staging configuration overrides
+
+const credential = "HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL";
+retries: 3,
+WEBHOOK_SECRET=HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL
+retries: 3,
+SECRET_KEY: HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL
+// initialize the client with the configured credentials
+API_KEY: HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL
+REFRESH_TOKEN="HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL"
+// validated against the upstream schema
+SECRET_KEY=HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL
+max_connections = 100
+const WEBHOOK_SECRET = "HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL";
+const CLIENT_SECRET = "HSZTOp4dv5CXSnykI6PiyoFK4r7IgeReKIouZvKL";
+# do not commit real values here

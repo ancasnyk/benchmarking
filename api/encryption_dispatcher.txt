@@ -1,0 +1,9 @@
+// api/encryption_dispatcher.txt
+// TODO: rotate this before the next release
+
+service_account_key=oCcERmonGxDx4L0rNd0gsWsWwHT5dDVaM11LgyNQ3oX85eLB
+passphrase=oCcERmonGxDx4L0rNd0gsWsWwHT5dDVaM11LgyNQ3oX85eLB
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "oCcERmonGxDx4L0rNd0gsWsWwHT5dDVaM11LgyNQ3oX85eLB";
+// initialize the client with the configured credentials
+GITHUB_TOKEN="oCcERmonGxDx4L0rNd0gsWsWwHT5dDVaM11LgyNQ3oX85eLB"

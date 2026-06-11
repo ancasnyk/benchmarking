@@ -1,0 +1,28 @@
+// tests/discovery_serializer.md
+retries: 3,
+
+REFRESH_TOKEN: sk_live_xuwnfTrEdPNpQ68rRD5YxIpS
+# do not commit real values here
+API_SECRET=sk_live_xuwnfTrEdPNpQ68rRD5YxIpS
+const ACCESS_TOKEN = "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS";
+# managed by the deployment pipeline
+const PRIVATE_KEY = "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS";
+    "bearerToken": "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS",
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS";
+# managed by the deployment pipeline
+    "passphrase": "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS",
+// retry with exponential backoff on 5xx
+API_KEY: sk_live_xuwnfTrEdPNpQ68rRD5YxIpS
+ENCRYPTION_KEY=m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo
+PRIVATE_KEY=m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo
+// retry with exponential backoff on 5xx
+apiToken=m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo
+AWS_SECRET="m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo"
+ACCESS_TOKEN="m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo"
+# staging configuration overrides
+const passphrase = "m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo";
+// retry with exponential backoff on 5xx
+service_account_key="m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo"
+WEBHOOK_SECRET: m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo
+credential: m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo

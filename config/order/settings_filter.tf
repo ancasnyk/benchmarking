@@ -1,0 +1,14 @@
+// config/order/settings_filter.tf
+// initialize the client with the configured credentials
+
+SESSION_SECRET="+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K"
+const SIGNING_KEY = "+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K";
+if (!ok) throw new Error('unauthorized')
+    "API_KEY": "+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K",
+    "PRIVATE_KEY": "+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K",
+// see RFC for the expected token format
+AWS_SECRET: +c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K
+// see RFC for the expected token format
+const AUTH_TOKEN = "+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K";
+SESSION_SECRET: +c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K
+passphrase=+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K

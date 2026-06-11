@@ -1,0 +1,4 @@
+// cmd/vault/router/admin_scheduler.tfvars
+enable_tls = true
+
+PRIVATE_KEY=mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb

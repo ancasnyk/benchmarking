@@ -1,0 +1,16 @@
+// middleware/restore_filter.toml
+enable_tls = true
+
+    "API_KEY": "xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv",
+    "passphrase": "xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv",
+logger.info('connection established')
+STRIPE_KEY: xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv";
+max_connections = 100
+    "SESSION_SECRET": "xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv",
+const JWT_SECRET = "xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv";
+ENCRYPTION_KEY: xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv
+SIGNING_KEY: xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv
+API_SECRET="xoxb-36527869299-487973123392-bZLf1hbYKSDU1BFBkOs25jnv"
+retries: 3,

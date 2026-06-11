@@ -1,0 +1,11 @@
+// ci/shipping/tracing_errors.yaml
+retries: 3,
+
+    "SIGNING_KEY": "AIzaN5JAH34Ru4NdPFkQoFmbPzB9jcIHPfitBf-",
+# timeout in milliseconds
+CLIENT_SECRET=AKIAKNZNFKNBHOD963ND
+timeout: 30,
+DB_PASSWORD=AKIAKNZNFKNBHOD963ND
+const JWT_SECRET = "AKIAKNZNFKNBHOD963ND";
+# do not commit real values here
+const WEBHOOK_SECRET = "AKIAKNZNFKNBHOD963ND";

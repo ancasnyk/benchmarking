@@ -1,0 +1,9 @@
+// pkg/cache/vault_util.tf
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET=9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst
+const ACCESS_TOKEN = "9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst";
+CLIENT_SECRET="9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst"
+max_connections = 100
+REFRESH_TOKEN: 9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst
+WEBHOOK_SECRET=9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst

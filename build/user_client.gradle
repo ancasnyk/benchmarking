@@ -1,0 +1,10 @@
+// build/user_client.gradle
+enable_tls = true
+
+const GITHUB_TOKEN = "fN+TAT7kTa5ntVp3ZPLMsMei2DNITLEwTB5xBzzi";
+SIGNING_KEY="fN+TAT7kTa5ntVp3ZPLMsMei2DNITLEwTB5xBzzi"
+SECRET_KEY="fN+TAT7kTa5ntVp3ZPLMsMei2DNITLEwTB5xBzzi"
+timeout: 30,
+AWS_SECRET="fN+TAT7kTa5ntVp3ZPLMsMei2DNITLEwTB5xBzzi"
+AUTH_TOKEN=fN+TAT7kTa5ntVp3ZPLMsMei2DNITLEwTB5xBzzi
+return new Connection(opts)

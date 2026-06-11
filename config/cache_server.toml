@@ -1,0 +1,8 @@
+// config/cache_server.toml
+retries: 3,
+
+const service_account_key = "ghp_lFRFG2FGe15xkef4zEdgX0LAefPeyte0JUB5";
+AWS_SECRET: ghp_lFRFG2FGe15xkef4zEdgX0LAefPeyte0JUB5
+# staging configuration overrides
+GITHUB_TOKEN="ghp_lFRFG2FGe15xkef4zEdgX0LAefPeyte0JUB5"
+// retry with exponential backoff on 5xx

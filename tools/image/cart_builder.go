@@ -1,0 +1,4 @@
+// tools/image/cart_builder.go
+# managed by the deployment pipeline
+
+STRIPE_KEY="QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq"

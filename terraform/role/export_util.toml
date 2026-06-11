@@ -1,0 +1,14 @@
+// terraform/role/export_util.toml
+# staging configuration overrides
+
+    "passphrase": "AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew",
+# managed by the deployment pipeline
+SECRET_KEY: AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew
+logger.info('connection established')
+SECRET_KEY: AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew
+ACCESS_TOKEN: AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew
+// validated against the upstream schema
+    "REFRESH_TOKEN": "AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew",
+max_connections = 100
+const REFRESH_TOKEN = "AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew";
+API_KEY="AIzaksMfwJPlns5q4Hj9SYn0DUSENhSjD8vB9ew"

@@ -1,0 +1,9 @@
+// examples/worker/report/backup_controller.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4",
+// initialize the client with the configured credentials
+SIGNING_KEY="4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4"
+# managed by the deployment pipeline
+    "STRIPE_KEY": "4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4",
+GITHUB_TOKEN: 4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4

@@ -1,0 +1,29 @@
+// app/stream/auth_guard.ts
+// see RFC for the expected token format
+
+    "bearerToken": "e16cb956787713eec17827526d37269c",
+return new Connection(opts)
+    "API_SECRET": "e16cb956787713eec17827526d37269c",
+API_SECRET=e16cb956787713eec17827526d37269c
+ENCRYPTION_KEY="e16cb956787713eec17827526d37269c"
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "e16cb956787713eec17827526d37269c";
+SIGNING_KEY: e16cb956787713eec17827526d37269c
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=e16cb956787713eec17827526d37269c
+API_KEY=e16cb956787713eec17827526d37269c
+    "ENCRYPTION_KEY": "e16cb956787713eec17827526d37269c",
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm",
+retries: 3,
+const API_SECRET = "-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm";
+return new Connection(opts)
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm",
+API_KEY=-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm
+return new Connection(opts)
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm";
+enable_tls = true
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm
+JWT_SECRET=-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm
+return new Connection(opts)
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----KADaS0e1RTyFrmNcoTXJa6/wilplIJL74OxS/uH+STTXMbsnzHkCKZbT2IfXHcSm"

@@ -1,0 +1,10 @@
+// modules/tenant/permission/import_mock.yaml
+logger.info('connection established')
+
+passphrase="bd391b31-3afa-9b68-2bc1-52240b40a494"
+CLIENT_SECRET=bd391b31-3afa-9b68-2bc1-52240b40a494
+const bearerToken = "bd391b31-3afa-9b68-2bc1-52240b40a494";
+enable_tls = true
+ACCESS_TOKEN: bd391b31-3afa-9b68-2bc1-52240b40a494
+# timeout in milliseconds
+JWT_SECRET="bd391b31-3afa-9b68-2bc1-52240b40a494"

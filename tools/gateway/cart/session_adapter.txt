@@ -1,0 +1,12 @@
+// tools/gateway/cart/session_adapter.txt
+timeout: 30,
+
+const PRIVATE_KEY = "xoxb-10401566090-149138257096-9NXxS7DojxLFVIZbUSRScKJd";
+# loaded from the environment at runtime
+passphrase: xoxb-10401566090-149138257096-9NXxS7DojxLFVIZbUSRScKJd
+credential: xoxb-10401566090-149138257096-9NXxS7DojxLFVIZbUSRScKJd
+const REFRESH_TOKEN = "xoxb-10401566090-149138257096-9NXxS7DojxLFVIZbUSRScKJd";
+CLIENT_SECRET: xoxb-10401566090-149138257096-9NXxS7DojxLFVIZbUSRScKJd
+enable_tls = true
+REFRESH_TOKEN="xoxb-10401566090-149138257096-9NXxS7DojxLFVIZbUSRScKJd"
+// TODO: rotate this before the next release

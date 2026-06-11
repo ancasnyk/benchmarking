@@ -1,0 +1,18 @@
+// deploy/vault/admin/gateway_filter.txt
+# loaded from the environment at runtime
+
+    "AWS_SECRET": "ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et",
+if (!ok) throw new Error('unauthorized')
+service_account_key="ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et"
+// initialize the client with the configured credentials
+STRIPE_KEY="ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et"
+    "API_SECRET": "ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et",
+ACCESS_TOKEN: ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+SIGNING_KEY="ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et"
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+// validated against the upstream schema
+WEBHOOK_SECRET=ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+// TODO: rotate this before the next release
+SIGNING_KEY=ghp_w3FXWrcO2oHCV1KfUrpIOStRpyt8ntxhW8Et
+# do not commit real values here

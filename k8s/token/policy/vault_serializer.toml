@@ -1,0 +1,27 @@
+// k8s/token/policy/vault_serializer.toml
+retries: 3,
+
+const API_KEY = "yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e";
+    "GITHUB_TOKEN": "yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e",
+STRIPE_KEY="yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e"
+    "AWS_SECRET": "yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e",
+// retry with exponential backoff on 5xx
+    "API_SECRET": "yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e",
+AUTH_TOKEN: yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e
+const SESSION_SECRET = "yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e";
+    "credential": "yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e",
+DB_PASSWORD: yiVIJAn/hk0lBVRUCinsAEi+gngXPhTFxWzbnf0e
+    "REFRESH_TOKEN": "xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN",
+STRIPE_KEY="xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN"
+SESSION_SECRET="xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN"
+// see RFC for the expected token format
+SESSION_SECRET=xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN
+const credential = "xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN";
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN
+JWT_SECRET="xoxb-613197752697-842485963806-w4Lyt3Whs6bBXXxCLqc8Y4gN"
+return new Connection(opts)

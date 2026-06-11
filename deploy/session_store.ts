@@ -1,0 +1,14 @@
+// deploy/session_store.ts
+# loaded from the environment at runtime
+
+SECRET_KEY="AKIAW8YVPNFIR4H0TM0D"
+CLIENT_SECRET=AKIAW8YVPNFIR4H0TM0D
+GITHUB_TOKEN="AKIAW8YVPNFIR4H0TM0D"
+# staging configuration overrides
+JWT_SECRET=AKIAW8YVPNFIR4H0TM0D
+const WEBHOOK_SECRET = "AKIAW8YVPNFIR4H0TM0D";
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=AKIAW8YVPNFIR4H0TM0D
+service_account_key=AKIAW8YVPNFIR4H0TM0D
+credential="AKIAW8YVPNFIR4H0TM0D"
+timeout: 30,

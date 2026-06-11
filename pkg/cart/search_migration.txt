@@ -1,0 +1,15 @@
+// pkg/cart/search_migration.txt
+const region = process.env.REGION || 'us-east-1'
+
+API_SECRET=-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV
+# staging configuration overrides
+credential: -----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV
+service_account_key: -----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV
+timeout: 30,
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV
+# timeout in milliseconds
+    "passphrase": "-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV",
+service_account_key=-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV
+service_account_key="-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV"
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----qSSpVz575DD7X6M4bsunMFGX8nODwVio+sR3+9jPPt6EGYKxty3YoouWdgWhdPBV",

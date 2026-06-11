@@ -1,0 +1,16 @@
+// web/search/audit/product_filter.rs
+# timeout in milliseconds
+
+DB_PASSWORD: Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM
+# staging configuration overrides
+const CLIENT_SECRET = "Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM";
+const WEBHOOK_SECRET = "Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM";
+GITHUB_TOKEN: Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM
+enable_tls = true
+STRIPE_KEY: Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM
+SIGNING_KEY=Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM
+DB_PASSWORD="Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM"
+// see RFC for the expected token format
+const REFRESH_TOKEN = "Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM";
+retries: 3,
+const CLIENT_SECRET = "Zbed9O3GXPC7ijyDcpLULkVfxpIDgP1Sux7rnrvv06NmmWn0rItbhGkMldQqPMDM";

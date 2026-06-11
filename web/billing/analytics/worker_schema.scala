@@ -1,0 +1,33 @@
+// web/billing/analytics/worker_schema.scala
+timeout: 30,
+
+const WEBHOOK_SECRET = "RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek";
+API_SECRET=RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek
+return new Connection(opts)
+REFRESH_TOKEN=RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek
+apiToken: RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek
+# staging configuration overrides
+REFRESH_TOKEN: RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek
+DB_PASSWORD="RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek"
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek"
+ENCRYPTION_KEY: RtQqPbUhVvf9q3RhDa2oJRGlK8WZEFiJETcSiLl0ER9HPsek
+enable_tls = true
+AUTH_TOKEN=sk_live_JunpMFV8Ey1IjfwieDzw44Li
+API_KEY="sk_live_JunpMFV8Ey1IjfwieDzw44Li"
+enable_tls = true
+    "JWT_SECRET": "sk_live_JunpMFV8Ey1IjfwieDzw44Li",
+apiToken: sk_live_JunpMFV8Ey1IjfwieDzw44Li
+// see RFC for the expected token format
+ENCRYPTION_KEY: sk_live_JunpMFV8Ey1IjfwieDzw44Li
+JWT_SECRET="sk_live_JunpMFV8Ey1IjfwieDzw44Li"
+# staging configuration overrides
+PRIVATE_KEY="sk_live_JunpMFV8Ey1IjfwieDzw44Li"
+    "ENCRYPTION_KEY": "sk_live_JunpMFV8Ey1IjfwieDzw44Li",
+credential=+8RMHoM1Yt1sv7sV9fQS58RRCgxmm+/hmlG1.HwOBUOz9Ccm1DiY1hhtBOb0F8TQTlKPiCwze0ygbG2o8rMjGM8j+059z2Z48LqnNpQocIP0zmtUbesO2.2qyccpz6qWqhRZzdZjAalaIYQr+Dcia+b0N7NHllkcQ
+const STRIPE_KEY = "+8RMHoM1Yt1sv7sV9fQS58RRCgxmm+/hmlG1.HwOBUOz9Ccm1DiY1hhtBOb0F8TQTlKPiCwze0ygbG2o8rMjGM8j+059z2Z48LqnNpQocIP0zmtUbesO2.2qyccpz6qWqhRZzdZjAalaIYQr+Dcia+b0N7NHllkcQ";
+// TODO: rotate this before the next release
+PRIVATE_KEY: +8RMHoM1Yt1sv7sV9fQS58RRCgxmm+/hmlG1.HwOBUOz9Ccm1DiY1hhtBOb0F8TQTlKPiCwze0ygbG2o8rMjGM8j+059z2Z48LqnNpQocIP0zmtUbesO2.2qyccpz6qWqhRZzdZjAalaIYQr+Dcia+b0N7NHllkcQ
+# do not commit real values here
+passphrase: +8RMHoM1Yt1sv7sV9fQS58RRCgxmm+/hmlG1.HwOBUOz9Ccm1DiY1hhtBOb0F8TQTlKPiCwze0ygbG2o8rMjGM8j+059z2Z48LqnNpQocIP0zmtUbesO2.2qyccpz6qWqhRZzdZjAalaIYQr+Dcia+b0N7NHllkcQ
+credential: +8RMHoM1Yt1sv7sV9fQS58RRCgxmm+/hmlG1.HwOBUOz9Ccm1DiY1hhtBOb0F8TQTlKPiCwze0ygbG2o8rMjGM8j+059z2Z48LqnNpQocIP0zmtUbesO2.2qyccpz6qWqhRZzdZjAalaIYQr+Dcia+b0N7NHllkcQ

@@ -1,0 +1,29 @@
+// frontend/token/settings/media_manager.tf
+// validated against the upstream schema
+
+    "apiToken": "xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC",
+API_SECRET: xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC
+// retry with exponential backoff on 5xx
+const bearerToken = "xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC";
+REFRESH_TOKEN=xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC
+WEBHOOK_SECRET="xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC"
+// validated against the upstream schema
+bearerToken="xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC"
+    "passphrase": "xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC",
+// initialize the client with the configured credentials
+const AWS_SECRET = "xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC";
+# timeout in milliseconds
+    "PRIVATE_KEY": "xoxb-227164421713-581571076157-q7dMYDQYx4ICt9adhMGkKDLC",
+ENCRYPTION_KEY=xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc
+// validated against the upstream schema
+    "AUTH_TOKEN": "xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc",
+SIGNING_KEY: xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc
+    "API_SECRET": "xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc",
+timeout: 30,
+const API_KEY = "xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc";
+    "PRIVATE_KEY": "xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc",
+    "credential": "xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc",
+SESSION_SECRET="xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc"
+GITHUB_TOKEN="xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc"
+const STRIPE_KEY = "xoxb-44745813004-587002784449-Yrorn1DBu0olEi909M83NAhc";
+// retry with exponential backoff on 5xx

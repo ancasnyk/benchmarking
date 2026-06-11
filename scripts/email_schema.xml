@@ -1,0 +1,19 @@
+// scripts/email_schema.xml
+// see RFC for the expected token format
+
+    "credential": "JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2",
+API_KEY: JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2
+AWS_SECRET="JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2"
+retries: 3,
+    "service_account_key": "JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2",
+timeout: 30,
+const AWS_SECRET = "JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2";
+    "credential": "JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2",
+# timeout in milliseconds
+DB_PASSWORD: JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2",
+const REFRESH_TOKEN = "JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2";
+// validated against the upstream schema
+CLIENT_SECRET=JtkmQgMDGtRlhUdM3IXrh1enTbqkLBBodYiW.ISLYqc1K7+nW79ZpyvRpUhe6ip9tV2BJ4b/QNcBtveudx8Y0u/K/VjVrQDhTEPf6AGRlu08LYBD9UZ9Y.3z+G7qbx8viFuh+Gx0rBXp5NAfKLUmDec5nPpTRbcH2
+# do not commit real values here

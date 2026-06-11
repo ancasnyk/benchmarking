@@ -1,0 +1,9 @@
+// vendor/session/shipping_fixture.jsx
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "AaLWqVcpqmtuIepXd09/7V4XIxhQGlq31iA+.wXMhpTuAwElFGvfDUUs8aELKayH8ibby5F+146RVrpgJ77t5OqCHSuEYIH2VxCQ/9toThnnrpjUt7pUo.mSjZBZ5+N/pdwqVXRUF66qTnxX1MPgk21ZHv32k8PLI";
+const STRIPE_KEY = "AaLWqVcpqmtuIepXd09/7V4XIxhQGlq31iA+.wXMhpTuAwElFGvfDUUs8aELKayH8ibby5F+146RVrpgJ77t5OqCHSuEYIH2VxCQ/9toThnnrpjUt7pUo.mSjZBZ5+N/pdwqVXRUF66qTnxX1MPgk21ZHv32k8PLI";
+API_SECRET=AaLWqVcpqmtuIepXd09/7V4XIxhQGlq31iA+.wXMhpTuAwElFGvfDUUs8aELKayH8ibby5F+146RVrpgJ77t5OqCHSuEYIH2VxCQ/9toThnnrpjUt7pUo.mSjZBZ5+N/pdwqVXRUF66qTnxX1MPgk21ZHv32k8PLI
+const AWS_SECRET = "AaLWqVcpqmtuIepXd09/7V4XIxhQGlq31iA+.wXMhpTuAwElFGvfDUUs8aELKayH8ibby5F+146RVrpgJ77t5OqCHSuEYIH2VxCQ/9toThnnrpjUt7pUo.mSjZBZ5+N/pdwqVXRUF66qTnxX1MPgk21ZHv32k8PLI";
+AWS_SECRET=AaLWqVcpqmtuIepXd09/7V4XIxhQGlq31iA+.wXMhpTuAwElFGvfDUUs8aELKayH8ibby5F+146RVrpgJ77t5OqCHSuEYIH2VxCQ/9toThnnrpjUt7pUo.mSjZBZ5+N/pdwqVXRUF66qTnxX1MPgk21ZHv32k8PLI
+passphrase="AaLWqVcpqmtuIepXd09/7V4XIxhQGlq31iA+.wXMhpTuAwElFGvfDUUs8aELKayH8ibby5F+146RVrpgJ77t5OqCHSuEYIH2VxCQ/9toThnnrpjUt7pUo.mSjZBZ5+N/pdwqVXRUF66qTnxX1MPgk21ZHv32k8PLI"

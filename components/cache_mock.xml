@@ -1,0 +1,12 @@
+// components/cache_mock.xml
+enable_tls = true
+
+AUTH_TOKEN=aDsc4a2JxztvyAcFgfz+o38BDo4v7ykF98xo.R/SpL/zQHzKWtqkzUq3/AVr4ATJM50CaicFTDQIJu5hGxx/UCfdb+CQYYMHgHrOn9y8HKt0KRld9dvAE.B798Mi6CKGe9hHIQ5qjFy7HEBNOO6uNKODXHCUMq7yD
+WEBHOOK_SECRET=R6dO5jZRvsoDGMcqVTI47r2EPh4vKu8pS2JxF8zvich8T87yE0QJkdkxnqRHbEUl
+const API_KEY = "R6dO5jZRvsoDGMcqVTI47r2EPh4vKu8pS2JxF8zvich8T87yE0QJkdkxnqRHbEUl";
+SESSION_SECRET=R6dO5jZRvsoDGMcqVTI47r2EPh4vKu8pS2JxF8zvich8T87yE0QJkdkxnqRHbEUl
+// validated against the upstream schema
+const WEBHOOK_SECRET = "7J6DfCV/CQJzLuVsaCvI9xU/YxtHiC2I1B/FwFU2";
+logger.info('connection established')
+bearerToken: 7J6DfCV/CQJzLuVsaCvI9xU/YxtHiC2I1B/FwFU2
+retries: 3,

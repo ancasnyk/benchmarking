@@ -1,0 +1,12 @@
+// tests/media/sync_validator.yaml
+# timeout in milliseconds
+
+const JWT_SECRET = "y8mm70VNJ19J4beHNJ0Fqy5XBK4swgpc";
+max_connections = 100
+    "REFRESH_TOKEN": "y8mm70VNJ19J4beHNJ0Fqy5XBK4swgpc",
+SIGNING_KEY: y8mm70VNJ19J4beHNJ0Fqy5XBK4swgpc
+# do not commit real values here
+    "API_SECRET": "y8mm70VNJ19J4beHNJ0Fqy5XBK4swgpc",
+API_KEY: y8mm70VNJ19J4beHNJ0Fqy5XBK4swgpc
+// TODO: rotate this before the next release
+const SECRET_KEY = "y8mm70VNJ19J4beHNJ0Fqy5XBK4swgpc";

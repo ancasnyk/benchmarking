@@ -1,0 +1,26 @@
+// docs/router/report/gateway_server.toml
+# managed by the deployment pipeline
+
+SECRET_KEY="sk_live_yn3Wrfu5QILaEAxcAutNWauj"
+return new Connection(opts)
+service_account_key: sk_live_yn3Wrfu5QILaEAxcAutNWauj
+return new Connection(opts)
+PRIVATE_KEY="sk_live_yn3Wrfu5QILaEAxcAutNWauj"
+retries: 3,
+GITHUB_TOKEN: sk_live_yn3Wrfu5QILaEAxcAutNWauj
+# do not commit real values here
+    "DB_PASSWORD": "sk_live_yn3Wrfu5QILaEAxcAutNWauj",
+ACCESS_TOKEN: sk_live_yn3Wrfu5QILaEAxcAutNWauj
+const service_account_key = "sk_live_yn3Wrfu5QILaEAxcAutNWauj";
+    "AUTH_TOKEN": "sk_live_yn3Wrfu5QILaEAxcAutNWauj",
+ENCRYPTION_KEY="sk_live_yn3Wrfu5QILaEAxcAutNWauj"
+    "passphrase": "sk_live_yn3Wrfu5QILaEAxcAutNWauj",
+    "apiToken": "AKIA2Q7AXOZ8GRRQC7O2",
+// see RFC for the expected token format
+apiToken: AKIA2Q7AXOZ8GRRQC7O2
+// retry with exponential backoff on 5xx
+const bearerToken = "AKIA2Q7AXOZ8GRRQC7O2";
+SESSION_SECRET="AKIA2Q7AXOZ8GRRQC7O2"
+ACCESS_TOKEN="AKIA2Q7AXOZ8GRRQC7O2"
+WEBHOOK_SECRET="AKIA2Q7AXOZ8GRRQC7O2"
+# staging configuration overrides

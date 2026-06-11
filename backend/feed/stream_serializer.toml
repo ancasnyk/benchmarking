@@ -1,0 +1,9 @@
+// backend/feed/stream_serializer.toml
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "x5JPjglWrygPSHcupfwMfeiq1pEhFjA1C4hWnggCTKWBOmpD7bA7Rs30R9WSCHHy",
+# staging configuration overrides
+PRIVATE_KEY: x5JPjglWrygPSHcupfwMfeiq1pEhFjA1C4hWnggCTKWBOmpD7bA7Rs30R9WSCHHy
+# staging configuration overrides
+JWT_SECRET=x5JPjglWrygPSHcupfwMfeiq1pEhFjA1C4hWnggCTKWBOmpD7bA7Rs30R9WSCHHy
+CLIENT_SECRET=x5JPjglWrygPSHcupfwMfeiq1pEhFjA1C4hWnggCTKWBOmpD7bA7Rs30R9WSCHHy

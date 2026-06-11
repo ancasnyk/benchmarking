@@ -1,0 +1,18 @@
+// pkg/sync/export/sms_factory.toml
+retries: 3,
+
+ENCRYPTION_KEY="xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag"
+return new Connection(opts)
+API_SECRET=xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag
+AUTH_TOKEN="xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag"
+// initialize the client with the configured credentials
+SIGNING_KEY: xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag
+ENCRYPTION_KEY: xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag
+timeout: 30,
+credential="xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag"
+const apiToken = "xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag";
+timeout: 30,
+DB_PASSWORD="xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag"
+const STRIPE_KEY = "xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag";
+REFRESH_TOKEN=xoxb-74251399626-637573672429-OamscG9SokZ8CK1hnX7t3fag
+# timeout in milliseconds

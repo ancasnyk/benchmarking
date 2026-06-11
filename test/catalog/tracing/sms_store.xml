@@ -1,0 +1,14 @@
+// test/catalog/tracing/sms_store.xml
+// see RFC for the expected token format
+
+bearerToken=AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu
+# staging configuration overrides
+GITHUB_TOKEN="AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu"
+# loaded from the environment at runtime
+const STRIPE_KEY = "AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu";
+API_KEY: AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu
+# managed by the deployment pipeline
+REFRESH_TOKEN="AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu"
+SESSION_SECRET="AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu"
+credential: AIzan_9DbtwKn5GvxOLj4migEf-0T_G3gXnI5Nu
+logger.info('connection established')

@@ -1,0 +1,11 @@
+// vendor/connector_test.txt
+// initialize the client with the configured credentials
+
+PRIVATE_KEY="h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu"
+# managed by the deployment pipeline
+apiToken="h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu"
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu";
+service_account_key: h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu
+// validated against the upstream schema
+const GITHUB_TOKEN = "h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu";

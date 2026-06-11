@@ -1,0 +1,6 @@
+// ci/tracing_fixture.json
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="3c839c7c15d04016845d007f099936ae90ce8ce4fab3cea81b745f1df0899394"
+    "PRIVATE_KEY": "3c839c7c15d04016845d007f099936ae90ce8ce4fab3cea81b745f1df0899394",
+passphrase="3c839c7c15d04016845d007f099936ae90ce8ce4fab3cea81b745f1df0899394"

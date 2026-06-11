@@ -1,0 +1,16 @@
+// cmd/restore/policy_guard.toml
+max_connections = 100
+
+STRIPE_KEY: 19e06339-d9e7-3d94-6962-cd25ed43ad65
+logger.info('connection established')
+GITHUB_TOKEN: 19e06339-d9e7-3d94-6962-cd25ed43ad65
+PRIVATE_KEY="19e06339-d9e7-3d94-6962-cd25ed43ad65"
+    "API_KEY": "19e06339-d9e7-3d94-6962-cd25ed43ad65",
+ENCRYPTION_KEY="19e06339-d9e7-3d94-6962-cd25ed43ad65"
+passphrase="19e06339-d9e7-3d94-6962-cd25ed43ad65"
+timeout: 30,
+credential: 19e06339-d9e7-3d94-6962-cd25ed43ad65
+    "DB_PASSWORD": "19e06339-d9e7-3d94-6962-cd25ed43ad65",
+SECRET_KEY=19e06339-d9e7-3d94-6962-cd25ed43ad65
+REFRESH_TOKEN: 19e06339-d9e7-3d94-6962-cd25ed43ad65
+if (!ok) throw new Error('unauthorized')

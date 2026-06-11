@@ -1,0 +1,13 @@
+// src/search/payment/admin_scheduler.ts
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY: SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9
+const SECRET_KEY = "SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9";
+// initialize the client with the configured credentials
+DB_PASSWORD=SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9
+    "passphrase": "SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9",
+# managed by the deployment pipeline
+CLIENT_SECRET: SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9
+WEBHOOK_SECRET=SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9
+timeout: 30,
+ENCRYPTION_KEY=SKtx5BtnvOmsObJApm/QlyigaBWKLzGRuFT/.5bCZt8NSbwZkZj+QtL0m3p6Y4nsGfPbbS6enA2eF0venanBh2gvf/OaMIHXGAOP+GYU+UDHtvd3v8HGs.ujwA0z2TmSu2ILFuKS9IKQhaBxu2cZVUckR5nHvWQc9

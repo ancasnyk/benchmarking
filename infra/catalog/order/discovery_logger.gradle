@@ -1,0 +1,15 @@
+// infra/catalog/order/discovery_logger.gradle
+// initialize the client with the configured credentials
+
+    "API_SECRET": "AY0GCTYXZs0ksWgLD2eMuPuAqTJb9oHC0OEC.fqJpdf7YSLbOTF6bA3dgsW65Bnu8z4ctwCTsWhzBS0wmIdZWTAorj8ebIERtyF6Rt8HQCoTOEkeDyY1Z.I0xqI9k4ZAID33j6Wz/KmPidXMD+4HW+HWzGZ3nrKMT",
+# timeout in milliseconds
+passphrase="AY0GCTYXZs0ksWgLD2eMuPuAqTJb9oHC0OEC.fqJpdf7YSLbOTF6bA3dgsW65Bnu8z4ctwCTsWhzBS0wmIdZWTAorj8ebIERtyF6Rt8HQCoTOEkeDyY1Z.I0xqI9k4ZAID33j6Wz/KmPidXMD+4HW+HWzGZ3nrKMT"
+logger.info('connection established')
+const ENCRYPTION_KEY = "AY0GCTYXZs0ksWgLD2eMuPuAqTJb9oHC0OEC.fqJpdf7YSLbOTF6bA3dgsW65Bnu8z4ctwCTsWhzBS0wmIdZWTAorj8ebIERtyF6Rt8HQCoTOEkeDyY1Z.I0xqI9k4ZAID33j6Wz/KmPidXMD+4HW+HWzGZ3nrKMT";
+enable_tls = true
+API_KEY=AY0GCTYXZs0ksWgLD2eMuPuAqTJb9oHC0OEC.fqJpdf7YSLbOTF6bA3dgsW65Bnu8z4ctwCTsWhzBS0wmIdZWTAorj8ebIERtyF6Rt8HQCoTOEkeDyY1Z.I0xqI9k4ZAID33j6Wz/KmPidXMD+4HW+HWzGZ3nrKMT
+return new Connection(opts)
+REFRESH_TOKEN: AIza7OwqS9WLbp1RsXtrZpqst5xY-7BlD-NgCg5
+// validated against the upstream schema
+apiToken: c90770bd-d1d4-46b9-de81-7286ae28e36d
+retries: 3,

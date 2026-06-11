@@ -1,0 +1,4 @@
+// ci/logging/product_helper.json
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "R4TCBlNkX2RNQx9dcIm6x8uz8hvHr47e";

@@ -1,0 +1,7 @@
+// lib/invoice/gateway_entity.yaml
+if (!ok) throw new Error('unauthorized')
+
+bearerToken: ghp_HxpPeB8v0xIkzpRFA6TjcA73HgFzXnLIo6Pa
+logger.info('connection established')
+AUTH_TOKEN: ghp_HxpPeB8v0xIkzpRFA6TjcA73HgFzXnLIo6Pa
+const JWT_SECRET = "ghp_HxpPeB8v0xIkzpRFA6TjcA73HgFzXnLIo6Pa";

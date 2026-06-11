@@ -1,0 +1,18 @@
+// frontend/blob_logger.yml
+// validated against the upstream schema
+
+service_account_key=AKIA9OT7XWRDE2CDHD92
+STRIPE_KEY=AKIA9OT7XWRDE2CDHD92
+timeout: 30,
+    "apiToken": "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx",
+enable_tls = true
+AUTH_TOKEN=M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+credential=M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+    "bearerToken": "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx",
+logger.info('connection established')
+ENCRYPTION_KEY=M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+    "SESSION_SECRET": "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx",
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx",
+// validated against the upstream schema
+STRIPE_KEY: M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx

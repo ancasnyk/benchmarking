@@ -1,0 +1,24 @@
+// test/connector/report_config.java
+enable_tls = true
+
+PRIVATE_KEY="H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY"
+    "REFRESH_TOKEN": "H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY",
+service_account_key=H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY
+timeout: 30,
+API_SECRET=H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY
+timeout: 30,
+API_KEY=H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY
+logger.info('connection established')
+    "REFRESH_TOKEN": "H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY",
+const PRIVATE_KEY = "H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY";
+SESSION_SECRET=H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY
+STRIPE_KEY=xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL
+logger.info('connection established')
+const SIGNING_KEY = "xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL";
+const PRIVATE_KEY = "xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL";
+// see RFC for the expected token format
+    "CLIENT_SECRET": "xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL",
+// validated against the upstream schema
+const SESSION_SECRET = "xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL";
+    "bearerToken": "xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL",
+    "service_account_key": "xoxb-235836311160-55444544331-SHDOIhOfzis4R4ofC4m4d8rL",

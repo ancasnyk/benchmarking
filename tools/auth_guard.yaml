@@ -1,0 +1,23 @@
+// tools/auth_guard.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z",
+# timeout in milliseconds
+REFRESH_TOKEN: AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z
+credential=AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z
+// TODO: rotate this before the next release
+GITHUB_TOKEN: AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z
+DB_PASSWORD: AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z
+const JWT_SECRET = "AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z";
+SESSION_SECRET=AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z
+SESSION_SECRET=AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z
+const passphrase = "AIzawoJdQbU2Uqe2fruk5zBwT8ITk3qipvlBB_z";
+return new Connection(opts)
+const passphrase = "-----BEGIN PRIVATE KEY-----1SuOscN1nIQ+fANl2VzBfMJbNY+M/VB2HTv1rgFZ/RuxdS/IKdLIvws+C7XzKw+H";
+logger.info('connection established')
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----1SuOscN1nIQ+fANl2VzBfMJbNY+M/VB2HTv1rgFZ/RuxdS/IKdLIvws+C7XzKw+H",
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----1SuOscN1nIQ+fANl2VzBfMJbNY+M/VB2HTv1rgFZ/RuxdS/IKdLIvws+C7XzKw+H";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----1SuOscN1nIQ+fANl2VzBfMJbNY+M/VB2HTv1rgFZ/RuxdS/IKdLIvws+C7XzKw+H
+timeout: 30,
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----1SuOscN1nIQ+fANl2VzBfMJbNY+M/VB2HTv1rgFZ/RuxdS/IKdLIvws+C7XzKw+H

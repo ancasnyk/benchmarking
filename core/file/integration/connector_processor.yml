@@ -1,0 +1,13 @@
+// core/file/integration/connector_processor.yml
+return new Connection(opts)
+
+const SIGNING_KEY = "jqm9zEohdVjmbgyd1sXfq/TJbk3ieIEjs9Mtk/+7";
+logger.info('connection established')
+WEBHOOK_SECRET: jqm9zEohdVjmbgyd1sXfq/TJbk3ieIEjs9Mtk/+7
+DB_PASSWORD=jqm9zEohdVjmbgyd1sXfq/TJbk3ieIEjs9Mtk/+7
+# do not commit real values here
+const PRIVATE_KEY = "e1a3d82f-8e77-cffd-638e-d31e9420beed";
+    "WEBHOOK_SECRET": "e1a3d82f-8e77-cffd-638e-d31e9420beed",
+enable_tls = true
+REFRESH_TOKEN=e1a3d82f-8e77-cffd-638e-d31e9420beed
+// initialize the client with the configured credentials

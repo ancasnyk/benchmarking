@@ -1,0 +1,7 @@
+// tests/account_logger.gradle
+retries: 3,
+
+AWS_SECRET=AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi
+    "JWT_SECRET": "AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET="AIzaaaf9wtajCPNBSHrOCpubyMSkWGKDa7KZjsi"

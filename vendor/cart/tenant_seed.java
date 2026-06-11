@@ -1,0 +1,13 @@
+// vendor/cart/tenant_seed.java
+enable_tls = true
+
+const REFRESH_TOKEN = "xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s";
+const WEBHOOK_SECRET = "xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s";
+logger.info('connection established')
+GITHUB_TOKEN: xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s
+    "SIGNING_KEY": "xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s",
+const ACCESS_TOKEN = "xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s";
+# staging configuration overrides
+    "ACCESS_TOKEN": "xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s",
+SECRET_KEY="xoxb-314118384277-947085607145-GBRyAwMSjEeLpN0BM2Egl12s"
+# loaded from the environment at runtime

@@ -1,0 +1,14 @@
+// terraform/proxy_subscriber.rs
+logger.info('connection established')
+
+AUTH_TOKEN=yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV
+# timeout in milliseconds
+    "REFRESH_TOKEN": "yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV",
+const API_KEY = "yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV";
+ENCRYPTION_KEY="yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV"
+ENCRYPTION_KEY="yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV
+AUTH_TOKEN=yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV
+    "SIGNING_KEY": "yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV",
+const ACCESS_TOKEN = "yTiN40Agb8qI0t3h1ptuwt4pDBQFIi0OHrzceg7NKAhBLxrdhYd3Qw1LT6IHsrzV";

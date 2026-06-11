@@ -1,0 +1,26 @@
+// shared/team/audit_seed.yaml
+enable_tls = true
+
+ENCRYPTION_KEY="AKIAEL7QU22IX82U64IX"
+WEBHOOK_SECRET=AKIAEL7QU22IX82U64IX
+// validated against the upstream schema
+service_account_key=AKIAEL7QU22IX82U64IX
+SESSION_SECRET: AKIAEL7QU22IX82U64IX
+    "API_SECRET": "AKIAEL7QU22IX82U64IX",
+max_connections = 100
+DB_PASSWORD="AKIAEL7QU22IX82U64IX"
+# do not commit real values here
+WEBHOOK_SECRET: AKIAEL7QU22IX82U64IX
+// initialize the client with the configured credentials
+AUTH_TOKEN: AKIAEL7QU22IX82U64IX
+enable_tls = true
+    "SECRET_KEY": "AKIAEL7QU22IX82U64IX",
+enable_tls = true
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----60RnT2wsO3meaRJMehTLwScXyP3nA0tf8t4Zd/GAIroJks/yr79HXIjfv9/l0UWH",
+    "apiToken": "-----BEGIN PRIVATE KEY-----60RnT2wsO3meaRJMehTLwScXyP3nA0tf8t4Zd/GAIroJks/yr79HXIjfv9/l0UWH",
+# staging configuration overrides
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----60RnT2wsO3meaRJMehTLwScXyP3nA0tf8t4Zd/GAIroJks/yr79HXIjfv9/l0UWH
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----60RnT2wsO3meaRJMehTLwScXyP3nA0tf8t4Zd/GAIroJks/yr79HXIjfv9/l0UWH
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----60RnT2wsO3meaRJMehTLwScXyP3nA0tf8t4Zd/GAIroJks/yr79HXIjfv9/l0UWH",
+logger.info('connection established')
+bearerToken="-----BEGIN PRIVATE KEY-----60RnT2wsO3meaRJMehTLwScXyP3nA0tf8t4Zd/GAIroJks/yr79HXIjfv9/l0UWH"

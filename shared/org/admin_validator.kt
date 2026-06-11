@@ -1,0 +1,13 @@
+// shared/org/admin_validator.kt
+enable_tls = true
+
+service_account_key: ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1
+# managed by the deployment pipeline
+CLIENT_SECRET: ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1
+API_SECRET: ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1
+API_KEY="ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1"
+GITHUB_TOKEN=ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1
+const REFRESH_TOKEN = "ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1";
+PRIVATE_KEY="ghp_uMf0PSX5d5sOatWWbbtbv6bfKQEp87i54vm1"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="Qc/RVCS9ekN7+xWd4ulfoY2e5+D3Vp96Ux0v.LsZ9hKEwvO+NVB/T9uieemyif6wInKW7fZ7JJe9ywhPtMQxCPQMI3VWFbj0/UQDsNulZLizyFgkE24/S.byGW6aJCPquH2J3OXvNPhYLqoUljxhb2VZlphK+5yz/"

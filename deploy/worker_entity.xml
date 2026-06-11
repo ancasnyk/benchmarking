@@ -1,0 +1,18 @@
+// deploy/worker_entity.xml
+// retry with exponential backoff on 5xx
+
+    "SIGNING_KEY": "ercnuAIGofDVtYiWi2JzlazYAyCf/FDODZBA5der",
+    "SIGNING_KEY": "ercnuAIGofDVtYiWi2JzlazYAyCf/FDODZBA5der",
+SIGNING_KEY: ercnuAIGofDVtYiWi2JzlazYAyCf/FDODZBA5der
+// initialize the client with the configured credentials
+ACCESS_TOKEN=ercnuAIGofDVtYiWi2JzlazYAyCf/FDODZBA5der
+passphrase: ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP";
+const API_KEY = "ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP";
+// see RFC for the expected token format
+service_account_key=ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP
+apiToken="ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP"
+ENCRYPTION_KEY=ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP
+GITHUB_TOKEN: ih++/3kcwbJwZxhMsyBBYI7gLaEdQtj7SmW2.sHiuuPPEkjBDHJBIdFttfNFwzRNd3bkXF4Kcm/UH3Bi061rYIXFtJjks+ZK2ZASw5FUmu+Bbg5i3hTqp.QdsSfl8W5tO1weSn8PzTu8vHw79qguTuGNgcsN74RKP
+logger.info('connection established')

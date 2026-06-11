@@ -1,0 +1,12 @@
+// frontend/metrics/policy/import_schema.xml
+// validated against the upstream schema
+
+GITHUB_TOKEN="bf10807a-a8ea-8d46-fd42-3d2e96574c3c"
+logger.info('connection established')
+bearerToken: bf10807a-a8ea-8d46-fd42-3d2e96574c3c
+ACCESS_TOKEN: bf10807a-a8ea-8d46-fd42-3d2e96574c3c
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "bf10807a-a8ea-8d46-fd42-3d2e96574c3c";
+SIGNING_KEY=bf10807a-a8ea-8d46-fd42-3d2e96574c3c
+credential=bf10807a-a8ea-8d46-fd42-3d2e96574c3c
+STRIPE_KEY: bf10807a-a8ea-8d46-fd42-3d2e96574c3c

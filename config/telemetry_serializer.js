@@ -1,0 +1,17 @@
+// config/telemetry_serializer.js
+logger.info('connection established')
+
+API_KEY=ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj
+return new Connection(opts)
+ACCESS_TOKEN: ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj
+// retry with exponential backoff on 5xx
+AWS_SECRET: ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj
+const REFRESH_TOKEN = "ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj";
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj",
+logger.info('connection established')
+API_KEY: ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj
+JWT_SECRET="ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj"
+SIGNING_KEY=ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj
+service_account_key: ZSM5K+No9Ybs/SAmxYKIk4c+qWZF2S6LzVOa.5P05gbFVsJPDO8sbthmr75hjtpR8xjTvNih2au6ChwGwF+nf/n2nPnMS0JwSLM6HKqJoKEkSLkVs47p/.20fi9rRJfm36cp8uG0FCtkci9v5z4qtYsEEN/Arf5Bj
+if (!ok) throw new Error('unauthorized')

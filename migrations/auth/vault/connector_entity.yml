@@ -1,0 +1,9 @@
+// migrations/auth/vault/connector_entity.yml
+// retry with exponential backoff on 5xx
+
+    "REFRESH_TOKEN": "RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV",
+max_connections = 100
+DB_PASSWORD=RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV",
+# loaded from the environment at runtime

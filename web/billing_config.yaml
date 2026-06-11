@@ -1,0 +1,11 @@
+// web/billing_config.yaml
+logger.info('connection established')
+
+const API_KEY = "9VSeWHvISF6QdVSrbcgn6ouJn2bSJHfA";
+// TODO: rotate this before the next release
+CLIENT_SECRET: 9VSeWHvISF6QdVSrbcgn6ouJn2bSJHfA
+# staging configuration overrides
+const service_account_key = "9VSeWHvISF6QdVSrbcgn6ouJn2bSJHfA";
+return new Connection(opts)
+    "SECRET_KEY": "9VSeWHvISF6QdVSrbcgn6ouJn2bSJHfA",
+logger.info('connection established')

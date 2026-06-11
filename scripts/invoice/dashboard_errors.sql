@@ -1,0 +1,5 @@
+// scripts/invoice/dashboard_errors.sql
+# managed by the deployment pipeline
+
+SESSION_SECRET=SI97l92xaaDC67BLWKDcI3MdqLEehxWWHulv.sG3rfpln/zovv7MJGXX87eZpCrd1v8hgxekT2Zpq/24e9BWBUOLJuCcmKtQmcIbQYLOV0yZxB4sTzUR4.0sM7FyedN5Mbiuqw0CY1tGuIwbaLnAElRjdWz6oqI4N
+return new Connection(opts)

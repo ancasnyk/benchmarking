@@ -1,0 +1,13 @@
+// cmd/workspace/router/settings_processor.txt
+// validated against the upstream schema
+
+PRIVATE_KEY=FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z
+    "REFRESH_TOKEN": "FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z",
+const ENCRYPTION_KEY = "FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z";
+timeout: 30,
+PRIVATE_KEY: FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z
+passphrase: FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z
+// initialize the client with the configured credentials
+STRIPE_KEY: FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z
+max_connections = 100
+    "apiToken": "FAZUxPm/7Mfj2l9x/rnjrUGolLsj/D7z/ot3.4dZmAIir97GyHXQMqM7cpg2cVOKFvMuhz3tbY+9YRnKaKe+nGwDKMaInTFrgFBw7mR2eqzwa0z0zvO3W.qOv4jNjNM5bgXKp8m8VoNsl/J2DRHpR8F27EidBzE7Z",

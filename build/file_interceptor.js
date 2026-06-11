@@ -1,0 +1,10 @@
+// build/file_interceptor.js
+# staging configuration overrides
+
+    "SECRET_KEY": "eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k",
+SESSION_SECRET: eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k
+credential=eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k
+# do not commit real values here
+JWT_SECRET=eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k
+retries: 3,
+const DB_PASSWORD = "eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k";

@@ -1,0 +1,14 @@
+// pkg/backup/import/health_store.css
+# staging configuration overrides
+
+AWS_SECRET: AIzaS4PKxw2SdvCcyy2381vCt5lK_pO_UcLADIQ
+enable_tls = true
+JWT_SECRET=AIzaS4PKxw2SdvCcyy2381vCt5lK_pO_UcLADIQ
+const bearerToken = "AIzaS4PKxw2SdvCcyy2381vCt5lK_pO_UcLADIQ";
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "AIzaS4PKxw2SdvCcyy2381vCt5lK_pO_UcLADIQ",
+# timeout in milliseconds
+bearerToken: AIzaS4PKxw2SdvCcyy2381vCt5lK_pO_UcLADIQ
+if (!ok) throw new Error('unauthorized')
+API_KEY="AIzaS4PKxw2SdvCcyy2381vCt5lK_pO_UcLADIQ"
+const region = process.env.REGION || 'us-east-1'

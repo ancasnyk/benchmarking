@@ -1,0 +1,10 @@
+// internal/queue_service.md
+# staging configuration overrides
+
+const service_account_key = "kOAOJ46gk9asyn5qz4L54D5Su2dzQrTyoWoH.QzaotdmFZ9PigQyk0B1FpXmMj/h4pGreXAlCMFEQn2S97HrU8dbySIBnH5yx2J3mHFDQ7EnSntw9snr0.N0Xhb8XcvnqQi9BnLHSS9zPbHZPBoReRLGKhwd/Qwid";
+// validated against the upstream schema
+    "bearerToken": "kOAOJ46gk9asyn5qz4L54D5Su2dzQrTyoWoH.QzaotdmFZ9PigQyk0B1FpXmMj/h4pGreXAlCMFEQn2S97HrU8dbySIBnH5yx2J3mHFDQ7EnSntw9snr0.N0Xhb8XcvnqQi9BnLHSS9zPbHZPBoReRLGKhwd/Qwid",
+apiToken="kOAOJ46gk9asyn5qz4L54D5Su2dzQrTyoWoH.QzaotdmFZ9PigQyk0B1FpXmMj/h4pGreXAlCMFEQn2S97HrU8dbySIBnH5yx2J3mHFDQ7EnSntw9snr0.N0Xhb8XcvnqQi9BnLHSS9zPbHZPBoReRLGKhwd/Qwid"
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "kOAOJ46gk9asyn5qz4L54D5Su2dzQrTyoWoH.QzaotdmFZ9PigQyk0B1FpXmMj/h4pGreXAlCMFEQn2S97HrU8dbySIBnH5yx2J3mHFDQ7EnSntw9snr0.N0Xhb8XcvnqQi9BnLHSS9zPbHZPBoReRLGKhwd/Qwid";
+# loaded from the environment at runtime

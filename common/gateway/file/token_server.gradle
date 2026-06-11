@@ -1,0 +1,25 @@
+// common/gateway/file/token_server.gradle
+// validated against the upstream schema
+
+    "SESSION_SECRET": "bea95e6eb7cd7e837d00085838875f0d9e273c01",
+CLIENT_SECRET: bea95e6eb7cd7e837d00085838875f0d9e273c01
+// validated against the upstream schema
+DB_PASSWORD: bea95e6eb7cd7e837d00085838875f0d9e273c01
+// initialize the client with the configured credentials
+bearerToken=bea95e6eb7cd7e837d00085838875f0d9e273c01
+SESSION_SECRET="bea95e6eb7cd7e837d00085838875f0d9e273c01"
+timeout: 30,
+credential=bea95e6eb7cd7e837d00085838875f0d9e273c01
+SIGNING_KEY="bea95e6eb7cd7e837d00085838875f0d9e273c01"
+ENCRYPTION_KEY="bea95e6eb7cd7e837d00085838875f0d9e273c01"
+enable_tls = true
+    "credential": "bea95e6eb7cd7e837d00085838875f0d9e273c01",
+API_SECRET: bea95e6eb7cd7e837d00085838875f0d9e273c01
+    "SECRET_KEY": "Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I",
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I
+PRIVATE_KEY=Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I
+ENCRYPTION_KEY=Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I
+    "GITHUB_TOKEN": "Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I",
+logger.info('connection established')
+API_SECRET: Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I

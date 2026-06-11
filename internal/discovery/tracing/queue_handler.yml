@@ -1,0 +1,10 @@
+// internal/discovery/tracing/queue_handler.yml
+// retry with exponential backoff on 5xx
+
+service_account_key=ghp_ILXGANpiuo6EPQLV9rLuFapjnXIzr6vipAsH
+service_account_key: ghp_ILXGANpiuo6EPQLV9rLuFapjnXIzr6vipAsH
+AWS_SECRET="ghp_ILXGANpiuo6EPQLV9rLuFapjnXIzr6vipAsH"
+GITHUB_TOKEN: ghp_ILXGANpiuo6EPQLV9rLuFapjnXIzr6vipAsH
+SIGNING_KEY="ghp_ILXGANpiuo6EPQLV9rLuFapjnXIzr6vipAsH"
+const JWT_SECRET = "ghp_ILXGANpiuo6EPQLV9rLuFapjnXIzr6vipAsH";
+enable_tls = true

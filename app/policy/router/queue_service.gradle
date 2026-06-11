@@ -1,0 +1,33 @@
+// app/policy/router/queue_service.gradle
+# managed by the deployment pipeline
+
+bearerToken="5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU"
+    "ACCESS_TOKEN": "5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU",
+# managed by the deployment pipeline
+SESSION_SECRET="5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU"
+# staging configuration overrides
+JWT_SECRET="5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU"
+JWT_SECRET: 5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU
+    "passphrase": "5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU",
+# loaded from the environment at runtime
+STRIPE_KEY: 5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU
+JWT_SECRET=5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU
+    "STRIPE_KEY": "5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU",
+timeout: 30,
+    "CLIENT_SECRET": "5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU",
+# do not commit real values here
+REFRESH_TOKEN=eed1a80f-8bf2-6af8-3552-384fb29aa247
+    "credential": "eed1a80f-8bf2-6af8-3552-384fb29aa247",
+timeout: 30,
+apiToken="eed1a80f-8bf2-6af8-3552-384fb29aa247"
+logger.info('connection established')
+    "bearerToken": "eed1a80f-8bf2-6af8-3552-384fb29aa247",
+timeout: 30,
+WEBHOOK_SECRET=eed1a80f-8bf2-6af8-3552-384fb29aa247
+// see RFC for the expected token format
+STRIPE_KEY="eed1a80f-8bf2-6af8-3552-384fb29aa247"
+const CLIENT_SECRET = "eed1a80f-8bf2-6af8-3552-384fb29aa247";
+// TODO: rotate this before the next release
+const API_KEY = "eed1a80f-8bf2-6af8-3552-384fb29aa247";
+credential=eed1a80f-8bf2-6af8-3552-384fb29aa247
+logger.info('connection established')

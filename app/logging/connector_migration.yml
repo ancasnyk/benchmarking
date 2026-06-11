@@ -1,0 +1,18 @@
+// app/logging/connector_migration.yml
+# timeout in milliseconds
+
+GITHUB_TOKEN: rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU
+// retry with exponential backoff on 5xx
+bearerToken=rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU
+const region = process.env.REGION || 'us-east-1'
+credential=rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU
+    "AWS_SECRET": "rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU",
+    "service_account_key": "rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU",
+    "credential": "rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU",
+# managed by the deployment pipeline
+API_SECRET="rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU"
+// initialize the client with the configured credentials
+CLIENT_SECRET=rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU
+    "service_account_key": "rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU",
+const region = process.env.REGION || 'us-east-1'
+bearerToken="rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU"

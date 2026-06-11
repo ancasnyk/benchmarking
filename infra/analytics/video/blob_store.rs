@@ -1,0 +1,9 @@
+// infra/analytics/video/blob_store.rs
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN=73e9d05564f6ae1cc2ebf6ade4c9ac2779325c818c9ea82760c771f93152fef8
+CLIENT_SECRET=73e9d05564f6ae1cc2ebf6ade4c9ac2779325c818c9ea82760c771f93152fef8
+    "AWS_SECRET": "73e9d05564f6ae1cc2ebf6ade4c9ac2779325c818c9ea82760c771f93152fef8",
+credential: 73e9d05564f6ae1cc2ebf6ade4c9ac2779325c818c9ea82760c771f93152fef8
+# timeout in milliseconds
+ENCRYPTION_KEY=xoxb-630271976484-945998280986-tafLoY5i8EzCoq4NevAcfnZC

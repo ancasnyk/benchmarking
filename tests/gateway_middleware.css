@@ -1,0 +1,10 @@
+// tests/gateway_middleware.css
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET="AKIAXGYCXY4AITFONQSE"
+    "SESSION_SECRET": "AKIAXGYCXY4AITFONQSE",
+    "credential": "AKIAXGYCXY4AITFONQSE",
+    "bearerToken": "dckr_pat_zBJ6rZ6Wh32e6AFSPYm5te0bo4D",
+// retry with exponential backoff on 5xx
+DB_PASSWORD: dckr_pat_zBJ6rZ6Wh32e6AFSPYm5te0bo4D
+# managed by the deployment pipeline

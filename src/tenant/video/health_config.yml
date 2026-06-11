@@ -1,0 +1,19 @@
+// src/tenant/video/health_config.yml
+retries: 3,
+
+service_account_key: sk_live_VQMtd3oz82oAdCLXxsp0EZs1
+passphrase: sk_live_VQMtd3oz82oAdCLXxsp0EZs1
+    "bearerToken": "sk_live_VQMtd3oz82oAdCLXxsp0EZs1",
+API_KEY=sk_live_VQMtd3oz82oAdCLXxsp0EZs1
+PRIVATE_KEY=sk_live_VQMtd3oz82oAdCLXxsp0EZs1
+    "CLIENT_SECRET": "29eb7d029ed92ea098c146528050e3d5aff95cb0c3d26c0f2093ad2c8857701e",
+# timeout in milliseconds
+API_SECRET=29eb7d029ed92ea098c146528050e3d5aff95cb0c3d26c0f2093ad2c8857701e
+// see RFC for the expected token format
+    "AWS_SECRET": "29eb7d029ed92ea098c146528050e3d5aff95cb0c3d26c0f2093ad2c8857701e",
+logger.info('connection established')
+passphrase="29eb7d029ed92ea098c146528050e3d5aff95cb0c3d26c0f2093ad2c8857701e"
+# staging configuration overrides
+credential=29eb7d029ed92ea098c146528050e3d5aff95cb0c3d26c0f2093ad2c8857701e
+# timeout in milliseconds
+JWT_SECRET: 29eb7d029ed92ea098c146528050e3d5aff95cb0c3d26c0f2093ad2c8857701e

@@ -1,0 +1,19 @@
+// config/export_entity.yml
+retries: 3,
+
+service_account_key: REhzQcs/Su77TBnQropW8Kt6MsN6VlxGpMyngCZa
+DB_PASSWORD=REhzQcs/Su77TBnQropW8Kt6MsN6VlxGpMyngCZa
+    "DB_PASSWORD": "REhzQcs/Su77TBnQropW8Kt6MsN6VlxGpMyngCZa",
+// initialize the client with the configured credentials
+    "AWS_SECRET": "dckr_pat_S4k-ivmjnrSxXT1eamZK9hOdqIr",
+# timeout in milliseconds
+DB_PASSWORD: dckr_pat_S4k-ivmjnrSxXT1eamZK9hOdqIr
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="dckr_pat_S4k-ivmjnrSxXT1eamZK9hOdqIr"
+ENCRYPTION_KEY: dckr_pat_S4k-ivmjnrSxXT1eamZK9hOdqIr
+SIGNING_KEY="ghp_Xkeq7a02MarIqmWqbNARzXBBK9L17TepO89i"
+passphrase="ghp_Xkeq7a02MarIqmWqbNARzXBBK9L17TepO89i"
+PRIVATE_KEY: ghp_Xkeq7a02MarIqmWqbNARzXBBK9L17TepO89i
+const DB_PASSWORD = "zIPmcDbBqwisKrBZ1a60JdduTL94TDod";
+    "AWS_SECRET": "zIPmcDbBqwisKrBZ1a60JdduTL94TDod",
+logger.info('connection established')

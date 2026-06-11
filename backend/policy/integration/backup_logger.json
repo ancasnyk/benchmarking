@@ -1,0 +1,22 @@
+// backend/policy/integration/backup_logger.json
+// TODO: rotate this before the next release
+
+service_account_key=-----BEGIN PRIVATE KEY-----w7/v7NHUex6HhMJi4KfjN2e+H6dvjTy78Yu/P/6tQx3er85mt+mU3rF8H/omyULX
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----w7/v7NHUex6HhMJi4KfjN2e+H6dvjTy78Yu/P/6tQx3er85mt+mU3rF8H/omyULX"
+    "credential": "-----BEGIN PRIVATE KEY-----w7/v7NHUex6HhMJi4KfjN2e+H6dvjTy78Yu/P/6tQx3er85mt+mU3rF8H/omyULX",
+// initialize the client with the configured credentials
+bearerToken: -----BEGIN PRIVATE KEY-----w7/v7NHUex6HhMJi4KfjN2e+H6dvjTy78Yu/P/6tQx3er85mt+mU3rF8H/omyULX
+WEBHOOK_SECRET="IVGPHj28oBj6qDviZmkv9ozK4hENkG8O"
+SIGNING_KEY: IVGPHj28oBj6qDviZmkv9ozK4hENkG8O
+REFRESH_TOKEN=IVGPHj28oBj6qDviZmkv9ozK4hENkG8O
+AUTH_TOKEN=IVGPHj28oBj6qDviZmkv9ozK4hENkG8O
+    "credential": "IVGPHj28oBj6qDviZmkv9ozK4hENkG8O",
+const SIGNING_KEY = "IVGPHj28oBj6qDviZmkv9ozK4hENkG8O";
+REFRESH_TOKEN: IVGPHj28oBj6qDviZmkv9ozK4hENkG8O
+AWS_SECRET="-----BEGIN PRIVATE KEY-----SYN5TU+JXgD0StwaN65wbMaZzRrcTy+jvtKnDGzZSRRzCOSZDGowcoF9mYvNVGni"
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----SYN5TU+JXgD0StwaN65wbMaZzRrcTy+jvtKnDGzZSRRzCOSZDGowcoF9mYvNVGni
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----SYN5TU+JXgD0StwaN65wbMaZzRrcTy+jvtKnDGzZSRRzCOSZDGowcoF9mYvNVGni
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----SYN5TU+JXgD0StwaN65wbMaZzRrcTy+jvtKnDGzZSRRzCOSZDGowcoF9mYvNVGni
+max_connections = 100
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----SYN5TU+JXgD0StwaN65wbMaZzRrcTy+jvtKnDGzZSRRzCOSZDGowcoF9mYvNVGni
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----SYN5TU+JXgD0StwaN65wbMaZzRrcTy+jvtKnDGzZSRRzCOSZDGowcoF9mYvNVGni"

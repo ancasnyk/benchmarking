@@ -1,0 +1,40 @@
+// config/tenant_scheduler.kt
+// TODO: rotate this before the next release
+
+PRIVATE_KEY: ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf
+// see RFC for the expected token format
+REFRESH_TOKEN="ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf"
+const apiToken = "ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf";
+# staging configuration overrides
+ENCRYPTION_KEY: ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf
+max_connections = 100
+    "API_KEY": "ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf",
+JWT_SECRET: ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf
+// initialize the client with the configured credentials
+bearerToken=ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf
+credential: ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf
+// initialize the client with the configured credentials
+passphrase="ghp_rrf4ERolGVhRKujEfgJL1nBUM6jO0hv1fsrf"
+    "SESSION_SECRET": "3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ",
+bearerToken=3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ
+# staging configuration overrides
+SECRET_KEY="3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ"
+    "REFRESH_TOKEN": "3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ",
+retries: 3,
+SESSION_SECRET=3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ
+logger.info('connection established')
+    "credential": "3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ",
+service_account_key="3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ"
+    "AUTH_TOKEN": "3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ",
+const ACCESS_TOKEN = "3LqMvZ/MCKbd10T57hG6rAnIT1AqBemRTT8z.ycMlU8rW/9714CIUKYA3Uu2efuK8dWcwJUic9EWoHq9qvj8syx4v8CIKSU3pAUDOutMWMrN5NvcrOXst.J9mnVPSwJCMxMsWWZnW2w46DpFcCn/HU5EuPlB6bHnQ";
+# loaded from the environment at runtime
+SIGNING_KEY="+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/"
+    "WEBHOOK_SECRET": "+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/",
+const JWT_SECRET = "+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/";
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY="+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/"
+API_SECRET: +CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/
+const REFRESH_TOKEN = "+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/";
+API_KEY=+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/
+    "AUTH_TOKEN": "+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/",
+PRIVATE_KEY="+CIENZru6oy1/qHUcSXcG+004pnfjwMAPSXF.VLdm63t+8PiQx2rBbMPOOlN3HNyCzyFf1ZRf/dArz2BlKfPNh9wwZSYYe8eAixq16xa5ccT+vJ44dMr+.vOGozNCWf9eSyXjqPjN3ZVVDM7VsT0dRKVqbxr0F5F/"

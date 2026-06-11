@@ -1,0 +1,17 @@
+// handlers/sync/session_seed.css
+# managed by the deployment pipeline
+
+service_account_key=-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V
+AWS_SECRET="-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V"
+// retry with exponential backoff on 5xx
+    "credential": "-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V",
+    "REFRESH_TOKEN": "dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG",
+SECRET_KEY="dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG"
+    "passphrase": "dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG",
+max_connections = 100
+REFRESH_TOKEN=dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG
+    "PRIVATE_KEY": "dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG",
+WEBHOOK_SECRET=dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG
+retries: 3,
+REFRESH_TOKEN=dckr_pat_Q3p6HzZGAfLAzxTkZXc_g9XEARG
+// initialize the client with the configured credentials

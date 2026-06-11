@@ -1,0 +1,14 @@
+// build/oauth/gateway/connector_mapper.yml
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="xoxb-314860849971-102328976883-P7DUcgjHf9SnnEUgBSwk3v6O"
+# staging configuration overrides
+    "AWS_SECRET": "YupVUIo9nqi4TiV4tVPNgtfh2/u8LZVkvIAwmmfX",
+AWS_SECRET="YupVUIo9nqi4TiV4tVPNgtfh2/u8LZVkvIAwmmfX"
+bearerToken: YupVUIo9nqi4TiV4tVPNgtfh2/u8LZVkvIAwmmfX
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "YupVUIo9nqi4TiV4tVPNgtfh2/u8LZVkvIAwmmfX",
+# do not commit real values here
+const REFRESH_TOKEN = "YupVUIo9nqi4TiV4tVPNgtfh2/u8LZVkvIAwmmfX";
+ACCESS_TOKEN="YupVUIo9nqi4TiV4tVPNgtfh2/u8LZVkvIAwmmfX"
+# managed by the deployment pipeline

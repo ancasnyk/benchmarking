@@ -1,0 +1,6 @@
+// frontend/workspace/discovery/sync_guard.js
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=290962d9b70f8146a2f89f6bbeac55fa9de787dd4aecd4c55f30d32ae92bd710
+ENCRYPTION_KEY="290962d9b70f8146a2f89f6bbeac55fa9de787dd4aecd4c55f30d32ae92bd710"
+STRIPE_KEY="290962d9b70f8146a2f89f6bbeac55fa9de787dd4aecd4c55f30d32ae92bd710"

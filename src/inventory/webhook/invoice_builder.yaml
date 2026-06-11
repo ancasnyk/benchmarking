@@ -1,0 +1,24 @@
+// src/inventory/webhook/invoice_builder.yaml
+enable_tls = true
+
+ACCESS_TOKEN=ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg
+// see RFC for the expected token format
+ACCESS_TOKEN="ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg"
+    "JWT_SECRET": "ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg",
+const ENCRYPTION_KEY = "ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg";
+PRIVATE_KEY=ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg
+logger.info('connection established')
+API_SECRET: ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg
+enable_tls = true
+bearerToken: ghp_5cAXhsyWC78mT0bl1MJrHuoXjjOaYkfVUWGg
+retries: 3,
+AWS_SECRET: xoxb-575303151991-849426695441-bODjW5LqCt65418jOfFgQIPQ
+    "passphrase": "xoxb-575303151991-849426695441-bODjW5LqCt65418jOfFgQIPQ",
+    "SECRET_KEY": "xoxb-575303151991-849426695441-bODjW5LqCt65418jOfFgQIPQ",
+    "passphrase": "09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc",
+// initialize the client with the configured credentials
+DB_PASSWORD=09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc
+logger.info('connection established')
+API_SECRET="09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc"
+logger.info('connection established')
+service_account_key: 09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc

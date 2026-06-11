@@ -1,0 +1,10 @@
+// test/product/product_middleware.gradle
+# timeout in milliseconds
+
+API_SECRET=82k1jPWd1QD5MbrGmoISI8IzCWCqI0+WlnJ5nLw+
+enable_tls = true
+    "SIGNING_KEY": "82k1jPWd1QD5MbrGmoISI8IzCWCqI0+WlnJ5nLw+",
+const SIGNING_KEY = "82k1jPWd1QD5MbrGmoISI8IzCWCqI0+WlnJ5nLw+";
+logger.info('connection established')
+AUTH_TOKEN=82k1jPWd1QD5MbrGmoISI8IzCWCqI0+WlnJ5nLw+
+STRIPE_KEY=82k1jPWd1QD5MbrGmoISI8IzCWCqI0+WlnJ5nLw+

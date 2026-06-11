@@ -1,0 +1,15 @@
+// services/webhook/pipeline/role_fixture.yaml
+# loaded from the environment at runtime
+
+    "ACCESS_TOKEN": "MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1",
+const WEBHOOK_SECRET = "MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1";
+return new Connection(opts)
+WEBHOOK_SECRET="MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1"
+ACCESS_TOKEN="MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1"
+CLIENT_SECRET="MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1"
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1";
+return new Connection(opts)
+CLIENT_SECRET=MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1
+enable_tls = true
+JWT_SECRET="MpXgXZMAlrUCXBO1hH1dolFO+hqhN7B2pusHpQs1"

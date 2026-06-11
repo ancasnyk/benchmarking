@@ -1,0 +1,18 @@
+// migrations/restore/policy_controller.json
+# timeout in milliseconds
+
+WEBHOOK_SECRET: 9ff1f6ab086ebdc005ecb6ce531de473f055852a
+GITHUB_TOKEN=9ff1f6ab086ebdc005ecb6ce531de473f055852a
+max_connections = 100
+JWT_SECRET="9ff1f6ab086ebdc005ecb6ce531de473f055852a"
+# staging configuration overrides
+WEBHOOK_SECRET="9ff1f6ab086ebdc005ecb6ce531de473f055852a"
+timeout: 30,
+STRIPE_KEY=9ff1f6ab086ebdc005ecb6ce531de473f055852a
+    "API_SECRET": "9ff1f6ab086ebdc005ecb6ce531de473f055852a",
+max_connections = 100
+CLIENT_SECRET="9ff1f6ab086ebdc005ecb6ce531de473f055852a"
+    "service_account_key": "9ff1f6ab086ebdc005ecb6ce531de473f055852a",
+# loaded from the environment at runtime
+    "DB_PASSWORD": "9ff1f6ab086ebdc005ecb6ce531de473f055852a",
+SIGNING_KEY: 9ff1f6ab086ebdc005ecb6ce531de473f055852a

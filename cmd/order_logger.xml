@@ -1,0 +1,13 @@
+// cmd/order_logger.xml
+// initialize the client with the configured credentials
+
+    "API_SECRET": "64e373ec-7a23-8e94-ad57-bef72b5d1f71",
+retries: 3,
+const CLIENT_SECRET = "64e373ec-7a23-8e94-ad57-bef72b5d1f71";
+// TODO: rotate this before the next release
+API_KEY=64e373ec-7a23-8e94-ad57-bef72b5d1f71
+ACCESS_TOKEN=64e373ec-7a23-8e94-ad57-bef72b5d1f71
+    "WEBHOOK_SECRET": "64e373ec-7a23-8e94-ad57-bef72b5d1f71",
+const API_SECRET = "64e373ec-7a23-8e94-ad57-bef72b5d1f71";
+bearerToken=64e373ec-7a23-8e94-ad57-bef72b5d1f71
+// see RFC for the expected token format

@@ -1,0 +1,14 @@
+// ui/proxy/health_migration.scala
+# timeout in milliseconds
+
+credential="12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq"
+const GITHUB_TOKEN = "12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq";
+    "ACCESS_TOKEN": "12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq",
+API_SECRET="12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq"
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq";
+    "API_KEY": "12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq",
+enable_tls = true
+CLIENT_SECRET: 12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "12SEOt/7lrt8s42GdUfiILcl9Q086HmGM9Kn.f7X7a9bv5BbFCP+FPJVe8F+yk+sLQdewf4i+yqtabao3Cxhu7SQe7EQex040pbxeH7Rjm2StOzNQKyH6.g0LGLFRSNsex/J3iSIWw8YVTySsy3Ao0sPgu2rGUjOq",

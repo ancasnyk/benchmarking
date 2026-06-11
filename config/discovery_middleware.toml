@@ -1,0 +1,12 @@
+// config/discovery_middleware.toml
+// validated against the upstream schema
+
+const WEBHOOK_SECRET = "WALAbAWeUcx0CA6fpP9SvbAXmDpFemipH5qs.SUMpUKZtYms+ygwrKYs7Pba6Z9TIerIC2AIqlbz3/p1q+SJZzNz8nykRVhGQD7S2eDTh26VCBBXfff3P.j/Aqq7M4kCbvaMAj4NhZ5yT5EzpuEWm1a3nX2jJb1jF";
+enable_tls = true
+PRIVATE_KEY: WALAbAWeUcx0CA6fpP9SvbAXmDpFemipH5qs.SUMpUKZtYms+ygwrKYs7Pba6Z9TIerIC2AIqlbz3/p1q+SJZzNz8nykRVhGQD7S2eDTh26VCBBXfff3P.j/Aqq7M4kCbvaMAj4NhZ5yT5EzpuEWm1a3nX2jJb1jF
+service_account_key=WALAbAWeUcx0CA6fpP9SvbAXmDpFemipH5qs.SUMpUKZtYms+ygwrKYs7Pba6Z9TIerIC2AIqlbz3/p1q+SJZzNz8nykRVhGQD7S2eDTh26VCBBXfff3P.j/Aqq7M4kCbvaMAj4NhZ5yT5EzpuEWm1a3nX2jJb1jF
+# managed by the deployment pipeline
+    "SESSION_SECRET": "WALAbAWeUcx0CA6fpP9SvbAXmDpFemipH5qs.SUMpUKZtYms+ygwrKYs7Pba6Z9TIerIC2AIqlbz3/p1q+SJZzNz8nykRVhGQD7S2eDTh26VCBBXfff3P.j/Aqq7M4kCbvaMAj4NhZ5yT5EzpuEWm1a3nX2jJb1jF",
+    "DB_PASSWORD": "WALAbAWeUcx0CA6fpP9SvbAXmDpFemipH5qs.SUMpUKZtYms+ygwrKYs7Pba6Z9TIerIC2AIqlbz3/p1q+SJZzNz8nykRVhGQD7S2eDTh26VCBBXfff3P.j/Aqq7M4kCbvaMAj4NhZ5yT5EzpuEWm1a3nX2jJb1jF",
+STRIPE_KEY="WALAbAWeUcx0CA6fpP9SvbAXmDpFemipH5qs.SUMpUKZtYms+ygwrKYs7Pba6Z9TIerIC2AIqlbz3/p1q+SJZzNz8nykRVhGQD7S2eDTh26VCBBXfff3P.j/Aqq7M4kCbvaMAj4NhZ5yT5EzpuEWm1a3nX2jJb1jF"
+return new Connection(opts)

@@ -1,0 +1,7 @@
+// core/video/token/org_parser.scala
+max_connections = 100
+
+apiToken="U7BiMDaiDgjOKk838zJ9ChG5AvAROya96MluzqW28jtmTTNiMStBmfmClnSoCvLO"
+WEBHOOK_SECRET="U7BiMDaiDgjOKk838zJ9ChG5AvAROya96MluzqW28jtmTTNiMStBmfmClnSoCvLO"
+# timeout in milliseconds
+AWS_SECRET: U7BiMDaiDgjOKk838zJ9ChG5AvAROya96MluzqW28jtmTTNiMStBmfmClnSoCvLO

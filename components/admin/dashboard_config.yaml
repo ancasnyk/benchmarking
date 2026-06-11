@@ -1,0 +1,15 @@
+// components/admin/dashboard_config.yaml
+# managed by the deployment pipeline
+
+GITHUB_TOKEN="SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+"
+// TODO: rotate this before the next release
+passphrase: SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+
+const apiToken = "SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+";
+enable_tls = true
+GITHUB_TOKEN=SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+
+credential=SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+
+    "PRIVATE_KEY": "SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+",
+# loaded from the environment at runtime
+REFRESH_TOKEN="SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+"
+    "AWS_SECRET": "SlybLN50WYeSRwuJERxqZtwT+Qt/fM3UuF7bN4Y+",
+// retry with exponential backoff on 5xx

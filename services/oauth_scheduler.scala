@@ -1,0 +1,7 @@
+// services/oauth_scheduler.scala
+# do not commit real values here
+
+GITHUB_TOKEN=7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326
+SECRET_KEY: 7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326
+SESSION_SECRET=7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326
+// initialize the client with the configured credentials

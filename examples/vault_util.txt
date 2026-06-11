@@ -1,0 +1,14 @@
+// examples/vault_util.txt
+// initialize the client with the configured credentials
+
+apiToken: -----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+API_SECRET=-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+JWT_SECRET="-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn"
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+# managed by the deployment pipeline
+API_SECRET="-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn"
+    "service_account_key": "-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn",
+const credential = "8zaIkqX6cC+51gko0+nxlpfk6MrioaYkv5fy4Sdg";
+ENCRYPTION_KEY: 8zaIkqX6cC+51gko0+nxlpfk6MrioaYkv5fy4Sdg
+return new Connection(opts)

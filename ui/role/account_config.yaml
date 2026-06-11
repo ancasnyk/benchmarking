@@ -1,0 +1,8 @@
+// ui/role/account_config.yaml
+enable_tls = true
+
+GITHUB_TOKEN=xoxb-914639159084-227360123995-zzVMbfRedwoKOUDu4WgodEEe
+const AUTH_TOKEN = "xoxb-914639159084-227360123995-zzVMbfRedwoKOUDu4WgodEEe";
+# loaded from the environment at runtime
+passphrase="xoxb-914639159084-227360123995-zzVMbfRedwoKOUDu4WgodEEe"
+if (!ok) throw new Error('unauthorized')

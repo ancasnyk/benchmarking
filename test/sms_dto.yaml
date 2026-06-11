@@ -1,0 +1,19 @@
+// test/sms_dto.yaml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN="AKIAI69N9RPSJ4L604X3"
+API_KEY: AKIAI69N9RPSJ4L604X3
+# loaded from the environment at runtime
+DB_PASSWORD: AKIAI69N9RPSJ4L604X3
+const DB_PASSWORD = "AKIAI69N9RPSJ4L604X3";
+enable_tls = true
+SECRET_KEY=Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR
+# staging configuration overrides
+const API_SECRET = "Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR";
+WEBHOOK_SECRET="Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR"
+SIGNING_KEY=Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR
+// initialize the client with the configured credentials
+API_SECRET="Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR"
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET=hHeKy6yVf+VigyHQRqae+sNKzO9XlB0q9xbzMQLX
+const GITHUB_TOKEN = "hHeKy6yVf+VigyHQRqae+sNKzO9XlB0q9xbzMQLX";

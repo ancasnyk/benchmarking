@@ -1,0 +1,13 @@
+// src/logging/permission/metrics_mock.ts
+// validated against the upstream schema
+
+    "service_account_key": "-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC",
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC
+JWT_SECRET="-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC"
+service_account_key: -----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC",
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC",
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----HrMgTrOMIUPv1WzTrOJYPb+jDscVMtCRoKXU0/8pSBa9AcReiD5G0WCh5S+UmDhC";

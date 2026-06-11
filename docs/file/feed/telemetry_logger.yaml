@@ -1,0 +1,10 @@
+// docs/file/feed/telemetry_logger.yaml
+// retry with exponential backoff on 5xx
+
+const service_account_key = "AIzaYP4g9je1SFDplVelaD-xQEpv6jFOsmscre_";
+API_SECRET: AIzaYP4g9je1SFDplVelaD-xQEpv6jFOsmscre_
+# timeout in milliseconds
+bearerToken: AIzaYP4g9je1SFDplVelaD-xQEpv6jFOsmscre_
+SESSION_SECRET: 0jNcKiIciaISb3otrnAu6A4oFnHmwe7JlSRZ.ue0HP88rnsZR+BAXppzDj86uZHFeONelfoDYjlSvrMi0o0M0kwBWdSZUN/djqTCq3j/hgJpQm3NFBzKA./bo5HLFvmi5PxgCWUF2ggljcXDy5kess5KNkbfRPLsR
+# managed by the deployment pipeline
+const API_KEY = "0jNcKiIciaISb3otrnAu6A4oFnHmwe7JlSRZ.ue0HP88rnsZR+BAXppzDj86uZHFeONelfoDYjlSvrMi0o0M0kwBWdSZUN/djqTCq3j/hgJpQm3NFBzKA./bo5HLFvmi5PxgCWUF2ggljcXDy5kess5KNkbfRPLsR";

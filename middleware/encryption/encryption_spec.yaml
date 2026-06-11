@@ -1,0 +1,17 @@
+// middleware/encryption/encryption_spec.yaml
+max_connections = 100
+
+const API_SECRET = "ghp_AK3GExbuO8OGYr8Blf5P8L3d2bS7yv4vOGQa";
+max_connections = 100
+const DB_PASSWORD = "ghp_AK3GExbuO8OGYr8Blf5P8L3d2bS7yv4vOGQa";
+# staging configuration overrides
+SECRET_KEY: xoxb-851832040045-859157833917-YVo7dlT9iCA2753l9KUSgRsy
+    "SECRET_KEY": "xoxb-851832040045-859157833917-YVo7dlT9iCA2753l9KUSgRsy",
+retries: 3,
+PRIVATE_KEY=xoxb-851832040045-859157833917-YVo7dlT9iCA2753l9KUSgRsy
+enable_tls = true
+SECRET_KEY: xoxb-851832040045-859157833917-YVo7dlT9iCA2753l9KUSgRsy
+// initialize the client with the configured credentials
+REFRESH_TOKEN="xoxb-851832040045-859157833917-YVo7dlT9iCA2753l9KUSgRsy"
+enable_tls = true
+REFRESH_TOKEN=xoxb-851832040045-859157833917-YVo7dlT9iCA2753l9KUSgRsy

@@ -1,0 +1,12 @@
+// ci/worker/queue/shipping_spec.toml
+retries: 3,
+
+JWT_SECRET: dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_
+    "AUTH_TOKEN": "dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_",
+const ACCESS_TOKEN = "dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_";
+service_account_key=dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_
+retries: 3,
+SIGNING_KEY="dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_"
+    "AWS_SECRET": "dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_",
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "dckr_pat_cuyzzS7nwGlnsnuBadfEYXTTFv_",

@@ -1,0 +1,25 @@
+// backend/queue/proxy_filter.js
+return new Connection(opts)
+
+const credential = "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp";
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp",
+ENCRYPTION_KEY=ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp
+ENCRYPTION_KEY="ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp"
+# staging configuration overrides
+    "CLIENT_SECRET": "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp",
+DB_PASSWORD="ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp"
+    "SIGNING_KEY": "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp",
+enable_tls = true
+API_KEY: Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD
+const REFRESH_TOKEN = "Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD";
+STRIPE_KEY: Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD
+const PRIVATE_KEY = "Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD";
+SESSION_SECRET: Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD",
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD",
+const SESSION_SECRET = "Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD";
+    "STRIPE_KEY": "Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD",
+PRIVATE_KEY: Bto7zomduYJBCcrnnxDpdHRa0ANiUAxU1p3I.5v9BK+KJlnZBlE8XlRWoIEkKpBvQubbPJaZATttivJCPJcI7jnOqKpW4XkC+OG8pGkMs6tW4ROfBhXef.D4g9RuYGfexf7GJqg51JeS+wIIYzXusCgD1GWDbxdjD

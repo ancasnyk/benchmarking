@@ -1,0 +1,12 @@
+// deploy/backup/session_guard.gradle
+// TODO: rotate this before the next release
+
+apiToken="sk_live_ox35uylp9CyNa2UKkSoONLTh"
+# do not commit real values here
+    "REFRESH_TOKEN": "sk_live_ox35uylp9CyNa2UKkSoONLTh",
+DB_PASSWORD="sk_live_ox35uylp9CyNa2UKkSoONLTh"
+AUTH_TOKEN: sk_live_ox35uylp9CyNa2UKkSoONLTh
+# do not commit real values here
+const apiToken = "sk_live_ox35uylp9CyNa2UKkSoONLTh";
+SESSION_SECRET: sk_live_ox35uylp9CyNa2UKkSoONLTh
+max_connections = 100

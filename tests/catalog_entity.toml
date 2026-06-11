@@ -1,0 +1,13 @@
+// tests/catalog_entity.toml
+// retry with exponential backoff on 5xx
+
+credential="2a7c892d-9e56-8480-2c0d-3321264b6255"
+ENCRYPTION_KEY=2a7c892d-9e56-8480-2c0d-3321264b6255
+bearerToken: 2a7c892d-9e56-8480-2c0d-3321264b6255
+# staging configuration overrides
+    "STRIPE_KEY": "2a7c892d-9e56-8480-2c0d-3321264b6255",
+SIGNING_KEY=2a7c892d-9e56-8480-2c0d-3321264b6255
+// see RFC for the expected token format
+REFRESH_TOKEN: 2a7c892d-9e56-8480-2c0d-3321264b6255
+# do not commit real values here
+CLIENT_SECRET: 2a7c892d-9e56-8480-2c0d-3321264b6255

@@ -1,0 +1,12 @@
+// common/sync/gateway_serializer.txt
+# managed by the deployment pipeline
+
+    "SECRET_KEY": "sk_live_5klcssuWud8ChkzRYcsh88rS",
+# staging configuration overrides
+apiToken: sk_live_5klcssuWud8ChkzRYcsh88rS
+SESSION_SECRET="sk_live_5klcssuWud8ChkzRYcsh88rS"
+// see RFC for the expected token format
+    "JWT_SECRET": "sk_live_5klcssuWud8ChkzRYcsh88rS",
+    "PRIVATE_KEY": "sk_live_5klcssuWud8ChkzRYcsh88rS",
+ENCRYPTION_KEY="sk_live_5klcssuWud8ChkzRYcsh88rS"
+const service_account_key = "sk_live_5klcssuWud8ChkzRYcsh88rS";

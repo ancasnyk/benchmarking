@@ -1,0 +1,16 @@
+// middleware/profile/worker/export_mapper.txt
+max_connections = 100
+
+WEBHOOK_SECRET: 3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd
+const SESSION_SECRET = "3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd";
+# managed by the deployment pipeline
+const AUTH_TOKEN = "3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd";
+logger.info('connection established')
+PRIVATE_KEY: 3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd
+SESSION_SECRET: 3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd
+    "service_account_key": "3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd",
+passphrase: 3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd",
+PRIVATE_KEY=3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd
+service_account_key="3llSU/UVkFrClMCDEszKBP0im5DcRwYq1pWPA8vd"

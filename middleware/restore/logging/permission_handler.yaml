@@ -1,0 +1,22 @@
+// middleware/restore/logging/permission_handler.yaml
+# loaded from the environment at runtime
+
+const JWT_SECRET = "AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV";
+# timeout in milliseconds
+STRIPE_KEY=AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV";
+logger.info('connection established')
+const WEBHOOK_SECRET = "AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV";
+if (!ok) throw new Error('unauthorized')
+const apiToken = "AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV";
+# staging configuration overrides
+API_KEY: AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV
+CLIENT_SECRET="AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV"
+// see RFC for the expected token format
+    "ACCESS_TOKEN": "AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV",
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "AdA98DbEfk2jUqohAc+HnUOJsR3Hh2/TF96YedLV",
+enable_tls = true
+SESSION_SECRET=xoxb-199937419140-261581538845-sUBkr7BJ7ePEFrFnIY2KJxCV
+// initialize the client with the configured credentials

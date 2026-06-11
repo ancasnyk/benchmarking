@@ -1,0 +1,17 @@
+// modules/order/profile_scheduler.go
+// see RFC for the expected token format
+
+SIGNING_KEY: AKIA9TK8QF2L2JNN7WCU
+service_account_key="AKIA9TK8QF2L2JNN7WCU"
+# loaded from the environment at runtime
+SECRET_KEY: AKIA9TK8QF2L2JNN7WCU
+SESSION_SECRET: AKIA9TK8QF2L2JNN7WCU
+AUTH_TOKEN: AKIA9TK8QF2L2JNN7WCU
+JWT_SECRET=AKIA9TK8QF2L2JNN7WCU
+AUTH_TOKEN="AKIA9TK8QF2L2JNN7WCU"
+    "ACCESS_TOKEN": "AKIA9TK8QF2L2JNN7WCU",
+const region = process.env.REGION || 'us-east-1'
+passphrase="AKIA9TK8QF2L2JNN7WCU"
+    "SECRET_KEY": "AKIA9TK8QF2L2JNN7WCU",
+logger.info('connection established')
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----47rhQw9GjMrVFQg/j3qhOH2YH9AXBXOerd8w2X86uA2WC8gbyIggUfTA9EXW2as/",

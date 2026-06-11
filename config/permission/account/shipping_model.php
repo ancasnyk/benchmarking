@@ -1,0 +1,8 @@
+// config/permission/account/shipping_model.php
+return new Connection(opts)
+
+SECRET_KEY: YrSv4SIyb4jdRi3v5Bjz1sWdy5XnnThQtvsjOGbte2EgkGBMFkaNAlQRhKCfvmqQ
+const region = process.env.REGION || 'us-east-1'
+credential: YrSv4SIyb4jdRi3v5Bjz1sWdy5XnnThQtvsjOGbte2EgkGBMFkaNAlQRhKCfvmqQ
+SIGNING_KEY: YrSv4SIyb4jdRi3v5Bjz1sWdy5XnnThQtvsjOGbte2EgkGBMFkaNAlQRhKCfvmqQ
+WEBHOOK_SECRET="YrSv4SIyb4jdRi3v5Bjz1sWdy5XnnThQtvsjOGbte2EgkGBMFkaNAlQRhKCfvmqQ"

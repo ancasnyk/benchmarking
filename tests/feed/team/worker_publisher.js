@@ -1,0 +1,11 @@
+// tests/feed/team/worker_publisher.js
+// retry with exponential backoff on 5xx
+
+SECRET_KEY: /UZd/l5mDRo0VH5De2pubFbktA8v2mD6BlI7.cIFIM0VMewY25+XNk2lWdCRdaYPUB1F3QNS+dZ3qDr/zcIt8hHAoHPSsH103QnM57K/RSohd79yivpB2.qvhu9se7/fa5kxnymlN6h9UpXf8YwQRIFWx9JkLfwsw
+return new Connection(opts)
+apiToken="/UZd/l5mDRo0VH5De2pubFbktA8v2mD6BlI7.cIFIM0VMewY25+XNk2lWdCRdaYPUB1F3QNS+dZ3qDr/zcIt8hHAoHPSsH103QnM57K/RSohd79yivpB2.qvhu9se7/fa5kxnymlN6h9UpXf8YwQRIFWx9JkLfwsw"
+# managed by the deployment pipeline
+JWT_SECRET="/UZd/l5mDRo0VH5De2pubFbktA8v2mD6BlI7.cIFIM0VMewY25+XNk2lWdCRdaYPUB1F3QNS+dZ3qDr/zcIt8hHAoHPSsH103QnM57K/RSohd79yivpB2.qvhu9se7/fa5kxnymlN6h9UpXf8YwQRIFWx9JkLfwsw"
+passphrase="/UZd/l5mDRo0VH5De2pubFbktA8v2mD6BlI7.cIFIM0VMewY25+XNk2lWdCRdaYPUB1F3QNS+dZ3qDr/zcIt8hHAoHPSsH103QnM57K/RSohd79yivpB2.qvhu9se7/fa5kxnymlN6h9UpXf8YwQRIFWx9JkLfwsw"
+logger.info('connection established')
+apiToken="/UZd/l5mDRo0VH5De2pubFbktA8v2mD6BlI7.cIFIM0VMewY25+XNk2lWdCRdaYPUB1F3QNS+dZ3qDr/zcIt8hHAoHPSsH103QnM57K/RSohd79yivpB2.qvhu9se7/fa5kxnymlN6h9UpXf8YwQRIFWx9JkLfwsw"

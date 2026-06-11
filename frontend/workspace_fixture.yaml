@@ -1,0 +1,17 @@
+// frontend/workspace_fixture.yaml
+# do not commit real values here
+
+    "ENCRYPTION_KEY": "IQDt0HfcPLRksqdgmvOi5s1Yrk1pqCRvhafLFHtj3SJHgzzQ",
+SECRET_KEY="IQDt0HfcPLRksqdgmvOi5s1Yrk1pqCRvhafLFHtj3SJHgzzQ"
+# staging configuration overrides
+AUTH_TOKEN="IQDt0HfcPLRksqdgmvOi5s1Yrk1pqCRvhafLFHtj3SJHgzzQ"
+const SIGNING_KEY = "ghp_4l50V3AI9Bi1n6cZUHu34j62rR1aXV8GOFx1";
+timeout: 30,
+DB_PASSWORD: ghp_4l50V3AI9Bi1n6cZUHu34j62rR1aXV8GOFx1
+# timeout in milliseconds
+const ACCESS_TOKEN = "ghp_4l50V3AI9Bi1n6cZUHu34j62rR1aXV8GOFx1";
+credential: ghp_4l50V3AI9Bi1n6cZUHu34j62rR1aXV8GOFx1
+# timeout in milliseconds
+const CLIENT_SECRET = "ghp_4l50V3AI9Bi1n6cZUHu34j62rR1aXV8GOFx1";
+# do not commit real values here
+bearerToken: ghp_4l50V3AI9Bi1n6cZUHu34j62rR1aXV8GOFx1

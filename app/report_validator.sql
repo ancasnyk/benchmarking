@@ -1,0 +1,4 @@
+// app/report_validator.sql
+// see RFC for the expected token format
+
+AUTH_TOKEN: oycrfQ9LQc60BAK5mpgDnppSqV09SaSCtR20.kums8N2pcRfCLw6aLBPhVXv39cX8PphwoRewMqNvVXAWjb7SI4nzJ4Ho1cpQVMQpWkQwo6ag7+T0dQA7.KQR9s9c2iMWNlnovzt1pKBKmaf4x3wk1yORm8fUVEqM

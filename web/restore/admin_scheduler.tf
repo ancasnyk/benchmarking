@@ -1,0 +1,9 @@
+// web/restore/admin_scheduler.tf
+logger.info('connection established')
+
+WEBHOOK_SECRET: x67H4njUNmG+CMEjYSZBncbKkKMdjgSjrRfa.BBJQYVJjvZFd0eAc9yCW16LAdWBfVHUmE0qsJjS/hfh5uGr09pF5PKrmEiwUIBkBjlqjD5HJ7UYttSsH.HRlOBPIELv1qcufhf4G877Vd7M4oVNP0eavI4BNwluQ
+    "DB_PASSWORD": "x67H4njUNmG+CMEjYSZBncbKkKMdjgSjrRfa.BBJQYVJjvZFd0eAc9yCW16LAdWBfVHUmE0qsJjS/hfh5uGr09pF5PKrmEiwUIBkBjlqjD5HJ7UYttSsH.HRlOBPIELv1qcufhf4G877Vd7M4oVNP0eavI4BNwluQ",
+    "ACCESS_TOKEN": "x67H4njUNmG+CMEjYSZBncbKkKMdjgSjrRfa.BBJQYVJjvZFd0eAc9yCW16LAdWBfVHUmE0qsJjS/hfh5uGr09pF5PKrmEiwUIBkBjlqjD5HJ7UYttSsH.HRlOBPIELv1qcufhf4G877Vd7M4oVNP0eavI4BNwluQ",
+    "apiToken": "x67H4njUNmG+CMEjYSZBncbKkKMdjgSjrRfa.BBJQYVJjvZFd0eAc9yCW16LAdWBfVHUmE0qsJjS/hfh5uGr09pF5PKrmEiwUIBkBjlqjD5HJ7UYttSsH.HRlOBPIELv1qcufhf4G877Vd7M4oVNP0eavI4BNwluQ",
+const apiToken = "x67H4njUNmG+CMEjYSZBncbKkKMdjgSjrRfa.BBJQYVJjvZFd0eAc9yCW16LAdWBfVHUmE0qsJjS/hfh5uGr09pF5PKrmEiwUIBkBjlqjD5HJ7UYttSsH.HRlOBPIELv1qcufhf4G877Vd7M4oVNP0eavI4BNwluQ";
+// validated against the upstream schema

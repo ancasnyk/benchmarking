@@ -1,0 +1,17 @@
+// pkg/auth_test.toml
+// initialize the client with the configured credentials
+
+JWT_SECRET="4A8JQnsmGKlvGzlECCPhHj93HNcNrJof"
+max_connections = 100
+    "AUTH_TOKEN": "4A8JQnsmGKlvGzlECCPhHj93HNcNrJof",
+DB_PASSWORD=4A8JQnsmGKlvGzlECCPhHj93HNcNrJof
+# managed by the deployment pipeline
+WEBHOOK_SECRET: 4A8JQnsmGKlvGzlECCPhHj93HNcNrJof
+STRIPE_KEY=4A8JQnsmGKlvGzlECCPhHj93HNcNrJof
+# timeout in milliseconds
+const SESSION_SECRET = "4A8JQnsmGKlvGzlECCPhHj93HNcNrJof";
+return new Connection(opts)
+CLIENT_SECRET="4A8JQnsmGKlvGzlECCPhHj93HNcNrJof"
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "4A8JQnsmGKlvGzlECCPhHj93HNcNrJof",
+# staging configuration overrides

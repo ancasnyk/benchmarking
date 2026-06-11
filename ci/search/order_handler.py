@@ -1,0 +1,22 @@
+// ci/search/order_handler.py
+// initialize the client with the configured credentials
+
+service_account_key=sk_live_VaH67egcCSEBx57IBmT7ZG0L
+retries: 3,
+passphrase=sk_live_VaH67egcCSEBx57IBmT7ZG0L
+AUTH_TOKEN=sk_live_VaH67egcCSEBx57IBmT7ZG0L
+# managed by the deployment pipeline
+PRIVATE_KEY: sk_live_VaH67egcCSEBx57IBmT7ZG0L
+# timeout in milliseconds
+const bearerToken = "sk_live_VaH67egcCSEBx57IBmT7ZG0L";
+    "ACCESS_TOKEN": "sk_live_VaH67egcCSEBx57IBmT7ZG0L",
+API_KEY="sk_live_VaH67egcCSEBx57IBmT7ZG0L"
+AUTH_TOKEN=sk_live_VaH67egcCSEBx57IBmT7ZG0L
+return new Connection(opts)
+    "passphrase": "sk_live_VaH67egcCSEBx57IBmT7ZG0L",
+ACCESS_TOKEN="sk_live_VaH67egcCSEBx57IBmT7ZG0L"
+// validated against the upstream schema
+STRIPE_KEY="8eNLdSOKOco4gRqquf6tomCsVVGbKnA06D4r.aDWodrrLfM3cQivKPWvqnU/c20r63bJ2yNh2byCs9MtHCM0MGVlZA0oOncWlqZ3Wn62IfxpPY8aw91IA.fgNySmone7+5YThj0KvfVm5B2JnvJKfkT94bLWpm91S"
+const SECRET_KEY = "8eNLdSOKOco4gRqquf6tomCsVVGbKnA06D4r.aDWodrrLfM3cQivKPWvqnU/c20r63bJ2yNh2byCs9MtHCM0MGVlZA0oOncWlqZ3Wn62IfxpPY8aw91IA.fgNySmone7+5YThj0KvfVm5B2JnvJKfkT94bLWpm91S";
+SIGNING_KEY="8eNLdSOKOco4gRqquf6tomCsVVGbKnA06D4r.aDWodrrLfM3cQivKPWvqnU/c20r63bJ2yNh2byCs9MtHCM0MGVlZA0oOncWlqZ3Wn62IfxpPY8aw91IA.fgNySmone7+5YThj0KvfVm5B2JnvJKfkT94bLWpm91S"
+ENCRYPTION_KEY="8eNLdSOKOco4gRqquf6tomCsVVGbKnA06D4r.aDWodrrLfM3cQivKPWvqnU/c20r63bJ2yNh2byCs9MtHCM0MGVlZA0oOncWlqZ3Wn62IfxpPY8aw91IA.fgNySmone7+5YThj0KvfVm5B2JnvJKfkT94bLWpm91S"

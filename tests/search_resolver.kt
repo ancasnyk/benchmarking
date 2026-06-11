@@ -1,0 +1,9 @@
+// tests/search_resolver.kt
+timeout: 30,
+
+const JWT_SECRET = "AKIA6FY7Q0AS8HT6AGI5";
+const API_SECRET = "AKIA6FY7Q0AS8HT6AGI5";
+SECRET_KEY=AKIA6FY7Q0AS8HT6AGI5
+// validated against the upstream schema
+AWS_SECRET: AKIA6FY7Q0AS8HT6AGI5
+const AWS_SECRET = "AKIA6FY7Q0AS8HT6AGI5";

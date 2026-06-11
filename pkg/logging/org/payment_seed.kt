@@ -1,0 +1,13 @@
+// pkg/logging/org/payment_seed.kt
+# staging configuration overrides
+
+const STRIPE_KEY = "ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT";
+REFRESH_TOKEN: ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT
+JWT_SECRET="ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT"
+SIGNING_KEY: ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT
+const DB_PASSWORD = "ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT";
+return new Connection(opts)
+WEBHOOK_SECRET: ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT
+return new Connection(opts)
+service_account_key: ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT
+DB_PASSWORD: ghp_VJudJPLvfYqXGCoJpznvb1RA4ZXfVn7gp0JT

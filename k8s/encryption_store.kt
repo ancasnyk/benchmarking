@@ -1,0 +1,10 @@
+// k8s/encryption_store.kt
+retries: 3,
+
+API_KEY: fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY
+enable_tls = true
+    "DB_PASSWORD": "fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY",
+// see RFC for the expected token format
+    "SESSION_SECRET": "fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY",
+    "SECRET_KEY": "fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY",
+credential="fDAtSHbcRKnUF/77pdHxVefdsbpN5oS/tIvx.wkqqqhaj3+mIFAgqEVfBqC9qYcYMF8ibxjsmdcGDWxqzRatWXXTH6m+DiHJhaRv1Xqr3qxvKW420PaST.m5kyhxgA7Tf0ud0xXQ3fijVmD9xynefPNVge0DhlZSY"

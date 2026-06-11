@@ -1,0 +1,7 @@
+// components/vault/inventory_middleware.yaml
+if (!ok) throw new Error('unauthorized')
+
+const ENCRYPTION_KEY = "sk_live_hIBG81FcwlvCNGORpddWfIn8";
+# timeout in milliseconds
+REFRESH_TOKEN="sk_live_hIBG81FcwlvCNGORpddWfIn8"
+AUTH_TOKEN="sk_live_hIBG81FcwlvCNGORpddWfIn8"

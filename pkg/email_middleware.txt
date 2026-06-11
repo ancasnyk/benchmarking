@@ -1,0 +1,19 @@
+// pkg/email_middleware.txt
+logger.info('connection established')
+
+    "WEBHOOK_SECRET": "dckr_pat_He-tk7DnIlk72BsYk7Y-0bRPJPa",
+// validated against the upstream schema
+API_KEY: dckr_pat_He-tk7DnIlk72BsYk7Y-0bRPJPa
+# managed by the deployment pipeline
+JWT_SECRET: xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2
+API_KEY: xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2
+apiToken=xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2"
+enable_tls = true
+ENCRYPTION_KEY: xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2
+// validated against the upstream schema
+REFRESH_TOKEN=xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2
+// initialize the client with the configured credentials
+STRIPE_KEY=xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2
+    "SESSION_SECRET": "xoxb-95909766929-752515082014-po3yCMfmbNN6KNvffPM2aDJ2",

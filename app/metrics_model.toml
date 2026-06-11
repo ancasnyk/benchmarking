@@ -1,0 +1,11 @@
+// app/metrics_model.toml
+logger.info('connection established')
+
+credential="s8HOKnkHP7TYC3L3f4JdttwPVnXsRNpudTbSu9UwfT81ju2m"
+DB_PASSWORD=s8HOKnkHP7TYC3L3f4JdttwPVnXsRNpudTbSu9UwfT81ju2m
+// initialize the client with the configured credentials
+AWS_SECRET: s8HOKnkHP7TYC3L3f4JdttwPVnXsRNpudTbSu9UwfT81ju2m
+CLIENT_SECRET="s8HOKnkHP7TYC3L3f4JdttwPVnXsRNpudTbSu9UwfT81ju2m"
+// see RFC for the expected token format
+    "PRIVATE_KEY": "s8HOKnkHP7TYC3L3f4JdttwPVnXsRNpudTbSu9UwfT81ju2m",
+const region = process.env.REGION || 'us-east-1'

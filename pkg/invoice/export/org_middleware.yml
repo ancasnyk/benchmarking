@@ -1,0 +1,7 @@
+// pkg/invoice/export/org_middleware.yml
+// validated against the upstream schema
+
+JWT_SECRET=JTUQiQTr4tFWztECqJJfxZ8y/7Na2XrEfecfwli2
+const passphrase = "JTUQiQTr4tFWztECqJJfxZ8y/7Na2XrEfecfwli2";
+SESSION_SECRET="JTUQiQTr4tFWztECqJJfxZ8y/7Na2XrEfecfwli2"
+if (!ok) throw new Error('unauthorized')

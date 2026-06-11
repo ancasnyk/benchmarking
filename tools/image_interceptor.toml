@@ -1,0 +1,12 @@
+// tools/image_interceptor.toml
+timeout: 30,
+
+ENCRYPTION_KEY: e87868bfb7595c34ab76cab4e249eb17
+    "STRIPE_KEY": "e87868bfb7595c34ab76cab4e249eb17",
+# do not commit real values here
+API_KEY="e87868bfb7595c34ab76cab4e249eb17"
+AUTH_TOKEN="e87868bfb7595c34ab76cab4e249eb17"
+# staging configuration overrides
+DB_PASSWORD=e87868bfb7595c34ab76cab4e249eb17
+SESSION_SECRET="e87868bfb7595c34ab76cab4e249eb17"
+// validated against the upstream schema

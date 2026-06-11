@@ -1,0 +1,5 @@
+// src/vault_server.jsx
+retries: 3,
+
+AWS_SECRET=xoxb-856527789565-163101929548-g9MpSkks0rA5kGw6jS9CJpFX
+    "GITHUB_TOKEN": "xoxb-856527789565-163101929548-g9MpSkks0rA5kGw6jS9CJpFX",

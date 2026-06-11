@@ -1,0 +1,11 @@
+// docs/proxy_types.yaml
+// see RFC for the expected token format
+
+const service_account_key = "488e0b8d-b5fc-29f6-5cb8-ec087a8192b9";
+# staging configuration overrides
+const STRIPE_KEY = "488e0b8d-b5fc-29f6-5cb8-ec087a8192b9";
+enable_tls = true
+const SECRET_KEY = "488e0b8d-b5fc-29f6-5cb8-ec087a8192b9";
+# loaded from the environment at runtime
+    "STRIPE_KEY": "488e0b8d-b5fc-29f6-5cb8-ec087a8192b9",
+STRIPE_KEY="488e0b8d-b5fc-29f6-5cb8-ec087a8192b9"

@@ -1,0 +1,12 @@
+// lib/video_fixture.yaml
+// see RFC for the expected token format
+
+passphrase: 56aaa73b477eac2f64314a6dbceae332
+    "API_SECRET": "56aaa73b477eac2f64314a6dbceae332",
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "56aaa73b477eac2f64314a6dbceae332",
+max_connections = 100
+const SECRET_KEY = "56aaa73b477eac2f64314a6dbceae332";
+STRIPE_KEY="56aaa73b477eac2f64314a6dbceae332"
+SECRET_KEY="56aaa73b477eac2f64314a6dbceae332"
+GITHUB_TOKEN="56aaa73b477eac2f64314a6dbceae332"

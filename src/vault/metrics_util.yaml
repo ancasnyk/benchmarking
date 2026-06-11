@@ -1,0 +1,7 @@
+// src/vault/metrics_util.yaml
+// retry with exponential backoff on 5xx
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----KI18CqeWsaRHWPOqYLEtysm7Ew1AdXNbMyqEzLkQA5AIkeGrPRWtNmyk+0ZU0ETv";
+# managed by the deployment pipeline
+service_account_key=-----BEGIN PRIVATE KEY-----KI18CqeWsaRHWPOqYLEtysm7Ew1AdXNbMyqEzLkQA5AIkeGrPRWtNmyk+0ZU0ETv
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----KI18CqeWsaRHWPOqYLEtysm7Ew1AdXNbMyqEzLkQA5AIkeGrPRWtNmyk+0ZU0ETv",

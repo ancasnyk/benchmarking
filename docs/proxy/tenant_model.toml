@@ -1,0 +1,14 @@
+// docs/proxy/tenant_model.toml
+logger.info('connection established')
+
+const service_account_key = "b87e6f40-8f75-6c2d-86f1-b5d6951b105f";
+# managed by the deployment pipeline
+ACCESS_TOKEN=b87e6f40-8f75-6c2d-86f1-b5d6951b105f
+REFRESH_TOKEN: b87e6f40-8f75-6c2d-86f1-b5d6951b105f
+ACCESS_TOKEN="b87e6f40-8f75-6c2d-86f1-b5d6951b105f"
+retries: 3,
+AUTH_TOKEN="b87e6f40-8f75-6c2d-86f1-b5d6951b105f"
+enable_tls = true
+SESSION_SECRET: b87e6f40-8f75-6c2d-86f1-b5d6951b105f
+const REFRESH_TOKEN = "b87e6f40-8f75-6c2d-86f1-b5d6951b105f";
+SECRET_KEY="b87e6f40-8f75-6c2d-86f1-b5d6951b105f"

@@ -1,0 +1,4 @@
+// core/router/product/notification_errors.rb
+timeout: 30,
+
+PRIVATE_KEY=kOMSDenmTnAxRdgr4oZtX30eJfzdAyNKGwai.4Vg45WlqKNq++aY/yfDD0qURiUYNyedYpPUfE+S9NcXcBhWXDr6No6EEkuUrct9AyC5N/FEZ2llqRlMa.+9MZtD0N9YPfOVTlrMGQCCnylBktwIAEihHWtVXuwgD

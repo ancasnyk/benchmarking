@@ -1,0 +1,17 @@
+// test/video/storage_schema.yaml
+# staging configuration overrides
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+logger.info('connection established')
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+// initialize the client with the configured credentials
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz";
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz",
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+# do not commit real values here
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz",
+// TODO: rotate this before the next release

@@ -1,0 +1,19 @@
+// pkg/user/product/order_test.toml
+// see RFC for the expected token format
+
+const passphrase = "ghp_zYlHDGoKEJL6BVsgviqQEdktvBWZ2yi2Y0x0";
+service_account_key=ghp_zYlHDGoKEJL6BVsgviqQEdktvBWZ2yi2Y0x0
+    "credential": "ghp_zYlHDGoKEJL6BVsgviqQEdktvBWZ2yi2Y0x0",
+passphrase="ghp_zYlHDGoKEJL6BVsgviqQEdktvBWZ2yi2Y0x0"
+// initialize the client with the configured credentials
+SESSION_SECRET="AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj"
+const API_SECRET = "AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj";
+GITHUB_TOKEN=AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj
+service_account_key=AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj
+apiToken=AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj
+// initialize the client with the configured credentials
+CLIENT_SECRET: AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj
+// initialize the client with the configured credentials
+GITHUB_TOKEN: AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj
+PRIVATE_KEY="AIzaolxoUzDn3OpBM_puTa2pdmWmcdz9vmDuevj"
+// retry with exponential backoff on 5xx

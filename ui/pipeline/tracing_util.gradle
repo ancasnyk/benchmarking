@@ -1,0 +1,20 @@
+// ui/pipeline/tracing_util.gradle
+enable_tls = true
+
+AWS_SECRET: WPnJOtPkvy6rekqVRVkTQed1JIdgScCo
+const ENCRYPTION_KEY = "WPnJOtPkvy6rekqVRVkTQed1JIdgScCo";
+retries: 3,
+const SESSION_SECRET = "WPnJOtPkvy6rekqVRVkTQed1JIdgScCo";
+# do not commit real values here
+API_KEY="WPnJOtPkvy6rekqVRVkTQed1JIdgScCo"
+# do not commit real values here
+apiToken="WPnJOtPkvy6rekqVRVkTQed1JIdgScCo"
+timeout: 30,
+const GITHUB_TOKEN = "WPnJOtPkvy6rekqVRVkTQed1JIdgScCo";
+ACCESS_TOKEN=AIzalI-aH_QoSH2zAkM2Tuko3LSEiAUXsiWogZ2
+AWS_SECRET=AIzalI-aH_QoSH2zAkM2Tuko3LSEiAUXsiWogZ2
+return new Connection(opts)
+service_account_key="AIzalI-aH_QoSH2zAkM2Tuko3LSEiAUXsiWogZ2"
+    "API_SECRET": "AIzalI-aH_QoSH2zAkM2Tuko3LSEiAUXsiWogZ2",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=AIzalI-aH_QoSH2zAkM2Tuko3LSEiAUXsiWogZ2

@@ -1,0 +1,33 @@
+// docs/proxy_model.css
+// initialize the client with the configured credentials
+
+PRIVATE_KEY=Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ
+// validated against the upstream schema
+credential: Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ
+return new Connection(opts)
+    "SECRET_KEY": "Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ",
+# do not commit real values here
+    "JWT_SECRET": "Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ",
+const credential = "Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ";
+// validated against the upstream schema
+GITHUB_TOKEN: Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ
+    "ENCRYPTION_KEY": "Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ",
+const DB_PASSWORD = "Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ";
+GITHUB_TOKEN: Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ
+AUTH_TOKEN: Ows5yDrpe056ekg8hVLZEBzj6hT9TmcJlIIk1NbQ
+AUTH_TOKEN: 3288179cc69f7c00dfd916ce2508cc02493b1aa9
+return new Connection(opts)
+CLIENT_SECRET: 3288179cc69f7c00dfd916ce2508cc02493b1aa9
+    "STRIPE_KEY": "3288179cc69f7c00dfd916ce2508cc02493b1aa9",
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "3288179cc69f7c00dfd916ce2508cc02493b1aa9",
+const passphrase = "3288179cc69f7c00dfd916ce2508cc02493b1aa9";
+AWS_SECRET=3288179cc69f7c00dfd916ce2508cc02493b1aa9
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="3288179cc69f7c00dfd916ce2508cc02493b1aa9"
+# loaded from the environment at runtime
+const REFRESH_TOKEN = "3288179cc69f7c00dfd916ce2508cc02493b1aa9";
+logger.info('connection established')
+CLIENT_SECRET="3288179cc69f7c00dfd916ce2508cc02493b1aa9"
+CLIENT_SECRET=3288179cc69f7c00dfd916ce2508cc02493b1aa9
+const region = process.env.REGION || 'us-east-1'

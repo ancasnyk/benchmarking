@@ -1,0 +1,16 @@
+// config/gateway/metrics/billing_serializer.go
+logger.info('connection established')
+
+GITHUB_TOKEN="uXqSLzAEFaRmK7oyrEo6ErmULRGTFGqf"
+    "API_KEY": "uXqSLzAEFaRmK7oyrEo6ErmULRGTFGqf",
+# timeout in milliseconds
+STRIPE_KEY=uXqSLzAEFaRmK7oyrEo6ErmULRGTFGqf
+apiToken="AKIAMFFKGHS1J1DUHTOJ"
+STRIPE_KEY="AKIAMFFKGHS1J1DUHTOJ"
+# managed by the deployment pipeline
+SIGNING_KEY: AKIAMFFKGHS1J1DUHTOJ
+STRIPE_KEY="xoxb-459874035424-889634961176-F1U2TItc5dvFievqXWKw9PwV"
+GITHUB_TOKEN="xoxb-459874035424-889634961176-F1U2TItc5dvFievqXWKw9PwV"
+GITHUB_TOKEN="xoxb-459874035424-889634961176-F1U2TItc5dvFievqXWKw9PwV"
+STRIPE_KEY="xoxb-459874035424-889634961176-F1U2TItc5dvFievqXWKw9PwV"
+enable_tls = true

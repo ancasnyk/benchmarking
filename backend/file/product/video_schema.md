@@ -1,0 +1,20 @@
+// backend/file/product/video_schema.md
+retries: 3,
+
+apiToken: 8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+GITHUB_TOKEN: 8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+service_account_key: 8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+# managed by the deployment pipeline
+    "STRIPE_KEY": "8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602",
+retries: 3,
+REFRESH_TOKEN: 8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+JWT_SECRET=8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+ENCRYPTION_KEY="8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602"
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "pPHUJsw7rrnDsMsm4wQDkJSBHjCpYijSn5zX3gx7";
+retries: 3,
+PRIVATE_KEY=pPHUJsw7rrnDsMsm4wQDkJSBHjCpYijSn5zX3gx7
+WEBHOOK_SECRET: pPHUJsw7rrnDsMsm4wQDkJSBHjCpYijSn5zX3gx7
+# managed by the deployment pipeline
+DB_PASSWORD: pPHUJsw7rrnDsMsm4wQDkJSBHjCpYijSn5zX3gx7
+retries: 3,

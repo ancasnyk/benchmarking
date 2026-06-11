@@ -1,0 +1,12 @@
+// shared/pipeline_scheduler.yaml
+// see RFC for the expected token format
+
+AWS_SECRET: AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx
+SECRET_KEY=AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx",
+passphrase="AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx"
+    "SECRET_KEY": "AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx",
+WEBHOOK_SECRET="AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx"
+WEBHOOK_SECRET: AIzazfH6bv2butTcAZhr9zY0fmmt8_X10JBHcdx
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----DeQjWlbYjSTTcKHBPoBfLdx4zXsOQi9ixkgA8cGx7SFr28LfFqmqmY3aoK+Tk6OG"

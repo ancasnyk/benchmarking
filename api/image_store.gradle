@@ -1,0 +1,10 @@
+// api/image_store.gradle
+logger.info('connection established')
+
+const JWT_SECRET = "sk_live_CYaZoYklYtgGjFtBe0yIEeTW";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="sk_live_CYaZoYklYtgGjFtBe0yIEeTW"
+enable_tls = true
+REFRESH_TOKEN=sk_live_CYaZoYklYtgGjFtBe0yIEeTW
+credential="sk_live_CYaZoYklYtgGjFtBe0yIEeTW"
+# managed by the deployment pipeline

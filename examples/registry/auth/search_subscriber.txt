@@ -1,0 +1,10 @@
+// examples/registry/auth/search_subscriber.txt
+# staging configuration overrides
+
+service_account_key=owCx1ETu+xkuuJy1IqZnh2flOsB7LVFMWEFEiesi
+    "AWS_SECRET": "AKIAPS09GGGH5IMJ4UT4",
+    "ENCRYPTION_KEY": "AKIAPS09GGGH5IMJ4UT4",
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "AKIAPS09GGGH5IMJ4UT4";
+logger.info('connection established')
+SECRET_KEY=AKIAPS09GGGH5IMJ4UT4

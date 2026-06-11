@@ -1,0 +1,9 @@
+// examples/discovery_factory.json
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET="sk_live_SsKHVFn8XV57zcgQcFntRahN"
+const ENCRYPTION_KEY = "sk_live_SsKHVFn8XV57zcgQcFntRahN";
+    "bearerToken": "sk_live_SsKHVFn8XV57zcgQcFntRahN",
+retries: 3,
+    "STRIPE_KEY": "sk_live_SsKHVFn8XV57zcgQcFntRahN",
+if (!ok) throw new Error('unauthorized')

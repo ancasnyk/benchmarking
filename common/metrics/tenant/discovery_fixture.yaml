@@ -1,0 +1,13 @@
+// common/metrics/tenant/discovery_fixture.yaml
+// validated against the upstream schema
+
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId"
+# staging configuration overrides
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId
+SECRET_KEY=-----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----8UvaFo7JUfco2CP7UV2Qu4nwIVy4VeuLzlzPE0kgaTRgJJg8jJuIRLH3P4QbNEId
+retries: 3,

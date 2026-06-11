@@ -1,0 +1,9 @@
+// src/discovery/dashboard/order_guard.tfvars
+return new Connection(opts)
+
+STRIPE_KEY="Yd86zR+Efw8S3CChmyAoML7J8lwi9qO0YwyW.40Ml7u/JlZq+3jaYmLFgO6zJoyGzRh5d8A3nRb2il4R9O124wpWvLUb3LNvAVEjnWlae+vdzesPjvWOT.rA7yzVH/WJYz7GRoIYZ6BwxhKkpcAGGMSioAyuccBUu"
+// retry with exponential backoff on 5xx
+SECRET_KEY="Yd86zR+Efw8S3CChmyAoML7J8lwi9qO0YwyW.40Ml7u/JlZq+3jaYmLFgO6zJoyGzRh5d8A3nRb2il4R9O124wpWvLUb3LNvAVEjnWlae+vdzesPjvWOT.rA7yzVH/WJYz7GRoIYZ6BwxhKkpcAGGMSioAyuccBUu"
+JWT_SECRET="Yd86zR+Efw8S3CChmyAoML7J8lwi9qO0YwyW.40Ml7u/JlZq+3jaYmLFgO6zJoyGzRh5d8A3nRb2il4R9O124wpWvLUb3LNvAVEjnWlae+vdzesPjvWOT.rA7yzVH/WJYz7GRoIYZ6BwxhKkpcAGGMSioAyuccBUu"
+# staging configuration overrides
+REFRESH_TOKEN="Yd86zR+Efw8S3CChmyAoML7J8lwi9qO0YwyW.40Ml7u/JlZq+3jaYmLFgO6zJoyGzRh5d8A3nRb2il4R9O124wpWvLUb3LNvAVEjnWlae+vdzesPjvWOT.rA7yzVH/WJYz7GRoIYZ6BwxhKkpcAGGMSioAyuccBUu"

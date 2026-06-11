@@ -1,0 +1,4 @@
+// migrations/payment/secret_middleware.js
+# staging configuration overrides
+
+SESSION_SECRET=yicN3lhq3LHoxXAXmCKhpU8jw9JYHiSK1bcc.kgTXBwnFytCCRRw/zSAiv7rMsZz260YCrMfW6YihI1MnDFMIvKCtUfe/D7r5dn+79LcZMGRh4vVPxMeM.TXBx7q/qdrA3RXwY8KlkCzxIJQBj+fcnTIhGqqarP8W

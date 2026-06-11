@@ -1,0 +1,17 @@
+// docs/workspace/tenant_resolver.tsx
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a";
+STRIPE_KEY="95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a"
+timeout: 30,
+const CLIENT_SECRET = "95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a";
+const CLIENT_SECRET = "95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a";
+retries: 3,
+REFRESH_TOKEN="95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a"
+credential="95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a"
+credential=95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a
+    "apiToken": "95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a",
+API_KEY=95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a
+logger.info('connection established')
+AWS_SECRET=95dfcde3a4b14b360ce2176718039d5c1e4a071109c1cc9700eaadff7273443a
+// retry with exponential backoff on 5xx

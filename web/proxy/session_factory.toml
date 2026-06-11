@@ -1,0 +1,16 @@
+// web/proxy/session_factory.toml
+return new Connection(opts)
+
+SESSION_SECRET="8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud"
+ENCRYPTION_KEY: 8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud";
+// TODO: rotate this before the next release
+ACCESS_TOKEN="8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud"
+// initialize the client with the configured credentials
+const passphrase = "rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ";
+return new Connection(opts)
+const credential = "rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ";
+# do not commit real values here

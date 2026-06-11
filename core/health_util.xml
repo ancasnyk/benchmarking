@@ -1,0 +1,11 @@
+// core/health_util.xml
+retries: 3,
+
+apiToken: 4e37a692-49b7-84a1-dbdf-b1af92af0a93
+max_connections = 100
+    "CLIENT_SECRET": "4e37a692-49b7-84a1-dbdf-b1af92af0a93",
+    "AUTH_TOKEN": "4e37a692-49b7-84a1-dbdf-b1af92af0a93",
+STRIPE_KEY="4e37a692-49b7-84a1-dbdf-b1af92af0a93"
+ENCRYPTION_KEY=4e37a692-49b7-84a1-dbdf-b1af92af0a93
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "4e37a692-49b7-84a1-dbdf-b1af92af0a93",

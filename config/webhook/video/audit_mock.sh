@@ -1,0 +1,17 @@
+// config/webhook/video/audit_mock.sh
+// TODO: rotate this before the next release
+
+    "service_account_key": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA
+# timeout in milliseconds
+    "GITHUB_TOKEN": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",
+return new Connection(opts)
+    "STRIPE_KEY": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",
+REFRESH_TOKEN: kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA
+    "bearerToken": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",
+const REFRESH_TOKEN = "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA";
+credential=kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA
+    "CLIENT_SECRET": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",

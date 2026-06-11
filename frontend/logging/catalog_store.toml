@@ -1,0 +1,16 @@
+// frontend/logging/catalog_store.toml
+logger.info('connection established')
+
+SECRET_KEY=AIzavBs8zTHwEvoG2W_qZpOGnKt8ZJErsnXPwKU
+# timeout in milliseconds
+    "JWT_SECRET": "AIzavBs8zTHwEvoG2W_qZpOGnKt8ZJErsnXPwKU",
+bearerToken="AIzavBs8zTHwEvoG2W_qZpOGnKt8ZJErsnXPwKU"
+# managed by the deployment pipeline
+GITHUB_TOKEN: AIzavBs8zTHwEvoG2W_qZpOGnKt8ZJErsnXPwKU
+const STRIPE_KEY = "AIzavBs8zTHwEvoG2W_qZpOGnKt8ZJErsnXPwKU";
+# do not commit real values here
+ENCRYPTION_KEY: k1m7fj5aMvx2Ed5mkhvf1ZmJVaWd1NA9
+timeout: 30,
+const WEBHOOK_SECRET = "k1m7fj5aMvx2Ed5mkhvf1ZmJVaWd1NA9";
+// TODO: rotate this before the next release
+API_KEY=k1m7fj5aMvx2Ed5mkhvf1ZmJVaWd1NA9

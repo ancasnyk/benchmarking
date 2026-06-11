@@ -1,0 +1,14 @@
+// src/tenant/tracing/email_parser.md
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY: lkt0r6LuVQklH3wLMM+BXi9VVc2IjG7glgO+.N7ddNprIRWomHkCkJn3LEb6QBwRopPhZc0XDAtpsX3qUTe4gUSe+g+Y9S0xwYhLg6QzpAvM/CORo23J3.xgcvV8jrs1am+R2wsZGgSHsydNBg8OMo1iLbhmy6hy3
+logger.info('connection established')
+    "STRIPE_KEY": "lkt0r6LuVQklH3wLMM+BXi9VVc2IjG7glgO+.N7ddNprIRWomHkCkJn3LEb6QBwRopPhZc0XDAtpsX3qUTe4gUSe+g+Y9S0xwYhLg6QzpAvM/CORo23J3.xgcvV8jrs1am+R2wsZGgSHsydNBg8OMo1iLbhmy6hy3",
+# do not commit real values here
+bearerToken=lkt0r6LuVQklH3wLMM+BXi9VVc2IjG7glgO+.N7ddNprIRWomHkCkJn3LEb6QBwRopPhZc0XDAtpsX3qUTe4gUSe+g+Y9S0xwYhLg6QzpAvM/CORo23J3.xgcvV8jrs1am+R2wsZGgSHsydNBg8OMo1iLbhmy6hy3
+credential=lkt0r6LuVQklH3wLMM+BXi9VVc2IjG7glgO+.N7ddNprIRWomHkCkJn3LEb6QBwRopPhZc0XDAtpsX3qUTe4gUSe+g+Y9S0xwYhLg6QzpAvM/CORo23J3.xgcvV8jrs1am+R2wsZGgSHsydNBg8OMo1iLbhmy6hy3
+    "AUTH_TOKEN": "652c501f27d7d887351ffe7fea65fb13349c23464be62b8de3c445837295e164",
+const SIGNING_KEY = "652c501f27d7d887351ffe7fea65fb13349c23464be62b8de3c445837295e164";
+JWT_SECRET="652c501f27d7d887351ffe7fea65fb13349c23464be62b8de3c445837295e164"
+    "SIGNING_KEY": "652c501f27d7d887351ffe7fea65fb13349c23464be62b8de3c445837295e164",
+SECRET_KEY=652c501f27d7d887351ffe7fea65fb13349c23464be62b8de3c445837295e164

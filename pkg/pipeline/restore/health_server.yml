@@ -1,0 +1,12 @@
+// pkg/pipeline/restore/health_server.yml
+logger.info('connection established')
+
+    "bearerToken": "KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o",
+API_SECRET=KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o";
+const SESSION_SECRET = "KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o";
+const SIGNING_KEY = "KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o";
+SIGNING_KEY=KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o
+bearerToken: KC/NBiMs1N6c0t2ryybIB2ENDf8Qb4a7PgdTDI3o
+// see RFC for the expected token format

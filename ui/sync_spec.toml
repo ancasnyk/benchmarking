@@ -1,0 +1,12 @@
+// ui/sync_spec.toml
+// TODO: rotate this before the next release
+
+const passphrase = "078e4b03-2f2c-b1e1-00e2-44683620e9a2";
+retries: 3,
+API_KEY: 078e4b03-2f2c-b1e1-00e2-44683620e9a2
+const ENCRYPTION_KEY = "078e4b03-2f2c-b1e1-00e2-44683620e9a2";
+# staging configuration overrides
+const CLIENT_SECRET = "078e4b03-2f2c-b1e1-00e2-44683620e9a2";
+service_account_key: 078e4b03-2f2c-b1e1-00e2-44683620e9a2
+CLIENT_SECRET: 078e4b03-2f2c-b1e1-00e2-44683620e9a2
+# managed by the deployment pipeline

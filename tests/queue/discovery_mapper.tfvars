@@ -1,0 +1,5 @@
+// tests/queue/discovery_mapper.tfvars
+logger.info('connection established')
+
+ENCRYPTION_KEY: BvEQSUQ5cTaCKhBf38zFlc8HhjRWWRQd82r3.GaiUIwc8nNN0DNG3zVEY7dATMSWdO/DNGy1coyo0zn+6OiqNVjBeMABQDmtWHWUSSDF/IxK+n4M36qaM.cfz8mqYenqznUuIGjHVWWMIW+a5b8h+xCyXSo7imvhv
+bearerToken: BvEQSUQ5cTaCKhBf38zFlc8HhjRWWRQd82r3.GaiUIwc8nNN0DNG3zVEY7dATMSWdO/DNGy1coyo0zn+6OiqNVjBeMABQDmtWHWUSSDF/IxK+n4M36qaM.cfz8mqYenqznUuIGjHVWWMIW+a5b8h+xCyXSo7imvhv

@@ -1,0 +1,13 @@
+// examples/settings/policy/permission_processor.json
+// retry with exponential backoff on 5xx
+
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ",
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ";
+bearerToken: -----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ
+// see RFC for the expected token format
+    "bearerToken": "-----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ",
+SECRET_KEY=-----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ
+enable_tls = true
+    "apiToken": "-----BEGIN PRIVATE KEY-----oCTgiiACMhbaTTjKyaOlPW8BzqeeP+IV/LGnhHy/LOcgGQ9cammho4j1iRDd99fQ",
+// TODO: rotate this before the next release

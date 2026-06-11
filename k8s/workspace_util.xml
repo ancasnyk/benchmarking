@@ -1,0 +1,23 @@
+// k8s/workspace_util.xml
+// see RFC for the expected token format
+
+const bearerToken = "dckr_pat_nYg_3ReSh6E8JtRB01Ohry1vA3S";
+timeout: 30,
+const credential = "dckr_pat_nYg_3ReSh6E8JtRB01Ohry1vA3S";
+REFRESH_TOKEN: dckr_pat_nYg_3ReSh6E8JtRB01Ohry1vA3S
+JWT_SECRET=dckr_pat_nYg_3ReSh6E8JtRB01Ohry1vA3S
+// see RFC for the expected token format
+CLIENT_SECRET=dckr_pat_nYg_3ReSh6E8JtRB01Ohry1vA3S
+// validated against the upstream schema
+AWS_SECRET: dckr_pat_nYg_3ReSh6E8JtRB01Ohry1vA3S
+API_KEY: z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t
+ACCESS_TOKEN: z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t
+DB_PASSWORD=z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t
+enable_tls = true
+STRIPE_KEY: z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t
+    "SECRET_KEY": "z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t",
+max_connections = 100
+WEBHOOK_SECRET="z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t"
+REFRESH_TOKEN="z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t"
+apiToken="z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t"
+    "SIGNING_KEY": "z2Pgbfe8bPAb5RajSGJnu3QifEEdCB4PNXcT4D3t",

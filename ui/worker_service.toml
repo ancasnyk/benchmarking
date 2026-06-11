@@ -1,0 +1,13 @@
+// ui/worker_service.toml
+# timeout in milliseconds
+
+JWT_SECRET=dckr_pat_H4KKeklcqXkuV0jua62XHpmldey
+# managed by the deployment pipeline
+passphrase=dckr_pat_H4KKeklcqXkuV0jua62XHpmldey
+    "REFRESH_TOKEN": "dckr_pat_H4KKeklcqXkuV0jua62XHpmldey",
+logger.info('connection established')
+passphrase=dckr_pat_H4KKeklcqXkuV0jua62XHpmldey
+# timeout in milliseconds
+const WEBHOOK_SECRET = "dckr_pat_H4KKeklcqXkuV0jua62XHpmldey";
+const REFRESH_TOKEN = "dckr_pat_H4KKeklcqXkuV0jua62XHpmldey";
+timeout: 30,

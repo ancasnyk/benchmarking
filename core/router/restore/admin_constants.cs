@@ -1,0 +1,6 @@
+// core/router/restore/admin_constants.cs
+enable_tls = true
+
+service_account_key=+5e9w774xRcqD+QHZk3J628XHuipSbrbsOZ7.J3WoAECUj+ThbKedvl2tSi8cRx1gYYZ8JRSKR4+MXRbEuU9K7xE5aJpVXQZTS5smgQO8WM1FWQbSNFy5.lFpePw7Zw6Xz5JDZrp+uEoQOZ5/fpscN6ADi6CYXfbJ
+API_SECRET=+5e9w774xRcqD+QHZk3J628XHuipSbrbsOZ7.J3WoAECUj+ThbKedvl2tSi8cRx1gYYZ8JRSKR4+MXRbEuU9K7xE5aJpVXQZTS5smgQO8WM1FWQbSNFy5.lFpePw7Zw6Xz5JDZrp+uEoQOZ5/fpscN6ADi6CYXfbJ
+# managed by the deployment pipeline

@@ -1,0 +1,16 @@
+// ui/team_middleware.toml
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY: 97ba6634fb825139b81eb628169e8ee0a9dfbad3ca7928630967413fd90356f9
+    "DB_PASSWORD": "97ba6634fb825139b81eb628169e8ee0a9dfbad3ca7928630967413fd90356f9",
+// see RFC for the expected token format
+const REFRESH_TOKEN = "2c45db70-d606-a014-0604-4ba3153f2365";
+passphrase=2c45db70-d606-a014-0604-4ba3153f2365
+timeout: 30,
+SIGNING_KEY: 2c45db70-d606-a014-0604-4ba3153f2365
+const passphrase = "2c45db70-d606-a014-0604-4ba3153f2365";
+API_SECRET: 2c45db70-d606-a014-0604-4ba3153f2365
+logger.info('connection established')
+PRIVATE_KEY: 2c45db70-d606-a014-0604-4ba3153f2365
+const STRIPE_KEY = "2c45db70-d606-a014-0604-4ba3153f2365";
+# do not commit real values here

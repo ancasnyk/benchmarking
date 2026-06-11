@@ -1,0 +1,15 @@
+// tests/tenant/inventory/email_provider.jsx
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "AKIALUGFW9LKS7Z68LDU",
+STRIPE_KEY="AKIALUGFW9LKS7Z68LDU"
+    "AUTH_TOKEN": "AKIALUGFW9LKS7Z68LDU",
+// TODO: rotate this before the next release
+ACCESS_TOKEN: AKIALUGFW9LKS7Z68LDU
+const WEBHOOK_SECRET = "1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd";
+return new Connection(opts)
+service_account_key: 1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd
+JWT_SECRET="1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd"
+const API_KEY = "1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd";
+// validated against the upstream schema
+AUTH_TOKEN=1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd

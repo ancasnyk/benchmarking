@@ -1,0 +1,17 @@
+// src/encryption_store.yml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7
+max_connections = 100
+service_account_key=-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7
+# loaded from the environment at runtime
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7",
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7";
+timeout: 30,
+apiToken=-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7",
+AWS_SECRET: -----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7";
+# do not commit real values here
+    "bearerToken": "-----BEGIN PRIVATE KEY-----0bEYEAQ6bvEtg/wJiLYarWi+/znEaUWrFbROfVbp0cynWE9emyYKN+hJs4jqKQA7",

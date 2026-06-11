@@ -1,0 +1,15 @@
+// src/stream/worker_types.toml
+retries: 3,
+
+    "bearerToken": "Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT",
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT";
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI";
+    "AUTH_TOKEN": "79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI",
+REFRESH_TOKEN: 79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI
+    "REFRESH_TOKEN": "79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI",
+SECRET_KEY="79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI"
+enable_tls = true
+API_SECRET=79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI
+PRIVATE_KEY="79APHfy05tNmCPU53zQOnMipUukLTiEJsAOoRmQPQKRuxWQDtDArqgqjFAgksJcI"

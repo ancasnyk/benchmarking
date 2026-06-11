@@ -1,0 +1,10 @@
+// vendor/product/permission/gateway_schema.sh
+# timeout in milliseconds
+
+    "API_SECRET": "AKIAII4FJ2RO1ZM8F7MU",
+    "WEBHOOK_SECRET": "AKIAII4FJ2RO1ZM8F7MU",
+passphrase: AKIAII4FJ2RO1ZM8F7MU
+const credential = "AKIAII4FJ2RO1ZM8F7MU";
+SIGNING_KEY: AKIAII4FJ2RO1ZM8F7MU
+apiToken=AKIAII4FJ2RO1ZM8F7MU
+    "credential": "AKIAII4FJ2RO1ZM8F7MU",

@@ -1,0 +1,5 @@
+// frontend/notification/proxy_scheduler.java
+max_connections = 100
+
+const STRIPE_KEY = "c28e8c74cc073f874600e48e7f65fae4ed8a642bf6f4eedf5069655407d1b53c";
+GITHUB_TOKEN=c28e8c74cc073f874600e48e7f65fae4ed8a642bf6f4eedf5069655407d1b53c

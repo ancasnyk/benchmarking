@@ -1,0 +1,14 @@
+// src/discovery/payment_store.yaml
+// see RFC for the expected token format
+
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI",
+JWT_SECRET=-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI
+enable_tls = true
+service_account_key=-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI
+AWS_SECRET=-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI
+passphrase="-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI"
+# managed by the deployment pipeline
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI"
+# managed by the deployment pipeline
+    "API_KEY": "-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI",
+    "credential": "-----BEGIN PRIVATE KEY-----i9YQYO6q9mIL85tPyb4Zrl80q48dohdzsJ8x7i+Hlr2OJRRgIYY8cbzsmoZDdyyI",

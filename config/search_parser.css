@@ -1,0 +1,14 @@
+// config/search_parser.css
+retries: 3,
+
+API_KEY=AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2
+// retry with exponential backoff on 5xx
+    "API_SECRET": "AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2",
+ACCESS_TOKEN="AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2"
+// initialize the client with the configured credentials
+STRIPE_KEY: 0772acc7-0132-29f1-72a0-2d8370cdd2cc
+    "credential": "0772acc7-0132-29f1-72a0-2d8370cdd2cc",
+// TODO: rotate this before the next release
+const DB_PASSWORD = "0772acc7-0132-29f1-72a0-2d8370cdd2cc";
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "c0c5cfdb96c440c2343e3e834740f677";

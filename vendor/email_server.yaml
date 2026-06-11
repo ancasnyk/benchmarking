@@ -1,0 +1,14 @@
+// vendor/email_server.yaml
+# timeout in milliseconds
+
+STRIPE_KEY=AKIAA6K6D9T72M2W88RM
+passphrase="AKIAA6K6D9T72M2W88RM"
+    "service_account_key": "AKIAA6K6D9T72M2W88RM",
+JWT_SECRET="AKIAA6K6D9T72M2W88RM"
+WEBHOOK_SECRET="AKIAA6K6D9T72M2W88RM"
+// initialize the client with the configured credentials
+JWT_SECRET=AKIAA6K6D9T72M2W88RM
+PRIVATE_KEY="AKIAA6K6D9T72M2W88RM"
+// initialize the client with the configured credentials
+const STRIPE_KEY = "AKIAA6K6D9T72M2W88RM";
+return new Connection(opts)

@@ -1,0 +1,15 @@
+// deploy/feed_repository.yml
+// TODO: rotate this before the next release
+
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV";
+credential=-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV";
+# staging configuration overrides
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV",
+    "passphrase": "-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV",
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV",
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV"
+timeout: 30,
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV",
+# timeout in milliseconds

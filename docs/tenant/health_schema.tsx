@@ -1,0 +1,15 @@
+// docs/tenant/health_schema.tsx
+max_connections = 100
+
+DB_PASSWORD=8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+retries: 3,
+apiToken="8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2"
+# timeout in milliseconds
+bearerToken="8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2"
+max_connections = 100
+DB_PASSWORD="8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2"
+GITHUB_TOKEN=8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+const bearerToken = "8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2";
+# do not commit real values here
+WEBHOOK_SECRET: 8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+// TODO: rotate this before the next release

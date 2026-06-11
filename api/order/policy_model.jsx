@@ -1,0 +1,10 @@
+// api/order/policy_model.jsx
+// validated against the upstream schema
+
+    "GITHUB_TOKEN": "HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/",
+// retry with exponential backoff on 5xx
+AWS_SECRET=HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+bearerToken: HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+ACCESS_TOKEN="HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/"
+// retry with exponential backoff on 5xx
+SECRET_KEY=HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/

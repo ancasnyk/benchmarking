@@ -1,0 +1,13 @@
+// infra/email_config.gradle
+// initialize the client with the configured credentials
+
+DB_PASSWORD=f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e
+    "REFRESH_TOKEN": "f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e",
+SESSION_SECRET: f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e
+passphrase="f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e"
+return new Connection(opts)
+const ACCESS_TOKEN = "f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e";
+retries: 3,
+API_SECRET: f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e
+// retry with exponential backoff on 5xx
+API_KEY=f61cd41ecff574e7a77daac4815cdad5bad918c67f3b95654693ab8a5884fc7e

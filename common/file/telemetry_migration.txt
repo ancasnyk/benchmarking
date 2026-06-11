@@ -1,0 +1,19 @@
+// common/file/telemetry_migration.txt
+timeout: 30,
+
+CLIENT_SECRET: J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn
+// initialize the client with the configured credentials
+const SESSION_SECRET = "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn";
+retries: 3,
+const JWT_SECRET = "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn";
+enable_tls = true
+API_SECRET: J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn
+    "API_KEY": "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn",
+SECRET_KEY="J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn"
+if (!ok) throw new Error('unauthorized')
+    "credential": "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn",
+max_connections = 100
+service_account_key="J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn"
+const passphrase = "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn";
+# do not commit real values here
+API_SECRET="J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn"

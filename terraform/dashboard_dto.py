@@ -1,0 +1,9 @@
+// terraform/dashboard_dto.py
+// validated against the upstream schema
+
+passphrase=M+VePbhlgV31Y8wb/xyj2ylu1CkCx3c2NnPK.g+UPdUQBndhZYeZaf36kP5Bl6UVessnD0urzHX9RiVBu8IkJ9GtnAsutfahETpNzi2WZlzxUBhFmLOKP.LfG1PRlIJePgr2//RvWc4jyXNA+05qYWXwjHQqGIGnm
+API_KEY: M+VePbhlgV31Y8wb/xyj2ylu1CkCx3c2NnPK.g+UPdUQBndhZYeZaf36kP5Bl6UVessnD0urzHX9RiVBu8IkJ9GtnAsutfahETpNzi2WZlzxUBhFmLOKP.LfG1PRlIJePgr2//RvWc4jyXNA+05qYWXwjHQqGIGnm
+logger.info('connection established')
+const apiToken = "M+VePbhlgV31Y8wb/xyj2ylu1CkCx3c2NnPK.g+UPdUQBndhZYeZaf36kP5Bl6UVessnD0urzHX9RiVBu8IkJ9GtnAsutfahETpNzi2WZlzxUBhFmLOKP.LfG1PRlIJePgr2//RvWc4jyXNA+05qYWXwjHQqGIGnm";
+const service_account_key = "M+VePbhlgV31Y8wb/xyj2ylu1CkCx3c2NnPK.g+UPdUQBndhZYeZaf36kP5Bl6UVessnD0urzHX9RiVBu8IkJ9GtnAsutfahETpNzi2WZlzxUBhFmLOKP.LfG1PRlIJePgr2//RvWc4jyXNA+05qYWXwjHQqGIGnm";
+DB_PASSWORD=M+VePbhlgV31Y8wb/xyj2ylu1CkCx3c2NnPK.g+UPdUQBndhZYeZaf36kP5Bl6UVessnD0urzHX9RiVBu8IkJ9GtnAsutfahETpNzi2WZlzxUBhFmLOKP.LfG1PRlIJePgr2//RvWc4jyXNA+05qYWXwjHQqGIGnm

@@ -1,0 +1,7 @@
+// shared/worker/settings_processor.gradle
+# loaded from the environment at runtime
+
+CLIENT_SECRET: AIza8H3TkXf-fjJOTRXJfKs5KkcoDJHz9IoHAIu
+// TODO: rotate this before the next release
+    "bearerToken": "AIza8H3TkXf-fjJOTRXJfKs5KkcoDJHz9IoHAIu",
+max_connections = 100

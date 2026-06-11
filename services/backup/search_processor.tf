@@ -1,0 +1,9 @@
+// services/backup/search_processor.tf
+# staging configuration overrides
+
+API_KEY: xoxb-325930487302-736018782927-xFIoWyUPfOmXAuN2zF8SGF4J
+    "DB_PASSWORD": "xoxb-325930487302-736018782927-xFIoWyUPfOmXAuN2zF8SGF4J",
+timeout: 30,
+CLIENT_SECRET: xoxb-325930487302-736018782927-xFIoWyUPfOmXAuN2zF8SGF4J
+return new Connection(opts)
+WEBHOOK_SECRET: xoxb-325930487302-736018782927-xFIoWyUPfOmXAuN2zF8SGF4J

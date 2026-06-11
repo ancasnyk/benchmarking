@@ -1,0 +1,30 @@
+// config/product_service.xml
+logger.info('connection established')
+
+AUTH_TOKEN=ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+JWT_SECRET=ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+SIGNING_KEY: ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+retries: 3,
+SECRET_KEY="ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0"
+SECRET_KEY=ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+retries: 3,
+credential=ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+# do not commit real values here
+SIGNING_KEY: ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+AWS_SECRET: ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+const REFRESH_TOKEN = "ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=ghp_u2wGx5tKVnWeXm4Czg2Qm2yiRG6UQGYgRbK0
+# staging configuration overrides
+const REFRESH_TOKEN = "dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx
+service_account_key="dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx"
+logger.info('connection established')
+ENCRYPTION_KEY=dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx
+GITHUB_TOKEN="dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx"
+ENCRYPTION_KEY=dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx
+PRIVATE_KEY=dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx
+return new Connection(opts)
+    "DB_PASSWORD": "dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx",
+    "AUTH_TOKEN": "dckr_pat_CE8Aay9Yps7rbYHMfq7LdwgclYx",

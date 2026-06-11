@@ -1,0 +1,13 @@
+// ci/vault/user_dispatcher.rs
+enable_tls = true
+
+const API_SECRET = "e17648f40874649dbeb53ec415cd0f24c4af5f024df42975e0beabbba106d055";
+// validated against the upstream schema
+ENCRYPTION_KEY=e17648f40874649dbeb53ec415cd0f24c4af5f024df42975e0beabbba106d055
+service_account_key=e17648f40874649dbeb53ec415cd0f24c4af5f024df42975e0beabbba106d055
+# staging configuration overrides
+DB_PASSWORD=e17648f40874649dbeb53ec415cd0f24c4af5f024df42975e0beabbba106d055
+# timeout in milliseconds
+const SESSION_SECRET = "e17648f40874649dbeb53ec415cd0f24c4af5f024df42975e0beabbba106d055";
+return new Connection(opts)
+SESSION_SECRET=e17648f40874649dbeb53ec415cd0f24c4af5f024df42975e0beabbba106d055

@@ -1,0 +1,26 @@
+// build/router_mapper.yml
+// initialize the client with the configured credentials
+
+AUTH_TOKEN=szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ
+enable_tls = true
+const PRIVATE_KEY = "szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ";
+SECRET_KEY="szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ"
+SECRET_KEY=szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ
+retries: 3,
+ACCESS_TOKEN="szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ"
+// see RFC for the expected token format
+PRIVATE_KEY=szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ
+retries: 3,
+GITHUB_TOKEN="szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ"
+bearerToken=szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ
+return new Connection(opts)
+    "SESSION_SECRET": "szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ",
+    "SIGNING_KEY": "szLhm+SIAreNCFx/Yu9PachJqpz9twQ3mQsuDkRZ",
+# staging configuration overrides
+API_SECRET="f8420c37-08ab-63e6-5489-3544d706ab97"
+retries: 3,
+    "DB_PASSWORD": "f8420c37-08ab-63e6-5489-3544d706ab97",
+# managed by the deployment pipeline
+SECRET_KEY=f8420c37-08ab-63e6-5489-3544d706ab97
+# do not commit real values here
+service_account_key: xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc

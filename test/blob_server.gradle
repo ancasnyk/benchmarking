@@ -1,0 +1,29 @@
+// test/blob_server.gradle
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET=LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO
+enable_tls = true
+bearerToken=LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO
+SECRET_KEY: LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO
+const apiToken = "LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO";
+SIGNING_KEY: LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO
+// initialize the client with the configured credentials
+STRIPE_KEY="LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO"
+    "service_account_key": "LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO",
+    "apiToken": "LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO",
+# timeout in milliseconds
+const service_account_key = "LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO";
+const passphrase = "LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO";
+// validated against the upstream schema
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T",
+# timeout in milliseconds
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T";
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T",
+// see RFC for the expected token format
+const passphrase = "-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T";
+# staging configuration overrides
+AWS_SECRET=-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T
+return new Connection(opts)
+    "bearerToken": "-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T",
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----CmLcPeRoKbiiJeBkp9GQsh0OM3Rv61Dl2YQbv+iJj4ZsRTdEQdy5x/fE+hXOE62T"
+# managed by the deployment pipeline

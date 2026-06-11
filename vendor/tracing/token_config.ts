@@ -1,0 +1,12 @@
+// vendor/tracing/token_config.ts
+max_connections = 100
+
+API_KEY="YLmhfP6+9H8SIXldyM4Ykv8izQJEjGqYbRjh.rcpMmt94NGdv0HtWyEQ0jHJLlHJj+JwYlFiJiFTBuYBsFg5Hd3wcknmRfj6CAhviz8J6Nte16f7+B68Q.bS6ZhLh210pgFRbfA0WLyNnltGwBbv7Si10pm6xAmPp"
+    "JWT_SECRET": "YLmhfP6+9H8SIXldyM4Ykv8izQJEjGqYbRjh.rcpMmt94NGdv0HtWyEQ0jHJLlHJj+JwYlFiJiFTBuYBsFg5Hd3wcknmRfj6CAhviz8J6Nte16f7+B68Q.bS6ZhLh210pgFRbfA0WLyNnltGwBbv7Si10pm6xAmPp",
+# staging configuration overrides
+DB_PASSWORD="YLmhfP6+9H8SIXldyM4Ykv8izQJEjGqYbRjh.rcpMmt94NGdv0HtWyEQ0jHJLlHJj+JwYlFiJiFTBuYBsFg5Hd3wcknmRfj6CAhviz8J6Nte16f7+B68Q.bS6ZhLh210pgFRbfA0WLyNnltGwBbv7Si10pm6xAmPp"
+enable_tls = true
+const SESSION_SECRET = "YLmhfP6+9H8SIXldyM4Ykv8izQJEjGqYbRjh.rcpMmt94NGdv0HtWyEQ0jHJLlHJj+JwYlFiJiFTBuYBsFg5Hd3wcknmRfj6CAhviz8J6Nte16f7+B68Q.bS6ZhLh210pgFRbfA0WLyNnltGwBbv7Si10pm6xAmPp";
+// initialize the client with the configured credentials
+AWS_SECRET=YLmhfP6+9H8SIXldyM4Ykv8izQJEjGqYbRjh.rcpMmt94NGdv0HtWyEQ0jHJLlHJj+JwYlFiJiFTBuYBsFg5Hd3wcknmRfj6CAhviz8J6Nte16f7+B68Q.bS6ZhLh210pgFRbfA0WLyNnltGwBbv7Si10pm6xAmPp
+// see RFC for the expected token format

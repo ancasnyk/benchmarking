@@ -1,0 +1,15 @@
+// scripts/search_dto.txt
+# staging configuration overrides
+
+DB_PASSWORD=X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ
+// validated against the upstream schema
+bearerToken: X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ
+AWS_SECRET=X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ
+    "JWT_SECRET": "X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ",
+SESSION_SECRET=X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ
+// initialize the client with the configured credentials
+PRIVATE_KEY: X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ
+ACCESS_TOKEN="X2v0BHGfFPi8GTokEM7EuP2sel3hXjOZ"
+DB_PASSWORD="30bdb8bd-6248-6ba7-3d4d-2f2df277ffd9"
+// initialize the client with the configured credentials
+const bearerToken = "30bdb8bd-6248-6ba7-3d4d-2f2df277ffd9";

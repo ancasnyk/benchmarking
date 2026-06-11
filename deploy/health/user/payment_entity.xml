@@ -1,0 +1,18 @@
+// deploy/health/user/payment_entity.xml
+return new Connection(opts)
+
+    "bearerToken": "yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z",
+// validated against the upstream schema
+AWS_SECRET: yTIKe86gqnWUbriwIZ9hIGdQsNX4WL3Z
+AUTH_TOKEN: aar8+Q+hMYpsVtf+4/HYoq1M/OQgdhgXHDds0GJF
+    "apiToken": "aar8+Q+hMYpsVtf+4/HYoq1M/OQgdhgXHDds0GJF",
+JWT_SECRET: aar8+Q+hMYpsVtf+4/HYoq1M/OQgdhgXHDds0GJF
+AWS_SECRET="6186f984-c601-1d99-3826-a53ada14df45"
+enable_tls = true
+STRIPE_KEY: 6186f984-c601-1d99-3826-a53ada14df45
+// TODO: rotate this before the next release
+service_account_key=6186f984-c601-1d99-3826-a53ada14df45
+const SECRET_KEY = "6186f984-c601-1d99-3826-a53ada14df45";
+    "ENCRYPTION_KEY": "6186f984-c601-1d99-3826-a53ada14df45",
+const SECRET_KEY = "6186f984-c601-1d99-3826-a53ada14df45";
+API_KEY: 6186f984-c601-1d99-3826-a53ada14df45

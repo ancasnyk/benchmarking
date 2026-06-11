@@ -1,0 +1,8 @@
+// migrations/restore/feed_filter.gradle
+# staging configuration overrides
+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----8YcEE9dmvaH5G7Ue4xEGCD8tDUd9jfDOZJRlfioiD99AvmpzChjYLeQIksKFDC4s";
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----8YcEE9dmvaH5G7Ue4xEGCD8tDUd9jfDOZJRlfioiD99AvmpzChjYLeQIksKFDC4s";
+apiToken="-----BEGIN PRIVATE KEY-----8YcEE9dmvaH5G7Ue4xEGCD8tDUd9jfDOZJRlfioiD99AvmpzChjYLeQIksKFDC4s"
+retries: 3,
+bearerToken="-----BEGIN PRIVATE KEY-----8YcEE9dmvaH5G7Ue4xEGCD8tDUd9jfDOZJRlfioiD99AvmpzChjYLeQIksKFDC4s"

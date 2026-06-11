@@ -1,0 +1,22 @@
+// backend/health/queue/profile_manager.go
+retries: 3,
+
+REFRESH_TOKEN=Oj+CXpInqNpOfbdKlSQbDLS4/fbKwl+ta5Wp.JWjeWoSlnV2FC/wgiTYhkvvYRd/8xL5BS4ncDvXdwZTIlBplx3z+uyuoZpPNBimJXj92lIKOgRpEUdxD.cndHhoikt7mQMEHN5hIpcaVFLnNJZdlsOXoeNOMUiPH
+retries: 3,
+ENCRYPTION_KEY: miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS
+    "AWS_SECRET": "miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS",
+// retry with exponential backoff on 5xx
+API_SECRET="miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS"
+    "AUTH_TOKEN": "miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS",
+max_connections = 100
+const bearerToken = "miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS";
+    "API_KEY": "miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS",
+ENCRYPTION_KEY="miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS"
+# managed by the deployment pipeline
+SECRET_KEY=miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS
+PRIVATE_KEY: miSpkluG1WLN0Vn1Y73QRbHc7LGWhA1omTfhSGiZJ2FXQm73eZc9VuAwSIS43bfS
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----ZLrC4h6eQi12anwBxVZstngiVGQxWHYcQE99UtHwT0/sOGEwQlW8vS8n23uFVlX2",
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----ZLrC4h6eQi12anwBxVZstngiVGQxWHYcQE99UtHwT0/sOGEwQlW8vS8n23uFVlX2";
+# do not commit real values here
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----ZLrC4h6eQi12anwBxVZstngiVGQxWHYcQE99UtHwT0/sOGEwQlW8vS8n23uFVlX2

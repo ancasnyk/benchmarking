@@ -1,0 +1,19 @@
+// cmd/report/sms_repository.toml
+# managed by the deployment pipeline
+
+passphrase=3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+// initialize the client with the configured credentials
+SESSION_SECRET: 3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+apiToken: 3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+# staging configuration overrides
+const REFRESH_TOKEN = "3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg";
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+timeout: 30,
+SECRET_KEY: 3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+enable_tls = true
+SIGNING_KEY="3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg"
+enable_tls = true
+SECRET_KEY=3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+credential="3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg"
+// validated against the upstream schema

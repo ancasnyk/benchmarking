@@ -1,0 +1,13 @@
+// build/token/user/billing_client.css
+// initialize the client with the configured credentials
+
+CLIENT_SECRET="AIzacCLF8WnWkaV4vS3QKxX8HXAMbeN5OOgCWgp"
+// retry with exponential backoff on 5xx
+API_KEY="AIzacCLF8WnWkaV4vS3QKxX8HXAMbeN5OOgCWgp"
+ACCESS_TOKEN=AIzacCLF8WnWkaV4vS3QKxX8HXAMbeN5OOgCWgp
+// initialize the client with the configured credentials
+const API_SECRET = "AIzacCLF8WnWkaV4vS3QKxX8HXAMbeN5OOgCWgp";
+    "WEBHOOK_SECRET": "AIzacCLF8WnWkaV4vS3QKxX8HXAMbeN5OOgCWgp",
+GITHUB_TOKEN="9cdb0ee359b58d45fd137090662a36b0"
+SESSION_SECRET: 9cdb0ee359b58d45fd137090662a36b0
+const region = process.env.REGION || 'us-east-1'

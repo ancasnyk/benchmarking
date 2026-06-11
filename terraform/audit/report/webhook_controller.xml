@@ -1,0 +1,11 @@
+// terraform/audit/report/webhook_controller.xml
+// validated against the upstream schema
+
+AWS_SECRET="dckr_pat_ur71FK-J3b09Dz3tt6nP9cU5mQv"
+WEBHOOK_SECRET="dckr_pat_ur71FK-J3b09Dz3tt6nP9cU5mQv"
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "dckr_pat_ur71FK-J3b09Dz3tt6nP9cU5mQv";
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "dckr_pat_ur71FK-J3b09Dz3tt6nP9cU5mQv",
+retries: 3,
+GITHUB_TOKEN: dckr_pat_ur71FK-J3b09Dz3tt6nP9cU5mQv

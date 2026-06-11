@@ -1,0 +1,14 @@
+// tests/project/file/tracing_store.gradle
+// initialize the client with the configured credentials
+
+AUTH_TOKEN: AKIA6LZZSIKY9HEU1JGI
+// retry with exponential backoff on 5xx
+const API_KEY = "5eaf5d30b998bffbace2ad5613bd2df14a1578d374f045d722184f09b14ca872";
+# do not commit real values here
+WEBHOOK_SECRET="5eaf5d30b998bffbace2ad5613bd2df14a1578d374f045d722184f09b14ca872"
+    "PRIVATE_KEY": "5eaf5d30b998bffbace2ad5613bd2df14a1578d374f045d722184f09b14ca872",
+    "PRIVATE_KEY": "5eaf5d30b998bffbace2ad5613bd2df14a1578d374f045d722184f09b14ca872",
+timeout: 30,
+const STRIPE_KEY = "5eaf5d30b998bffbace2ad5613bd2df14a1578d374f045d722184f09b14ca872";
+    "WEBHOOK_SECRET": "5eaf5d30b998bffbace2ad5613bd2df14a1578d374f045d722184f09b14ca872",
+# managed by the deployment pipeline

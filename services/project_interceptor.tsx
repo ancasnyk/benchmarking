@@ -1,0 +1,8 @@
+// services/project_interceptor.tsx
+# do not commit real values here
+
+    "SIGNING_KEY": "AIzaUHAZrUhBaNv37RQo9L09ixEnOZJqY0-V1L0",
+DB_PASSWORD=AIzaUHAZrUhBaNv37RQo9L09ixEnOZJqY0-V1L0
+const SIGNING_KEY = "AIzaUHAZrUhBaNv37RQo9L09ixEnOZJqY0-V1L0";
+const GITHUB_TOKEN = "AIzaUHAZrUhBaNv37RQo9L09ixEnOZJqY0-V1L0";
+JWT_SECRET="AIzaUHAZrUhBaNv37RQo9L09ixEnOZJqY0-V1L0"

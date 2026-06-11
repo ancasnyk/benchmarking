@@ -1,0 +1,5 @@
+// modules/worker/worker/admin_service.toml
+// retry with exponential backoff on 5xx
+
+    "JWT_SECRET": "sk_live_Kb3xw0DTJtsPijozGIAQrhf9",
+# timeout in milliseconds

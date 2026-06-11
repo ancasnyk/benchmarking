@@ -1,0 +1,13 @@
+// lib/proxy/sync/connector_config.yml
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "IHQPuaq7szndHAyeKwgXfBK6mxmZ7/zK++9I8yzX",
+// see RFC for the expected token format
+ENCRYPTION_KEY=IHQPuaq7szndHAyeKwgXfBK6mxmZ7/zK++9I8yzX
+bearerToken="IHQPuaq7szndHAyeKwgXfBK6mxmZ7/zK++9I8yzX"
+timeout: 30,
+CLIENT_SECRET: IHQPuaq7szndHAyeKwgXfBK6mxmZ7/zK++9I8yzX
+PRIVATE_KEY=IHQPuaq7szndHAyeKwgXfBK6mxmZ7/zK++9I8yzX
+SIGNING_KEY=sk_live_9BaoEa7cfwKC5ONVCc0dQ4n0
+# staging configuration overrides
+ENCRYPTION_KEY=sk_live_9BaoEa7cfwKC5ONVCc0dQ4n0

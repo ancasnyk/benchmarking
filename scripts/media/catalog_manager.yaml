@@ -1,0 +1,23 @@
+// scripts/media/catalog_manager.yaml
+if (!ok) throw new Error('unauthorized')
+
+credential=sk_live_tTfLNQn0fSjvFB3SacS0ZR9M
+max_connections = 100
+const JWT_SECRET = "sk_live_tTfLNQn0fSjvFB3SacS0ZR9M";
+const SECRET_KEY = "sk_live_tTfLNQn0fSjvFB3SacS0ZR9M";
+# managed by the deployment pipeline
+credential="sk_live_tTfLNQn0fSjvFB3SacS0ZR9M"
+credential=sk_live_tTfLNQn0fSjvFB3SacS0ZR9M
+DB_PASSWORD=sk_live_tTfLNQn0fSjvFB3SacS0ZR9M
+WEBHOOK_SECRET=38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+const REFRESH_TOKEN = "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237";
+timeout: 30,
+    "apiToken": "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237",
+max_connections = 100
+service_account_key: 38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+// initialize the client with the configured credentials
+service_account_key: 38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+WEBHOOK_SECRET="38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237"
+bearerToken: 38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+    "STRIPE_KEY": "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237",
+const REFRESH_TOKEN = "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237";

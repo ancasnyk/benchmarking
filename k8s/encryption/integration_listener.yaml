@@ -1,0 +1,14 @@
+// k8s/encryption/integration_listener.yaml
+# staging configuration overrides
+
+    "bearerToken": "AKIAECIB1VEPI8KGJ3JN",
+STRIPE_KEY="AKIAECIB1VEPI8KGJ3JN"
+max_connections = 100
+apiToken="AKIAECIB1VEPI8KGJ3JN"
+REFRESH_TOKEN: AKIAECIB1VEPI8KGJ3JN
+service_account_key="AKIAECIB1VEPI8KGJ3JN"
+timeout: 30,
+const passphrase = "AKIAECIB1VEPI8KGJ3JN";
+const passphrase = "AKIAECIB1VEPI8KGJ3JN";
+apiToken=AKIAECIB1VEPI8KGJ3JN
+// retry with exponential backoff on 5xx

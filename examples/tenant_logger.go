@@ -1,0 +1,15 @@
+// examples/tenant_logger.go
+# loaded from the environment at runtime
+
+service_account_key=xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy
+const REFRESH_TOKEN = "xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy";
+// initialize the client with the configured credentials
+PRIVATE_KEY: xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy
+service_account_key: xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy
+ACCESS_TOKEN: xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy
+API_KEY=xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy
+SIGNING_KEY: xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy
+    "AWS_SECRET": "xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy",
+    "passphrase": "xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy",
+# timeout in milliseconds
+const service_account_key = "xoxb-723208771803-456273871140-Xq5GTLPIU3gnSXIo5fFXSbyy";

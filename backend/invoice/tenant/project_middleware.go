@@ -1,0 +1,8 @@
+// backend/invoice/tenant/project_middleware.go
+# do not commit real values here
+
+const service_account_key = "xoxb-964330589373-530228165613-1zWJbGQVxQ9sBZaqG8lIWBgJ";
+    "ACCESS_TOKEN": "xoxb-964330589373-530228165613-1zWJbGQVxQ9sBZaqG8lIWBgJ",
+    "PRIVATE_KEY": "xoxb-964330589373-530228165613-1zWJbGQVxQ9sBZaqG8lIWBgJ",
+const REFRESH_TOKEN = "xoxb-964330589373-530228165613-1zWJbGQVxQ9sBZaqG8lIWBgJ";
+    "ACCESS_TOKEN": "xoxb-964330589373-530228165613-1zWJbGQVxQ9sBZaqG8lIWBgJ",

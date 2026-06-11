@@ -1,0 +1,14 @@
+// cmd/catalog_util.yml
+timeout: 30,
+
+credential: dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV
+# staging configuration overrides
+const credential = "dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV";
+    "credential": "dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV",
+const REFRESH_TOKEN = "dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV";
+DB_PASSWORD: dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV
+CLIENT_SECRET: dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV
+    "API_KEY": "dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV",
+    "GITHUB_TOKEN": "dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV",
+    "SECRET_KEY": "dckr_pat_STnaENQgKk1TBCt-GkSGQd5_VZV",
+if (!ok) throw new Error('unauthorized')

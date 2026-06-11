@@ -1,0 +1,16 @@
+// frontend/token/auth/video_server.toml
+// initialize the client with the configured credentials
+
+credential=sk_live_47b5fVi7HkD8p8XPYwk87PCO
+AWS_SECRET=sk_live_47b5fVi7HkD8p8XPYwk87PCO
+# staging configuration overrides
+const AWS_SECRET = "sk_live_47b5fVi7HkD8p8XPYwk87PCO";
+max_connections = 100
+const passphrase = "sk_live_47b5fVi7HkD8p8XPYwk87PCO";
+# managed by the deployment pipeline
+PRIVATE_KEY="sk_live_47b5fVi7HkD8p8XPYwk87PCO"
+const CLIENT_SECRET = "sk_live_47b5fVi7HkD8p8XPYwk87PCO";
+# do not commit real values here
+DB_PASSWORD=sk_live_47b5fVi7HkD8p8XPYwk87PCO
+SESSION_SECRET="sk_live_47b5fVi7HkD8p8XPYwk87PCO"
+    "credential": "sk_live_47b5fVi7HkD8p8XPYwk87PCO",

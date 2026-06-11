@@ -1,0 +1,17 @@
+// common/file/registry/workspace_handler.yaml
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5";
+DB_PASSWORD=uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5
+const PRIVATE_KEY = "uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5";
+STRIPE_KEY="uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5"
+# timeout in milliseconds
+ACCESS_TOKEN=uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5
+retries: 3,
+passphrase=uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5
+PRIVATE_KEY: uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5
+# staging configuration overrides
+    "SIGNING_KEY": "uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5",
+WEBHOOK_SECRET="uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5"
+# managed by the deployment pipeline
+const DB_PASSWORD = "uisfDg1WrDPLkZRlfNLnNWXXJENcaKJ8H34oq4bxDGlWIOZ5";

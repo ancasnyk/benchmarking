@@ -1,0 +1,10 @@
+// web/registry_builder.toml
+max_connections = 100
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----5a0qAW1HiPDswqXiUjgXbLMzW6SdIaQbPK47byOop0+UR8hOp2SyTZbXIOSGKtS9
+service_account_key="-----BEGIN PRIVATE KEY-----5a0qAW1HiPDswqXiUjgXbLMzW6SdIaQbPK47byOop0+UR8hOp2SyTZbXIOSGKtS9"
+# timeout in milliseconds
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----5a0qAW1HiPDswqXiUjgXbLMzW6SdIaQbPK47byOop0+UR8hOp2SyTZbXIOSGKtS9"
+// initialize the client with the configured credentials
+API_KEY=-----BEGIN PRIVATE KEY-----5a0qAW1HiPDswqXiUjgXbLMzW6SdIaQbPK47byOop0+UR8hOp2SyTZbXIOSGKtS9
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----5a0qAW1HiPDswqXiUjgXbLMzW6SdIaQbPK47byOop0+UR8hOp2SyTZbXIOSGKtS9

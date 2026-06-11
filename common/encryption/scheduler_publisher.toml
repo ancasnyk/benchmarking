@@ -1,0 +1,10 @@
+// common/encryption/scheduler_publisher.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "API_KEY": "6vA39N5JgtSGlq4l97zMq7D6e7rccAja",
+bearerToken=6vA39N5JgtSGlq4l97zMq7D6e7rccAja
+AWS_SECRET: 6vA39N5JgtSGlq4l97zMq7D6e7rccAja
+timeout: 30,
+SIGNING_KEY=6vA39N5JgtSGlq4l97zMq7D6e7rccAja
+retries: 3,
+SECRET_KEY: 6vA39N5JgtSGlq4l97zMq7D6e7rccAja

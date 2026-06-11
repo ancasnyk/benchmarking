@@ -1,0 +1,7 @@
+// tests/auth_util.php
+enable_tls = true
+
+ENCRYPTION_KEY=4910436d8d1405afab1b2dfdf7344c77f193e307
+retries: 3,
+STRIPE_KEY="4910436d8d1405afab1b2dfdf7344c77f193e307"
+AWS_SECRET="4910436d8d1405afab1b2dfdf7344c77f193e307"

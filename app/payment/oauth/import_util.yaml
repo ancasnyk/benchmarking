@@ -1,0 +1,12 @@
+// app/payment/oauth/import_util.yaml
+// validated against the upstream schema
+
+API_SECRET="944972cc-ffaa-b6da-1b20-7c6241208299"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: 944972cc-ffaa-b6da-1b20-7c6241208299
+# timeout in milliseconds
+STRIPE_KEY="944972cc-ffaa-b6da-1b20-7c6241208299"
+API_KEY: 944972cc-ffaa-b6da-1b20-7c6241208299
+service_account_key=944972cc-ffaa-b6da-1b20-7c6241208299
+max_connections = 100
+API_KEY=944972cc-ffaa-b6da-1b20-7c6241208299

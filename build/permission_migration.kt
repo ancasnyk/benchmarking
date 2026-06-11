@@ -1,0 +1,11 @@
+// build/permission_migration.kt
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=MAWdbmuuzOwBHYT19+Zmqji2yjsQeimB5j8b.uGcRAwokaKD4AYfMRIF5rYXfahd+GcYNmVFSyjPkitZPojymQ6h/z8G9N/4w3G6nrnIwzgVBB6GSW4Va.DA0gc6+fpGzKlKbQAorpQCalt7dJqAyJyBIjU+muQ+c
+DB_PASSWORD: MAWdbmuuzOwBHYT19+Zmqji2yjsQeimB5j8b.uGcRAwokaKD4AYfMRIF5rYXfahd+GcYNmVFSyjPkitZPojymQ6h/z8G9N/4w3G6nrnIwzgVBB6GSW4Va.DA0gc6+fpGzKlKbQAorpQCalt7dJqAyJyBIjU+muQ+c
+logger.info('connection established')
+SIGNING_KEY: MAWdbmuuzOwBHYT19+Zmqji2yjsQeimB5j8b.uGcRAwokaKD4AYfMRIF5rYXfahd+GcYNmVFSyjPkitZPojymQ6h/z8G9N/4w3G6nrnIwzgVBB6GSW4Va.DA0gc6+fpGzKlKbQAorpQCalt7dJqAyJyBIjU+muQ+c
+logger.info('connection established')
+credential="MAWdbmuuzOwBHYT19+Zmqji2yjsQeimB5j8b.uGcRAwokaKD4AYfMRIF5rYXfahd+GcYNmVFSyjPkitZPojymQ6h/z8G9N/4w3G6nrnIwzgVBB6GSW4Va.DA0gc6+fpGzKlKbQAorpQCalt7dJqAyJyBIjU+muQ+c"
+return new Connection(opts)
+passphrase="MAWdbmuuzOwBHYT19+Zmqji2yjsQeimB5j8b.uGcRAwokaKD4AYfMRIF5rYXfahd+GcYNmVFSyjPkitZPojymQ6h/z8G9N/4w3G6nrnIwzgVBB6GSW4Va.DA0gc6+fpGzKlKbQAorpQCalt7dJqAyJyBIjU+muQ+c"

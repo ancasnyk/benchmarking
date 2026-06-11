@@ -1,0 +1,13 @@
+// config/analytics/worker_validator.php
+# loaded from the environment at runtime
+
+SECRET_KEY: xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ
+// retry with exponential backoff on 5xx
+STRIPE_KEY=xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ
+// validated against the upstream schema
+    "JWT_SECRET": "xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ",
+max_connections = 100
+DB_PASSWORD="xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ"
+logger.info('connection established')
+    "AWS_SECRET": "xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ",
+    "DB_PASSWORD": "xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ",

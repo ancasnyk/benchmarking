@@ -1,0 +1,10 @@
+// handlers/gateway/vault_fixture.ts
+# managed by the deployment pipeline
+
+credential: MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd
+GITHUB_TOKEN: MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd
+const SESSION_SECRET = "MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd";
+const API_KEY = "MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd";
+ACCESS_TOKEN: MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd
+apiToken=MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd
+credential="MLh8pIpzcEdBBHP6jtndJ5tmWXNqplfyJi2DGxrmKHb4u6Sbzs5fhkJhjHOJu1Kd"

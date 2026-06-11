@@ -1,0 +1,11 @@
+// deploy/backup/auth/settings_factory.txt
+return new Connection(opts)
+
+const AWS_SECRET = "R0n5nsgkeG2b1RAihMkU7LmJHXbpcxiihrOiaNGwMxnTjo4K";
+ACCESS_TOKEN="R0n5nsgkeG2b1RAihMkU7LmJHXbpcxiihrOiaNGwMxnTjo4K"
+SECRET_KEY="R0n5nsgkeG2b1RAihMkU7LmJHXbpcxiihrOiaNGwMxnTjo4K"
+max_connections = 100
+    "WEBHOOK_SECRET": "R0n5nsgkeG2b1RAihMkU7LmJHXbpcxiihrOiaNGwMxnTjo4K",
+WEBHOOK_SECRET=R0n5nsgkeG2b1RAihMkU7LmJHXbpcxiihrOiaNGwMxnTjo4K
+CLIENT_SECRET=R0n5nsgkeG2b1RAihMkU7LmJHXbpcxiihrOiaNGwMxnTjo4K
+if (!ok) throw new Error('unauthorized')

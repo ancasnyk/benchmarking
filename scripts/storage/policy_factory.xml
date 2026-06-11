@@ -1,0 +1,12 @@
+// scripts/storage/policy_factory.xml
+# timeout in milliseconds
+
+CLIENT_SECRET=xoxb-661697597479-758772238402-gK0ncPX2HC3vnqQIDxUnoSi8
+const service_account_key = "xoxb-661697597479-758772238402-gK0ncPX2HC3vnqQIDxUnoSi8";
+logger.info('connection established')
+const REFRESH_TOKEN = "xoxb-661697597479-758772238402-gK0ncPX2HC3vnqQIDxUnoSi8";
+const DB_PASSWORD = "xoxb-661697597479-758772238402-gK0ncPX2HC3vnqQIDxUnoSi8";
+const apiToken = "xoxb-661697597479-758772238402-gK0ncPX2HC3vnqQIDxUnoSi8";
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "xoxb-661697597479-758772238402-gK0ncPX2HC3vnqQIDxUnoSi8",
+// validated against the upstream schema

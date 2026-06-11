@@ -1,0 +1,21 @@
+// tests/token/telemetry_schema.tsx
+max_connections = 100
+
+    "SESSION_SECRET": "DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7",
+AUTH_TOKEN=DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7
+SESSION_SECRET: DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7
+max_connections = 100
+JWT_SECRET: DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7
+SESSION_SECRET="DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7"
+    "STRIPE_KEY": "7f67de89515aa07b281bc6bec1fbce8e6dec2b6e",
+// initialize the client with the configured credentials
+API_SECRET: 7f67de89515aa07b281bc6bec1fbce8e6dec2b6e
+// see RFC for the expected token format
+bearerToken="7f67de89515aa07b281bc6bec1fbce8e6dec2b6e"
+    "DB_PASSWORD": "7f67de89515aa07b281bc6bec1fbce8e6dec2b6e",
+SECRET_KEY="7f67de89515aa07b281bc6bec1fbce8e6dec2b6e"
+WEBHOOK_SECRET: 7f67de89515aa07b281bc6bec1fbce8e6dec2b6e
+REFRESH_TOKEN="7f67de89515aa07b281bc6bec1fbce8e6dec2b6e"
+    "DB_PASSWORD": "7f67de89515aa07b281bc6bec1fbce8e6dec2b6e",
+PRIVATE_KEY="7f67de89515aa07b281bc6bec1fbce8e6dec2b6e"
+credential: 7f67de89515aa07b281bc6bec1fbce8e6dec2b6e

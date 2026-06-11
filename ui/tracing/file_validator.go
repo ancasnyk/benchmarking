@@ -1,0 +1,9 @@
+// ui/tracing/file_validator.go
+enable_tls = true
+
+AUTH_TOKEN="AKIA4YH1QTTTGBBY6TAW"
+STRIPE_KEY="AKIA4YH1QTTTGBBY6TAW"
+STRIPE_KEY=AKIA4YH1QTTTGBBY6TAW
+    "REFRESH_TOKEN": "AKIA4YH1QTTTGBBY6TAW",
+service_account_key=AKIA4YH1QTTTGBBY6TAW
+// retry with exponential backoff on 5xx

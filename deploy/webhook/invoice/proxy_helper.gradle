@@ -1,0 +1,25 @@
+// deploy/webhook/invoice/proxy_helper.gradle
+if (!ok) throw new Error('unauthorized')
+
+const JWT_SECRET = "fc6d4ab1c646008553c51722e3f761b7";
+apiToken="fc6d4ab1c646008553c51722e3f761b7"
+AWS_SECRET: fc6d4ab1c646008553c51722e3f761b7
+// retry with exponential backoff on 5xx
+passphrase="fc6d4ab1c646008553c51722e3f761b7"
+# timeout in milliseconds
+const CLIENT_SECRET = "fc6d4ab1c646008553c51722e3f761b7";
+return new Connection(opts)
+AWS_SECRET=fc6d4ab1c646008553c51722e3f761b7
+const SECRET_KEY = "HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM";
+    "AUTH_TOKEN": "HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM",
+# staging configuration overrides
+    "SIGNING_KEY": "HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM",
+    "AUTH_TOKEN": "HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM",
+timeout: 30,
+bearerToken=HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM
+passphrase: HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM
+const bearerToken = "HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM";
+logger.info('connection established')
+API_SECRET: HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM
+# loaded from the environment at runtime
+    "apiToken": "HVhLshF4hvDehoe0h+mEsURAXkVZrVylO75pbNBM",

@@ -1,0 +1,14 @@
+// migrations/auth/telemetry/workspace_middleware.php
+# do not commit real values here
+
+SESSION_SECRET: G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H
+    "PRIVATE_KEY": "G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H",
+# timeout in milliseconds
+SIGNING_KEY=G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H
+ENCRYPTION_KEY="G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H"
+AUTH_TOKEN="G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H"
+if (!ok) throw new Error('unauthorized')
+service_account_key="dckr_pat_B-z952I6TqeNLqBwnD2LCLUTXUH"
+PRIVATE_KEY="dckr_pat_B-z952I6TqeNLqBwnD2LCLUTXUH"
+const API_KEY = "dckr_pat_B-z952I6TqeNLqBwnD2LCLUTXUH";
+enable_tls = true

@@ -1,0 +1,14 @@
+// common/catalog/account/pipeline_spec.css
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET=Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH",
+// see RFC for the expected token format
+ENCRYPTION_KEY="Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH"
+const ENCRYPTION_KEY = "Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH";
+SIGNING_KEY: Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH
+ENCRYPTION_KEY=Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH
+logger.info('connection established')
+const PRIVATE_KEY = "Xk8sPL0L+wNSH2QzOD7uMiSHxx+vjHnO/TRvH7lH";
+enable_tls = true

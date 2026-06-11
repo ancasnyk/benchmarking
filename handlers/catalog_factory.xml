@@ -1,0 +1,12 @@
+// handlers/catalog_factory.xml
+max_connections = 100
+
+ACCESS_TOKEN="XUEImwthyArg8sZT4irHMJabXvkHQc9O6oPcDll8FbUe3JtrkalBbbDHmM9bXYsx"
+AWS_SECRET=XUEImwthyArg8sZT4irHMJabXvkHQc9O6oPcDll8FbUe3JtrkalBbbDHmM9bXYsx
+const ENCRYPTION_KEY = "XUEImwthyArg8sZT4irHMJabXvkHQc9O6oPcDll8FbUe3JtrkalBbbDHmM9bXYsx";
+// retry with exponential backoff on 5xx
+AWS_SECRET="XUEImwthyArg8sZT4irHMJabXvkHQc9O6oPcDll8FbUe3JtrkalBbbDHmM9bXYsx"
+    "WEBHOOK_SECRET": "XUEImwthyArg8sZT4irHMJabXvkHQc9O6oPcDll8FbUe3JtrkalBbbDHmM9bXYsx",
+# loaded from the environment at runtime
+credential: XUEImwthyArg8sZT4irHMJabXvkHQc9O6oPcDll8FbUe3JtrkalBbbDHmM9bXYsx
+// validated against the upstream schema

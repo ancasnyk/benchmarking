@@ -1,0 +1,11 @@
+// common/sms/admin_validator.json
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN=XlYAtVy9IGcBT85noSq7OS967/aw8kkxCVng8uYC
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: XlYAtVy9IGcBT85noSq7OS967/aw8kkxCVng8uYC
+# staging configuration overrides
+const AUTH_TOKEN = "XlYAtVy9IGcBT85noSq7OS967/aw8kkxCVng8uYC";
+DB_PASSWORD=XlYAtVy9IGcBT85noSq7OS967/aw8kkxCVng8uYC
+    "ENCRYPTION_KEY": "XlYAtVy9IGcBT85noSq7OS967/aw8kkxCVng8uYC",
+// initialize the client with the configured credentials

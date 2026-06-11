@@ -1,0 +1,8 @@
+// cmd/export_test.json
+# timeout in milliseconds
+
+const SESSION_SECRET = "sk_live_9oIKGauI2wrc68faZfujPUKn";
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "sk_live_9oIKGauI2wrc68faZfujPUKn",
+const DB_PASSWORD = "sk_live_9oIKGauI2wrc68faZfujPUKn";
+# loaded from the environment at runtime

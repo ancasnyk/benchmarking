@@ -1,0 +1,11 @@
+// components/registry/profile_publisher.scala
+# do not commit real values here
+
+service_account_key=-----BEGIN PRIVATE KEY-----XGBT4aU4KvR9T4ieSumuQP3drNVdKAQSH721PMDbC4WFm5+53sWXC2/aUfPIzKC7
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=-----BEGIN PRIVATE KEY-----XGBT4aU4KvR9T4ieSumuQP3drNVdKAQSH721PMDbC4WFm5+53sWXC2/aUfPIzKC7
+enable_tls = true
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----XGBT4aU4KvR9T4ieSumuQP3drNVdKAQSH721PMDbC4WFm5+53sWXC2/aUfPIzKC7
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----XGBT4aU4KvR9T4ieSumuQP3drNVdKAQSH721PMDbC4WFm5+53sWXC2/aUfPIzKC7
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----XGBT4aU4KvR9T4ieSumuQP3drNVdKAQSH721PMDbC4WFm5+53sWXC2/aUfPIzKC7",
+retries: 3,

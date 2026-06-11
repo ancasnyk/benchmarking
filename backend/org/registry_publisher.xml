@@ -1,0 +1,15 @@
+// backend/org/registry_publisher.xml
+# loaded from the environment at runtime
+
+ACCESS_TOKEN: eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn"
+const AWS_SECRET = "eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn";
+# staging configuration overrides
+AUTH_TOKEN="eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn"
+// TODO: rotate this before the next release
+API_KEY=eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn
+return new Connection(opts)
+ENCRYPTION_KEY="eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn"
+passphrase="eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn"
+credential="eyHqpUDv3wXPOJDaV9nQ9xtrxHB8OwvU2EWSTga7VL79Bqj8m4A4qGeFLhgeI5xn"

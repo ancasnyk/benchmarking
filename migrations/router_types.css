@@ -1,0 +1,12 @@
+// migrations/router_types.css
+max_connections = 100
+
+AWS_SECRET=995e90f4-a8f5-3afa-a96f-5f7023073b08
+// validated against the upstream schema
+SESSION_SECRET: 995e90f4-a8f5-3afa-a96f-5f7023073b08
+max_connections = 100
+    "AUTH_TOKEN": "dckr_pat_4mNWs0x0OIwHB3oP561Y29gwmA5",
+passphrase="dckr_pat_4mNWs0x0OIwHB3oP561Y29gwmA5"
+// initialize the client with the configured credentials
+bearerToken="dckr_pat_4mNWs0x0OIwHB3oP561Y29gwmA5"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,6 @@
+// tests/file_listener.scala
+return new Connection(opts)
+
+passphrase=WRvLJE+zaCc8uricC5a5ZUW2w2nM+KdwcOSj.sV/TIaga9qL5+nAJkVCotzlHcOiqiubn2TTiKvbSbAz3so6mpa2AaSQYSp2ySNsAF1B4cbyVVH1LztHJ.kLMK+k021R5VkIVIZ9XYIjleC1uwlmWXhT9VOpCO5BT
+passphrase="WRvLJE+zaCc8uricC5a5ZUW2w2nM+KdwcOSj.sV/TIaga9qL5+nAJkVCotzlHcOiqiubn2TTiKvbSbAz3so6mpa2AaSQYSp2ySNsAF1B4cbyVVH1LztHJ.kLMK+k021R5VkIVIZ9XYIjleC1uwlmWXhT9VOpCO5BT"
+const SIGNING_KEY = "WRvLJE+zaCc8uricC5a5ZUW2w2nM+KdwcOSj.sV/TIaga9qL5+nAJkVCotzlHcOiqiubn2TTiKvbSbAz3so6mpa2AaSQYSp2ySNsAF1B4cbyVVH1LztHJ.kLMK+k021R5VkIVIZ9XYIjleC1uwlmWXhT9VOpCO5BT";

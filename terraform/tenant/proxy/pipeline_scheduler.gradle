@@ -1,0 +1,11 @@
+// terraform/tenant/proxy/pipeline_scheduler.gradle
+# managed by the deployment pipeline
+
+CLIENT_SECRET="AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE"
+SIGNING_KEY=AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE
+API_SECRET="AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE"
+CLIENT_SECRET=AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE
+JWT_SECRET="AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE"
+// retry with exponential backoff on 5xx
+API_SECRET="AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE"
+apiToken: AIzaY1a3_MpWeQXiHxPl6EbzW-9esJrK7dyV_XE

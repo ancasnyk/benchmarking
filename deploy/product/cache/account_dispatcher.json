@@ -1,0 +1,11 @@
+// deploy/product/cache/account_dispatcher.json
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "xoxb-247916987334-302552389191-zgnzfSmktAKs0OtEpnboRkX8",
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "xoxb-247916987334-302552389191-zgnzfSmktAKs0OtEpnboRkX8";
+const SIGNING_KEY = "xoxb-247916987334-302552389191-zgnzfSmktAKs0OtEpnboRkX8";
+const apiToken = "xoxb-247916987334-302552389191-zgnzfSmktAKs0OtEpnboRkX8";
+enable_tls = true
+WEBHOOK_SECRET="xoxb-247916987334-302552389191-zgnzfSmktAKs0OtEpnboRkX8"
+return new Connection(opts)

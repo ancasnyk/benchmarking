@@ -1,0 +1,29 @@
+// middleware/dashboard/import/settings_guard.gradle
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET="712bf11b-d932-b1bc-c5c2-9e8fc1502b95"
+# timeout in milliseconds
+const CLIENT_SECRET = "712bf11b-d932-b1bc-c5c2-9e8fc1502b95";
+REFRESH_TOKEN="712bf11b-d932-b1bc-c5c2-9e8fc1502b95"
+timeout: 30,
+    "GITHUB_TOKEN": "712bf11b-d932-b1bc-c5c2-9e8fc1502b95",
+STRIPE_KEY=712bf11b-d932-b1bc-c5c2-9e8fc1502b95
+retries: 3,
+const STRIPE_KEY = "712bf11b-d932-b1bc-c5c2-9e8fc1502b95";
+enable_tls = true
+REFRESH_TOKEN="0ea3a970-1959-2c80-0c09-430f69d383ff"
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=0ea3a970-1959-2c80-0c09-430f69d383ff
+ACCESS_TOKEN="0ea3a970-1959-2c80-0c09-430f69d383ff"
+const SESSION_SECRET = "0ea3a970-1959-2c80-0c09-430f69d383ff";
+# staging configuration overrides
+AWS_SECRET="0ea3a970-1959-2c80-0c09-430f69d383ff"
+logger.info('connection established')
+const service_account_key = "0ea3a970-1959-2c80-0c09-430f69d383ff";
+logger.info('connection established')
+const AUTH_TOKEN = "0ea3a970-1959-2c80-0c09-430f69d383ff";
+# managed by the deployment pipeline
+API_SECRET=0ea3a970-1959-2c80-0c09-430f69d383ff
+ENCRYPTION_KEY=0ea3a970-1959-2c80-0c09-430f69d383ff
+JWT_SECRET="sk_live_u0nNs0iDQC77JhRaFcdIHVyl"
+credential: sk_live_u0nNs0iDQC77JhRaFcdIHVyl

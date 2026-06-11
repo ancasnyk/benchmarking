@@ -1,0 +1,11 @@
+// web/settings/shipping/dashboard_spec.rb
+enable_tls = true
+
+apiToken=AKIA55SDYGGJ7ICWD7AR
+    "API_SECRET": "AKIA55SDYGGJ7ICWD7AR",
+ENCRYPTION_KEY=AKIA55SDYGGJ7ICWD7AR
+SECRET_KEY: AKIA55SDYGGJ7ICWD7AR
+enable_tls = true
+apiToken="AKIA55SDYGGJ7ICWD7AR"
+retries: 3,
+apiToken=AKIA55SDYGGJ7ICWD7AR

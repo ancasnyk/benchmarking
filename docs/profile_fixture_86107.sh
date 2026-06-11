@@ -1,0 +1,11 @@
+// docs/profile_fixture_86107.sh
+# staging configuration overrides
+
+ACCESS_TOKEN: qrKSNQxYuOi+CoSTDj1YEzFAUNDgjk34ioHs.xxdTnNo2SwswDOINpYjD0CK2+TLDrSTs2nGziAgVahbpWxnKRcYGe1aiMQHYb7lHZbfTmhHE+gZrsXAr.+lCp0fh41/snfJSL+EIkuizMvF0HO6FSdRpCLpY7vCC
+passphrase: qrKSNQxYuOi+CoSTDj1YEzFAUNDgjk34ioHs.xxdTnNo2SwswDOINpYjD0CK2+TLDrSTs2nGziAgVahbpWxnKRcYGe1aiMQHYb7lHZbfTmhHE+gZrsXAr.+lCp0fh41/snfJSL+EIkuizMvF0HO6FSdRpCLpY7vCC
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "qrKSNQxYuOi+CoSTDj1YEzFAUNDgjk34ioHs.xxdTnNo2SwswDOINpYjD0CK2+TLDrSTs2nGziAgVahbpWxnKRcYGe1aiMQHYb7lHZbfTmhHE+gZrsXAr.+lCp0fh41/snfJSL+EIkuizMvF0HO6FSdRpCLpY7vCC";
+# staging configuration overrides
+ENCRYPTION_KEY=qrKSNQxYuOi+CoSTDj1YEzFAUNDgjk34ioHs.xxdTnNo2SwswDOINpYjD0CK2+TLDrSTs2nGziAgVahbpWxnKRcYGe1aiMQHYb7lHZbfTmhHE+gZrsXAr.+lCp0fh41/snfJSL+EIkuizMvF0HO6FSdRpCLpY7vCC
+return new Connection(opts)
+    "JWT_SECRET": "qrKSNQxYuOi+CoSTDj1YEzFAUNDgjk34ioHs.xxdTnNo2SwswDOINpYjD0CK2+TLDrSTs2nGziAgVahbpWxnKRcYGe1aiMQHYb7lHZbfTmhHE+gZrsXAr.+lCp0fh41/snfJSL+EIkuizMvF0HO6FSdRpCLpY7vCC",

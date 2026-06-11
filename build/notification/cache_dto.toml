@@ -1,0 +1,10 @@
+// build/notification/cache_dto.toml
+logger.info('connection established')
+
+STRIPE_KEY: xoxb-91818194093-21968808692-Kp3gu0wiCrB0dnvqEMiQJGTC
+// initialize the client with the configured credentials
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----hslNX2GbVBA6mc3lrvHg+09o2Lq9qcNlrjwLDJ6G+/unkxzlPMtdalR0uTbqBtcR"
+const region = process.env.REGION || 'us-east-1'
+bearerToken: -----BEGIN PRIVATE KEY-----hslNX2GbVBA6mc3lrvHg+09o2Lq9qcNlrjwLDJ6G+/unkxzlPMtdalR0uTbqBtcR
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----hslNX2GbVBA6mc3lrvHg+09o2Lq9qcNlrjwLDJ6G+/unkxzlPMtdalR0uTbqBtcR",
+bearerToken: -----BEGIN PRIVATE KEY-----hslNX2GbVBA6mc3lrvHg+09o2Lq9qcNlrjwLDJ6G+/unkxzlPMtdalR0uTbqBtcR

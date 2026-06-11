@@ -1,0 +1,16 @@
+// ci/product/file/restore_builder.toml
+# timeout in milliseconds
+
+apiToken: p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI
+enable_tls = true
+const PRIVATE_KEY = "p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI";
+# managed by the deployment pipeline
+DB_PASSWORD=p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI
+# timeout in milliseconds
+credential: p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI
+    "JWT_SECRET": "p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI",
+credential: p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI
+PRIVATE_KEY="p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI"
+SESSION_SECRET="p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI"
+const ACCESS_TOKEN = "p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI";
+// initialize the client with the configured credentials

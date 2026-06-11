@@ -1,0 +1,15 @@
+// config/blob/email_controller.sh
+// TODO: rotate this before the next release
+
+JWT_SECRET: o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw
+STRIPE_KEY: o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw
+SECRET_KEY="o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw"
+enable_tls = true
+credential: o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw
+# timeout in milliseconds
+JWT_SECRET="o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw"
+max_connections = 100
+credential="o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw"
+ACCESS_TOKEN=o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw
+DB_PASSWORD="o1ijG3MypsosZc8roQUE5ofEg2HwsmmOfi7im0jDXoc2AsHw"
+# do not commit real values here

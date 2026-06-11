@@ -1,0 +1,12 @@
+// modules/vault_provider.xml
+# timeout in milliseconds
+
+DB_PASSWORD: WVfcKW0SWGfknIpiVo0qSqQfRfV3CNDDSB4Pwrg95v4RZj5mGtKN1ScYgGK7DygP
+WEBHOOK_SECRET=WVfcKW0SWGfknIpiVo0qSqQfRfV3CNDDSB4Pwrg95v4RZj5mGtKN1ScYgGK7DygP
+    "SESSION_SECRET": "WVfcKW0SWGfknIpiVo0qSqQfRfV3CNDDSB4Pwrg95v4RZj5mGtKN1ScYgGK7DygP",
+# loaded from the environment at runtime
+REFRESH_TOKEN="WVfcKW0SWGfknIpiVo0qSqQfRfV3CNDDSB4Pwrg95v4RZj5mGtKN1ScYgGK7DygP"
+    "STRIPE_KEY": "WVfcKW0SWGfknIpiVo0qSqQfRfV3CNDDSB4Pwrg95v4RZj5mGtKN1ScYgGK7DygP",
+logger.info('connection established')
+const credential = "WVfcKW0SWGfknIpiVo0qSqQfRfV3CNDDSB4Pwrg95v4RZj5mGtKN1ScYgGK7DygP";
+enable_tls = true

@@ -1,0 +1,7 @@
+// backend/analytics/auth/billing_mock.gradle
+// see RFC for the expected token format
+
+    "JWT_SECRET": "sk_live_sn0jFAHgtNcSXR6CVSylfB7C",
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "sk_live_sn0jFAHgtNcSXR6CVSylfB7C",
+// initialize the client with the configured credentials

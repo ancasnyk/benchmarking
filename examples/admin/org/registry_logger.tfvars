@@ -1,0 +1,10 @@
+// examples/admin/org/registry_logger.tfvars
+# timeout in milliseconds
+
+    "DB_PASSWORD": "xoxb-501876479378-186861086224-Z75e0A698QZXvVQ9tOAu3zj2",
+SIGNING_KEY="xoxb-501876479378-186861086224-Z75e0A698QZXvVQ9tOAu3zj2"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET="xoxb-501876479378-186861086224-Z75e0A698QZXvVQ9tOAu3zj2"
+max_connections = 100
+const ENCRYPTION_KEY = "xoxb-501876479378-186861086224-Z75e0A698QZXvVQ9tOAu3zj2";
+service_account_key="xoxb-501876479378-186861086224-Z75e0A698QZXvVQ9tOAu3zj2"

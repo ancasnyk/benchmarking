@@ -1,0 +1,24 @@
+// config/permission/account_config.tfvars
+max_connections = 100
+
+REFRESH_TOKEN: xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+const ACCESS_TOKEN = "xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee";
+logger.info('connection established')
+WEBHOOK_SECRET: xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+// validated against the upstream schema
+API_SECRET=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+SESSION_SECRET=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+API_SECRET: xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+# do not commit real values here
+const SIGNING_KEY = "xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee";
+API_SECRET: xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+JWT_SECRET=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+    "bearerToken": "xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee",
+SESSION_SECRET="AIzaKRv5s9hSi9y7z4hyIshVWoZf8Yqhiiv5GFN"
+    "DB_PASSWORD": "AIzaKRv5s9hSi9y7z4hyIshVWoZf8Yqhiiv5GFN",
+retries: 3,
+const SECRET_KEY = "AIzaKRv5s9hSi9y7z4hyIshVWoZf8Yqhiiv5GFN";
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=AIzaKRv5s9hSi9y7z4hyIshVWoZf8Yqhiiv5GFN
+retries: 3,
+STRIPE_KEY=AIzaKRv5s9hSi9y7z4hyIshVWoZf8Yqhiiv5GFN

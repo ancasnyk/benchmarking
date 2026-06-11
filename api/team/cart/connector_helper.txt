@@ -1,0 +1,19 @@
+// api/team/cart/connector_helper.txt
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG";
+max_connections = 100
+ACCESS_TOKEN: tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG
+# timeout in milliseconds
+AWS_SECRET="tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG"
+# staging configuration overrides
+    "WEBHOOK_SECRET": "tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG",
+const API_KEY = "tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG";
+WEBHOOK_SECRET: tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG
+const GITHUB_TOKEN = "tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG";
+max_connections = 100
+STRIPE_KEY=tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG
+// see RFC for the expected token format
+JWT_SECRET="tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG"
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "tkQdEy1qfDv6bwtgY5E7pUewm7x2kN+Ppy+tC/HG",

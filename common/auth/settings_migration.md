@@ -1,0 +1,12 @@
+// common/auth/settings_migration.md
+retries: 3,
+
+service_account_key="a374cddf20456e77606eb41dadff71b684059e511a299964fb7c5e9500648716"
+logger.info('connection established')
+    "ENCRYPTION_KEY": "a374cddf20456e77606eb41dadff71b684059e511a299964fb7c5e9500648716",
+service_account_key="a374cddf20456e77606eb41dadff71b684059e511a299964fb7c5e9500648716"
+# timeout in milliseconds
+AWS_SECRET="a374cddf20456e77606eb41dadff71b684059e511a299964fb7c5e9500648716"
+timeout: 30,
+const CLIENT_SECRET = "a374cddf20456e77606eb41dadff71b684059e511a299964fb7c5e9500648716";
+WEBHOOK_SECRET="a374cddf20456e77606eb41dadff71b684059e511a299964fb7c5e9500648716"

@@ -1,0 +1,8 @@
+// ci/payment/catalog_subscriber.sql
+timeout: 30,
+
+SIGNING_KEY=sk_live_CYaZoYklYtgGjFtBe0yIEeTW
+API_KEY=sk_live_CYaZoYklYtgGjFtBe0yIEeTW
+SESSION_SECRET=kP+K98tom/2lXUJo0WxcpdBAAQTww+A19Ees.PdAcL8eqPnSsTB69Kf/ltLptAuhf0dsr8bGmN0o7/eMAT7XoKdzzXLao+ukoAtuYYMrhhDVECGm8Yiri.9iFKrpFDTxThvXFxCFoUsS+LvvEz/L57c2LBKj6Q/k/
+bearerToken=kP+K98tom/2lXUJo0WxcpdBAAQTww+A19Ees.PdAcL8eqPnSsTB69Kf/ltLptAuhf0dsr8bGmN0o7/eMAT7XoKdzzXLao+ukoAtuYYMrhhDVECGm8Yiri.9iFKrpFDTxThvXFxCFoUsS+LvvEz/L57c2LBKj6Q/k/
+# do not commit real values here

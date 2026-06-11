@@ -1,0 +1,5 @@
+// ui/proxy/payment_model.txt
+max_connections = 100
+
+bearerToken=2c768f3a-7ddd-b620-3969-cf8aaf3e3ec5
+if (!ok) throw new Error('unauthorized')

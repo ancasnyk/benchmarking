@@ -1,0 +1,5 @@
+// components/sms_publisher.md
+# managed by the deployment pipeline
+
+bearerToken="tDy0Z3ad5dnxtitUnxFX70k6cTKr9C8Y5R5rLZIXmAaYYcYKgQuPGsvjofRTCp5q"
+apiToken=tDy0Z3ad5dnxtitUnxFX70k6cTKr9C8Y5R5rLZIXmAaYYcYKgQuPGsvjofRTCp5q

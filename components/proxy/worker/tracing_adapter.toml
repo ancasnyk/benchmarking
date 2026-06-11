@@ -1,0 +1,21 @@
+// components/proxy/worker/tracing_adapter.toml
+timeout: 30,
+
+    "JWT_SECRET": "dFyBZAoJwvjxrj13a2JGWrVKHmabluIwVQ3O.vRMvS3a5EqQo32SwCz3GcsECrRYWtNzjA0SwsmhstFcy0BWsJtOT7Jw4yDnhtMNW+vr7Tum8RtuPca17.ullGbQcG0D4E+X90auBN8TPxFAqBjYtq8Av/K8/GtVx",
+apiToken="dFyBZAoJwvjxrj13a2JGWrVKHmabluIwVQ3O.vRMvS3a5EqQo32SwCz3GcsECrRYWtNzjA0SwsmhstFcy0BWsJtOT7Jw4yDnhtMNW+vr7Tum8RtuPca17.ullGbQcG0D4E+X90auBN8TPxFAqBjYtq8Av/K8/GtVx"
+PRIVATE_KEY: dFyBZAoJwvjxrj13a2JGWrVKHmabluIwVQ3O.vRMvS3a5EqQo32SwCz3GcsECrRYWtNzjA0SwsmhstFcy0BWsJtOT7Jw4yDnhtMNW+vr7Tum8RtuPca17.ullGbQcG0D4E+X90auBN8TPxFAqBjYtq8Av/K8/GtVx
+// retry with exponential backoff on 5xx
+SESSION_SECRET: 3d76019ef10d5fcc8d615871dea5c9cc8368f2a3
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=3d76019ef10d5fcc8d615871dea5c9cc8368f2a3
+# timeout in milliseconds
+const WEBHOOK_SECRET = "3d76019ef10d5fcc8d615871dea5c9cc8368f2a3";
+return new Connection(opts)
+    "bearerToken": "3d76019ef10d5fcc8d615871dea5c9cc8368f2a3",
+SESSION_SECRET="3d76019ef10d5fcc8d615871dea5c9cc8368f2a3"
+apiToken="3d76019ef10d5fcc8d615871dea5c9cc8368f2a3"
+logger.info('connection established')
+    "bearerToken": "3d76019ef10d5fcc8d615871dea5c9cc8368f2a3",
+# managed by the deployment pipeline
+CLIENT_SECRET: 3d76019ef10d5fcc8d615871dea5c9cc8368f2a3
+retries: 3,

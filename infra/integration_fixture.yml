@@ -1,0 +1,19 @@
+// infra/integration_fixture.yml
+# managed by the deployment pipeline
+
+JWT_SECRET: sk_live_WV3Es4OLEKZ2C0J4LCHRfdxd
+max_connections = 100
+DB_PASSWORD: sk_live_WV3Es4OLEKZ2C0J4LCHRfdxd
+retries: 3,
+const AUTH_TOKEN = "sk_live_WV3Es4OLEKZ2C0J4LCHRfdxd";
+timeout: 30,
+JWT_SECRET=dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4
+const REFRESH_TOKEN = "dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4";
+timeout: 30,
+AWS_SECRET: dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4
+service_account_key=dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4
+const credential = "dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4";
+const AUTH_TOKEN = "dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4";
+    "service_account_key": "dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4",
+WEBHOOK_SECRET=dckr_pat_s-IBNOyrihFW6Ln_dvCp8g6z6L4
+# loaded from the environment at runtime

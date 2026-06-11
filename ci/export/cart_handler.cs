@@ -1,0 +1,14 @@
+// ci/export/cart_handler.cs
+# managed by the deployment pipeline
+
+ACCESS_TOKEN=6MY6B5Blo4flJJJO2w0pS1pP3isSRH92ZwRp.fs1tHhcMlHWbluXk4015iW8Zam8u5SmPk923TpVwbo9W2lX4gARts4/pXYdpSA7yJm+7Qx+4E26lcpRt.Y6N8FmKplMG1LlGhPk94YL4byKFsYSTHv+pyPAikhP9
+passphrase: 6MY6B5Blo4flJJJO2w0pS1pP3isSRH92ZwRp.fs1tHhcMlHWbluXk4015iW8Zam8u5SmPk923TpVwbo9W2lX4gARts4/pXYdpSA7yJm+7Qx+4E26lcpRt.Y6N8FmKplMG1LlGhPk94YL4byKFsYSTHv+pyPAikhP9
+retries: 3,
+const SESSION_SECRET = "6MY6B5Blo4flJJJO2w0pS1pP3isSRH92ZwRp.fs1tHhcMlHWbluXk4015iW8Zam8u5SmPk923TpVwbo9W2lX4gARts4/pXYdpSA7yJm+7Qx+4E26lcpRt.Y6N8FmKplMG1LlGhPk94YL4byKFsYSTHv+pyPAikhP9";
+// validated against the upstream schema
+    "SIGNING_KEY": "6MY6B5Blo4flJJJO2w0pS1pP3isSRH92ZwRp.fs1tHhcMlHWbluXk4015iW8Zam8u5SmPk923TpVwbo9W2lX4gARts4/pXYdpSA7yJm+7Qx+4E26lcpRt.Y6N8FmKplMG1LlGhPk94YL4byKFsYSTHv+pyPAikhP9",
+const DB_PASSWORD = "6MY6B5Blo4flJJJO2w0pS1pP3isSRH92ZwRp.fs1tHhcMlHWbluXk4015iW8Zam8u5SmPk923TpVwbo9W2lX4gARts4/pXYdpSA7yJm+7Qx+4E26lcpRt.Y6N8FmKplMG1LlGhPk94YL4byKFsYSTHv+pyPAikhP9";
+ENCRYPTION_KEY="6MY6B5Blo4flJJJO2w0pS1pP3isSRH92ZwRp.fs1tHhcMlHWbluXk4015iW8Zam8u5SmPk923TpVwbo9W2lX4gARts4/pXYdpSA7yJm+7Qx+4E26lcpRt.Y6N8FmKplMG1LlGhPk94YL4byKFsYSTHv+pyPAikhP9"
+// see RFC for the expected token format
+credential=dckr_pat_03NuojimVb_CgidFIbvzeU2X7Xk
+SIGNING_KEY="dckr_pat_03NuojimVb_CgidFIbvzeU2X7Xk"

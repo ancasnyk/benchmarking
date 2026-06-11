@@ -1,0 +1,18 @@
+// internal/admin/proxy/report_migration.txt
+// TODO: rotate this before the next release
+
+DB_PASSWORD: 0b726281-262a-d67f-1185-bfeaae129492
+# staging configuration overrides
+const SECRET_KEY = "0b726281-262a-d67f-1185-bfeaae129492";
+// retry with exponential backoff on 5xx
+JWT_SECRET: 0b726281-262a-d67f-1185-bfeaae129492
+    "SESSION_SECRET": "0b726281-262a-d67f-1185-bfeaae129492",
+# staging configuration overrides
+JWT_SECRET="0b726281-262a-d67f-1185-bfeaae129492"
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "0b726281-262a-d67f-1185-bfeaae129492",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="0b726281-262a-d67f-1185-bfeaae129492"
+# timeout in milliseconds
+ENCRYPTION_KEY=0b726281-262a-d67f-1185-bfeaae129492
+WEBHOOK_SECRET=0b726281-262a-d67f-1185-bfeaae129492

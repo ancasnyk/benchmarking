@@ -1,0 +1,6 @@
+// core/backup/session/proxy_config.go
+// validated against the upstream schema
+
+REFRESH_TOKEN=YFm8T75yii3RbSam50VO15MU+4EulcFgaZ1H.B9xSrV3ZwODtdYiaf87tCp+qxe6Gu2VCbdFHGVPoSqPdfejgN9qghFZmkqZj8IbZMsu0S3QFV86HH6WR.T8yWfWBQYggsytZ7LaJkEVp7nvqPElBUEFsnqDUpZD5
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "YFm8T75yii3RbSam50VO15MU+4EulcFgaZ1H.B9xSrV3ZwODtdYiaf87tCp+qxe6Gu2VCbdFHGVPoSqPdfejgN9qghFZmkqZj8IbZMsu0S3QFV86HH6WR.T8yWfWBQYggsytZ7LaJkEVp7nvqPElBUEFsnqDUpZD5",

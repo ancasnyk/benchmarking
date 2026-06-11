@@ -1,0 +1,16 @@
+// pkg/encryption/integration_guard.xml
+max_connections = 100
+
+    "JWT_SECRET": "Ytdn42sUJxMtY7GNWxPGT6MMDUK5Ov0wkriCx6dDAccUIRfM",
+const PRIVATE_KEY = "Ytdn42sUJxMtY7GNWxPGT6MMDUK5Ov0wkriCx6dDAccUIRfM";
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "Ytdn42sUJxMtY7GNWxPGT6MMDUK5Ov0wkriCx6dDAccUIRfM",
+# timeout in milliseconds
+    "GITHUB_TOKEN": "iK2fkKQsjlv1n5J5T8JWTdbnSkJmCoJ9",
+DB_PASSWORD: iK2fkKQsjlv1n5J5T8JWTdbnSkJmCoJ9
+// validated against the upstream schema
+const passphrase = "iK2fkKQsjlv1n5J5T8JWTdbnSkJmCoJ9";
+SESSION_SECRET=iK2fkKQsjlv1n5J5T8JWTdbnSkJmCoJ9
+enable_tls = true
+    "STRIPE_KEY": "iK2fkKQsjlv1n5J5T8JWTdbnSkJmCoJ9",
+bearerToken: iK2fkKQsjlv1n5J5T8JWTdbnSkJmCoJ9

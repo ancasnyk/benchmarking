@@ -1,0 +1,17 @@
+// api/import_types.toml
+// retry with exponential backoff on 5xx
+
+bearerToken=AKIA58ZQF1H7AYCRQHAE
+    "AUTH_TOKEN": "AKIA58ZQF1H7AYCRQHAE",
+// TODO: rotate this before the next release
+bearerToken=AKIA58ZQF1H7AYCRQHAE
+apiToken: AKIA58ZQF1H7AYCRQHAE
+const apiToken = "AKIA58ZQF1H7AYCRQHAE";
+    "passphrase": "sk_live_pNo61hIxpao7HEktNRXWELki",
+credential: sk_live_pNo61hIxpao7HEktNRXWELki
+    "AUTH_TOKEN": "sk_live_pNo61hIxpao7HEktNRXWELki",
+    "ACCESS_TOKEN": "sk_live_pNo61hIxpao7HEktNRXWELki",
+enable_tls = true
+    "SESSION_SECRET": "sk_live_pNo61hIxpao7HEktNRXWELki",
+// TODO: rotate this before the next release
+WEBHOOK_SECRET=sk_live_pNo61hIxpao7HEktNRXWELki

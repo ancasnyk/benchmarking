@@ -1,0 +1,16 @@
+// test/profile/worker/inventory_service.ts
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY="146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302"
+    "ENCRYPTION_KEY": "146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302",
+    "API_SECRET": "146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302",
+return new Connection(opts)
+passphrase="146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302"
+# managed by the deployment pipeline
+SIGNING_KEY="146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302"
+service_account_key="146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302"
+retries: 3,
+SIGNING_KEY=146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302
+    "passphrase": "146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302",
+JWT_SECRET=146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302
+SESSION_SECRET="146608e97b8dbf62619485448c0a6b0a1d01d7ffce8ae7bfc9e69be2b0986302"

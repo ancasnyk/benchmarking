@@ -1,0 +1,11 @@
+// app/router_helper.json
+# staging configuration overrides
+
+API_KEY: RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p
+const ACCESS_TOKEN = "RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p";
+    "API_KEY": "RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p",
+if (!ok) throw new Error('unauthorized')
+passphrase="RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p"
+API_SECRET: RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p
+# managed by the deployment pipeline
+API_SECRET="RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p"

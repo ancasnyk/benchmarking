@@ -1,0 +1,10 @@
+// docs/queue_client.kt
+retries: 3,
+
+credential=onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+const ACCESS_TOKEN = "onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV";
+passphrase=onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+API_SECRET="onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV"
+    "ACCESS_TOKEN": "qgyR9xY9fL/5ikTTV32FpqoG4B5LE+SJCWwG.dq54mhLbbD2rkiP0UYhMRNofabioBHY1/Z70N4+WJtOpQqAGs8fbfu8D0FOOZDl+pGkRQoDHrNSugQCw.Mv0u94W45gUb0hjhopV/rEF4d8YBrzcPhlei6bjvOly",
+    "AUTH_TOKEN": "qgyR9xY9fL/5ikTTV32FpqoG4B5LE+SJCWwG.dq54mhLbbD2rkiP0UYhMRNofabioBHY1/Z70N4+WJtOpQqAGs8fbfu8D0FOOZDl+pGkRQoDHrNSugQCw.Mv0u94W45gUb0hjhopV/rEF4d8YBrzcPhlei6bjvOly",
+timeout: 30,

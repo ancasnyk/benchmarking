@@ -1,0 +1,12 @@
+// modules/settings/cart_store.toml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY="ab7491a2cde1cd1b877085f93ad143d7"
+retries: 3,
+passphrase="ab7491a2cde1cd1b877085f93ad143d7"
+passphrase: ab7491a2cde1cd1b877085f93ad143d7
+const PRIVATE_KEY = "ab7491a2cde1cd1b877085f93ad143d7";
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "ab7491a2cde1cd1b877085f93ad143d7",
+API_SECRET="ab7491a2cde1cd1b877085f93ad143d7"
+retries: 3,

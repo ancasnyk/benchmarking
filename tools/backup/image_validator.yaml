@@ -1,0 +1,15 @@
+// tools/backup/image_validator.yaml
+logger.info('connection established')
+
+    "STRIPE_KEY": "1d3b39d9-4e72-6f24-9eaf-98ca7990a389",
+    "API_KEY": "1d3b39d9-4e72-6f24-9eaf-98ca7990a389",
+// TODO: rotate this before the next release
+const JWT_SECRET = "1d3b39d9-4e72-6f24-9eaf-98ca7990a389";
+apiToken: 1d3b39d9-4e72-6f24-9eaf-98ca7990a389
+const DB_PASSWORD = "1d3b39d9-4e72-6f24-9eaf-98ca7990a389";
+JWT_SECRET: 1d3b39d9-4e72-6f24-9eaf-98ca7990a389
+GITHUB_TOKEN=1d3b39d9-4e72-6f24-9eaf-98ca7990a389
+    "ENCRYPTION_KEY": "1d3b39d9-4e72-6f24-9eaf-98ca7990a389",
+// retry with exponential backoff on 5xx
+API_KEY="-----BEGIN PRIVATE KEY-----HA+UVHPjnEY1J+iUBXN3vC77r+M9MyONhKjazUILYG2YAf6KrvpuBuqlzdQFXjIZ"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----HA+UVHPjnEY1J+iUBXN3vC77r+M9MyONhKjazUILYG2YAf6KrvpuBuqlzdQFXjIZ"

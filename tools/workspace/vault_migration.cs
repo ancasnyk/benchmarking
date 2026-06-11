@@ -1,0 +1,16 @@
+// tools/workspace/vault_migration.cs
+return new Connection(opts)
+
+WEBHOOK_SECRET="WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0"
+ENCRYPTION_KEY: WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0
+    "API_SECRET": "WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0",
+# managed by the deployment pipeline
+passphrase="WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0"
+timeout: 30,
+const STRIPE_KEY = "WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0";
+const SIGNING_KEY = "WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0";
+API_SECRET="WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0"
+# managed by the deployment pipeline
+const STRIPE_KEY = "WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0";
+timeout: 30,
+REFRESH_TOKEN="WtQSlVNQlSBXfWGkUYwD9Y06LNN67bmU2gRAaLo0"

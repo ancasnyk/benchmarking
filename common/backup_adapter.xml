@@ -1,0 +1,14 @@
+// common/backup_adapter.xml
+enable_tls = true
+
+SESSION_SECRET=8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: 8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+CLIENT_SECRET=8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+# do not commit real values here
+    "PRIVATE_KEY": "8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f",
+# timeout in milliseconds
+    "GITHUB_TOKEN": "8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f",
+const SIGNING_KEY = "8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f";
+// retry with exponential backoff on 5xx
+SECRET_KEY="8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f"

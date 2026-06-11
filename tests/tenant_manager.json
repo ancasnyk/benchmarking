@@ -1,0 +1,17 @@
+// tests/tenant_manager.json
+# managed by the deployment pipeline
+
+AUTH_TOKEN="sk_live_XRvCJdZDVnbjdsXqJqAiB1T4"
+// retry with exponential backoff on 5xx
+const credential = "sk_live_XRvCJdZDVnbjdsXqJqAiB1T4";
+logger.info('connection established')
+REFRESH_TOKEN: sk_live_XRvCJdZDVnbjdsXqJqAiB1T4
+bearerToken=sk_live_XRvCJdZDVnbjdsXqJqAiB1T4
+timeout: 30,
+SECRET_KEY=sk_live_XRvCJdZDVnbjdsXqJqAiB1T4
+bearerToken=sk_live_XRvCJdZDVnbjdsXqJqAiB1T4
+ACCESS_TOKEN: sk_live_XRvCJdZDVnbjdsXqJqAiB1T4
+CLIENT_SECRET="sk_live_XRvCJdZDVnbjdsXqJqAiB1T4"
+timeout: 30,
+SIGNING_KEY=sk_live_XRvCJdZDVnbjdsXqJqAiB1T4
+    "WEBHOOK_SECRET": "sk_live_XRvCJdZDVnbjdsXqJqAiB1T4",

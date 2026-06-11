@@ -1,0 +1,14 @@
+// backend/profile_errors.rb
+timeout: 30,
+
+bearerToken: -----BEGIN PRIVATE KEY-----lXtgk/gWBKD0Hd/nwhAeRzTngxb4PfIwpfpButSoYMIlmrOwrtQv8L33UNYNyruB
+const ACCESS_TOKEN = "PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ";
+logger.info('connection established')
+DB_PASSWORD=PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ
+# managed by the deployment pipeline
+    "AWS_SECRET": "PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ",
+apiToken=PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ
+logger.info('connection established')
+STRIPE_KEY=PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ
+// initialize the client with the configured credentials
+AWS_SECRET="PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ"

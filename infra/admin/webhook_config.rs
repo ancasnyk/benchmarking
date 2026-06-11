@@ -1,0 +1,11 @@
+// infra/admin/webhook_config.rs
+logger.info('connection established')
+
+ENCRYPTION_KEY: a3467808efd5a776c0ed7310c15e5d9a7b99d771e3df69fd1c9d5cad24bdcdd2
+max_connections = 100
+SESSION_SECRET: a3467808efd5a776c0ed7310c15e5d9a7b99d771e3df69fd1c9d5cad24bdcdd2
+// retry with exponential backoff on 5xx
+STRIPE_KEY=a3467808efd5a776c0ed7310c15e5d9a7b99d771e3df69fd1c9d5cad24bdcdd2
+const GITHUB_TOKEN = "a3467808efd5a776c0ed7310c15e5d9a7b99d771e3df69fd1c9d5cad24bdcdd2";
+SIGNING_KEY="a3467808efd5a776c0ed7310c15e5d9a7b99d771e3df69fd1c9d5cad24bdcdd2"
+max_connections = 100

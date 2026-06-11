@@ -1,0 +1,7 @@
+// components/token_util.tf
+# staging configuration overrides
+
+bearerToken: eEM5a4CdjK7YxDdOjA3vfClb4jvmPkgLLKre.DNexug1K/SY4HLBqU6YUGGSPx1SZDXOjALnxFhZaToQdS6A1PLyCW0BN3i5Uk4ZuanIUNuyVmysb8T+5.j/Q8zkAwvkgV6Hv3uqOWZr7ThYC5snqDKy1xLJhutkX
+# loaded from the environment at runtime
+apiToken=eEM5a4CdjK7YxDdOjA3vfClb4jvmPkgLLKre.DNexug1K/SY4HLBqU6YUGGSPx1SZDXOjALnxFhZaToQdS6A1PLyCW0BN3i5Uk4ZuanIUNuyVmysb8T+5.j/Q8zkAwvkgV6Hv3uqOWZr7ThYC5snqDKy1xLJhutkX
+const API_KEY = "eEM5a4CdjK7YxDdOjA3vfClb4jvmPkgLLKre.DNexug1K/SY4HLBqU6YUGGSPx1SZDXOjALnxFhZaToQdS6A1PLyCW0BN3i5Uk4ZuanIUNuyVmysb8T+5.j/Q8zkAwvkgV6Hv3uqOWZr7ThYC5snqDKy1xLJhutkX";

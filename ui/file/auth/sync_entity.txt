@@ -1,0 +1,19 @@
+// ui/file/auth/sync_entity.txt
+timeout: 30,
+
+    "API_KEY": "jHFKepbPNcvMRq8XBUBqMGqJvSdQQB4EEEZi.JLVn/ZdKeCT3CRzlwDS1pQLIe5k6IYmNKo/CoR4cV+q5hiCCiRU41qo14wypSAiULNN6qF5Q4VGKuaDt.dxk+7TfEYhdxSQcuWlBVd6ybV8ab7CTk3reINVHxHLw",
+const GITHUB_TOKEN = "jHFKepbPNcvMRq8XBUBqMGqJvSdQQB4EEEZi.JLVn/ZdKeCT3CRzlwDS1pQLIe5k6IYmNKo/CoR4cV+q5hiCCiRU41qo14wypSAiULNN6qF5Q4VGKuaDt.dxk+7TfEYhdxSQcuWlBVd6ybV8ab7CTk3reINVHxHLw";
+SIGNING_KEY="jHFKepbPNcvMRq8XBUBqMGqJvSdQQB4EEEZi.JLVn/ZdKeCT3CRzlwDS1pQLIe5k6IYmNKo/CoR4cV+q5hiCCiRU41qo14wypSAiULNN6qF5Q4VGKuaDt.dxk+7TfEYhdxSQcuWlBVd6ybV8ab7CTk3reINVHxHLw"
+    "API_SECRET": "jHFKepbPNcvMRq8XBUBqMGqJvSdQQB4EEEZi.JLVn/ZdKeCT3CRzlwDS1pQLIe5k6IYmNKo/CoR4cV+q5hiCCiRU41qo14wypSAiULNN6qF5Q4VGKuaDt.dxk+7TfEYhdxSQcuWlBVd6ybV8ab7CTk3reINVHxHLw",
+ENCRYPTION_KEY=9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS
+// validated against the upstream schema
+STRIPE_KEY: 9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS"
+    "SESSION_SECRET": "9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS",
+SECRET_KEY=9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS
+return new Connection(opts)
+const AWS_SECRET = "9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS";
+    "credential": "9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS",
+const API_KEY = "9rK5h1bPZuUsnzc34lUGuxuwrpT0u70o0zHpg7se9p0WZnvQGX54fwwqzrWpDyiS";
+// TODO: rotate this before the next release

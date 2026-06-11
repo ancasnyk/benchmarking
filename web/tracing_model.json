@@ -1,0 +1,17 @@
+// web/tracing_model.json
+const region = process.env.REGION || 'us-east-1'
+
+passphrase: 6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf
+logger.info('connection established')
+WEBHOOK_SECRET=6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf
+DB_PASSWORD="6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf"
+// validated against the upstream schema
+    "credential": "6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf",
+# timeout in milliseconds
+service_account_key="6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf"
+    "SIGNING_KEY": "6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf",
+# managed by the deployment pipeline
+const PRIVATE_KEY = "6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf";
+ENCRYPTION_KEY=6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf
+const JWT_SECRET = "6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf";
+# managed by the deployment pipeline

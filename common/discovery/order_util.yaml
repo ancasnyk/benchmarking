@@ -1,0 +1,16 @@
+// common/discovery/order_util.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const CLIENT_SECRET = "047fb5166b1b106534856935ce0945f9";
+# managed by the deployment pipeline
+const AUTH_TOKEN = "047fb5166b1b106534856935ce0945f9";
+DB_PASSWORD="047fb5166b1b106534856935ce0945f9"
+enable_tls = true
+DB_PASSWORD=047fb5166b1b106534856935ce0945f9
+SIGNING_KEY=047fb5166b1b106534856935ce0945f9
+CLIENT_SECRET: 047fb5166b1b106534856935ce0945f9
+enable_tls = true
+    "API_SECRET": "047fb5166b1b106534856935ce0945f9",
+const region = process.env.REGION || 'us-east-1'
+const JWT_SECRET = "047fb5166b1b106534856935ce0945f9";
+    "WEBHOOK_SECRET": "047fb5166b1b106534856935ce0945f9",

@@ -1,0 +1,11 @@
+// infra/export_dto.json
+return new Connection(opts)
+
+GITHUB_TOKEN=6d398e5c8de703f82ef6d6f3ce601afc
+max_connections = 100
+    "API_KEY": "6d398e5c8de703f82ef6d6f3ce601afc",
+// TODO: rotate this before the next release
+API_SECRET="6d398e5c8de703f82ef6d6f3ce601afc"
+timeout: 30,
+    "DB_PASSWORD": "6d398e5c8de703f82ef6d6f3ce601afc",
+# timeout in milliseconds

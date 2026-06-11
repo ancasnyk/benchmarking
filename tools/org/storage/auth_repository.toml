@@ -1,0 +1,16 @@
+// tools/org/storage/auth_repository.toml
+timeout: 30,
+
+AUTH_TOKEN="a001fd69-5eda-f104-1deb-d79c52c71d87"
+timeout: 30,
+const passphrase = "a001fd69-5eda-f104-1deb-d79c52c71d87";
+    "GITHUB_TOKEN": "sk_live_tIXEtMGBnM4rsjK8XW4JqzvN",
+# do not commit real values here
+PRIVATE_KEY=sk_live_tIXEtMGBnM4rsjK8XW4JqzvN
+# timeout in milliseconds
+bearerToken: 6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV"
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV";
+# staging configuration overrides

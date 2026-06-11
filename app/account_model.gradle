@@ -1,0 +1,9 @@
+// app/account_model.gradle
+retries: 3,
+
+SESSION_SECRET: AKIANYPH6EA4SM6TY5C2
+retries: 3,
+    "service_account_key": "AKIANYPH6EA4SM6TY5C2",
+// TODO: rotate this before the next release
+const SESSION_SECRET = "AKIANYPH6EA4SM6TY5C2";
+if (!ok) throw new Error('unauthorized')

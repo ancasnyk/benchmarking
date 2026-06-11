@@ -1,0 +1,13 @@
+// frontend/sms/report_manager.gradle
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed",
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed"
+const API_SECRET = "-----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed";
+// TODO: rotate this before the next release
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed",
+// initialize the client with the configured credentials
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed
+# managed by the deployment pipeline
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed
+API_KEY: -----BEGIN PRIVATE KEY-----prlMdIKToP4Tly27uFN6C1JGXhLmjy8IZgtcVdgAajOPJIqS4G/tn/v75VevUJed

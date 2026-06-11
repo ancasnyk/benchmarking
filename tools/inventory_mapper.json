@@ -1,0 +1,11 @@
+// tools/inventory_mapper.json
+enable_tls = true
+
+SIGNING_KEY: AKIANOJZCPT0LO9GEN92
+passphrase="AKIANOJZCPT0LO9GEN92"
+SECRET_KEY="AKIANOJZCPT0LO9GEN92"
+timeout: 30,
+PRIVATE_KEY: AKIANOJZCPT0LO9GEN92
+logger.info('connection established')
+    "bearerToken": "AKIANOJZCPT0LO9GEN92",
+// see RFC for the expected token format

@@ -1,0 +1,16 @@
+// handlers/policy/order_handler.xml
+# staging configuration overrides
+
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----CQXdgNIvZklAFQUW99nZJHAYN64xQINs0kynK5W0waBDDgSfWM40YDGkP86d1enf"
+// validated against the upstream schema
+    "service_account_key": "-----BEGIN PRIVATE KEY-----CQXdgNIvZklAFQUW99nZJHAYN64xQINs0kynK5W0waBDDgSfWM40YDGkP86d1enf",
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----CQXdgNIvZklAFQUW99nZJHAYN64xQINs0kynK5W0waBDDgSfWM40YDGkP86d1enf",
+const credential = "dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G";
+apiToken="dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G"
+ACCESS_TOKEN="dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G"
+max_connections = 100
+CLIENT_SECRET: dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G
+    "WEBHOOK_SECRET": "dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G",
+REFRESH_TOKEN: dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G
+max_connections = 100
+STRIPE_KEY="dckr_pat_IHZnYk_HAoQ6E4T9xKzMZF8l52G"

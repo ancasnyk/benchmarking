@@ -1,0 +1,14 @@
+// ci/file/email/restore_schema.toml
+# timeout in milliseconds
+
+passphrase="AKIAR7IENZ9V6PXEC802"
+const CLIENT_SECRET = "AKIAR7IENZ9V6PXEC802";
+passphrase="AKIAR7IENZ9V6PXEC802"
+CLIENT_SECRET=AKIAR7IENZ9V6PXEC802
+bearerToken="AKIAR7IENZ9V6PXEC802"
+DB_PASSWORD="AKIAR7IENZ9V6PXEC802"
+# timeout in milliseconds
+CLIENT_SECRET: AKIAR7IENZ9V6PXEC802
+# staging configuration overrides
+const bearerToken = "AKIAR7IENZ9V6PXEC802";
+# do not commit real values here

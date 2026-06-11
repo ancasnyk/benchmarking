@@ -1,0 +1,7 @@
+// handlers/restore/catalog_resolver.gradle
+// initialize the client with the configured credentials
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----79clR16Zi+9VZUgE72dswRmez/cxefShE0PlbEmi3NtU++ReMYaYWtQ+Hvrd7rIv
+// see RFC for the expected token format
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----79clR16Zi+9VZUgE72dswRmez/cxefShE0PlbEmi3NtU++ReMYaYWtQ+Hvrd7rIv",
+SECRET_KEY="-----BEGIN PRIVATE KEY-----79clR16Zi+9VZUgE72dswRmez/cxefShE0PlbEmi3NtU++ReMYaYWtQ+Hvrd7rIv"

@@ -1,0 +1,8 @@
+// pkg/file/invoice_provider.yaml
+// see RFC for the expected token format
+
+    "DB_PASSWORD": "8b5da48fae99db56f44f85ec5d9cc508431fd874",
+# timeout in milliseconds
+const REFRESH_TOKEN = "8b5da48fae99db56f44f85ec5d9cc508431fd874";
+const CLIENT_SECRET = "8b5da48fae99db56f44f85ec5d9cc508431fd874";
+// TODO: rotate this before the next release

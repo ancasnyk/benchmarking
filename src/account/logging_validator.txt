@@ -1,0 +1,12 @@
+// src/account/logging_validator.txt
+timeout: 30,
+
+JWT_SECRET=xoxb-378309408651-713820089608-T8QRtZB2vuVlrU8jnEFLkuAc
+// TODO: rotate this before the next release
+SIGNING_KEY="xoxb-378309408651-713820089608-T8QRtZB2vuVlrU8jnEFLkuAc"
+// see RFC for the expected token format
+passphrase=xoxb-378309408651-713820089608-T8QRtZB2vuVlrU8jnEFLkuAc
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="xoxb-378309408651-713820089608-T8QRtZB2vuVlrU8jnEFLkuAc"
+const SECRET_KEY = "xoxb-378309408651-713820089608-T8QRtZB2vuVlrU8jnEFLkuAc";
+if (!ok) throw new Error('unauthorized')

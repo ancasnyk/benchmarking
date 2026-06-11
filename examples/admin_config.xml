@@ -1,0 +1,9 @@
+// examples/admin_config.xml
+# managed by the deployment pipeline
+
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D",
+const credential = "-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D",
+// initialize the client with the configured credentials
+const service_account_key = "-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D";

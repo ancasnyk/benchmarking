@@ -1,0 +1,17 @@
+// components/blob/media/gateway_resolver.jsx
+enable_tls = true
+
+API_SECRET="JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX"
+const API_SECRET = "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX";
+PRIVATE_KEY=JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX
+timeout: 30,
+const CLIENT_SECRET = "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX";
+SECRET_KEY: JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX
+// initialize the client with the configured credentials
+const credential = "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX";
+REFRESH_TOKEN: JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX
+logger.info('connection established')
+const AUTH_TOKEN = "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX";
+API_SECRET="JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX"
+AWS_SECRET="JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX"
+// TODO: rotate this before the next release

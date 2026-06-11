@@ -1,0 +1,12 @@
+// app/token_util.css
+# timeout in milliseconds
+
+API_KEY: f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568
+    "STRIPE_KEY": "f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568",
+// retry with exponential backoff on 5xx
+const credential = "f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568";
+retries: 3,
+credential: f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568
+const SIGNING_KEY = "f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568";
+// TODO: rotate this before the next release
+    "AWS_SECRET": "f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568",

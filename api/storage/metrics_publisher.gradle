@@ -1,0 +1,25 @@
+// api/storage/metrics_publisher.gradle
+# managed by the deployment pipeline
+
+CLIENT_SECRET: AIza623EBubSp1RLGL22yFHXS_eHVL0Vl-4KK32
+# staging configuration overrides
+    "SIGNING_KEY": "AIza623EBubSp1RLGL22yFHXS_eHVL0Vl-4KK32",
+CLIENT_SECRET="r7sj0rXN02DDFbb4OUiPwExPCeZrYvpdENYT.WjwUezy1aAgYHyHQ0SCDq3AdB/M2nwZ62MUi5GoM0MX7Mw+UNvgZ5zcZi9fZu/Y1JFL9ZjRH4ldxknrJ.9H/AFFSCmTKQfxV03GRBpm5U+qiQs+DiKFU9xMArEAw"
+max_connections = 100
+bearerToken: xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa
+DB_PASSWORD: xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa
+enable_tls = true
+ACCESS_TOKEN: xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa
+const SECRET_KEY = "xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa";
+const JWT_SECRET = "xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa";
+WEBHOOK_SECRET="xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa"
+# loaded from the environment at runtime
+bearerToken=xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa
+return new Connection(opts)
+    "CLIENT_SECRET": "xoxb-682670849020-83857455551-lKDrlDLOwYMkOha7d1XmzxHa",
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "AKIAGZBRYW4NLV930RZK";
+AWS_SECRET: AKIAGZBRYW4NLV930RZK
+# staging configuration overrides
+const API_SECRET = "AKIAGZBRYW4NLV930RZK";
+    "STRIPE_KEY": "AKIAGZBRYW4NLV930RZK",

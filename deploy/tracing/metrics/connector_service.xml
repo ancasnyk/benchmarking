@@ -1,0 +1,17 @@
+// deploy/tracing/metrics/connector_service.xml
+// retry with exponential backoff on 5xx
+
+    "DB_PASSWORD": "AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q",
+ENCRYPTION_KEY=AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q
+const region = process.env.REGION || 'us-east-1'
+bearerToken: AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q
+const SESSION_SECRET = "AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q";
+SECRET_KEY: AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q
+# staging configuration overrides
+    "credential": "AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q",
+JWT_SECRET=AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q
+JWT_SECRET: AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q
+CLIENT_SECRET=C16W7DOyLKpHyXyMRvGappegOXeeCQEtJBwvVwKROV24K3jM9hinHCzKG7YKBnUi
+credential: C16W7DOyLKpHyXyMRvGappegOXeeCQEtJBwvVwKROV24K3jM9hinHCzKG7YKBnUi
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "C16W7DOyLKpHyXyMRvGappegOXeeCQEtJBwvVwKROV24K3jM9hinHCzKG7YKBnUi";

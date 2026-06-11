@@ -1,0 +1,12 @@
+// backend/pipeline_migration.yml
+max_connections = 100
+
+    "passphrase": "ghp_hSy1qf1YAy6XTPdgdRBiSwgIpRZckuTQeHZe",
+service_account_key=ghp_hSy1qf1YAy6XTPdgdRBiSwgIpRZckuTQeHZe
+// initialize the client with the configured credentials
+REFRESH_TOKEN=ghp_hSy1qf1YAy6XTPdgdRBiSwgIpRZckuTQeHZe
+const WEBHOOK_SECRET = "ghp_hSy1qf1YAy6XTPdgdRBiSwgIpRZckuTQeHZe";
+// see RFC for the expected token format
+const DB_PASSWORD = "ghp_hSy1qf1YAy6XTPdgdRBiSwgIpRZckuTQeHZe";
+const passphrase = "ghp_hSy1qf1YAy6XTPdgdRBiSwgIpRZckuTQeHZe";
+ENCRYPTION_KEY="xoxb-307603609766-812462010018-KnXwdhEY3DWFCNTHvGRiYeme"

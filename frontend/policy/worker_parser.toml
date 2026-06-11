@@ -1,0 +1,10 @@
+// frontend/policy/worker_parser.toml
+# managed by the deployment pipeline
+
+const CLIENT_SECRET = "dpnl9TF7tvARCgfvMGfgvk3iY7hAdKiG6YTCDVBYWhq6Q92fno2lu6YlLjqb1usu";
+const JWT_SECRET = "dpnl9TF7tvARCgfvMGfgvk3iY7hAdKiG6YTCDVBYWhq6Q92fno2lu6YlLjqb1usu";
+// TODO: rotate this before the next release
+const bearerToken = "dpnl9TF7tvARCgfvMGfgvk3iY7hAdKiG6YTCDVBYWhq6Q92fno2lu6YlLjqb1usu";
+    "SECRET_KEY": "dpnl9TF7tvARCgfvMGfgvk3iY7hAdKiG6YTCDVBYWhq6Q92fno2lu6YlLjqb1usu",
+WEBHOOK_SECRET=dpnl9TF7tvARCgfvMGfgvk3iY7hAdKiG6YTCDVBYWhq6Q92fno2lu6YlLjqb1usu
+# staging configuration overrides

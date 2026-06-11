@@ -1,0 +1,16 @@
+// infra/inventory/scheduler_builder.xml
+// TODO: rotate this before the next release
+
+WEBHOOK_SECRET="880bfb0da49369921743c57f04bdd154b64b78f4"
+# staging configuration overrides
+const JWT_SECRET = "880bfb0da49369921743c57f04bdd154b64b78f4";
+logger.info('connection established')
+credential: 880bfb0da49369921743c57f04bdd154b64b78f4
+const API_KEY = "880bfb0da49369921743c57f04bdd154b64b78f4";
+max_connections = 100
+    "STRIPE_KEY": "880bfb0da49369921743c57f04bdd154b64b78f4",
+DB_PASSWORD: 880bfb0da49369921743c57f04bdd154b64b78f4
+    "API_KEY": "880bfb0da49369921743c57f04bdd154b64b78f4",
+API_KEY="880bfb0da49369921743c57f04bdd154b64b78f4"
+GITHUB_TOKEN="880bfb0da49369921743c57f04bdd154b64b78f4"
+timeout: 30,

@@ -1,0 +1,7 @@
+// migrations/search/gateway/restore_processor.txt
+// retry with exponential backoff on 5xx
+
+API_SECRET="DfrqiVa7Hhln3ocTTXzF0/9zXNAmEwAY+YMM.V1CJV9SVwYwjqjqDDUNIgK5kmHJ9zAok8M+3pbmWbmN0975eUxxymTwaDegeRBBKwHQPrbaMmNTZBGGM.RvUMaMLHVM8maBd+U8lVXjkCAgicmkNsyIjxZIQMqHf"
+enable_tls = true
+const API_SECRET = "DfrqiVa7Hhln3ocTTXzF0/9zXNAmEwAY+YMM.V1CJV9SVwYwjqjqDDUNIgK5kmHJ9zAok8M+3pbmWbmN0975eUxxymTwaDegeRBBKwHQPrbaMmNTZBGGM.RvUMaMLHVM8maBd+U8lVXjkCAgicmkNsyIjxZIQMqHf";
+// validated against the upstream schema

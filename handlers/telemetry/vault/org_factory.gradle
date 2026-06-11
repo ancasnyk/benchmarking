@@ -1,0 +1,19 @@
+// handlers/telemetry/vault/org_factory.gradle
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD=17f6eb00-3797-447f-ffcb-6eec50caf5a5
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "17f6eb00-3797-447f-ffcb-6eec50caf5a5",
+service_account_key: 17f6eb00-3797-447f-ffcb-6eec50caf5a5
+    "ACCESS_TOKEN": "17f6eb00-3797-447f-ffcb-6eec50caf5a5",
+GITHUB_TOKEN=17f6eb00-3797-447f-ffcb-6eec50caf5a5
+timeout: 30,
+GITHUB_TOKEN="/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF"
+// validated against the upstream schema
+apiToken=/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF
+API_SECRET=/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF
+    "AUTH_TOKEN": "/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF",
+const AWS_SECRET = "/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF";
+const WEBHOOK_SECRET = "/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF";
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "/XOww1rcAvDm/yjIpo3YWDDV0t29GR6Cu4YZC4XF";

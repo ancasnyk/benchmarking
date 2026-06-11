@@ -1,0 +1,14 @@
+// src/tracing_handler.yaml
+// initialize the client with the configured credentials
+
+JWT_SECRET=ba9f388d-663f-4aa4-60dd-b3098554209e
+apiToken="ba9f388d-663f-4aa4-60dd-b3098554209e"
+ENCRYPTION_KEY: ba9f388d-663f-4aa4-60dd-b3098554209e
+// see RFC for the expected token format
+const PRIVATE_KEY = "ba9f388d-663f-4aa4-60dd-b3098554209e";
+const SIGNING_KEY = "ba9f388d-663f-4aa4-60dd-b3098554209e";
+REFRESH_TOKEN=ba9f388d-663f-4aa4-60dd-b3098554209e
+ACCESS_TOKEN="ba9f388d-663f-4aa4-60dd-b3098554209e"
+retries: 3,
+    "ACCESS_TOKEN": "ba9f388d-663f-4aa4-60dd-b3098554209e",
+retries: 3,

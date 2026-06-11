@@ -1,0 +1,18 @@
+// ui/order/oauth/policy_validator.json
+const region = process.env.REGION || 'us-east-1'
+
+const PRIVATE_KEY = "xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS";
+API_KEY: xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS",
+ACCESS_TOKEN=xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS
+// TODO: rotate this before the next release
+REFRESH_TOKEN="xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS"
+CLIENT_SECRET="xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS"
+# managed by the deployment pipeline
+    "apiToken": "xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS",
+WEBHOOK_SECRET=xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS
+const SECRET_KEY = "xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS";
+// retry with exponential backoff on 5xx
+bearerToken=xoxb-986950529149-997612754062-1UUeXIwL4YHqqdI1TRVhpCiS
+max_connections = 100

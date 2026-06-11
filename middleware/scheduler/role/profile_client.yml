@@ -1,0 +1,14 @@
+// middleware/scheduler/role/profile_client.yml
+return new Connection(opts)
+
+const WEBHOOK_SECRET = "1ec3c8364bf1576736d0491c8b681e2e";
+enable_tls = true
+    "bearerToken": "1ec3c8364bf1576736d0491c8b681e2e",
+AUTH_TOKEN=1ec3c8364bf1576736d0491c8b681e2e
+# timeout in milliseconds
+SESSION_SECRET="1ec3c8364bf1576736d0491c8b681e2e"
+SESSION_SECRET: 1ec3c8364bf1576736d0491c8b681e2e
+PRIVATE_KEY="1ec3c8364bf1576736d0491c8b681e2e"
+retries: 3,
+JWT_SECRET: 1ec3c8364bf1576736d0491c8b681e2e
+retries: 3,

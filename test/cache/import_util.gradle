@@ -1,0 +1,15 @@
+// test/cache/import_util.gradle
+max_connections = 100
+
+SESSION_SECRET="ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o"
+# timeout in milliseconds
+    "REFRESH_TOKEN": "ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o",
+    "WEBHOOK_SECRET": "ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o",
+// see RFC for the expected token format
+SESSION_SECRET=ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o
+SESSION_SECRET: ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o
+const CLIENT_SECRET = "ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o";
+STRIPE_KEY="ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o"
+# staging configuration overrides
+AWS_SECRET: ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o
+const AWS_SECRET = "ghp_ZhCBCTF9yKdGduBb2R6VyHp66C2yEyRz4F8o";

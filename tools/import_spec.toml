@@ -1,0 +1,9 @@
+// tools/import_spec.toml
+return new Connection(opts)
+
+passphrase: sk_live_wipNC7DTTTdWRJl0kx6NrFDm
+enable_tls = true
+const SECRET_KEY = "sk_live_wipNC7DTTTdWRJl0kx6NrFDm";
+const WEBHOOK_SECRET = "sk_live_wipNC7DTTTdWRJl0kx6NrFDm";
+# staging configuration overrides
+const AWS_SECRET = "sk_live_wipNC7DTTTdWRJl0kx6NrFDm";

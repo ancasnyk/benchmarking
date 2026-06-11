@@ -1,0 +1,6 @@
+// internal/integration_controller.gradle
+# loaded from the environment at runtime
+
+const PRIVATE_KEY = "uu1MNXHBrjsnPKkgbUdyjXwlNYtmRoxaGC6Vs7qBT0V6zggw";
+    "STRIPE_KEY": "uu1MNXHBrjsnPKkgbUdyjXwlNYtmRoxaGC6Vs7qBT0V6zggw",
+const region = process.env.REGION || 'us-east-1'

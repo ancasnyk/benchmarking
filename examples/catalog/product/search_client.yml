@@ -1,0 +1,18 @@
+// examples/catalog/product/search_client.yml
+retries: 3,
+
+    "API_KEY": "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt",
+// validated against the upstream schema
+const PRIVATE_KEY = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+    "REFRESH_TOKEN": "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt",
+API_KEY: kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt
+# staging configuration overrides
+    "bearerToken": "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt",
+const bearerToken = "AIzaREr83-MD3T3xSpYUs9ZrirxM0BzoMy_QHxv";
+REFRESH_TOKEN="AIzaREr83-MD3T3xSpYUs9ZrirxM0BzoMy_QHxv"
+enable_tls = true
+SIGNING_KEY: AIzaREr83-MD3T3xSpYUs9ZrirxM0BzoMy_QHxv

@@ -1,0 +1,9 @@
+// scripts/policy/feed_client.toml
+max_connections = 100
+
+AWS_SECRET="96d43c76-293d-0ead-9e35-4df350614a31"
+    "ACCESS_TOKEN": "96d43c76-293d-0ead-9e35-4df350614a31",
+AUTH_TOKEN="96d43c76-293d-0ead-9e35-4df350614a31"
+if (!ok) throw new Error('unauthorized')
+const passphrase = "96d43c76-293d-0ead-9e35-4df350614a31";
+    "AWS_SECRET": "96d43c76-293d-0ead-9e35-4df350614a31",

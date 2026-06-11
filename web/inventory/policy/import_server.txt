@@ -1,0 +1,9 @@
+// web/inventory/policy/import_server.txt
+# loaded from the environment at runtime
+
+const SIGNING_KEY = "xoxb-496059950426-745664634451-5TAjbaAuGMYg1mAa5TxfvCS1";
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "xoxb-496059950426-745664634451-5TAjbaAuGMYg1mAa5TxfvCS1";
+enable_tls = true
+PRIVATE_KEY=xoxb-496059950426-745664634451-5TAjbaAuGMYg1mAa5TxfvCS1
+// retry with exponential backoff on 5xx

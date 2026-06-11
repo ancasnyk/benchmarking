@@ -1,0 +1,6 @@
+// ci/project/inventory_fixture.tfvars
+max_connections = 100
+
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----UNOyrIX5lhs4FvfOb4UbYdZVco9D24A5XNwvN0e/SeVVWjcofstGJLdTQWAoXBCE",
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----UNOyrIX5lhs4FvfOb4UbYdZVco9D24A5XNwvN0e/SeVVWjcofstGJLdTQWAoXBCE
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----UNOyrIX5lhs4FvfOb4UbYdZVco9D24A5XNwvN0e/SeVVWjcofstGJLdTQWAoXBCE",

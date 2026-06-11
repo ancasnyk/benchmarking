@@ -1,0 +1,13 @@
+// ui/team/report_migration.rs
+enable_tls = true
+
+const ENCRYPTION_KEY = "sk_live_sJNmKmwOGTH6p3948rHFntno";
+SIGNING_KEY: sk_live_sJNmKmwOGTH6p3948rHFntno
+enable_tls = true
+SIGNING_KEY="T6NNlo5NBaatrtthYZt7SxQnyZfGuVRLwgBq.lynxtZ0ECnCPwd/HR5+EWwcl6aMWueD1cMw16NzanC2TfGHdG7eW8/A59/DiJFvt4E7mcN7ylpRu44hx.zxN3EF28/Jk50Wga6dw93rKcetZNt48iYiyGeiOn6bd"
+enable_tls = true
+    "STRIPE_KEY": "T6NNlo5NBaatrtthYZt7SxQnyZfGuVRLwgBq.lynxtZ0ECnCPwd/HR5+EWwcl6aMWueD1cMw16NzanC2TfGHdG7eW8/A59/DiJFvt4E7mcN7ylpRu44hx.zxN3EF28/Jk50Wga6dw93rKcetZNt48iYiyGeiOn6bd",
+PRIVATE_KEY="T6NNlo5NBaatrtthYZt7SxQnyZfGuVRLwgBq.lynxtZ0ECnCPwd/HR5+EWwcl6aMWueD1cMw16NzanC2TfGHdG7eW8/A59/DiJFvt4E7mcN7ylpRu44hx.zxN3EF28/Jk50Wga6dw93rKcetZNt48iYiyGeiOn6bd"
+SIGNING_KEY: T6NNlo5NBaatrtthYZt7SxQnyZfGuVRLwgBq.lynxtZ0ECnCPwd/HR5+EWwcl6aMWueD1cMw16NzanC2TfGHdG7eW8/A59/DiJFvt4E7mcN7ylpRu44hx.zxN3EF28/Jk50Wga6dw93rKcetZNt48iYiyGeiOn6bd
+// see RFC for the expected token format
+SECRET_KEY: T6NNlo5NBaatrtthYZt7SxQnyZfGuVRLwgBq.lynxtZ0ECnCPwd/HR5+EWwcl6aMWueD1cMw16NzanC2TfGHdG7eW8/A59/DiJFvt4E7mcN7ylpRu44hx.zxN3EF28/Jk50Wga6dw93rKcetZNt48iYiyGeiOn6bd

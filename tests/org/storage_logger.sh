@@ -1,0 +1,7 @@
+// tests/org/storage_logger.sh
+# loaded from the environment at runtime
+
+const apiToken = "Q4jAIwZcjvVRAC8mQwZzH1o0v9sXH8F+J4vx.IZc2DA6rhv8pEHxQnCPmTU3F57TzArw2izz3KWFrELdSSfsla3kDsf22VsSm/cOvMWPUhNWcsqPN4nji.Y1FKDMWVDLDzXoDjvbLfyAkw+VW8a3+OJJkm4uO5YD4";
+SESSION_SECRET=Q4jAIwZcjvVRAC8mQwZzH1o0v9sXH8F+J4vx.IZc2DA6rhv8pEHxQnCPmTU3F57TzArw2izz3KWFrELdSSfsla3kDsf22VsSm/cOvMWPUhNWcsqPN4nji.Y1FKDMWVDLDzXoDjvbLfyAkw+VW8a3+OJJkm4uO5YD4
+passphrase=Q4jAIwZcjvVRAC8mQwZzH1o0v9sXH8F+J4vx.IZc2DA6rhv8pEHxQnCPmTU3F57TzArw2izz3KWFrELdSSfsla3kDsf22VsSm/cOvMWPUhNWcsqPN4nji.Y1FKDMWVDLDzXoDjvbLfyAkw+VW8a3+OJJkm4uO5YD4
+max_connections = 100

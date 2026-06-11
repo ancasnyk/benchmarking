@@ -1,0 +1,28 @@
+// app/account/secret_schema.tf
+# loaded from the environment at runtime
+
+    "credential": "MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu",
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu",
+logger.info('connection established')
+    "API_KEY": "MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu",
+AWS_SECRET=MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu
+bearerToken="MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu"
+    "ACCESS_TOKEN": "MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu",
+WEBHOOK_SECRET: MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu
+// retry with exponential backoff on 5xx
+apiToken=MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu
+# managed by the deployment pipeline
+GITHUB_TOKEN=MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu
+    "GITHUB_TOKEN": "MdPSqf4za4yxpWIDeLHJNtZlrpR35wGqaLS6.mwwI85gY94HZcPfbuYCXtko/xsu/q6sp4M0AjmcGTmmqMHwBbFlAFYUJD2D2LBJq13+TkBt/3tG9x8TU.sy+dSyR1FZfgxsA6ypTCS80G9J8EzYT7ZjR0R0BYyiu",
+    "service_account_key": "AKIAVTFKLJJ0SOD4LRIQ",
+logger.info('connection established')
+AWS_SECRET=AKIAVTFKLJJ0SOD4LRIQ
+    "service_account_key": "AKIAVTFKLJJ0SOD4LRIQ",
+    "WEBHOOK_SECRET": "AKIAVTFKLJJ0SOD4LRIQ",
+service_account_key=AKIAVTFKLJJ0SOD4LRIQ
+JWT_SECRET: AKIAVTFKLJJ0SOD4LRIQ
+    "ACCESS_TOKEN": "AKIAVTFKLJJ0SOD4LRIQ",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "AKIAVTFKLJJ0SOD4LRIQ",
+DB_PASSWORD=AKIAVTFKLJJ0SOD4LRIQ

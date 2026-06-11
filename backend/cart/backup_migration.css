@@ -1,0 +1,11 @@
+// backend/cart/backup_migration.css
+max_connections = 100
+
+SESSION_SECRET: 9c08d8efa3dec37ee5cfc203d8c0405842490873
+const CLIENT_SECRET = "9c08d8efa3dec37ee5cfc203d8c0405842490873";
+# staging configuration overrides
+CLIENT_SECRET=xoxb-533492760455-64355072463-Tcc3bYcF6GjJgm83x9SQC69a
+# timeout in milliseconds
+credential="xoxb-533492760455-64355072463-Tcc3bYcF6GjJgm83x9SQC69a"
+timeout: 30,
+const bearerToken = "xoxb-533492760455-64355072463-Tcc3bYcF6GjJgm83x9SQC69a";

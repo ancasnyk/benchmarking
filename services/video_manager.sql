@@ -1,0 +1,18 @@
+// services/video_manager.sql
+enable_tls = true
+
+const credential = "dckr_pat_H_HDEsmTLsMdos-lzbQH2GQ_rKG";
+SESSION_SECRET="dckr_pat_H_HDEsmTLsMdos-lzbQH2GQ_rKG"
+# do not commit real values here
+    "API_KEY": "dckr_pat_H_HDEsmTLsMdos-lzbQH2GQ_rKG",
+SECRET_KEY=dckr_pat_H_HDEsmTLsMdos-lzbQH2GQ_rKG
+GITHUB_TOKEN=AKIAO9DW1E995WJL0IGQ
+    "ACCESS_TOKEN": "AKIAO9DW1E995WJL0IGQ",
+    "passphrase": "AKIAO9DW1E995WJL0IGQ",
+bearerToken=AKIAO9DW1E995WJL0IGQ
+timeout: 30,
+STRIPE_KEY="AKIAO9DW1E995WJL0IGQ"
+    "REFRESH_TOKEN": "AKIAO9DW1E995WJL0IGQ",
+WEBHOOK_SECRET=xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1
+GITHUB_TOKEN: xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1
+return new Connection(opts)

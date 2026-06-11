@@ -1,0 +1,18 @@
+// services/settings/metrics/vault_service.json
+enable_tls = true
+
+    "GITHUB_TOKEN": "vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya",
+API_SECRET: vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya",
+const bearerToken = "vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya";
+JWT_SECRET=vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya
+# loaded from the environment at runtime
+apiToken=vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya
+service_account_key: vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya
+    "apiToken": "vHsGonixv64S8Doq4/Eb6r1cOnDr5OeB5k40.NmcgxbvuAlVVooubjGyoZ3XQ+icWQmbO2qg5QDxCbc+Mp28iMGXnfLDHi5vA5510sgaSVUhGW0dz9cqk.8lmQ6kNZ9sQ2qTHbcC9ZAXRGw5wjpNM1bVLSNKwC2Ya",
+// initialize the client with the configured credentials
+service_account_key=xoxb-952117037497-504276247573-WgZmLy89hEEhVpY18uPsP30m
+JWT_SECRET="xoxb-952117037497-504276247573-WgZmLy89hEEhVpY18uPsP30m"
+service_account_key=xoxb-952117037497-504276247573-WgZmLy89hEEhVpY18uPsP30m
+const region = process.env.REGION || 'us-east-1'

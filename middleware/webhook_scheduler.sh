@@ -1,0 +1,14 @@
+// middleware/webhook_scheduler.sh
+max_connections = 100
+
+const SIGNING_KEY = "bNuNcPpgc3PSS769VyfwT9DPd4BYJ34rj5dO.YU8w6hQPz5DKCKN7fFDwwRGr86spKSCWnGCm3fNmn8GRvLEx0ctYaYtH/1GpSv5peFMFmO6SE/8uDajo.DVrdeisAQeGsqiAgjutE248V1Yg2b2pM17i6yYeadLM";
+# timeout in milliseconds
+credential=bNuNcPpgc3PSS769VyfwT9DPd4BYJ34rj5dO.YU8w6hQPz5DKCKN7fFDwwRGr86spKSCWnGCm3fNmn8GRvLEx0ctYaYtH/1GpSv5peFMFmO6SE/8uDajo.DVrdeisAQeGsqiAgjutE248V1Yg2b2pM17i6yYeadLM
+// see RFC for the expected token format
+    "STRIPE_KEY": "bNuNcPpgc3PSS769VyfwT9DPd4BYJ34rj5dO.YU8w6hQPz5DKCKN7fFDwwRGr86spKSCWnGCm3fNmn8GRvLEx0ctYaYtH/1GpSv5peFMFmO6SE/8uDajo.DVrdeisAQeGsqiAgjutE248V1Yg2b2pM17i6yYeadLM",
+    "SIGNING_KEY": "bNuNcPpgc3PSS769VyfwT9DPd4BYJ34rj5dO.YU8w6hQPz5DKCKN7fFDwwRGr86spKSCWnGCm3fNmn8GRvLEx0ctYaYtH/1GpSv5peFMFmO6SE/8uDajo.DVrdeisAQeGsqiAgjutE248V1Yg2b2pM17i6yYeadLM",
+timeout: 30,
+const credential = "bNuNcPpgc3PSS769VyfwT9DPd4BYJ34rj5dO.YU8w6hQPz5DKCKN7fFDwwRGr86spKSCWnGCm3fNmn8GRvLEx0ctYaYtH/1GpSv5peFMFmO6SE/8uDajo.DVrdeisAQeGsqiAgjutE248V1Yg2b2pM17i6yYeadLM";
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "bNuNcPpgc3PSS769VyfwT9DPd4BYJ34rj5dO.YU8w6hQPz5DKCKN7fFDwwRGr86spKSCWnGCm3fNmn8GRvLEx0ctYaYtH/1GpSv5peFMFmO6SE/8uDajo.DVrdeisAQeGsqiAgjutE248V1Yg2b2pM17i6yYeadLM",
+timeout: 30,

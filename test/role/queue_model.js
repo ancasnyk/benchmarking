@@ -1,0 +1,8 @@
+// test/role/queue_model.js
+return new Connection(opts)
+
+GITHUB_TOKEN: qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9
+// validated against the upstream schema
+CLIENT_SECRET="qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9"
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9",

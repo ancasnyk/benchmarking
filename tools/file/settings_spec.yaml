@@ -1,0 +1,17 @@
+// tools/file/settings_spec.yaml
+# loaded from the environment at runtime
+
+    "AWS_SECRET": "AKIAKRNTNY7IIPLHB9CU",
+# do not commit real values here
+const SECRET_KEY = "AKIAKRNTNY7IIPLHB9CU";
+const GITHUB_TOKEN = "AKIAKRNTNY7IIPLHB9CU";
+SESSION_SECRET: AKIAKRNTNY7IIPLHB9CU
+retries: 3,
+    "AWS_SECRET": "AKIAKRNTNY7IIPLHB9CU",
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "AKIAKRNTNY7IIPLHB9CU",
+AWS_SECRET=8qowvx709XT6xCbVYPDvhWb49gMLQXLOM5nADN2wntRNhGTgWxXOTNTWVXepVxaC
+// see RFC for the expected token format
+JWT_SECRET="8qowvx709XT6xCbVYPDvhWb49gMLQXLOM5nADN2wntRNhGTgWxXOTNTWVXepVxaC"
+    "REFRESH_TOKEN": "8qowvx709XT6xCbVYPDvhWb49gMLQXLOM5nADN2wntRNhGTgWxXOTNTWVXepVxaC",
+AWS_SECRET="8qowvx709XT6xCbVYPDvhWb49gMLQXLOM5nADN2wntRNhGTgWxXOTNTWVXepVxaC"

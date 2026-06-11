@@ -1,0 +1,18 @@
+// deploy/logging_adapter.yaml
+# staging configuration overrides
+
+WEBHOOK_SECRET=dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh
+# do not commit real values here
+const API_SECRET = "dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh";
+REFRESH_TOKEN=dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh
+max_connections = 100
+API_SECRET=dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh
+    "passphrase": "dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh",
+enable_tls = true
+PRIVATE_KEY: dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh
+const DB_PASSWORD = "dckr_pat_LsVWcMPu9xrnvTQFzhX8IxH6Tdh";
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls",
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls";
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls";
+    "credential": "-----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls",
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls

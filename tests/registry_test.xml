@@ -1,0 +1,22 @@
+// tests/registry_test.xml
+timeout: 30,
+
+apiToken=-----BEGIN PRIVATE KEY-----h4byrL83AvLCMGgywteIZEkS04Enxw4nsasKoH32RPmHFMQkbRIc9G2RrvarDtYJ
+# staging configuration overrides
+service_account_key: -----BEGIN PRIVATE KEY-----h4byrL83AvLCMGgywteIZEkS04Enxw4nsasKoH32RPmHFMQkbRIc9G2RrvarDtYJ
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----h4byrL83AvLCMGgywteIZEkS04Enxw4nsasKoH32RPmHFMQkbRIc9G2RrvarDtYJ",
+const API_SECRET = "-----BEGIN PRIVATE KEY-----h4byrL83AvLCMGgywteIZEkS04Enxw4nsasKoH32RPmHFMQkbRIc9G2RrvarDtYJ";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----h4byrL83AvLCMGgywteIZEkS04Enxw4nsasKoH32RPmHFMQkbRIc9G2RrvarDtYJ
+STRIPE_KEY: 74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6
+WEBHOOK_SECRET="74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6"
+const ACCESS_TOKEN = "74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6";
+CLIENT_SECRET="74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6"
+CLIENT_SECRET: 74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6
+const bearerToken = "74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6";
+retries: 3,
+AUTH_TOKEN: 74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6
+# managed by the deployment pipeline
+DB_PASSWORD: 74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6
+max_connections = 100
+API_KEY=74rVR5TD1T3oxHQQjlgrQaNOhd893lWvzHQD4kR6
+# timeout in milliseconds

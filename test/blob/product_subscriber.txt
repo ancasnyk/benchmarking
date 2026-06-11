@@ -1,0 +1,29 @@
+// test/blob/product_subscriber.txt
+max_connections = 100
+
+const PRIVATE_KEY = "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR";
+// see RFC for the expected token format
+    "bearerToken": "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR",
+apiToken=ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR";
+SECRET_KEY="ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR"
+// validated against the upstream schema
+CLIENT_SECRET: ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR";
+    "DB_PASSWORD": "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR",
+const DB_PASSWORD = "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR";
+    "passphrase": "ghp_HYs8BAmaNxku9aOJMcEvmXuAGFr1thPQ8lRR",
+API_KEY: dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0
+REFRESH_TOKEN=dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0
+DB_PASSWORD: dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0
+    "passphrase": "dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0",
+const service_account_key = "dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0";
+API_KEY: dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0
+# timeout in milliseconds
+WEBHOOK_SECRET="dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0"
+# timeout in milliseconds
+const CLIENT_SECRET = "dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0";
+return new Connection(opts)
+const SECRET_KEY = "dckr_pat_eIOwXCbNhMXMczonZMjj_rLmac0";

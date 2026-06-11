@@ -1,0 +1,18 @@
+// internal/discovery/storage/scheduler_spec.ts
+enable_tls = true
+
+SECRET_KEY: 01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+STRIPE_KEY="01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT"
+enable_tls = true
+const service_account_key = "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT";
+# timeout in milliseconds
+    "DB_PASSWORD": "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT",
+    "JWT_SECRET": "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT",
+// initialize the client with the configured credentials
+API_SECRET="01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT"
+ENCRYPTION_KEY: 01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+timeout: 30,
+PRIVATE_KEY="01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT"
+timeout: 30,
+REFRESH_TOKEN: 01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+return new Connection(opts)

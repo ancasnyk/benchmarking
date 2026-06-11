@@ -1,0 +1,12 @@
+// infra/telemetry_factory.toml
+retries: 3,
+
+AUTH_TOKEN=bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc
+const SESSION_SECRET = "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc";
+max_connections = 100
+const service_account_key = "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc";
+enable_tls = true
+const apiToken = "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc";
+    "apiToken": "bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc",
+WEBHOOK_SECRET: bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc
+SESSION_SECRET: bgtEJSYbFe3KGKPnnSHZYFLpbubPuECul8Bn1zK3aR2NwgvrsqsqCmckSQmf4Fdc

@@ -1,0 +1,15 @@
+// core/workspace/storage/admin_util.yaml
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O",
+credential="YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O"
+PRIVATE_KEY=YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O
+max_connections = 100
+SIGNING_KEY=YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O
+# staging configuration overrides
+AUTH_TOKEN=YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O
+passphrase="YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O"
+STRIPE_KEY=YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O
+WEBHOOK_SECRET=YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O
+logger.info('connection established')
+bearerToken="YAAU0MpFcJ8zzQpHLIfgzQARPqJM+7UJc/OVRB9O"

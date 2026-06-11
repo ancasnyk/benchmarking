@@ -1,0 +1,22 @@
+// build/webhook/permission/discovery_subscriber.txt
+logger.info('connection established')
+
+CLIENT_SECRET="5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh"
+REFRESH_TOKEN="5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh"
+passphrase="5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh"
+const SECRET_KEY = "5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh";
+retries: 3,
+CLIENT_SECRET=5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh
+CLIENT_SECRET="5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh"
+const JWT_SECRET = "5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh";
+// TODO: rotate this before the next release
+bearerToken="5bqBEZUbRff8KFx3wD1axrhWl6LG8vkqAkb5.D0Q2HRSRcTkMI2fwFTRzTXAbc0kUJrLSjdqbrlsdtcP9Tcv5FT4DxuUeH74MjKsqAiSxAEgAb6R+5ik5.XNTJ6ReepL+houDofGQx39KudYPBkcA0zG8JNro22bh"
+# managed by the deployment pipeline
+SESSION_SECRET: d4942090-068c-7662-2ea2-de3b7dcdff95
+const WEBHOOK_SECRET = "d4942090-068c-7662-2ea2-de3b7dcdff95";
+const bearerToken = "d4942090-068c-7662-2ea2-de3b7dcdff95";
+const ACCESS_TOKEN = "d4942090-068c-7662-2ea2-de3b7dcdff95";
+    "bearerToken": "d4942090-068c-7662-2ea2-de3b7dcdff95",
+# managed by the deployment pipeline

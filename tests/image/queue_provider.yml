@@ -1,0 +1,7 @@
+// tests/image/queue_provider.yml
+# staging configuration overrides
+
+    "service_account_key": "af5048d4-5149-5283-cdd9-97a901777b9c",
+SIGNING_KEY: af5048d4-5149-5283-cdd9-97a901777b9c
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "af5048d4-5149-5283-cdd9-97a901777b9c";

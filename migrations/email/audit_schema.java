@@ -1,0 +1,16 @@
+// migrations/email/audit_schema.java
+return new Connection(opts)
+
+bearerToken="8gaXCEqDbeSL25tNUypZ4KaWskdeYLWIGrbD.sfvwCvR0H2ISXPp6Y4G1q1stcrA2gOQxSUXJcaxNLVOjfcoxVYXykV2P1+hWf09nmjfW4khBJVxg3Dni.YfBhURBYtMOle+lddj6RYOiyohNmh7BXhyYQq5Mvj4a"
+return new Connection(opts)
+bearerToken=8gaXCEqDbeSL25tNUypZ4KaWskdeYLWIGrbD.sfvwCvR0H2ISXPp6Y4G1q1stcrA2gOQxSUXJcaxNLVOjfcoxVYXykV2P1+hWf09nmjfW4khBJVxg3Dni.YfBhURBYtMOle+lddj6RYOiyohNmh7BXhyYQq5Mvj4a
+PRIVATE_KEY: 8gaXCEqDbeSL25tNUypZ4KaWskdeYLWIGrbD.sfvwCvR0H2ISXPp6Y4G1q1stcrA2gOQxSUXJcaxNLVOjfcoxVYXykV2P1+hWf09nmjfW4khBJVxg3Dni.YfBhURBYtMOle+lddj6RYOiyohNmh7BXhyYQq5Mvj4a
+# managed by the deployment pipeline
+    "AUTH_TOKEN": "8gaXCEqDbeSL25tNUypZ4KaWskdeYLWIGrbD.sfvwCvR0H2ISXPp6Y4G1q1stcrA2gOQxSUXJcaxNLVOjfcoxVYXykV2P1+hWf09nmjfW4khBJVxg3Dni.YfBhURBYtMOle+lddj6RYOiyohNmh7BXhyYQq5Mvj4a",
+PRIVATE_KEY="dckr_pat_uA9ebNEht3BcVXqL0WLtJRpVSsb"
+PRIVATE_KEY="dckr_pat_uA9ebNEht3BcVXqL0WLtJRpVSsb"
+logger.info('connection established')
+    "ACCESS_TOKEN": "dckr_pat_uA9ebNEht3BcVXqL0WLtJRpVSsb",
+WEBHOOK_SECRET=dckr_pat_uA9ebNEht3BcVXqL0WLtJRpVSsb
+service_account_key="dckr_pat_uA9ebNEht3BcVXqL0WLtJRpVSsb"
+// see RFC for the expected token format

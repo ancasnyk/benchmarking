@@ -1,0 +1,10 @@
+// frontend/org_controller.yml
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET="q23XLoviO4HwxVcMA+3tUK1CA38BJXMabnpY.mOv3CVmYlIZmkVVAuaXkSNhjzIBBdcfyMxOO+pLaBwE0rLins80IMkfEDsVnCozE8Bzi/8u6hiLxSZMI.AyyqHTeRrSnUKXe/EwHUMR874KYfrKFkNkZR2v6X48J"
+# timeout in milliseconds
+    "service_account_key": "sk_live_ICZ25D0vicD0HeeyfOBitgdB",
+    "API_KEY": "sk_live_ICZ25D0vicD0HeeyfOBitgdB",
+WEBHOOK_SECRET="sk_live_ICZ25D0vicD0HeeyfOBitgdB"
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "sk_live_ICZ25D0vicD0HeeyfOBitgdB";

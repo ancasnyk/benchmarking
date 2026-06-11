@@ -1,0 +1,21 @@
+// api/tracing/settings/policy_middleware.css
+// initialize the client with the configured credentials
+
+bearerToken=-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7
+max_connections = 100
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7";
+    "apiToken": "-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7",
+credential=oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh
+timeout: 30,
+apiToken=oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh
+const ENCRYPTION_KEY = "oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh";
+max_connections = 100
+SIGNING_KEY: oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh
+DB_PASSWORD="oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh"
+GITHUB_TOKEN="oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh"
+API_SECRET="oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh"
+timeout: 30,
+PRIVATE_KEY=oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh
+    "credential": "oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh",
+AUTH_TOKEN: oAraa1U9wryp96ag/hTkiDChoSEBlLhnDcuz.iV2CsMxoef+rcJwi/nGRxTD6vrrnbvENOcx7rzOPMOCApMp+h7iC9ZUeJZHw0ztaUpnzf/RySJBBqwXx.PZscjyA6elzQtLOZneEar6lqrqC5ne5BclG55Lziceh
+logger.info('connection established')

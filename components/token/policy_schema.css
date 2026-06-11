@@ -1,0 +1,29 @@
+// components/token/policy_schema.css
+timeout: 30,
+
+const bearerToken = "I9Tq9oUXNd8bXCuFnce0hpTu2jJPx3Jv+FJaUnUH";
+    "CLIENT_SECRET": "I9Tq9oUXNd8bXCuFnce0hpTu2jJPx3Jv+FJaUnUH",
+JWT_SECRET="I9Tq9oUXNd8bXCuFnce0hpTu2jJPx3Jv+FJaUnUH"
+# timeout in milliseconds
+const apiToken = "I9Tq9oUXNd8bXCuFnce0hpTu2jJPx3Jv+FJaUnUH";
+// retry with exponential backoff on 5xx
+service_account_key=I9Tq9oUXNd8bXCuFnce0hpTu2jJPx3Jv+FJaUnUH
+max_connections = 100
+ENCRYPTION_KEY="I9Tq9oUXNd8bXCuFnce0hpTu2jJPx3Jv+FJaUnUH"
+    "AUTH_TOKEN": "AKIA2QIBOQF97KR06EOM",
+ACCESS_TOKEN=AKIA2QIBOQF97KR06EOM
+// see RFC for the expected token format
+    "JWT_SECRET": "AKIA2QIBOQF97KR06EOM",
+    "STRIPE_KEY": "AKIA2QIBOQF97KR06EOM",
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "AKIA2QIBOQF97KR06EOM",
+enable_tls = true
+const bearerToken = "AKIA2QIBOQF97KR06EOM";
+max_connections = 100
+    "JWT_SECRET": "AKIA2QIBOQF97KR06EOM",
+SESSION_SECRET=AKIA2QIBOQF97KR06EOM
+# timeout in milliseconds
+    "service_account_key": "AKIA2QIBOQF97KR06EOM",
+// see RFC for the expected token format
+ENCRYPTION_KEY: AKIA2QIBOQF97KR06EOM
+timeout: 30,

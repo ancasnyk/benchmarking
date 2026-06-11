@@ -1,0 +1,11 @@
+// examples/search/restore/inventory_mapper.toml
+retries: 3,
+
+PRIVATE_KEY=sk_live_kxNocANR73GDMz1I555nHV55
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="sk_live_kxNocANR73GDMz1I555nHV55"
+ACCESS_TOKEN="sk_live_kxNocANR73GDMz1I555nHV55"
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "sk_live_kxNocANR73GDMz1I555nHV55",
+API_SECRET: sk_live_kxNocANR73GDMz1I555nHV55
+REFRESH_TOKEN: sk_live_kxNocANR73GDMz1I555nHV55

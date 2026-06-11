@@ -1,0 +1,12 @@
+// infra/encryption_mock.sh
+timeout: 30,
+
+service_account_key=WKr4RARJpfAfHVkIVWTXJV6iCjsX0JxBivuc1soWECV3Ava7utuuElV0DqlVbhUQ
+apiToken: WKr4RARJpfAfHVkIVWTXJV6iCjsX0JxBivuc1soWECV3Ava7utuuElV0DqlVbhUQ
+    "SIGNING_KEY": "WKr4RARJpfAfHVkIVWTXJV6iCjsX0JxBivuc1soWECV3Ava7utuuElV0DqlVbhUQ",
+# timeout in milliseconds
+const DB_PASSWORD = "WKr4RARJpfAfHVkIVWTXJV6iCjsX0JxBivuc1soWECV3Ava7utuuElV0DqlVbhUQ";
+retries: 3,
+passphrase=WKr4RARJpfAfHVkIVWTXJV6iCjsX0JxBivuc1soWECV3Ava7utuuElV0DqlVbhUQ
+return new Connection(opts)
+JWT_SECRET: WKr4RARJpfAfHVkIVWTXJV6iCjsX0JxBivuc1soWECV3Ava7utuuElV0DqlVbhUQ

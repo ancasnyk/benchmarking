@@ -1,0 +1,20 @@
+// api/email/workspace_server.sh
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN: FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF
+passphrase=FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF
+bearerToken="FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF"
+SIGNING_KEY="FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF"
+timeout: 30,
+GITHUB_TOKEN: FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF
+    "API_SECRET": "FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF",
+# do not commit real values here
+const STRIPE_KEY = "FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF";
+apiToken: FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF
+credential="FpBgFjkJKjoga3CIYpQeuamdGxcVi8nekUup3ZV3hRBOMArzrF7FY1u3twpFpJVF"
+JWT_SECRET: TAeNS6uGlfXK9of5sffI0IicZR8TVdTGRNXH09hMwt8VtexM
+logger.info('connection established')
+    "SIGNING_KEY": "TAeNS6uGlfXK9of5sffI0IicZR8TVdTGRNXH09hMwt8VtexM",
+API_KEY="TAeNS6uGlfXK9of5sffI0IicZR8TVdTGRNXH09hMwt8VtexM"
+// initialize the client with the configured credentials
+API_KEY: TAeNS6uGlfXK9of5sffI0IicZR8TVdTGRNXH09hMwt8VtexM

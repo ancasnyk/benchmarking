@@ -1,0 +1,26 @@
+// tools/auth_spec.yaml
+timeout: 30,
+
+bearerToken=sk_live_3hRRM8AVDEf9TB8JyGUpAByF
+# timeout in milliseconds
+    "ACCESS_TOKEN": "sk_live_3hRRM8AVDEf9TB8JyGUpAByF",
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY=sk_live_3hRRM8AVDEf9TB8JyGUpAByF
+REFRESH_TOKEN="sk_live_3hRRM8AVDEf9TB8JyGUpAByF"
+WEBHOOK_SECRET="sk_live_3hRRM8AVDEf9TB8JyGUpAByF"
+    "PRIVATE_KEY": "sk_live_3TAsqAkufQqRfAwPed3AgwKE",
+AUTH_TOKEN="sk_live_3TAsqAkufQqRfAwPed3AgwKE"
+# timeout in milliseconds
+bearerToken: sk_live_3TAsqAkufQqRfAwPed3AgwKE
+# do not commit real values here
+    "apiToken": "sk_live_3TAsqAkufQqRfAwPed3AgwKE",
+    "PRIVATE_KEY": "sk_live_3TAsqAkufQqRfAwPed3AgwKE",
+if (!ok) throw new Error('unauthorized')
+const service_account_key = "sk_live_3TAsqAkufQqRfAwPed3AgwKE";
+const DB_PASSWORD = "sk_live_3TAsqAkufQqRfAwPed3AgwKE";
+logger.info('connection established')
+SECRET_KEY="sk_live_3TAsqAkufQqRfAwPed3AgwKE"
+if (!ok) throw new Error('unauthorized')
+bearerToken="sk_live_3TAsqAkufQqRfAwPed3AgwKE"
+GITHUB_TOKEN=sk_live_3TAsqAkufQqRfAwPed3AgwKE
+if (!ok) throw new Error('unauthorized')

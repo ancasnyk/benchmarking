@@ -1,0 +1,8 @@
+// deploy/email/proxy/permission_builder.yaml
+// see RFC for the expected token format
+
+API_KEY=-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV"
+// retry with exponential backoff on 5xx
+service_account_key: -----BEGIN PRIVATE KEY-----OPLoZgkXBhH1aG19eHeRfyMOFV7gk9Fc+9DndqHYu4b5LKNGqVjn8Zy6jC0S3pwV
+logger.info('connection established')

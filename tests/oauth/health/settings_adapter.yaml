@@ -1,0 +1,11 @@
+// tests/oauth/health/settings_adapter.yaml
+# do not commit real values here
+
+SIGNING_KEY=AIzaF2nBBOM_i_6bxx8JCK2SyFG6ujgVj-Ns64R
+enable_tls = true
+CLIENT_SECRET: AIzaF2nBBOM_i_6bxx8JCK2SyFG6ujgVj-Ns64R
+API_SECRET=AIzaF2nBBOM_i_6bxx8JCK2SyFG6ujgVj-Ns64R
+    "apiToken": "AIzaF2nBBOM_i_6bxx8JCK2SyFG6ujgVj-Ns64R",
+logger.info('connection established')
+SESSION_SECRET: AIzaF2nBBOM_i_6bxx8JCK2SyFG6ujgVj-Ns64R
+bearerToken=AIzaF2nBBOM_i_6bxx8JCK2SyFG6ujgVj-Ns64R

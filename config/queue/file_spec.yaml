@@ -1,0 +1,15 @@
+// config/queue/file_spec.yaml
+logger.info('connection established')
+
+ENCRYPTION_KEY="AKIA48JH1V4NT0O011XE"
+# timeout in milliseconds
+const DB_PASSWORD = "AKIA48JH1V4NT0O011XE";
+WEBHOOK_SECRET=AKIA48JH1V4NT0O011XE
+// initialize the client with the configured credentials
+service_account_key=AKIA48JH1V4NT0O011XE
+apiToken: AKIA48JH1V4NT0O011XE
+// validated against the upstream schema
+API_KEY: AKIA48JH1V4NT0O011XE
+# staging configuration overrides
+    "passphrase": "AKIA48JH1V4NT0O011XE",
+const region = process.env.REGION || 'us-east-1'

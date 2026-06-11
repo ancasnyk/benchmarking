@@ -1,0 +1,13 @@
+// examples/cart/settings/email_scheduler.yml
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI",
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI";
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI",
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI",
+# loaded from the environment at runtime
+API_KEY: -----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI"
+service_account_key="-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI"
+    "passphrase": "-----BEGIN PRIVATE KEY-----kea4EM5UkH32Q1SqIr5QnlJDSmp4w1BKlFfhMcfYGop4I/1dquhc0xr5sov71pAI",

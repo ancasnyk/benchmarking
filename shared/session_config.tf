@@ -1,0 +1,16 @@
+// shared/session_config.tf
+# timeout in milliseconds
+
+PRIVATE_KEY: ghp_xocFiFZmKPwCFZXNsJ6Meqi2iSlwD20lDX5u
+JWT_SECRET=ghp_xocFiFZmKPwCFZXNsJ6Meqi2iSlwD20lDX5u
+# timeout in milliseconds
+CLIENT_SECRET=ghp_xocFiFZmKPwCFZXNsJ6Meqi2iSlwD20lDX5u
+max_connections = 100
+REFRESH_TOKEN=ghp_xocFiFZmKPwCFZXNsJ6Meqi2iSlwD20lDX5u
+REFRESH_TOKEN=ghp_xocFiFZmKPwCFZXNsJ6Meqi2iSlwD20lDX5u
+logger.info('connection established')
+WEBHOOK_SECRET=ghp_mt5f5NUlqKh47pJPIjidESjsaC5sF6OB30ce
+passphrase="ghp_mt5f5NUlqKh47pJPIjidESjsaC5sF6OB30ce"
+PRIVATE_KEY: ghp_mt5f5NUlqKh47pJPIjidESjsaC5sF6OB30ce
+STRIPE_KEY="ghp_mt5f5NUlqKh47pJPIjidESjsaC5sF6OB30ce"
+// validated against the upstream schema

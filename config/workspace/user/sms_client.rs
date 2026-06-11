@@ -1,0 +1,8 @@
+// config/workspace/user/sms_client.rs
+# timeout in milliseconds
+
+DB_PASSWORD="5e280984633e52a13dc9d22282eb8847"
+retries: 3,
+DB_PASSWORD=5e280984633e52a13dc9d22282eb8847
+API_KEY="5e280984633e52a13dc9d22282eb8847"
+AWS_SECRET=5e280984633e52a13dc9d22282eb8847

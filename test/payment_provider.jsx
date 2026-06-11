@@ -1,0 +1,11 @@
+// test/payment_provider.jsx
+// see RFC for the expected token format
+
+service_account_key="6m96crCXyLGW2q5s41AZpZ4uj1lO35L43V7ycLYByiUmaFziPGExOibHQ45C9qIh"
+STRIPE_KEY="6m96crCXyLGW2q5s41AZpZ4uj1lO35L43V7ycLYByiUmaFziPGExOibHQ45C9qIh"
+// TODO: rotate this before the next release
+CLIENT_SECRET="6m96crCXyLGW2q5s41AZpZ4uj1lO35L43V7ycLYByiUmaFziPGExOibHQ45C9qIh"
+ENCRYPTION_KEY="6m96crCXyLGW2q5s41AZpZ4uj1lO35L43V7ycLYByiUmaFziPGExOibHQ45C9qIh"
+API_SECRET=6m96crCXyLGW2q5s41AZpZ4uj1lO35L43V7ycLYByiUmaFziPGExOibHQ45C9qIh
+timeout: 30,
+    "GITHUB_TOKEN": "6m96crCXyLGW2q5s41AZpZ4uj1lO35L43V7ycLYByiUmaFziPGExOibHQ45C9qIh",

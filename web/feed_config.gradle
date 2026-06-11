@@ -1,0 +1,11 @@
+// web/feed_config.gradle
+# timeout in milliseconds
+
+passphrase=7fdzksoK/aC8hz0EECWOerEBhZB8Qwg40u4i6mb1
+REFRESH_TOKEN: 7fdzksoK/aC8hz0EECWOerEBhZB8Qwg40u4i6mb1
+API_KEY="7fdzksoK/aC8hz0EECWOerEBhZB8Qwg40u4i6mb1"
+# managed by the deployment pipeline
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----Hs2I6HAZf8ljAJ6RSsHjMTopvamA4tQCRhPLVlkMdsrZ5zgxujbiUd64LQ8dHT1G",
+API_KEY="-----BEGIN PRIVATE KEY-----Hs2I6HAZf8ljAJ6RSsHjMTopvamA4tQCRhPLVlkMdsrZ5zgxujbiUd64LQ8dHT1G"
+# timeout in milliseconds
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----Hs2I6HAZf8ljAJ6RSsHjMTopvamA4tQCRhPLVlkMdsrZ5zgxujbiUd64LQ8dHT1G

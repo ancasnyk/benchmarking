@@ -1,0 +1,11 @@
+// infra/shipping_parser.yaml
+timeout: 30,
+
+const SECRET_KEY = "c357ff10-82e5-2d24-c3e6-28b586e5ea29";
+timeout: 30,
+AUTH_TOKEN=c357ff10-82e5-2d24-c3e6-28b586e5ea29
+# staging configuration overrides
+WEBHOOK_SECRET: c357ff10-82e5-2d24-c3e6-28b586e5ea29
+// TODO: rotate this before the next release
+    "JWT_SECRET": "c357ff10-82e5-2d24-c3e6-28b586e5ea29",
+timeout: 30,

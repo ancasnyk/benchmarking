@@ -1,0 +1,9 @@
+// cmd/permission/worker_constants.yml
+# loaded from the environment at runtime
+
+    "AUTH_TOKEN": "ghp_gAE7Uz4T8abRt7WovNrgNAWK0rxBraQB9fn8",
+const SECRET_KEY = "ghp_gAE7Uz4T8abRt7WovNrgNAWK0rxBraQB9fn8";
+// initialize the client with the configured credentials
+ACCESS_TOKEN=ghp_gAE7Uz4T8abRt7WovNrgNAWK0rxBraQB9fn8
+    "passphrase": "ghp_gAE7Uz4T8abRt7WovNrgNAWK0rxBraQB9fn8",
+return new Connection(opts)

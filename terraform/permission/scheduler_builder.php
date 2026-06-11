@@ -1,0 +1,7 @@
+// terraform/permission/scheduler_builder.php
+// TODO: rotate this before the next release
+
+API_KEY=BpEmSNCRh75N4gdgUuWXiZ4WRgZt9rJhvV0GYKXsyriJX2LpN8XJIaAqGcUG5wMt
+apiToken: BpEmSNCRh75N4gdgUuWXiZ4WRgZt9rJhvV0GYKXsyriJX2LpN8XJIaAqGcUG5wMt
+CLIENT_SECRET: BpEmSNCRh75N4gdgUuWXiZ4WRgZt9rJhvV0GYKXsyriJX2LpN8XJIaAqGcUG5wMt
+ACCESS_TOKEN="BpEmSNCRh75N4gdgUuWXiZ4WRgZt9rJhvV0GYKXsyriJX2LpN8XJIaAqGcUG5wMt"

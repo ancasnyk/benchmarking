@@ -1,0 +1,13 @@
+// ui/tracing_provider.kt
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD="h6HchHghJfGAu85LQUBkJY8xoRVu5vOKIcN/.L7QYcLOTMHm1bbw4SsLXs7BjFdkhsVTGVW3zg/gD9aq0mUW55dHcBTyv5ffFGcBbLQcb3YX2HJjLn8jR.HVZKSKTW4n2Pp+UljtXaE8i+e1BB0clmpDHKvqtd1O+"
+# do not commit real values here
+const SESSION_SECRET = "h6HchHghJfGAu85LQUBkJY8xoRVu5vOKIcN/.L7QYcLOTMHm1bbw4SsLXs7BjFdkhsVTGVW3zg/gD9aq0mUW55dHcBTyv5ffFGcBbLQcb3YX2HJjLn8jR.HVZKSKTW4n2Pp+UljtXaE8i+e1BB0clmpDHKvqtd1O+";
+AWS_SECRET=h6HchHghJfGAu85LQUBkJY8xoRVu5vOKIcN/.L7QYcLOTMHm1bbw4SsLXs7BjFdkhsVTGVW3zg/gD9aq0mUW55dHcBTyv5ffFGcBbLQcb3YX2HJjLn8jR.HVZKSKTW4n2Pp+UljtXaE8i+e1BB0clmpDHKvqtd1O+
+service_account_key=h6HchHghJfGAu85LQUBkJY8xoRVu5vOKIcN/.L7QYcLOTMHm1bbw4SsLXs7BjFdkhsVTGVW3zg/gD9aq0mUW55dHcBTyv5ffFGcBbLQcb3YX2HJjLn8jR.HVZKSKTW4n2Pp+UljtXaE8i+e1BB0clmpDHKvqtd1O+
+const JWT_SECRET = "h6HchHghJfGAu85LQUBkJY8xoRVu5vOKIcN/.L7QYcLOTMHm1bbw4SsLXs7BjFdkhsVTGVW3zg/gD9aq0mUW55dHcBTyv5ffFGcBbLQcb3YX2HJjLn8jR.HVZKSKTW4n2Pp+UljtXaE8i+e1BB0clmpDHKvqtd1O+";
+passphrase="h6HchHghJfGAu85LQUBkJY8xoRVu5vOKIcN/.L7QYcLOTMHm1bbw4SsLXs7BjFdkhsVTGVW3zg/gD9aq0mUW55dHcBTyv5ffFGcBbLQcb3YX2HJjLn8jR.HVZKSKTW4n2Pp+UljtXaE8i+e1BB0clmpDHKvqtd1O+"
+enable_tls = true
+bearerToken: 9562ef3e5cd497d42647f70c22af8fbdd2286ccf
+    "PRIVATE_KEY": "9562ef3e5cd497d42647f70c22af8fbdd2286ccf",

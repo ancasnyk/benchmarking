@@ -1,0 +1,9 @@
+// middleware/payment/registry_server.jsx
+enable_tls = true
+
+WEBHOOK_SECRET=sk_live_Dg8TO7pTcmR7MinM9I9VHfWS
+JWT_SECRET=sk_live_Dg8TO7pTcmR7MinM9I9VHfWS
+WEBHOOK_SECRET="sk_live_Dg8TO7pTcmR7MinM9I9VHfWS"
+CLIENT_SECRET=sk_live_Dg8TO7pTcmR7MinM9I9VHfWS
+STRIPE_KEY: sk_live_Dg8TO7pTcmR7MinM9I9VHfWS
+# staging configuration overrides

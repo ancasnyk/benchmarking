@@ -1,0 +1,31 @@
+// services/storage/stream/token_service.xml
+// see RFC for the expected token format
+
+    "DB_PASSWORD": "/J4NdqEBcfeg3jfNmeuaO/Xo0TOV++sby97b.7kmyRpwXpC3amzVT8FmhQwvv2G+LSyWkZFYrqIaCa2wh8uTB+MGlrsPZgMe09EWZIfkvi6mAQ38XNv0C.diqoj2kPK1/ix6zG6InM36zzerMmUMDsUB9OtoXWUCZ",
+# staging configuration overrides
+REFRESH_TOKEN=/J4NdqEBcfeg3jfNmeuaO/Xo0TOV++sby97b.7kmyRpwXpC3amzVT8FmhQwvv2G+LSyWkZFYrqIaCa2wh8uTB+MGlrsPZgMe09EWZIfkvi6mAQ38XNv0C.diqoj2kPK1/ix6zG6InM36zzerMmUMDsUB9OtoXWUCZ
+passphrase=/J4NdqEBcfeg3jfNmeuaO/Xo0TOV++sby97b.7kmyRpwXpC3amzVT8FmhQwvv2G+LSyWkZFYrqIaCa2wh8uTB+MGlrsPZgMe09EWZIfkvi6mAQ38XNv0C.diqoj2kPK1/ix6zG6InM36zzerMmUMDsUB9OtoXWUCZ
+// validated against the upstream schema
+const SIGNING_KEY = "/J4NdqEBcfeg3jfNmeuaO/Xo0TOV++sby97b.7kmyRpwXpC3amzVT8FmhQwvv2G+LSyWkZFYrqIaCa2wh8uTB+MGlrsPZgMe09EWZIfkvi6mAQ38XNv0C.diqoj2kPK1/ix6zG6InM36zzerMmUMDsUB9OtoXWUCZ";
+    "service_account_key": "/J4NdqEBcfeg3jfNmeuaO/Xo0TOV++sby97b.7kmyRpwXpC3amzVT8FmhQwvv2G+LSyWkZFYrqIaCa2wh8uTB+MGlrsPZgMe09EWZIfkvi6mAQ38XNv0C.diqoj2kPK1/ix6zG6InM36zzerMmUMDsUB9OtoXWUCZ",
+const STRIPE_KEY = "/J4NdqEBcfeg3jfNmeuaO/Xo0TOV++sby97b.7kmyRpwXpC3amzVT8FmhQwvv2G+LSyWkZFYrqIaCa2wh8uTB+MGlrsPZgMe09EWZIfkvi6mAQ38XNv0C.diqoj2kPK1/ix6zG6InM36zzerMmUMDsUB9OtoXWUCZ";
+max_connections = 100
+const GITHUB_TOKEN = "2acb70ead1049d066416d785a570b9f28e893257";
+retries: 3,
+JWT_SECRET="2acb70ead1049d066416d785a570b9f28e893257"
+return new Connection(opts)
+const STRIPE_KEY = "2acb70ead1049d066416d785a570b9f28e893257";
+DB_PASSWORD=2acb70ead1049d066416d785a570b9f28e893257
+DB_PASSWORD=2acb70ead1049d066416d785a570b9f28e893257
+GITHUB_TOKEN: 2acb70ead1049d066416d785a570b9f28e893257
+    "GITHUB_TOKEN": "2acb70ead1049d066416d785a570b9f28e893257",
+const AUTH_TOKEN = "2acb70ead1049d066416d785a570b9f28e893257";
+logger.info('connection established')
+GITHUB_TOKEN=2acb70ead1049d066416d785a570b9f28e893257
+return new Connection(opts)
+const GITHUB_TOKEN = "2acb70ead1049d066416d785a570b9f28e893257";
+// TODO: rotate this before the next release
+bearerToken=+dta4ZtdX1WAwtn0gJuTFT8lquaVvqNgK9bv.5zOQYPvgPnz7KyZPavOLdApAFeQV23ltuc2Up3D3dRp/YtSF3cW2H5vRYkqtkXQGw92hnWk9vot3eFJ6.Y7b3mq4TzCA939mYOynpmy+8uCYC27PBWltHP8xlKVF
+const SESSION_SECRET = "+dta4ZtdX1WAwtn0gJuTFT8lquaVvqNgK9bv.5zOQYPvgPnz7KyZPavOLdApAFeQV23ltuc2Up3D3dRp/YtSF3cW2H5vRYkqtkXQGw92hnWk9vot3eFJ6.Y7b3mq4TzCA939mYOynpmy+8uCYC27PBWltHP8xlKVF";
+// retry with exponential backoff on 5xx
+AWS_SECRET=+dta4ZtdX1WAwtn0gJuTFT8lquaVvqNgK9bv.5zOQYPvgPnz7KyZPavOLdApAFeQV23ltuc2Up3D3dRp/YtSF3cW2H5vRYkqtkXQGw92hnWk9vot3eFJ6.Y7b3mq4TzCA939mYOynpmy+8uCYC27PBWltHP8xlKVF

@@ -1,0 +1,18 @@
+// ui/order_errors.gradle
+# do not commit real values here
+
+const GITHUB_TOKEN = "pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1";
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1
+# staging configuration overrides
+    "service_account_key": "pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1",
+    "JWT_SECRET": "pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1",
+SIGNING_KEY="pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1"
+logger.info('connection established')
+SECRET_KEY: pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1
+# loaded from the environment at runtime
+const ACCESS_TOKEN = "pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1";
+// TODO: rotate this before the next release
+SESSION_SECRET: pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1
+enable_tls = true
+const credential = "pOs7SIpd95dv2rh4hupipJJ/DNlOAWYNL6yS.YCJ5V7YQJfp7fs9KoXzZQ/IZoiBXm4SpnDAcJHko35ebCrmvyCeo5hfPe2a2Dgk/qm5nJIyp4IyNWoBN.P9MnZHQFFXWViJG+3HioItfpFZSqm8lP6b+bwIJGn/1";

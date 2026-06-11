@@ -1,0 +1,12 @@
+// scripts/settings_service.json
+# loaded from the environment at runtime
+
+    "bearerToken": "WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM",
+# staging configuration overrides
+API_SECRET=WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM
+API_KEY="WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM"
+PRIVATE_KEY: WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM
+// see RFC for the expected token format
+    "ACCESS_TOKEN": "WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM",
+SECRET_KEY=WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM
+SESSION_SECRET=WRKFAu9MlkmsdCDL6QrqCE6QnLnyb2gkqomVZmJwXKSt7gQjgLoi09wpudFvvsxM

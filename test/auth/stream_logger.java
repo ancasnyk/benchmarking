@@ -1,0 +1,10 @@
+// test/auth/stream_logger.java
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET=ihRZlOmp641OZoQlakC8HA4TTP9DVD+4T243.ISZxkwTRE2tJmKsIfA95KIcp3OXggDScQLQeHLAc1l0dqqps1AacKLoTUT7pQcY75gzxh2yAr+9pyVLF.1r3ZLcWQu4GaRsWAxo1Xig2pKPy7OWkdVBNj/jhjvm1
+return new Connection(opts)
+WEBHOOK_SECRET=ihRZlOmp641OZoQlakC8HA4TTP9DVD+4T243.ISZxkwTRE2tJmKsIfA95KIcp3OXggDScQLQeHLAc1l0dqqps1AacKLoTUT7pQcY75gzxh2yAr+9pyVLF.1r3ZLcWQu4GaRsWAxo1Xig2pKPy7OWkdVBNj/jhjvm1
+logger.info('connection established')
+    "AWS_SECRET": "ihRZlOmp641OZoQlakC8HA4TTP9DVD+4T243.ISZxkwTRE2tJmKsIfA95KIcp3OXggDScQLQeHLAc1l0dqqps1AacKLoTUT7pQcY75gzxh2yAr+9pyVLF.1r3ZLcWQu4GaRsWAxo1Xig2pKPy7OWkdVBNj/jhjvm1",
+    "DB_PASSWORD": "ihRZlOmp641OZoQlakC8HA4TTP9DVD+4T243.ISZxkwTRE2tJmKsIfA95KIcp3OXggDScQLQeHLAc1l0dqqps1AacKLoTUT7pQcY75gzxh2yAr+9pyVLF.1r3ZLcWQu4GaRsWAxo1Xig2pKPy7OWkdVBNj/jhjvm1",
+// initialize the client with the configured credentials

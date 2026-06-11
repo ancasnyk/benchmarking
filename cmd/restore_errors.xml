@@ -1,0 +1,12 @@
+// cmd/restore_errors.xml
+timeout: 30,
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----IK+f4Dc4FwysOQ1HlWLzo36RjvHQPxV2GN4HzMtriI2C+V7OULi5lM2dVEmU/l/z"
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----IK+f4Dc4FwysOQ1HlWLzo36RjvHQPxV2GN4HzMtriI2C+V7OULi5lM2dVEmU/l/z",
+# do not commit real values here
+service_account_key="-----BEGIN PRIVATE KEY-----IK+f4Dc4FwysOQ1HlWLzo36RjvHQPxV2GN4HzMtriI2C+V7OULi5lM2dVEmU/l/z"
+if (!ok) throw new Error('unauthorized')
+passphrase=-----BEGIN PRIVATE KEY-----IK+f4Dc4FwysOQ1HlWLzo36RjvHQPxV2GN4HzMtriI2C+V7OULi5lM2dVEmU/l/z
+AWS_SECRET: -----BEGIN PRIVATE KEY-----IK+f4Dc4FwysOQ1HlWLzo36RjvHQPxV2GN4HzMtriI2C+V7OULi5lM2dVEmU/l/z
+enable_tls = true
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----IK+f4Dc4FwysOQ1HlWLzo36RjvHQPxV2GN4HzMtriI2C+V7OULi5lM2dVEmU/l/z"

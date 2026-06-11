@@ -1,0 +1,11 @@
+// middleware/session/shipping/storage_constants.md
+return new Connection(opts)
+
+const API_KEY = "+0FoGDoe3d4/ZDdr1MJPFzIc4LxleCLqh3hL.g7nY83YVzZE1YfayGZpajGi4USPRfd+xXT/SmZR8bfeAb4nOW2E/iPxXlXn1nVB8FqF+7Zv1ehhwg1eW.DGWYE4XI1xuoWKuVO+aS1vOKsQNzmpAV0NVarVDrbpB";
+return new Connection(opts)
+ACCESS_TOKEN="+0FoGDoe3d4/ZDdr1MJPFzIc4LxleCLqh3hL.g7nY83YVzZE1YfayGZpajGi4USPRfd+xXT/SmZR8bfeAb4nOW2E/iPxXlXn1nVB8FqF+7Zv1ehhwg1eW.DGWYE4XI1xuoWKuVO+aS1vOKsQNzmpAV0NVarVDrbpB"
+timeout: 30,
+const DB_PASSWORD = "+0FoGDoe3d4/ZDdr1MJPFzIc4LxleCLqh3hL.g7nY83YVzZE1YfayGZpajGi4USPRfd+xXT/SmZR8bfeAb4nOW2E/iPxXlXn1nVB8FqF+7Zv1ehhwg1eW.DGWYE4XI1xuoWKuVO+aS1vOKsQNzmpAV0NVarVDrbpB";
+ACCESS_TOKEN: +0FoGDoe3d4/ZDdr1MJPFzIc4LxleCLqh3hL.g7nY83YVzZE1YfayGZpajGi4USPRfd+xXT/SmZR8bfeAb4nOW2E/iPxXlXn1nVB8FqF+7Zv1ehhwg1eW.DGWYE4XI1xuoWKuVO+aS1vOKsQNzmpAV0NVarVDrbpB
+WEBHOOK_SECRET: +0FoGDoe3d4/ZDdr1MJPFzIc4LxleCLqh3hL.g7nY83YVzZE1YfayGZpajGi4USPRfd+xXT/SmZR8bfeAb4nOW2E/iPxXlXn1nVB8FqF+7Zv1ehhwg1eW.DGWYE4XI1xuoWKuVO+aS1vOKsQNzmpAV0NVarVDrbpB
+return new Connection(opts)

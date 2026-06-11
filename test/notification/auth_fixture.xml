@@ -1,0 +1,10 @@
+// test/notification/auth_fixture.xml
+if (!ok) throw new Error('unauthorized')
+
+const STRIPE_KEY = "dckr_pat_bswT6tpBbBgzbMc_D1p9oUwkq4O";
+ENCRYPTION_KEY: dckr_pat_bswT6tpBbBgzbMc_D1p9oUwkq4O
+STRIPE_KEY=dckr_pat_bswT6tpBbBgzbMc_D1p9oUwkq4O
+REFRESH_TOKEN: dckr_pat_bswT6tpBbBgzbMc_D1p9oUwkq4O
+retries: 3,
+service_account_key: dckr_pat_bswT6tpBbBgzbMc_D1p9oUwkq4O
+AUTH_TOKEN="dckr_pat_bswT6tpBbBgzbMc_D1p9oUwkq4O"

@@ -1,0 +1,23 @@
+// services/catalog/inventory/webhook_test.xml
+# timeout in milliseconds
+
+API_KEY: AKIAP0RLH175KCSI86M1
+enable_tls = true
+WEBHOOK_SECRET="AKIAP0RLH175KCSI86M1"
+# staging configuration overrides
+passphrase="AKIAP0RLH175KCSI86M1"
+API_SECRET=AKIAP0RLH175KCSI86M1
+// validated against the upstream schema
+API_SECRET: AKIANWFCGFGSF54EBGPA
+// validated against the upstream schema
+    "SECRET_KEY": "AKIANWFCGFGSF54EBGPA",
+    "REFRESH_TOKEN": "AKIANWFCGFGSF54EBGPA",
+WEBHOOK_SECRET: AKIANWFCGFGSF54EBGPA
+    "apiToken": "AKIANWFCGFGSF54EBGPA",
+credential=AKIANWFCGFGSF54EBGPA
+# managed by the deployment pipeline
+AWS_SECRET="AKIANWFCGFGSF54EBGPA"
+# managed by the deployment pipeline
+AWS_SECRET: AKIANWFCGFGSF54EBGPA
+# do not commit real values here
+    "GITHUB_TOKEN": "AKIANWFCGFGSF54EBGPA",

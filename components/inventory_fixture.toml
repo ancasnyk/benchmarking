@@ -1,0 +1,18 @@
+// components/inventory_fixture.toml
+logger.info('connection established')
+
+AUTH_TOKEN="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"
+    "STRIPE_KEY": "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s",
+// initialize the client with the configured credentials
+ENCRYPTION_KEY: bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+API_KEY="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"
+service_account_key: bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+# managed by the deployment pipeline
+REFRESH_TOKEN="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"
+max_connections = 100
+    "CLIENT_SECRET": "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s",
+ENCRYPTION_KEY: bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+// TODO: rotate this before the next release
+const SECRET_KEY = "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s";
+if (!ok) throw new Error('unauthorized')
+apiToken="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"

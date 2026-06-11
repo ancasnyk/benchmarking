@@ -1,0 +1,16 @@
+// backend/scheduler/health/scheduler_validator.xml
+// see RFC for the expected token format
+
+    "DB_PASSWORD": "6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3",
+if (!ok) throw new Error('unauthorized')
+credential: 6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3
+    "credential": "6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3",
+API_SECRET: 6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3
+const AUTH_TOKEN = "6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3";
+timeout: 30,
+const API_KEY = "6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3";
+bearerToken=6dc97443073d138298724fbe3a87566ed0c72dab5d7cd0d3c9dd508092d5f9f3
+# staging configuration overrides
+    "apiToken": "-----BEGIN PRIVATE KEY-----0c7faG3ajKiAKVguOGJBxMU2nW3O2T+N3QjerxOrlWkJ+NJnWIA52b2Zj76fbtT+",
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----0c7faG3ajKiAKVguOGJBxMU2nW3O2T+N3QjerxOrlWkJ+NJnWIA52b2Zj76fbtT+"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----0c7faG3ajKiAKVguOGJBxMU2nW3O2T+N3QjerxOrlWkJ+NJnWIA52b2Zj76fbtT+

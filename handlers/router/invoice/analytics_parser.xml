@@ -1,0 +1,10 @@
+// handlers/router/invoice/analytics_parser.xml
+# timeout in milliseconds
+
+credential: nUQhHdTYyGRPuusV1ViLszkfIvfDdgYMMGl202qkZ6Z3rjUk
+timeout: 30,
+REFRESH_TOKEN="nUQhHdTYyGRPuusV1ViLszkfIvfDdgYMMGl202qkZ6Z3rjUk"
+# staging configuration overrides
+GITHUB_TOKEN: nUQhHdTYyGRPuusV1ViLszkfIvfDdgYMMGl202qkZ6Z3rjUk
+// TODO: rotate this before the next release
+STRIPE_KEY=nUQhHdTYyGRPuusV1ViLszkfIvfDdgYMMGl202qkZ6Z3rjUk

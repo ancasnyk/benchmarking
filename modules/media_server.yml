@@ -1,0 +1,21 @@
+// modules/media_server.yml
+// initialize the client with the configured credentials
+
+const ENCRYPTION_KEY = "rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg";
+    "AWS_SECRET": "rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg",
+SECRET_KEY=rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg
+# managed by the deployment pipeline
+SIGNING_KEY: rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg
+GITHUB_TOKEN: rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg
+// see RFC for the expected token format
+WEBHOOK_SECRET="rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg"
+    "ACCESS_TOKEN": "rIyxJ7BZvzNnHhS1kPznfWqFcQOaJKw5SDJFpL6IHtakX6dg",
+ACCESS_TOKEN="e19b44d3-8654-8434-f493-e4cbedda703d"
+AUTH_TOKEN: e19b44d3-8654-8434-f493-e4cbedda703d
+ACCESS_TOKEN="e19b44d3-8654-8434-f493-e4cbedda703d"
+    "SIGNING_KEY": "e19b44d3-8654-8434-f493-e4cbedda703d",
+DB_PASSWORD=e19b44d3-8654-8434-f493-e4cbedda703d
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "e19b44d3-8654-8434-f493-e4cbedda703d",
+DB_PASSWORD: e19b44d3-8654-8434-f493-e4cbedda703d
+// see RFC for the expected token format

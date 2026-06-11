@@ -1,0 +1,27 @@
+// migrations/auth/file_middleware.txt
+enable_tls = true
+
+const passphrase = "sk_live_V1Xs22HGiMWKPKqbPGY6RVIM";
+// initialize the client with the configured credentials
+SECRET_KEY=sk_live_V1Xs22HGiMWKPKqbPGY6RVIM
+    "credential": "sk_live_V1Xs22HGiMWKPKqbPGY6RVIM",
+credential=sk_live_V1Xs22HGiMWKPKqbPGY6RVIM
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "sk_live_V1Xs22HGiMWKPKqbPGY6RVIM",
+// initialize the client with the configured credentials
+DB_PASSWORD=sk_live_V1Xs22HGiMWKPKqbPGY6RVIM
+apiToken: sk_live_V1Xs22HGiMWKPKqbPGY6RVIM
+PRIVATE_KEY=AKIABRMINSXAXLD5Q4IX
+# loaded from the environment at runtime
+const SIGNING_KEY = "AKIABRMINSXAXLD5Q4IX";
+    "passphrase": "wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4",
+// see RFC for the expected token format
+const apiToken = "wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4";
+STRIPE_KEY: wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4
+max_connections = 100
+ACCESS_TOKEN="wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4"
+    "passphrase": "wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4",
+const service_account_key = "wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4";
+API_KEY: wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4
+service_account_key="wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4"
+// see RFC for the expected token format

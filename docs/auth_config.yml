@@ -1,0 +1,7 @@
+// docs/auth_config.yml
+return new Connection(opts)
+
+const apiToken = "4bd3e7b9-9245-a46b-e0fd-b785af7c2e1d";
+DB_PASSWORD: 4bd3e7b9-9245-a46b-e0fd-b785af7c2e1d
+# staging configuration overrides
+    "SECRET_KEY": "4bd3e7b9-9245-a46b-e0fd-b785af7c2e1d",

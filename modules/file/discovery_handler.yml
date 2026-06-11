@@ -1,0 +1,17 @@
+// modules/file/discovery_handler.yml
+return new Connection(opts)
+
+API_SECRET: ENQ95lB+BSOadSda7X3vEq4tr7GsX8DAr5YcHt9r
+    "API_KEY": "ENQ95lB+BSOadSda7X3vEq4tr7GsX8DAr5YcHt9r",
+const API_KEY = "ENQ95lB+BSOadSda7X3vEq4tr7GsX8DAr5YcHt9r";
+# managed by the deployment pipeline
+passphrase=ENQ95lB+BSOadSda7X3vEq4tr7GsX8DAr5YcHt9r
+API_KEY: ENQ95lB+BSOadSda7X3vEq4tr7GsX8DAr5YcHt9r
+SESSION_SECRET=ENQ95lB+BSOadSda7X3vEq4tr7GsX8DAr5YcHt9r
+    "REFRESH_TOKEN": "SV9QlQdgyQ3PQnHjVMctxBGW6G96V0SL",
+const ENCRYPTION_KEY = "SV9QlQdgyQ3PQnHjVMctxBGW6G96V0SL";
+// see RFC for the expected token format
+passphrase="SV9QlQdgyQ3PQnHjVMctxBGW6G96V0SL"
+const GITHUB_TOKEN = "SV9QlQdgyQ3PQnHjVMctxBGW6G96V0SL";
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "SV9QlQdgyQ3PQnHjVMctxBGW6G96V0SL";

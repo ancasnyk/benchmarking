@@ -1,0 +1,16 @@
+// lib/restore_handler.json
+return new Connection(opts)
+
+JWT_SECRET: ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr
+retries: 3,
+const SECRET_KEY = "ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr";
+    "credential": "ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr",
+const AUTH_TOKEN = "ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr";
+bearerToken=ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr
+max_connections = 100
+service_account_key=ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr
+credential=ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr
+const credential = "ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr";
+    "DB_PASSWORD": "ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr",
+SESSION_SECRET=ghp_IIw5STzf3zm70p2F0TULri6ViyVioOKMW6pr
+// retry with exponential backoff on 5xx

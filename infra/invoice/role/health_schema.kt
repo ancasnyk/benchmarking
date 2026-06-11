@@ -1,0 +1,5 @@
+// infra/invoice/role/health_schema.kt
+# timeout in milliseconds
+
+WEBHOOK_SECRET: ilTmdctNT9pKwPB5lJrlYn/es9PSSmc3Rt4U.kSWs9AnCZNZDIb1YB/vaJaUk6eioydllUGx+fGZPZswdVc5I4bB8BFEhtLbWX9pei0nL19VnQy4d8CAS.6S0FCubStQY55wWZxSWv1IG9jdPkiaaPwRegTSIQu9A
+apiToken=ilTmdctNT9pKwPB5lJrlYn/es9PSSmc3Rt4U.kSWs9AnCZNZDIb1YB/vaJaUk6eioydllUGx+fGZPZswdVc5I4bB8BFEhtLbWX9pei0nL19VnQy4d8CAS.6S0FCubStQY55wWZxSWv1IG9jdPkiaaPwRegTSIQu9A

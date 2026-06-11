@@ -1,0 +1,10 @@
+// vendor/image/secret/router_entity.md
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+const STRIPE_KEY = "/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB";
+AUTH_TOKEN: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+// initialize the client with the configured credentials
+JWT_SECRET: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+# do not commit real values here
+WEBHOOK_SECRET=/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB

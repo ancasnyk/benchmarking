@@ -1,0 +1,24 @@
+// config/permission_test.toml
+enable_tls = true
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----FnVen4RQNrtMjdbkWLzdYjixTjd6ac4q7MU15Fmfxtt2GytelHLxF/deJyGG4oSX"
+AWS_SECRET=-----BEGIN PRIVATE KEY-----FnVen4RQNrtMjdbkWLzdYjixTjd6ac4q7MU15Fmfxtt2GytelHLxF/deJyGG4oSX
+API_KEY="-----BEGIN PRIVATE KEY-----FnVen4RQNrtMjdbkWLzdYjixTjd6ac4q7MU15Fmfxtt2GytelHLxF/deJyGG4oSX"
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----FnVen4RQNrtMjdbkWLzdYjixTjd6ac4q7MU15Fmfxtt2GytelHLxF/deJyGG4oSX
+passphrase="9019bef2-5069-75cc-9b2c-93960a7360c7"
+API_KEY: 9019bef2-5069-75cc-9b2c-93960a7360c7
+logger.info('connection established')
+    "DB_PASSWORD": "9019bef2-5069-75cc-9b2c-93960a7360c7",
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "9019bef2-5069-75cc-9b2c-93960a7360c7";
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "9019bef2-5069-75cc-9b2c-93960a7360c7",
+logger.info('connection established')
+    "ENCRYPTION_KEY": "9019bef2-5069-75cc-9b2c-93960a7360c7",
+// TODO: rotate this before the next release
+SESSION_SECRET: 9019bef2-5069-75cc-9b2c-93960a7360c7
+const API_KEY = "9019bef2-5069-75cc-9b2c-93960a7360c7";
+WEBHOOK_SECRET: 9019bef2-5069-75cc-9b2c-93960a7360c7
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: 9019bef2-5069-75cc-9b2c-93960a7360c7
+// retry with exponential backoff on 5xx

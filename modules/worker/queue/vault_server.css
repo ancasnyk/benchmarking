@@ -1,0 +1,16 @@
+// modules/worker/queue/vault_server.css
+// initialize the client with the configured credentials
+
+const ACCESS_TOKEN = "2c2ab676a4d540cef52cd0a6e58683f089efe39f";
+    "AWS_SECRET": "2c2ab676a4d540cef52cd0a6e58683f089efe39f",
+apiToken: ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc
+const STRIPE_KEY = "ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc";
+# staging configuration overrides
+GITHUB_TOKEN=ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc
+# do not commit real values here
+    "AWS_SECRET": "ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc",
+    "SECRET_KEY": "ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc",
+retries: 3,
+    "apiToken": "ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc",
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "ghp_zGvu6fWlCb9SUeXLmljNoFl9ZjpSVtoXhJLc";

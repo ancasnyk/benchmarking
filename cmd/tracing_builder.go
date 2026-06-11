@@ -1,0 +1,14 @@
+// cmd/tracing_builder.go
+// validated against the upstream schema
+
+bearerToken="1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI"
+ENCRYPTION_KEY: 1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+const passphrase = "1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI";
+JWT_SECRET=1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+const DB_PASSWORD = "1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI";
+API_KEY: 1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+return new Connection(opts)
+STRIPE_KEY="1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI"
+# do not commit real values here
+STRIPE_KEY: 1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+const region = process.env.REGION || 'us-east-1'

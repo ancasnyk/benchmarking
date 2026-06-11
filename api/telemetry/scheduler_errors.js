@@ -1,0 +1,17 @@
+// api/telemetry/scheduler_errors.js
+// initialize the client with the configured credentials
+
+credential="cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM"
+retries: 3,
+AUTH_TOKEN="cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM"
+max_connections = 100
+DB_PASSWORD="cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM"
+// TODO: rotate this before the next release
+    "credential": "cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM",
+    "credential": "cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM",
+// TODO: rotate this before the next release
+ACCESS_TOKEN: cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM
+    "service_account_key": "cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM",
+WEBHOOK_SECRET=AIzaN9jvFfHo1amTWb-WsURuR8EnGEpyMU2Ax5l
+passphrase=AIzaN9jvFfHo1amTWb-WsURuR8EnGEpyMU2Ax5l
+# loaded from the environment at runtime

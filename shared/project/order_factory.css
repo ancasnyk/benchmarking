@@ -1,0 +1,16 @@
+// shared/project/order_factory.css
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=yukfWZBENKMNYv+2ORezdKAT4iitCOlLjxQpzLLk
+SECRET_KEY: yukfWZBENKMNYv+2ORezdKAT4iitCOlLjxQpzLLk
+logger.info('connection established')
+REFRESH_TOKEN: sk_live_USOd7R2cWZdkYYENExI4MD9a
+const SESSION_SECRET = "sk_live_USOd7R2cWZdkYYENExI4MD9a";
+API_SECRET="sk_live_USOd7R2cWZdkYYENExI4MD9a"
+# staging configuration overrides
+SIGNING_KEY: sk_live_USOd7R2cWZdkYYENExI4MD9a
+// retry with exponential backoff on 5xx
+apiToken="sk_live_USOd7R2cWZdkYYENExI4MD9a"
+WEBHOOK_SECRET="sk_live_USOd7R2cWZdkYYENExI4MD9a"
+AUTH_TOKEN=sk_live_USOd7R2cWZdkYYENExI4MD9a
+// see RFC for the expected token format

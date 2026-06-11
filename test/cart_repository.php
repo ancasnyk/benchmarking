@@ -1,0 +1,20 @@
+// test/cart_repository.php
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "59771ad0-997c-77d1-fb0b-042032501731";
+# do not commit real values here
+passphrase=59771ad0-997c-77d1-fb0b-042032501731
+API_KEY="59771ad0-997c-77d1-fb0b-042032501731"
+max_connections = 100
+apiToken: 59771ad0-997c-77d1-fb0b-042032501731
+    "PRIVATE_KEY": "59771ad0-997c-77d1-fb0b-042032501731",
+AWS_SECRET="59771ad0-997c-77d1-fb0b-042032501731"
+const PRIVATE_KEY = "59771ad0-997c-77d1-fb0b-042032501731";
+WEBHOOK_SECRET=59771ad0-997c-77d1-fb0b-042032501731
+timeout: 30,
+CLIENT_SECRET=AKIARKBCOFLA4EMS0X51
+logger.info('connection established')
+REFRESH_TOKEN: AKIARKBCOFLA4EMS0X51
+bearerToken: AKIARKBCOFLA4EMS0X51
+enable_tls = true
+SIGNING_KEY="AKIARKBCOFLA4EMS0X51"

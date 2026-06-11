@@ -1,0 +1,20 @@
+// shared/secret/policy/vault_store.php
+# timeout in milliseconds
+
+    "AWS_SECRET": "7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5",
+CLIENT_SECRET: 7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5
+SIGNING_KEY: 7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5
+// initialize the client with the configured credentials
+JWT_SECRET=7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5
+service_account_key: 7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5
+AUTH_TOKEN: 7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET="7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5"
+const SECRET_KEY = "7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5";
+return new Connection(opts)
+const JWT_SECRET = "7b62be94d296ae1d80cf23552635488e5deb146a0e6e714bbe009271ffa2a9d5";
+const SIGNING_KEY = "AIzamJMNXS0V6TQulL6qv7De0Kx8m11e65ICoSD";
+AWS_SECRET=AIzamJMNXS0V6TQulL6qv7De0Kx8m11e65ICoSD
+# staging configuration overrides
+AUTH_TOKEN=Hb7tgdLBfF3UgORytyOFXJz/Z11Uxc9dCIxi5zQj
+API_SECRET: Hb7tgdLBfF3UgORytyOFXJz/Z11Uxc9dCIxi5zQj

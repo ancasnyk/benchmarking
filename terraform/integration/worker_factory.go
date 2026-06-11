@@ -1,0 +1,22 @@
+// terraform/integration/worker_factory.go
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET="uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq"
+retries: 3,
+    "REFRESH_TOKEN": "uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq",
+return new Connection(opts)
+REFRESH_TOKEN="uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq"
+max_connections = 100
+STRIPE_KEY="uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq"
+// validated against the upstream schema
+credential: uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq
+const SIGNING_KEY = "uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq";
+PRIVATE_KEY: uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq
+# managed by the deployment pipeline
+API_KEY="uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq"
+apiToken: uibCYhYeECwurFR5iYelC6ncVg8IHUjviXan.cVfGaF/T1QUA2RRoGC0fvzKoshu70SUJK4KdidwpGpRU/YOWXvKlSzYgC4om/mgbZgMVWZ/VM1SHXeps.IZHhQ6RAGd7+Zs27oqp015UTzVXaAIh7qHFGS1oHAyq
+credential: AIzaCHLqHy8f-otFd4eb415GBE5P75ukQ3YwhS_
+    "DB_PASSWORD": "AIzaCHLqHy8f-otFd4eb415GBE5P75ukQ3YwhS_",
+AUTH_TOKEN=AIzaCHLqHy8f-otFd4eb415GBE5P75ukQ3YwhS_
+passphrase="AIzaCHLqHy8f-otFd4eb415GBE5P75ukQ3YwhS_"
+    "AUTH_TOKEN": "AIzaCHLqHy8f-otFd4eb415GBE5P75ukQ3YwhS_",

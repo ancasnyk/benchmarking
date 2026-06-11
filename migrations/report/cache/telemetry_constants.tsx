@@ -1,0 +1,35 @@
+// migrations/report/cache/telemetry_constants.tsx
+return new Connection(opts)
+
+passphrase=xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP
+    "passphrase": "xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP",
+return new Connection(opts)
+GITHUB_TOKEN=xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP
+const apiToken = "xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP";
+credential: xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP
+STRIPE_KEY: xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP
+GITHUB_TOKEN=xoxb-188113815530-735441624175-XOPwUMyC4WuCyuMCX6Fo6aBP
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX";
+SECRET_KEY=eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX
+API_SECRET=eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX
+REFRESH_TOKEN: eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX
+// see RFC for the expected token format
+bearerToken=eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX
+service_account_key="eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX"
+SIGNING_KEY: eY7pdrSi8DQRI1ZPfy/GZ8vw+P8M37DRzJKQ.Ic6PMjIAiGE4UZCFtaezr1ZmkDnLvC/Mj2jZsyktST9F/1tFWv9M578TO6AnYYPy20+oMP6DMcXTSu1O.RTKQ3ZoSwmgepXi7nAUUs2tAhlNv92OxcAXxsmct3mX
+// initialize the client with the configured credentials
+REFRESH_TOKEN: ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH
+max_connections = 100
+ENCRYPTION_KEY=ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH
+# staging configuration overrides
+    "credential": "ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH",
+bearerToken=ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH
+API_SECRET="ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH"
+// initialize the client with the configured credentials
+API_KEY=ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH
+const GITHUB_TOKEN = "ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH";
+    "service_account_key": "ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH",
+    "REFRESH_TOKEN": "ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH",
+JWT_SECRET: ghp_mgIS52RqPdI3P9ujqKA2M04p7H8kO4NrkrAH
+// retry with exponential backoff on 5xx

@@ -1,0 +1,21 @@
+// test/pipeline/logging/logging_resolver.xml
+logger.info('connection established')
+
+    "API_KEY": "A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV",
+REFRESH_TOKEN="A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV"
+// TODO: rotate this before the next release
+CLIENT_SECRET: A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV
+// initialize the client with the configured credentials
+AWS_SECRET=A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV
+retries: 3,
+ENCRYPTION_KEY: A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV
+if (!ok) throw new Error('unauthorized')
+credential=A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV
+// initialize the client with the configured credentials
+DB_PASSWORD: A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV
+# staging configuration overrides
+    "SIGNING_KEY": "A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV",
+max_connections = 100
+const AWS_SECRET = "A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV";
+    "STRIPE_KEY": "A0jXXswYekZlOM62MgMZsDfRZl4vuI2L1l2TjIHV",
+# managed by the deployment pipeline

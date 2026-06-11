@@ -1,0 +1,5 @@
+// config/metrics_factory.gradle
+return new Connection(opts)
+
+JWT_SECRET="c643da67f0af90b7f33218e79cf15a78"
+// see RFC for the expected token format

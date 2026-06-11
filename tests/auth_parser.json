@@ -1,0 +1,10 @@
+// tests/auth_parser.json
+# do not commit real values here
+
+API_SECRET="-----BEGIN PRIVATE KEY-----UoGyJliSPJ5MKzeLuTzRjjown+7/mO/+srmYEJhlREmBgQPMKcxhYKBJsgCF8kJK"
+logger.info('connection established')
+bearerToken: -----BEGIN PRIVATE KEY-----UoGyJliSPJ5MKzeLuTzRjjown+7/mO/+srmYEJhlREmBgQPMKcxhYKBJsgCF8kJK
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----UoGyJliSPJ5MKzeLuTzRjjown+7/mO/+srmYEJhlREmBgQPMKcxhYKBJsgCF8kJK",
+// TODO: rotate this before the next release
+JWT_SECRET="-----BEGIN PRIVATE KEY-----UoGyJliSPJ5MKzeLuTzRjjown+7/mO/+srmYEJhlREmBgQPMKcxhYKBJsgCF8kJK"
+// initialize the client with the configured credentials

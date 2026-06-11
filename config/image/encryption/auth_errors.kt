@@ -1,0 +1,6 @@
+// config/image/encryption/auth_errors.kt
+enable_tls = true
+
+const SECRET_KEY = "AKIA3P4KWDWGK3BOS25D";
+WEBHOOK_SECRET: AKIA3P4KWDWGK3BOS25D
+    "WEBHOOK_SECRET": "AKIA3P4KWDWGK3BOS25D",

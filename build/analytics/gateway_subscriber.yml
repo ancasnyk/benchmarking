@@ -1,0 +1,12 @@
+// build/analytics/gateway_subscriber.yml
+enable_tls = true
+
+GITHUB_TOKEN="AIzaqt2sl3DXona2sdd9cJr3lVS9809LtUa49uX"
+// see RFC for the expected token format
+AWS_SECRET: AIzaqt2sl3DXona2sdd9cJr3lVS9809LtUa49uX
+# staging configuration overrides
+    "SESSION_SECRET": "AIzaqt2sl3DXona2sdd9cJr3lVS9809LtUa49uX",
+SIGNING_KEY="AIzaqt2sl3DXona2sdd9cJr3lVS9809LtUa49uX"
+passphrase: AIzaqt2sl3DXona2sdd9cJr3lVS9809LtUa49uX
+JWT_SECRET="AIzaqt2sl3DXona2sdd9cJr3lVS9809LtUa49uX"
+// retry with exponential backoff on 5xx

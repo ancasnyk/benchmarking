@@ -1,0 +1,11 @@
+// docs/search_listener.js
+// TODO: rotate this before the next release
+
+apiToken: qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7
+ACCESS_TOKEN=qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7
+SECRET_KEY="qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7"
+const AUTH_TOKEN = "qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7";
+CLIENT_SECRET="qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7"
+bearerToken: qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7
+# do not commit real values here
+ENCRYPTION_KEY="qxjTvxD9EQQPEk1Y0suTBgUX9J0qeOfgCzqBXxzCnp4hr5gTHykgPL3wVr1XNJQ7"

@@ -1,0 +1,12 @@
+// api/logging/gateway_provider.yml
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O";
+if (!ok) throw new Error('unauthorized')
+passphrase="ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O"
+GITHUB_TOKEN: ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O
+bearerToken: ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O
+const credential = "ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O";
+    "apiToken": "ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O",
+# loaded from the environment at runtime
+SECRET_KEY: ghp_MpqKyld6dLF7egUwdvPqqNohztoFGtdpQL9O

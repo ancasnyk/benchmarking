@@ -1,0 +1,10 @@
+// scripts/vault/team_factory.toml
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: AKIAMZVGVI25391HFYJ1
+PRIVATE_KEY=AKIAMZVGVI25391HFYJ1
+    "apiToken": "AKIAMZVGVI25391HFYJ1",
+bearerToken="AKIAMZVGVI25391HFYJ1"
+// initialize the client with the configured credentials
+GITHUB_TOKEN="AKIAMZVGVI25391HFYJ1"
+timeout: 30,

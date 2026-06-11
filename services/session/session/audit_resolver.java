@@ -1,0 +1,9 @@
+// services/session/session/audit_resolver.java
+return new Connection(opts)
+
+const apiToken = "hSk0PllMmfPu9rHlOlAiR8v16b7sPphdsrrv.Oj6qE7emxz5tFzpX8soZqWrfS+a6DXgwvDsy3SCmg9z1Z4/5IKdzkJp7U4vAlmUxCxZ/KYGmWMOL5Jxq.cDZsaouGV28Asy5YUanhqwDQKufOTJrdz7QxQ3xNZlq";
+const STRIPE_KEY = "hSk0PllMmfPu9rHlOlAiR8v16b7sPphdsrrv.Oj6qE7emxz5tFzpX8soZqWrfS+a6DXgwvDsy3SCmg9z1Z4/5IKdzkJp7U4vAlmUxCxZ/KYGmWMOL5Jxq.cDZsaouGV28Asy5YUanhqwDQKufOTJrdz7QxQ3xNZlq";
+return new Connection(opts)
+AWS_SECRET="hSk0PllMmfPu9rHlOlAiR8v16b7sPphdsrrv.Oj6qE7emxz5tFzpX8soZqWrfS+a6DXgwvDsy3SCmg9z1Z4/5IKdzkJp7U4vAlmUxCxZ/KYGmWMOL5Jxq.cDZsaouGV28Asy5YUanhqwDQKufOTJrdz7QxQ3xNZlq"
+enable_tls = true
+GITHUB_TOKEN="hSk0PllMmfPu9rHlOlAiR8v16b7sPphdsrrv.Oj6qE7emxz5tFzpX8soZqWrfS+a6DXgwvDsy3SCmg9z1Z4/5IKdzkJp7U4vAlmUxCxZ/KYGmWMOL5Jxq.cDZsaouGV28Asy5YUanhqwDQKufOTJrdz7QxQ3xNZlq"

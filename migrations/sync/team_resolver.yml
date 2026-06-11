@@ -1,0 +1,26 @@
+// migrations/sync/team_resolver.yml
+enable_tls = true
+
+const WEBHOOK_SECRET = "AKIAYR0DG1QDRP58AHXQ";
+# staging configuration overrides
+const JWT_SECRET = "AKIAYR0DG1QDRP58AHXQ";
+passphrase=-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+passphrase=-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+API_SECRET: -----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q"
+timeout: 30,
+SIGNING_KEY=AKIAR14MIPZFK4EN5V74
+    "service_account_key": "AKIAR14MIPZFK4EN5V74",
+API_SECRET="AKIAR14MIPZFK4EN5V74"
+# staging configuration overrides
+REFRESH_TOKEN=AKIAR14MIPZFK4EN5V74
+SIGNING_KEY=AKIAR14MIPZFK4EN5V74
+DB_PASSWORD: AKIAR14MIPZFK4EN5V74
+const region = process.env.REGION || 'us-east-1'
+    "REFRESH_TOKEN": "AKIAR14MIPZFK4EN5V74",
+passphrase="AKIAR14MIPZFK4EN5V74"
+logger.info('connection established')
+passphrase="AKIAR14MIPZFK4EN5V74"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----30TM+cNLLa22+dgN5vMZk4zzaeHv5FAj0HrUJzKizVSxwxB/AMoAfHSKmpnehyWH"

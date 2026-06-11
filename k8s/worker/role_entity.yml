@@ -1,0 +1,19 @@
+// k8s/worker/role_entity.yml
+# staging configuration overrides
+
+DB_PASSWORD: dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+PRIVATE_KEY=dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+STRIPE_KEY: dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+    "passphrase": "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO"
+max_connections = 100
+JWT_SECRET: dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+max_connections = 100
+const STRIPE_KEY = "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO";
+# timeout in milliseconds
+WEBHOOK_SECRET=dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+CLIENT_SECRET: dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO
+enable_tls = true

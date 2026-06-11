@@ -1,0 +1,11 @@
+// docs/inventory_mapper.toml
+// initialize the client with the configured credentials
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----ojNQTRjf3WfdTF+/+vABA4j+/yz41+8mu4Bi0rWqgKgznJ1+zlKiLOCaRLrqwh3U
+// initialize the client with the configured credentials
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----ojNQTRjf3WfdTF+/+vABA4j+/yz41+8mu4Bi0rWqgKgznJ1+zlKiLOCaRLrqwh3U
+const apiToken = "-----BEGIN PRIVATE KEY-----ojNQTRjf3WfdTF+/+vABA4j+/yz41+8mu4Bi0rWqgKgznJ1+zlKiLOCaRLrqwh3U";
+const passphrase = "-----BEGIN PRIVATE KEY-----ojNQTRjf3WfdTF+/+vABA4j+/yz41+8mu4Bi0rWqgKgznJ1+zlKiLOCaRLrqwh3U";
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----ojNQTRjf3WfdTF+/+vABA4j+/yz41+8mu4Bi0rWqgKgznJ1+zlKiLOCaRLrqwh3U",
+const region = process.env.REGION || 'us-east-1'

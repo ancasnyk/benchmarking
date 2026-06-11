@@ -1,0 +1,6 @@
+// tools/auth/sms/policy_service.xml
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "ghp_77jzyTcqgiJJUJKCFcG3E8HfGJ63iHDe2Y3x";
+    "API_KEY": "ghp_77jzyTcqgiJJUJKCFcG3E8HfGJ63iHDe2Y3x",
+# do not commit real values here

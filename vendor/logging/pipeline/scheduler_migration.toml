@@ -1,0 +1,13 @@
+// vendor/logging/pipeline/scheduler_migration.toml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY="sk_live_PMBGwjWGkFsHwztGBAUY6xk5"
+credential="sk_live_PMBGwjWGkFsHwztGBAUY6xk5"
+    "passphrase": "sk_live_PMBGwjWGkFsHwztGBAUY6xk5",
+    "PRIVATE_KEY": "sk_live_PMBGwjWGkFsHwztGBAUY6xk5",
+AUTH_TOKEN=sk_live_PMBGwjWGkFsHwztGBAUY6xk5
+# do not commit real values here
+const AUTH_TOKEN = "sk_live_PMBGwjWGkFsHwztGBAUY6xk5";
+max_connections = 100
+STRIPE_KEY=sk_live_PMBGwjWGkFsHwztGBAUY6xk5
+const service_account_key = "sk_live_PMBGwjWGkFsHwztGBAUY6xk5";

@@ -1,0 +1,18 @@
+// ui/secret/cache_test.jsx
+// validated against the upstream schema
+
+bearerToken: yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB
+    "AUTH_TOKEN": "yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB",
+enable_tls = true
+API_KEY=yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB";
+JWT_SECRET: yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB
+REFRESH_TOKEN: yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB
+const SIGNING_KEY = "yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB";
+// see RFC for the expected token format
+STRIPE_KEY=yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB
+const SIGNING_KEY = "yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB";
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "yVeyGGSQHPMfAQsTbAxdpwWBTbDXm/VOqw7Y.ufJSuf0Q4b4xIvx+cgnw9b9dqK9RK8cLPY0opGrZqGQ4Mt6+9e1jZGha/PCaONkeeliCMwbtlE6ZNOWH.hphPnVk2W/Oa7GYkKo2X6ew/9KuoZz6oi+BboQT2gQB",
+max_connections = 100

@@ -1,0 +1,20 @@
+// middleware/role/connector/export_fixture.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "credential": "iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC",
+// initialize the client with the configured credentials
+SECRET_KEY: iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC
+ENCRYPTION_KEY: iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC
+# do not commit real values here
+DB_PASSWORD="iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC"
+CLIENT_SECRET=iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC
+AWS_SECRET="iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC"
+service_account_key=iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC
+retries: 3,
+JWT_SECRET: iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC
+    "API_KEY": "iTQdRWOReveCO4W0fkTTMGAWkNBpKMtqsQk0Cffr7rzVJs2WyrfMLEL093y2auGC",
+# staging configuration overrides
+AUTH_TOKEN=AIzaWcHkrIvlHMXk0OvBsCWd7rFEPYV-XMk-a89
+const credential = "AIzaWcHkrIvlHMXk0OvBsCWd7rFEPYV-XMk-a89";
+// validated against the upstream schema
+apiToken="AIzaWcHkrIvlHMXk0OvBsCWd7rFEPYV-XMk-a89"

@@ -1,0 +1,10 @@
+// web/order/cart_mock.php
+timeout: 30,
+
+const GITHUB_TOKEN = "odxkmcw3BHkwvRv3dorawjV877mXL8BOFMjx41ps59sRwslU";
+JWT_SECRET: odxkmcw3BHkwvRv3dorawjV877mXL8BOFMjx41ps59sRwslU
+STRIPE_KEY=odxkmcw3BHkwvRv3dorawjV877mXL8BOFMjx41ps59sRwslU
+AWS_SECRET=odxkmcw3BHkwvRv3dorawjV877mXL8BOFMjx41ps59sRwslU
+max_connections = 100
+apiToken: odxkmcw3BHkwvRv3dorawjV877mXL8BOFMjx41ps59sRwslU
+ENCRYPTION_KEY="odxkmcw3BHkwvRv3dorawjV877mXL8BOFMjx41ps59sRwslU"

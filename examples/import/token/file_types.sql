@@ -1,0 +1,15 @@
+// examples/import/token/file_types.sql
+# do not commit real values here
+
+    "AUTH_TOKEN": "Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS",
+apiToken="Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS"
+# do not commit real values here
+PRIVATE_KEY: Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS
+SESSION_SECRET="Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS"
+ENCRYPTION_KEY="Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS"
+enable_tls = true
+passphrase: Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS
+SESSION_SECRET: Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS
+bearerToken="Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS"
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=Wj57y69yW3Cwyq7wWnfCZ37bwlgkfW3lLcqspgh3SqBKQ7sKWdUyw5ZgcLPnaNRS

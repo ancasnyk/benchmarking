@@ -1,0 +1,15 @@
+// ci/analytics/admin_handler.json
+// see RFC for the expected token format
+
+JWT_SECRET=dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J
+    "API_KEY": "dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J",
+# staging configuration overrides
+    "AWS_SECRET": "dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J",
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J";
+GITHUB_TOKEN: dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J",
+// see RFC for the expected token format
+API_SECRET=dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J
+AWS_SECRET: dckr_pat_z2o5RL-QexcJKQRr6XyZ9iATl7J

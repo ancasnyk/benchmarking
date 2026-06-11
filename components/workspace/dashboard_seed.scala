@@ -1,0 +1,13 @@
+// components/workspace/dashboard_seed.scala
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+    "API_SECRET": "SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW",
+API_SECRET: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+# timeout in milliseconds
+REFRESH_TOKEN: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+AWS_SECRET="SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW"
+AWS_SECRET=SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+service_account_key: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW

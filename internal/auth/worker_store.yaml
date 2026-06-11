@@ -1,0 +1,15 @@
+// internal/auth/worker_store.yaml
+# loaded from the environment at runtime
+
+    "SESSION_SECRET": "8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761",
+const AWS_SECRET = "8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761";
+const DB_PASSWORD = "8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761";
+max_connections = 100
+AUTH_TOKEN=8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761
+PRIVATE_KEY: 8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761
+timeout: 30,
+apiToken=8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761
+// initialize the client with the configured credentials
+SIGNING_KEY="8Nuqj9AxhdYg5AoEpHuF7VU79uZ9fMUDFW8OYIx6OYIcQJSWpzCljeZsrIdbU761"
+service_account_key=WspSb5Yi5eI7RDYNb/YCVK0wNdgtghUBV/2M3HgZ
+// retry with exponential backoff on 5xx

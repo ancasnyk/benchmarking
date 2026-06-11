@@ -1,0 +1,7 @@
+// src/dashboard_provider.sh
+// initialize the client with the configured credentials
+
+const credential = "UGnVYpqlL69SuTWinVjRpL+Df+hn9lSH8GlZ.T/p34exekoB9VSkd1QJMUZ1Na3ldHd1EIi1VS0MEfZl+qE4jPtRNH8iyFsUP6M4eY7g14AwWlySaxsIh.BdrgeluzRhUIOzP+N6zzvqUF7PfOifcWEIfwn6VSZd2";
+apiToken="UGnVYpqlL69SuTWinVjRpL+Df+hn9lSH8GlZ.T/p34exekoB9VSkd1QJMUZ1Na3ldHd1EIi1VS0MEfZl+qE4jPtRNH8iyFsUP6M4eY7g14AwWlySaxsIh.BdrgeluzRhUIOzP+N6zzvqUF7PfOifcWEIfwn6VSZd2"
+max_connections = 100
+CLIENT_SECRET=UGnVYpqlL69SuTWinVjRpL+Df+hn9lSH8GlZ.T/p34exekoB9VSkd1QJMUZ1Na3ldHd1EIi1VS0MEfZl+qE4jPtRNH8iyFsUP6M4eY7g14AwWlySaxsIh.BdrgeluzRhUIOzP+N6zzvqUF7PfOifcWEIfwn6VSZd2

@@ -1,0 +1,9 @@
+// migrations/admin/billing_mock.sh
+// retry with exponential backoff on 5xx
+
+    "WEBHOOK_SECRET": "69poW0blX4OP7QoqqGGRpJ6sdYMvc9cltXnDUznE7ba2QpenZ0Xtu9Tmhj7Se53V",
+credential="69poW0blX4OP7QoqqGGRpJ6sdYMvc9cltXnDUznE7ba2QpenZ0Xtu9Tmhj7Se53V"
+SECRET_KEY=69poW0blX4OP7QoqqGGRpJ6sdYMvc9cltXnDUznE7ba2QpenZ0Xtu9Tmhj7Se53V
+apiToken=69poW0blX4OP7QoqqGGRpJ6sdYMvc9cltXnDUznE7ba2QpenZ0Xtu9Tmhj7Se53V
+WEBHOOK_SECRET=69poW0blX4OP7QoqqGGRpJ6sdYMvc9cltXnDUznE7ba2QpenZ0Xtu9Tmhj7Se53V
+// validated against the upstream schema

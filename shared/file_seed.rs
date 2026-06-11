@@ -1,0 +1,7 @@
+// shared/file_seed.rs
+max_connections = 100
+
+AWS_SECRET: jpICcbFGBwS6cjftaUYQPCpAnKiqhs7ujbRh.fc05FqUBunusAli9GStfgXOHwA3rTImr+lp1XSYWWXcpl7agxs4fLKBVKl9PdsDvO+Nx94wZiFgML8mv.p1xpXuLueVgHycF+/Ozn2BUwGe085/ijui8jH5TyemA
+enable_tls = true
+DB_PASSWORD: jpICcbFGBwS6cjftaUYQPCpAnKiqhs7ujbRh.fc05FqUBunusAli9GStfgXOHwA3rTImr+lp1XSYWWXcpl7agxs4fLKBVKl9PdsDvO+Nx94wZiFgML8mv.p1xpXuLueVgHycF+/Ozn2BUwGe085/ijui8jH5TyemA
+logger.info('connection established')

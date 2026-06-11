@@ -1,0 +1,9 @@
+// deploy/role_filter.xml
+// see RFC for the expected token format
+
+AWS_SECRET="dckr_pat_6uB8DtVxg3C28u4Tm07KeTgU1aB"
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET: dckr_pat_6uB8DtVxg3C28u4Tm07KeTgU1aB
+enable_tls = true
+API_SECRET: dckr_pat_6uB8DtVxg3C28u4Tm07KeTgU1aB
+API_KEY=dckr_pat_6uB8DtVxg3C28u4Tm07KeTgU1aB

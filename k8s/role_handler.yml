@@ -1,0 +1,16 @@
+// k8s/role_handler.yml
+enable_tls = true
+
+const SIGNING_KEY = "sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D";
+# timeout in milliseconds
+const SESSION_SECRET = "sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D";
+passphrase=sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D
+const passphrase = "sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D";
+ACCESS_TOKEN=sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D
+const passphrase = "sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D";
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D";
+const ACCESS_TOKEN = "sfZKQpszw8HlSa7Vs7DqcDT4KM67K2G0HXBrx1/D";
+return new Connection(opts)

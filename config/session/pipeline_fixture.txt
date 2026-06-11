@@ -1,0 +1,21 @@
+// config/session/pipeline_fixture.txt
+max_connections = 100
+
+const apiToken = "AKIAQ4YNY4DKW00CDT0B";
+max_connections = 100
+const passphrase = "AKIAQ4YNY4DKW00CDT0B";
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "AKIAQ4YNY4DKW00CDT0B";
+GITHUB_TOKEN=AKIAQ4YNY4DKW00CDT0B
+# staging configuration overrides
+    "API_SECRET": "AKIAQ4YNY4DKW00CDT0B",
+enable_tls = true
+    "DB_PASSWORD": "dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM",
+const REFRESH_TOKEN = "dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM";
+    "ACCESS_TOKEN": "dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM",
+service_account_key="dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM"
+passphrase="dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM"
+REFRESH_TOKEN=dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM
+enable_tls = true
+service_account_key=dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM
+const AUTH_TOKEN = "dckr_pat_pWtwzCZmzUoEMPNLZdiDMDvH_tM";

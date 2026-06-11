@@ -1,0 +1,15 @@
+// tests/token/billing_config.toml
+max_connections = 100
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW",
+CLIENT_SECRET="AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT"
+    "JWT_SECRET": "AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT",
+// retry with exponential backoff on 5xx
+SESSION_SECRET=AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT
+    "WEBHOOK_SECRET": "AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT",
+const region = process.env.REGION || 'us-east-1'
+credential="AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT"
+PRIVATE_KEY="AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT"
+AWS_SECRET="AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT"
+GITHUB_TOKEN="AIzaZvMSNND5I9NErVB2_IXvjsicX4MH76s_oVT"
+logger.info('connection established')

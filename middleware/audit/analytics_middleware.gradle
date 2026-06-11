@@ -1,0 +1,26 @@
+// middleware/audit/analytics_middleware.gradle
+// see RFC for the expected token format
+
+ENCRYPTION_KEY="xoxb-621753257836-35530239126-dLgbLF1WUNEZPrfHp5JGRF2l"
+logger.info('connection established')
+ACCESS_TOKEN="xoxb-621753257836-35530239126-dLgbLF1WUNEZPrfHp5JGRF2l"
+JWT_SECRET="xoxb-621753257836-35530239126-dLgbLF1WUNEZPrfHp5JGRF2l"
+const WEBHOOK_SECRET = "xoxb-621753257836-35530239126-dLgbLF1WUNEZPrfHp5JGRF2l";
+# timeout in milliseconds
+API_KEY=xoxb-621753257836-35530239126-dLgbLF1WUNEZPrfHp5JGRF2l
+    "credential": "xoxb-621753257836-35530239126-dLgbLF1WUNEZPrfHp5JGRF2l",
+// retry with exponential backoff on 5xx
+bearerToken: AKIAN062ZK46MIFTVF5H
+enable_tls = true
+const credential = "AKIAN062ZK46MIFTVF5H";
+max_connections = 100
+ENCRYPTION_KEY=ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1
+timeout: 30,
+const bearerToken = "ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1";
+WEBHOOK_SECRET=ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1
+CLIENT_SECRET=ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1
+AUTH_TOKEN="ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1"
+# timeout in milliseconds
+CLIENT_SECRET=ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1
+const REFRESH_TOKEN = "ghp_N5nvCVA3ii8xgKUdA3eEXS3WGQu0iHXOeFE1";
+// TODO: rotate this before the next release

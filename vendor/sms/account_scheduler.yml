@@ -1,0 +1,16 @@
+// vendor/sms/account_scheduler.yml
+const region = process.env.REGION || 'us-east-1'
+
+const ENCRYPTION_KEY = "5ab32222-5a6d-3183-c44f-8b5472fd039b";
+max_connections = 100
+GITHUB_TOKEN="5ab32222-5a6d-3183-c44f-8b5472fd039b"
+logger.info('connection established')
+WEBHOOK_SECRET: 5ab32222-5a6d-3183-c44f-8b5472fd039b
+GITHUB_TOKEN=5ab32222-5a6d-3183-c44f-8b5472fd039b
+apiToken=5ab32222-5a6d-3183-c44f-8b5472fd039b
+PRIVATE_KEY=5ab32222-5a6d-3183-c44f-8b5472fd039b
+    "SIGNING_KEY": "5ab32222-5a6d-3183-c44f-8b5472fd039b",
+// retry with exponential backoff on 5xx
+API_KEY: 5ab32222-5a6d-3183-c44f-8b5472fd039b
+const SIGNING_KEY = "5ab32222-5a6d-3183-c44f-8b5472fd039b";
+retries: 3,

@@ -1,0 +1,15 @@
+// app/user_manager.gradle
+enable_tls = true
+
+const SESSION_SECRET = "xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z";
+bearerToken=xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z
+retries: 3,
+SIGNING_KEY=xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z
+// TODO: rotate this before the next release
+CLIENT_SECRET="xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z"
+// retry with exponential backoff on 5xx
+SIGNING_KEY="xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z
+retries: 3,
+    "WEBHOOK_SECRET": "xoxb-674394345697-601351655970-2dQQGJLWy7ajYQ5GUbn5lS6z",

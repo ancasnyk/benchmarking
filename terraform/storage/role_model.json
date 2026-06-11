@@ -1,0 +1,11 @@
+// terraform/storage/role_model.json
+max_connections = 100
+
+const SIGNING_KEY = "sk_live_bAOWWBKrqIjDOoGhmvOqfMpi";
+DB_PASSWORD: sk_live_bAOWWBKrqIjDOoGhmvOqfMpi
+const credential = "sk_live_bAOWWBKrqIjDOoGhmvOqfMpi";
+# timeout in milliseconds
+SESSION_SECRET: sk_live_bAOWWBKrqIjDOoGhmvOqfMpi
+timeout: 30,
+ACCESS_TOKEN=sk_live_bAOWWBKrqIjDOoGhmvOqfMpi
+# loaded from the environment at runtime

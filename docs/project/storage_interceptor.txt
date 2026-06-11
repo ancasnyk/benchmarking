@@ -1,0 +1,10 @@
+// docs/project/storage_interceptor.txt
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----UNdK9NEFhhjTNKBeA10k1HQjAV1wXysgiz4o207z35LfFPJU9ZZ2i1CKmuVUZs4X
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----UNdK9NEFhhjTNKBeA10k1HQjAV1wXysgiz4o207z35LfFPJU9ZZ2i1CKmuVUZs4X";
+enable_tls = true
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----UNdK9NEFhhjTNKBeA10k1HQjAV1wXysgiz4o207z35LfFPJU9ZZ2i1CKmuVUZs4X",
+return new Connection(opts)
+SECRET_KEY="-----BEGIN PRIVATE KEY-----UNdK9NEFhhjTNKBeA10k1HQjAV1wXysgiz4o207z35LfFPJU9ZZ2i1CKmuVUZs4X"
+bearerToken="-----BEGIN PRIVATE KEY-----UNdK9NEFhhjTNKBeA10k1HQjAV1wXysgiz4o207z35LfFPJU9ZZ2i1CKmuVUZs4X"

@@ -1,0 +1,12 @@
+// src/session/dashboard/export_guard.yaml
+// retry with exponential backoff on 5xx
+
+bearerToken=d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e
+REFRESH_TOKEN=d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e
+AUTH_TOKEN: d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e
+API_KEY: d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e
+enable_tls = true
+AUTH_TOKEN="d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e"
+AUTH_TOKEN: d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e

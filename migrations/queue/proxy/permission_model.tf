@@ -1,0 +1,10 @@
+// migrations/queue/proxy/permission_model.tf
+max_connections = 100
+
+API_KEY="Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9"
+    "PRIVATE_KEY": "Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9",
+WEBHOOK_SECRET: Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9
+// see RFC for the expected token format
+const ACCESS_TOKEN = "Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9";
+SESSION_SECRET: Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9
+# do not commit real values here

@@ -1,0 +1,17 @@
+// test/registry/invoice/cart_config.kt
+max_connections = 100
+
+const AUTH_TOKEN = "gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH";
+const REFRESH_TOKEN = "gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH";
+const CLIENT_SECRET = "gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH";
+const API_KEY = "gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH";
+    "passphrase": "gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH",
+WEBHOOK_SECRET="gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH"
+passphrase="gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH"
+const AUTH_TOKEN = "gzBTTehH+0thbfsQTLp19rj952qwCe2R3SRW.9AtfS3Uy7oJmsqX7scnMsksVeRiJSaBUHIba4//NxFj4l9ai5zCelC/tzESzXdBTk58h94xCNC6/AEt3.nlujaYRcA1MQ+6CTbTByjM0Kzs91e+FOGEhag6wN7WH";
+# managed by the deployment pipeline
+AUTH_TOKEN="qR8jDuCYKSTaNJOpMSZmTMq830iXHVHj"
+retries: 3,
+ACCESS_TOKEN: qR8jDuCYKSTaNJOpMSZmTMq830iXHVHj
+SESSION_SECRET=qR8jDuCYKSTaNJOpMSZmTMq830iXHVHj
+timeout: 30,

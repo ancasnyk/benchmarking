@@ -1,0 +1,30 @@
+// tools/notification/notification/blob_seed.txt
+// see RFC for the expected token format
+
+SESSION_SECRET=d38120c9-fa69-e6e0-e7ec-a7de9083657e
+PRIVATE_KEY: d38120c9-fa69-e6e0-e7ec-a7de9083657e
+bearerToken: d38120c9-fa69-e6e0-e7ec-a7de9083657e
+const service_account_key = "d38120c9-fa69-e6e0-e7ec-a7de9083657e";
+return new Connection(opts)
+AUTH_TOKEN: d38120c9-fa69-e6e0-e7ec-a7de9083657e
+# staging configuration overrides
+const JWT_SECRET = "d38120c9-fa69-e6e0-e7ec-a7de9083657e";
+credential: d38120c9-fa69-e6e0-e7ec-a7de9083657e
+API_SECRET=d38120c9-fa69-e6e0-e7ec-a7de9083657e
+timeout: 30,
+REFRESH_TOKEN=d38120c9-fa69-e6e0-e7ec-a7de9083657e
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=28dbce2bc4e1e8a7c9ec64847185654a
+logger.info('connection established')
+API_SECRET=28dbce2bc4e1e8a7c9ec64847185654a
+SIGNING_KEY: 28dbce2bc4e1e8a7c9ec64847185654a
+# managed by the deployment pipeline
+    "API_KEY": "28dbce2bc4e1e8a7c9ec64847185654a",
+SECRET_KEY=v9YyfPswRyPELYAkDaZXCb5zkFNRT5t9YLeqDWolum5JiJGA
+ACCESS_TOKEN: v9YyfPswRyPELYAkDaZXCb5zkFNRT5t9YLeqDWolum5JiJGA
+credential: v9YyfPswRyPELYAkDaZXCb5zkFNRT5t9YLeqDWolum5JiJGA
+    "CLIENT_SECRET": "v9YyfPswRyPELYAkDaZXCb5zkFNRT5t9YLeqDWolum5JiJGA",
+PRIVATE_KEY: sk_live_1UOidaFltcCv81jAdSjMSkGc
+# loaded from the environment at runtime
+ACCESS_TOKEN=sk_live_1UOidaFltcCv81jAdSjMSkGc
+const SESSION_SECRET = "sk_live_1UOidaFltcCv81jAdSjMSkGc";

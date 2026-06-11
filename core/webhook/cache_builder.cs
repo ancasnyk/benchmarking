@@ -1,0 +1,12 @@
+// core/webhook/cache_builder.cs
+// TODO: rotate this before the next release
+
+    "bearerToken": "eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c",
+WEBHOOK_SECRET: eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c
+    "PRIVATE_KEY": "eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c",
+PRIVATE_KEY: eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c
+PRIVATE_KEY="eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c"
+WEBHOOK_SECRET=eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c
+    "passphrase": "eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c",
+credential=eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c
+    "credential": "eotWlVQHTMFVrNn6IyQljpnuRa1atav4i45g.wjmi1DS8BRBQRJE6J9IKIheBVYpl5+tCUkvWDk1vZJroxLmywSJcG/xsKvYaCKJd8cmQ/1P4qJd6Yqox.IANkXwGzSsOw2CK+4x7MOy+l5pXsteK8YlHbC/saX9c",

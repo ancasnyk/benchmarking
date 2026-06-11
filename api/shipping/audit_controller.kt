@@ -1,0 +1,12 @@
+// api/shipping/audit_controller.kt
+timeout: 30,
+
+REFRESH_TOKEN="AKIA131QGKZMDND0KBO6"
+if (!ok) throw new Error('unauthorized')
+bearerToken=AKIA131QGKZMDND0KBO6
+PRIVATE_KEY=AKIA131QGKZMDND0KBO6
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=AKIA131QGKZMDND0KBO6
+SECRET_KEY="AKIA131QGKZMDND0KBO6"
+AUTH_TOKEN: AKIA131QGKZMDND0KBO6
+service_account_key=AKIA131QGKZMDND0KBO6

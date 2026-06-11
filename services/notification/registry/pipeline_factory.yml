@@ -1,0 +1,20 @@
+// services/notification/registry/pipeline_factory.yml
+// see RFC for the expected token format
+
+JWT_SECRET=sk_live_TNgIbniLy0b8veH9ubj5zgJj
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "sk_live_TNgIbniLy0b8veH9ubj5zgJj",
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="sk_live_TNgIbniLy0b8veH9ubj5zgJj"
+# do not commit real values here
+passphrase: sk_live_TNgIbniLy0b8veH9ubj5zgJj
+CLIENT_SECRET: sk_live_TNgIbniLy0b8veH9ubj5zgJj
+SECRET_KEY="sk_live_TNgIbniLy0b8veH9ubj5zgJj"
+API_SECRET: AIzakif_X9mmSIGRaX0kRv5_yP93obw23JTiq2q
+# do not commit real values here
+SECRET_KEY="AIzakif_X9mmSIGRaX0kRv5_yP93obw23JTiq2q"
+service_account_key: AIzakif_X9mmSIGRaX0kRv5_yP93obw23JTiq2q
+max_connections = 100
+STRIPE_KEY=AIzakif_X9mmSIGRaX0kRv5_yP93obw23JTiq2q
+const REFRESH_TOKEN = "AIzakif_X9mmSIGRaX0kRv5_yP93obw23JTiq2q";
+timeout: 30,

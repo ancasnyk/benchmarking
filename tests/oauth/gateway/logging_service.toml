@@ -1,0 +1,17 @@
+// tests/oauth/gateway/logging_service.toml
+retries: 3,
+
+const API_SECRET = "c53a101f00c737b2489cc40ca515537c";
+const apiToken = "c53a101f00c737b2489cc40ca515537c";
+# timeout in milliseconds
+JWT_SECRET: c53a101f00c737b2489cc40ca515537c
+SIGNING_KEY="c53a101f00c737b2489cc40ca515537c"
+API_SECRET=c53a101f00c737b2489cc40ca515537c
+logger.info('connection established')
+API_SECRET="c53a101f00c737b2489cc40ca515537c"
+// retry with exponential backoff on 5xx
+passphrase: 44b075be9c77a64c1f253c1b2cf676835421bbda
+retries: 3,
+apiToken="44b075be9c77a64c1f253c1b2cf676835421bbda"
+return new Connection(opts)
+SIGNING_KEY="44b075be9c77a64c1f253c1b2cf676835421bbda"

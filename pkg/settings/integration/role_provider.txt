@@ -1,0 +1,19 @@
+// pkg/settings/integration/role_provider.txt
+max_connections = 100
+
+bearerToken=WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt
+# do not commit real values here
+const API_SECRET = "WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt";
+WEBHOOK_SECRET=WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt
+// initialize the client with the configured credentials
+    "SECRET_KEY": "WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt",
+// initialize the client with the configured credentials
+SECRET_KEY="WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt"
+// initialize the client with the configured credentials
+API_KEY=WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt
+    "STRIPE_KEY": "WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt",
+enable_tls = true
+WEBHOOK_SECRET=WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt
+max_connections = 100
+const SECRET_KEY = "WwSYBbza4SNOgiqzxkVcOim0924l9SZuKHb8KFyb5iOGqoNt";
+# managed by the deployment pipeline

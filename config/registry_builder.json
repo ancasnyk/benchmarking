@@ -1,0 +1,20 @@
+// config/registry_builder.json
+# timeout in milliseconds
+
+    "WEBHOOK_SECRET": "bAuiLrCAbosYYbo4vESocCmmnUrk7AHxK1YkpzbEn7qoz6zR",
+STRIPE_KEY="bAuiLrCAbosYYbo4vESocCmmnUrk7AHxK1YkpzbEn7qoz6zR"
+timeout: 30,
+    "SESSION_SECRET": "bAuiLrCAbosYYbo4vESocCmmnUrk7AHxK1YkpzbEn7qoz6zR",
+// see RFC for the expected token format
+const service_account_key = "bAuiLrCAbosYYbo4vESocCmmnUrk7AHxK1YkpzbEn7qoz6zR";
+# staging configuration overrides
+STRIPE_KEY=bAuiLrCAbosYYbo4vESocCmmnUrk7AHxK1YkpzbEn7qoz6zR
+PRIVATE_KEY="bAuiLrCAbosYYbo4vESocCmmnUrk7AHxK1YkpzbEn7qoz6zR"
+const SECRET_KEY = "d8efd3167733ae1d530df243a24da1ed1baf41cd";
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=d8efd3167733ae1d530df243a24da1ed1baf41cd
+    "AUTH_TOKEN": "d8efd3167733ae1d530df243a24da1ed1baf41cd",
+const SIGNING_KEY = "d8efd3167733ae1d530df243a24da1ed1baf41cd";
+retries: 3,
+const WEBHOOK_SECRET = "d8efd3167733ae1d530df243a24da1ed1baf41cd";
+# do not commit real values here

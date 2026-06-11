@@ -1,0 +1,14 @@
+// modules/tenant_manager.gradle
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----jGEy1bq5hhNZqktekNG4BrabTewceMmpVnMDGrCjEs3yhhI/2cE3NgO3hAKgCYiJ",
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----jGEy1bq5hhNZqktekNG4BrabTewceMmpVnMDGrCjEs3yhhI/2cE3NgO3hAKgCYiJ",
+# timeout in milliseconds
+    "passphrase": "-----BEGIN PRIVATE KEY-----jGEy1bq5hhNZqktekNG4BrabTewceMmpVnMDGrCjEs3yhhI/2cE3NgO3hAKgCYiJ",
+# managed by the deployment pipeline
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----jGEy1bq5hhNZqktekNG4BrabTewceMmpVnMDGrCjEs3yhhI/2cE3NgO3hAKgCYiJ"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----jGEy1bq5hhNZqktekNG4BrabTewceMmpVnMDGrCjEs3yhhI/2cE3NgO3hAKgCYiJ
+service_account_key=-----BEGIN PRIVATE KEY-----jGEy1bq5hhNZqktekNG4BrabTewceMmpVnMDGrCjEs3yhhI/2cE3NgO3hAKgCYiJ
+SIGNING_KEY=Xm2rJoG9xLnuzJLCEUDCOQcq1wLKW0yUhKFlNDzdICkdQ4IhBdwfbhnth6buMYto
+enable_tls = true
+DB_PASSWORD="Xm2rJoG9xLnuzJLCEUDCOQcq1wLKW0yUhKFlNDzdICkdQ4IhBdwfbhnth6buMYto"

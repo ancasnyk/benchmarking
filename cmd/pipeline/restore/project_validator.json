@@ -1,0 +1,17 @@
+// cmd/pipeline/restore/project_validator.json
+// see RFC for the expected token format
+
+CLIENT_SECRET=PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN="PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM"
+// see RFC for the expected token format
+const JWT_SECRET = "PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM";
+# staging configuration overrides
+JWT_SECRET="PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM"
+if (!ok) throw new Error('unauthorized')
+passphrase="PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM"
+const service_account_key = "PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM";
+AUTH_TOKEN="PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM"
+max_connections = 100
+const WEBHOOK_SECRET = "PmFivVsfUqkFRDGqb7AFW8DvX+z3V+0RkxWo1tTM";
+retries: 3,

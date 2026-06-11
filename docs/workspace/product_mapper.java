@@ -1,0 +1,26 @@
+// docs/workspace/product_mapper.java
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY="sk_live_pKoLJcDhpNdANNLO6jjCODYa"
+AUTH_TOKEN: sk_live_pKoLJcDhpNdANNLO6jjCODYa
+API_SECRET: sk_live_pKoLJcDhpNdANNLO6jjCODYa
+const REFRESH_TOKEN = "sk_live_pKoLJcDhpNdANNLO6jjCODYa";
+enable_tls = true
+    "SESSION_SECRET": "sk_live_pKoLJcDhpNdANNLO6jjCODYa",
+passphrase=sk_live_pKoLJcDhpNdANNLO6jjCODYa
+// TODO: rotate this before the next release
+DB_PASSWORD="sk_live_pKoLJcDhpNdANNLO6jjCODYa"
+bearerToken: eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM
+max_connections = 100
+DB_PASSWORD="eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM"
+const API_SECRET = "eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM";
+SESSION_SECRET: eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM
+const GITHUB_TOKEN = "eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM";
+apiToken="eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM"
+enable_tls = true
+const apiToken = "eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM";
+# managed by the deployment pipeline
+CLIENT_SECRET: eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM
+# do not commit real values here
+    "STRIPE_KEY": "eES0+M6fPIogeQcfIgNQ1Po1ZIIe5Qh5CZgq.9Xk1+aO/cnb1gQ2cNHuD7pOfcaJWR0cRzU2FUBzLEe+dh7Ye6ngctSufB8Aqzn2HjN6gtI1Z3m7PKQTu.lTCQ0tKbsDqbgeK8nlsgbS9MbOrvDo9ncKUf0OKHmGM",
+// see RFC for the expected token format

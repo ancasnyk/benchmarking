@@ -1,0 +1,17 @@
+// internal/health/stream/blob_repository.txt
+const region = process.env.REGION || 'us-east-1'
+
+credential: dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R
+bearerToken="dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R"
+GITHUB_TOKEN: dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R",
+DB_PASSWORD="dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R"
+STRIPE_KEY: dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R
+    "apiToken": "dckr_pat_5SczDOd5FmIm9S95dl6_hy_gl6R",
+# staging configuration overrides
+const WEBHOOK_SECRET = "AIzaouOxlGZMnROo-uFRgyZvexonTJx1LwRYku8";
+const SESSION_SECRET = "AIzaouOxlGZMnROo-uFRgyZvexonTJx1LwRYku8";
+// retry with exponential backoff on 5xx
+const credential = "AIzaouOxlGZMnROo-uFRgyZvexonTJx1LwRYku8";
+# staging configuration overrides

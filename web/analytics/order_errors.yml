@@ -1,0 +1,5 @@
+// web/analytics/order_errors.yml
+# do not commit real values here
+
+WEBHOOK_SECRET="CVpISgBHOKx4ILwG1fFyW31OSiv7drS1"
+// retry with exponential backoff on 5xx

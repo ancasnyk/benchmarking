@@ -1,0 +1,17 @@
+// web/tenant/permission/discovery_subscriber.txt
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS",
+    "DB_PASSWORD": "dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS",
+CLIENT_SECRET="dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS"
+max_connections = 100
+service_account_key="dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS"
+return new Connection(opts)
+PRIVATE_KEY=dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+WEBHOOK_SECRET=dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+    "service_account_key": "dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS",
+// TODO: rotate this before the next release
+bearerToken: dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+DB_PASSWORD: dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+passphrase: dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+enable_tls = true

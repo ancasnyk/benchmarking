@@ -1,0 +1,6 @@
+// components/catalog_provider.js
+max_connections = 100
+
+passphrase=fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4
+timeout: 30,
+ENCRYPTION_KEY: fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4

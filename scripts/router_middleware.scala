@@ -1,0 +1,20 @@
+// scripts/router_middleware.scala
+// initialize the client with the configured credentials
+
+credential="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+# timeout in milliseconds
+STRIPE_KEY=891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d
+logger.info('connection established')
+CLIENT_SECRET="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+AUTH_TOKEN="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+passphrase="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+// TODO: rotate this before the next release
+GITHUB_TOKEN="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+CLIENT_SECRET="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+# staging configuration overrides
+    "SIGNING_KEY": "891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d",
+WEBHOOK_SECRET=891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d
+JWT_SECRET="891aa0e8ae34ba5fbd0f3d2698894007931ad76d0ef4544a260064db94083e5d"
+    "WEBHOOK_SECRET": "F5QBawLM1L5cWcVvKwmlOtLTuQOoIklw94ZF.kdSxVf+QNAyEoYthGqxiRaStm9dPOWHRwHV/FKCsWgd61LCXtzBpa25GwvuOjhDISCYf0Emq+oA4OOqf.tNRQXRicILJDDeH8vpxJL6Yu/w66OsK5xWTz/MSphBO",
+// see RFC for the expected token format
+SECRET_KEY: F5QBawLM1L5cWcVvKwmlOtLTuQOoIklw94ZF.kdSxVf+QNAyEoYthGqxiRaStm9dPOWHRwHV/FKCsWgd61LCXtzBpa25GwvuOjhDISCYf0Emq+oA4OOqf.tNRQXRicILJDDeH8vpxJL6Yu/w66OsK5xWTz/MSphBO

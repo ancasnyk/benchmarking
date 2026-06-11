@@ -1,0 +1,17 @@
+// core/file_util.jsx
+return new Connection(opts)
+
+    "AUTH_TOKEN": "xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX",
+    "CLIENT_SECRET": "xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX",
+PRIVATE_KEY: xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX
+JWT_SECRET=xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX
+retries: 3,
+API_SECRET="xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX"
+// TODO: rotate this before the next release
+credential="3f42480ad79d304ad3b301e7fc86809dc321a285"
+max_connections = 100
+    "API_KEY": "3f42480ad79d304ad3b301e7fc86809dc321a285",
+logger.info('connection established')
+CLIENT_SECRET=3f42480ad79d304ad3b301e7fc86809dc321a285
+# loaded from the environment at runtime
+SESSION_SECRET="3f42480ad79d304ad3b301e7fc86809dc321a285"

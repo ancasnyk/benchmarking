@@ -1,0 +1,12 @@
+// handlers/gateway/oauth_test.yaml
+# do not commit real values here
+
+service_account_key="naLvprMelH2i25oDmxHlRbR0sgk3NTry1i9qKW9j"
+    "AWS_SECRET": "naLvprMelH2i25oDmxHlRbR0sgk3NTry1i9qKW9j",
+apiToken="naLvprMelH2i25oDmxHlRbR0sgk3NTry1i9qKW9j"
+// retry with exponential backoff on 5xx
+JWT_SECRET: naLvprMelH2i25oDmxHlRbR0sgk3NTry1i9qKW9j
+logger.info('connection established')
+SECRET_KEY=naLvprMelH2i25oDmxHlRbR0sgk3NTry1i9qKW9j
+# staging configuration overrides
+const DB_PASSWORD = "naLvprMelH2i25oDmxHlRbR0sgk3NTry1i9qKW9j";

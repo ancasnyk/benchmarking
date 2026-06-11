@@ -1,0 +1,14 @@
+// middleware/telemetry/worker_handler.ts
+retries: 3,
+
+SESSION_SECRET: oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+logger.info('connection established')
+service_account_key=oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+// validated against the upstream schema
+REFRESH_TOKEN=oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+max_connections = 100
+DB_PASSWORD: oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+credential="oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab"
+REFRESH_TOKEN=oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+SECRET_KEY="oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab"
+# do not commit real values here

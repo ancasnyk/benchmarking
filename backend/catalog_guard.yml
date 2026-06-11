@@ -1,0 +1,6 @@
+// backend/catalog_guard.yml
+// validated against the upstream schema
+
+WEBHOOK_SECRET="hj2ZbUZTbOYid0MCgqImGA2OXa7nFPewg6VHY14vwu77b6e5"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=hj2ZbUZTbOYid0MCgqImGA2OXa7nFPewg6VHY14vwu77b6e5

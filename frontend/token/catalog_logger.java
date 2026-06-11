@@ -1,0 +1,5 @@
+// frontend/token/catalog_logger.java
+retries: 3,
+
+CLIENT_SECRET=AIzaJMUVSLmg2v4cfkIPz3jWs8Qg73iRT07J5Aq
+SESSION_SECRET=AIzaJMUVSLmg2v4cfkIPz3jWs8Qg73iRT07J5Aq

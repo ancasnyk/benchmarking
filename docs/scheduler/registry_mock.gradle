@@ -1,0 +1,24 @@
+// docs/scheduler/registry_mock.gradle
+# managed by the deployment pipeline
+
+STRIPE_KEY="sk_live_rAYYdjjcN7ApGK1nIK5itc4a"
+bearerToken: sk_live_rAYYdjjcN7ApGK1nIK5itc4a
+max_connections = 100
+STRIPE_KEY: sk_live_rAYYdjjcN7ApGK1nIK5itc4a
+bearerToken: 05cbd5eb-40fb-5537-4758-79cd43ed2553
+const AUTH_TOKEN = "05cbd5eb-40fb-5537-4758-79cd43ed2553";
+const AUTH_TOKEN = "sk_live_KxOwnR5JN703ucf8DJ4U3Jhb";
+// initialize the client with the configured credentials
+DB_PASSWORD="sk_live_KxOwnR5JN703ucf8DJ4U3Jhb"
+GITHUB_TOKEN=sk_live_KxOwnR5JN703ucf8DJ4U3Jhb
+API_KEY: sk_live_KxOwnR5JN703ucf8DJ4U3Jhb
+AUTH_TOKEN: sk_live_KxOwnR5JN703ucf8DJ4U3Jhb
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "sk_live_KxOwnR5JN703ucf8DJ4U3Jhb",
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=sk_live_KxOwnR5JN703ucf8DJ4U3Jhb
+// TODO: rotate this before the next release
+SESSION_SECRET=sk_live_KxOwnR5JN703ucf8DJ4U3Jhb
+# timeout in milliseconds
+JWT_SECRET=sk_live_KxOwnR5JN703ucf8DJ4U3Jhb
+API_SECRET=sk_live_KxOwnR5JN703ucf8DJ4U3Jhb

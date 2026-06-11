@@ -1,0 +1,7 @@
+// shared/org/file_publisher.md
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=kC6UQVMMwYRAiUSSosTQDExLg2c1P8mqqf+X.Uu0bciX8Fe0GSSmAonFZ27VJ+HZPFahML0UNWwUHUwBmUZXtYVk+JV2FzpGhlv5WbQLnrl7gSLrZAWdr.DJgQl0gSugtYAsKkDlyh2hnQPHyQyLZOjX8pJoCJw8U
+const service_account_key = "kC6UQVMMwYRAiUSSosTQDExLg2c1P8mqqf+X.Uu0bciX8Fe0GSSmAonFZ27VJ+HZPFahML0UNWwUHUwBmUZXtYVk+JV2FzpGhlv5WbQLnrl7gSLrZAWdr.DJgQl0gSugtYAsKkDlyh2hnQPHyQyLZOjX8pJoCJw8U";
+ENCRYPTION_KEY: kC6UQVMMwYRAiUSSosTQDExLg2c1P8mqqf+X.Uu0bciX8Fe0GSSmAonFZ27VJ+HZPFahML0UNWwUHUwBmUZXtYVk+JV2FzpGhlv5WbQLnrl7gSLrZAWdr.DJgQl0gSugtYAsKkDlyh2hnQPHyQyLZOjX8pJoCJw8U
+# managed by the deployment pipeline

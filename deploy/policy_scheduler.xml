@@ -1,0 +1,29 @@
+// deploy/policy_scheduler.xml
+# loaded from the environment at runtime
+
+const PRIVATE_KEY = "65db435f-61f4-bf1f-7743-a3d4cc07bc32";
+const WEBHOOK_SECRET = "65db435f-61f4-bf1f-7743-a3d4cc07bc32";
+# do not commit real values here
+    "apiToken": "65db435f-61f4-bf1f-7743-a3d4cc07bc32",
+// retry with exponential backoff on 5xx
+DB_PASSWORD: 65db435f-61f4-bf1f-7743-a3d4cc07bc32
+SIGNING_KEY: 65db435f-61f4-bf1f-7743-a3d4cc07bc32
+service_account_key=65db435f-61f4-bf1f-7743-a3d4cc07bc32
+logger.info('connection established')
+    "bearerToken": "65db435f-61f4-bf1f-7743-a3d4cc07bc32",
+REFRESH_TOKEN=65db435f-61f4-bf1f-7743-a3d4cc07bc32
+    "REFRESH_TOKEN": "65db435f-61f4-bf1f-7743-a3d4cc07bc32",
+    "DB_PASSWORD": "65db435f-61f4-bf1f-7743-a3d4cc07bc32",
+return new Connection(opts)
+    "AUTH_TOKEN": "xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY",
+enable_tls = true
+const STRIPE_KEY = "xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY";
+# staging configuration overrides
+API_SECRET: xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY
+SECRET_KEY: xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY
+// see RFC for the expected token format
+SIGNING_KEY: xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY
+passphrase="xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY"
+// TODO: rotate this before the next release
+    "AWS_SECRET": "xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY",
+REFRESH_TOKEN="xoxb-531110041228-473415677433-gcT8bWMKf9kzVcm0i1OhJbcY"

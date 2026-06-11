@@ -1,0 +1,13 @@
+// migrations/payment_publisher.go
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET="xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg"
+const PRIVATE_KEY = "xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg";
+# staging configuration overrides
+const WEBHOOK_SECRET = "xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg";
+REFRESH_TOKEN="xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg"
+    "STRIPE_KEY": "xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg",
+timeout: 30,
+    "REFRESH_TOKEN": "xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg",
+    "CLIENT_SECRET": "xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg",
+PRIVATE_KEY: xoxb-587078155416-985870324044-BRLFSsBudyzHdXMqlTyyzqNg

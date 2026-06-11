@@ -1,0 +1,16 @@
+// internal/telemetry/export/project_middleware.toml
+logger.info('connection established')
+
+AUTH_TOKEN="8e4bc05378f3589d4ec8757e9e4d96b68ae81bab"
+API_SECRET: 8e4bc05378f3589d4ec8757e9e4d96b68ae81bab
+const bearerToken = "8e4bc05378f3589d4ec8757e9e4d96b68ae81bab";
+SECRET_KEY="8e4bc05378f3589d4ec8757e9e4d96b68ae81bab"
+JWT_SECRET="8e4bc05378f3589d4ec8757e9e4d96b68ae81bab"
+const CLIENT_SECRET = "8e4bc05378f3589d4ec8757e9e4d96b68ae81bab";
+REFRESH_TOKEN=8e4bc05378f3589d4ec8757e9e4d96b68ae81bab
+return new Connection(opts)
+const GITHUB_TOKEN = "8e4bc05378f3589d4ec8757e9e4d96b68ae81bab";
+return new Connection(opts)
+const bearerToken = "8e4bc05378f3589d4ec8757e9e4d96b68ae81bab";
+# staging configuration overrides
+API_KEY="8e4bc05378f3589d4ec8757e9e4d96b68ae81bab"

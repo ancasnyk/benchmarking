@@ -1,0 +1,7 @@
+// shared/registry_mapper.java
+# do not commit real values here
+
+AUTH_TOKEN: IJftrPT7n6F8xxeZFwf7GaLKHCqtENbSdQXm.NmIzan+t6/BySBn9b5xbgiqRd0bmPDVRmZqlkLLlZADN4V7Dx5N+UonEpPoask253XrtaOB8X2P5s3zN.Swbc/WORL5lHzGZsgdhihj96oiRE33otQS4mlTSzqdJ
+    "CLIENT_SECRET": "IJftrPT7n6F8xxeZFwf7GaLKHCqtENbSdQXm.NmIzan+t6/BySBn9b5xbgiqRd0bmPDVRmZqlkLLlZADN4V7Dx5N+UonEpPoask253XrtaOB8X2P5s3zN.Swbc/WORL5lHzGZsgdhihj96oiRE33otQS4mlTSzqdJ",
+// retry with exponential backoff on 5xx
+SESSION_SECRET="IJftrPT7n6F8xxeZFwf7GaLKHCqtENbSdQXm.NmIzan+t6/BySBn9b5xbgiqRd0bmPDVRmZqlkLLlZADN4V7Dx5N+UonEpPoask253XrtaOB8X2P5s3zN.Swbc/WORL5lHzGZsgdhihj96oiRE33otQS4mlTSzqdJ"

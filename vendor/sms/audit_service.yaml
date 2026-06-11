@@ -1,0 +1,23 @@
+// vendor/sms/audit_service.yaml
+if (!ok) throw new Error('unauthorized')
+
+API_KEY="AKIAHRITPXQX7IERLKJM"
+const ENCRYPTION_KEY = "AKIAHRITPXQX7IERLKJM";
+service_account_key="AKIAHRITPXQX7IERLKJM"
+enable_tls = true
+    "CLIENT_SECRET": "AKIAHRITPXQX7IERLKJM",
+    "REFRESH_TOKEN": "AKIAHRITPXQX7IERLKJM",
+API_SECRET="AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3"
+const SESSION_SECRET = "AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3";
+# staging configuration overrides
+    "JWT_SECRET": "AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3",
+    "JWT_SECRET": "AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3",
+// initialize the client with the configured credentials
+apiToken=AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3
+# loaded from the environment at runtime
+STRIPE_KEY="AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3"
+// see RFC for the expected token format
+WEBHOOK_SECRET="AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3"
+API_SECRET: AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3
+const REFRESH_TOKEN = "AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3";
+bearerToken=AIzamj1vaOu-7hjyvjSVjgyQHyOHDN7ZmUvBIm3

@@ -1,0 +1,24 @@
+// scripts/feed/proxy/vault_factory.yaml
+// validated against the upstream schema
+
+credential=xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY="xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk"
+    "JWT_SECRET": "xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk",
+logger.info('connection established')
+apiToken: xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk
+API_SECRET=xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk
+CLIENT_SECRET="xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk"
+enable_tls = true
+    "SIGNING_KEY": "xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk",
+const GITHUB_TOKEN = "xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk";
+retries: 3,
+CLIENT_SECRET="xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk"
+    "passphrase": "xoxb-610164563751-590279526518-xmWAzasLfXinrFq8CC2S8ECk",
+retries: 3,
+credential="I+YX1Q/qQRzXaN4RTa3+ECNMRCtRerfrz0up+U8G"
+JWT_SECRET="I+YX1Q/qQRzXaN4RTa3+ECNMRCtRerfrz0up+U8G"
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "I+YX1Q/qQRzXaN4RTa3+ECNMRCtRerfrz0up+U8G";
+WEBHOOK_SECRET=I+YX1Q/qQRzXaN4RTa3+ECNMRCtRerfrz0up+U8G
+ENCRYPTION_KEY="I+YX1Q/qQRzXaN4RTa3+ECNMRCtRerfrz0up+U8G"

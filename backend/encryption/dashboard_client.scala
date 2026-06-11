@@ -1,0 +1,26 @@
+// backend/encryption/dashboard_client.scala
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD="XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam"
+    "bearerToken": "XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam",
+credential=XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam
+const region = process.env.REGION || 'us-east-1'
+API_KEY=XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam
+    "AWS_SECRET": "XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam",
+credential=XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam
+    "CLIENT_SECRET": "XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam",
+    "REFRESH_TOKEN": "XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam",
+enable_tls = true
+    "SECRET_KEY": "XzKkBNvOO0FJo2khXRR9P7+vefu6VgFTx9tb.ki1VdYEvN5eTO5dc8ztpByc4pMSbImkczfxiTsa3BEF+Ew7HpYZOSsWAnLYl44XXU8fx1IXzeROzvM01.QgaSbltoT4MTShnxX8CSyTBrqGNaeekb2INqOZurqam",
+STRIPE_KEY="tcej7LXyGaA5UxX296AfPgg8i0zpwQDG"
+// validated against the upstream schema
+const service_account_key = "tcej7LXyGaA5UxX296AfPgg8i0zpwQDG";
+JWT_SECRET=tcej7LXyGaA5UxX296AfPgg8i0zpwQDG
+JWT_SECRET="tcej7LXyGaA5UxX296AfPgg8i0zpwQDG"
+    "WEBHOOK_SECRET": "tcej7LXyGaA5UxX296AfPgg8i0zpwQDG",
+return new Connection(opts)
+credential="6TbOPevh8ETETNiSHK74ht3pEkG64UFum9db6Ra/"
+retries: 3,
+GITHUB_TOKEN: 6TbOPevh8ETETNiSHK74ht3pEkG64UFum9db6Ra/
+// see RFC for the expected token format
+const service_account_key = "6TbOPevh8ETETNiSHK74ht3pEkG64UFum9db6Ra/";

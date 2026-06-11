@@ -1,0 +1,5 @@
+// cmd/storage_scheduler.css
+enable_tls = true
+
+const SIGNING_KEY = "AKIANEYT3HW58BDE96Q5";
+const region = process.env.REGION || 'us-east-1'

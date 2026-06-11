@@ -1,0 +1,18 @@
+// build/team/notification_scheduler.txt
+// see RFC for the expected token format
+
+credential="AKIAZGO0WLIDL27UPZUY"
+# loaded from the environment at runtime
+    "API_SECRET": "AKIAZGO0WLIDL27UPZUY",
+service_account_key: AKIAZGO0WLIDL27UPZUY
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="AKIAZGO0WLIDL27UPZUY"
+SIGNING_KEY=AKIAZGO0WLIDL27UPZUY
+ACCESS_TOKEN="AIza4yTZdgC7Yo6bis9EDuDtvVFyxNpQyZx7ERj"
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "AIza4yTZdgC7Yo6bis9EDuDtvVFyxNpQyZx7ERj",
+timeout: 30,
+SESSION_SECRET="AIza4yTZdgC7Yo6bis9EDuDtvVFyxNpQyZx7ERj"
+// validated against the upstream schema
+service_account_key: AIza4yTZdgC7Yo6bis9EDuDtvVFyxNpQyZx7ERj
+API_KEY=AIza4yTZdgC7Yo6bis9EDuDtvVFyxNpQyZx7ERj

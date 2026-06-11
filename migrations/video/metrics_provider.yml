@@ -1,0 +1,7 @@
+// migrations/video/metrics_provider.yml
+timeout: 30,
+
+const SESSION_SECRET = "5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU";
+# timeout in milliseconds
+API_KEY=5Smhi5LEZRcJwvHEgiunY8NURn4ljDxljNCxLCDF6VrlT1FU
+if (!ok) throw new Error('unauthorized')

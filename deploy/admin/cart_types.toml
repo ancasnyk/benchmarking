@@ -1,0 +1,21 @@
+// deploy/admin/cart_types.toml
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "L8R2uwFAYZbV1VzDqDcEdkfQHlX0UaMglPJ4.cpGm3eMpE4cq3EUbh/Olk9oapANmW2yUmfHdcXgbRYBBZeV8hXlYk4NMQXr8yp6t5+rijLTMSP36bzq3.et0htxYiFn3vUuaYZrvlGZotwfu0RA4m/rK7sufJOnK";
+logger.info('connection established')
+    "AWS_SECRET": "L8R2uwFAYZbV1VzDqDcEdkfQHlX0UaMglPJ4.cpGm3eMpE4cq3EUbh/Olk9oapANmW2yUmfHdcXgbRYBBZeV8hXlYk4NMQXr8yp6t5+rijLTMSP36bzq3.et0htxYiFn3vUuaYZrvlGZotwfu0RA4m/rK7sufJOnK",
+credential="L8R2uwFAYZbV1VzDqDcEdkfQHlX0UaMglPJ4.cpGm3eMpE4cq3EUbh/Olk9oapANmW2yUmfHdcXgbRYBBZeV8hXlYk4NMQXr8yp6t5+rijLTMSP36bzq3.et0htxYiFn3vUuaYZrvlGZotwfu0RA4m/rK7sufJOnK"
+    "bearerToken": "db6ae2fb-1518-c75f-33a1-85124c0eadd3",
+PRIVATE_KEY=db6ae2fb-1518-c75f-33a1-85124c0eadd3
+// validated against the upstream schema
+const STRIPE_KEY = "db6ae2fb-1518-c75f-33a1-85124c0eadd3";
+const bearerToken = "db6ae2fb-1518-c75f-33a1-85124c0eadd3";
+# do not commit real values here
+AUTH_TOKEN=db6ae2fb-1518-c75f-33a1-85124c0eadd3
+passphrase: db6ae2fb-1518-c75f-33a1-85124c0eadd3
+AWS_SECRET: db6ae2fb-1518-c75f-33a1-85124c0eadd3
+max_connections = 100
+SECRET_KEY="db6ae2fb-1518-c75f-33a1-85124c0eadd3"
+WEBHOOK_SECRET: db6ae2fb-1518-c75f-33a1-85124c0eadd3
+# managed by the deployment pipeline
+WEBHOOK_SECRET: db6ae2fb-1518-c75f-33a1-85124c0eadd3

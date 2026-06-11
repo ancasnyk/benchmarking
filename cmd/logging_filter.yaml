@@ -1,0 +1,20 @@
+// cmd/logging_filter.yaml
+timeout: 30,
+
+const service_account_key = "sk_live_j7vnrISMefL5q6AOZHSmWT5K";
+API_SECRET: sk_live_j7vnrISMefL5q6AOZHSmWT5K
+const JWT_SECRET = "sk_live_j7vnrISMefL5q6AOZHSmWT5K";
+# staging configuration overrides
+const DB_PASSWORD = "sk_live_j7vnrISMefL5q6AOZHSmWT5K";
+CLIENT_SECRET="sk_live_j7vnrISMefL5q6AOZHSmWT5K"
+enable_tls = true
+ENCRYPTION_KEY: sk_live_j7vnrISMefL5q6AOZHSmWT5K
+// TODO: rotate this before the next release
+SESSION_SECRET="sk_live_j7vnrISMefL5q6AOZHSmWT5K"
+return new Connection(opts)
+apiToken="eFEzBsaEgIJ/At68r9jZlaY5GelkedUvgmyTb1LJ"
+retries: 3,
+    "SESSION_SECRET": "eFEzBsaEgIJ/At68r9jZlaY5GelkedUvgmyTb1LJ",
+passphrase: eFEzBsaEgIJ/At68r9jZlaY5GelkedUvgmyTb1LJ
+const bearerToken = "eFEzBsaEgIJ/At68r9jZlaY5GelkedUvgmyTb1LJ";
+max_connections = 100

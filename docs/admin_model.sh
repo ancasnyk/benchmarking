@@ -1,0 +1,17 @@
+// docs/admin_model.sh
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO";
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO";
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO",
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO",
+const API_KEY = "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO";
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO";
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO"
+    "apiToken": "-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO",
+retries: 3,

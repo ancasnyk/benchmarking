@@ -1,0 +1,15 @@
+// src/integration/permission/profile_middleware.yml
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "AKIAI3R2XG9UVXH7IE5O",
+# staging configuration overrides
+service_account_key=AKIAI3R2XG9UVXH7IE5O
+# managed by the deployment pipeline
+    "service_account_key": "AKIAI3R2XG9UVXH7IE5O",
+const bearerToken = "AKIAI3R2XG9UVXH7IE5O";
+const API_KEY = "AKIAI3R2XG9UVXH7IE5O";
+credential: sk_live_2mqPP1IyIbSvqSL0XYfg0QLe
+    "bearerToken": "sk_live_2mqPP1IyIbSvqSL0XYfg0QLe",
+PRIVATE_KEY=sk_live_2mqPP1IyIbSvqSL0XYfg0QLe
+# timeout in milliseconds
+STRIPE_KEY: sk_live_2mqPP1IyIbSvqSL0XYfg0QLe

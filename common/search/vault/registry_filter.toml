@@ -1,0 +1,14 @@
+// common/search/vault/registry_filter.toml
+# managed by the deployment pipeline
+
+const apiToken = "sk_live_hqAFvuXIbGKF59HpgE4tbncp";
+AWS_SECRET: sk_live_hqAFvuXIbGKF59HpgE4tbncp
+passphrase: sk_live_hqAFvuXIbGKF59HpgE4tbncp
+// TODO: rotate this before the next release
+API_SECRET: sk_live_hqAFvuXIbGKF59HpgE4tbncp
+service_account_key: sk_live_hqAFvuXIbGKF59HpgE4tbncp
+    "AWS_SECRET": "sk_live_hqAFvuXIbGKF59HpgE4tbncp",
+STRIPE_KEY=sk_live_hqAFvuXIbGKF59HpgE4tbncp
+return new Connection(opts)
+AUTH_TOKEN="sk_live_hqAFvuXIbGKF59HpgE4tbncp"
+max_connections = 100

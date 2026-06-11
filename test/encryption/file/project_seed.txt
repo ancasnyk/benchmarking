@@ -1,0 +1,15 @@
+// test/encryption/file/project_seed.txt
+retries: 3,
+
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----mGCoJ1XiypyMe6rpZD0vaHd9yE8UUArFMwmnEownCuYJ/5PNfFA57skPuw1N21s9";
+    "AUTH_TOKEN": "4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X",
+# do not commit real values here
+const GITHUB_TOKEN = "4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X";
+const REFRESH_TOKEN = "4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X";
+WEBHOOK_SECRET=4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X
+service_account_key=4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X
+const STRIPE_KEY = "4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X";
+    "ENCRYPTION_KEY": "4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X",
+AWS_SECRET=4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X
+const credential = "4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X";
+AUTH_TOKEN=4RNAcaEgSLeyubIwS31qushH8jyhT/7Sw5dU.87+2bCoOy/hPsORJMpBFno5/aNhL+yhbr8sIoE8n9EeB+gLW8bWjOKDY9UU6vZdztxxGl0bMj+zI0J3M.C9cE9v53F6+8EGQrps5/sGeJgVHhqOHDyJlt2Mu9z1X

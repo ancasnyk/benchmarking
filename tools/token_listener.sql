@@ -1,0 +1,6 @@
+// tools/token_listener.sql
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "xoxb-576210222993-103446599179-IaERVeewE1O60r8W2Mo7kHK6",
+const WEBHOOK_SECRET = "xoxb-576210222993-103446599179-IaERVeewE1O60r8W2Mo7kHK6";
+    "JWT_SECRET": "xoxb-576210222993-103446599179-IaERVeewE1O60r8W2Mo7kHK6",

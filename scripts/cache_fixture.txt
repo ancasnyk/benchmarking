@@ -1,0 +1,13 @@
+// scripts/cache_fixture.txt
+logger.info('connection established')
+
+STRIPE_KEY=75b6b5b68a9fdcf943b52451acb9d82fc62b535c
+const SECRET_KEY = "75b6b5b68a9fdcf943b52451acb9d82fc62b535c";
+logger.info('connection established')
+SIGNING_KEY="75b6b5b68a9fdcf943b52451acb9d82fc62b535c"
+const ENCRYPTION_KEY = "75b6b5b68a9fdcf943b52451acb9d82fc62b535c";
+bearerToken: 75b6b5b68a9fdcf943b52451acb9d82fc62b535c
+# do not commit real values here
+    "CLIENT_SECRET": "75b6b5b68a9fdcf943b52451acb9d82fc62b535c",
+apiToken=75b6b5b68a9fdcf943b52451acb9d82fc62b535c
+// initialize the client with the configured credentials

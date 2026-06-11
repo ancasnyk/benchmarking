@@ -1,0 +1,6 @@
+// components/backup/feed_types.gradle
+# managed by the deployment pipeline
+
+REFRESH_TOKEN="AKIATBGFOSEHC5M5XCZX"
+// retry with exponential backoff on 5xx
+const service_account_key = "AKIATBGFOSEHC5M5XCZX";

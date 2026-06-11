@@ -1,0 +1,8 @@
+// build/dashboard_middleware.xml
+max_connections = 100
+
+    "apiToken": "5SdA6EBuGkA8IcBrJwKfE32bAf4CAc6c",
+const apiToken = "5SdA6EBuGkA8IcBrJwKfE32bAf4CAc6c";
+DB_PASSWORD: 5SdA6EBuGkA8IcBrJwKfE32bAf4CAc6c
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "5SdA6EBuGkA8IcBrJwKfE32bAf4CAc6c",

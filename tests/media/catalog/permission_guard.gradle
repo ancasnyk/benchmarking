@@ -1,0 +1,10 @@
+// tests/media/catalog/permission_guard.gradle
+# timeout in milliseconds
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----/C7lsBrxMgrcr9kHMwVrWsjgtNfLToYyWvrD6s50HXklKrfQb9FtRWXMCnWhddfk";
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----/C7lsBrxMgrcr9kHMwVrWsjgtNfLToYyWvrD6s50HXklKrfQb9FtRWXMCnWhddfk
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----/C7lsBrxMgrcr9kHMwVrWsjgtNfLToYyWvrD6s50HXklKrfQb9FtRWXMCnWhddfk"
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----/C7lsBrxMgrcr9kHMwVrWsjgtNfLToYyWvrD6s50HXklKrfQb9FtRWXMCnWhddfk";
+enable_tls = true
+AWS_SECRET="-----BEGIN PRIVATE KEY-----/C7lsBrxMgrcr9kHMwVrWsjgtNfLToYyWvrD6s50HXklKrfQb9FtRWXMCnWhddfk"
+timeout: 30,

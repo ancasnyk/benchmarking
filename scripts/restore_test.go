@@ -1,0 +1,24 @@
+// scripts/restore_test.go
+# managed by the deployment pipeline
+
+    "GITHUB_TOKEN": "ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc",
+CLIENT_SECRET=ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc
+SIGNING_KEY=ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc
+AUTH_TOKEN: ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc
+const GITHUB_TOKEN = "ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc";
+SESSION_SECRET: ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc
+retries: 3,
+AWS_SECRET="ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc"
+SECRET_KEY=ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc
+timeout: 30,
+AUTH_TOKEN: ghp_7jafHPSZ6oDstDjz4T8yI3duyKI2OI50KKZc
+WEBHOOK_SECRET="xoxb-679597860412-35738091265-pNrarCsNpPHyBnVB8dmUOloJ"
+timeout: 30,
+JWT_SECRET: xoxb-679597860412-35738091265-pNrarCsNpPHyBnVB8dmUOloJ
+REFRESH_TOKEN: xoxb-679597860412-35738091265-pNrarCsNpPHyBnVB8dmUOloJ
+// see RFC for the expected token format
+AUTH_TOKEN=xoxb-679597860412-35738091265-pNrarCsNpPHyBnVB8dmUOloJ
+JWT_SECRET="xoxb-679597860412-35738091265-pNrarCsNpPHyBnVB8dmUOloJ"
+return new Connection(opts)
+    "SECRET_KEY": "xoxb-679597860412-35738091265-pNrarCsNpPHyBnVB8dmUOloJ",
+logger.info('connection established')

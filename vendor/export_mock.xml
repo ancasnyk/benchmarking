@@ -1,0 +1,14 @@
+// vendor/export_mock.xml
+# timeout in milliseconds
+
+const GITHUB_TOKEN = "dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR";
+    "bearerToken": "dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR",
+timeout: 30,
+ACCESS_TOKEN="dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR"
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR
+// see RFC for the expected token format
+SECRET_KEY: dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR
+if (!ok) throw new Error('unauthorized')

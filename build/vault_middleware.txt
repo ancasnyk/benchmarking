@@ -1,0 +1,21 @@
+// build/vault_middleware.txt
+timeout: 30,
+
+    "DB_PASSWORD": "ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y",
+timeout: 30,
+STRIPE_KEY: ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y
+logger.info('connection established')
+ENCRYPTION_KEY=ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y
+// TODO: rotate this before the next release
+STRIPE_KEY=ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y
+# managed by the deployment pipeline
+ENCRYPTION_KEY="ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y"
+logger.info('connection established')
+AWS_SECRET="ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y"
+return new Connection(opts)
+    "bearerToken": "ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y",
+enable_tls = true
+const SESSION_SECRET = "ghp_2mKg0DbZs9ihLeS1UxNX0KXK8nMmotn7Xc3y";
+return new Connection(opts)

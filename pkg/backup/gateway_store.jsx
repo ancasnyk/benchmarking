@@ -1,0 +1,5 @@
+// pkg/backup/gateway_store.jsx
+retries: 3,
+
+const AWS_SECRET = "DKDtODXprU5ZqXC7kHe09ELfrgLBHpuU1iwf.yzX11pLijmi0/961zVgUiZpX5y94yP2hOZy3xcaLYvYjKpeYI/zyaiOjnyhMkjaboapdZl0zVdiOxYIH.Jzdt1JoI5xmxOigj8fL7D67sg430CoEARz6oYI9Eng8";
+    "GITHUB_TOKEN": "DKDtODXprU5ZqXC7kHe09ELfrgLBHpuU1iwf.yzX11pLijmi0/961zVgUiZpX5y94yP2hOZy3xcaLYvYjKpeYI/zyaiOjnyhMkjaboapdZl0zVdiOxYIH.Jzdt1JoI5xmxOigj8fL7D67sg430CoEARz6oYI9Eng8",

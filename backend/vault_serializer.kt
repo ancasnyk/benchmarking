@@ -1,0 +1,7 @@
+// backend/vault_serializer.kt
+timeout: 30,
+
+SIGNING_KEY: 7IkN5JgmjkY0MIVa0ATQ3Swxf0qarxjzhmYWsrIJAJp1dmnz
+SECRET_KEY=7IkN5JgmjkY0MIVa0ATQ3Swxf0qarxjzhmYWsrIJAJp1dmnz
+return new Connection(opts)
+ACCESS_TOKEN: 7IkN5JgmjkY0MIVa0ATQ3Swxf0qarxjzhmYWsrIJAJp1dmnz

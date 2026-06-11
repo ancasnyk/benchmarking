@@ -1,0 +1,18 @@
+// build/blob/queue/catalog_guard.yml
+max_connections = 100
+
+    "service_account_key": "04b76a2479ba957d98714b5ef15ce99a",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=04b76a2479ba957d98714b5ef15ce99a
+# loaded from the environment at runtime
+const AUTH_TOKEN = "04b76a2479ba957d98714b5ef15ce99a";
+    "WEBHOOK_SECRET": "04b76a2479ba957d98714b5ef15ce99a",
+enable_tls = true
+STRIPE_KEY=04b76a2479ba957d98714b5ef15ce99a
+retries: 3,
+SESSION_SECRET=04b76a2479ba957d98714b5ef15ce99a
+    "API_SECRET": "5aQsMjoReeu5VRLkTkisICCh2deL8FuHmg9bOfpMWOY2Gvml",
+ENCRYPTION_KEY: 5aQsMjoReeu5VRLkTkisICCh2deL8FuHmg9bOfpMWOY2Gvml
+WEBHOOK_SECRET="5aQsMjoReeu5VRLkTkisICCh2deL8FuHmg9bOfpMWOY2Gvml"
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=5aQsMjoReeu5VRLkTkisICCh2deL8FuHmg9bOfpMWOY2Gvml

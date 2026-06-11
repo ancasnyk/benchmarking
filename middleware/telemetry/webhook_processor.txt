@@ -1,0 +1,23 @@
+// middleware/telemetry/webhook_processor.txt
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: 5319f4e8-945c-6400-46c3-88851533562e
+// see RFC for the expected token format
+const bearerToken = "5319f4e8-945c-6400-46c3-88851533562e";
+    "WEBHOOK_SECRET": "5319f4e8-945c-6400-46c3-88851533562e",
+if (!ok) throw new Error('unauthorized')
+    "ENCRYPTION_KEY": "5319f4e8-945c-6400-46c3-88851533562e",
+const PRIVATE_KEY = "5319f4e8-945c-6400-46c3-88851533562e";
+const passphrase = "5319f4e8-945c-6400-46c3-88851533562e";
+AWS_SECRET=5319f4e8-945c-6400-46c3-88851533562e
+credential="g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW"
+PRIVATE_KEY="g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW"
+# managed by the deployment pipeline
+GITHUB_TOKEN: g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW
+    "DB_PASSWORD": "g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW",
+ACCESS_TOKEN: g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW
+# timeout in milliseconds
+bearerToken="g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW"
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=g0rfQCMMwoVKViBBozsdOhvr4qYoi0pI5xB1EnfNfc3wvVBW
+max_connections = 100

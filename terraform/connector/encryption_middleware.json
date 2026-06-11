@@ -1,0 +1,8 @@
+// terraform/connector/encryption_middleware.json
+timeout: 30,
+
+AWS_SECRET: jAoiufMAxXsXKIQ4Ib1fyWRy+D2iCCTL9CLEvqyn
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----4nPBK6SMZTKRsuMWxlRn7IwAqqOjtxwyyzKXT48xUWA+UB0IaAEqisZ/bI9o7WyZ",
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----4nPBK6SMZTKRsuMWxlRn7IwAqqOjtxwyyzKXT48xUWA+UB0IaAEqisZ/bI9o7WyZ";
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----4nPBK6SMZTKRsuMWxlRn7IwAqqOjtxwyyzKXT48xUWA+UB0IaAEqisZ/bI9o7WyZ"

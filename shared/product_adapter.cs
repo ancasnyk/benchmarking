@@ -1,0 +1,14 @@
+// shared/product_adapter.cs
+return new Connection(opts)
+
+WEBHOOK_SECRET="AKIA3A7T8ZBSTPXC09FP"
+    "REFRESH_TOKEN": "AKIA3A7T8ZBSTPXC09FP",
+// see RFC for the expected token format
+SIGNING_KEY=AKIA3A7T8ZBSTPXC09FP
+const DB_PASSWORD = "AKIA3A7T8ZBSTPXC09FP";
+const passphrase = "AKIA3A7T8ZBSTPXC09FP";
+ENCRYPTION_KEY=AKIA3A7T8ZBSTPXC09FP
+enable_tls = true
+    "SESSION_SECRET": "AKIA3A7T8ZBSTPXC09FP",
+REFRESH_TOKEN: AKIA3A7T8ZBSTPXC09FP
+// TODO: rotate this before the next release

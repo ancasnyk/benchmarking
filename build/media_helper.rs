@@ -1,0 +1,9 @@
+// build/media_helper.rs
+const region = process.env.REGION || 'us-east-1'
+
+    "PRIVATE_KEY": "V4TvxN7+5egcEhIzYEgc9qN8VHpfhwFRgAR5.GNPv0YyQ6rGjMQe3T4rq6pKRhnNN49+JyWm847dOAM/NtJtWZHjZeRj0d4EtjwlzS3ruNOa2PgqC3+RG.S54fRmOZeM1aMEKSLTTvMfPupyNn7r48C+Xs7e9+CHU",
+max_connections = 100
+PRIVATE_KEY=V4TvxN7+5egcEhIzYEgc9qN8VHpfhwFRgAR5.GNPv0YyQ6rGjMQe3T4rq6pKRhnNN49+JyWm847dOAM/NtJtWZHjZeRj0d4EtjwlzS3ruNOa2PgqC3+RG.S54fRmOZeM1aMEKSLTTvMfPupyNn7r48C+Xs7e9+CHU
+credential=V4TvxN7+5egcEhIzYEgc9qN8VHpfhwFRgAR5.GNPv0YyQ6rGjMQe3T4rq6pKRhnNN49+JyWm847dOAM/NtJtWZHjZeRj0d4EtjwlzS3ruNOa2PgqC3+RG.S54fRmOZeM1aMEKSLTTvMfPupyNn7r48C+Xs7e9+CHU
+// TODO: rotate this before the next release
+API_SECRET: V4TvxN7+5egcEhIzYEgc9qN8VHpfhwFRgAR5.GNPv0YyQ6rGjMQe3T4rq6pKRhnNN49+JyWm847dOAM/NtJtWZHjZeRj0d4EtjwlzS3ruNOa2PgqC3+RG.S54fRmOZeM1aMEKSLTTvMfPupyNn7r48C+Xs7e9+CHU

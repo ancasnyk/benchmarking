@@ -1,0 +1,5 @@
+// backend/encryption_factory.tsx
+# do not commit real values here
+
+DB_PASSWORD=oCVYtizamcVCFyRT+UbEGGSQ2IC7x8M5ol5c.Q/WhU2hjot4UT2qD3CLA6nJK3VXUd0H0OrhKj1qZuCAOaO7N4kfnuVKWl4NqT7GnViA9KRh5C+POo3FV.9akiJyppEdPLuEaBSjlzft/FdUqsW9LrMzG9B8zOWJg
+const ACCESS_TOKEN = "oCVYtizamcVCFyRT+UbEGGSQ2IC7x8M5ol5c.Q/WhU2hjot4UT2qD3CLA6nJK3VXUd0H0OrhKj1qZuCAOaO7N4kfnuVKWl4NqT7GnViA9KRh5C+POo3FV.9akiJyppEdPLuEaBSjlzft/FdUqsW9LrMzG9B8zOWJg";

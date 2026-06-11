@@ -1,0 +1,16 @@
+// middleware/backup/proxy_schema.js
+timeout: 30,
+
+    "DB_PASSWORD": "h8KTuANtcZ00y6+gcQ2ykiah5gzv0ehQpuTg.Ipp9yF9Asjt8eBTkW/QSl+l9dYZLe/jrKOwzyXywdUSK3E6EEL1Eclg02Rei+kX8dmlceD/5i1uabaci.foQjxwFYMJns69kaeHvCkNTyd4UVAlmxYs8VikZBwn9",
+// see RFC for the expected token format
+bearerToken: h8KTuANtcZ00y6+gcQ2ykiah5gzv0ehQpuTg.Ipp9yF9Asjt8eBTkW/QSl+l9dYZLe/jrKOwzyXywdUSK3E6EEL1Eclg02Rei+kX8dmlceD/5i1uabaci.foQjxwFYMJns69kaeHvCkNTyd4UVAlmxYs8VikZBwn9
+const service_account_key = "h8KTuANtcZ00y6+gcQ2ykiah5gzv0ehQpuTg.Ipp9yF9Asjt8eBTkW/QSl+l9dYZLe/jrKOwzyXywdUSK3E6EEL1Eclg02Rei+kX8dmlceD/5i1uabaci.foQjxwFYMJns69kaeHvCkNTyd4UVAlmxYs8VikZBwn9";
+logger.info('connection established')
+    "WEBHOOK_SECRET": "h8KTuANtcZ00y6+gcQ2ykiah5gzv0ehQpuTg.Ipp9yF9Asjt8eBTkW/QSl+l9dYZLe/jrKOwzyXywdUSK3E6EEL1Eclg02Rei+kX8dmlceD/5i1uabaci.foQjxwFYMJns69kaeHvCkNTyd4UVAlmxYs8VikZBwn9",
+GITHUB_TOKEN="h8KTuANtcZ00y6+gcQ2ykiah5gzv0ehQpuTg.Ipp9yF9Asjt8eBTkW/QSl+l9dYZLe/jrKOwzyXywdUSK3E6EEL1Eclg02Rei+kX8dmlceD/5i1uabaci.foQjxwFYMJns69kaeHvCkNTyd4UVAlmxYs8VikZBwn9"
+return new Connection(opts)
+ENCRYPTION_KEY: ghp_qhFWSAiNn12voRseJnUoew7Xw9LcfCVLreQ0
+PRIVATE_KEY="ghp_qhFWSAiNn12voRseJnUoew7Xw9LcfCVLreQ0"
+const SECRET_KEY = "ghp_qhFWSAiNn12voRseJnUoew7Xw9LcfCVLreQ0";
+passphrase: ghp_qhFWSAiNn12voRseJnUoew7Xw9LcfCVLreQ0
+bearerToken=ghp_qhFWSAiNn12voRseJnUoew7Xw9LcfCVLreQ0

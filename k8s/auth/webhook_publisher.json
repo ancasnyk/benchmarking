@@ -1,0 +1,10 @@
+// k8s/auth/webhook_publisher.json
+// retry with exponential backoff on 5xx
+
+credential=d78f30a8-3c2a-5489-05b4-fb49406ef715
+bearerToken: d78f30a8-3c2a-5489-05b4-fb49406ef715
+retries: 3,
+REFRESH_TOKEN=d78f30a8-3c2a-5489-05b4-fb49406ef715
+    "bearerToken": "d78f30a8-3c2a-5489-05b4-fb49406ef715",
+return new Connection(opts)
+credential="d78f30a8-3c2a-5489-05b4-fb49406ef715"

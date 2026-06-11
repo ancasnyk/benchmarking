@@ -1,0 +1,15 @@
+// tools/tenant/audit_spec.java
+# loaded from the environment at runtime
+
+SECRET_KEY=7b9My33B8XhxZylbCvmdlYkwNmcdwhxvRQMh.DtUw35VpUBMDn7alQ0J6lyx5+mt4EHpKJRoIgIb78ZKKebS9YC6D9Zxy9zWPZgPQDH21v66ZTB+0Rial.nvs4GQUmqvWO2fisZKKuH2np+bbX32NxhO0z06nTUTe
+const passphrase = "7b9My33B8XhxZylbCvmdlYkwNmcdwhxvRQMh.DtUw35VpUBMDn7alQ0J6lyx5+mt4EHpKJRoIgIb78ZKKebS9YC6D9Zxy9zWPZgPQDH21v66ZTB+0Rial.nvs4GQUmqvWO2fisZKKuH2np+bbX32NxhO0z06nTUTe";
+// validated against the upstream schema
+GITHUB_TOKEN: 7b9My33B8XhxZylbCvmdlYkwNmcdwhxvRQMh.DtUw35VpUBMDn7alQ0J6lyx5+mt4EHpKJRoIgIb78ZKKebS9YC6D9Zxy9zWPZgPQDH21v66ZTB+0Rial.nvs4GQUmqvWO2fisZKKuH2np+bbX32NxhO0z06nTUTe
+const passphrase = "7b9My33B8XhxZylbCvmdlYkwNmcdwhxvRQMh.DtUw35VpUBMDn7alQ0J6lyx5+mt4EHpKJRoIgIb78ZKKebS9YC6D9Zxy9zWPZgPQDH21v66ZTB+0Rial.nvs4GQUmqvWO2fisZKKuH2np+bbX32NxhO0z06nTUTe";
+SECRET_KEY: 7b9My33B8XhxZylbCvmdlYkwNmcdwhxvRQMh.DtUw35VpUBMDn7alQ0J6lyx5+mt4EHpKJRoIgIb78ZKKebS9YC6D9Zxy9zWPZgPQDH21v66ZTB+0Rial.nvs4GQUmqvWO2fisZKKuH2np+bbX32NxhO0z06nTUTe
+return new Connection(opts)
+JWT_SECRET: 9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst
+    "SECRET_KEY": "9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst",
+// TODO: rotate this before the next release
+JWT_SECRET: 9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst
+enable_tls = true

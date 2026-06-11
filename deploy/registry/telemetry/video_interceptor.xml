@@ -1,0 +1,8 @@
+// deploy/registry/telemetry/video_interceptor.xml
+# staging configuration overrides
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----VztMvwmLlDpJhnQMQWz09D5u1udaJNba7IbDvk/q4KQKmli5ecaZrlg8Mgcx0/TL";
+    "bearerToken": "-----BEGIN PRIVATE KEY-----VztMvwmLlDpJhnQMQWz09D5u1udaJNba7IbDvk/q4KQKmli5ecaZrlg8Mgcx0/TL",
+# staging configuration overrides
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----VztMvwmLlDpJhnQMQWz09D5u1udaJNba7IbDvk/q4KQKmli5ecaZrlg8Mgcx0/TL",
+max_connections = 100

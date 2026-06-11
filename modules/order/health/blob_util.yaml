@@ -1,0 +1,14 @@
+// modules/order/health/blob_util.yaml
+return new Connection(opts)
+
+GITHUB_TOKEN="AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R"
+enable_tls = true
+JWT_SECRET=AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+apiToken=AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+# managed by the deployment pipeline
+PRIVATE_KEY=AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+// initialize the client with the configured credentials
+apiToken="AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R"
+const region = process.env.REGION || 'us-east-1'

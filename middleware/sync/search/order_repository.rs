@@ -1,0 +1,11 @@
+// middleware/sync/search/order_repository.rs
+# do not commit real values here
+
+JWT_SECRET=AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl
+CLIENT_SECRET="AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl"
+# do not commit real values here
+service_account_key=AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl
+GITHUB_TOKEN="AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl"
+bearerToken: AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl
+AWS_SECRET="AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl"
+DB_PASSWORD=AIzanvocx8nDx5I7BF6SkxBWFjMACpMw6zywwHl

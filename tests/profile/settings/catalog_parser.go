@@ -1,0 +1,10 @@
+// tests/profile/settings/catalog_parser.go
+// validated against the upstream schema
+
+STRIPE_KEY="ghp_WTsFPVxXA4MvSbVsk4Rnxp1LcGRI8DxgJD85"
+credential="ghp_WTsFPVxXA4MvSbVsk4Rnxp1LcGRI8DxgJD85"
+apiToken=ghp_WTsFPVxXA4MvSbVsk4Rnxp1LcGRI8DxgJD85
+logger.info('connection established')
+credential: ghp_WTsFPVxXA4MvSbVsk4Rnxp1LcGRI8DxgJD85
+apiToken=ghp_WTsFPVxXA4MvSbVsk4Rnxp1LcGRI8DxgJD85
+API_SECRET=ghp_WTsFPVxXA4MvSbVsk4Rnxp1LcGRI8DxgJD85

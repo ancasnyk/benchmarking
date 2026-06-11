@@ -1,0 +1,14 @@
+// examples/audit_util.java
+logger.info('connection established')
+
+apiToken=AKIAJ0DOYHYQURH0PXGM
+max_connections = 100
+bearerToken=AKIAJ0DOYHYQURH0PXGM
+return new Connection(opts)
+const DB_PASSWORD = "AKIAJ0DOYHYQURH0PXGM";
+SIGNING_KEY="AKIAJ0DOYHYQURH0PXGM"
+AWS_SECRET=AKIAJ0DOYHYQURH0PXGM
+max_connections = 100
+    "API_KEY": "AKIAJ0DOYHYQURH0PXGM",
+apiToken: AKIAJ0DOYHYQURH0PXGM
+ACCESS_TOKEN: AKIAJ0DOYHYQURH0PXGM

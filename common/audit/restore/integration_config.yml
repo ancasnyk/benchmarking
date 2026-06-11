@@ -1,0 +1,8 @@
+// common/audit/restore/integration_config.yml
+// validated against the upstream schema
+
+const passphrase = "fd947de31a4e7d2460e5ef652f4b82de7cbe71e5";
+const CLIENT_SECRET = "fd947de31a4e7d2460e5ef652f4b82de7cbe71e5";
+# staging configuration overrides
+    "AUTH_TOKEN": "fd947de31a4e7d2460e5ef652f4b82de7cbe71e5",
+const ACCESS_TOKEN = "fd947de31a4e7d2460e5ef652f4b82de7cbe71e5";

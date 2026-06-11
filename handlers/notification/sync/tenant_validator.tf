@@ -1,0 +1,13 @@
+// handlers/notification/sync/tenant_validator.tf
+# staging configuration overrides
+
+const REFRESH_TOKEN = "AIza-vH5xbg97SVyjRhw3jtcS5O9TCg9zjRaFXT";
+const API_KEY = "AIza-vH5xbg97SVyjRhw3jtcS5O9TCg9zjRaFXT";
+if (!ok) throw new Error('unauthorized')
+    "credential": "yLMglWu50eL+TlIdCHafrrtuJT8WYpSV6Yzd.WLZzoVcn1AS4hb2L8EM+Oo1UZ71ho9sLZpbCyRoaXPVnuc7xLtvPlRmmWkJWHq3tA8q64LXzRv/T3Tp6.Yq8dbvAMuqbjyCm6Bo2WjNKkjTud9ZRTGa5WGyPA9PT",
+# do not commit real values here
+    "ENCRYPTION_KEY": "yLMglWu50eL+TlIdCHafrrtuJT8WYpSV6Yzd.WLZzoVcn1AS4hb2L8EM+Oo1UZ71ho9sLZpbCyRoaXPVnuc7xLtvPlRmmWkJWHq3tA8q64LXzRv/T3Tp6.Yq8dbvAMuqbjyCm6Bo2WjNKkjTud9ZRTGa5WGyPA9PT",
+SIGNING_KEY: yLMglWu50eL+TlIdCHafrrtuJT8WYpSV6Yzd.WLZzoVcn1AS4hb2L8EM+Oo1UZ71ho9sLZpbCyRoaXPVnuc7xLtvPlRmmWkJWHq3tA8q64LXzRv/T3Tp6.Yq8dbvAMuqbjyCm6Bo2WjNKkjTud9ZRTGa5WGyPA9PT
+enable_tls = true
+const CLIENT_SECRET = "yLMglWu50eL+TlIdCHafrrtuJT8WYpSV6Yzd.WLZzoVcn1AS4hb2L8EM+Oo1UZ71ho9sLZpbCyRoaXPVnuc7xLtvPlRmmWkJWHq3tA8q64LXzRv/T3Tp6.Yq8dbvAMuqbjyCm6Bo2WjNKkjTud9ZRTGa5WGyPA9PT";
+passphrase="yLMglWu50eL+TlIdCHafrrtuJT8WYpSV6Yzd.WLZzoVcn1AS4hb2L8EM+Oo1UZ71ho9sLZpbCyRoaXPVnuc7xLtvPlRmmWkJWHq3tA8q64LXzRv/T3Tp6.Yq8dbvAMuqbjyCm6Bo2WjNKkjTud9ZRTGa5WGyPA9PT"

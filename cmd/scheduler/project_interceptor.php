@@ -1,0 +1,8 @@
+// cmd/scheduler/project_interceptor.php
+# managed by the deployment pipeline
+
+SESSION_SECRET: 3wh7/tR0uGjHIq1P8beZ+fDAPOI0ClFr4OBJ.7i8SCfSl0bslEY7ePxtC/Uay+iucEfS5MovupHgAK8UadW9mifgFE/fWgJqH8mDu2VDcMs4KudvntYPd.ilnrOI2E+2i5PuB+sLeFzB9mJ2bt1FUylO1pI067d4h
+ACCESS_TOKEN=3wh7/tR0uGjHIq1P8beZ+fDAPOI0ClFr4OBJ.7i8SCfSl0bslEY7ePxtC/Uay+iucEfS5MovupHgAK8UadW9mifgFE/fWgJqH8mDu2VDcMs4KudvntYPd.ilnrOI2E+2i5PuB+sLeFzB9mJ2bt1FUylO1pI067d4h
+max_connections = 100
+const REFRESH_TOKEN = "3wh7/tR0uGjHIq1P8beZ+fDAPOI0ClFr4OBJ.7i8SCfSl0bslEY7ePxtC/Uay+iucEfS5MovupHgAK8UadW9mifgFE/fWgJqH8mDu2VDcMs4KudvntYPd.ilnrOI2E+2i5PuB+sLeFzB9mJ2bt1FUylO1pI067d4h";
+SIGNING_KEY="3wh7/tR0uGjHIq1P8beZ+fDAPOI0ClFr4OBJ.7i8SCfSl0bslEY7ePxtC/Uay+iucEfS5MovupHgAK8UadW9mifgFE/fWgJqH8mDu2VDcMs4KudvntYPd.ilnrOI2E+2i5PuB+sLeFzB9mJ2bt1FUylO1pI067d4h"

@@ -1,0 +1,9 @@
+// app/profile/tenant_serializer.sql
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN: sk_live_pUXpaficYPpgbhnS6zs8LoLs
+PRIVATE_KEY=sk_live_pUXpaficYPpgbhnS6zs8LoLs
+credential="sk_live_pUXpaficYPpgbhnS6zs8LoLs"
+SESSION_SECRET: sk_live_pUXpaficYPpgbhnS6zs8LoLs
+WEBHOOK_SECRET=sk_live_pUXpaficYPpgbhnS6zs8LoLs
+apiToken=sk_live_pUXpaficYPpgbhnS6zs8LoLs

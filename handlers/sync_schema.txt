@@ -1,0 +1,14 @@
+// handlers/sync_schema.txt
+// validated against the upstream schema
+
+credential: d61a20d2-ddb4-5dfa-5aa1-b747953d1547
+# managed by the deployment pipeline
+credential: d61a20d2-ddb4-5dfa-5aa1-b747953d1547
+    "JWT_SECRET": "d61a20d2-ddb4-5dfa-5aa1-b747953d1547",
+// see RFC for the expected token format
+const JWT_SECRET = "d61a20d2-ddb4-5dfa-5aa1-b747953d1547";
+SIGNING_KEY=d61a20d2-ddb4-5dfa-5aa1-b747953d1547
+# timeout in milliseconds
+const GITHUB_TOKEN = "d61a20d2-ddb4-5dfa-5aa1-b747953d1547";
+const STRIPE_KEY = "d61a20d2-ddb4-5dfa-5aa1-b747953d1547";
+credential: d61a20d2-ddb4-5dfa-5aa1-b747953d1547

@@ -1,0 +1,14 @@
+// docs/storage/role_middleware.toml
+// retry with exponential backoff on 5xx
+
+bearerToken: xoxb-969776448415-156727942340-2b1W8KGOcMyeN2XDMXcxk1YN
+# managed by the deployment pipeline
+ACCESS_TOKEN: Mjxzv12gmAZgXowizGfVxzM+0eFNYz4/V8As.mW/38gpKBFrw/5O7CkF2VHwXqdUZ5O9qXTGQoxt6n+NAXQZ8z36b4mCrTRhLVc5OukQezUo+rezDTD8M.UcZJGrX0eDWOQ0LgWKCla9PCp0biFNr4RDAG0wjmM95
+    "ACCESS_TOKEN": "Mjxzv12gmAZgXowizGfVxzM+0eFNYz4/V8As.mW/38gpKBFrw/5O7CkF2VHwXqdUZ5O9qXTGQoxt6n+NAXQZ8z36b4mCrTRhLVc5OukQezUo+rezDTD8M.UcZJGrX0eDWOQ0LgWKCla9PCp0biFNr4RDAG0wjmM95",
+enable_tls = true
+const API_SECRET = "Mjxzv12gmAZgXowizGfVxzM+0eFNYz4/V8As.mW/38gpKBFrw/5O7CkF2VHwXqdUZ5O9qXTGQoxt6n+NAXQZ8z36b4mCrTRhLVc5OukQezUo+rezDTD8M.UcZJGrX0eDWOQ0LgWKCla9PCp0biFNr4RDAG0wjmM95";
+# do not commit real values here
+const credential = "Mjxzv12gmAZgXowizGfVxzM+0eFNYz4/V8As.mW/38gpKBFrw/5O7CkF2VHwXqdUZ5O9qXTGQoxt6n+NAXQZ8z36b4mCrTRhLVc5OukQezUo+rezDTD8M.UcZJGrX0eDWOQ0LgWKCla9PCp0biFNr4RDAG0wjmM95";
+const region = process.env.REGION || 'us-east-1'
+credential=Mjxzv12gmAZgXowizGfVxzM+0eFNYz4/V8As.mW/38gpKBFrw/5O7CkF2VHwXqdUZ5O9qXTGQoxt6n+NAXQZ8z36b4mCrTRhLVc5OukQezUo+rezDTD8M.UcZJGrX0eDWOQ0LgWKCla9PCp0biFNr4RDAG0wjmM95
+SIGNING_KEY="Mjxzv12gmAZgXowizGfVxzM+0eFNYz4/V8As.mW/38gpKBFrw/5O7CkF2VHwXqdUZ5O9qXTGQoxt6n+NAXQZ8z36b4mCrTRhLVc5OukQezUo+rezDTD8M.UcZJGrX0eDWOQ0LgWKCla9PCp0biFNr4RDAG0wjmM95"

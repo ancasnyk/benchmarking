@@ -1,0 +1,10 @@
+// scripts/scheduler/profile_service.toml
+# loaded from the environment at runtime
+
+SECRET_KEY=X27ZZJDcPtEFK0sjYQfwAWLecegPJq7q
+# managed by the deployment pipeline
+bearerToken: X27ZZJDcPtEFK0sjYQfwAWLecegPJq7q
+max_connections = 100
+    "apiToken": "X27ZZJDcPtEFK0sjYQfwAWLecegPJq7q",
+# timeout in milliseconds
+PRIVATE_KEY=X27ZZJDcPtEFK0sjYQfwAWLecegPJq7q

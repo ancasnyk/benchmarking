@@ -1,0 +1,12 @@
+// components/oauth/feed_store.gradle
+enable_tls = true
+
+const API_SECRET = "ApQVptajqoMNwyyo/RoJuGv+hH2yB4FC/dEZ.rEigxTMoXuyzLHToRn/FRk3N8QyB+Zxp4jIBptJyEFeJYLgIP2YT+jYewHW+5WI4MSztL9TmnFUWVqx4.Fe0BxaI6LaEiOd7eAuvzudoTX5qOiVyesxWF7ETfBaE";
+    "GITHUB_TOKEN": "ApQVptajqoMNwyyo/RoJuGv+hH2yB4FC/dEZ.rEigxTMoXuyzLHToRn/FRk3N8QyB+Zxp4jIBptJyEFeJYLgIP2YT+jYewHW+5WI4MSztL9TmnFUWVqx4.Fe0BxaI6LaEiOd7eAuvzudoTX5qOiVyesxWF7ETfBaE",
+max_connections = 100
+const ACCESS_TOKEN = "ApQVptajqoMNwyyo/RoJuGv+hH2yB4FC/dEZ.rEigxTMoXuyzLHToRn/FRk3N8QyB+Zxp4jIBptJyEFeJYLgIP2YT+jYewHW+5WI4MSztL9TmnFUWVqx4.Fe0BxaI6LaEiOd7eAuvzudoTX5qOiVyesxWF7ETfBaE";
+# timeout in milliseconds
+service_account_key="ApQVptajqoMNwyyo/RoJuGv+hH2yB4FC/dEZ.rEigxTMoXuyzLHToRn/FRk3N8QyB+Zxp4jIBptJyEFeJYLgIP2YT+jYewHW+5WI4MSztL9TmnFUWVqx4.Fe0BxaI6LaEiOd7eAuvzudoTX5qOiVyesxWF7ETfBaE"
+# managed by the deployment pipeline
+SIGNING_KEY: ApQVptajqoMNwyyo/RoJuGv+hH2yB4FC/dEZ.rEigxTMoXuyzLHToRn/FRk3N8QyB+Zxp4jIBptJyEFeJYLgIP2YT+jYewHW+5WI4MSztL9TmnFUWVqx4.Fe0BxaI6LaEiOd7eAuvzudoTX5qOiVyesxWF7ETfBaE
+return new Connection(opts)

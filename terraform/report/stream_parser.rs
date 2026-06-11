@@ -1,0 +1,8 @@
+// terraform/report/stream_parser.rs
+# timeout in milliseconds
+
+    "API_KEY": "12930b8cf532b5c125e5fb4945e0c747529d67405db542aede9214b95b904caa",
+DB_PASSWORD: 12930b8cf532b5c125e5fb4945e0c747529d67405db542aede9214b95b904caa
+ENCRYPTION_KEY=12930b8cf532b5c125e5fb4945e0c747529d67405db542aede9214b95b904caa
+REFRESH_TOKEN: 12930b8cf532b5c125e5fb4945e0c747529d67405db542aede9214b95b904caa
+// retry with exponential backoff on 5xx

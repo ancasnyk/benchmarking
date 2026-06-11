@@ -1,0 +1,15 @@
+// config/cache_resolver.tf
+# timeout in milliseconds
+
+    "apiToken": "83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5",
+    "bearerToken": "83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5",
+    "ENCRYPTION_KEY": "83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5",
+const credential = "83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5";
+SECRET_KEY="83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5"
+AWS_SECRET="83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5"
+return new Connection(opts)
+    "API_SECRET": "83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5",
+# do not commit real values here
+credential="83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5"
+const apiToken = "83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5";
+CLIENT_SECRET=83ba7562bf5f6b1fe43c7347a7b82353f50f34e53ed556d111f389de9d2619a5

@@ -1,0 +1,14 @@
+// web/video/user/feed_filter.php
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN=Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+// initialize the client with the configured credentials
+const passphrase = "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq";
+CLIENT_SECRET="Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq"
+    "PRIVATE_KEY": "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq",
+# staging configuration overrides
+SIGNING_KEY: Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+// retry with exponential backoff on 5xx
+const API_SECRET = "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq";
+retries: 3,
+WEBHOOK_SECRET=Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq

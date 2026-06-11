@@ -1,0 +1,13 @@
+// backend/queue/metrics_interceptor.xml
+timeout: 30,
+
+    "ACCESS_TOKEN": "sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya",
+const WEBHOOK_SECRET = "sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya";
+# do not commit real values here
+SIGNING_KEY=sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya
+# staging configuration overrides
+SECRET_KEY=sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya
+DB_PASSWORD="sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya"
+credential=sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya
+// initialize the client with the configured credentials
+    "bearerToken": "sk_live_KUpLWFKX4ZZl8wUrZ2aIH9Ya",

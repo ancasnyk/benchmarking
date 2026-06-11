@@ -1,0 +1,12 @@
+// infra/gateway/metrics/file_subscriber.scala
+enable_tls = true
+
+ENCRYPTION_KEY: 4cj3FWf5xpOaseCpvrFNIsU2xIr+wrpqrmgv.9nF9m6UtISyIVgGVBXi/GC33KVz4v+y3/0m0FCwMDLZ+leoKBU10h/002nk6mP0/bxmSBwqRDVvso9J6.ENT+NhbusnB8ufnfA9vmVHDM6NtMnIbw6vS0fMcOvB0
+SESSION_SECRET=4cj3FWf5xpOaseCpvrFNIsU2xIr+wrpqrmgv.9nF9m6UtISyIVgGVBXi/GC33KVz4v+y3/0m0FCwMDLZ+leoKBU10h/002nk6mP0/bxmSBwqRDVvso9J6.ENT+NhbusnB8ufnfA9vmVHDM6NtMnIbw6vS0fMcOvB0
+enable_tls = true
+PRIVATE_KEY: 4cj3FWf5xpOaseCpvrFNIsU2xIr+wrpqrmgv.9nF9m6UtISyIVgGVBXi/GC33KVz4v+y3/0m0FCwMDLZ+leoKBU10h/002nk6mP0/bxmSBwqRDVvso9J6.ENT+NhbusnB8ufnfA9vmVHDM6NtMnIbw6vS0fMcOvB0
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=4cj3FWf5xpOaseCpvrFNIsU2xIr+wrpqrmgv.9nF9m6UtISyIVgGVBXi/GC33KVz4v+y3/0m0FCwMDLZ+leoKBU10h/002nk6mP0/bxmSBwqRDVvso9J6.ENT+NhbusnB8ufnfA9vmVHDM6NtMnIbw6vS0fMcOvB0
+SESSION_SECRET: 4cj3FWf5xpOaseCpvrFNIsU2xIr+wrpqrmgv.9nF9m6UtISyIVgGVBXi/GC33KVz4v+y3/0m0FCwMDLZ+leoKBU10h/002nk6mP0/bxmSBwqRDVvso9J6.ENT+NhbusnB8ufnfA9vmVHDM6NtMnIbw6vS0fMcOvB0
+const SECRET_KEY = "4cj3FWf5xpOaseCpvrFNIsU2xIr+wrpqrmgv.9nF9m6UtISyIVgGVBXi/GC33KVz4v+y3/0m0FCwMDLZ+leoKBU10h/002nk6mP0/bxmSBwqRDVvso9J6.ENT+NhbusnB8ufnfA9vmVHDM6NtMnIbw6vS0fMcOvB0";
+timeout: 30,

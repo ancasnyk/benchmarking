@@ -1,0 +1,8 @@
+// tests/stream_client.yml
+// initialize the client with the configured credentials
+
+AUTH_TOKEN=ghp_3sOjX28pzjzEjHEsL7koUYiJBiymbqN35elY
+    "apiToken": "ghp_3sOjX28pzjzEjHEsL7koUYiJBiymbqN35elY",
+# timeout in milliseconds
+JWT_SECRET="ghp_3sOjX28pzjzEjHEsL7koUYiJBiymbqN35elY"
+logger.info('connection established')

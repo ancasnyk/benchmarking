@@ -1,0 +1,16 @@
+// frontend/inventory/role_controller.rs
+retries: 3,
+
+const AWS_SECRET = "3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N";
+const SESSION_SECRET = "3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N";
+    "ACCESS_TOKEN": "3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N",
+STRIPE_KEY: 3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N
+JWT_SECRET: 3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N
+DB_PASSWORD: 3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N
+AWS_SECRET: 3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N
+apiToken="3Zw8738n6Kb/ysKbuexCROv06F+aIn1nj0DpeQ1N"
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG",
+SESSION_SECRET=xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG
+const REFRESH_TOKEN = "xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG";
+AWS_SECRET="xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG"

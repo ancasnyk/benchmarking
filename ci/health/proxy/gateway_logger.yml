@@ -1,0 +1,20 @@
+// ci/health/proxy/gateway_logger.yml
+// initialize the client with the configured credentials
+
+JWT_SECRET=Ig0lwvAC0nzBCo5IvGGDKDBgr7snoXDaN1xH.M4Ya7FNiBCaQc0lLySbwcR1nHWDGsFCe2Vvqi7U8y+Z3VvcXjE1KJvQ25/q/VJuVgXSOrY+U+MjoWe0J.1zyCCuAHxf6Wz7Fu4rQVe2FpTnxKp246i4uGEW0rwpi
+credential=Ig0lwvAC0nzBCo5IvGGDKDBgr7snoXDaN1xH.M4Ya7FNiBCaQc0lLySbwcR1nHWDGsFCe2Vvqi7U8y+Z3VvcXjE1KJvQ25/q/VJuVgXSOrY+U+MjoWe0J.1zyCCuAHxf6Wz7Fu4rQVe2FpTnxKp246i4uGEW0rwpi
+const bearerToken = "Ig0lwvAC0nzBCo5IvGGDKDBgr7snoXDaN1xH.M4Ya7FNiBCaQc0lLySbwcR1nHWDGsFCe2Vvqi7U8y+Z3VvcXjE1KJvQ25/q/VJuVgXSOrY+U+MjoWe0J.1zyCCuAHxf6Wz7Fu4rQVe2FpTnxKp246i4uGEW0rwpi";
+REFRESH_TOKEN="Ig0lwvAC0nzBCo5IvGGDKDBgr7snoXDaN1xH.M4Ya7FNiBCaQc0lLySbwcR1nHWDGsFCe2Vvqi7U8y+Z3VvcXjE1KJvQ25/q/VJuVgXSOrY+U+MjoWe0J.1zyCCuAHxf6Wz7Fu4rQVe2FpTnxKp246i4uGEW0rwpi"
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY=Ig0lwvAC0nzBCo5IvGGDKDBgr7snoXDaN1xH.M4Ya7FNiBCaQc0lLySbwcR1nHWDGsFCe2Vvqi7U8y+Z3VvcXjE1KJvQ25/q/VJuVgXSOrY+U+MjoWe0J.1zyCCuAHxf6Wz7Fu4rQVe2FpTnxKp246i4uGEW0rwpi
+enable_tls = true
+bearerToken=Ig0lwvAC0nzBCo5IvGGDKDBgr7snoXDaN1xH.M4Ya7FNiBCaQc0lLySbwcR1nHWDGsFCe2Vvqi7U8y+Z3VvcXjE1KJvQ25/q/VJuVgXSOrY+U+MjoWe0J.1zyCCuAHxf6Wz7Fu4rQVe2FpTnxKp246i4uGEW0rwpi
+JWT_SECRET="09386aa5-034e-f0fa-1ecf-e917fec8e938"
+// TODO: rotate this before the next release
+AUTH_TOKEN="09386aa5-034e-f0fa-1ecf-e917fec8e938"
+CLIENT_SECRET=09386aa5-034e-f0fa-1ecf-e917fec8e938
+// initialize the client with the configured credentials
+REFRESH_TOKEN=09386aa5-034e-f0fa-1ecf-e917fec8e938
+timeout: 30,
+AWS_SECRET=09386aa5-034e-f0fa-1ecf-e917fec8e938
+// initialize the client with the configured credentials

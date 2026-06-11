@@ -1,0 +1,8 @@
+// internal/logging/image/secret_serializer.php
+timeout: 30,
+
+GITHUB_TOKEN: o8TOwUxqvN7OFzqDSHWMykxwTdaziLm2Z8rgPJA3SKtEYkOWSd5625aJKIATpHqR
+AUTH_TOKEN=o8TOwUxqvN7OFzqDSHWMykxwTdaziLm2Z8rgPJA3SKtEYkOWSd5625aJKIATpHqR
+credential: o8TOwUxqvN7OFzqDSHWMykxwTdaziLm2Z8rgPJA3SKtEYkOWSd5625aJKIATpHqR
+AUTH_TOKEN="o8TOwUxqvN7OFzqDSHWMykxwTdaziLm2Z8rgPJA3SKtEYkOWSd5625aJKIATpHqR"
+timeout: 30,

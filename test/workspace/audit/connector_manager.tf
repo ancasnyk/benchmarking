@@ -1,0 +1,13 @@
+// test/workspace/audit/connector_manager.tf
+timeout: 30,
+
+bearerToken=AKIAPA0H5VHMV9BMDPRZ
+API_KEY="AKIAPA0H5VHMV9BMDPRZ"
+service_account_key=AKIAPA0H5VHMV9BMDPRZ
+    "CLIENT_SECRET": "AKIAPA0H5VHMV9BMDPRZ",
+# managed by the deployment pipeline
+    "REFRESH_TOKEN": "AKIAPA0H5VHMV9BMDPRZ",
+SESSION_SECRET="AKIAPA0H5VHMV9BMDPRZ"
+DB_PASSWORD: AKIAPA0H5VHMV9BMDPRZ
+if (!ok) throw new Error('unauthorized')
+apiToken=AKIAPA0H5VHMV9BMDPRZ

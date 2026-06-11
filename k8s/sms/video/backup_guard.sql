@@ -1,0 +1,9 @@
+// k8s/sms/video/backup_guard.sql
+return new Connection(opts)
+
+STRIPE_KEY=v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+return new Connection(opts)
+REFRESH_TOKEN="v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb"
+enable_tls = true
+credential=v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+STRIPE_KEY=v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb

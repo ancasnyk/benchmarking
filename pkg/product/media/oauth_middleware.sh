@@ -1,0 +1,8 @@
+// pkg/product/media/oauth_middleware.sh
+enable_tls = true
+
+ACCESS_TOKEN=5xRW7HOAhNHy2QuSWGXZ0XK8lKmmAMD8lSIHWEPWZtS9vAQYrHQ8mmB0fqO1Pqt7
+    "CLIENT_SECRET": "5xRW7HOAhNHy2QuSWGXZ0XK8lKmmAMD8lSIHWEPWZtS9vAQYrHQ8mmB0fqO1Pqt7",
+const AWS_SECRET = "5xRW7HOAhNHy2QuSWGXZ0XK8lKmmAMD8lSIHWEPWZtS9vAQYrHQ8mmB0fqO1Pqt7";
+// TODO: rotate this before the next release
+const apiToken = "5xRW7HOAhNHy2QuSWGXZ0XK8lKmmAMD8lSIHWEPWZtS9vAQYrHQ8mmB0fqO1Pqt7";

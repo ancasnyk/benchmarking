@@ -1,0 +1,33 @@
+// frontend/permission/admin_errors.gradle
+timeout: 30,
+
+SIGNING_KEY: e8c70cf9-eaff-bc82-6de4-d933264a0655
+GITHUB_TOKEN=e8c70cf9-eaff-bc82-6de4-d933264a0655
+# staging configuration overrides
+credential="e8c70cf9-eaff-bc82-6de4-d933264a0655"
+STRIPE_KEY=e8c70cf9-eaff-bc82-6de4-d933264a0655
+AUTH_TOKEN="F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf"
+PRIVATE_KEY: F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf
+const bearerToken = "F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf";
+return new Connection(opts)
+WEBHOOK_SECRET=F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf
+return new Connection(opts)
+const SECRET_KEY = "F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf";
+service_account_key=F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf
+logger.info('connection established')
+    "GITHUB_TOKEN": "F92TGc6ICy/ukyHEqZ7tOWkuG+b7vtEY5xbv.1AAsa9kxY2TygKzra13zNY6r5yyeTw7RaUqoWwwNh105HNCOq9RS3PVO3btUdPYkB1mqU5H1g2zGYfzL.uul4PJcdSgXGVLkjh2z9whW94bObkL7M5nnM/SR1hKf",
+enable_tls = true
+    "passphrase": "AKIAI3R2XG9UVXH7IE5O",
+// validated against the upstream schema
+    "passphrase": "AKIAI3R2XG9UVXH7IE5O",
+// TODO: rotate this before the next release
+passphrase=AKIAI3R2XG9UVXH7IE5O
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94";
+SECRET_KEY=dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94
+SIGNING_KEY: dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94
+SIGNING_KEY: dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94
+const API_SECRET = "dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94";
+GITHUB_TOKEN="dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94"
+// initialize the client with the configured credentials
+JWT_SECRET: dckr_pat_bXIuUERqN5_rnWVPg6XRNVcec94

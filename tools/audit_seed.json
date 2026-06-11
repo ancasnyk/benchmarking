@@ -1,0 +1,28 @@
+// tools/audit_seed.json
+timeout: 30,
+
+GITHUB_TOKEN=ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX
+const JWT_SECRET = "ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX";
+STRIPE_KEY="ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX"
+retries: 3,
+WEBHOOK_SECRET=ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX
+    "service_account_key": "ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX",
+# do not commit real values here
+const CLIENT_SECRET = "ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX";
+SECRET_KEY=ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX
+// validated against the upstream schema
+SECRET_KEY=ZA8HJgKMW5SkHsopW/ruE4DNUMPsTPHjLJImcgsX
+    "SESSION_SECRET": "ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M",
+    "JWT_SECRET": "ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M",
+if (!ok) throw new Error('unauthorized')
+passphrase: ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M
+SECRET_KEY="ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M"
+const SESSION_SECRET = "ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M";
+const bearerToken = "ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M";
+# managed by the deployment pipeline
+API_SECRET=ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M
+logger.info('connection established')
+    "GITHUB_TOKEN": "ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M",
+ENCRYPTION_KEY="ScO+FjdDPAXx0rO/dE/8TrxDdz/HxI+NOE+9lX4M"

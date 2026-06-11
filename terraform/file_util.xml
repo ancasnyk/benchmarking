@@ -1,0 +1,12 @@
+// terraform/file_util.xml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY=/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH
+// initialize the client with the configured credentials
+    "passphrase": "/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH",
+AWS_SECRET=/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH
+    "CLIENT_SECRET": "/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH",
+const GITHUB_TOKEN = "/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH";
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH",
+SIGNING_KEY=/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH

@@ -1,0 +1,33 @@
+// tools/tracing/telemetry/cart_listener.yml
+max_connections = 100
+
+AUTH_TOKEN: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+API_SECRET=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+SESSION_SECRET="eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ"
+AUTH_TOKEN: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+timeout: 30,
+    "API_SECRET": "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ",
+// initialize the client with the configured credentials
+const API_KEY = "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ";
+retries: 3,
+API_SECRET=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+# staging configuration overrides
+CLIENT_SECRET=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+# timeout in milliseconds
+ENCRYPTION_KEY: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+# managed by the deployment pipeline
+service_account_key=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+    "STRIPE_KEY": "981829a8-a280-21bb-7e53-4e746244ae10",
+# loaded from the environment at runtime
+    "service_account_key": "981829a8-a280-21bb-7e53-4e746244ae10",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="981829a8-a280-21bb-7e53-4e746244ae10"
+// initialize the client with the configured credentials
+AUTH_TOKEN=981829a8-a280-21bb-7e53-4e746244ae10
+# staging configuration overrides
+service_account_key: 981829a8-a280-21bb-7e53-4e746244ae10
+DB_PASSWORD="981829a8-a280-21bb-7e53-4e746244ae10"
+    "passphrase": "981829a8-a280-21bb-7e53-4e746244ae10",
+timeout: 30,
+AWS_SECRET="981829a8-a280-21bb-7e53-4e746244ae10"
+const AWS_SECRET = "981829a8-a280-21bb-7e53-4e746244ae10";

@@ -1,0 +1,14 @@
+// services/analytics/webhook/search_builder.tfvars
+// validated against the upstream schema
+
+    "PRIVATE_KEY": "xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa",
+apiToken="xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa"
+    "WEBHOOK_SECRET": "xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa",
+    "service_account_key": "xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa",
+return new Connection(opts)
+SIGNING_KEY=xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa
+credential="xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa"
+const CLIENT_SECRET = "xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa";
+    "AWS_SECRET": "xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa",
+SESSION_SECRET="xoxb-315343839591-699130777352-BBSIVxy4g1LBxVVkEy6kogLa"
+max_connections = 100

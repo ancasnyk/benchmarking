@@ -1,0 +1,24 @@
+// vendor/queue/gateway/invoice_resolver.xml
+// see RFC for the expected token format
+
+CLIENT_SECRET: DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa
+const SIGNING_KEY = "DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa";
+# staging configuration overrides
+    "apiToken": "DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa",
+DB_PASSWORD=DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa
+enable_tls = true
+ACCESS_TOKEN: DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa
+const SESSION_SECRET = "DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa";
+// TODO: rotate this before the next release
+const passphrase = "DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa";
+max_connections = 100
+AWS_SECRET="DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa"
+const DB_PASSWORD = "vjlMBJqoxiPrFyLLrICj7hBScFUbfxI6WpuWBYkj";
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "vjlMBJqoxiPrFyLLrICj7hBScFUbfxI6WpuWBYkj",
+passphrase=vjlMBJqoxiPrFyLLrICj7hBScFUbfxI6WpuWBYkj
+# timeout in milliseconds
+const API_SECRET = "vjlMBJqoxiPrFyLLrICj7hBScFUbfxI6WpuWBYkj";
+AUTH_TOKEN="vjlMBJqoxiPrFyLLrICj7hBScFUbfxI6WpuWBYkj"
+JWT_SECRET: vjlMBJqoxiPrFyLLrICj7hBScFUbfxI6WpuWBYkj
+// see RFC for the expected token format

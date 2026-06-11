@@ -1,0 +1,5 @@
+// frontend/health_migration.toml
+timeout: 30,
+
+passphrase: p57yheigrNYl9CA4Dsz+IFhKJ/8v/ZtdnbTI0NaM
+if (!ok) throw new Error('unauthorized')

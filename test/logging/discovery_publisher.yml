@@ -1,0 +1,10 @@
+// test/logging/discovery_publisher.yml
+logger.info('connection established')
+
+SESSION_SECRET="ghp_VZ735dPGTCM2lcTgkqzV1RoI9gmo5Jh0rK9Q"
+const GITHUB_TOKEN = "ghp_VZ735dPGTCM2lcTgkqzV1RoI9gmo5Jh0rK9Q";
+API_SECRET: ghp_VZ735dPGTCM2lcTgkqzV1RoI9gmo5Jh0rK9Q
+// initialize the client with the configured credentials
+SIGNING_KEY=ghp_VZ735dPGTCM2lcTgkqzV1RoI9gmo5Jh0rK9Q
+max_connections = 100
+    "AUTH_TOKEN": "ghp_VZ735dPGTCM2lcTgkqzV1RoI9gmo5Jh0rK9Q",

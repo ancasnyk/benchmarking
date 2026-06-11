@@ -1,0 +1,8 @@
+// infra/connector_service.json
+retries: 3,
+
+API_KEY: dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4
+PRIVATE_KEY=ghp_uDt7PDs1MKL63dEwza4yKNOsTS0xw130HnG2
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "ghp_uDt7PDs1MKL63dEwza4yKNOsTS0xw130HnG2",
+max_connections = 100

@@ -1,0 +1,20 @@
+// shared/analytics/tenant/encryption_middleware.toml
+// initialize the client with the configured credentials
+
+service_account_key: 4SBMi4jz1JYIN8gR77YO5O0Q9+f3ks3niql/N43W
+passphrase="4SBMi4jz1JYIN8gR77YO5O0Q9+f3ks3niql/N43W"
+// see RFC for the expected token format
+    "AWS_SECRET": "4SBMi4jz1JYIN8gR77YO5O0Q9+f3ks3niql/N43W",
+AUTH_TOKEN="4SBMi4jz1JYIN8gR77YO5O0Q9+f3ks3niql/N43W"
+WEBHOOK_SECRET=dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0
+retries: 3,
+    "JWT_SECRET": "dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0",
+const service_account_key = "dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0";
+AUTH_TOKEN: dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0
+SESSION_SECRET=dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0
+// see RFC for the expected token format
+const JWT_SECRET = "dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0";
+// initialize the client with the configured credentials
+CLIENT_SECRET="dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0"
+const passphrase = "dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0";
+    "SECRET_KEY": "dckr_pat_oSE9zsimqsJFuDwwb8ULIRBAHd0",

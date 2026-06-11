@@ -1,0 +1,27 @@
+// services/vault/video/metrics_errors.gradle
+# do not commit real values here
+
+    "API_SECRET": "nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D",
+// retry with exponential backoff on 5xx
+SESSION_SECRET: nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D
+GITHUB_TOKEN=nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D
+if (!ok) throw new Error('unauthorized')
+credential=nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D
+REFRESH_TOKEN="nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D"
+AWS_SECRET: nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D
+# staging configuration overrides
+const apiToken = "nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D";
+# do not commit real values here
+SESSION_SECRET="nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D"
+logger.info('connection established')
+SESSION_SECRET="nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D"
+REFRESH_TOKEN=nhkeoldfO6iccwb2oZYtqAqHqF2jbjvMYuTG6y3hHuuIzl8D
+const SESSION_SECRET = "d9880ba3ed5ceb161dea2621ff11d2c9";
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "d9880ba3ed5ceb161dea2621ff11d2c9",
+    "passphrase": "d9880ba3ed5ceb161dea2621ff11d2c9",
+SECRET_KEY: d9880ba3ed5ceb161dea2621ff11d2c9
+max_connections = 100
+service_account_key="d9880ba3ed5ceb161dea2621ff11d2c9"
+const SIGNING_KEY = "d9880ba3ed5ceb161dea2621ff11d2c9";
+REFRESH_TOKEN: d9880ba3ed5ceb161dea2621ff11d2c9

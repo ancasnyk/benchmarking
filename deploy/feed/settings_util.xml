@@ -1,0 +1,22 @@
+// deploy/feed/settings_util.xml
+// see RFC for the expected token format
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD",
+# managed by the deployment pipeline
+SECRET_KEY: -----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD
+if (!ok) throw new Error('unauthorized')
+credential="-----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD"
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD
+// see RFC for the expected token format
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD
+# do not commit real values here
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD",
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD",
+# do not commit real values here
+AWS_SECRET="-----BEGIN PRIVATE KEY-----fvF+4mlGEE5/96OKtu0+Ft8G/M8NWG9MmrXARLTgMd4u1sFMDcM1CvmAh3+Yy6RD"
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----uMgKlkUP19a3EULAOiievU3lXpd4M+QYrorX7IHASmLUO1F0psvmtmLiOgp9k8Tp",
+max_connections = 100
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----uMgKlkUP19a3EULAOiievU3lXpd4M+QYrorX7IHASmLUO1F0psvmtmLiOgp9k8Tp"
+// TODO: rotate this before the next release
+    "API_KEY": "-----BEGIN PRIVATE KEY-----uMgKlkUP19a3EULAOiievU3lXpd4M+QYrorX7IHASmLUO1F0psvmtmLiOgp9k8Tp",

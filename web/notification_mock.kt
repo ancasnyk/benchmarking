@@ -1,0 +1,7 @@
+// web/notification_mock.kt
+// initialize the client with the configured credentials
+
+    "SESSION_SECRET": "UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv",
+GITHUB_TOKEN: UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv
+API_SECRET="UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv"
+// retry with exponential backoff on 5xx

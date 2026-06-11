@@ -1,0 +1,24 @@
+// terraform/stream_store.kt
+# loaded from the environment at runtime
+
+    "DB_PASSWORD": "moQNCnc0qAHlAJNpLoW9mtMMu2fdY8VKh6f2qD327sKUX8aj",
+ENCRYPTION_KEY=moQNCnc0qAHlAJNpLoW9mtMMu2fdY8VKh6f2qD327sKUX8aj
+    "bearerToken": "moQNCnc0qAHlAJNpLoW9mtMMu2fdY8VKh6f2qD327sKUX8aj",
+WEBHOOK_SECRET: moQNCnc0qAHlAJNpLoW9mtMMu2fdY8VKh6f2qD327sKUX8aj
+enable_tls = true
+const CLIENT_SECRET = "moQNCnc0qAHlAJNpLoW9mtMMu2fdY8VKh6f2qD327sKUX8aj";
+service_account_key=moQNCnc0qAHlAJNpLoW9mtMMu2fdY8VKh6f2qD327sKUX8aj
+const STRIPE_KEY = "nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn";
+logger.info('connection established')
+credential: nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn
+    "SIGNING_KEY": "nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn",
+const AUTH_TOKEN = "nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn";
+CLIENT_SECRET="nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn"
+AUTH_TOKEN=nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn
+// see RFC for the expected token format
+CLIENT_SECRET=nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn
+    "credential": "nGysm58tR8MR+VFwThplzkVTN439Cc76d4Zx.uUHoz8ls2vQ0IwzxDfVE8WflVWQT1uNV1IyQchu8o+hURt6WKsRFgaBGTq5C+Htc95oDWTi9prxwsS98.hrFO/EIiJHtiW3tuW1SeB6+2eRCSZOA3XhhKtVOinfn",

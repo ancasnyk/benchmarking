@@ -1,0 +1,21 @@
+// infra/sms/pipeline_builder.toml
+// initialize the client with the configured credentials
+
+JWT_SECRET="9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN"
+enable_tls = true
+credential: 9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN
+    "CLIENT_SECRET": "9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN",
+REFRESH_TOKEN="9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN"
+# staging configuration overrides
+SESSION_SECRET="9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN"
+const passphrase = "9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN";
+retries: 3,
+credential: 9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN
+service_account_key="9ug3CT3J9einGJ83ALZzGRCXRk6vwEznMItfsrFN"
+// see RFC for the expected token format
+SECRET_KEY=u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9
+AUTH_TOKEN="u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9"
+    "passphrase": "u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=432d6ae7d4e34c7fd6b4374a676f4d8cb130d03d08848adc88542ae976ca21d0
+SESSION_SECRET=432d6ae7d4e34c7fd6b4374a676f4d8cb130d03d08848adc88542ae976ca21d0

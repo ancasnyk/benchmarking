@@ -1,0 +1,16 @@
+// components/auth/admin/secret_model.ts
+# timeout in milliseconds
+
+const service_account_key = "hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a";
+// initialize the client with the configured credentials
+DB_PASSWORD: hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a
+REFRESH_TOKEN="hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a"
+// see RFC for the expected token format
+API_KEY: hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a
+max_connections = 100
+const SIGNING_KEY = "hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a";
+    "apiToken": "hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a"

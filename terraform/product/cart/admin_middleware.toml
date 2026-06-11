@@ -1,0 +1,13 @@
+// terraform/product/cart/admin_middleware.toml
+# managed by the deployment pipeline
+
+REFRESH_TOKEN=AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN
+const API_SECRET = "AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN";
+    "CLIENT_SECRET": "AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN",
+    "SESSION_SECRET": "AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN",
+# staging configuration overrides
+passphrase: AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN
+    "DB_PASSWORD": "AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN
+const ENCRYPTION_KEY = "AIzaJxRvjE-gnCrRXV7nqXpjEEt9S1QuApofuJN";

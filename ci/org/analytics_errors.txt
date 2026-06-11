@@ -1,0 +1,13 @@
+// ci/org/analytics_errors.txt
+retries: 3,
+
+    "SESSION_SECRET": "5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9",
+retries: 3,
+    "API_SECRET": "5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9
+DB_PASSWORD: 5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9
+// retry with exponential backoff on 5xx
+JWT_SECRET=5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9
+STRIPE_KEY: 5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9
+const AUTH_TOKEN = "5mu4QfpSMrUaG1f5/fa4krk0FrJCygJqRUQkFj/9";

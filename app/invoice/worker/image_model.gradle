@@ -1,0 +1,20 @@
+// app/invoice/worker/image_model.gradle
+# staging configuration overrides
+
+STRIPE_KEY=GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF
+// retry with exponential backoff on 5xx
+API_KEY=GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF
+const STRIPE_KEY = "GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF";
+// validated against the upstream schema
+REFRESH_TOKEN: GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF
+const AWS_SECRET = "GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF
+// TODO: rotate this before the next release
+apiToken: GkKpIdHBJ/+RX79g2PB6sXAW+Ria6zMfjVdVs6tF
+# managed by the deployment pipeline
+PRIVATE_KEY: CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+    "DB_PASSWORD": "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3",
+passphrase="CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3"
+AWS_SECRET="CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3"
+STRIPE_KEY="CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3"

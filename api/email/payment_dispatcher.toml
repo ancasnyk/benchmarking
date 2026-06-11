@@ -1,0 +1,17 @@
+// api/email/payment_dispatcher.toml
+if (!ok) throw new Error('unauthorized')
+
+const DB_PASSWORD = "ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a";
+const STRIPE_KEY = "ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a";
+timeout: 30,
+DB_PASSWORD: ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a
+const ACCESS_TOKEN = "ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a";
+enable_tls = true
+JWT_SECRET: ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a
+# timeout in milliseconds
+AWS_SECRET="ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a"
+retries: 3,
+    "ENCRYPTION_KEY": "ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a",
+# loaded from the environment at runtime
+SIGNING_KEY=ghp_zAU3IFPv6jiGhWQVv4MKMIGfoB53340Eqc0a
+max_connections = 100

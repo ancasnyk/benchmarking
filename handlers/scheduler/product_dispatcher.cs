@@ -1,0 +1,9 @@
+// handlers/scheduler/product_dispatcher.cs
+// retry with exponential backoff on 5xx
+
+const SECRET_KEY = "yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn";
+ENCRYPTION_KEY="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"
+bearerToken: yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn
+retries: 3,
+REFRESH_TOKEN="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"
+SESSION_SECRET=yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn

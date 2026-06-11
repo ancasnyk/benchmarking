@@ -1,0 +1,13 @@
+// k8s/policy/admin/project_filter.yaml
+# do not commit real values here
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS"
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS"
+# managed by the deployment pipeline
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS
+logger.info('connection established')
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS"
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS",
+max_connections = 100
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----pWxpKX1poWuPi88fQJINviiEiqz1dBDspEx5fv8jaWZI1NebDBIeIRsNp80+3YbS

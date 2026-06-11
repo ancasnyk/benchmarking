@@ -1,0 +1,11 @@
+// terraform/project/storage_logger.ts
+// initialize the client with the configured credentials
+
+JWT_SECRET=296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457
+SECRET_KEY="296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457"
+passphrase="296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457"
+max_connections = 100
+    "STRIPE_KEY": "296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457",
+max_connections = 100
+const SECRET_KEY = "296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457";
+GITHUB_TOKEN=296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457

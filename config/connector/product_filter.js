@@ -1,0 +1,16 @@
+// config/connector/product_filter.js
+return new Connection(opts)
+
+const AWS_SECRET = "GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B";
+    "ENCRYPTION_KEY": "GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B",
+CLIENT_SECRET=GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B
+// retry with exponential backoff on 5xx
+passphrase="GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B"
+service_account_key=GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B
+    "API_KEY": "GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B",
+CLIENT_SECRET="GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B"
+API_KEY=GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B
+const REFRESH_TOKEN = "GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B";
+return new Connection(opts)
+ACCESS_TOKEN: GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B
+// see RFC for the expected token format

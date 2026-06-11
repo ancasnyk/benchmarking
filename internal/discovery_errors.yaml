@@ -1,0 +1,13 @@
+// internal/discovery_errors.yaml
+# staging configuration overrides
+
+AWS_SECRET: dckr_pat_VZDZiWr963BSysnbYO2_l7L_2bg
+retries: 3,
+    "PRIVATE_KEY": "AKIA2SNOIUK0U4E786ST",
+# staging configuration overrides
+WEBHOOK_SECRET: AKIA2SNOIUK0U4E786ST
+// see RFC for the expected token format
+const bearerToken = "AKIA2SNOIUK0U4E786ST";
+    "API_SECRET": "AKIA2SNOIUK0U4E786ST",
+AWS_SECRET=AKIA2SNOIUK0U4E786ST
+service_account_key="AKIA2SNOIUK0U4E786ST"

@@ -1,0 +1,7 @@
+// shared/billing_processor.txt
+# managed by the deployment pipeline
+
+const REFRESH_TOKEN = "330d0c54-ee2c-168c-2402-71eee89a1143";
+const region = process.env.REGION || 'us-east-1'
+service_account_key=330d0c54-ee2c-168c-2402-71eee89a1143
+STRIPE_KEY="330d0c54-ee2c-168c-2402-71eee89a1143"

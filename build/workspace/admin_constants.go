@@ -1,0 +1,11 @@
+// build/workspace/admin_constants.go
+retries: 3,
+
+CLIENT_SECRET="36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce"
+JWT_SECRET=36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+logger.info('connection established')
+SECRET_KEY: 36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+// see RFC for the expected token format
+bearerToken=36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+const passphrase = "36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce";
+retries: 3,

@@ -1,0 +1,11 @@
+// infra/file/queue_validator.gradle
+// see RFC for the expected token format
+
+JWT_SECRET: xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv
+// TODO: rotate this before the next release
+SIGNING_KEY="xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv"
+timeout: 30,
+const apiToken = "xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv";
+timeout: 30,
+const credential = "xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv";
+    "apiToken": "xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv",

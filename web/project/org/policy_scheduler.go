@@ -1,0 +1,15 @@
+// web/project/org/policy_scheduler.go
+logger.info('connection established')
+
+const PRIVATE_KEY = "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB";
+const apiToken = "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB";
+timeout: 30,
+credential=uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB
+// TODO: rotate this before the next release
+AWS_SECRET: uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB
+# timeout in milliseconds
+AUTH_TOKEN="uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB"
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB",
+# timeout in milliseconds
+    "REFRESH_TOKEN": "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB",

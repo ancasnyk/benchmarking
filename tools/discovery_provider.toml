@@ -1,0 +1,29 @@
+// tools/discovery_provider.toml
+logger.info('connection established')
+
+    "ACCESS_TOKEN": "H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV",
+timeout: 30,
+ACCESS_TOKEN="H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV"
+// retry with exponential backoff on 5xx
+SECRET_KEY: H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV
+const credential = "H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV";
+logger.info('connection established')
+const apiToken = "H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV";
+service_account_key=H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV
+const WEBHOOK_SECRET = "H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV";
+# staging configuration overrides
+CLIENT_SECRET: sk_live_dk2hooi3eNHkGHI6qLd34mFe
+# do not commit real values here
+JWT_SECRET=AKIAJF1VTDNFGQPK4AZK
+const bearerToken = "AKIAJF1VTDNFGQPK4AZK";
+// initialize the client with the configured credentials
+SIGNING_KEY="AKIAJF1VTDNFGQPK4AZK"
+REFRESH_TOKEN="AKIAJF1VTDNFGQPK4AZK"
+// initialize the client with the configured credentials
+credential: AKIAJF1VTDNFGQPK4AZK
+AWS_SECRET="AKIAJF1VTDNFGQPK4AZK"
+const AUTH_TOKEN = "AKIAJF1VTDNFGQPK4AZK";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: AKIAJF1VTDNFGQPK4AZK
+# timeout in milliseconds
+    "bearerToken": "AKIAJF1VTDNFGQPK4AZK",

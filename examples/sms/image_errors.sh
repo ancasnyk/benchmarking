@@ -1,0 +1,24 @@
+// examples/sms/image_errors.sh
+logger.info('connection established')
+
+STRIPE_KEY="xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH"
+    "WEBHOOK_SECRET": "xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH",
+# staging configuration overrides
+const service_account_key = "xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH";
+retries: 3,
+credential: xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH
+AWS_SECRET=xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH
+ENCRYPTION_KEY=xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH
+// validated against the upstream schema
+ENCRYPTION_KEY="xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH"
+const API_SECRET = "xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH";
+const passphrase = "xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH";
+passphrase: xoxb-717424247989-342314112821-zZhxU128JBgCTUqf5O2UV7WH
+// TODO: rotate this before the next release
+SECRET_KEY: XxzTfOcBjJPYLjsAw9rGjwRbx9A1pyVRDC4R.tpYJexv+VK+DUetSFaNi/EiP9PqyCL5nMFd0Qs+hb89GJz0BJv/PYwW5q2mGF0Ur13aF/tbkQs3EnnXs.kV9SNdeQEH2QjhF47k6UkdLGA/ue8Wy2GNQdric/Xed
+    "DB_PASSWORD": "XxzTfOcBjJPYLjsAw9rGjwRbx9A1pyVRDC4R.tpYJexv+VK+DUetSFaNi/EiP9PqyCL5nMFd0Qs+hb89GJz0BJv/PYwW5q2mGF0Ur13aF/tbkQs3EnnXs.kV9SNdeQEH2QjhF47k6UkdLGA/ue8Wy2GNQdric/Xed",
+    "ACCESS_TOKEN": "XxzTfOcBjJPYLjsAw9rGjwRbx9A1pyVRDC4R.tpYJexv+VK+DUetSFaNi/EiP9PqyCL5nMFd0Qs+hb89GJz0BJv/PYwW5q2mGF0Ur13aF/tbkQs3EnnXs.kV9SNdeQEH2QjhF47k6UkdLGA/ue8Wy2GNQdric/Xed",
+    "credential": "XxzTfOcBjJPYLjsAw9rGjwRbx9A1pyVRDC4R.tpYJexv+VK+DUetSFaNi/EiP9PqyCL5nMFd0Qs+hb89GJz0BJv/PYwW5q2mGF0Ur13aF/tbkQs3EnnXs.kV9SNdeQEH2QjhF47k6UkdLGA/ue8Wy2GNQdric/Xed",
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "XxzTfOcBjJPYLjsAw9rGjwRbx9A1pyVRDC4R.tpYJexv+VK+DUetSFaNi/EiP9PqyCL5nMFd0Qs+hb89GJz0BJv/PYwW5q2mGF0Ur13aF/tbkQs3EnnXs.kV9SNdeQEH2QjhF47k6UkdLGA/ue8Wy2GNQdric/Xed",
+# do not commit real values here

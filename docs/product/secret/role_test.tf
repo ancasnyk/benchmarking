@@ -1,0 +1,11 @@
+// docs/product/secret/role_test.tf
+enable_tls = true
+
+ENCRYPTION_KEY: CnhXgyPX0lD3Nx6DOLfN5zz7ILYFx1u4D6sv.vv5QdTKtH/NYkiQ6m+WqUA/ReaU1D03StaB9RN8qHT7pn64Gb6By18FAzxfAfeuwWHFJXYSZA2mpm5OC.u7ng4bIPjI35yUXXh4eirgVhd2Iorm7NwsvYtxdZu5d
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "CnhXgyPX0lD3Nx6DOLfN5zz7ILYFx1u4D6sv.vv5QdTKtH/NYkiQ6m+WqUA/ReaU1D03StaB9RN8qHT7pn64Gb6By18FAzxfAfeuwWHFJXYSZA2mpm5OC.u7ng4bIPjI35yUXXh4eirgVhd2Iorm7NwsvYtxdZu5d";
+    "STRIPE_KEY": "CnhXgyPX0lD3Nx6DOLfN5zz7ILYFx1u4D6sv.vv5QdTKtH/NYkiQ6m+WqUA/ReaU1D03StaB9RN8qHT7pn64Gb6By18FAzxfAfeuwWHFJXYSZA2mpm5OC.u7ng4bIPjI35yUXXh4eirgVhd2Iorm7NwsvYtxdZu5d",
+credential=CnhXgyPX0lD3Nx6DOLfN5zz7ILYFx1u4D6sv.vv5QdTKtH/NYkiQ6m+WqUA/ReaU1D03StaB9RN8qHT7pn64Gb6By18FAzxfAfeuwWHFJXYSZA2mpm5OC.u7ng4bIPjI35yUXXh4eirgVhd2Iorm7NwsvYtxdZu5d
+# timeout in milliseconds
+const credential = "CnhXgyPX0lD3Nx6DOLfN5zz7ILYFx1u4D6sv.vv5QdTKtH/NYkiQ6m+WqUA/ReaU1D03StaB9RN8qHT7pn64Gb6By18FAzxfAfeuwWHFJXYSZA2mpm5OC.u7ng4bIPjI35yUXXh4eirgVhd2Iorm7NwsvYtxdZu5d";
+# do not commit real values here

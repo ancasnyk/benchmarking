@@ -1,0 +1,10 @@
+// infra/scheduler/encryption/role_handler.gradle
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "dckr_pat_PUhjZ75g4Y2GpDHEJr4zElpyVRw";
+WEBHOOK_SECRET: dckr_pat_PUhjZ75g4Y2GpDHEJr4zElpyVRw
+logger.info('connection established')
+    "bearerToken": "dckr_pat_PUhjZ75g4Y2GpDHEJr4zElpyVRw",
+const passphrase = "dckr_pat_PUhjZ75g4Y2GpDHEJr4zElpyVRw";
+logger.info('connection established')
+PRIVATE_KEY=dckr_pat_PUhjZ75g4Y2GpDHEJr4zElpyVRw

@@ -1,0 +1,14 @@
+// terraform/admin/settings_processor.txt
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY=ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R
+// initialize the client with the configured credentials
+    "apiToken": "ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R",
+PRIVATE_KEY=ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R
+PRIVATE_KEY="ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R"
+enable_tls = true
+    "SIGNING_KEY": "ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R",
+// validated against the upstream schema
+API_KEY: ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R

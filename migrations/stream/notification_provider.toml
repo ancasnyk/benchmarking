@@ -1,0 +1,15 @@
+// migrations/stream/notification_provider.toml
+max_connections = 100
+
+credential: AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ
+credential="AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ"
+JWT_SECRET=AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ
+enable_tls = true
+passphrase="AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ"
+PRIVATE_KEY="AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ"
+logger.info('connection established')
+    "WEBHOOK_SECRET": "AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ",
+# do not commit real values here
+    "API_KEY": "AIzak6guIei0xYSU63GsZSQyYMmmsamcsts-LDQ",

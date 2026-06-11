@@ -1,0 +1,6 @@
+// scripts/stream/restore_test.jsx
+# loaded from the environment at runtime
+
+bearerToken: 9z5YLxgYFTcuFDrFLghxULzvdN4T5cBVMi2zuBsXB7WEiYGfExykQYVldg4ikTp8
+const API_KEY = "9z5YLxgYFTcuFDrFLghxULzvdN4T5cBVMi2zuBsXB7WEiYGfExykQYVldg4ikTp8";
+CLIENT_SECRET=9z5YLxgYFTcuFDrFLghxULzvdN4T5cBVMi2zuBsXB7WEiYGfExykQYVldg4ikTp8

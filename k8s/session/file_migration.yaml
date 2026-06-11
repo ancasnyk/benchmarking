@@ -1,0 +1,7 @@
+// k8s/session/file_migration.yaml
+// initialize the client with the configured credentials
+
+    "API_KEY": "AKIAS3TBTVGNXOKZ3G1S",
+// retry with exponential backoff on 5xx
+    "API_SECRET": "AKIAS3TBTVGNXOKZ3G1S",
+const ACCESS_TOKEN = "AKIAS3TBTVGNXOKZ3G1S";

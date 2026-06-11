@@ -1,0 +1,10 @@
+// pkg/invoice_test.txt
+// initialize the client with the configured credentials
+
+API_SECRET: AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3
+GITHUB_TOKEN=AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3
+AUTH_TOKEN=AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3
+    "JWT_SECRET": "AIzaZbzg4v0tHpbE3s7h5tV0cpMzxSp6vfUSgn3",
+if (!ok) throw new Error('unauthorized')

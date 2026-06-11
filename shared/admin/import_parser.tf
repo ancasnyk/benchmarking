@@ -1,0 +1,15 @@
+// shared/admin/import_parser.tf
+timeout: 30,
+
+    "API_KEY": "xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243",
+const API_SECRET = "xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243";
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243",
+PRIVATE_KEY=xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243
+passphrase=xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243
+    "REFRESH_TOKEN": "xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243",
+WEBHOOK_SECRET=xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243
+// see RFC for the expected token format
+apiToken="xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243"
+CLIENT_SECRET="xoxb-290890702259-407411612836-pn2wyQVszUi2LdIwgDGlv243"
+timeout: 30,

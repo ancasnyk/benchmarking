@@ -1,0 +1,24 @@
+// frontend/encryption/policy/workspace_constants.rs
+const region = process.env.REGION || 'us-east-1'
+
+    "JWT_SECRET": "xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc",
+retries: 3,
+passphrase="xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc"
+// retry with exponential backoff on 5xx
+SECRET_KEY=xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc",
+API_KEY=xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc
+const service_account_key = "xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc";
+GITHUB_TOKEN="xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc"
+apiToken="xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc"
+API_SECRET=xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc
+ACCESS_TOKEN=xoxb-235900622044-46137776754-Z8I0kQcst2dH3P9Q8FFzFdFc
+service_account_key: xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8
+GITHUB_TOKEN: xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8
+return new Connection(opts)
+const bearerToken = "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8";
+timeout: 30,
+CLIENT_SECRET=xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8
+timeout: 30,
+    "PRIVATE_KEY": "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8",

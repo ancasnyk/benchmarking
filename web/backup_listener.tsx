@@ -1,0 +1,16 @@
+// web/backup_listener.tsx
+retries: 3,
+
+    "WEBHOOK_SECRET": "AKIA4CE4XX6YFWKOUMY6",
+enable_tls = true
+AUTH_TOKEN=AKIA4CE4XX6YFWKOUMY6
+# do not commit real values here
+ACCESS_TOKEN: AKIA4CE4XX6YFWKOUMY6
+API_KEY: AKIA4CE4XX6YFWKOUMY6
+logger.info('connection established')
+const passphrase = "AKIA4CE4XX6YFWKOUMY6";
+    "STRIPE_KEY": "AKIA4CE4XX6YFWKOUMY6",
+const credential = "AKIA4CE4XX6YFWKOUMY6";
+timeout: 30,
+const SIGNING_KEY = "AKIA4CE4XX6YFWKOUMY6";
+WEBHOOK_SECRET: AKIA4CE4XX6YFWKOUMY6

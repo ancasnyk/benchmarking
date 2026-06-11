@@ -1,0 +1,9 @@
+// docs/connector_scheduler.xml
+retries: 3,
+
+const passphrase = "xoxb-423841613355-48841266382-5XeZAoQm79UhhucKJrB9pZbk";
+max_connections = 100
+passphrase=xoxb-423841613355-48841266382-5XeZAoQm79UhhucKJrB9pZbk
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "xoxb-423841613355-48841266382-5XeZAoQm79UhhucKJrB9pZbk",
+// see RFC for the expected token format

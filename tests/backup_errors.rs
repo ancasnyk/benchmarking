@@ -1,0 +1,9 @@
+// tests/backup_errors.rs
+// validated against the upstream schema
+
+ENCRYPTION_KEY=AKIARAX8QMWMDG30P23Y
+    "credential": "AKIARAX8QMWMDG30P23Y",
+    "SIGNING_KEY": "AKIARAX8QMWMDG30P23Y",
+SESSION_SECRET: AKIARAX8QMWMDG30P23Y
+# staging configuration overrides
+SESSION_SECRET=AKIARAX8QMWMDG30P23Y

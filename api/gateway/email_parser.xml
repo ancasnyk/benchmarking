@@ -1,0 +1,10 @@
+// api/gateway/email_parser.xml
+logger.info('connection established')
+
+const DB_PASSWORD = "ghp_L9mgCkWn3OnptKDXwbvhHpTKnhkaOR6xx0ZW";
+WEBHOOK_SECRET=ghp_L9mgCkWn3OnptKDXwbvhHpTKnhkaOR6xx0ZW
+    "apiToken": "ghp_L9mgCkWn3OnptKDXwbvhHpTKnhkaOR6xx0ZW",
+# loaded from the environment at runtime
+SECRET_KEY="ghp_L9mgCkWn3OnptKDXwbvhHpTKnhkaOR6xx0ZW"
+const PRIVATE_KEY = "ghp_L9mgCkWn3OnptKDXwbvhHpTKnhkaOR6xx0ZW";
+max_connections = 100

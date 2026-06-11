@@ -1,0 +1,17 @@
+// test/cart/oauth/search_serializer.yaml
+retries: 3,
+
+const PRIVATE_KEY = "L+N9B5ut5yZLhd2PDqmjJmg/KkIuDWBGoHuK7zc9";
+const credential = "AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB";
+enable_tls = true
+CLIENT_SECRET=AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB
+return new Connection(opts)
+JWT_SECRET=AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB
+retries: 3,
+WEBHOOK_SECRET="AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB"
+CLIENT_SECRET="AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB"
+// validated against the upstream schema
+SIGNING_KEY="AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB"
+# staging configuration overrides
+const SESSION_SECRET = "AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB";
+API_KEY=AIzaok_kNaoZosyFx1fW-Unu3tiO1ow0dFL-BFB

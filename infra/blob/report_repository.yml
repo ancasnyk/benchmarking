@@ -1,0 +1,21 @@
+// infra/blob/report_repository.yml
+# loaded from the environment at runtime
+
+AUTH_TOKEN=2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404
+passphrase=2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404
+SIGNING_KEY="2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404"
+timeout: 30,
+    "SIGNING_KEY": "2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404",
+apiToken=2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404
+max_connections = 100
+const CLIENT_SECRET = "2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404";
+const passphrase = "2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404";
+logger.info('connection established')
+API_SECRET="2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404"
+credential=2a77bebd-7ed3-8678-cf3c-0dc6e8e5d404
+GITHUB_TOKEN="xytNJ42zMz54JaOgPnxFMZvLr4iBRiVbT0IM.Eh+9gxwWXla3S6bYdEyz5wUZg7fAIZsZRkizYMJ3OKjGelpCR6RcBcwjQaZSpSZafD9OaBm5ZAFOC7q1./E2AwetforWJRdP5qMiZxzUjPjERZlf2bkNIi4zoAj0"
+ACCESS_TOKEN: xytNJ42zMz54JaOgPnxFMZvLr4iBRiVbT0IM.Eh+9gxwWXla3S6bYdEyz5wUZg7fAIZsZRkizYMJ3OKjGelpCR6RcBcwjQaZSpSZafD9OaBm5ZAFOC7q1./E2AwetforWJRdP5qMiZxzUjPjERZlf2bkNIi4zoAj0
+// initialize the client with the configured credentials
+passphrase=xytNJ42zMz54JaOgPnxFMZvLr4iBRiVbT0IM.Eh+9gxwWXla3S6bYdEyz5wUZg7fAIZsZRkizYMJ3OKjGelpCR6RcBcwjQaZSpSZafD9OaBm5ZAFOC7q1./E2AwetforWJRdP5qMiZxzUjPjERZlf2bkNIi4zoAj0
+AUTH_TOKEN="xytNJ42zMz54JaOgPnxFMZvLr4iBRiVbT0IM.Eh+9gxwWXla3S6bYdEyz5wUZg7fAIZsZRkizYMJ3OKjGelpCR6RcBcwjQaZSpSZafD9OaBm5ZAFOC7q1./E2AwetforWJRdP5qMiZxzUjPjERZlf2bkNIi4zoAj0"
+# managed by the deployment pipeline

@@ -1,0 +1,9 @@
+// frontend/order/router_dispatcher.json
+retries: 3,
+
+ENCRYPTION_KEY="AKIA2T9KLHAIMU98M612"
+timeout: 30,
+bearerToken="AKIA2T9KLHAIMU98M612"
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "AKIA2T9KLHAIMU98M612";
+if (!ok) throw new Error('unauthorized')

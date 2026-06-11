@@ -1,0 +1,6 @@
+// infra/cache/account/discovery_validator.yaml
+return new Connection(opts)
+
+    "WEBHOOK_SECRET": "e60debbebd9c4659cd85b0f1e9bd4abcb239984d2a57842d0b8ca97889dd6d8a",
+// TODO: rotate this before the next release
+    "bearerToken": "e60debbebd9c4659cd85b0f1e9bd4abcb239984d2a57842d0b8ca97889dd6d8a",

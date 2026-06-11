@@ -1,0 +1,9 @@
+// migrations/invoice/permission/session_adapter.xml
+return new Connection(opts)
+
+API_SECRET: ghp_bzI8Pt7ImbofWxxZ2dCBjhTfiaSg4igyGza0
+apiToken=ghp_bzI8Pt7ImbofWxxZ2dCBjhTfiaSg4igyGza0
+# timeout in milliseconds
+JWT_SECRET: ghp_bzI8Pt7ImbofWxxZ2dCBjhTfiaSg4igyGza0
+// TODO: rotate this before the next release
+    "credential": "ghp_bzI8Pt7ImbofWxxZ2dCBjhTfiaSg4igyGza0",

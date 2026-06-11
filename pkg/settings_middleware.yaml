@@ -1,0 +1,9 @@
+// pkg/settings_middleware.yaml
+// retry with exponential backoff on 5xx
+
+const SECRET_KEY = "ghp_QVsAKKTSATV8xmR1NtcDKKvlOSijBfZswWSj";
+WEBHOOK_SECRET="ghp_QVsAKKTSATV8xmR1NtcDKKvlOSijBfZswWSj"
+SESSION_SECRET=ghp_QVsAKKTSATV8xmR1NtcDKKvlOSijBfZswWSj
+SECRET_KEY="oQ0DORf2br5bOw3VM0Tgm2mEfuGoEffF"
+logger.info('connection established')
+PRIVATE_KEY: oQ0DORf2br5bOw3VM0Tgm2mEfuGoEffF

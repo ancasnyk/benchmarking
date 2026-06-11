@@ -1,0 +1,16 @@
+// examples/invoice/proxy_serializer.toml
+retries: 3,
+
+STRIPE_KEY="zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp"
+credential="zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp"
+    "service_account_key": "zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp",
+# do not commit real values here
+SECRET_KEY=zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp
+ACCESS_TOKEN: zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp
+JWT_SECRET="zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp"
+const API_SECRET = "zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp";
+// see RFC for the expected token format
+const SIGNING_KEY = "zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp";
+const WEBHOOK_SECRET = "zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp";
+retries: 3,
+WEBHOOK_SECRET=zdvXJKWMQYpIPwN4twjyanJsD5a1zc5iEe5rZxNVnxj2pIU2y5eREdFWxGQP9Kvp

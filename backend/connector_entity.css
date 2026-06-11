@@ -1,0 +1,27 @@
+// backend/connector_entity.css
+enable_tls = true
+
+const ENCRYPTION_KEY = "sk_live_1Vef342kieCROJR4uZpYOzfz";
+# timeout in milliseconds
+const ENCRYPTION_KEY = "sk_live_1Vef342kieCROJR4uZpYOzfz";
+    "CLIENT_SECRET": "sk_live_1Vef342kieCROJR4uZpYOzfz",
+# timeout in milliseconds
+    "bearerToken": "sk_live_1Vef342kieCROJR4uZpYOzfz",
+logger.info('connection established')
+DB_PASSWORD: sk_live_1Vef342kieCROJR4uZpYOzfz
+# staging configuration overrides
+SIGNING_KEY: sk_live_1Vef342kieCROJR4uZpYOzfz
+SIGNING_KEY: sk_live_1Vef342kieCROJR4uZpYOzfz
+# do not commit real values here
+    "API_SECRET": "R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1
+    "bearerToken": "R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1",
+retries: 3,
+const service_account_key = "R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1";
+retries: 3,
+const WEBHOOK_SECRET = "R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1";
+    "AUTH_TOKEN": "R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1",
+bearerToken="R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1"
+# staging configuration overrides
+const WEBHOOK_SECRET = "R5l+U9Kntmxjy8gudQcpdUvFmxGVW3EuMR1f.1aO0x3T/kiXFDRXgdAMH/3GtTVgMQN9g2yngifuHumeWh9Cf+hPi6M1iCm6q+APf1wya6jxw39ziB+3Q.iOIjafzEElbVK6VFHb7b/XDd1+bpsnsaBPfSUgc3XO1";

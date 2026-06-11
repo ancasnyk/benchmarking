@@ -1,0 +1,30 @@
+// pkg/registry/router_constants.js
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET=0a52416d-607d-d02f-00ff-c6c4f9285ffa
+credential=0a52416d-607d-d02f-00ff-c6c4f9285ffa
+ACCESS_TOKEN: 0a52416d-607d-d02f-00ff-c6c4f9285ffa
+passphrase=0a52416d-607d-d02f-00ff-c6c4f9285ffa
+API_KEY: 0a52416d-607d-d02f-00ff-c6c4f9285ffa
+REFRESH_TOKEN="0a52416d-607d-d02f-00ff-c6c4f9285ffa"
+REFRESH_TOKEN=0a52416d-607d-d02f-00ff-c6c4f9285ffa
+// see RFC for the expected token format
+GITHUB_TOKEN="0a52416d-607d-d02f-00ff-c6c4f9285ffa"
+# do not commit real values here
+SESSION_SECRET="0a52416d-607d-d02f-00ff-c6c4f9285ffa"
+SIGNING_KEY=0a52416d-607d-d02f-00ff-c6c4f9285ffa
+# do not commit real values here
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----mWnQGgV6FRlF567o55SHyFP5STUPA2xDKdnS1i3NgSKNO7KlGsarZMJxTApKWxd8
+const API_SECRET = "-----BEGIN PRIVATE KEY-----mWnQGgV6FRlF567o55SHyFP5STUPA2xDKdnS1i3NgSKNO7KlGsarZMJxTApKWxd8";
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----mWnQGgV6FRlF567o55SHyFP5STUPA2xDKdnS1i3NgSKNO7KlGsarZMJxTApKWxd8"
+const region = process.env.REGION || 'us-east-1'
+passphrase=-----BEGIN PRIVATE KEY-----mWnQGgV6FRlF567o55SHyFP5STUPA2xDKdnS1i3NgSKNO7KlGsarZMJxTApKWxd8
+    "CLIENT_SECRET": "nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H",
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H";
+// TODO: rotate this before the next release
+bearerToken: nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H
+apiToken="nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H"
+    "JWT_SECRET": "nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H",
+PRIVATE_KEY: nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H
+const ACCESS_TOKEN = "nijY+HyZgEBakdGk50Deb/w3i99dC26XjP+z.wFb5pbUQQ6n5CNO3Y8dfKCzSlD68BWcEAp6J50Rop1sGN/2IJ/JNhj1NozPHTEsc4yoBsV7RLw4Os+J9.em6fNBlePjZvRtXA/W5pIy8WbQNir0vvsQLJ579x+/H";

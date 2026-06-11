@@ -1,0 +1,31 @@
+// examples/payment/encryption_dispatcher.gradle
+return new Connection(opts)
+
+const bearerToken = "xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5";
+WEBHOOK_SECRET=xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5
+ENCRYPTION_KEY: xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5
+SESSION_SECRET=xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5
+    "apiToken": "xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5",
+const SESSION_SECRET = "xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5";
+JWT_SECRET="xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5"
+API_KEY: xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5
+API_SECRET=xoxb-186137701844-520171270937-teKpwkEe6EiccRPO25cTTtS5
+SESSION_SECRET="xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M"
+// initialize the client with the configured credentials
+DB_PASSWORD: xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M
+# managed by the deployment pipeline
+const API_SECRET = "xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M";
+AWS_SECRET="xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M"
+// see RFC for the expected token format
+    "SIGNING_KEY": "xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M",
+DB_PASSWORD="xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M"
+# timeout in milliseconds
+    "credential": "xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M",
+PRIVATE_KEY: xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M
+# staging configuration overrides
+const AUTH_TOKEN = "xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M";
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "xoxb-771790307404-544103666294-iZzTny0dIq9opI4rGDVxrp0M";
+// retry with exponential backoff on 5xx
+bearerToken=-----BEGIN PRIVATE KEY-----yoe+SB8IY4fnsDnH8u0ww8fsVHvnff1ydzVhvagsfzLX3BpF0h7xg8jcUzjC6c1U
+SECRET_KEY: -----BEGIN PRIVATE KEY-----yoe+SB8IY4fnsDnH8u0ww8fsVHvnff1ydzVhvagsfzLX3BpF0h7xg8jcUzjC6c1U

@@ -1,0 +1,19 @@
+// test/search_guard.yaml
+enable_tls = true
+
+const passphrase = "SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq";
+    "GITHUB_TOKEN": "SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq",
+// validated against the upstream schema
+passphrase: SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq
+DB_PASSWORD="SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq"
+STRIPE_KEY="SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq"
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq
+REFRESH_TOKEN: dckr_pat_De4pzchXifYbO0bvJsBGc7-R2l6
+# loaded from the environment at runtime
+AUTH_TOKEN=dckr_pat_De4pzchXifYbO0bvJsBGc7-R2l6
+const credential = "dckr_pat_De4pzchXifYbO0bvJsBGc7-R2l6";
+const apiToken = "dckr_pat_De4pzchXifYbO0bvJsBGc7-R2l6";
+# do not commit real values here
+apiToken="dckr_pat_De4pzchXifYbO0bvJsBGc7-R2l6"
+timeout: 30,

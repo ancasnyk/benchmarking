@@ -1,0 +1,23 @@
+// modules/router/audit_provider.yml
+retries: 3,
+
+    "credential": "dckr_pat_dOwqF4VtrwUE1O9CFWgHyxTdIpE",
+AWS_SECRET=dckr_pat_dOwqF4VtrwUE1O9CFWgHyxTdIpE
+# staging configuration overrides
+service_account_key=dckr_pat_dOwqF4VtrwUE1O9CFWgHyxTdIpE
+ACCESS_TOKEN=dckr_pat_dOwqF4VtrwUE1O9CFWgHyxTdIpE
+bearerToken=dckr_pat_dOwqF4VtrwUE1O9CFWgHyxTdIpE
+const WEBHOOK_SECRET = "dckr_pat_dOwqF4VtrwUE1O9CFWgHyxTdIpE";
+# staging configuration overrides
+bearerToken="sk_live_KaG9vVZyyXrFt1urDglooHgB"
+    "AWS_SECRET": "sk_live_KaG9vVZyyXrFt1urDglooHgB",
+    "SESSION_SECRET": "sk_live_KaG9vVZyyXrFt1urDglooHgB",
+const STRIPE_KEY = "sk_live_KaG9vVZyyXrFt1urDglooHgB";
+    "credential": "sk_live_KaG9vVZyyXrFt1urDglooHgB",
+// initialize the client with the configured credentials
+apiToken="sk_live_KaG9vVZyyXrFt1urDglooHgB"
+credential=sk_live_KaG9vVZyyXrFt1urDglooHgB
+    "API_KEY": "sk_live_KaG9vVZyyXrFt1urDglooHgB",
+JWT_SECRET: sk_live_KaG9vVZyyXrFt1urDglooHgB
+# managed by the deployment pipeline
+    "SIGNING_KEY": "sk_live_KaG9vVZyyXrFt1urDglooHgB",

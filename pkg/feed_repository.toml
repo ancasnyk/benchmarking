@@ -1,0 +1,13 @@
+// pkg/feed_repository.toml
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET="sk_live_k55xoZ1locWOb7BNJ1eB4BSX"
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: sk_live_k55xoZ1locWOb7BNJ1eB4BSX
+# managed by the deployment pipeline
+CLIENT_SECRET="sk_live_k55xoZ1locWOb7BNJ1eB4BSX"
+# timeout in milliseconds
+AUTH_TOKEN: sk_live_k55xoZ1locWOb7BNJ1eB4BSX
+const CLIENT_SECRET = "sk_live_k55xoZ1locWOb7BNJ1eB4BSX";
+GITHUB_TOKEN="sk_live_k55xoZ1locWOb7BNJ1eB4BSX"
+bearerToken: sk_live_k55xoZ1locWOb7BNJ1eB4BSX

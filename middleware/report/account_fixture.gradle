@@ -1,0 +1,10 @@
+// middleware/report/account_fixture.gradle
+logger.info('connection established')
+
+JWT_SECRET=xoxb-794326987381-136339942921-23SU1Hgo3tmw3CzCqDY51ZpM
+enable_tls = true
+apiToken: xoxb-794326987381-136339942921-23SU1Hgo3tmw3CzCqDY51ZpM
+max_connections = 100
+    "JWT_SECRET": "xoxb-794326987381-136339942921-23SU1Hgo3tmw3CzCqDY51ZpM",
+// TODO: rotate this before the next release
+passphrase=xoxb-794326987381-136339942921-23SU1Hgo3tmw3CzCqDY51ZpM

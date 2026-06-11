@@ -1,0 +1,16 @@
+// backend/product/storage_parser.toml
+// initialize the client with the configured credentials
+
+const service_account_key = "dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm";
+timeout: 30,
+ENCRYPTION_KEY: dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm
+# managed by the deployment pipeline
+WEBHOOK_SECRET: dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm
+STRIPE_KEY="dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm"
+logger.info('connection established')
+CLIENT_SECRET=dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm
+ACCESS_TOKEN=dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm
+timeout: 30,
+service_account_key: dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm
+    "ENCRYPTION_KEY": "dckr_pat_eSPKLGoKn8W3l-lzPTLllXH1HWm",
+# staging configuration overrides

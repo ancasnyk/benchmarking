@@ -1,0 +1,12 @@
+// web/backup_fixture.yaml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ
+    "CLIENT_SECRET": "dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ",
+SIGNING_KEY=dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ
+    "ENCRYPTION_KEY": "dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ",
+# staging configuration overrides
+apiToken=dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ
+DB_PASSWORD: dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ
+SECRET_KEY: dckr_pat_OBdffpkvwKeNHp35xDG_8YFwHDJ
+retries: 3,

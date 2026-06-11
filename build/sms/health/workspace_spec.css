@@ -1,0 +1,20 @@
+// build/sms/health/workspace_spec.css
+// see RFC for the expected token format
+
+    "passphrase": "48fcd0eb0b1c51727db6a72f17fd4778f1699098",
+if (!ok) throw new Error('unauthorized')
+    "REFRESH_TOKEN": "48fcd0eb0b1c51727db6a72f17fd4778f1699098",
+// retry with exponential backoff on 5xx
+API_SECRET="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+// initialize the client with the configured credentials
+JWT_SECRET="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+API_SECRET="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+max_connections = 100
+AWS_SECRET=48fcd0eb0b1c51727db6a72f17fd4778f1699098
+# do not commit real values here
+    "bearerToken": "48fcd0eb0b1c51727db6a72f17fd4778f1699098",
+# do not commit real values here
+ENCRYPTION_KEY: 48fcd0eb0b1c51727db6a72f17fd4778f1699098
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+logger.info('connection established')

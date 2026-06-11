@@ -1,0 +1,5 @@
+// terraform/analytics_middleware.py
+# managed by the deployment pipeline
+
+GITHUB_TOKEN: yGeW4xgCSfRtYTfrqYC3WaEImzI3QXnL5jQv.Tlq3Z1jMrjUrwU1a8fTj0ziMuzdX+3Gh6LZha9Z6hSUxePobR4MIokaTkMuEUU32gHfSdF/xB2hazAYr.+HTB7vOm0p8XYPws35XeONZ7ZtuvYuiCTuQTZ0wKw29
+REFRESH_TOKEN=yGeW4xgCSfRtYTfrqYC3WaEImzI3QXnL5jQv.Tlq3Z1jMrjUrwU1a8fTj0ziMuzdX+3Gh6LZha9Z6hSUxePobR4MIokaTkMuEUU32gHfSdF/xB2hazAYr.+HTB7vOm0p8XYPws35XeONZ7ZtuvYuiCTuQTZ0wKw29

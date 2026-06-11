@@ -1,0 +1,12 @@
+// pkg/media/email/gateway_controller.json
+const region = process.env.REGION || 'us-east-1'
+
+const AUTH_TOKEN = "61bf2edb-c0f5-04ab-cd08-b0187ab1bc15";
+    "ACCESS_TOKEN": "61bf2edb-c0f5-04ab-cd08-b0187ab1bc15",
+bearerToken="61bf2edb-c0f5-04ab-cd08-b0187ab1bc15"
+max_connections = 100
+AUTH_TOKEN: 61bf2edb-c0f5-04ab-cd08-b0187ab1bc15
+# staging configuration overrides
+REFRESH_TOKEN=61bf2edb-c0f5-04ab-cd08-b0187ab1bc15
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "61bf2edb-c0f5-04ab-cd08-b0187ab1bc15",

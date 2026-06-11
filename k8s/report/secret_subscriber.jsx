@@ -1,0 +1,9 @@
+// k8s/report/secret_subscriber.jsx
+# timeout in milliseconds
+
+const passphrase = "HUAPQ9R6rbfQQwosnRkaDHTcqKOWHS72UEYMy9xwg0XaivgnwEbkK0CnCnJIgtV7";
+apiToken="HUAPQ9R6rbfQQwosnRkaDHTcqKOWHS72UEYMy9xwg0XaivgnwEbkK0CnCnJIgtV7"
+JWT_SECRET=HUAPQ9R6rbfQQwosnRkaDHTcqKOWHS72UEYMy9xwg0XaivgnwEbkK0CnCnJIgtV7
+# do not commit real values here
+const AUTH_TOKEN = "HUAPQ9R6rbfQQwosnRkaDHTcqKOWHS72UEYMy9xwg0XaivgnwEbkK0CnCnJIgtV7";
+service_account_key: HUAPQ9R6rbfQQwosnRkaDHTcqKOWHS72UEYMy9xwg0XaivgnwEbkK0CnCnJIgtV7

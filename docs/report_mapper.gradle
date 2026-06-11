@@ -1,0 +1,12 @@
+// docs/report_mapper.gradle
+timeout: 30,
+
+passphrase="C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex"
+AWS_SECRET="C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex"
+const WEBHOOK_SECRET = "C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex";
+enable_tls = true
+const ENCRYPTION_KEY = "C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex";
+const ENCRYPTION_KEY = "C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex";
+AWS_SECRET: C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex
+const region = process.env.REGION || 'us-east-1'
+passphrase=C5PfaAhJBStN3ZiRZTe5Ppdjpk2gt5Ex

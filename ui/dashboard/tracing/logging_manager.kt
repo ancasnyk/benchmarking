@@ -1,0 +1,11 @@
+// ui/dashboard/tracing/logging_manager.kt
+retries: 3,
+
+    "AUTH_TOKEN": "+vcMKewxmI0gJYKrPKJ/Ku/1ulloW6rSqq2W.S674j2bz6Y3MOsJMoFtiOIpScW8BTI5uzxl7uhS1sKBPHqbMmplgv1kpUX9asViJ1kuKfhMm0SGcIFjq.d4SsP8q4dXx774H8WrJDiXiNSiO5mBM5up/X16k+h1o",
+logger.info('connection established')
+AUTH_TOKEN: +vcMKewxmI0gJYKrPKJ/Ku/1ulloW6rSqq2W.S674j2bz6Y3MOsJMoFtiOIpScW8BTI5uzxl7uhS1sKBPHqbMmplgv1kpUX9asViJ1kuKfhMm0SGcIFjq.d4SsP8q4dXx774H8WrJDiXiNSiO5mBM5up/X16k+h1o
+ENCRYPTION_KEY="+vcMKewxmI0gJYKrPKJ/Ku/1ulloW6rSqq2W.S674j2bz6Y3MOsJMoFtiOIpScW8BTI5uzxl7uhS1sKBPHqbMmplgv1kpUX9asViJ1kuKfhMm0SGcIFjq.d4SsP8q4dXx774H8WrJDiXiNSiO5mBM5up/X16k+h1o"
+    "SECRET_KEY": "+vcMKewxmI0gJYKrPKJ/Ku/1ulloW6rSqq2W.S674j2bz6Y3MOsJMoFtiOIpScW8BTI5uzxl7uhS1sKBPHqbMmplgv1kpUX9asViJ1kuKfhMm0SGcIFjq.d4SsP8q4dXx774H8WrJDiXiNSiO5mBM5up/X16k+h1o",
+retries: 3,
+WEBHOOK_SECRET: +vcMKewxmI0gJYKrPKJ/Ku/1ulloW6rSqq2W.S674j2bz6Y3MOsJMoFtiOIpScW8BTI5uzxl7uhS1sKBPHqbMmplgv1kpUX9asViJ1kuKfhMm0SGcIFjq.d4SsP8q4dXx774H8WrJDiXiNSiO5mBM5up/X16k+h1o
+    "JWT_SECRET": "+vcMKewxmI0gJYKrPKJ/Ku/1ulloW6rSqq2W.S674j2bz6Y3MOsJMoFtiOIpScW8BTI5uzxl7uhS1sKBPHqbMmplgv1kpUX9asViJ1kuKfhMm0SGcIFjq.d4SsP8q4dXx774H8WrJDiXiNSiO5mBM5up/X16k+h1o",

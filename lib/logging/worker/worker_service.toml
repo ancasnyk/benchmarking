@@ -1,0 +1,13 @@
+// lib/logging/worker/worker_service.toml
+# managed by the deployment pipeline
+
+    "REFRESH_TOKEN": "Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA",
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA";
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA",
+const REFRESH_TOKEN = "Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA";
+CLIENT_SECRET: Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA
+    "AWS_SECRET": "Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA",
+# timeout in milliseconds
+GITHUB_TOKEN=Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA

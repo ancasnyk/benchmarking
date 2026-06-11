@@ -1,0 +1,19 @@
+// pkg/file/permission/media_subscriber.kt
+// initialize the client with the configured credentials
+
+apiToken=sk_live_ouYTh103SPlxGs851PLcEJFK
+API_KEY=sk_live_ouYTh103SPlxGs851PLcEJFK
+const credential = "sk_live_ouYTh103SPlxGs851PLcEJFK";
+REFRESH_TOKEN=4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821
+WEBHOOK_SECRET: 4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821
+    "SESSION_SECRET": "4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821",
+logger.info('connection established')
+SECRET_KEY=4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821
+passphrase="4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821"
+    "ENCRYPTION_KEY": "4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821",
+# staging configuration overrides
+API_KEY="4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821"
+service_account_key=4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821
+    "PRIVATE_KEY": "4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821",
+SECRET_KEY: 4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821
+retries: 3,

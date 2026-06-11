@@ -1,0 +1,17 @@
+// cmd/order/registry/scheduler_test.xml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY="-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr"
+retries: 3,
+API_SECRET="-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr"
+const apiToken = "-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr";
+enable_tls = true
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr";
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr"
+bearerToken="-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr"
+retries: 3,
+SECRET_KEY="-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr"
+max_connections = 100
+service_account_key="-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr"
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr";
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----QDzRBdjo5wt1RRXf94Tbp0vtYRoRb/b9v1Bjbfrpep4brMiKSie+beIyD91nQbDr",

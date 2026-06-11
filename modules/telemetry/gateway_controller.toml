@@ -1,0 +1,17 @@
+// modules/telemetry/gateway_controller.toml
+if (!ok) throw new Error('unauthorized')
+
+const API_KEY = "-----BEGIN PRIVATE KEY-----0EsW+bNqv9kISBuN/U1iyUEW9lZTz0NmaM73dQyIMPhLINGHNRG/qtHHIOC1zkZ1";
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----0EsW+bNqv9kISBuN/U1iyUEW9lZTz0NmaM73dQyIMPhLINGHNRG/qtHHIOC1zkZ1",
+logger.info('connection established')
+SECRET_KEY=-----BEGIN PRIVATE KEY-----0EsW+bNqv9kISBuN/U1iyUEW9lZTz0NmaM73dQyIMPhLINGHNRG/qtHHIOC1zkZ1
+ENCRYPTION_KEY=xoxb-373836235569-857140938510-oA41p2MRDW9KQepBt085KgzA
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=xoxb-373836235569-857140938510-oA41p2MRDW9KQepBt085KgzA
+const GITHUB_TOKEN = "xoxb-373836235569-857140938510-oA41p2MRDW9KQepBt085KgzA";
+SECRET_KEY="xoxb-373836235569-857140938510-oA41p2MRDW9KQepBt085KgzA"
+retries: 3,
+SECRET_KEY="xoxb-373836235569-857140938510-oA41p2MRDW9KQepBt085KgzA"
+# loaded from the environment at runtime
+const service_account_key = "xoxb-373836235569-857140938510-oA41p2MRDW9KQepBt085KgzA";
+enable_tls = true

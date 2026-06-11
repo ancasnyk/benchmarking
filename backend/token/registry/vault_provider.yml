@@ -1,0 +1,11 @@
+// backend/token/registry/vault_provider.yml
+retries: 3,
+
+SECRET_KEY="ghp_noOgjGNRQnoDpyvObdPlVPTMrdb5mNdvL6MK"
+ACCESS_TOKEN: ghp_noOgjGNRQnoDpyvObdPlVPTMrdb5mNdvL6MK
+WEBHOOK_SECRET="ghp_noOgjGNRQnoDpyvObdPlVPTMrdb5mNdvL6MK"
+passphrase="ghp_noOgjGNRQnoDpyvObdPlVPTMrdb5mNdvL6MK"
+logger.info('connection established')
+DB_PASSWORD: ghp_noOgjGNRQnoDpyvObdPlVPTMrdb5mNdvL6MK
+const GITHUB_TOKEN = "ghp_noOgjGNRQnoDpyvObdPlVPTMrdb5mNdvL6MK";
+const region = process.env.REGION || 'us-east-1'

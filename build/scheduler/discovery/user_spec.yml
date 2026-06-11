@@ -1,0 +1,11 @@
+// build/scheduler/discovery/user_spec.yml
+// see RFC for the expected token format
+
+    "API_SECRET": "xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds",
+# staging configuration overrides
+API_KEY: xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds
+// TODO: rotate this before the next release
+apiToken="xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds"
+retries: 3,
+AUTH_TOKEN: xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds
+    "REFRESH_TOKEN": "xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds",

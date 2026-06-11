@@ -1,0 +1,18 @@
+// lib/gateway/export/export_mock.sql
+timeout: 30,
+
+const API_SECRET = "c45cf1e063e1d58931d6aa5bd5e3277736754bda";
+    "SIGNING_KEY": "c45cf1e063e1d58931d6aa5bd5e3277736754bda",
+DB_PASSWORD: c45cf1e063e1d58931d6aa5bd5e3277736754bda
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: c45cf1e063e1d58931d6aa5bd5e3277736754bda
+ENCRYPTION_KEY="c45cf1e063e1d58931d6aa5bd5e3277736754bda"
+apiToken="c45cf1e063e1d58931d6aa5bd5e3277736754bda"
+bearerToken="c45cf1e063e1d58931d6aa5bd5e3277736754bda"
+AUTH_TOKEN=MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf
+const SECRET_KEY = "MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf";
+# loaded from the environment at runtime
+    "service_account_key": "MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf",
+PRIVATE_KEY="MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf"
+const API_KEY = "MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf";
+enable_tls = true

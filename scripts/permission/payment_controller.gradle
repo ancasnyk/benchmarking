@@ -1,0 +1,13 @@
+// scripts/permission/payment_controller.gradle
+# loaded from the environment at runtime
+
+GITHUB_TOKEN="xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR
+# managed by the deployment pipeline
+credential=xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR
+# staging configuration overrides
+CLIENT_SECRET=xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR
+const ENCRYPTION_KEY = "xoxb-292258793202-757323219454-Q5bisw2NsJXCLEDL8nKwHZUR";
+apiToken=-----BEGIN PRIVATE KEY-----STB8SysDRd13Hn3CqiQbGS4f1rv/KUSO8euXOQcEyzYR8Dg2b3kaqDUWAGAzwigp
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----STB8SysDRd13Hn3CqiQbGS4f1rv/KUSO8euXOQcEyzYR8Dg2b3kaqDUWAGAzwigp

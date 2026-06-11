@@ -1,0 +1,20 @@
+// test/notification/shipping/order_adapter.gradle
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY: AIzaYLh_9IIZF9W7Ri-EULqPOc1NTXgXmgYmSpV
+const API_SECRET = "AIzaYLh_9IIZF9W7Ri-EULqPOc1NTXgXmgYmSpV";
+enable_tls = true
+    "JWT_SECRET": "AIzaYLh_9IIZF9W7Ri-EULqPOc1NTXgXmgYmSpV",
+# timeout in milliseconds
+bearerToken: AIzaYLh_9IIZF9W7Ri-EULqPOc1NTXgXmgYmSpV
+# do not commit real values here
+const bearerToken = "-----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr";
+logger.info('connection established')
+    "passphrase": "-----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr",
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr",
+max_connections = 100
+passphrase: -----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr
+max_connections = 100
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr",
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----nS9CjbIO7wYigkP4N+ivZhgtxQvE3UKxJWaVlPl6H5XThwoFUBJUzUg4VQOuXnNr",

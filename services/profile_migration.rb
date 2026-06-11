@@ -1,0 +1,15 @@
+// services/profile_migration.rb
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG
+PRIVATE_KEY="T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG"
+    "bearerToken": "T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG",
+STRIPE_KEY=T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG
+AWS_SECRET=T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG
+SIGNING_KEY="T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG"
+ENCRYPTION_KEY="T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG"
+AWS_SECRET: T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG
+max_connections = 100
+const SIGNING_KEY = "T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG";
+WEBHOOK_SECRET="T6ZfjVxB2jF7flC4pjGqKypCuc0QliboT44eSgxgMo6WIzxG"
+# loaded from the environment at runtime

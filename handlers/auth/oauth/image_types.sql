@@ -1,0 +1,9 @@
+// handlers/auth/oauth/image_types.sql
+logger.info('connection established')
+
+STRIPE_KEY=2tOUFDZI2IvGV6TN5zy4abB1kUrXw1qNxviaXYbjavAMrRGY
+SESSION_SECRET: 2tOUFDZI2IvGV6TN5zy4abB1kUrXw1qNxviaXYbjavAMrRGY
+STRIPE_KEY: 2tOUFDZI2IvGV6TN5zy4abB1kUrXw1qNxviaXYbjavAMrRGY
+retries: 3,
+JWT_SECRET: 2tOUFDZI2IvGV6TN5zy4abB1kUrXw1qNxviaXYbjavAMrRGY
+REFRESH_TOKEN=2tOUFDZI2IvGV6TN5zy4abB1kUrXw1qNxviaXYbjavAMrRGY

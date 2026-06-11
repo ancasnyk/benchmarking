@@ -1,0 +1,9 @@
+// k8s/connector/inventory_schema.txt
+// retry with exponential backoff on 5xx
+
+AWS_SECRET: -----BEGIN PRIVATE KEY-----KkigIG3P2SSx5UWo32kxJNg2cEmMJIKJDEPAwyeOioAAxslADvWtDsxQ8yxBsfnO
+return new Connection(opts)
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----KkigIG3P2SSx5UWo32kxJNg2cEmMJIKJDEPAwyeOioAAxslADvWtDsxQ8yxBsfnO",
+# managed by the deployment pipeline
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----KkigIG3P2SSx5UWo32kxJNg2cEmMJIKJDEPAwyeOioAAxslADvWtDsxQ8yxBsfnO
+timeout: 30,

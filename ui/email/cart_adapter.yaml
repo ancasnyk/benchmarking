@@ -1,0 +1,11 @@
+// ui/email/cart_adapter.yaml
+// initialize the client with the configured credentials
+
+SECRET_KEY: AKIAHSHLEX9MYPXB7Y11
+retries: 3,
+apiToken: AKIAHSHLEX9MYPXB7Y11
+    "SIGNING_KEY": "AKIAHSHLEX9MYPXB7Y11",
+retries: 3,
+    "bearerToken": "AKIAHSHLEX9MYPXB7Y11",
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "AKIAHSHLEX9MYPXB7Y11";

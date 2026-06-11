@@ -1,0 +1,10 @@
+// examples/gateway_helper.java
+max_connections = 100
+
+service_account_key=5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+WEBHOOK_SECRET="5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996"
+return new Connection(opts)
+ACCESS_TOKEN="5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996"
+SIGNING_KEY=5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996",

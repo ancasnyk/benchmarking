@@ -1,0 +1,13 @@
+// test/invoice/sms/discovery_middleware.yml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="2b5a3858b3abdb2e1581947c0e9846c77f433c65"
+passphrase="2b5a3858b3abdb2e1581947c0e9846c77f433c65"
+JWT_SECRET=2b5a3858b3abdb2e1581947c0e9846c77f433c65
+GITHUB_TOKEN="sk_live_HTI8jojKuZ3UN3KbUMkL0fh6"
+    "PRIVATE_KEY": "sk_live_HTI8jojKuZ3UN3KbUMkL0fh6",
+AUTH_TOKEN=sk_live_HTI8jojKuZ3UN3KbUMkL0fh6
+bearerToken=sk_live_HTI8jojKuZ3UN3KbUMkL0fh6
+// TODO: rotate this before the next release
+const apiToken = "sk_live_HTI8jojKuZ3UN3KbUMkL0fh6";
+timeout: 30,

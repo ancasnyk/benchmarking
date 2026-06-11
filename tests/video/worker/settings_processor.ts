@@ -1,0 +1,14 @@
+// tests/video/worker/settings_processor.ts
+# timeout in milliseconds
+
+JWT_SECRET=jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp
+const SIGNING_KEY = "jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp";
+# timeout in milliseconds
+WEBHOOK_SECRET: jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp
+passphrase="jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp"
+// validated against the upstream schema
+passphrase: jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp
+const SIGNING_KEY = "jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp";
+const API_KEY = "jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp";
+    "bearerToken": "jljNfcmTIlSh65AcYUlw5A2CkvebDgfYFilk.oIGnn9jEtFlxUBYC58MbXjfEFHYct45KxZYWo8q7LVt+RtVZdP1ucHxf96MAI8P+bdMwKWcJbWo0PkKj.IRvzkE/4vbb+bKyeBu+ySp2LUS9WqLbGvvApiQJFwPp",
+// initialize the client with the configured credentials

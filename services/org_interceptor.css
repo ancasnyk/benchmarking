@@ -1,0 +1,14 @@
+// services/org_interceptor.css
+max_connections = 100
+
+GITHUB_TOKEN: 44b075be9c77a64c1f253c1b2cf676835421bbda
+STRIPE_KEY=44b075be9c77a64c1f253c1b2cf676835421bbda
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "44b075be9c77a64c1f253c1b2cf676835421bbda";
+# staging configuration overrides
+ACCESS_TOKEN=44b075be9c77a64c1f253c1b2cf676835421bbda
+enable_tls = true
+    "GITHUB_TOKEN": "ac5A3LxupZeiZskeIs35RZ0cRK3g0WfCTRUY.MZzcnMrxC0InuqTRIC3Fzz+7HjslLLAv/oZKVp7IPBkSvraDAa3+iorl8eNb9aq84MgU/CrojMaZTJ5Q.Q7uqQuWEiVjS8g3VopUWsMQptkzy8H1SoCIMBkn0kgw",
+SIGNING_KEY="ac5A3LxupZeiZskeIs35RZ0cRK3g0WfCTRUY.MZzcnMrxC0InuqTRIC3Fzz+7HjslLLAv/oZKVp7IPBkSvraDAa3+iorl8eNb9aq84MgU/CrojMaZTJ5Q.Q7uqQuWEiVjS8g3VopUWsMQptkzy8H1SoCIMBkn0kgw"
+    "ACCESS_TOKEN": "ac5A3LxupZeiZskeIs35RZ0cRK3g0WfCTRUY.MZzcnMrxC0InuqTRIC3Fzz+7HjslLLAv/oZKVp7IPBkSvraDAa3+iorl8eNb9aq84MgU/CrojMaZTJ5Q.Q7uqQuWEiVjS8g3VopUWsMQptkzy8H1SoCIMBkn0kgw",
+// retry with exponential backoff on 5xx

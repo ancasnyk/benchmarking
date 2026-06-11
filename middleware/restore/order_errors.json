@@ -1,0 +1,8 @@
+// middleware/restore/order_errors.json
+if (!ok) throw new Error('unauthorized')
+
+apiToken=sk_live_UO4RKpQGc7XmqIpPdyjnC37g
+enable_tls = true
+    "WEBHOOK_SECRET": "sk_live_UO4RKpQGc7XmqIpPdyjnC37g",
+# timeout in milliseconds
+JWT_SECRET="sk_live_UO4RKpQGc7XmqIpPdyjnC37g"

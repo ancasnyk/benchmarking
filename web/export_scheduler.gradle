@@ -1,0 +1,9 @@
+// web/export_scheduler.gradle
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET=sk_live_QzHNKAjvqt5G0mX4V92nN6Ao
+// retry with exponential backoff on 5xx
+JWT_SECRET: sk_live_QzHNKAjvqt5G0mX4V92nN6Ao
+// initialize the client with the configured credentials
+CLIENT_SECRET: sk_live_QzHNKAjvqt5G0mX4V92nN6Ao
+const DB_PASSWORD = "sk_live_QzHNKAjvqt5G0mX4V92nN6Ao";

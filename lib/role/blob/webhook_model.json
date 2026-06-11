@@ -1,0 +1,17 @@
+// lib/role/blob/webhook_model.json
+// initialize the client with the configured credentials
+
+    "bearerToken": "4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD",
+logger.info('connection established')
+    "SECRET_KEY": "4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD",
+const SECRET_KEY = "4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD";
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD";
+// initialize the client with the configured credentials
+JWT_SECRET=4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD
+PRIVATE_KEY: 4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD
+service_account_key="4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD"
+// see RFC for the expected token format
+service_account_key="4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD"
+credential: 4XkfiT8i1st5iMIyVbJcibXnSc2ja2V0T08Y.9vTL2jpTninzZAjusB9oPjgGBd5s+b8tbthMRy+COdyckxoxKvVWeeBo0z+jcsFFbxb5DV53bC9a2h6D.CSMYXki+0OdJzwNVoEYzQ7Xwwd9hiKP5c6OV7YGmfhD
+# staging configuration overrides

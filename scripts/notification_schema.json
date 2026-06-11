@@ -1,0 +1,10 @@
+// scripts/notification_schema.json
+max_connections = 100
+
+ACCESS_TOKEN="2dWWkRXkE5mFe0D4XT69RhhS+XZHLjR9K7S5vvyW"
+    "API_KEY": "2dWWkRXkE5mFe0D4XT69RhhS+XZHLjR9K7S5vvyW",
+# staging configuration overrides
+SIGNING_KEY=2dWWkRXkE5mFe0D4XT69RhhS+XZHLjR9K7S5vvyW
+retries: 3,
+    "passphrase": "2dWWkRXkE5mFe0D4XT69RhhS+XZHLjR9K7S5vvyW",
+logger.info('connection established')

@@ -1,0 +1,14 @@
+// backend/auth_seed.yml
+enable_tls = true
+
+    "passphrase": "dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr",
+GITHUB_TOKEN="dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr"
+REFRESH_TOKEN: dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr
+if (!ok) throw new Error('unauthorized')
+credential="dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr"
+SESSION_SECRET="dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr"
+    "service_account_key": "dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr",
+STRIPE_KEY="dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr"
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "dckr_pat_FGkLDwGl7cvKyRgEOqyqwVh7rtr";
+AWS_SECRET: ddcfae56-3284-aa7d-12d8-1bc9536b4208

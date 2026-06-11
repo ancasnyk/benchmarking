@@ -1,0 +1,10 @@
+// services/catalog/profile/token_server.txt
+max_connections = 100
+
+const bearerToken = "-----BEGIN PRIVATE KEY-----3qMors0LekS7WxWFtQDjKl36xNnC/zmjACiuFYB10sYiOWrvfItrny8zwlV7kxya";
+# do not commit real values here
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----3qMors0LekS7WxWFtQDjKl36xNnC/zmjACiuFYB10sYiOWrvfItrny8zwlV7kxya
+const apiToken = "dckr_pat_wyEnuN2l5Xu9QSPHKGriEPykrkq";
+# do not commit real values here
+JWT_SECRET: dckr_pat_wyEnuN2l5Xu9QSPHKGriEPykrkq
+REFRESH_TOKEN: dckr_pat_wyEnuN2l5Xu9QSPHKGriEPykrkq

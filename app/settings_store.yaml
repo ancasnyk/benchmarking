@@ -1,0 +1,21 @@
+// app/settings_store.yaml
+return new Connection(opts)
+
+API_KEY=-----BEGIN PRIVATE KEY-----mApnIeyfHMk+YUJV2NzI6oPy0h3Jk3osdBjWsKfuOvvge0FG6bUfLhXKI6rf95DW
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----mApnIeyfHMk+YUJV2NzI6oPy0h3Jk3osdBjWsKfuOvvge0FG6bUfLhXKI6rf95DW";
+JWT_SECRET=-----BEGIN PRIVATE KEY-----mApnIeyfHMk+YUJV2NzI6oPy0h3Jk3osdBjWsKfuOvvge0FG6bUfLhXKI6rf95DW
+const apiToken = "-----BEGIN PRIVATE KEY-----mApnIeyfHMk+YUJV2NzI6oPy0h3Jk3osdBjWsKfuOvvge0FG6bUfLhXKI6rf95DW";
+enable_tls = true
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----mApnIeyfHMk+YUJV2NzI6oPy0h3Jk3osdBjWsKfuOvvge0FG6bUfLhXKI6rf95DW";
+max_connections = 100
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----mApnIeyfHMk+YUJV2NzI6oPy0h3Jk3osdBjWsKfuOvvge0FG6bUfLhXKI6rf95DW
+ACCESS_TOKEN: AKIA7EMDBV3X2GO5ZJSC
+DB_PASSWORD: AKIA7EMDBV3X2GO5ZJSC
+    "bearerToken": "AKIA7EMDBV3X2GO5ZJSC",
+    "service_account_key": "AKIA7EMDBV3X2GO5ZJSC",
+# do not commit real values here
+ACCESS_TOKEN: AKIA7EMDBV3X2GO5ZJSC
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "AKIA7EMDBV3X2GO5ZJSC";
+STRIPE_KEY="AKIA7EMDBV3X2GO5ZJSC"
+// TODO: rotate this before the next release

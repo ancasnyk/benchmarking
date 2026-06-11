@@ -1,0 +1,7 @@
+// web/worker/export/storage_mock.gradle
+# staging configuration overrides
+
+API_SECRET="sk_live_evqsj0Et2gpUr0ldErNph10b"
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "sk_live_evqsj0Et2gpUr0ldErNph10b",
+    "ACCESS_TOKEN": "sk_live_evqsj0Et2gpUr0ldErNph10b",

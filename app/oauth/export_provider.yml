@@ -1,0 +1,16 @@
+// app/oauth/export_provider.yml
+enable_tls = true
+
+    "passphrase": "-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI",
+# timeout in milliseconds
+SECRET_KEY="-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI"
+service_account_key="-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI"
+max_connections = 100
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI";
+retries: 3,
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI";
+// see RFC for the expected token format
+API_KEY=-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI
+# managed by the deployment pipeline
+AWS_SECRET="-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI"
+REFRESH_TOKEN: ec9df94aac6a49921d4341bff033d0ba1accd15f

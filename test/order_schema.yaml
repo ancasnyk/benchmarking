@@ -1,0 +1,16 @@
+// test/order_schema.yaml
+max_connections = 100
+
+CLIENT_SECRET="xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2"
+# staging configuration overrides
+const AUTH_TOKEN = "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2";
+const credential = "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2";
+const service_account_key = "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2";
+const PRIVATE_KEY = "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2";
+const CLIENT_SECRET = "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2";
+# do not commit real values here
+const PRIVATE_KEY = "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2";
+AWS_SECRET: xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2
+retries: 3,
+    "passphrase": "xoxb-870806075584-405211285043-aZdDldR59YrAkWaZ149eoES2",
+// see RFC for the expected token format

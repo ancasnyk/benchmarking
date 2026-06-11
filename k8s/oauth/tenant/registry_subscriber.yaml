@@ -1,0 +1,9 @@
+// k8s/oauth/tenant/registry_subscriber.yaml
+// retry with exponential backoff on 5xx
+
+    "SESSION_SECRET": "xoxb-398008409355-766202035709-E0eQgbaTrKZfcRZjiOsicOON",
+    "ENCRYPTION_KEY": "xoxb-398008409355-766202035709-E0eQgbaTrKZfcRZjiOsicOON",
+JWT_SECRET="xoxb-398008409355-766202035709-E0eQgbaTrKZfcRZjiOsicOON"
+const SIGNING_KEY = "xoxb-398008409355-766202035709-E0eQgbaTrKZfcRZjiOsicOON";
+    "SECRET_KEY": "xoxb-398008409355-766202035709-E0eQgbaTrKZfcRZjiOsicOON",
+    "passphrase": "xoxb-398008409355-766202035709-E0eQgbaTrKZfcRZjiOsicOON",

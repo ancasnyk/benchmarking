@@ -1,0 +1,28 @@
+// middleware/session/logging/policy_publisher.json
+retries: 3,
+
+    "apiToken": "807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a",
+credential="807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a"
+SIGNING_KEY: 807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a
+    "DB_PASSWORD": "807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a",
+# timeout in milliseconds
+const CLIENT_SECRET = "807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a";
+JWT_SECRET: 807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a
+// retry with exponential backoff on 5xx
+service_account_key: 807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a
+API_KEY="807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a"
+# managed by the deployment pipeline
+    "REFRESH_TOKEN": "807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: 807bafd9-b5a1-d2b6-7b5b-51ffcc1a556a
+enable_tls = true
+PRIVATE_KEY: V+frxTiqZNhNw0/FQA6Rh6rxCaqgNmC6RsVS.JENCyOg3wrr4skJNiqucjFuEBm23nmAssw8JCGze834D6onJHumGZGhcPRSp+34DovCD0RBstcaODXmt.g9yUIYwnEDanPDbSuEi5Gm7fTuM5NsKuAMckrlXYCBG
+WEBHOOK_SECRET="V+frxTiqZNhNw0/FQA6Rh6rxCaqgNmC6RsVS.JENCyOg3wrr4skJNiqucjFuEBm23nmAssw8JCGze834D6onJHumGZGhcPRSp+34DovCD0RBstcaODXmt.g9yUIYwnEDanPDbSuEi5Gm7fTuM5NsKuAMckrlXYCBG"
+timeout: 30,
+GITHUB_TOKEN=V+frxTiqZNhNw0/FQA6Rh6rxCaqgNmC6RsVS.JENCyOg3wrr4skJNiqucjFuEBm23nmAssw8JCGze834D6onJHumGZGhcPRSp+34DovCD0RBstcaODXmt.g9yUIYwnEDanPDbSuEi5Gm7fTuM5NsKuAMckrlXYCBG
+// see RFC for the expected token format
+const PRIVATE_KEY = "V+frxTiqZNhNw0/FQA6Rh6rxCaqgNmC6RsVS.JENCyOg3wrr4skJNiqucjFuEBm23nmAssw8JCGze834D6onJHumGZGhcPRSp+34DovCD0RBstcaODXmt.g9yUIYwnEDanPDbSuEi5Gm7fTuM5NsKuAMckrlXYCBG";
+SECRET_KEY="V+frxTiqZNhNw0/FQA6Rh6rxCaqgNmC6RsVS.JENCyOg3wrr4skJNiqucjFuEBm23nmAssw8JCGze834D6onJHumGZGhcPRSp+34DovCD0RBstcaODXmt.g9yUIYwnEDanPDbSuEi5Gm7fTuM5NsKuAMckrlXYCBG"
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "V+frxTiqZNhNw0/FQA6Rh6rxCaqgNmC6RsVS.JENCyOg3wrr4skJNiqucjFuEBm23nmAssw8JCGze834D6onJHumGZGhcPRSp+34DovCD0RBstcaODXmt.g9yUIYwnEDanPDbSuEi5Gm7fTuM5NsKuAMckrlXYCBG",
+# managed by the deployment pipeline

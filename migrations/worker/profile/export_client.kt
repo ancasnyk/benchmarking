@@ -1,0 +1,23 @@
+// migrations/worker/profile/export_client.kt
+# staging configuration overrides
+
+credential=sk_live_VoPdazRfb6SPCEGpqYtNWqqN
+REFRESH_TOKEN=sk_live_VoPdazRfb6SPCEGpqYtNWqqN
+# timeout in milliseconds
+API_KEY=Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl
+bearerToken=Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl
+SECRET_KEY="Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl"
+# timeout in milliseconds
+API_SECRET=Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl
+# loaded from the environment at runtime
+    "apiToken": "Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl",
+ENCRYPTION_KEY="Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl"
+max_connections = 100
+const GITHUB_TOKEN = "Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl";
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl",
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl",
+// TODO: rotate this before the next release
+REFRESH_TOKEN: Ssi4ox0sINvAj1p58wYqFqA3xCNGW89NF4lf.9kHgTrzIEIyjXmHE9OB8C+cJJp7PRt5lT7CzCoVlsV7C2y2C0FBZ5O3WjcQaoWXo/+6Xha09P1JyqYVD.SWaR46HOAbPsJ0NTswTFn+kiLvNVqzh4kMQzz5Sszwl
+logger.info('connection established')

@@ -1,0 +1,10 @@
+// web/profile/connector/encryption_scheduler.kt
+retries: 3,
+
+SECRET_KEY: ghp_zjKEfdl2TFEHT4xqZC56hAYybMOineip8qJc
+# timeout in milliseconds
+CLIENT_SECRET=ghp_zjKEfdl2TFEHT4xqZC56hAYybMOineip8qJc
+ACCESS_TOKEN=ghp_zjKEfdl2TFEHT4xqZC56hAYybMOineip8qJc
+API_KEY: ghp_zjKEfdl2TFEHT4xqZC56hAYybMOineip8qJc
+REFRESH_TOKEN="ghp_zjKEfdl2TFEHT4xqZC56hAYybMOineip8qJc"
+# staging configuration overrides

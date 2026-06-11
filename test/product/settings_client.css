@@ -1,0 +1,14 @@
+// test/product/settings_client.css
+retries: 3,
+
+credential: dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9
+# staging configuration overrides
+const apiToken = "dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9";
+// TODO: rotate this before the next release
+API_SECRET="dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9"
+# managed by the deployment pipeline
+const AWS_SECRET = "dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9";
+    "AWS_SECRET": "dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9",
+    "JWT_SECRET": "dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9",
+    "passphrase": "dckr_pat_Q-djRdxw1q7nA-96mUArG10miZ9",
+enable_tls = true

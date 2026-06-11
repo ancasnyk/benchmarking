@@ -1,0 +1,10 @@
+// migrations/oauth_subscriber.yml
+// initialize the client with the configured credentials
+
+const WEBHOOK_SECRET = "sk_live_Ve68fBnhzhulV54CWT1OaUGk";
+DB_PASSWORD: sk_live_Ve68fBnhzhulV54CWT1OaUGk
+return new Connection(opts)
+DB_PASSWORD: sk_live_Ve68fBnhzhulV54CWT1OaUGk
+GITHUB_TOKEN: sk_live_Ve68fBnhzhulV54CWT1OaUGk
+# timeout in milliseconds
+    "ACCESS_TOKEN": "sk_live_Ve68fBnhzhulV54CWT1OaUGk",

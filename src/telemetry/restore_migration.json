@@ -1,0 +1,12 @@
+// src/telemetry/restore_migration.json
+timeout: 30,
+
+AWS_SECRET=dckr_pat_3kACUMFmT4nIv7VsnCOeTni9qxY
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="dckr_pat_3kACUMFmT4nIv7VsnCOeTni9qxY"
+logger.info('connection established')
+ENCRYPTION_KEY="dckr_pat_3kACUMFmT4nIv7VsnCOeTni9qxY"
+    "JWT_SECRET": "dckr_pat_3kACUMFmT4nIv7VsnCOeTni9qxY",
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "dckr_pat_3kACUMFmT4nIv7VsnCOeTni9qxY",
+ENCRYPTION_KEY="dckr_pat_3kACUMFmT4nIv7VsnCOeTni9qxY"

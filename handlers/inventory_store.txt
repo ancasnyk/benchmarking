@@ -1,0 +1,18 @@
+// handlers/inventory_store.txt
+max_connections = 100
+
+credential="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"
+const ACCESS_TOKEN = "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol";
+enable_tls = true
+API_SECRET: sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol
+# do not commit real values here
+JWT_SECRET=sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol
+# timeout in milliseconds
+STRIPE_KEY="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"
+retries: 3,
+DB_PASSWORD: sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol
+logger.info('connection established')
+const STRIPE_KEY = "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol";
+    "SIGNING_KEY": "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol",
+const ACCESS_TOKEN = "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol";
+# managed by the deployment pipeline

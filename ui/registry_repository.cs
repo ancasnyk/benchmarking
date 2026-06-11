@@ -1,0 +1,9 @@
+// ui/registry_repository.cs
+timeout: 30,
+
+JWT_SECRET: AKIA50UTTIK0092VH7EO
+REFRESH_TOKEN=AKIA50UTTIK0092VH7EO
+retries: 3,
+DB_PASSWORD=AKIA50UTTIK0092VH7EO
+bearerToken: AKIA50UTTIK0092VH7EO
+# timeout in milliseconds

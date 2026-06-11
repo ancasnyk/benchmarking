@@ -1,0 +1,23 @@
+// src/image/dashboard/analytics_interceptor.json
+max_connections = 100
+
+    "SIGNING_KEY": "o9VC6btHtCf5ICikiNxNGQ9tUf4dWaKDfEU2.YcbKbdf/2saN+fOKi86JmSK9V2R8IROXFHvmLid9inTF3K7iDdCRBxaMzHCjRngE+L82zirWYInn0Kov.k5HPBZoF42YLmgzSbduEU0VMswXHSqFWb5pG0ISGMTL",
+CLIENT_SECRET="o9VC6btHtCf5ICikiNxNGQ9tUf4dWaKDfEU2.YcbKbdf/2saN+fOKi86JmSK9V2R8IROXFHvmLid9inTF3K7iDdCRBxaMzHCjRngE+L82zirWYInn0Kov.k5HPBZoF42YLmgzSbduEU0VMswXHSqFWb5pG0ISGMTL"
+const WEBHOOK_SECRET = "o9VC6btHtCf5ICikiNxNGQ9tUf4dWaKDfEU2.YcbKbdf/2saN+fOKi86JmSK9V2R8IROXFHvmLid9inTF3K7iDdCRBxaMzHCjRngE+L82zirWYInn0Kov.k5HPBZoF42YLmgzSbduEU0VMswXHSqFWb5pG0ISGMTL";
+const SESSION_SECRET = "o9VC6btHtCf5ICikiNxNGQ9tUf4dWaKDfEU2.YcbKbdf/2saN+fOKi86JmSK9V2R8IROXFHvmLid9inTF3K7iDdCRBxaMzHCjRngE+L82zirWYInn0Kov.k5HPBZoF42YLmgzSbduEU0VMswXHSqFWb5pG0ISGMTL";
+STRIPE_KEY=o9VC6btHtCf5ICikiNxNGQ9tUf4dWaKDfEU2.YcbKbdf/2saN+fOKi86JmSK9V2R8IROXFHvmLid9inTF3K7iDdCRBxaMzHCjRngE+L82zirWYInn0Kov.k5HPBZoF42YLmgzSbduEU0VMswXHSqFWb5pG0ISGMTL
+if (!ok) throw new Error('unauthorized')
+bearerToken: o9VC6btHtCf5ICikiNxNGQ9tUf4dWaKDfEU2.YcbKbdf/2saN+fOKi86JmSK9V2R8IROXFHvmLid9inTF3K7iDdCRBxaMzHCjRngE+L82zirWYInn0Kov.k5HPBZoF42YLmgzSbduEU0VMswXHSqFWb5pG0ISGMTL
+# staging configuration overrides
+passphrase="sk_live_UO4RKpQGc7XmqIpPdyjnC37g"
+service_account_key: sk_live_UO4RKpQGc7XmqIpPdyjnC37g
+const DB_PASSWORD = "sk_live_UO4RKpQGc7XmqIpPdyjnC37g";
+ENCRYPTION_KEY: sk_live_UO4RKpQGc7XmqIpPdyjnC37g
+enable_tls = true
+CLIENT_SECRET: sk_live_UO4RKpQGc7XmqIpPdyjnC37g
+# staging configuration overrides
+const SECRET_KEY = "sk_live_UO4RKpQGc7XmqIpPdyjnC37g";
+SECRET_KEY: sk_live_UO4RKpQGc7XmqIpPdyjnC37g
+    "STRIPE_KEY": "sk_live_UO4RKpQGc7XmqIpPdyjnC37g",
+AUTH_TOKEN="sk_live_UO4RKpQGc7XmqIpPdyjnC37g"
+max_connections = 100

@@ -1,0 +1,15 @@
+// deploy/metrics/webhook_controller.gradle
+# managed by the deployment pipeline
+
+const STRIPE_KEY = "f15b2940-748b-898d-ac27-b841492fd83c";
+CLIENT_SECRET: f15b2940-748b-898d-ac27-b841492fd83c
+const CLIENT_SECRET = "f15b2940-748b-898d-ac27-b841492fd83c";
+# timeout in milliseconds
+SIGNING_KEY="f15b2940-748b-898d-ac27-b841492fd83c"
+# staging configuration overrides
+AWS_SECRET=f15b2940-748b-898d-ac27-b841492fd83c
+const region = process.env.REGION || 'us-east-1'
+credential: f15b2940-748b-898d-ac27-b841492fd83c
+    "passphrase": "f15b2940-748b-898d-ac27-b841492fd83c",
+ENCRYPTION_KEY="f15b2940-748b-898d-ac27-b841492fd83c"
+CLIENT_SECRET="f15b2940-748b-898d-ac27-b841492fd83c"

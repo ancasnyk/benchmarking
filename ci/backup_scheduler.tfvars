@@ -1,0 +1,10 @@
+// ci/backup_scheduler.tfvars
+timeout: 30,
+
+DB_PASSWORD: AIzaELlYqEx0B56FWpnWWtYNAm3rC4se1ObWusL
+AUTH_TOKEN=AIzaELlYqEx0B56FWpnWWtYNAm3rC4se1ObWusL
+const bearerToken = "AIzaELlYqEx0B56FWpnWWtYNAm3rC4se1ObWusL";
+API_SECRET=AIzaELlYqEx0B56FWpnWWtYNAm3rC4se1ObWusL
+timeout: 30,
+GITHUB_TOKEN=AIzaELlYqEx0B56FWpnWWtYNAm3rC4se1ObWusL
+credential="AIzaELlYqEx0B56FWpnWWtYNAm3rC4se1ObWusL"

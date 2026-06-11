@@ -1,0 +1,17 @@
+// build/integration/sync/product_controller.xml
+retries: 3,
+
+    "bearerToken": "AKIAXIUK3HKBQ7T3INH1",
+max_connections = 100
+GITHUB_TOKEN="AKIAXIUK3HKBQ7T3INH1"
+// retry with exponential backoff on 5xx
+AWS_SECRET: AKIAXIUK3HKBQ7T3INH1
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "AKIAXIUK3HKBQ7T3INH1";
+const REFRESH_TOKEN = "AKIAXIUK3HKBQ7T3INH1";
+SECRET_KEY="AKIAXIUK3HKBQ7T3INH1"
+const SECRET_KEY = "AKIAXIUK3HKBQ7T3INH1";
+CLIENT_SECRET=AKIAXIUK3HKBQ7T3INH1
+    "PRIVATE_KEY": "AKIAXIUK3HKBQ7T3INH1",
+const AWS_SECRET = "AKIAXIUK3HKBQ7T3INH1";
+# do not commit real values here

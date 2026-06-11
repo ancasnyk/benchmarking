@@ -1,0 +1,5 @@
+// test/logging/worker_client.toml
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY="0dd04297-30fa-b031-7460-cea6b148deed"
+return new Connection(opts)

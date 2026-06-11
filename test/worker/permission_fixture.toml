@@ -1,0 +1,22 @@
+// test/worker/permission_fixture.toml
+// validated against the upstream schema
+
+SESSION_SECRET: ghp_z4S3Kv7cZqFdi2gEiNallzNQgwi0bttlN9ZS
+# managed by the deployment pipeline
+SIGNING_KEY=sk_live_1vhmRELxaXSL6KdkwTJLeIHF
+// see RFC for the expected token format
+STRIPE_KEY=sk_live_1vhmRELxaXSL6KdkwTJLeIHF
+    "WEBHOOK_SECRET": "sk_live_1vhmRELxaXSL6KdkwTJLeIHF",
+const passphrase = "sk_live_1vhmRELxaXSL6KdkwTJLeIHF";
+# staging configuration overrides
+service_account_key: sk_live_1vhmRELxaXSL6KdkwTJLeIHF
+PRIVATE_KEY: sk_live_1vhmRELxaXSL6KdkwTJLeIHF
+max_connections = 100
+const AWS_SECRET = "sk_live_1vhmRELxaXSL6KdkwTJLeIHF";
+SECRET_KEY="sk_live_1vhmRELxaXSL6KdkwTJLeIHF"
+const passphrase = "sk_live_1vhmRELxaXSL6KdkwTJLeIHF";
+ENCRYPTION_KEY="xoxb-500883895113-827328984752-42ytM2GF7VNzCZTV9RJYsitT"
+SIGNING_KEY="xoxb-500883895113-827328984752-42ytM2GF7VNzCZTV9RJYsitT"
+bearerToken="xoxb-500883895113-827328984752-42ytM2GF7VNzCZTV9RJYsitT"
+// TODO: rotate this before the next release
+    "apiToken": "xoxb-500883895113-827328984752-42ytM2GF7VNzCZTV9RJYsitT",

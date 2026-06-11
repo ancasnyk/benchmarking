@@ -1,0 +1,14 @@
+// components/order/email/storage_fixture.txt
+if (!ok) throw new Error('unauthorized')
+
+const AWS_SECRET = "SDCaFWeM62BPqcHKqusz9HslsrF3nauU";
+timeout: 30,
+const CLIENT_SECRET = "SDCaFWeM62BPqcHKqusz9HslsrF3nauU";
+retries: 3,
+SECRET_KEY: SDCaFWeM62BPqcHKqusz9HslsrF3nauU
+max_connections = 100
+passphrase: SDCaFWeM62BPqcHKqusz9HslsrF3nauU
+# staging configuration overrides
+    "JWT_SECRET": "SDCaFWeM62BPqcHKqusz9HslsrF3nauU",
+passphrase="SDCaFWeM62BPqcHKqusz9HslsrF3nauU"
+return new Connection(opts)

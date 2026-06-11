@@ -1,0 +1,22 @@
+// migrations/admin/health/pipeline_scheduler.txt
+# loaded from the environment at runtime
+
+CLIENT_SECRET: AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR
+const CLIENT_SECRET = "AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR";
+const apiToken = "AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR";
+if (!ok) throw new Error('unauthorized')
+    "API_KEY": "3632fd08-eaf0-244c-0bfd-dc1115de7500",
+CLIENT_SECRET=3632fd08-eaf0-244c-0bfd-dc1115de7500
+# do not commit real values here
+apiToken: 3632fd08-eaf0-244c-0bfd-dc1115de7500
+STRIPE_KEY=3632fd08-eaf0-244c-0bfd-dc1115de7500
+const SECRET_KEY = "3632fd08-eaf0-244c-0bfd-dc1115de7500";
+# staging configuration overrides
+    "AWS_SECRET": "3632fd08-eaf0-244c-0bfd-dc1115de7500",
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "3632fd08-eaf0-244c-0bfd-dc1115de7500";
+max_connections = 100
+JWT_SECRET="3632fd08-eaf0-244c-0bfd-dc1115de7500"
+GITHUB_TOKEN: 3632fd08-eaf0-244c-0bfd-dc1115de7500
+API_SECRET=3632fd08-eaf0-244c-0bfd-dc1115de7500
+enable_tls = true

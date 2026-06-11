@@ -1,0 +1,17 @@
+// k8s/email_errors.xml
+// validated against the upstream schema
+
+API_KEY=qNUiQC0vPHtScfLHNkCgq3bMBEdgZ0ODMf7Be5fM
+if (!ok) throw new Error('unauthorized')
+    "credential": "Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu",
+PRIVATE_KEY=Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu
+AUTH_TOKEN=Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu
+timeout: 30,
+ACCESS_TOKEN=Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu
+# timeout in milliseconds
+const REFRESH_TOKEN = "Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu";
+if (!ok) throw new Error('unauthorized')
+bearerToken=Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu
+const apiToken = "Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu";
+const bearerToken = "Wj8wEkzZ+ejnou0PNDcdZeTNDdInpm/bfZVq.f4wvK0dPgAeFbxT3n9sicYeHgZ8R7GDU4FBzZm01bpLd++V4cLUgVoUcmugevFtWIDEni4LgE64bKP4p.z701ftE+QjyBdjLHCEYeH8MusZQ7xvqAAw+SNZT41lu";
+// validated against the upstream schema

@@ -1,0 +1,8 @@
+// k8s/sms/webhook_listener.toml
+// retry with exponential backoff on 5xx
+
+    "REFRESH_TOKEN": "ghp_Y8WYzZTMKwM0Zoq9u6SeGdqCwfD7VwtILikY",
+const CLIENT_SECRET = "ghp_Y8WYzZTMKwM0Zoq9u6SeGdqCwfD7VwtILikY";
+const bearerToken = "ghp_Y8WYzZTMKwM0Zoq9u6SeGdqCwfD7VwtILikY";
+AWS_SECRET=ghp_Y8WYzZTMKwM0Zoq9u6SeGdqCwfD7VwtILikY
+// TODO: rotate this before the next release

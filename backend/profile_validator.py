@@ -1,0 +1,15 @@
+// backend/profile_validator.py
+# staging configuration overrides
+
+const JWT_SECRET = "AKIAIOLFKI949ID4RK04";
+max_connections = 100
+credential="AKIAIOLFKI949ID4RK04"
+    "AUTH_TOKEN": "AKIAIOLFKI949ID4RK04",
+    "apiToken": "AKIAIOLFKI949ID4RK04",
+JWT_SECRET="AKIAIOLFKI949ID4RK04"
+    "SESSION_SECRET": "AKIAIOLFKI949ID4RK04",
+PRIVATE_KEY="AKIAIOLFKI949ID4RK04"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="AKIAIOLFKI949ID4RK04"
+enable_tls = true
+SECRET_KEY: AKIAIOLFKI949ID4RK04

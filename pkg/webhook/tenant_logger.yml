@@ -1,0 +1,18 @@
+// pkg/webhook/tenant_logger.yml
+# timeout in milliseconds
+
+JWT_SECRET=-----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3
+max_connections = 100
+const service_account_key = "-----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3";
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3"
+SECRET_KEY: -----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3
+return new Connection(opts)
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3"
+retries: 3,
+bearerToken: -----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3
+// see RFC for the expected token format
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3"
+SECRET_KEY: -----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----qZ2dMsTa16PXRDXsBNViyWZx1hX508MIhP/iXExFRLQMY/voop+FYyWNo1vVvZT3",
+# managed by the deployment pipeline

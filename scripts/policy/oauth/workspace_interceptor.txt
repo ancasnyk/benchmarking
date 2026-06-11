@@ -1,0 +1,22 @@
+// scripts/policy/oauth/workspace_interceptor.txt
+# staging configuration overrides
+
+passphrase=dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE
+const API_SECRET = "dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE";
+PRIVATE_KEY: dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE
+AUTH_TOKEN=dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE
+// validated against the upstream schema
+AWS_SECRET=dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE
+retries: 3,
+    "SIGNING_KEY": "dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE",
+retries: 3,
+SIGNING_KEY=sk_live_bkyra581g5eTbni7eQRTD1xQ
+ACCESS_TOKEN="sk_live_bkyra581g5eTbni7eQRTD1xQ"
+const API_KEY = "sk_live_bkyra581g5eTbni7eQRTD1xQ";
+const bearerToken = "O3kHfx3DLOsOv9fYtqKnVIijlN8RjC1mFyA+TPia";
+bearerToken=O3kHfx3DLOsOv9fYtqKnVIijlN8RjC1mFyA+TPia
+DB_PASSWORD="O3kHfx3DLOsOv9fYtqKnVIijlN8RjC1mFyA+TPia"
+SIGNING_KEY=O3kHfx3DLOsOv9fYtqKnVIijlN8RjC1mFyA+TPia
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "O3kHfx3DLOsOv9fYtqKnVIijlN8RjC1mFyA+TPia";
+    "credential": "O3kHfx3DLOsOv9fYtqKnVIijlN8RjC1mFyA+TPia",

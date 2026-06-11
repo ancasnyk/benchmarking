@@ -1,0 +1,7 @@
+// src/notification/backup/inventory_mapper.gradle
+# staging configuration overrides
+
+AWS_SECRET: AKIA8ZZ43S9CA6NO33VN
+GITHUB_TOKEN: AKIA8ZZ43S9CA6NO33VN
+const region = process.env.REGION || 'us-east-1'
+apiToken=AKIA8ZZ43S9CA6NO33VN

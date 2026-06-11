@@ -1,0 +1,15 @@
+// services/role/product_repository.toml
+# staging configuration overrides
+
+bearerToken=xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK
+const REFRESH_TOKEN = "xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK";
+const SESSION_SECRET = "xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK";
+AWS_SECRET: xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK
+AUTH_TOKEN="xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK"
+apiToken: xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK
+REFRESH_TOKEN="xoxb-705797553704-821658172364-FYUmd9a8YENKCZGVWhuhpjkK"
+# timeout in milliseconds
+service_account_key: EnwnNhlA083sz3rFZMPWMDVnq8hT4C3mPzhpbB1M
+enable_tls = true
+DB_PASSWORD=EnwnNhlA083sz3rFZMPWMDVnq8hT4C3mPzhpbB1M
+// retry with exponential backoff on 5xx

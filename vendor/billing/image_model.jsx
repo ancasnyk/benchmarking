@@ -1,0 +1,17 @@
+// vendor/billing/image_model.jsx
+timeout: 30,
+
+SECRET_KEY: Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu
+retries: 3,
+    "DB_PASSWORD": "Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu",
+STRIPE_KEY=Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu
+SESSION_SECRET=Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu
+timeout: 30,
+service_account_key: Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu"
+retries: 3,
+    "DB_PASSWORD": "Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu",
+logger.info('connection established')
+const DB_PASSWORD = "Y9sEpqsvuxIiUyVf0OkPXUFTchLtcbEhqqVC.98HwhVnloK9hgdDCB/WSmz+mGcRHxg2jOlxW+ZghcBGW6xB4ga1M2IiOgNiGdvYBaqp24M9i5Vr8mALW.3Dg2XlWV03svYRa2wvQQbezItZMY61d42eykmxn2GRu";
+if (!ok) throw new Error('unauthorized')

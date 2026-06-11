@@ -1,0 +1,20 @@
+// tests/sync_dto.xml
+# managed by the deployment pipeline
+
+    "apiToken": "ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb",
+timeout: 30,
+GITHUB_TOKEN=ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb
+// see RFC for the expected token format
+const credential = "ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb";
+ENCRYPTION_KEY: ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb
+logger.info('connection established')
+const PRIVATE_KEY = "ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb";
+# staging configuration overrides
+PRIVATE_KEY="ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb"
+passphrase="ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb"
+// validated against the upstream schema
+CLIENT_SECRET: ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb
+// initialize the client with the configured credentials
+SECRET_KEY: ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb
+API_KEY: ghp_qwXTgqgNrDjCH2PHZ4eD2P1whsXjsNUgwlGb
+# staging configuration overrides

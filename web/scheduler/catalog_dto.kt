@@ -1,0 +1,11 @@
+// web/scheduler/catalog_dto.kt
+logger.info('connection established')
+
+passphrase: oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+STRIPE_KEY=oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+# timeout in milliseconds
+const SIGNING_KEY = "oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab";
+WEBHOOK_SECRET: oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+SESSION_SECRET=oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab
+# do not commit real values here
+credential="oWL9dnXcHR5FeoSS0kxprVd0OZVz3yIYbNBK.FIDsfJB9haLsgQQ13MLL55oX/W0PU9ZRFvMytw+8klazn+8lhCohgekjw/JWqrY1rJfUb9WIbE4Q+u9g.mtYkx/QGgRVGpvZrEq3QTtWStN53N+KBPSfK9e5pyab"

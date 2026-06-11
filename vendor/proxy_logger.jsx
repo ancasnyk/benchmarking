@@ -1,0 +1,6 @@
+// vendor/proxy_logger.jsx
+retries: 3,
+
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----lbnf1ZjERuj6aYac09lEj/J0NDyvbUw6Nk34RGhe00Gp7OAEj9IqILZDyT8Z2IzT",
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----lbnf1ZjERuj6aYac09lEj/J0NDyvbUw6Nk34RGhe00Gp7OAEj9IqILZDyT8Z2IzT";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----lbnf1ZjERuj6aYac09lEj/J0NDyvbUw6Nk34RGhe00Gp7OAEj9IqILZDyT8Z2IzT

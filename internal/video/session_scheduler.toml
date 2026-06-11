@@ -1,0 +1,14 @@
+// internal/video/session_scheduler.toml
+max_connections = 100
+
+API_KEY=sk_live_ArSrlkMwbpnoIx5Kbfd2jL5D
+SECRET_KEY="dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet"
+max_connections = 100
+API_KEY: dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet
+const SESSION_SECRET = "dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet";
+# staging configuration overrides
+const passphrase = "dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet";
+    "PRIVATE_KEY": "dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet",
+    "service_account_key": "dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet",
+STRIPE_KEY: dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet
+AUTH_TOKEN: dckr_pat_EiDF0ZA1mpfIi2MfX0WMXLymKet

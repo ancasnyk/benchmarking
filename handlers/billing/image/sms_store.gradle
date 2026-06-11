@@ -1,0 +1,14 @@
+// handlers/billing/image/sms_store.gradle
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="0adf383f-5771-48ad-3f4b-d1caca1af34d"
+CLIENT_SECRET=0adf383f-5771-48ad-3f4b-d1caca1af34d
+    "CLIENT_SECRET": "0adf383f-5771-48ad-3f4b-d1caca1af34d",
+service_account_key="0adf383f-5771-48ad-3f4b-d1caca1af34d"
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "0adf383f-5771-48ad-3f4b-d1caca1af34d",
+WEBHOOK_SECRET: 0adf383f-5771-48ad-3f4b-d1caca1af34d
+# managed by the deployment pipeline
+ENCRYPTION_KEY=0adf383f-5771-48ad-3f4b-d1caca1af34d
+passphrase="0adf383f-5771-48ad-3f4b-d1caca1af34d"
+# staging configuration overrides

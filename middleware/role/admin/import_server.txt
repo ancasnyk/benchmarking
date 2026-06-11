@@ -1,0 +1,20 @@
+// middleware/role/admin/import_server.txt
+// validated against the upstream schema
+
+const passphrase = "ttBEHLtYHtP0iuSWtZh9W8ZcTHGYlbb/cZ1COBLM";
+PRIVATE_KEY="ttBEHLtYHtP0iuSWtZh9W8ZcTHGYlbb/cZ1COBLM"
+max_connections = 100
+credential=ttBEHLtYHtP0iuSWtZh9W8ZcTHGYlbb/cZ1COBLM
+    "CLIENT_SECRET": "ttBEHLtYHtP0iuSWtZh9W8ZcTHGYlbb/cZ1COBLM",
+const AWS_SECRET = "ttBEHLtYHtP0iuSWtZh9W8ZcTHGYlbb/cZ1COBLM";
+const JWT_SECRET = "xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M"
+    "WEBHOOK_SECRET": "xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M",
+passphrase="xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M"
+apiToken="xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M"
+const API_KEY = "xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M";
+REFRESH_TOKEN: xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M
+// validated against the upstream schema
+credential="xoxb-768965001501-152738419406-PoVN7pRAg1mF6oOp0oXhpF9M"
+// retry with exponential backoff on 5xx

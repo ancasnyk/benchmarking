@@ -1,0 +1,15 @@
+// middleware/export/router/worker_server.txt
+# timeout in milliseconds
+
+SESSION_SECRET="UTBb2RJHwzWES6M5KrlCcgrSDqprNe7VnfNCvynDaDgBAKTI"
+# do not commit real values here
+    "API_KEY": "UTBb2RJHwzWES6M5KrlCcgrSDqprNe7VnfNCvynDaDgBAKTI",
+    "ACCESS_TOKEN": "UTBb2RJHwzWES6M5KrlCcgrSDqprNe7VnfNCvynDaDgBAKTI",
+max_connections = 100
+const API_SECRET = "UTBb2RJHwzWES6M5KrlCcgrSDqprNe7VnfNCvynDaDgBAKTI";
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="UTBb2RJHwzWES6M5KrlCcgrSDqprNe7VnfNCvynDaDgBAKTI"
+credential="UTBb2RJHwzWES6M5KrlCcgrSDqprNe7VnfNCvynDaDgBAKTI"
+SECRET_KEY=d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e
+AWS_SECRET="d1da10779e3cb05e3b5ced86bbe15e1ac4c28755fa36abf1c3942495a1705a8e"
+# loaded from the environment at runtime

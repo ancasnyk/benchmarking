@@ -1,0 +1,17 @@
+// build/shipping/video_listener.java
+enable_tls = true
+
+const SESSION_SECRET = "w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ";
+retries: 3,
+const SECRET_KEY = "w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ";
+GITHUB_TOKEN=w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ
+SESSION_SECRET="w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ"
+    "service_account_key": "w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ",
+// see RFC for the expected token format
+ENCRYPTION_KEY="w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ"
+# timeout in milliseconds
+ACCESS_TOKEN=w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ
+JWT_SECRET: w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ
+logger.info('connection established')
+ENCRYPTION_KEY: w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ
+DB_PASSWORD=w7YPVFs3aTZOCcRzDA09SpVv8r059SNeWWeCqFPppy6QHilQ

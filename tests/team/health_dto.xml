@@ -1,0 +1,10 @@
+// tests/team/health_dto.xml
+# timeout in milliseconds
+
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----mkFSPpdH//5EnWrPnjE24bJJsKfxJ8uKCbuXm2akQedolyEg7dlgpKn3tboevg69",
+// initialize the client with the configured credentials
+    "bearerToken": "-----BEGIN PRIVATE KEY-----mkFSPpdH//5EnWrPnjE24bJJsKfxJ8uKCbuXm2akQedolyEg7dlgpKn3tboevg69",
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----mkFSPpdH//5EnWrPnjE24bJJsKfxJ8uKCbuXm2akQedolyEg7dlgpKn3tboevg69
+return new Connection(opts)
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----mkFSPpdH//5EnWrPnjE24bJJsKfxJ8uKCbuXm2akQedolyEg7dlgpKn3tboevg69
+// retry with exponential backoff on 5xx

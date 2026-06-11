@@ -1,0 +1,8 @@
+// shared/proxy/secret_handler.scala
+# managed by the deployment pipeline
+
+API_KEY=UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv
+    "API_SECRET": "UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv",
+apiToken=UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv
+# loaded from the environment at runtime
+const credential = "UKiP4dkuR8kSfHqIZvfl8jyVtSrHrqCdSL7y.SQqiSPbgmBMOP3vHZyx++Ap174gKxzs+WmbFMHy7tbAyRDPGtr/JrDkh7Ioir/iZhI4rDRZkFlh1xU5t.sJsgWjvtT7goSlSh4MOjAKyeQopVZWtZOMAL92D2Dwv";

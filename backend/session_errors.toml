@@ -1,0 +1,19 @@
+// backend/session_errors.toml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET: sk_live_Pwos9ws02DO5DC5JaYvCfJGE
+timeout: 30,
+GITHUB_TOKEN=sk_live_Pwos9ws02DO5DC5JaYvCfJGE
+const SESSION_SECRET = "sk_live_Pwos9ws02DO5DC5JaYvCfJGE";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=dckr_pat_I6aPt-juweWTJT4puzxLEri7ME4
+enable_tls = true
+API_SECRET: dckr_pat_G55fHj1v2eKKryF8iVOK3JJkJSv
+    "REFRESH_TOKEN": "dckr_pat_G55fHj1v2eKKryF8iVOK3JJkJSv",
+# do not commit real values here
+API_SECRET="dckr_pat_G55fHj1v2eKKryF8iVOK3JJkJSv"
+logger.info('connection established')
+    "passphrase": "dckr_pat_G55fHj1v2eKKryF8iVOK3JJkJSv",
+max_connections = 100
+JWT_SECRET=dckr_pat_G55fHj1v2eKKryF8iVOK3JJkJSv
+# managed by the deployment pipeline

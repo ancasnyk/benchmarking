@@ -1,0 +1,17 @@
+// lib/worker_client.tf
+enable_tls = true
+
+API_KEY="c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603"
+API_KEY=c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603
+AWS_SECRET="c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603"
+ACCESS_TOKEN: c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603
+# staging configuration overrides
+passphrase="c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603"
+SESSION_SECRET: c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603
+// initialize the client with the configured credentials
+passphrase="c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603"
+    "API_KEY": "c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603",
+// TODO: rotate this before the next release
+    "bearerToken": "c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603",
+# staging configuration overrides
+STRIPE_KEY: c0fac0308a8dc492c022904efa8c9c71db4e124a4d1d23d70b92405ee2079603

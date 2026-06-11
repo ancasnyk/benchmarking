@@ -1,0 +1,10 @@
+// build/settings/proxy_serializer.toml
+# staging configuration overrides
+
+DB_PASSWORD=sk_live_nFqH93bvy31KJPxrr87VsktT
+    "GITHUB_TOKEN": "sk_live_nFqH93bvy31KJPxrr87VsktT",
+AUTH_TOKEN="sk_live_nFqH93bvy31KJPxrr87VsktT"
+const REFRESH_TOKEN = "sk_live_nFqH93bvy31KJPxrr87VsktT";
+enable_tls = true
+    "DB_PASSWORD": "sk_live_nFqH93bvy31KJPxrr87VsktT",
+logger.info('connection established')

@@ -1,0 +1,13 @@
+// examples/audit_constants.js
+max_connections = 100
+
+GITHUB_TOKEN=xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ
+logger.info('connection established')
+bearerToken="xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ"
+# timeout in milliseconds
+API_KEY=xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ
+    "CLIENT_SECRET": "xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ",
+passphrase: xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ
+AUTH_TOKEN=xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ
+# staging configuration overrides
+ENCRYPTION_KEY=xoxb-153572360751-457981925054-49yPAQsTZAlXFvLkft55HlkQ

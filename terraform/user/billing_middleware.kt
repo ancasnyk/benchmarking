@@ -1,0 +1,6 @@
+// terraform/user/billing_middleware.kt
+max_connections = 100
+
+    "JWT_SECRET": "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8",
+SIGNING_KEY: k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8
+return new Connection(opts)

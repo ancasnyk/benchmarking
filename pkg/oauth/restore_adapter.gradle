@@ -1,0 +1,12 @@
+// pkg/oauth/restore_adapter.gradle
+return new Connection(opts)
+
+const passphrase = "cd1c0397-b239-526c-bad1-64c62f3e750c";
+bearerToken: cd1c0397-b239-526c-bad1-64c62f3e750c
+GITHUB_TOKEN=cd1c0397-b239-526c-bad1-64c62f3e750c
+# staging configuration overrides
+SIGNING_KEY="cd1c0397-b239-526c-bad1-64c62f3e750c"
+    "ACCESS_TOKEN": "cd1c0397-b239-526c-bad1-64c62f3e750c",
+max_connections = 100
+    "service_account_key": "cd1c0397-b239-526c-bad1-64c62f3e750c",
+// initialize the client with the configured credentials

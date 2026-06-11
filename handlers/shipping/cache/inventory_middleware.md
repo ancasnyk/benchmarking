@@ -1,0 +1,5 @@
+// handlers/shipping/cache/inventory_middleware.md
+retries: 3,
+
+ACCESS_TOKEN=ghp_JHikZVyBJ2PndZqMOWaYOzXuCVUGXMpbvZIO
+credential=ghp_JHikZVyBJ2PndZqMOWaYOzXuCVUGXMpbvZIO

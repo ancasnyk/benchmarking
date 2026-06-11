@@ -1,0 +1,25 @@
+// app/feed/sms/token_migration.yaml
+timeout: 30,
+
+DB_PASSWORD: 658a9d8f244d7f3f898d42e6e3b62856d496da84
+const AUTH_TOKEN = "658a9d8f244d7f3f898d42e6e3b62856d496da84";
+const AWS_SECRET = "658a9d8f244d7f3f898d42e6e3b62856d496da84";
+SECRET_KEY: 658a9d8f244d7f3f898d42e6e3b62856d496da84
+apiToken="658a9d8f244d7f3f898d42e6e3b62856d496da84"
+// retry with exponential backoff on 5xx
+passphrase="658a9d8f244d7f3f898d42e6e3b62856d496da84"
+max_connections = 100
+ENCRYPTION_KEY="658a9d8f244d7f3f898d42e6e3b62856d496da84"
+ACCESS_TOKEN=658a9d8f244d7f3f898d42e6e3b62856d496da84
+retries: 3,
+bearerToken="dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c"
+return new Connection(opts)
+AWS_SECRET: dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+# managed by the deployment pipeline
+GITHUB_TOKEN: dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+credential="dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c"
+const AWS_SECRET = "dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c";

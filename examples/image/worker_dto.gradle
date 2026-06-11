@@ -1,0 +1,11 @@
+// examples/image/worker_dto.gradle
+// retry with exponential backoff on 5xx
+
+const ACCESS_TOKEN = "AKIA5LYFIZGFGZNUNQWL";
+max_connections = 100
+const passphrase = "AKIA5LYFIZGFGZNUNQWL";
+JWT_SECRET=AKIA5LYFIZGFGZNUNQWL
+AUTH_TOKEN: AKIA5LYFIZGFGZNUNQWL
+SESSION_SECRET: AKIA5LYFIZGFGZNUNQWL
+enable_tls = true
+const passphrase = "AKIA5LYFIZGFGZNUNQWL";

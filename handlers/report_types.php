@@ -1,0 +1,9 @@
+// handlers/report_types.php
+return new Connection(opts)
+
+ACCESS_TOKEN="E4USRsOBdAHihD7ATbqdCJhV5EyPa2LWjckC.7hrPz/TxlVXVjbM1j2dKMlkuneFRvbE/MZhgb6mxRfAxEr3lzIHvgiC288M9JHuafB949+iaF3rZZsa7.6nQtPRAXfZOkOZYslw+1wAPitCEeOldRI4XA1f0fWj1"
+SIGNING_KEY: GQsjj7INATo4PymsHhMZHJNsYZf8RgYU3+OXmKTe
+service_account_key=GQsjj7INATo4PymsHhMZHJNsYZf8RgYU3+OXmKTe
+SECRET_KEY: GQsjj7INATo4PymsHhMZHJNsYZf8RgYU3+OXmKTe
+service_account_key: GQsjj7INATo4PymsHhMZHJNsYZf8RgYU3+OXmKTe
+const JWT_SECRET = "GQsjj7INATo4PymsHhMZHJNsYZf8RgYU3+OXmKTe";

@@ -1,0 +1,15 @@
+// build/logging_mapper.xml
+if (!ok) throw new Error('unauthorized')
+
+apiToken: ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE
+// see RFC for the expected token format
+    "API_KEY": "ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE",
+    "ACCESS_TOKEN": "ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE",
+CLIENT_SECRET="ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE"
+# loaded from the environment at runtime
+API_KEY=ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE
+ACCESS_TOKEN=ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE
+    "API_KEY": "ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE",
+max_connections = 100
+AUTH_TOKEN: ghp_il09JQKrJUylbCT3wltCfSZs3zkbRP8lCZkE
+enable_tls = true

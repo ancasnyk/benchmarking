@@ -1,0 +1,10 @@
+// services/admin/shipping/discovery_serializer.gradle
+logger.info('connection established')
+
+CLIENT_SECRET: A9H5VLq7ZWjlEfv6GpVKaxPx/3ykBZLAAZ/B.3wy006ExGco7GHURTa0rlCXShx7qftDYcqqWrqAYt5k/fZnwgDdRhlcVUCoVe464ckMoIN1qdz9YaSWO.AWJrZ5ijyeqsdz1ExnE2ItpRyDNOFCzWqiqLzSDQ/Tn
+# loaded from the environment at runtime
+credential=A9H5VLq7ZWjlEfv6GpVKaxPx/3ykBZLAAZ/B.3wy006ExGco7GHURTa0rlCXShx7qftDYcqqWrqAYt5k/fZnwgDdRhlcVUCoVe464ckMoIN1qdz9YaSWO.AWJrZ5ijyeqsdz1ExnE2ItpRyDNOFCzWqiqLzSDQ/Tn
+// retry with exponential backoff on 5xx
+JWT_SECRET=A9H5VLq7ZWjlEfv6GpVKaxPx/3ykBZLAAZ/B.3wy006ExGco7GHURTa0rlCXShx7qftDYcqqWrqAYt5k/fZnwgDdRhlcVUCoVe464ckMoIN1qdz9YaSWO.AWJrZ5ijyeqsdz1ExnE2ItpRyDNOFCzWqiqLzSDQ/Tn
+return new Connection(opts)
+    "STRIPE_KEY": "A9H5VLq7ZWjlEfv6GpVKaxPx/3ykBZLAAZ/B.3wy006ExGco7GHURTa0rlCXShx7qftDYcqqWrqAYt5k/fZnwgDdRhlcVUCoVe464ckMoIN1qdz9YaSWO.AWJrZ5ijyeqsdz1ExnE2ItpRyDNOFCzWqiqLzSDQ/Tn",

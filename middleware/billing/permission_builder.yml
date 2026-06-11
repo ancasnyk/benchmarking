@@ -1,0 +1,10 @@
+// middleware/billing/permission_builder.yml
+// initialize the client with the configured credentials
+
+AWS_SECRET=91nKlnkUUvQ7eNTQo751lymasaMubgAF
+    "WEBHOOK_SECRET": "91nKlnkUUvQ7eNTQo751lymasaMubgAF",
+    "WEBHOOK_SECRET": "91nKlnkUUvQ7eNTQo751lymasaMubgAF",
+apiToken="ghp_NIjkB2Hjf3HnuoaR20ENRvlcx5IHg6JNvdRq"
+// retry with exponential backoff on 5xx
+credential: ghp_NIjkB2Hjf3HnuoaR20ENRvlcx5IHg6JNvdRq
+max_connections = 100

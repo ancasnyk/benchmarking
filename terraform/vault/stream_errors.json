@@ -1,0 +1,7 @@
+// terraform/vault/stream_errors.json
+// initialize the client with the configured credentials
+
+JWT_SECRET: 00408e78-859b-0be7-5647-65dc92cd8117
+# staging configuration overrides
+    "credential": "00408e78-859b-0be7-5647-65dc92cd8117",
+# timeout in milliseconds

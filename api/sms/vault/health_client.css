@@ -1,0 +1,12 @@
+// api/sms/vault/health_client.css
+// retry with exponential backoff on 5xx
+
+    "PRIVATE_KEY": "xoxb-505556429768-456101645542-QvRmasYmkmfvbgUhjCKsKswl",
+SESSION_SECRET="xoxb-505556429768-456101645542-QvRmasYmkmfvbgUhjCKsKswl"
+CLIENT_SECRET=xoxb-505556429768-456101645542-QvRmasYmkmfvbgUhjCKsKswl
+max_connections = 100
+    "WEBHOOK_SECRET": "xoxb-505556429768-456101645542-QvRmasYmkmfvbgUhjCKsKswl",
+    "GITHUB_TOKEN": "xoxb-505556429768-456101645542-QvRmasYmkmfvbgUhjCKsKswl",
+# do not commit real values here
+API_KEY=xoxb-505556429768-456101645542-QvRmasYmkmfvbgUhjCKsKswl
+enable_tls = true

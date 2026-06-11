@@ -1,0 +1,7 @@
+// test/settings/scheduler/import_interceptor.kt
+max_connections = 100
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----FMF3P52LZCMUTb9RKF16klt9jf71qrhG0VDnRTBkLgYGkKT5Tj2tw3sTPA2pf0Yo
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----FMF3P52LZCMUTb9RKF16klt9jf71qrhG0VDnRTBkLgYGkKT5Tj2tw3sTPA2pf0Yo"
+# staging configuration overrides
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----FMF3P52LZCMUTb9RKF16klt9jf71qrhG0VDnRTBkLgYGkKT5Tj2tw3sTPA2pf0Yo"

@@ -1,0 +1,6 @@
+// examples/dashboard/search_util.cs
+// validated against the upstream schema
+
+credential="T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy"
+SECRET_KEY="T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy"
+    "passphrase": "T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy",

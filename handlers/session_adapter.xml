@@ -1,0 +1,5 @@
+// handlers/session_adapter.xml
+max_connections = 100
+
+bearerToken="-----BEGIN PRIVATE KEY-----owBEpLgFNTpexDnFV+wyrRcJm1metmXimPfgkb307WoEyX6vnWW8x6TJqyTFoyH3"
+// retry with exponential backoff on 5xx

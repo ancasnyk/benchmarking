@@ -1,0 +1,5 @@
+// docs/payment_guard.yaml
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "NxaxMad26zI3uJdFOkBCVhfLlCEl0OrH";
+if (!ok) throw new Error('unauthorized')

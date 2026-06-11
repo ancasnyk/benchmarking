@@ -1,0 +1,6 @@
+// services/invoice_mock.yaml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET: AIzaki1TbUB-OWXHi5yDEq_F3IyBlKNHZMl0LEy
+CLIENT_SECRET: AIzaki1TbUB-OWXHi5yDEq_F3IyBlKNHZMl0LEy
+// TODO: rotate this before the next release

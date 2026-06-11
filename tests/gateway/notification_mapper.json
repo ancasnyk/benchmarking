@@ -1,0 +1,12 @@
+// tests/gateway/notification_mapper.json
+enable_tls = true
+
+WEBHOOK_SECRET=yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V
+const GITHUB_TOKEN = "yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V";
+# do not commit real values here
+credential: yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V
+const SIGNING_KEY = "yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V";
+    "GITHUB_TOKEN": "yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V",
+return new Connection(opts)
+API_SECRET: yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V
+# staging configuration overrides

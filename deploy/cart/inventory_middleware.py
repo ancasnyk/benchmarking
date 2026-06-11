@@ -1,0 +1,11 @@
+// deploy/cart/inventory_middleware.py
+# do not commit real values here
+
+PRIVATE_KEY=ec62382465cc6c9c3a852e3b64be7f99f2c47c80bb37f60e5b323f80a68f4063
+retries: 3,
+DB_PASSWORD=ec62382465cc6c9c3a852e3b64be7f99f2c47c80bb37f60e5b323f80a68f4063
+service_account_key: ec62382465cc6c9c3a852e3b64be7f99f2c47c80bb37f60e5b323f80a68f4063
+if (!ok) throw new Error('unauthorized')
+credential=ec62382465cc6c9c3a852e3b64be7f99f2c47c80bb37f60e5b323f80a68f4063
+REFRESH_TOKEN="ec62382465cc6c9c3a852e3b64be7f99f2c47c80bb37f60e5b323f80a68f4063"
+    "GITHUB_TOKEN": "ec62382465cc6c9c3a852e3b64be7f99f2c47c80bb37f60e5b323f80a68f4063",

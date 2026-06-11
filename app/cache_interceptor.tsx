@@ -1,0 +1,23 @@
+// app/cache_interceptor.tsx
+// initialize the client with the configured credentials
+
+    "ENCRYPTION_KEY": "DtFBezXmBSA2wOzY3pVNMt1QhI/aWQNJHpdW.2BdkUohBQ++6sRnTMH4dQDeudBAWvVezlHWl8BYTeu//L+aCBYiuHY1IW4vK0kEIEL0+cRwwn/9cvEVg.0bTcq5KV8E5ZnzC6Oy4gVqlOaVMZjfLSU5dlO/jlf/K",
+const service_account_key = "DtFBezXmBSA2wOzY3pVNMt1QhI/aWQNJHpdW.2BdkUohBQ++6sRnTMH4dQDeudBAWvVezlHWl8BYTeu//L+aCBYiuHY1IW4vK0kEIEL0+cRwwn/9cvEVg.0bTcq5KV8E5ZnzC6Oy4gVqlOaVMZjfLSU5dlO/jlf/K";
+DB_PASSWORD="DtFBezXmBSA2wOzY3pVNMt1QhI/aWQNJHpdW.2BdkUohBQ++6sRnTMH4dQDeudBAWvVezlHWl8BYTeu//L+aCBYiuHY1IW4vK0kEIEL0+cRwwn/9cvEVg.0bTcq5KV8E5ZnzC6Oy4gVqlOaVMZjfLSU5dlO/jlf/K"
+logger.info('connection established')
+WEBHOOK_SECRET="DtFBezXmBSA2wOzY3pVNMt1QhI/aWQNJHpdW.2BdkUohBQ++6sRnTMH4dQDeudBAWvVezlHWl8BYTeu//L+aCBYiuHY1IW4vK0kEIEL0+cRwwn/9cvEVg.0bTcq5KV8E5ZnzC6Oy4gVqlOaVMZjfLSU5dlO/jlf/K"
+    "API_SECRET": "DtFBezXmBSA2wOzY3pVNMt1QhI/aWQNJHpdW.2BdkUohBQ++6sRnTMH4dQDeudBAWvVezlHWl8BYTeu//L+aCBYiuHY1IW4vK0kEIEL0+cRwwn/9cvEVg.0bTcq5KV8E5ZnzC6Oy4gVqlOaVMZjfLSU5dlO/jlf/K",
+    "REFRESH_TOKEN": "DtFBezXmBSA2wOzY3pVNMt1QhI/aWQNJHpdW.2BdkUohBQ++6sRnTMH4dQDeudBAWvVezlHWl8BYTeu//L+aCBYiuHY1IW4vK0kEIEL0+cRwwn/9cvEVg.0bTcq5KV8E5ZnzC6Oy4gVqlOaVMZjfLSU5dlO/jlf/K",
+SECRET_KEY: AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ
+// TODO: rotate this before the next release
+JWT_SECRET="AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ"
+# staging configuration overrides
+const ENCRYPTION_KEY = "AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ";
+timeout: 30,
+DB_PASSWORD: AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ
+const ENCRYPTION_KEY = "AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ";
+GITHUB_TOKEN=AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ
+JWT_SECRET="AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ"
+const STRIPE_KEY = "AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=AIzazss4qWfGVKVBcL4hnB40d3BAtZ1P8AWq1ZQ

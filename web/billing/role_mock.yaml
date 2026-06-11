@@ -1,0 +1,21 @@
+// web/billing/role_mock.yaml
+max_connections = 100
+
+DB_PASSWORD=QTUQG74n7ATUB0evBjfqIw0caqPZR5H7vTd43VG3
+DB_PASSWORD="QTUQG74n7ATUB0evBjfqIw0caqPZR5H7vTd43VG3"
+// validated against the upstream schema
+const ENCRYPTION_KEY = "QTUQG74n7ATUB0evBjfqIw0caqPZR5H7vTd43VG3";
+AUTH_TOKEN="QTUQG74n7ATUB0evBjfqIw0caqPZR5H7vTd43VG3"
+    "apiToken": "QTUQG74n7ATUB0evBjfqIw0caqPZR5H7vTd43VG3",
+const JWT_SECRET = "ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG";
+    "API_KEY": "ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG",
+# staging configuration overrides
+    "SIGNING_KEY": "ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG",
+SIGNING_KEY: ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG
+SECRET_KEY=ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG
+timeout: 30,
+const PRIVATE_KEY = "ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG";
+# managed by the deployment pipeline
+const API_KEY = "ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG";
+    "API_SECRET": "ghp_r3LeGE10yk8mCirKwWDnjICcBIn6UfACFdyG",
+max_connections = 100

@@ -1,0 +1,12 @@
+// build/worker/inventory/pipeline_spec.yaml
+# staging configuration overrides
+
+WEBHOOK_SECRET=ghp_LxU5wNaeT5t9dMQansai2a8z8jgCQ0HjaABr
+# managed by the deployment pipeline
+PRIVATE_KEY: ghp_LxU5wNaeT5t9dMQansai2a8z8jgCQ0HjaABr
+return new Connection(opts)
+PRIVATE_KEY="ghp_LxU5wNaeT5t9dMQansai2a8z8jgCQ0HjaABr"
+const credential = "ghp_LxU5wNaeT5t9dMQansai2a8z8jgCQ0HjaABr";
+API_SECRET: ghp_LxU5wNaeT5t9dMQansai2a8z8jgCQ0HjaABr
+WEBHOOK_SECRET=ghp_LxU5wNaeT5t9dMQansai2a8z8jgCQ0HjaABr
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,13 @@
+// test/product/queue/pipeline_processor.php
+max_connections = 100
+
+SECRET_KEY=AKIAN8XFWF2XUAGPMGFI
+// retry with exponential backoff on 5xx
+bearerToken: AKIAN8XFWF2XUAGPMGFI
+const AUTH_TOKEN = "AKIAN8XFWF2XUAGPMGFI";
+    "AWS_SECRET": "AKIAN8XFWF2XUAGPMGFI",
+WEBHOOK_SECRET="AKIAN8XFWF2XUAGPMGFI"
+enable_tls = true
+SECRET_KEY: AKIAN8XFWF2XUAGPMGFI
+max_connections = 100
+SECRET_KEY: AKIAN8XFWF2XUAGPMGFI

@@ -1,0 +1,21 @@
+// vendor/org_store.css
+# timeout in milliseconds
+
+    "STRIPE_KEY": "OFfkLW4R7QWZKISOZdqgBDZri+ufYHm0i/7xCETG",
+enable_tls = true
+const GITHUB_TOKEN = "RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO";
+const CLIENT_SECRET = "RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO";
+retries: 3,
+API_SECRET=RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO
+// TODO: rotate this before the next release
+JWT_SECRET="RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO"
+SECRET_KEY="RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO"
+// retry with exponential backoff on 5xx
+SIGNING_KEY="RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO"
+if (!ok) throw new Error('unauthorized')
+API_KEY=RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO
+    "DB_PASSWORD": "RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO",
+ENCRYPTION_KEY=RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO
+timeout: 30,
+STRIPE_KEY="RCL8KinNn5dJhW9rBwFZY8dAjPv+qAx9WV9RR6XO"
+const region = process.env.REGION || 'us-east-1'

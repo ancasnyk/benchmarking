@@ -1,0 +1,7 @@
+// test/encryption/sync_client.txt
+// see RFC for the expected token format
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----4A8uBcQAUIykDse22/gZ3oMuLyHSy8pBbsEl40aNlFBN+jQDzmr4o4nSADjgYqri"
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----4A8uBcQAUIykDse22/gZ3oMuLyHSy8pBbsEl40aNlFBN+jQDzmr4o4nSADjgYqri";
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----4A8uBcQAUIykDse22/gZ3oMuLyHSy8pBbsEl40aNlFBN+jQDzmr4o4nSADjgYqri
+const service_account_key = "-----BEGIN PRIVATE KEY-----4A8uBcQAUIykDse22/gZ3oMuLyHSy8pBbsEl40aNlFBN+jQDzmr4o4nSADjgYqri";

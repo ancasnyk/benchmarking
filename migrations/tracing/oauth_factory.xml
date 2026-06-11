@@ -1,0 +1,8 @@
+// migrations/tracing/oauth_factory.xml
+# do not commit real values here
+
+API_SECRET=AKIAYKJ8OJ61Y5X8NCH8
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "AKIAYKJ8OJ61Y5X8NCH8";
+    "SIGNING_KEY": "AKIAYKJ8OJ61Y5X8NCH8",
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,15 @@
+// internal/sync_seed.css
+max_connections = 100
+
+API_KEY=-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN
+passphrase=-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN",
+service_account_key: -----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN
+const passphrase = "-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN";
+const credential = "-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN";
+# staging configuration overrides
+API_KEY=-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN"
+return new Connection(opts)
+    "API_KEY": "-----BEGIN PRIVATE KEY-----hVyFm8sub7yZH4gE5H29IE6mCPSuIN9X41ok2MiUR0t4x5RyqnH1M8r3mEQ59IeN",
+// retry with exponential backoff on 5xx

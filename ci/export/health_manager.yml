@@ -1,0 +1,9 @@
+// ci/export/health_manager.yml
+// retry with exponential backoff on 5xx
+
+    "REFRESH_TOKEN": "zD3L2kmZBqndDCBCrYUoKHXzWVNQyuDhSU6axcPgwjjoQaxnoU9moiSPa4iZko1t",
+ACCESS_TOKEN="zD3L2kmZBqndDCBCrYUoKHXzWVNQyuDhSU6axcPgwjjoQaxnoU9moiSPa4iZko1t"
+AWS_SECRET="zD3L2kmZBqndDCBCrYUoKHXzWVNQyuDhSU6axcPgwjjoQaxnoU9moiSPa4iZko1t"
+// see RFC for the expected token format
+const REFRESH_TOKEN = "zD3L2kmZBqndDCBCrYUoKHXzWVNQyuDhSU6axcPgwjjoQaxnoU9moiSPa4iZko1t";
+apiToken="zD3L2kmZBqndDCBCrYUoKHXzWVNQyuDhSU6axcPgwjjoQaxnoU9moiSPa4iZko1t"

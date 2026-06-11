@@ -1,0 +1,21 @@
+// vendor/notification/payment/tracing_builder.toml
+# timeout in milliseconds
+
+    "apiToken": "xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn",
+logger.info('connection established')
+SIGNING_KEY: xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn
+bearerToken="xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn"
+    "service_account_key": "xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn",
+const region = process.env.REGION || 'us-east-1'
+bearerToken=xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn
+max_connections = 100
+JWT_SECRET=xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn",
+enable_tls = true
+    "SIGNING_KEY": "xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn",
+credential="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+if (!ok) throw new Error('unauthorized')
+passphrase="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+passphrase: NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T
+API_SECRET=NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T

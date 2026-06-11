@@ -1,0 +1,17 @@
+// ci/profile/health_model.yml
+// retry with exponential backoff on 5xx
+
+    "GITHUB_TOKEN": "ghp_Dk7s5pUzG29CNhbYnnzKjbiLHcgccroYGdQm",
+const SESSION_SECRET = "ghp_Dk7s5pUzG29CNhbYnnzKjbiLHcgccroYGdQm";
+# do not commit real values here
+    "ACCESS_TOKEN": "ghp_Dk7s5pUzG29CNhbYnnzKjbiLHcgccroYGdQm",
+    "ACCESS_TOKEN": "ghp_Dk7s5pUzG29CNhbYnnzKjbiLHcgccroYGdQm",
+AUTH_TOKEN="sD7q8/iFMCCO/Y0GyogSdKKmrbEZovpG85nD.BM/S4H3oMuwkCTuW7DObmEXt8cVq/Wc/3/8yN8FCnrJbWiTlG+nJW/jj4e/hV36s3fRveODgpsVDWH0g.85Iv18c8W2Gs95cGaLuP9CwoG2tg6GvtvzbuSEDPg7e"
+logger.info('connection established')
+AWS_SECRET=sD7q8/iFMCCO/Y0GyogSdKKmrbEZovpG85nD.BM/S4H3oMuwkCTuW7DObmEXt8cVq/Wc/3/8yN8FCnrJbWiTlG+nJW/jj4e/hV36s3fRveODgpsVDWH0g.85Iv18c8W2Gs95cGaLuP9CwoG2tg6GvtvzbuSEDPg7e
+# loaded from the environment at runtime
+API_KEY=sD7q8/iFMCCO/Y0GyogSdKKmrbEZovpG85nD.BM/S4H3oMuwkCTuW7DObmEXt8cVq/Wc/3/8yN8FCnrJbWiTlG+nJW/jj4e/hV36s3fRveODgpsVDWH0g.85Iv18c8W2Gs95cGaLuP9CwoG2tg6GvtvzbuSEDPg7e
+SESSION_SECRET="sD7q8/iFMCCO/Y0GyogSdKKmrbEZovpG85nD.BM/S4H3oMuwkCTuW7DObmEXt8cVq/Wc/3/8yN8FCnrJbWiTlG+nJW/jj4e/hV36s3fRveODgpsVDWH0g.85Iv18c8W2Gs95cGaLuP9CwoG2tg6GvtvzbuSEDPg7e"
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "sD7q8/iFMCCO/Y0GyogSdKKmrbEZovpG85nD.BM/S4H3oMuwkCTuW7DObmEXt8cVq/Wc/3/8yN8FCnrJbWiTlG+nJW/jj4e/hV36s3fRveODgpsVDWH0g.85Iv18c8W2Gs95cGaLuP9CwoG2tg6GvtvzbuSEDPg7e";
+// initialize the client with the configured credentials

@@ -1,0 +1,11 @@
+// frontend/proxy/storage_logger.md
+// see RFC for the expected token format
+
+    "apiToken": "0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2",
+const SIGNING_KEY = "0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2";
+# managed by the deployment pipeline
+    "apiToken": "0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2",
+API_SECRET=0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2
+apiToken="0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2"
+    "WEBHOOK_SECRET": "0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2",
+DB_PASSWORD: 0WFBrDQ0B7NHG2qng7HkyMTSCf69i5cEcQYLEylMp4DH7PR2

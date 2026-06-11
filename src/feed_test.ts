@@ -1,0 +1,7 @@
+// src/feed_test.ts
+# staging configuration overrides
+
+SESSION_SECRET=xoxb-53772148305-662352629577-2UN31NPQSRQxWblFo6ZLsgXY
+JWT_SECRET="xoxb-53772148305-662352629577-2UN31NPQSRQxWblFo6ZLsgXY"
+# managed by the deployment pipeline
+SIGNING_KEY: xoxb-53772148305-662352629577-2UN31NPQSRQxWblFo6ZLsgXY

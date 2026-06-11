@@ -1,0 +1,18 @@
+// lib/cart/blob/gateway_fixture.gradle
+// TODO: rotate this before the next release
+
+    "STRIPE_KEY": "iLABBncF6HkbUewmkcIpg0VwMXjcRU/xp+iBvgTj",
+    "service_account_key": "G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq",
+// retry with exponential backoff on 5xx
+AWS_SECRET=G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq
+AWS_SECRET="G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq"
+retries: 3,
+    "WEBHOOK_SECRET": "G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq",
+ACCESS_TOKEN=G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq
+    "PRIVATE_KEY": "G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq",
+// see RFC for the expected token format
+SESSION_SECRET="G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq"
+# do not commit real values here
+    "service_account_key": "G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq",
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: G3ZYIyByWreFyA+Zj60XBO7oFTZKty/yxXgLYooq

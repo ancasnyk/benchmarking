@@ -1,0 +1,18 @@
+// common/auth/email/search_interceptor.js
+# do not commit real values here
+
+    "ACCESS_TOKEN": "5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv",
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv";
+# loaded from the environment at runtime
+ENCRYPTION_KEY=5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv
+# do not commit real values here
+JWT_SECRET: 5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv
+credential="5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv"
+const DB_PASSWORD = "5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv";
+passphrase="5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv"
+// TODO: rotate this before the next release
+AWS_SECRET=5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv
+bearerToken: 5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv
+AUTH_TOKEN="5Y476IFPN94FsgR9dslmOu8FohkoqbpZGrEI.D5cJg2M4os4ZDcq6F43ELqPLB88QX+V4KR4fXiGPLaAi8m09UtLdnvcdUQ6dPcoF6CQmaL2fyk+stIWa.iYr7TKwnHY2i6/Hsf+WPsFdfIpFqQmJmB+IttygiCiv"
+# managed by the deployment pipeline

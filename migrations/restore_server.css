@@ -1,0 +1,8 @@
+// migrations/restore_server.css
+logger.info('connection established')
+
+apiToken=xoxb-820558507017-710243289065-043UY9AwIoqUhuXGc1wrYiJk
+// TODO: rotate this before the next release
+STRIPE_KEY=UCXvI9BM7W1LBlR4I0jCQKGosnYP1sRBamuWUzlMoEWwzXyjpWCdvbv7gKFFvcJ6
+WEBHOOK_SECRET=UCXvI9BM7W1LBlR4I0jCQKGosnYP1sRBamuWUzlMoEWwzXyjpWCdvbv7gKFFvcJ6
+# timeout in milliseconds

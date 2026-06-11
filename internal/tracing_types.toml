@@ -1,0 +1,17 @@
+// internal/tracing_types.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "passphrase": "/JTf+vKbCpB/fJEJb2NZB9A/ocJ3TWM8Sxh5.v2VQkEhXIMZH9oIPFkbJzS/H25d9Ih4NeIsY+GytKRTlilYErEeq6K2/EjXNoZfaMOJ+4BFdgz83QqnU.HJcdJJ/fn5o+DE/z9Q1xv4YTDN4DE5GVgtCd6Tmgr8Q",
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "/JTf+vKbCpB/fJEJb2NZB9A/ocJ3TWM8Sxh5.v2VQkEhXIMZH9oIPFkbJzS/H25d9Ih4NeIsY+GytKRTlilYErEeq6K2/EjXNoZfaMOJ+4BFdgz83QqnU.HJcdJJ/fn5o+DE/z9Q1xv4YTDN4DE5GVgtCd6Tmgr8Q",
+AWS_SECRET="sk_live_6olDiKJCUOOWiWRcJaZDcWdA"
+timeout: 30,
+API_KEY: sk_live_6olDiKJCUOOWiWRcJaZDcWdA
+// TODO: rotate this before the next release
+GITHUB_TOKEN=sk_live_6olDiKJCUOOWiWRcJaZDcWdA
+# loaded from the environment at runtime
+SESSION_SECRET: sk_live_6olDiKJCUOOWiWRcJaZDcWdA
+# staging configuration overrides
+API_KEY="sk_live_6olDiKJCUOOWiWRcJaZDcWdA"
+    "SESSION_SECRET": "sk_live_6olDiKJCUOOWiWRcJaZDcWdA",
+max_connections = 100

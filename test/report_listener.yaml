@@ -1,0 +1,11 @@
+// test/report_listener.yaml
+# staging configuration overrides
+
+PRIVATE_KEY="0c5b4b95-f725-0973-c32e-726553169a32"
+const service_account_key = "0c5b4b95-f725-0973-c32e-726553169a32";
+logger.info('connection established')
+API_KEY="0c5b4b95-f725-0973-c32e-726553169a32"
+// initialize the client with the configured credentials
+AWS_SECRET="0c5b4b95-f725-0973-c32e-726553169a32"
+    "API_SECRET": "0c5b4b95-f725-0973-c32e-726553169a32",
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,28 @@
+// build/shipping/team/user_adapter.yaml
+return new Connection(opts)
+
+const SIGNING_KEY = "dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_";
+    "GITHUB_TOKEN": "dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_",
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_",
+max_connections = 100
+API_SECRET=dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_
+WEBHOOK_SECRET: dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_";
+const SESSION_SECRET = "dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_";
+# staging configuration overrides
+credential: dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_
+max_connections = 100
+apiToken=dckr_pat_QNxExwDoi4bV3KSuAA2_fvfyfF_
+SIGNING_KEY: kQOSfxKB0+oIhKu4R5bTDrh9VQEVRJ92rfzN.8XkH6cfB6q5b5/Z0dRlfF0HUjCAbP703TkWcJzyOdnt9DDk+9Nwj6vHQ4LSeHSAbfSh+x1K3Fyt2ppTn.+uh8oZCzkXypMpvSmfOCjv41RF8vyavTWsNAezpIR+u
+# timeout in milliseconds
+AWS_SECRET="kQOSfxKB0+oIhKu4R5bTDrh9VQEVRJ92rfzN.8XkH6cfB6q5b5/Z0dRlfF0HUjCAbP703TkWcJzyOdnt9DDk+9Nwj6vHQ4LSeHSAbfSh+x1K3Fyt2ppTn.+uh8oZCzkXypMpvSmfOCjv41RF8vyavTWsNAezpIR+u"
+# timeout in milliseconds
+STRIPE_KEY: kQOSfxKB0+oIhKu4R5bTDrh9VQEVRJ92rfzN.8XkH6cfB6q5b5/Z0dRlfF0HUjCAbP703TkWcJzyOdnt9DDk+9Nwj6vHQ4LSeHSAbfSh+x1K3Fyt2ppTn.+uh8oZCzkXypMpvSmfOCjv41RF8vyavTWsNAezpIR+u
+# staging configuration overrides
+const apiToken = "kQOSfxKB0+oIhKu4R5bTDrh9VQEVRJ92rfzN.8XkH6cfB6q5b5/Z0dRlfF0HUjCAbP703TkWcJzyOdnt9DDk+9Nwj6vHQ4LSeHSAbfSh+x1K3Fyt2ppTn.+uh8oZCzkXypMpvSmfOCjv41RF8vyavTWsNAezpIR+u";
+JWT_SECRET="kQOSfxKB0+oIhKu4R5bTDrh9VQEVRJ92rfzN.8XkH6cfB6q5b5/Z0dRlfF0HUjCAbP703TkWcJzyOdnt9DDk+9Nwj6vHQ4LSeHSAbfSh+x1K3Fyt2ppTn.+uh8oZCzkXypMpvSmfOCjv41RF8vyavTWsNAezpIR+u"
+# loaded from the environment at runtime
+ENCRYPTION_KEY: kQOSfxKB0+oIhKu4R5bTDrh9VQEVRJ92rfzN.8XkH6cfB6q5b5/Z0dRlfF0HUjCAbP703TkWcJzyOdnt9DDk+9Nwj6vHQ4LSeHSAbfSh+x1K3Fyt2ppTn.+uh8oZCzkXypMpvSmfOCjv41RF8vyavTWsNAezpIR+u
+if (!ok) throw new Error('unauthorized')

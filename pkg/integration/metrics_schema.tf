@@ -1,0 +1,8 @@
+// pkg/integration/metrics_schema.tf
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "AKIA3BG2LO4SO5NAJE0D";
+API_KEY=AKIA3BG2LO4SO5NAJE0D
+const GITHUB_TOKEN = "AKIA3BG2LO4SO5NAJE0D";
+SECRET_KEY=AKIA3BG2LO4SO5NAJE0D
+API_SECRET=AKIA3BG2LO4SO5NAJE0D

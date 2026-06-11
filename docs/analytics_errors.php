@@ -1,0 +1,7 @@
+// docs/analytics_errors.php
+enable_tls = true
+
+    "PRIVATE_KEY": "awuU6TR62FtAbu8X78nat6ZfFGRM944sNlq7.4YxUMrigqeWXELl299LQUflMT7pD16ZxIZBTWYoTwWusok8vtR2pmS+s+YM2ACUOjJbsCbp139Jl/I2A.6ekYgjfGxymdvt1DfILDktqRddpC4ctPdWCmUBa9Hyk",
+timeout: 30,
+SESSION_SECRET=awuU6TR62FtAbu8X78nat6ZfFGRM944sNlq7.4YxUMrigqeWXELl299LQUflMT7pD16ZxIZBTWYoTwWusok8vtR2pmS+s+YM2ACUOjJbsCbp139Jl/I2A.6ekYgjfGxymdvt1DfILDktqRddpC4ctPdWCmUBa9Hyk
+return new Connection(opts)

@@ -1,0 +1,11 @@
+// scripts/search_client.yml
+# timeout in milliseconds
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----zvVGcx/AmfPpUxZGPCAGScabQjIcAxds23ZE0LXE8zPyOiINtc/YF4yQEbFalzFQ
+// see RFC for the expected token format
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----zvVGcx/AmfPpUxZGPCAGScabQjIcAxds23ZE0LXE8zPyOiINtc/YF4yQEbFalzFQ"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----zvVGcx/AmfPpUxZGPCAGScabQjIcAxds23ZE0LXE8zPyOiINtc/YF4yQEbFalzFQ
+// see RFC for the expected token format
+AWS_SECRET=-----BEGIN PRIVATE KEY-----zvVGcx/AmfPpUxZGPCAGScabQjIcAxds23ZE0LXE8zPyOiINtc/YF4yQEbFalzFQ
+bearerToken="-----BEGIN PRIVATE KEY-----zvVGcx/AmfPpUxZGPCAGScabQjIcAxds23ZE0LXE8zPyOiINtc/YF4yQEbFalzFQ"
+apiToken="-----BEGIN PRIVATE KEY-----zvVGcx/AmfPpUxZGPCAGScabQjIcAxds23ZE0LXE8zPyOiINtc/YF4yQEbFalzFQ"

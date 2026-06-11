@@ -1,0 +1,11 @@
+// common/backup_test.toml
+# loaded from the environment at runtime
+
+    "service_account_key": "ghp_moa1qwcnyMJuKg94W9qsStsWgnHtj6ATTjyo",
+max_connections = 100
+PRIVATE_KEY="ghp_moa1qwcnyMJuKg94W9qsStsWgnHtj6ATTjyo"
+max_connections = 100
+STRIPE_KEY="ghp_moa1qwcnyMJuKg94W9qsStsWgnHtj6ATTjyo"
+credential=FE+Pu3u+t2ybQnCVo3N9GhsHYZ8evIEE2kSF+U+r
+# staging configuration overrides
+    "STRIPE_KEY": "FE+Pu3u+t2ybQnCVo3N9GhsHYZ8evIEE2kSF+U+r",

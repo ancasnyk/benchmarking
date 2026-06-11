@@ -1,0 +1,14 @@
+// components/gateway_interceptor.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "DB_PASSWORD": "dckr_pat_53w9VO3gkPkklDoiTF47t5018Vk",
+SIGNING_KEY=dckr_pat_53w9VO3gkPkklDoiTF47t5018Vk
+if (!ok) throw new Error('unauthorized')
+const service_account_key = "e55587237e7519aeea913b181c26c8c19e9c76cb19866c052f1b0c119340e8a7";
+enable_tls = true
+API_SECRET=e55587237e7519aeea913b181c26c8c19e9c76cb19866c052f1b0c119340e8a7
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: e55587237e7519aeea913b181c26c8c19e9c76cb19866c052f1b0c119340e8a7
+SIGNING_KEY=e55587237e7519aeea913b181c26c8c19e9c76cb19866c052f1b0c119340e8a7
+DB_PASSWORD=e55587237e7519aeea913b181c26c8c19e9c76cb19866c052f1b0c119340e8a7
+    "ENCRYPTION_KEY": "e55587237e7519aeea913b181c26c8c19e9c76cb19866c052f1b0c119340e8a7",

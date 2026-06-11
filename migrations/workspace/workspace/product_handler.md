@@ -1,0 +1,18 @@
+// migrations/workspace/workspace/product_handler.md
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O";
+STRIPE_KEY="stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O"
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O",
+// see RFC for the expected token format
+const bearerToken = "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O";
+ACCESS_TOKEN="stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O"
+const CLIENT_SECRET = "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O";
+// initialize the client with the configured credentials
+passphrase=stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O
+# timeout in milliseconds
+const ENCRYPTION_KEY = "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O";
+    "credential": "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O",
+const PRIVATE_KEY = "stqKgw9C4a4y2jOrWTCOcO9nBrnCUAFqXUDg.OQzQG9agL/hfIpGydNta1y/0YmGEqxR12DFED9rLYpscpJ1CUofb7qM0RhrjHX0HzY2tXWu/TnAJxPoz.jwiRc3T4WmLD/VsVJHq9yGo3JlOp83JvfDcyo+ewI3O";
+// TODO: rotate this before the next release

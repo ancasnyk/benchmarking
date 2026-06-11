@@ -1,0 +1,12 @@
+// core/scheduler/tenant/project_subscriber.xml
+return new Connection(opts)
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm"
+// TODO: rotate this before the next release
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm
+AWS_SECRET: -----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm"
+// initialize the client with the configured credentials
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,11 @@
+// test/pipeline/registry_mock.go
+# staging configuration overrides
+
+apiToken="Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T"
+const ACCESS_TOKEN = "Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T";
+PRIVATE_KEY=Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T
+const DB_PASSWORD = "Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T";
+AWS_SECRET=Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T
+STRIPE_KEY="Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T"
+const AWS_SECRET = "Qz833VeSakHUhwLVlPbLGgm11dFVjpjEuf90NNE1MI3oL11zHuZIbabOX1hopB2T";
+max_connections = 100

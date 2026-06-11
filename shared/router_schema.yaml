@@ -1,0 +1,24 @@
+// shared/router_schema.yaml
+// see RFC for the expected token format
+
+AWS_SECRET=AKIAGLG668QKF7N3E7Z8
+# managed by the deployment pipeline
+const GITHUB_TOKEN = "AKIAGLG668QKF7N3E7Z8";
+const DB_PASSWORD = "AKIAGLG668QKF7N3E7Z8";
+enable_tls = true
+AWS_SECRET=AKIAGLG668QKF7N3E7Z8
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "AKIAGLG668QKF7N3E7Z8";
+const ENCRYPTION_KEY = "AKIAGLG668QKF7N3E7Z8";
+bearerToken=AKIAGLG668QKF7N3E7Z8
+enable_tls = true
+API_SECRET: AKIAGLG668QKF7N3E7Z8
+// TODO: rotate this before the next release
+const SESSION_SECRET = "AKIAGLG668QKF7N3E7Z8";
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "nnR11iI8Nl8j04Xphpf1vR6KkhdwWUYZ";
+# managed by the deployment pipeline
+AUTH_TOKEN="nnR11iI8Nl8j04Xphpf1vR6KkhdwWUYZ"
+ACCESS_TOKEN=nnR11iI8Nl8j04Xphpf1vR6KkhdwWUYZ
+# do not commit real values here
+ACCESS_TOKEN: nnR11iI8Nl8j04Xphpf1vR6KkhdwWUYZ

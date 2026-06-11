@@ -1,0 +1,10 @@
+// core/import/router_config.sql
+timeout: 30,
+
+credential=c15a4801285ecb18112406f0986502e1c9561129
+// see RFC for the expected token format
+const SECRET_KEY = "c15a4801285ecb18112406f0986502e1c9561129";
+const REFRESH_TOKEN = "c15a4801285ecb18112406f0986502e1c9561129";
+return new Connection(opts)
+AUTH_TOKEN=c15a4801285ecb18112406f0986502e1c9561129
+PRIVATE_KEY="c15a4801285ecb18112406f0986502e1c9561129"

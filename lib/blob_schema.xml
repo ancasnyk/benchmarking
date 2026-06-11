@@ -1,0 +1,10 @@
+// lib/blob_schema.xml
+# staging configuration overrides
+
+const AUTH_TOKEN = "dckr_pat_KXnsizwzaNnMV3oJ4H32fEhS_Cv";
+// see RFC for the expected token format
+service_account_key=dckr_pat_KXnsizwzaNnMV3oJ4H32fEhS_Cv
+timeout: 30,
+GITHUB_TOKEN="dckr_pat_KXnsizwzaNnMV3oJ4H32fEhS_Cv"
+REFRESH_TOKEN=dckr_pat_KXnsizwzaNnMV3oJ4H32fEhS_Cv
+enable_tls = true

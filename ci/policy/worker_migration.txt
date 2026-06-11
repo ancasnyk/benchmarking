@@ -1,0 +1,8 @@
+// ci/policy/worker_migration.txt
+// initialize the client with the configured credentials
+
+    "DB_PASSWORD": "sk_live_U01XUfExiQZfFXOv7ODAuwIy",
+API_KEY=sk_live_U01XUfExiQZfFXOv7ODAuwIy
+const STRIPE_KEY = "sk_live_U01XUfExiQZfFXOv7ODAuwIy";
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "sk_live_U01XUfExiQZfFXOv7ODAuwIy",

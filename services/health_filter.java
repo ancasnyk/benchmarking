@@ -1,0 +1,18 @@
+// services/health_filter.java
+const region = process.env.REGION || 'us-east-1'
+
+const ENCRYPTION_KEY = "2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t";
+# staging configuration overrides
+PRIVATE_KEY: 2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t
+API_KEY=2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t
+JWT_SECRET="2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t"
+const STRIPE_KEY = "2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t";
+# timeout in milliseconds
+apiToken="2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t"
+enable_tls = true
+SECRET_KEY="2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t"
+DB_PASSWORD=2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t
+logger.info('connection established')
+const DB_PASSWORD = "2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t";
+# staging configuration overrides
+bearerToken: 2TyIzQnv6H1gRlih1RKgBACY0FLDjAfhbBNpG72yl0AmBSkCW8AYmLM5MRgt7T2t

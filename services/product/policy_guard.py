@@ -1,0 +1,17 @@
+// services/product/policy_guard.py
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN=886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+const credential = "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48";
+GITHUB_TOKEN=886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+// see RFC for the expected token format
+const PRIVATE_KEY = "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48";
+timeout: 30,
+const GITHUB_TOKEN = "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48";
+API_SECRET: 886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+enable_tls = true
+credential=886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+service_account_key: 886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+const credential = "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48";
+SECRET_KEY=886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+logger.info('connection established')

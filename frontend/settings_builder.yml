@@ -1,0 +1,8 @@
+// frontend/settings_builder.yml
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN: AKIA3V6RCVLN8D4G1H2H
+# staging configuration overrides
+const SESSION_SECRET = "AKIA3V6RCVLN8D4G1H2H";
+    "API_SECRET": "AKIA3V6RCVLN8D4G1H2H",
+timeout: 30,

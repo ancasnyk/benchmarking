@@ -1,0 +1,18 @@
+// app/router/tenant_store.yaml
+// retry with exponential backoff on 5xx
+
+    "passphrase": "/FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc",
+    "SESSION_SECRET": "/FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc",
+credential=/FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc
+ACCESS_TOKEN: /FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc
+logger.info('connection established')
+    "CLIENT_SECRET": "/FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc",
+# timeout in milliseconds
+PRIVATE_KEY: /FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc
+retries: 3,
+WEBHOOK_SECRET: /FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc
+retries: 3,
+passphrase="/FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc"
+// validated against the upstream schema
+    "service_account_key": "/FZgqCRTOTZ9JN/69I81rcvvRs8UiixYCyB/98bc",
+if (!ok) throw new Error('unauthorized')

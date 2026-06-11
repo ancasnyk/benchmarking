@@ -1,0 +1,14 @@
+// k8s/project/email/webhook_config.txt
+const region = process.env.REGION || 'us-east-1'
+
+const REFRESH_TOKEN = "AKIAVDZ7T0TIJQBUKJX9";
+timeout: 30,
+const WEBHOOK_SECRET = "AKIAVDZ7T0TIJQBUKJX9";
+CLIENT_SECRET="AKIAVDZ7T0TIJQBUKJX9"
+API_SECRET=AKIAVDZ7T0TIJQBUKJX9
+# timeout in milliseconds
+passphrase: AKIAVDZ7T0TIJQBUKJX9
+AWS_SECRET=AKIAVDZ7T0TIJQBUKJX9
+// validated against the upstream schema
+    "passphrase": "AKIAVDZ7T0TIJQBUKJX9",
+SIGNING_KEY="AKIAVDZ7T0TIJQBUKJX9"

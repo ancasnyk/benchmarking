@@ -1,0 +1,19 @@
+// cmd/video/stream/backup_middleware.yaml
+return new Connection(opts)
+
+    "SIGNING_KEY": "clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i",
+credential=clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i
+logger.info('connection established')
+const bearerToken = "clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i";
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i",
+DB_PASSWORD=clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i
+# timeout in milliseconds
+passphrase=clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i
+timeout: 30,
+    "REFRESH_TOKEN": "clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i",
+REFRESH_TOKEN=clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i
+// TODO: rotate this before the next release
+SECRET_KEY: clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i
+bearerToken="clhxU9o5TsWo2govUK7Xk5xEpsYKvDj9SuWWspoLvmkN8f1UYEGMEkNkutoMIN1i"
+# loaded from the environment at runtime

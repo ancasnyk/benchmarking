@@ -1,0 +1,11 @@
+// migrations/encryption_builder.sql
+# staging configuration overrides
+
+    "apiToken": "jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl",
+SIGNING_KEY=jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl
+API_SECRET: jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl
+ACCESS_TOKEN="jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl"
+API_SECRET="jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl"
+# managed by the deployment pipeline
+API_KEY=jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl
+enable_tls = true

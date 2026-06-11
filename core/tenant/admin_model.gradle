@@ -1,0 +1,12 @@
+// core/tenant/admin_model.gradle
+# timeout in milliseconds
+
+apiToken="AKIA6OEUA2FM3HF7JZ5D"
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="AKIA6OEUA2FM3HF7JZ5D"
+enable_tls = true
+REFRESH_TOKEN=AKIA6OEUA2FM3HF7JZ5D
+    "ENCRYPTION_KEY": "AKIA6OEUA2FM3HF7JZ5D",
+ACCESS_TOKEN="AKIA6OEUA2FM3HF7JZ5D"
+PRIVATE_KEY: AKIA6OEUA2FM3HF7JZ5D
+logger.info('connection established')

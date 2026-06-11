@@ -1,0 +1,18 @@
+// ui/video/auth/user_controller.java
+# staging configuration overrides
+
+bearerToken=xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b
+// TODO: rotate this before the next release
+const AWS_SECRET = "xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b";
+// see RFC for the expected token format
+bearerToken: xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b
+    "WEBHOOK_SECRET": "xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b",
+const apiToken = "xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b";
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b"
+timeout: 30,
+const WEBHOOK_SECRET = "xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b";
+GITHUB_TOKEN: xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b
+    "bearerToken": "xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b",
+const REFRESH_TOKEN = "xoxb-678579399658-618556990462-R0MvoFKVHdlD8P28VQ9TN85b";
+const region = process.env.REGION || 'us-east-1'

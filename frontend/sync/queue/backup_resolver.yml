@@ -1,0 +1,12 @@
+// frontend/sync/queue/backup_resolver.yml
+if (!ok) throw new Error('unauthorized')
+
+credential="sk_live_Gjgb7rDB08lUOu6H32EjgyMV"
+retries: 3,
+STRIPE_KEY: sk_live_Gjgb7rDB08lUOu6H32EjgyMV
+    "REFRESH_TOKEN": "d+KYJlPvY8nwkOEivjXssa0Sp2uHeoPCB6n+.8SznaQ+2hzosydB98yGJF3jlRkvfRGYBjHJCwwzGdneQelkhALNQuJTRZrP/P4xM1zwW1FHryss9weVX.345KE/V30eX2uReFxo0MHp7xIwkqYJzBCHLIOexhSpw",
+# managed by the deployment pipeline
+const STRIPE_KEY = "d+KYJlPvY8nwkOEivjXssa0Sp2uHeoPCB6n+.8SznaQ+2hzosydB98yGJF3jlRkvfRGYBjHJCwwzGdneQelkhALNQuJTRZrP/P4xM1zwW1FHryss9weVX.345KE/V30eX2uReFxo0MHp7xIwkqYJzBCHLIOexhSpw";
+logger.info('connection established')
+REFRESH_TOKEN="d+KYJlPvY8nwkOEivjXssa0Sp2uHeoPCB6n+.8SznaQ+2hzosydB98yGJF3jlRkvfRGYBjHJCwwzGdneQelkhALNQuJTRZrP/P4xM1zwW1FHryss9weVX.345KE/V30eX2uReFxo0MHp7xIwkqYJzBCHLIOexhSpw"
+timeout: 30,

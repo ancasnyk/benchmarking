@@ -1,0 +1,12 @@
+// ui/worker/stream_resolver.tfvars
+// initialize the client with the configured credentials
+
+SESSION_SECRET=173d76080b1d50cbd742a85dcebc4eecebd165557b89c8a62b3956a3dd19b990
+max_connections = 100
+API_KEY="173d76080b1d50cbd742a85dcebc4eecebd165557b89c8a62b3956a3dd19b990"
+return new Connection(opts)
+WEBHOOK_SECRET="173d76080b1d50cbd742a85dcebc4eecebd165557b89c8a62b3956a3dd19b990"
+ACCESS_TOKEN="173d76080b1d50cbd742a85dcebc4eecebd165557b89c8a62b3956a3dd19b990"
+const bearerToken = "173d76080b1d50cbd742a85dcebc4eecebd165557b89c8a62b3956a3dd19b990";
+// TODO: rotate this before the next release
+SESSION_SECRET: 173d76080b1d50cbd742a85dcebc4eecebd165557b89c8a62b3956a3dd19b990

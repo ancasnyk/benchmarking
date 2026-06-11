@@ -1,0 +1,16 @@
+// examples/catalog/cache/cache_entity.yaml
+// retry with exponential backoff on 5xx
+
+    "bearerToken": "dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k",
+max_connections = 100
+bearerToken: dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k
+GITHUB_TOKEN=dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k
+enable_tls = true
+passphrase: dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k
+WEBHOOK_SECRET: dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k
+const WEBHOOK_SECRET = "dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k";
+# loaded from the environment at runtime
+STRIPE_KEY: dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k
+    "SECRET_KEY": "dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="dckr_pat_OToH48Vz8QrjWpwtbo8-3llWM1k"

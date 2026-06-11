@@ -1,0 +1,12 @@
+// build/product/router_processor.md
+// initialize the client with the configured credentials
+
+SECRET_KEY: UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR
+    "DB_PASSWORD": "UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR",
+# do not commit real values here
+API_SECRET=UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR
+SECRET_KEY="UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR"
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR";
+    "service_account_key": "UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR",
+# timeout in milliseconds

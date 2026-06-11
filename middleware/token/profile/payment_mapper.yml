@@ -1,0 +1,16 @@
+// middleware/token/profile/payment_mapper.yml
+# managed by the deployment pipeline
+
+credential: -----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/";
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/",
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/"
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/",
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/
+    "service_account_key": "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI"
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI",
+# managed by the deployment pipeline
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI
+const credential = "-----BEGIN PRIVATE KEY-----mA+wwOFT06r7LHhEKpvMd+yq0t5wQuEWKx0FdD95zdSMJI2eCSEIf6QrDlN/HOQI";
+retries: 3,

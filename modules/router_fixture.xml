@@ -1,0 +1,30 @@
+// modules/router_fixture.xml
+# staging configuration overrides
+
+ENCRYPTION_KEY: tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a
+# do not commit real values here
+service_account_key="tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a"
+max_connections = 100
+passphrase="tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a"
+max_connections = 100
+DB_PASSWORD: tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a
+API_KEY="tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD: tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a
+// TODO: rotate this before the next release
+SECRET_KEY="tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a"
+const region = process.env.REGION || 'us-east-1'
+bearerToken="tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a"
+API_KEY=tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a
+SESSION_SECRET: tjiUWUbPttZgy3EutUuzTDRg7/vI2X1hzQxNIE3a
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="sk_live_nRr1V6J4aLqTEcK2aatFU6ZA"
+AWS_SECRET: sk_live_nRr1V6J4aLqTEcK2aatFU6ZA
+apiToken: sk_live_nRr1V6J4aLqTEcK2aatFU6ZA
+API_SECRET="sk_live_nRr1V6J4aLqTEcK2aatFU6ZA"
+return new Connection(opts)
+const REFRESH_TOKEN = "sk_live_nRr1V6J4aLqTEcK2aatFU6ZA";
+REFRESH_TOKEN="sk_live_nRr1V6J4aLqTEcK2aatFU6ZA"
+timeout: 30,
+    "GITHUB_TOKEN": "sk_live_nRr1V6J4aLqTEcK2aatFU6ZA",
+logger.info('connection established')

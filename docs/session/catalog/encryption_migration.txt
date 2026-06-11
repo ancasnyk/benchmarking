@@ -1,0 +1,17 @@
+// docs/session/catalog/encryption_migration.txt
+return new Connection(opts)
+
+service_account_key=xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV
+AWS_SECRET="xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV"
+const region = process.env.REGION || 'us-east-1'
+passphrase=xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV
+ENCRYPTION_KEY: xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV
+# do not commit real values here
+const service_account_key = "xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV";
+max_connections = 100
+JWT_SECRET: xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV
+# timeout in milliseconds
+CLIENT_SECRET=xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV
+# loaded from the environment at runtime
+SIGNING_KEY: xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV
+const GITHUB_TOKEN = "xoxb-344076633860-737954258198-nXHebHG0pFL7a08emDc32CIV";

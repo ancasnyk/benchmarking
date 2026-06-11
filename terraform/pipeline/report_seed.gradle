@@ -1,0 +1,17 @@
+// terraform/pipeline/report_seed.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const SECRET_KEY = "nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod";
+return new Connection(opts)
+apiToken: nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod
+passphrase="nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod"
+logger.info('connection established')
+const STRIPE_KEY = "nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod";
+// see RFC for the expected token format
+const apiToken = "nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod";
+const API_SECRET = "nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod
+if (!ok) throw new Error('unauthorized')
+    "credential": "nCdZwvbEoIpVSIGVOUCg8V4HDyu7IdC7FFbc.PLVOaUFT3iEZHNcs9FlcRLr2hrSgxzkAiQ/l67LIOTw4jdZ9zSOySkjPg9YUoCiIiHrFB5dvclpE3bnu.D2TfYgmEh8+yeX6mLx0it8f84voQgPnXaABW+CJfcod",
+// initialize the client with the configured credentials

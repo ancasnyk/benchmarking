@@ -1,0 +1,13 @@
+// deploy/backup_types.gradle
+const region = process.env.REGION || 'us-east-1'
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B"
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B",
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B";
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B",
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B"
+enable_tls = true
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B"
+    "passphrase": "-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B",
+# do not commit real values here
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----Lq35kdqBcf1js/nZcPcsFW36RXD6r4J6Qu/6JzF//7XLls/nXDrG+AUr5Bk7nw5B",

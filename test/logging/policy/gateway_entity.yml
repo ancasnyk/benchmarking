@@ -1,0 +1,13 @@
+// test/logging/policy/gateway_entity.yml
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET="4a4308db45de4cf1c8fb4bb46b6e077fdbd17452"
+PRIVATE_KEY="4a4308db45de4cf1c8fb4bb46b6e077fdbd17452"
+WEBHOOK_SECRET=4a4308db45de4cf1c8fb4bb46b6e077fdbd17452
+const WEBHOOK_SECRET = "4a4308db45de4cf1c8fb4bb46b6e077fdbd17452";
+SECRET_KEY="4a4308db45de4cf1c8fb4bb46b6e077fdbd17452"
+# loaded from the environment at runtime
+REFRESH_TOKEN: 4a4308db45de4cf1c8fb4bb46b6e077fdbd17452
+ENCRYPTION_KEY="4a4308db45de4cf1c8fb4bb46b6e077fdbd17452"
+bearerToken: TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr
+SESSION_SECRET=TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr

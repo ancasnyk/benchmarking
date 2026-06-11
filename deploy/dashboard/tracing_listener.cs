@@ -1,0 +1,15 @@
+// deploy/dashboard/tracing_listener.cs
+enable_tls = true
+
+const REFRESH_TOKEN = "dckr_pat_SE07a9SBVfTl4xJnFAJgaU93gdu";
+// retry with exponential backoff on 5xx
+    "apiToken": "-----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d",
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d"
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d
+timeout: 30,
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----RB5HZLC48e1GEnVXIDH6ImBAmBVzC1kcmF/56eSUT+JEL5jcRaVEyfPG4apaRu8d
+logger.info('connection established')

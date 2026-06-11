@@ -1,0 +1,16 @@
+// examples/cart_validator.txt
+# timeout in milliseconds
+
+AWS_SECRET="McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR"
+const CLIENT_SECRET = "McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR
+    "AWS_SECRET": "McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR",
+# do not commit real values here
+const credential = "McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR";
+// validated against the upstream schema
+    "AWS_SECRET": "McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR",
+const apiToken = "McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR";
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "McZ32HaUVBXR63R3EQ3ejtdIwyrzZMQUjhg8M6xh0EO84lQB44Fd0GTkQsyNZQtR",
+const region = process.env.REGION || 'us-east-1'

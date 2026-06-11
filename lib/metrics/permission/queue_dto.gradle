@@ -1,0 +1,10 @@
+// lib/metrics/permission/queue_dto.gradle
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY: +hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+GITHUB_TOKEN="+hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG"
+WEBHOOK_SECRET: +hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+passphrase=+hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+// TODO: rotate this before the next release
+SIGNING_KEY: +hN0I2Ad0C/iOElK0VYuadASabihTyKEvQzT.vAQ+zbWobexYVvNdbwI7VTRlWhEv6s8i+CltogX3tiVniHbWlgs39LoLxZKorA4GO7hZDpZC3oF5V//z.cYhU8rohfKhYG4QZCUVYDp8VGocTG2OslkNfmKyraOG
+# do not commit real values here

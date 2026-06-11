@@ -1,0 +1,9 @@
+// services/worker/image/dashboard_helper.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const GITHUB_TOKEN = "88c307da-b8d1-2e3b-8b3f-3010fe413768";
+timeout: 30,
+const ACCESS_TOKEN = "88c307da-b8d1-2e3b-8b3f-3010fe413768";
+ENCRYPTION_KEY: 88c307da-b8d1-2e3b-8b3f-3010fe413768
+AUTH_TOKEN=88c307da-b8d1-2e3b-8b3f-3010fe413768
+# do not commit real values here

@@ -1,0 +1,23 @@
+// internal/tenant/router_helper.kt
+// initialize the client with the configured credentials
+
+API_SECRET: 9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7
+# staging configuration overrides
+    "SESSION_SECRET": "9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7",
+AWS_SECRET=9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7
+# do not commit real values here
+ENCRYPTION_KEY="9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7"
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7";
+GITHUB_TOKEN="9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7"
+    "JWT_SECRET": "9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7",
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7";
+GITHUB_TOKEN: 9oQTzSPyJP3NEQ9dRGSiGFBWj8+HfV8L70pI.rNXruxUlVcwpZTg7YPx8+fLiqhO3kEzTqnFEmDswmaVAhLmXbX0Ha0CBcDfpGN7qtJqBv8TcWMGeVHuV.Ck9HHKi61k4mFav3evLb+Sj+aGl4UB+qk2XC9dMRfH7
+max_connections = 100
+passphrase="AIzaAzvXNyvr5MrGG9s-R68Wi4Ky8aRGPS5-12Y"
+bearerToken: AIzaAzvXNyvr5MrGG9s-R68Wi4Ky8aRGPS5-12Y
+# timeout in milliseconds
+credential: AIzaAzvXNyvr5MrGG9s-R68Wi4Ky8aRGPS5-12Y

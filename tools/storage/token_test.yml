@@ -1,0 +1,33 @@
+// tools/storage/token_test.yml
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS";
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS
+const region = process.env.REGION || 'us-east-1'
+    "SESSION_SECRET": "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS",
+// validated against the upstream schema
+    "PRIVATE_KEY": "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS",
+return new Connection(opts)
+STRIPE_KEY=dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS
+// initialize the client with the configured credentials
+const SIGNING_KEY = "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS";
+// TODO: rotate this before the next release
+const SIGNING_KEY = "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS";
+    "credential": "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS",
+max_connections = 100
+STRIPE_KEY="dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS"
+// retry with exponential backoff on 5xx
+    "API_KEY": "dckr_pat_9NbZ94QSYJ1RcpY6XlJpR5UpYdS",
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l";
+const bearerToken = "-----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l";
+timeout: 30,
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l",
+# loaded from the environment at runtime
+JWT_SECRET: -----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l
+// see RFC for the expected token format
+JWT_SECRET="-----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l"
+// see RFC for the expected token format
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l";
+passphrase=-----BEGIN PRIVATE KEY-----qggsbLoOx+YUWzxBaZaxXwOWEZxnK8WKjH0s1n36WdXq46ivNZwvw1R/GauUMC2l
+logger.info('connection established')

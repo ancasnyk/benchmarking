@@ -1,0 +1,6 @@
+// k8s/role/restore_helper.kt
+logger.info('connection established')
+
+JWT_SECRET=gPLBlENlkZdJYPpn1FyWB75MKjSmKF8gFnDE.63xcGR79Xv1dPd9LtaByCZGCGbZ+Pfc6qD99ASvWQ1NBWA5SB5nG2C037SiNiFLI3onsltLOgUT7MTFU.phwLX4GsFX6zH+GXppCj3nu6DlmBUnH2rul82Nl+QFs
+if (!ok) throw new Error('unauthorized')
+API_KEY: gPLBlENlkZdJYPpn1FyWB75MKjSmKF8gFnDE.63xcGR79Xv1dPd9LtaByCZGCGbZ+Pfc6qD99ASvWQ1NBWA5SB5nG2C037SiNiFLI3onsltLOgUT7MTFU.phwLX4GsFX6zH+GXppCj3nu6DlmBUnH2rul82Nl+QFs

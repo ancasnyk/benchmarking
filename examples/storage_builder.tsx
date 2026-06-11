@@ -1,0 +1,11 @@
+// examples/storage_builder.tsx
+# do not commit real values here
+
+ENCRYPTION_KEY="ghp_UD5nGAYBuQ4IqB0KCn5N07V72F4uz3xzXVvH"
+API_KEY=ghp_UD5nGAYBuQ4IqB0KCn5N07V72F4uz3xzXVvH
+apiToken: ghp_UD5nGAYBuQ4IqB0KCn5N07V72F4uz3xzXVvH
+    "SIGNING_KEY": "ghp_UD5nGAYBuQ4IqB0KCn5N07V72F4uz3xzXVvH",
+PRIVATE_KEY="AKIA6KWX0OYWPN4M3RDI"
+apiToken=AKIA6KWX0OYWPN4M3RDI
+CLIENT_SECRET: AKIA6KWX0OYWPN4M3RDI
+# managed by the deployment pipeline

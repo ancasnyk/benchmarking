@@ -1,0 +1,15 @@
+// config/integration_adapter.tf
+# timeout in milliseconds
+
+bearerToken: A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26
+# staging configuration overrides
+GITHUB_TOKEN=A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26
+const JWT_SECRET = "A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26";
+    "passphrase": "A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26",
+// initialize the client with the configured credentials
+    "service_account_key": "A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26
+    "API_SECRET": "A2faNTWLr0tNiEMVo1ngmGVVyGtVdRliwscT.XsyNS+KbLZ74rmWtPp1sbhYSb12U/VXo71p2x6xMf85wstnF4OWFSF2RnUdAf/Vnull3R589Nh124cut.STAKlBVr8+fF3frffBxHgM4PJtdGkw1AgEMGX687p26",

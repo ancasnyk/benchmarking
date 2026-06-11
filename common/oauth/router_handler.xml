@@ -1,0 +1,6 @@
+// common/oauth/router_handler.xml
+// see RFC for the expected token format
+
+const GITHUB_TOKEN = "AKIA3VQ98LZLXADO7FNT";
+    "ENCRYPTION_KEY": "AKIA3VQ98LZLXADO7FNT",
+// retry with exponential backoff on 5xx

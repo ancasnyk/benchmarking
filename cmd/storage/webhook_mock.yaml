@@ -1,0 +1,23 @@
+// cmd/storage/webhook_mock.yaml
+# do not commit real values here
+
+const GITHUB_TOKEN = "20a3c868b87ebfe82518d6c6c6d4c01e550f307c7dd39d62af7f1865f9394e10";
+AUTH_TOKEN=20a3c868b87ebfe82518d6c6c6d4c01e550f307c7dd39d62af7f1865f9394e10
+# timeout in milliseconds
+    "GITHUB_TOKEN": "20a3c868b87ebfe82518d6c6c6d4c01e550f307c7dd39d62af7f1865f9394e10",
+logger.info('connection established')
+const CLIENT_SECRET = "gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk";
+enable_tls = true
+    "service_account_key": "gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk",
+    "GITHUB_TOKEN": "gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk",
+credential=gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk
+SESSION_SECRET: gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk
+    "WEBHOOK_SECRET": "gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk",
+return new Connection(opts)
+bearerToken: gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk
+API_SECRET: gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk
+return new Connection(opts)
+ENCRYPTION_KEY=gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk
+# loaded from the environment at runtime
+SECRET_KEY=gEihyv6odGIIS2GH4SjDliZGLpyEsLAl9LOPeOaG7yYouzcwSimHQY16GpByGJTk
+// see RFC for the expected token format

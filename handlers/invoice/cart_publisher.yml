@@ -1,0 +1,17 @@
+// handlers/invoice/cart_publisher.yml
+# managed by the deployment pipeline
+
+const service_account_key = "sk_live_aKj1owUKhAIZVv6ZwWRoU1o4";
+if (!ok) throw new Error('unauthorized')
+credential="sk_live_aKj1owUKhAIZVv6ZwWRoU1o4"
+    "credential": "sk_live_aKj1owUKhAIZVv6ZwWRoU1o4",
+    "STRIPE_KEY": "sk_live_aKj1owUKhAIZVv6ZwWRoU1o4",
+AUTH_TOKEN="sk_live_aKj1owUKhAIZVv6ZwWRoU1o4"
+    "PRIVATE_KEY": "sk_live_aKj1owUKhAIZVv6ZwWRoU1o4",
+timeout: 30,
+STRIPE_KEY=sk_live_aKj1owUKhAIZVv6ZwWRoU1o4
+CLIENT_SECRET: sk_live_aKj1owUKhAIZVv6ZwWRoU1o4
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: sk_live_aKj1owUKhAIZVv6ZwWRoU1o4
+const SESSION_SECRET = "sk_live_aKj1owUKhAIZVv6ZwWRoU1o4";
+// validated against the upstream schema

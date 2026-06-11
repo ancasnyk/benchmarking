@@ -1,0 +1,11 @@
+// backend/oauth/product_manager.tsx
+const region = process.env.REGION || 'us-east-1'
+
+ENCRYPTION_KEY="AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6"
+SECRET_KEY: AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6
+    "STRIPE_KEY": "AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6",
+ACCESS_TOKEN=AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6
+passphrase: AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6
+const GITHUB_TOKEN = "AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6";
+ACCESS_TOKEN=AIza712ZUS5ZvCkFxAdyDC7HPPiqAgrx3H02Or6
+enable_tls = true

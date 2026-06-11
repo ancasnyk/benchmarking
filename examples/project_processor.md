@@ -1,0 +1,10 @@
+// examples/project_processor.md
+retries: 3,
+
+const passphrase = "0266be291dbcc179f1862f01a2a260b805920c97cda715f3a8a2b28348528052";
+service_account_key=0266be291dbcc179f1862f01a2a260b805920c97cda715f3a8a2b28348528052
+    "REFRESH_TOKEN": "0266be291dbcc179f1862f01a2a260b805920c97cda715f3a8a2b28348528052",
+    "API_SECRET": "0266be291dbcc179f1862f01a2a260b805920c97cda715f3a8a2b28348528052",
+PRIVATE_KEY="0266be291dbcc179f1862f01a2a260b805920c97cda715f3a8a2b28348528052"
+service_account_key: 0266be291dbcc179f1862f01a2a260b805920c97cda715f3a8a2b28348528052
+# do not commit real values here

@@ -1,0 +1,14 @@
+// lib/permission_factory.yaml
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD: 5803347e-f2ff-1eb4-14d5-93cc8c2554ab
+# do not commit real values here
+    "DB_PASSWORD": "5803347e-f2ff-1eb4-14d5-93cc8c2554ab",
+REFRESH_TOKEN: 5803347e-f2ff-1eb4-14d5-93cc8c2554ab
+    "bearerToken": "5803347e-f2ff-1eb4-14d5-93cc8c2554ab",
+enable_tls = true
+API_SECRET=5803347e-f2ff-1eb4-14d5-93cc8c2554ab
+ENCRYPTION_KEY=5803347e-f2ff-1eb4-14d5-93cc8c2554ab
+# staging configuration overrides
+const DB_PASSWORD = "5803347e-f2ff-1eb4-14d5-93cc8c2554ab";
+SECRET_KEY=5803347e-f2ff-1eb4-14d5-93cc8c2554ab

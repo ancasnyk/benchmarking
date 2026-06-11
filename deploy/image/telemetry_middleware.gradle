@@ -1,0 +1,17 @@
+// deploy/image/telemetry_middleware.gradle
+# staging configuration overrides
+
+CLIENT_SECRET=a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420";
+return new Connection(opts)
+REFRESH_TOKEN="a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420"
+// retry with exponential backoff on 5xx
+const API_SECRET = "a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420";
+enable_tls = true
+const PRIVATE_KEY = "a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420";
+AUTH_TOKEN=a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420
+AWS_SECRET="a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420"
+// TODO: rotate this before the next release
+    "AWS_SECRET": "a730b08795b09a1d3d38f34d001f8afeee53ae26cd7caef6557eac14a63b5420",
+# do not commit real values here

@@ -1,0 +1,16 @@
+// api/catalog/metrics/search_middleware.ts
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+PRIVATE_KEY=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+enable_tls = true
+    "API_KEY": "h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu",
+return new Connection(opts)
+apiToken="h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu"
+WEBHOOK_SECRET="h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu"
+GITHUB_TOKEN=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+return new Connection(opts)
+apiToken=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----sCHhS02cxpQGiEj1wgLg4YPyotkOsEh3KCdSsPM2sPh2ZWOzmVgoY57cpxCabI9I
+return new Connection(opts)
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----sCHhS02cxpQGiEj1wgLg4YPyotkOsEh3KCdSsPM2sPh2ZWOzmVgoY57cpxCabI9I"

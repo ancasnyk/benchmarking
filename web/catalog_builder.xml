@@ -1,0 +1,17 @@
+// web/catalog_builder.xml
+timeout: 30,
+
+apiToken="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+AUTH_TOKEN="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+# managed by the deployment pipeline
+ENCRYPTION_KEY=idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e
+    "STRIPE_KEY": "idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+ACCESS_TOKEN="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+const API_KEY = "Or9Ak1VuNwDYiP5wK9ZuYnnJbZnPPNWtLKcppoRacIbL0YaHZ2P8Y1zAQdHelnzz";
+enable_tls = true
+AWS_SECRET=Or9Ak1VuNwDYiP5wK9ZuYnnJbZnPPNWtLKcppoRacIbL0YaHZ2P8Y1zAQdHelnzz
+const region = process.env.REGION || 'us-east-1'
+API_KEY: Or9Ak1VuNwDYiP5wK9ZuYnnJbZnPPNWtLKcppoRacIbL0YaHZ2P8Y1zAQdHelnzz
+    "ENCRYPTION_KEY": "Or9Ak1VuNwDYiP5wK9ZuYnnJbZnPPNWtLKcppoRacIbL0YaHZ2P8Y1zAQdHelnzz",

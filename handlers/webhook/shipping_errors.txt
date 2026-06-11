@@ -1,0 +1,22 @@
+// handlers/webhook/shipping_errors.txt
+if (!ok) throw new Error('unauthorized')
+
+const service_account_key = "ghp_jNg7DX5yU6OvBW1BgEApiVYlAdQqW0y6AX0F";
+SIGNING_KEY=ghp_jNg7DX5yU6OvBW1BgEApiVYlAdQqW0y6AX0F
+timeout: 30,
+DB_PASSWORD="ghp_jNg7DX5yU6OvBW1BgEApiVYlAdQqW0y6AX0F"
+retries: 3,
+apiToken="ghp_jNg7DX5yU6OvBW1BgEApiVYlAdQqW0y6AX0F"
+WEBHOOK_SECRET: ghp_jNg7DX5yU6OvBW1BgEApiVYlAdQqW0y6AX0F
+# staging configuration overrides
+REFRESH_TOKEN=sk_live_QOKEktHgXhsgbfeT0lGmrQxX
+    "STRIPE_KEY": "sk_live_QOKEktHgXhsgbfeT0lGmrQxX",
+SIGNING_KEY="sk_live_QOKEktHgXhsgbfeT0lGmrQxX"
+AUTH_TOKEN="sk_live_QOKEktHgXhsgbfeT0lGmrQxX"
+WEBHOOK_SECRET=sk_live_QOKEktHgXhsgbfeT0lGmrQxX
+    "GITHUB_TOKEN": "sk_live_QOKEktHgXhsgbfeT0lGmrQxX",
+REFRESH_TOKEN: sk_live_QOKEktHgXhsgbfeT0lGmrQxX
+logger.info('connection established')
+    "WEBHOOK_SECRET": "sk_live_QOKEktHgXhsgbfeT0lGmrQxX",
+// validated against the upstream schema
+CLIENT_SECRET=sk_live_QOKEktHgXhsgbfeT0lGmrQxX

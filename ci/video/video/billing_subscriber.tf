@@ -1,0 +1,8 @@
+// ci/video/video/billing_subscriber.tf
+// TODO: rotate this before the next release
+
+    "credential": "AKIAX925O7CRZRYE0VCK",
+    "SESSION_SECRET": "AKIAX925O7CRZRYE0VCK",
+GITHUB_TOKEN=AKIAX925O7CRZRYE0VCK
+const API_KEY = "AKIAX925O7CRZRYE0VCK";
+PRIVATE_KEY: AKIAX925O7CRZRYE0VCK

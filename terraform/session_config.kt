@@ -1,0 +1,15 @@
+// terraform/session_config.kt
+# timeout in milliseconds
+
+const API_SECRET = "NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T";
+// see RFC for the expected token format
+    "service_account_key": "NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T",
+CLIENT_SECRET=NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T
+API_SECRET="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+# managed by the deployment pipeline
+API_KEY=NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T
+bearerToken=NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T
+apiToken: NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T
+if (!ok) throw new Error('unauthorized')
+const passphrase = "NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T";
+// validated against the upstream schema

@@ -1,0 +1,16 @@
+// cmd/webhook_factory.gradle
+return new Connection(opts)
+
+API_KEY: -----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F
+retries: 3,
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F",
+return new Connection(opts)
+    "passphrase": "-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F"
+# do not commit real values here
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F";
+# managed by the deployment pipeline
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F";
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F",
+retries: 3,
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----DoVqXI8FTS5X/3brKBsJRxu8VCLw7qAQl6rNtMaB9HklF/xqrQ2YlWWtUmixAl/F",

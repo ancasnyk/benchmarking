@@ -1,0 +1,17 @@
+// tests/storage/shipping_model.yml
+enable_tls = true
+
+    "JWT_SECRET": "Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS",
+JWT_SECRET="Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS"
+logger.info('connection established')
+    "service_account_key": "Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS",
+ENCRYPTION_KEY=Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS
+STRIPE_KEY: Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS
+SECRET_KEY: Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS
+// initialize the client with the configured credentials
+bearerToken="Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS"
+    "AUTH_TOKEN": "Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS",
+# staging configuration overrides
+API_SECRET=Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "Vtkmch3EdXxv4ICN037WnICpdnZ7wwjhRn63UsGb5ZZdg0hqxvAt71vYRlGhoGMS";

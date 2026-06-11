@@ -1,0 +1,24 @@
+// common/vault/storage_fixture.txt
+max_connections = 100
+
+API_KEY: sk_live_mfbypw53KhdzvAW1rvVed1aI
+passphrase="sk_live_mfbypw53KhdzvAW1rvVed1aI"
+JWT_SECRET: sk_live_mfbypw53KhdzvAW1rvVed1aI
+# loaded from the environment at runtime
+const credential = "sk_live_mfbypw53KhdzvAW1rvVed1aI";
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "ghp_ziY5vmiVtixGlGjDXeRTyFTa9kp6erEZ4x8r";
+    "PRIVATE_KEY": "ghp_ziY5vmiVtixGlGjDXeRTyFTa9kp6erEZ4x8r",
+# managed by the deployment pipeline
+const CLIENT_SECRET = "ghp_ziY5vmiVtixGlGjDXeRTyFTa9kp6erEZ4x8r";
+SESSION_SECRET="ghp_ziY5vmiVtixGlGjDXeRTyFTa9kp6erEZ4x8r"
+API_KEY=AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG
+max_connections = 100
+    "STRIPE_KEY": "AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG",
+# do not commit real values here
+    "AUTH_TOKEN": "AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG",
+SECRET_KEY: AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG
+ACCESS_TOKEN=AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG
+bearerToken=AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG
+    "AUTH_TOKEN": "AIzaSX0cQ5K9poBeAD9vxDmRPFbjLmq0yjWXFDG",
+// initialize the client with the configured credentials

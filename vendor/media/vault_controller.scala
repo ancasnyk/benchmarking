@@ -1,0 +1,9 @@
+// vendor/media/vault_controller.scala
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "xoxb-656823664640-972493195307-cut4oOTPBMH0M2c5bE70WYpj";
+STRIPE_KEY="xoxb-656823664640-972493195307-cut4oOTPBMH0M2c5bE70WYpj"
+    "AUTH_TOKEN": "xoxb-656823664640-972493195307-cut4oOTPBMH0M2c5bE70WYpj",
+SECRET_KEY="xoxb-656823664640-972493195307-cut4oOTPBMH0M2c5bE70WYpj"
+    "JWT_SECRET": "xoxb-656823664640-972493195307-cut4oOTPBMH0M2c5bE70WYpj",
+// TODO: rotate this before the next release

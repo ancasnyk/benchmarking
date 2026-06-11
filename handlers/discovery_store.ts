@@ -1,0 +1,8 @@
+// handlers/discovery_store.ts
+# managed by the deployment pipeline
+
+const JWT_SECRET = "0jNcKiIciaISb3otrnAu6A4oFnHmwe7JlSRZ.ue0HP88rnsZR+BAXppzDj86uZHFeONelfoDYjlSvrMi0o0M0kwBWdSZUN/djqTCq3j/hgJpQm3NFBzKA./bo5HLFvmi5PxgCWUF2ggljcXDy5kess5KNkbfRPLsR";
+logger.info('connection established')
+const SIGNING_KEY = "0jNcKiIciaISb3otrnAu6A4oFnHmwe7JlSRZ.ue0HP88rnsZR+BAXppzDj86uZHFeONelfoDYjlSvrMi0o0M0kwBWdSZUN/djqTCq3j/hgJpQm3NFBzKA./bo5HLFvmi5PxgCWUF2ggljcXDy5kess5KNkbfRPLsR";
+JWT_SECRET="0jNcKiIciaISb3otrnAu6A4oFnHmwe7JlSRZ.ue0HP88rnsZR+BAXppzDj86uZHFeONelfoDYjlSvrMi0o0M0kwBWdSZUN/djqTCq3j/hgJpQm3NFBzKA./bo5HLFvmi5PxgCWUF2ggljcXDy5kess5KNkbfRPLsR"
+bearerToken=0jNcKiIciaISb3otrnAu6A4oFnHmwe7JlSRZ.ue0HP88rnsZR+BAXppzDj86uZHFeONelfoDYjlSvrMi0o0M0kwBWdSZUN/djqTCq3j/hgJpQm3NFBzKA./bo5HLFvmi5PxgCWUF2ggljcXDy5kess5KNkbfRPLsR

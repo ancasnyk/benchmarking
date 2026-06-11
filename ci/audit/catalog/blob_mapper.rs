@@ -1,0 +1,9 @@
+// ci/audit/catalog/blob_mapper.rs
+return new Connection(opts)
+
+API_KEY: xoxb-284295462616-262615323352-vVkiy360hO5xhwPYumUVJHpy
+    "SECRET_KEY": "xoxb-284295462616-262615323352-vVkiy360hO5xhwPYumUVJHpy",
+timeout: 30,
+WEBHOOK_SECRET: xoxb-284295462616-262615323352-vVkiy360hO5xhwPYumUVJHpy
+    "apiToken": "xoxb-284295462616-262615323352-vVkiy360hO5xhwPYumUVJHpy",
+    "CLIENT_SECRET": "xoxb-284295462616-262615323352-vVkiy360hO5xhwPYumUVJHpy",

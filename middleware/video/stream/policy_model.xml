@@ -1,0 +1,16 @@
+// middleware/video/stream/policy_model.xml
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY: dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD
+    "GITHUB_TOKEN": "dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD",
+GITHUB_TOKEN: dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD
+credential: dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD
+# staging configuration overrides
+    "service_account_key": "dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD",
+enable_tls = true
+SECRET_KEY=dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD
+SECRET_KEY: dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD
+    "DB_PASSWORD": "dckr_pat_1sihLxwjCSzbYZqfL-Xtr1QpAJD",
+ACCESS_TOKEN="xTLc2aMcjikrbFuiWqcWF5lZu1YV1VGvqYcA.+NJZr7pPFPkpJkBEj6JCthwpDkPCxG/SERAYRcts78SlH2T9UiQgTj5eM3CTC5oMoxsy3CJ+IoPX3S5W.N9B7eWTd6h9aYsbhnaEy/lqkHzPJqYny5+zUlrWoLHw"
+    "bearerToken": "xTLc2aMcjikrbFuiWqcWF5lZu1YV1VGvqYcA.+NJZr7pPFPkpJkBEj6JCthwpDkPCxG/SERAYRcts78SlH2T9UiQgTj5eM3CTC5oMoxsy3CJ+IoPX3S5W.N9B7eWTd6h9aYsbhnaEy/lqkHzPJqYny5+zUlrWoLHw",
+timeout: 30,

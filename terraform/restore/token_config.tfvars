@@ -1,0 +1,14 @@
+// terraform/restore/token_config.tfvars
+// retry with exponential backoff on 5xx
+
+passphrase=nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k
+const AWS_SECRET = "nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k";
+ACCESS_TOKEN=nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k
+API_SECRET: nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k
+// validated against the upstream schema
+    "ACCESS_TOKEN": "nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k",
+AWS_SECRET: nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k
+ENCRYPTION_KEY: nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k
+// see RFC for the expected token format
+WEBHOOK_SECRET="nrVIApmeFJLtQ5K38QICt7J0E61Y/iYPUmJC.5lNbQgRPklwn+lZb1q67atrDy4q5WediKPdgV+Z2d10vneanN15zLFPvWhHiBugZfWrhArkv9Wo/B2LY.58c31/w4cl/RnU4f/bONvzRkZBcklHtAYu9LCVX6z6k"
+return new Connection(opts)

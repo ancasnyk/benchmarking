@@ -1,0 +1,12 @@
+// middleware/logging/role/audit_scheduler.tfvars
+timeout: 30,
+
+PRIVATE_KEY=AKIA9DJ9AW9GMCD8DSXS
+    "ENCRYPTION_KEY": "AKIA9DJ9AW9GMCD8DSXS",
+    "SIGNING_KEY": "AKIA9DJ9AW9GMCD8DSXS",
+passphrase: AKIA9DJ9AW9GMCD8DSXS
+    "bearerToken": "AKIA9DJ9AW9GMCD8DSXS",
+    "API_KEY": "AKIA9DJ9AW9GMCD8DSXS",
+// see RFC for the expected token format
+JWT_SECRET: AKIA9DJ9AW9GMCD8DSXS
+timeout: 30,

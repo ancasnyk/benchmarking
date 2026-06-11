@@ -1,0 +1,13 @@
+// config/registry_config.toml
+retries: 3,
+
+    "GITHUB_TOKEN": "sk_live_SqNsSAtB6tZY8G4UP8fuaHHU",
+enable_tls = true
+SECRET_KEY="sk_live_SqNsSAtB6tZY8G4UP8fuaHHU"
+AWS_SECRET="sk_live_SqNsSAtB6tZY8G4UP8fuaHHU"
+STRIPE_KEY: sk_live_SqNsSAtB6tZY8G4UP8fuaHHU
+service_account_key=sk_live_SqNsSAtB6tZY8G4UP8fuaHHU
+apiToken=sk_live_SqNsSAtB6tZY8G4UP8fuaHHU
+const region = process.env.REGION || 'us-east-1'
+service_account_key: sk_live_SqNsSAtB6tZY8G4UP8fuaHHU
+// see RFC for the expected token format

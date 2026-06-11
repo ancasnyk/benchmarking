@@ -1,0 +1,10 @@
+// api/backup/admin_adapter.gradle
+# loaded from the environment at runtime
+
+STRIPE_KEY: oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa
+const API_KEY = "oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa";
+return new Connection(opts)
+CLIENT_SECRET: oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "242305b1db7e2cb5adf2a0f359da39acd0786b6b85a49cb4ddfdb895e2c83352",
+# do not commit real values here

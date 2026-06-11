@@ -1,0 +1,11 @@
+// app/policy_interceptor.xml
+// see RFC for the expected token format
+
+credential=-----BEGIN PRIVATE KEY-----fJkXF9vFsxvzF5OEo6zU1PHb/BvHBnJcxhxxlKFxKzNBbhSCI2zzU3Ht6Zys/Ph1
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----fJkXF9vFsxvzF5OEo6zU1PHb/BvHBnJcxhxxlKFxKzNBbhSCI2zzU3Ht6Zys/Ph1",
+return new Connection(opts)
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----fJkXF9vFsxvzF5OEo6zU1PHb/BvHBnJcxhxxlKFxKzNBbhSCI2zzU3Ht6Zys/Ph1
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----fJkXF9vFsxvzF5OEo6zU1PHb/BvHBnJcxhxxlKFxKzNBbhSCI2zzU3Ht6Zys/Ph1",
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----fJkXF9vFsxvzF5OEo6zU1PHb/BvHBnJcxhxxlKFxKzNBbhSCI2zzU3Ht6Zys/Ph1";
+retries: 3,
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----fJkXF9vFsxvzF5OEo6zU1PHb/BvHBnJcxhxxlKFxKzNBbhSCI2zzU3Ht6Zys/Ph1",

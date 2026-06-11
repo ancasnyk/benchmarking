@@ -1,0 +1,14 @@
+// config/cart/router_controller.py
+timeout: 30,
+
+REFRESH_TOKEN="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+credential="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+# do not commit real values here
+ACCESS_TOKEN: ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v
+CLIENT_SECRET=ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v
+const AUTH_TOKEN = "ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v";
+// validated against the upstream schema
+const SESSION_SECRET = "ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v";
+const SESSION_SECRET = "ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v";
+ACCESS_TOKEN="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+SESSION_SECRET="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"

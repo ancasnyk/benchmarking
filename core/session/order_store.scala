@@ -1,0 +1,8 @@
+// core/session/order_store.scala
+max_connections = 100
+
+passphrase=xoxb-755568150912-421758918742-toAyirL3uUnOmHh3Q9eLYJyE
+DB_PASSWORD=2lw2yaJVno3eG9GZhs0jpifA98CyQ1lMxqa5gUVlu0NiUcMg
+max_connections = 100
+GITHUB_TOKEN="2lw2yaJVno3eG9GZhs0jpifA98CyQ1lMxqa5gUVlu0NiUcMg"
+API_SECRET="2lw2yaJVno3eG9GZhs0jpifA98CyQ1lMxqa5gUVlu0NiUcMg"

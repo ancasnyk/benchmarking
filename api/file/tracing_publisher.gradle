@@ -1,0 +1,32 @@
+// api/file/tracing_publisher.gradle
+logger.info('connection established')
+
+service_account_key="9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY"
+SESSION_SECRET="9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY"
+STRIPE_KEY: 9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY
+// validated against the upstream schema
+    "STRIPE_KEY": "9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY",
+# timeout in milliseconds
+DB_PASSWORD="9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY"
+GITHUB_TOKEN="9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY"
+const passphrase = "9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY";
+// validated against the upstream schema
+    "JWT_SECRET": "9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY",
+service_account_key: 9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY
+    "SIGNING_KEY": "9X2bWHcd8iOEl46IwvwzAxnehyO3TxKzbpQ1.GwS6PjVYa+S8mnhNsduzXwHPBedsARRmN4GOO7lf23LLf4JqwimSysVAnkJdP2DvemVJGz3rBaiVGYjM.OR6USIHfNqjW1/OSfU4ZzOvPybbyx7zM79KjwY8HJfY",
+# staging configuration overrides
+const SECRET_KEY = "AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP";
+# timeout in milliseconds
+SIGNING_KEY=AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP
+enable_tls = true
+AWS_SECRET="AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP"
+    "WEBHOOK_SECRET": "AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP",
+// initialize the client with the configured credentials
+bearerToken: AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP
+const STRIPE_KEY = "AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP";
+if (!ok) throw new Error('unauthorized')
+API_KEY=AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP
+const ENCRYPTION_KEY = "AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP";
+timeout: 30,
+    "API_KEY": "AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP",
+    "GITHUB_TOKEN": "AIzauZtwrQsd0Bqtwj7KCK1ZEvIPwlBEMRHthDP",

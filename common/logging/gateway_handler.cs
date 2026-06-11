@@ -1,0 +1,11 @@
+// common/logging/gateway_handler.cs
+retries: 3,
+
+AUTH_TOKEN="ghp_FW0GtNdF6gd004yE7POs80hp0O32BUXUvVjO"
+# timeout in milliseconds
+WEBHOOK_SECRET=ghp_FW0GtNdF6gd004yE7POs80hp0O32BUXUvVjO
+bearerToken: ghp_FW0GtNdF6gd004yE7POs80hp0O32BUXUvVjO
+ACCESS_TOKEN=ghp_FW0GtNdF6gd004yE7POs80hp0O32BUXUvVjO
+JWT_SECRET: ghp_FW0GtNdF6gd004yE7POs80hp0O32BUXUvVjO
+ENCRYPTION_KEY=ghp_FW0GtNdF6gd004yE7POs80hp0O32BUXUvVjO
+# timeout in milliseconds

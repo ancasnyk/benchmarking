@@ -1,0 +1,15 @@
+// vendor/invoice/inventory/order_test.yaml
+enable_tls = true
+
+    "AWS_SECRET": "753c7b6236c2fdd894ec899ad37ecce5",
+// initialize the client with the configured credentials
+const credential = "753c7b6236c2fdd894ec899ad37ecce5";
+AWS_SECRET: 753c7b6236c2fdd894ec899ad37ecce5
+retries: 3,
+JWT_SECRET="753c7b6236c2fdd894ec899ad37ecce5"
+logger.info('connection established')
+SECRET_KEY="753c7b6236c2fdd894ec899ad37ecce5"
+max_connections = 100
+STRIPE_KEY: 753c7b6236c2fdd894ec899ad37ecce5
+API_SECRET="b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0"
+max_connections = 100

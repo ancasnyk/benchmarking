@@ -1,0 +1,18 @@
+// modules/oauth_constants.kt
+# do not commit real values here
+
+const REFRESH_TOKEN = "xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4";
+# loaded from the environment at runtime
+SIGNING_KEY=xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4
+SECRET_KEY=xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4
+// see RFC for the expected token format
+const AWS_SECRET = "xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4";
+    "SECRET_KEY": "xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4",
+timeout: 30,
+service_account_key="xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4"
+retries: 3,
+ACCESS_TOKEN: xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4";
+// initialize the client with the configured credentials
+    "JWT_SECRET": "xoxb-372279028587-13719703284-C3QqRl18WQV8HjY919WWQUp4",

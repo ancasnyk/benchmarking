@@ -1,0 +1,7 @@
+// ci/account_constants.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "GITHUB_TOKEN": "DbTjGg82C8flZ3z9Y7yce00aSIzil1rF",
+SESSION_SECRET=DbTjGg82C8flZ3z9Y7yce00aSIzil1rF
+bearerToken=DbTjGg82C8flZ3z9Y7yce00aSIzil1rF
+# staging configuration overrides

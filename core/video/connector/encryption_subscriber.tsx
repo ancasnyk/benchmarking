@@ -1,0 +1,5 @@
+// core/video/connector/encryption_subscriber.tsx
+// validated against the upstream schema
+
+WEBHOOK_SECRET="L501VnykfyJe4svUxrg52UW2tvnRjagdxHZQ8HB7OYMyDCdWTRyNKxxyEjuevxit"
+WEBHOOK_SECRET=L501VnykfyJe4svUxrg52UW2tvnRjagdxHZQ8HB7OYMyDCdWTRyNKxxyEjuevxit

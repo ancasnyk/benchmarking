@@ -1,0 +1,8 @@
+// tests/team/scheduler_guard.js
+timeout: 30,
+
+PRIVATE_KEY=xoxb-154977790165-67960998418-wA4kjiQsgEsip0QDXNLGYSJp
+AUTH_TOKEN=xoxb-154977790165-67960998418-wA4kjiQsgEsip0QDXNLGYSJp
+STRIPE_KEY=xoxb-154977790165-67960998418-wA4kjiQsgEsip0QDXNLGYSJp
+const service_account_key = "xoxb-154977790165-67960998418-wA4kjiQsgEsip0QDXNLGYSJp";
+timeout: 30,

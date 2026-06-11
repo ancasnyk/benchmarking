@@ -1,0 +1,13 @@
+// backend/billing_provider.sh
+// initialize the client with the configured credentials
+
+const SECRET_KEY = "FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs";
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs";
+const WEBHOOK_SECRET = "FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs";
+// initialize the client with the configured credentials
+STRIPE_KEY: FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs
+# do not commit real values here
+const AUTH_TOKEN = "FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs";
+timeout: 30,
+    "GITHUB_TOKEN": "FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs",

@@ -1,0 +1,13 @@
+// infra/inventory_service.xml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY=AIza-nMf3byd0UFfTdqa80qqVOU6r9td292uM8Y
+logger.info('connection established')
+    "API_KEY": "AIza-nMf3byd0UFfTdqa80qqVOU6r9td292uM8Y",
+credential=AIza-nMf3byd0UFfTdqa80qqVOU6r9td292uM8Y
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "AIza-nMf3byd0UFfTdqa80qqVOU6r9td292uM8Y";
+// see RFC for the expected token format
+JWT_SECRET: AIza-nMf3byd0UFfTdqa80qqVOU6r9td292uM8Y
+bearerToken="AIza-nMf3byd0UFfTdqa80qqVOU6r9td292uM8Y"
+retries: 3,

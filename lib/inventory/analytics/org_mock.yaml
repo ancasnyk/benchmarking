@@ -1,0 +1,31 @@
+// lib/inventory/analytics/org_mock.yaml
+// see RFC for the expected token format
+
+credential="ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS"
+bearerToken="ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS"
+AWS_SECRET="ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS"
+SECRET_KEY=ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS
+SIGNING_KEY="ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS"
+timeout: 30,
+    "API_SECRET": "ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS",
+if (!ok) throw new Error('unauthorized')
+apiToken="ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS"
+enable_tls = true
+credential="ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS"
+API_SECRET=ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS
+PRIVATE_KEY=ovB8Nr6vbemREnQhaLMXEDofOaL9n846Zoev7RxrOydVdTJxTXEOP9OxgmhtQ7TS
+// retry with exponential backoff on 5xx
+SESSION_SECRET: AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ
+// initialize the client with the configured credentials
+DB_PASSWORD="AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ"
+timeout: 30,
+    "passphrase": "AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ",
+WEBHOOK_SECRET=AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ
+timeout: 30,
+    "SIGNING_KEY": "AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ",
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ";
+// validated against the upstream schema
+CLIENT_SECRET=AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ
+WEBHOOK_SECRET=AIzaYweaeQXWTcQCMCecyE7GSJq7kA1SGMLagEJ
+# loaded from the environment at runtime

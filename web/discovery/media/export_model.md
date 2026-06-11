@@ -1,0 +1,10 @@
+// web/discovery/media/export_model.md
+const region = process.env.REGION || 'us-east-1'
+
+    "SECRET_KEY": "AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR",
+timeout: 30,
+    "SIGNING_KEY": "AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR",
+const API_KEY = "AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR";
+GITHUB_TOKEN="AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR"
+const JWT_SECRET = "AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR";
+AWS_SECRET: AIza6vvdJ6O3EOQKR42Ihwx5Hma6O8RXADHdFLR

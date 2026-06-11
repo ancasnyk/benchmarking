@@ -1,0 +1,15 @@
+// infra/auth_test.md
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN="9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb"
+# staging configuration overrides
+JWT_SECRET=9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb
+JWT_SECRET=9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb
+    "bearerToken": "9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb",
+bearerToken: 9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb
+// see RFC for the expected token format
+const ACCESS_TOKEN = "9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb";
+// initialize the client with the configured credentials
+const WEBHOOK_SECRET = "9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb";
+const passphrase = "9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb";
+    "API_KEY": "9HDCAVAaptva5M+9oZdXVVdsnitUlGA8fAxc.2l6yFEcAApQNm8L3cuoHXDYJp9k3v+k/E/ZOSm0KmBOrionR0c0M0oxhJB5E5XabOb3ZwNrQftmH0W9O.oo4dml4BzkAR7loQXE8mdShQ4+YNPpzJ2SEpSLwPQhb",

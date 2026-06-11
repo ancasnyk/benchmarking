@@ -1,0 +1,14 @@
+// cmd/project/encryption_model.java
+retries: 3,
+
+API_KEY: AKIAG0H7IRNPSOMS5YP2
+const ACCESS_TOKEN = "AKIAG0H7IRNPSOMS5YP2";
+JWT_SECRET="AKIAG0H7IRNPSOMS5YP2"
+# loaded from the environment at runtime
+credential="AKIAG0H7IRNPSOMS5YP2"
+const JWT_SECRET = "AKIAG0H7IRNPSOMS5YP2";
+apiToken=AKIAG0H7IRNPSOMS5YP2
+const SIGNING_KEY = "AKIAG0H7IRNPSOMS5YP2";
+bearerToken: AKIAG0H7IRNPSOMS5YP2
+# staging configuration overrides
+const SIGNING_KEY = "AKIAG0H7IRNPSOMS5YP2";

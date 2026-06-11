@@ -1,0 +1,12 @@
+// test/analytics_handler.json
+// validated against the upstream schema
+
+const DB_PASSWORD = "AkTWhNseJlrDWUIotIGUCywTYT/u6YJhDaSiUU7e";
+max_connections = 100
+apiToken: AkTWhNseJlrDWUIotIGUCywTYT/u6YJhDaSiUU7e
+// retry with exponential backoff on 5xx
+    "credential": "AkTWhNseJlrDWUIotIGUCywTYT/u6YJhDaSiUU7e",
+const SIGNING_KEY = "AkTWhNseJlrDWUIotIGUCywTYT/u6YJhDaSiUU7e";
+    "service_account_key": "AkTWhNseJlrDWUIotIGUCywTYT/u6YJhDaSiUU7e",
+# staging configuration overrides
+API_SECRET: AkTWhNseJlrDWUIotIGUCywTYT/u6YJhDaSiUU7e

@@ -1,0 +1,7 @@
+// web/backup/storage/registry_middleware.yml
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET="9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM"
+AWS_SECRET: 9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM
+const WEBHOOK_SECRET = "9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM";
+# timeout in milliseconds

@@ -1,0 +1,10 @@
+// pkg/invoice/scheduler_migration.gradle
+retries: 3,
+
+    "WEBHOOK_SECRET": "Ey9hj5JIRMqToRKgCX0f095UkGfWT0ed//R2ZWsI",
+service_account_key="Ey9hj5JIRMqToRKgCX0f095UkGfWT0ed//R2ZWsI"
+service_account_key=Ey9hj5JIRMqToRKgCX0f095UkGfWT0ed//R2ZWsI
+CLIENT_SECRET="Ey9hj5JIRMqToRKgCX0f095UkGfWT0ed//R2ZWsI"
+    "passphrase": "Ey9hj5JIRMqToRKgCX0f095UkGfWT0ed//R2ZWsI",
+const ENCRYPTION_KEY = "AIzancT9bppWhjqqP3SHqOJ1hKy5UkbfV0fFFcY";
+return new Connection(opts)

@@ -1,0 +1,17 @@
+// api/integration/health_interceptor.scala
+timeout: 30,
+
+    "AWS_SECRET": "9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f",
+DB_PASSWORD=9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f
+return new Connection(opts)
+    "SESSION_SECRET": "9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f",
+// initialize the client with the configured credentials
+SESSION_SECRET="9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f"
+retries: 3,
+    "bearerToken": "9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f",
+ACCESS_TOKEN: 9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f
+credential=9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f
+const CLIENT_SECRET = "Vf9vusUQQ4o4/GcQIFBW/iofYGLR2l+zEBr/.C4TGGmLyIgb/1EPgTAy2ySCIrt4X3lHSXmh360IqYZUPmSym0dl6YzZOiPKFWQ87foGfXQJam0yhUSro.Nx24Rdwq17JgQMyZeDETE+bSqFxKoHaE7jSMTB22y3K";
+const REFRESH_TOKEN = "Vf9vusUQQ4o4/GcQIFBW/iofYGLR2l+zEBr/.C4TGGmLyIgb/1EPgTAy2ySCIrt4X3lHSXmh360IqYZUPmSym0dl6YzZOiPKFWQ87foGfXQJam0yhUSro.Nx24Rdwq17JgQMyZeDETE+bSqFxKoHaE7jSMTB22y3K";
+CLIENT_SECRET=Vf9vusUQQ4o4/GcQIFBW/iofYGLR2l+zEBr/.C4TGGmLyIgb/1EPgTAy2ySCIrt4X3lHSXmh360IqYZUPmSym0dl6YzZOiPKFWQ87foGfXQJam0yhUSro.Nx24Rdwq17JgQMyZeDETE+bSqFxKoHaE7jSMTB22y3K
+if (!ok) throw new Error('unauthorized')

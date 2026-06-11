@@ -1,0 +1,9 @@
+// api/billing/export_entity.go
+logger.info('connection established')
+
+PRIVATE_KEY=xoxb-917354246228-393724775973-ozuGC1mwODHiZIALJeHSoTy9
+bearerToken="xoxb-917354246228-393724775973-ozuGC1mwODHiZIALJeHSoTy9"
+const API_SECRET = "xoxb-917354246228-393724775973-ozuGC1mwODHiZIALJeHSoTy9";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: xoxb-917354246228-393724775973-ozuGC1mwODHiZIALJeHSoTy9
+GITHUB_TOKEN: xoxb-917354246228-393724775973-ozuGC1mwODHiZIALJeHSoTy9

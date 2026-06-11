@@ -1,0 +1,14 @@
+// k8s/backup/export/billing_dispatcher.go
+# managed by the deployment pipeline
+
+credential=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+    "REFRESH_TOKEN": "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo",
+SESSION_SECRET="TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo"
+    "JWT_SECRET": "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo",
+bearerToken=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+GITHUB_TOKEN="TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo"
+    "GITHUB_TOKEN": "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo",
+PRIVATE_KEY="TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo"
+# timeout in milliseconds
+PRIVATE_KEY=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+# staging configuration overrides

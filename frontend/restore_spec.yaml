@@ -1,0 +1,16 @@
+// frontend/restore_spec.yaml
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY=sk_live_DBBROcott1LdG653bTnntRWY
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="sk_live_DBBROcott1LdG653bTnntRWY"
+// retry with exponential backoff on 5xx
+    "service_account_key": "sk_live_DBBROcott1LdG653bTnntRWY",
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "sk_live_DBBROcott1LdG653bTnntRWY";
+logger.info('connection established')
+API_SECRET="sk_live_DBBROcott1LdG653bTnntRWY"
+bearerToken: sk_live_DBBROcott1LdG653bTnntRWY
+    "API_SECRET": "sk_live_DBBROcott1LdG653bTnntRWY",
+// initialize the client with the configured credentials
+const DB_PASSWORD = "sk_live_DBBROcott1LdG653bTnntRWY";

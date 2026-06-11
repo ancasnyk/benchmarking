@@ -1,0 +1,18 @@
+// test/sms_model.rb
+// initialize the client with the configured credentials
+
+API_KEY=AKIADYLF0GRBEK46W8J3
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: AKIADYLF0GRBEK46W8J3
+    "WEBHOOK_SECRET": "AKIADYLF0GRBEK46W8J3",
+max_connections = 100
+ENCRYPTION_KEY=AKIADYLF0GRBEK46W8J3
+    "JWT_SECRET": "AKIADYLF0GRBEK46W8J3",
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET="AKIADYLF0GRBEK46W8J3"
+logger.info('connection established')
+AWS_SECRET: AKIADYLF0GRBEK46W8J3
+retries: 3,
+AWS_SECRET: AKIADYLF0GRBEK46W8J3
+AUTH_TOKEN="AKIADYLF0GRBEK46W8J3"
+    "passphrase": "AKIADYLF0GRBEK46W8J3",

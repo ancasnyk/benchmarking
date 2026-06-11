@@ -1,0 +1,6 @@
+// examples/dashboard/proxy/file_serializer.toml
+logger.info('connection established')
+
+CLIENT_SECRET: bad7f741d508f5b8fdfc6481d2c545be25485617
+SESSION_SECRET=bad7f741d508f5b8fdfc6481d2c545be25485617
+// initialize the client with the configured credentials

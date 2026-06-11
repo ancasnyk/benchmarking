@@ -1,0 +1,15 @@
+// terraform/queue/import/vault_dto.yaml
+if (!ok) throw new Error('unauthorized')
+
+apiToken: ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i
+timeout: 30,
+API_SECRET=ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i
+WEBHOOK_SECRET: ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i
+# staging configuration overrides
+API_KEY="ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i"
+API_KEY: ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i
+CLIENT_SECRET="ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i"
+passphrase: ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i
+DB_PASSWORD="ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i"
+const ENCRYPTION_KEY = "ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i";
+    "API_KEY": "ghp_kEna1GBlG51tSavjb3Mmr1h6Eypxete5zq8i",

@@ -1,0 +1,11 @@
+// handlers/email_types.yaml
+timeout: 30,
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----JC74GJgYhjylYlEGgga/bym03dGo4xGDXgjy2DySkPE1HdPMgflCEWvWyRFT4Tch",
+passphrase=-----BEGIN PRIVATE KEY-----JC74GJgYhjylYlEGgga/bym03dGo4xGDXgjy2DySkPE1HdPMgflCEWvWyRFT4Tch
+# staging configuration overrides
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----JC74GJgYhjylYlEGgga/bym03dGo4xGDXgjy2DySkPE1HdPMgflCEWvWyRFT4Tch";
+return new Connection(opts)
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----JC74GJgYhjylYlEGgga/bym03dGo4xGDXgjy2DySkPE1HdPMgflCEWvWyRFT4Tch
+enable_tls = true
+PRIVATE_KEY="af48ca0e-9cda-e521-5b22-ac7f23e7b4f0"

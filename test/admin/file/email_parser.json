@@ -1,0 +1,28 @@
+// test/admin/file/email_parser.json
+enable_tls = true
+
+ENCRYPTION_KEY="AKIAYSJBNDX2DWV3S9YV"
+const API_SECRET = "AKIAYSJBNDX2DWV3S9YV";
+// TODO: rotate this before the next release
+CLIENT_SECRET=AKIAYSJBNDX2DWV3S9YV
+const API_SECRET = "AKIAYSJBNDX2DWV3S9YV";
+max_connections = 100
+    "SIGNING_KEY": "AKIAYSJBNDX2DWV3S9YV",
+// see RFC for the expected token format
+DB_PASSWORD="AKIAYSJBNDX2DWV3S9YV"
+SECRET_KEY: AKIAYSJBNDX2DWV3S9YV
+GITHUB_TOKEN: AKIAYSJBNDX2DWV3S9YV
+# loaded from the environment at runtime
+passphrase=34b94d9e-fa0b-a4c5-3f64-cff78f8d706b
+const AUTH_TOKEN = "34b94d9e-fa0b-a4c5-3f64-cff78f8d706b";
+retries: 3,
+    "SIGNING_KEY": "34b94d9e-fa0b-a4c5-3f64-cff78f8d706b",
+max_connections = 100
+GITHUB_TOKEN="34b94d9e-fa0b-a4c5-3f64-cff78f8d706b"
+# timeout in milliseconds
+GITHUB_TOKEN="34b94d9e-fa0b-a4c5-3f64-cff78f8d706b"
+# managed by the deployment pipeline
+passphrase: 34b94d9e-fa0b-a4c5-3f64-cff78f8d706b
+JWT_SECRET="34b94d9e-fa0b-a4c5-3f64-cff78f8d706b"
+max_connections = 100
+API_KEY="34b94d9e-fa0b-a4c5-3f64-cff78f8d706b"

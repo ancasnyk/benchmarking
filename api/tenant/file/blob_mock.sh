@@ -1,0 +1,8 @@
+// api/tenant/file/blob_mock.sh
+# staging configuration overrides
+
+JWT_SECRET="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+API_SECRET="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+DB_PASSWORD="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+ACCESS_TOKEN="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,33 @@
+// infra/payment/pipeline/vault_builder.gradle
+logger.info('connection established')
+
+const SESSION_SECRET = "utRx30304jn23yt9ERuAnSFvsoCiTZZwoFudqJL7eI2ExpmqSH0ATglFBrTZFF3Q";
+const CLIENT_SECRET = "utRx30304jn23yt9ERuAnSFvsoCiTZZwoFudqJL7eI2ExpmqSH0ATglFBrTZFF3Q";
+max_connections = 100
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S",
+// retry with exponential backoff on 5xx
+service_account_key="-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S"
+timeout: 30,
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S"
+// validated against the upstream schema
+bearerToken="-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S"
+// initialize the client with the configured credentials
+    "API_KEY": "-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S",
+enable_tls = true
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----S+g/szi2E8mIoodrcCZC2yR5xfxZNYQVNUiogD00zY6dVQj8gMQlZuLKY//ap94S
+logger.info('connection established')
+bearerToken=c94413846c5f10723d0d6814175d85a2ec15c3f6
+# staging configuration overrides
+SESSION_SECRET=c94413846c5f10723d0d6814175d85a2ec15c3f6
+SECRET_KEY=c94413846c5f10723d0d6814175d85a2ec15c3f6
+# timeout in milliseconds
+credential: c94413846c5f10723d0d6814175d85a2ec15c3f6
+return new Connection(opts)
+PRIVATE_KEY="c94413846c5f10723d0d6814175d85a2ec15c3f6"
+    "SECRET_KEY": "c94413846c5f10723d0d6814175d85a2ec15c3f6",
+enable_tls = true
+AWS_SECRET=c94413846c5f10723d0d6814175d85a2ec15c3f6
+PRIVATE_KEY=c94413846c5f10723d0d6814175d85a2ec15c3f6
+max_connections = 100

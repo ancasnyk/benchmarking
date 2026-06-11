@@ -1,0 +1,16 @@
+// shared/vault/metrics_service.json
+return new Connection(opts)
+
+credential=ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u
+JWT_SECRET: ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u
+REFRESH_TOKEN="ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u"
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u";
+AUTH_TOKEN=ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u
+API_SECRET="ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u"
+API_SECRET="ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u"
+WEBHOOK_SECRET: ghp_FKbFDDrdBustMsW9T2KgHLh8Q9PbDVitQk5u
+AWS_SECRET: XMgc5QpWJZXp9ZghA2Bsr3Xa6HrSt74x
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "XMgc5QpWJZXp9ZghA2Bsr3Xa6HrSt74x",
+// validated against the upstream schema

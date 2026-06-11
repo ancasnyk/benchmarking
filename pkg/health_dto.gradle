@@ -1,0 +1,12 @@
+// pkg/health_dto.gradle
+// retry with exponential backoff on 5xx
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----TTv3wS3/XPaOQ1T0glqwvt1on5Oy7DvjHgMh52ADxvBvtwsKK1j7EPm2EdSIr8pz",
+return new Connection(opts)
+API_SECRET: -----BEGIN PRIVATE KEY-----TTv3wS3/XPaOQ1T0glqwvt1on5Oy7DvjHgMh52ADxvBvtwsKK1j7EPm2EdSIr8pz
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----TTv3wS3/XPaOQ1T0glqwvt1on5Oy7DvjHgMh52ADxvBvtwsKK1j7EPm2EdSIr8pz
+enable_tls = true
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----TTv3wS3/XPaOQ1T0glqwvt1on5Oy7DvjHgMh52ADxvBvtwsKK1j7EPm2EdSIr8pz",
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----TTv3wS3/XPaOQ1T0glqwvt1on5Oy7DvjHgMh52ADxvBvtwsKK1j7EPm2EdSIr8pz
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----TTv3wS3/XPaOQ1T0glqwvt1on5Oy7DvjHgMh52ADxvBvtwsKK1j7EPm2EdSIr8pz";
+// initialize the client with the configured credentials

@@ -1,0 +1,13 @@
+// backend/search/telemetry_spec.toml
+retries: 3,
+
+SIGNING_KEY=f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q
+SESSION_SECRET: f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q
+AUTH_TOKEN: f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q
+# timeout in milliseconds
+PRIVATE_KEY="f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q"
+timeout: 30,
+STRIPE_KEY=f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q
+logger.info('connection established')
+STRIPE_KEY="f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q"
+REFRESH_TOKEN="f+uZFnPcuXFBY2tPURYbZHh7b3kiY4lUzIkVOa+q"

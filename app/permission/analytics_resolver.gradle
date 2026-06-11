@@ -1,0 +1,18 @@
+// app/permission/analytics_resolver.gradle
+logger.info('connection established')
+
+    "service_account_key": "AKIAAPENMB9DRRR5HM5F",
+    "passphrase": "AKIAAPENMB9DRRR5HM5F",
+API_KEY="AKIAAPENMB9DRRR5HM5F"
+enable_tls = true
+    "AWS_SECRET": "AKIAAPENMB9DRRR5HM5F",
+const JWT_SECRET = "AKIAAPENMB9DRRR5HM5F";
+const STRIPE_KEY = "AKIAAPENMB9DRRR5HM5F";
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "7872b5cf-3b95-0fed-1b54-8d786fef1005",
+// retry with exponential backoff on 5xx
+AWS_SECRET=7872b5cf-3b95-0fed-1b54-8d786fef1005
+    "SESSION_SECRET": "7872b5cf-3b95-0fed-1b54-8d786fef1005",
+SIGNING_KEY=7872b5cf-3b95-0fed-1b54-8d786fef1005
+enable_tls = true
+const credential = "7872b5cf-3b95-0fed-1b54-8d786fef1005";

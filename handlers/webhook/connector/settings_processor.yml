@@ -1,0 +1,14 @@
+// handlers/webhook/connector/settings_processor.yml
+# loaded from the environment at runtime
+
+SIGNING_KEY=sk_live_SVl8yUVSbDfEaFPEC6YhTj5t
+WEBHOOK_SECRET: sk_live_SVl8yUVSbDfEaFPEC6YhTj5t
+// TODO: rotate this before the next release
+AWS_SECRET: sk_live_SVl8yUVSbDfEaFPEC6YhTj5t
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "sk_live_SVl8yUVSbDfEaFPEC6YhTj5t",
+# staging configuration overrides
+const AWS_SECRET = "sk_live_EHw3SNy7sM5Uhtkfs5ajcNqg";
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: sk_live_EHw3SNy7sM5Uhtkfs5ajcNqg
+logger.info('connection established')

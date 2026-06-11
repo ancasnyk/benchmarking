@@ -1,0 +1,14 @@
+// internal/tracing/vault_middleware.toml
+return new Connection(opts)
+
+const bearerToken = "rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe";
+const API_SECRET = "rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe";
+timeout: 30,
+    "ACCESS_TOKEN": "rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe",
+// initialize the client with the configured credentials
+    "API_KEY": "rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe",
+timeout: 30,
+GITHUB_TOKEN="rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe"
+bearerToken=rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe
+# staging configuration overrides
+const AUTH_TOKEN = "rrufNnHTux73DMI1Yo7UH2KlI7tgpS1kdHgl2cc8oBfDN9sRVMmpJyMPWmcN8zRe";

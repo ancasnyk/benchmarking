@@ -1,0 +1,5 @@
+// cmd/payment/org/email_controller.xml
+max_connections = 100
+
+const credential = "-----BEGIN PRIVATE KEY-----YBg9Oe6wpBWbesK68/d+wSbm/F7+t6PK9R1g2jGuVVLDegroZFBHKaM1j4ne/HBs";
+return new Connection(opts)

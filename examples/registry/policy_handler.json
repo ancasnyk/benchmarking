@@ -1,0 +1,17 @@
+// examples/registry/policy_handler.json
+# managed by the deployment pipeline
+
+SIGNING_KEY=bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy
+apiToken: bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy
+timeout: 30,
+const DB_PASSWORD = "bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy";
+logger.info('connection established')
+SESSION_SECRET="bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy"
+apiToken="bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy"
+    "credential": "bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy",
+// TODO: rotate this before the next release
+JWT_SECRET: bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy
+WEBHOOK_SECRET=bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy
+// retry with exponential backoff on 5xx
+AWS_SECRET="bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy"
+credential=bE16i93VakMrCrWnfXvXvPjvCEqQcsKJgFCLiSL60tsksGmHX75AbrsK7AycktNy

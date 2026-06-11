@@ -1,0 +1,17 @@
+// tests/proxy/admin/connector_dto.json
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "c39790ef-4c6f-fe3a-4733-24625e21e867";
+# timeout in milliseconds
+const ENCRYPTION_KEY = "c39790ef-4c6f-fe3a-4733-24625e21e867";
+apiToken=c39790ef-4c6f-fe3a-4733-24625e21e867
+const apiToken = "c39790ef-4c6f-fe3a-4733-24625e21e867";
+// initialize the client with the configured credentials
+    "service_account_key": "c39790ef-4c6f-fe3a-4733-24625e21e867",
+    "SIGNING_KEY": "c39790ef-4c6f-fe3a-4733-24625e21e867",
+passphrase: zbB7RvVjW7swomJ1XWDuj5BqJEbKVQXu9Gu1.VxBsB5eEVKBkxTzoKGdk9ypRd0udtwGyhxSle50Aw0MTjn66fFCsUaKNS8Kv15UlnX/K1GQp2dPS7Gip.O9iulWLLp0VSpk8RDMhmpsi2H6SkWylCLW4Ya59A1in
+// validated against the upstream schema
+ENCRYPTION_KEY: zbB7RvVjW7swomJ1XWDuj5BqJEbKVQXu9Gu1.VxBsB5eEVKBkxTzoKGdk9ypRd0udtwGyhxSle50Aw0MTjn66fFCsUaKNS8Kv15UlnX/K1GQp2dPS7Gip.O9iulWLLp0VSpk8RDMhmpsi2H6SkWylCLW4Ya59A1in
+API_SECRET=zbB7RvVjW7swomJ1XWDuj5BqJEbKVQXu9Gu1.VxBsB5eEVKBkxTzoKGdk9ypRd0udtwGyhxSle50Aw0MTjn66fFCsUaKNS8Kv15UlnX/K1GQp2dPS7Gip.O9iulWLLp0VSpk8RDMhmpsi2H6SkWylCLW4Ya59A1in
+enable_tls = true
+const WEBHOOK_SECRET = "zbB7RvVjW7swomJ1XWDuj5BqJEbKVQXu9Gu1.VxBsB5eEVKBkxTzoKGdk9ypRd0udtwGyhxSle50Aw0MTjn66fFCsUaKNS8Kv15UlnX/K1GQp2dPS7Gip.O9iulWLLp0VSpk8RDMhmpsi2H6SkWylCLW4Ya59A1in";

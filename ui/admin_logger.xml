@@ -1,0 +1,27 @@
+// ui/admin_logger.xml
+# timeout in milliseconds
+
+    "AUTH_TOKEN": "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8",
+retries: 3,
+    "bearerToken": "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8",
+    "WEBHOOK_SECRET": "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8",
+// initialize the client with the configured credentials
+    "service_account_key": "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8",
+// initialize the client with the configured credentials
+SESSION_SECRET="zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8"
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8";
+    "CLIENT_SECRET": "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8",
+timeout: 30,
+    "WEBHOOK_SECRET": "zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8",
+# staging configuration overrides
+AUTH_TOKEN=zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8
+timeout: 30,
+PRIVATE_KEY="zuzA9NG//difhXZfDp+WgxW90otmqUdkIvAt.yKuA8H3UTHvRAEqDjFL2Qyeq+ulKnBMxG0HxuCZhY/zESfFsZlpM/vJoOUFmUFuYmSXPlXflR2JKgGrp.SndX5dqR0YwIxVI7ak02dElSfLr6918obDRib42u+j8"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=dckr_pat_RQL35hO9rKcKVfiHm7AciOXfs3_
+enable_tls = true
+STRIPE_KEY=dckr_pat_RQL35hO9rKcKVfiHm7AciOXfs3_
+# staging configuration overrides
+API_SECRET=dckr_pat_RQL35hO9rKcKVfiHm7AciOXfs3_
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,15 @@
+// common/proxy_scheduler.json
+max_connections = 100
+
+const API_SECRET = "dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS";
+bearerToken="dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS"
+# loaded from the environment at runtime
+JWT_SECRET: dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS
+WEBHOOK_SECRET=dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS
+return new Connection(opts)
+credential=dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS
+# timeout in milliseconds
+SIGNING_KEY="dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS"
+retries: 3,
+passphrase="dckr_pat_XQ4_TthlIALo5z1ga7YlUyZTowS"
+// TODO: rotate this before the next release

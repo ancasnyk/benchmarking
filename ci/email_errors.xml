@@ -1,0 +1,27 @@
+// ci/email_errors.xml
+retries: 3,
+
+AUTH_TOKEN="AIzaZJmTnoP_Dp-R4vGAU2CG2M1KVVhXrcr6BWs"
+// retry with exponential backoff on 5xx
+DB_PASSWORD=AIzaZJmTnoP_Dp-R4vGAU2CG2M1KVVhXrcr6BWs
+passphrase: AIzaZJmTnoP_Dp-R4vGAU2CG2M1KVVhXrcr6BWs
+// see RFC for the expected token format
+SIGNING_KEY=AIzaZJmTnoP_Dp-R4vGAU2CG2M1KVVhXrcr6BWs
+const CLIENT_SECRET = "AIzaZJmTnoP_Dp-R4vGAU2CG2M1KVVhXrcr6BWs";
+AUTH_TOKEN="AIzaZJmTnoP_Dp-R4vGAU2CG2M1KVVhXrcr6BWs"
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=2c2ab676a4d540cef52cd0a6e58683f089efe39f
+return new Connection(opts)
+STRIPE_KEY="2c2ab676a4d540cef52cd0a6e58683f089efe39f"
+// initialize the client with the configured credentials
+service_account_key: 2c2ab676a4d540cef52cd0a6e58683f089efe39f
+// see RFC for the expected token format
+const PRIVATE_KEY = "xoxb-971757875546-425672563670-jPaP4swRM1K26YCn2rMWui9l";
+logger.info('connection established')
+WEBHOOK_SECRET=xoxb-971757875546-425672563670-jPaP4swRM1K26YCn2rMWui9l
+DB_PASSWORD="xoxb-971757875546-425672563670-jPaP4swRM1K26YCn2rMWui9l"
+const REFRESH_TOKEN = "xoxb-971757875546-425672563670-jPaP4swRM1K26YCn2rMWui9l";
+return new Connection(opts)
+const passphrase = "xoxb-971757875546-425672563670-jPaP4swRM1K26YCn2rMWui9l";
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "xoxb-971757875546-425672563670-jPaP4swRM1K26YCn2rMWui9l",

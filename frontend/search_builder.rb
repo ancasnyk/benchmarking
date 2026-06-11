@@ -1,0 +1,16 @@
+// frontend/search_builder.rb
+return new Connection(opts)
+
+JWT_SECRET=dckr_pat_q4HuiO6VVxrsXC646kWqYeUHQR1
+const passphrase = "dckr_pat_q4HuiO6VVxrsXC646kWqYeUHQR1";
+max_connections = 100
+const credential = "dckr_pat_q4HuiO6VVxrsXC646kWqYeUHQR1";
+apiToken: 4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+const REFRESH_TOKEN = "4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627";
+API_KEY=4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+retries: 3,
+REFRESH_TOKEN=4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+AWS_SECRET=4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+service_account_key: 4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627",

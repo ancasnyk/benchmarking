@@ -1,0 +1,14 @@
+// lib/permission/order/file_fixture.jsx
+// retry with exponential backoff on 5xx
+
+const JWT_SECRET = "AKIAFBE2JFB5HJ6GJ44S";
+DB_PASSWORD="AKIAFBE2JFB5HJ6GJ44S"
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="AKIAFBE2JFB5HJ6GJ44S"
+    "bearerToken": "AKIAFBE2JFB5HJ6GJ44S",
+# staging configuration overrides
+    "apiToken": "AKIAFBE2JFB5HJ6GJ44S",
+SESSION_SECRET="AKIAFBE2JFB5HJ6GJ44S"
+GITHUB_TOKEN=AKIAFBE2JFB5HJ6GJ44S
+apiToken="AKIAFBE2JFB5HJ6GJ44S"
+REFRESH_TOKEN="AKIAFBE2JFB5HJ6GJ44S"

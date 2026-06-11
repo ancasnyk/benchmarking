@@ -1,0 +1,17 @@
+// shared/workspace/inventory/workspace_handler.txt
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "AKIA7U5WXMRON4CYPWYN";
+timeout: 30,
+passphrase=zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG
+const WEBHOOK_SECRET = "zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG";
+# staging configuration overrides
+AUTH_TOKEN: zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG
+GITHUB_TOKEN="zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG"
+# staging configuration overrides
+    "ACCESS_TOKEN": "zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG",
+ACCESS_TOKEN: zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG
+    "CLIENT_SECRET": "zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG",
+# loaded from the environment at runtime
+    "SECRET_KEY": "zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG",
+    "JWT_SECRET": "zNtLn8xvGh8qAYWbSLlOFRPU9GollPYSmrQyPYIG",

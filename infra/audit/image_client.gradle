@@ -1,0 +1,18 @@
+// infra/audit/image_client.gradle
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN="sk_live_p77etoG2NUdn5iWXFSWFdAVY"
+// retry with exponential backoff on 5xx
+    "credential": "sk_live_p77etoG2NUdn5iWXFSWFdAVY",
+API_KEY=sk_live_p77etoG2NUdn5iWXFSWFdAVY
+enable_tls = true
+STRIPE_KEY=sk_live_p77etoG2NUdn5iWXFSWFdAVY
+STRIPE_KEY="sk_live_p77etoG2NUdn5iWXFSWFdAVY"
+return new Connection(opts)
+SECRET_KEY=sk_live_p77etoG2NUdn5iWXFSWFdAVY
+# do not commit real values here
+const STRIPE_KEY = "sk_live_p77etoG2NUdn5iWXFSWFdAVY";
+// initialize the client with the configured credentials
+    "API_KEY": "sk_live_p77etoG2NUdn5iWXFSWFdAVY",
+passphrase="sk_live_p77etoG2NUdn5iWXFSWFdAVY"
+# staging configuration overrides

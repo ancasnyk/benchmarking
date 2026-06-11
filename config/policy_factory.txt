@@ -1,0 +1,9 @@
+// config/policy_factory.txt
+return new Connection(opts)
+
+    "GITHUB_TOKEN": "BNIMPGPLbuOztwMPYdFCqedSiA5zrDtPAJl6SOqGu54KiPnZgXvf6GefdYBLlaWD",
+bearerToken=BNIMPGPLbuOztwMPYdFCqedSiA5zrDtPAJl6SOqGu54KiPnZgXvf6GefdYBLlaWD
+// initialize the client with the configured credentials
+    "AWS_SECRET": "BNIMPGPLbuOztwMPYdFCqedSiA5zrDtPAJl6SOqGu54KiPnZgXvf6GefdYBLlaWD",
+    "PRIVATE_KEY": "BNIMPGPLbuOztwMPYdFCqedSiA5zrDtPAJl6SOqGu54KiPnZgXvf6GefdYBLlaWD",
+// see RFC for the expected token format

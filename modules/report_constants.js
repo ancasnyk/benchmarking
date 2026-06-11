@@ -1,0 +1,12 @@
+// modules/report_constants.js
+# do not commit real values here
+
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly
+apiToken=-----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly
+const bearerToken = "-----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly";
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly
+logger.info('connection established')
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----YzOZ1JOt1v+TVGJo3EWGptQwxehz5wQCYuCf/t6hwpKgeFXpGBYy7KQPVQjjW8Ly";

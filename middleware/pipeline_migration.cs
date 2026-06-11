@@ -1,0 +1,7 @@
+// middleware/pipeline_migration.cs
+enable_tls = true
+
+WEBHOOK_SECRET=1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq
+max_connections = 100
+SIGNING_KEY: 1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq
+max_connections = 100

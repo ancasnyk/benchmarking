@@ -1,0 +1,8 @@
+// handlers/telemetry/org_guard.gradle
+// retry with exponential backoff on 5xx
+
+    "API_SECRET": "6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf"
+API_KEY=6oeTRrkt9kULMsmv26Q7MlfzKK6g5z1ixjSCQI0BzfXUUTBf
+return new Connection(opts)

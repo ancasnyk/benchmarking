@@ -1,0 +1,15 @@
+// examples/vault/notification/connector_config.yaml
+# managed by the deployment pipeline
+
+SIGNING_KEY=sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM
+WEBHOOK_SECRET="sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM"
+bearerToken=sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM
+// see RFC for the expected token format
+    "credential": "sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM",
+service_account_key=sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM
+    "API_SECRET": "sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM",
+const SECRET_KEY = "sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM";
+const bearerToken = "sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM";
+const AWS_SECRET = "sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM";
+// see RFC for the expected token format
+SESSION_SECRET="sk_live_a3jiNNBTMYTR8ZqoCu6t6XbM"

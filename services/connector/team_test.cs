@@ -1,0 +1,10 @@
+// services/connector/team_test.cs
+// validated against the upstream schema
+
+credential="a5082c2b961f75a1a9fd1d0419b688365ba8f39e"
+WEBHOOK_SECRET=a5082c2b961f75a1a9fd1d0419b688365ba8f39e
+const SECRET_KEY = "a5082c2b961f75a1a9fd1d0419b688365ba8f39e";
+const WEBHOOK_SECRET = "a5082c2b961f75a1a9fd1d0419b688365ba8f39e";
+SECRET_KEY=a5082c2b961f75a1a9fd1d0419b688365ba8f39e
+bearerToken=a5082c2b961f75a1a9fd1d0419b688365ba8f39e
+SIGNING_KEY: a5082c2b961f75a1a9fd1d0419b688365ba8f39e

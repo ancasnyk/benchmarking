@@ -1,0 +1,14 @@
+// k8s/permission/encryption/analytics_client.json
+// retry with exponential backoff on 5xx
+
+    "passphrase": "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG",
+const passphrase = "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG";
+const JWT_SECRET = "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG";
+const DB_PASSWORD = "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG";
+const API_KEY = "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG";
+    "SIGNING_KEY": "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG",
+API_SECRET=ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG
+# timeout in milliseconds
+    "GITHUB_TOKEN": "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG",
+const SESSION_SECRET = "ghp_zgO9JFhHUP39U7LZkU3fQQ3CBJrzfoOSvtlG";
+# timeout in milliseconds

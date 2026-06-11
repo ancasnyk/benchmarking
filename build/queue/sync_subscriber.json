@@ -1,0 +1,13 @@
+// build/queue/sync_subscriber.json
+# managed by the deployment pipeline
+
+CLIENT_SECRET="ghp_0VzJHUTInpRjqMDNUSY079YKUVYJulK4thD4"
+const REFRESH_TOKEN = "ghp_0VzJHUTInpRjqMDNUSY079YKUVYJulK4thD4";
+WEBHOOK_SECRET="ghp_0VzJHUTInpRjqMDNUSY079YKUVYJulK4thD4"
+max_connections = 100
+    "CLIENT_SECRET": "ghp_0VzJHUTInpRjqMDNUSY079YKUVYJulK4thD4",
+# staging configuration overrides
+    "passphrase": "ghp_0VzJHUTInpRjqMDNUSY079YKUVYJulK4thD4",
+// validated against the upstream schema
+const WEBHOOK_SECRET = "ghp_0VzJHUTInpRjqMDNUSY079YKUVYJulK4thD4";
+# timeout in milliseconds

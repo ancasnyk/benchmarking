@@ -1,0 +1,13 @@
+// middleware/settings/image_resolver.json
+logger.info('connection established')
+
+SIGNING_KEY: xoxb-62768538564-768326917129-AqgJU5y9cu7lJwLTZJoy7XyQ
+# do not commit real values here
+    "bearerToken": "xoxb-62768538564-768326917129-AqgJU5y9cu7lJwLTZJoy7XyQ",
+// initialize the client with the configured credentials
+passphrase="xoxb-62768538564-768326917129-AqgJU5y9cu7lJwLTZJoy7XyQ"
+max_connections = 100
+service_account_key: xoxb-62768538564-768326917129-AqgJU5y9cu7lJwLTZJoy7XyQ
+SIGNING_KEY: xoxb-62768538564-768326917129-AqgJU5y9cu7lJwLTZJoy7XyQ
+GITHUB_TOKEN=xoxb-62768538564-768326917129-AqgJU5y9cu7lJwLTZJoy7XyQ
+// retry with exponential backoff on 5xx

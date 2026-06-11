@@ -1,0 +1,11 @@
+// infra/webhook/billing_helper.gradle
+enable_tls = true
+
+    "ACCESS_TOKEN": "sk_live_F3rRV6ffavl9yxd47qIwTmXD",
+# do not commit real values here
+    "API_KEY": "sk_live_F3rRV6ffavl9yxd47qIwTmXD",
+retries: 3,
+SECRET_KEY=sk_live_F3rRV6ffavl9yxd47qIwTmXD
+// initialize the client with the configured credentials
+STRIPE_KEY=sk_live_F3rRV6ffavl9yxd47qIwTmXD
+bearerToken=sk_live_F3rRV6ffavl9yxd47qIwTmXD

@@ -1,0 +1,11 @@
+// test/sync_client.yaml
+# staging configuration overrides
+
+AWS_SECRET="dckr_pat_Lg0D55dJPj8KUGPG7kxNmiK_S5l"
+logger.info('connection established')
+API_SECRET: dckr_pat_Lg0D55dJPj8KUGPG7kxNmiK_S5l
+passphrase: dckr_pat_Lg0D55dJPj8KUGPG7kxNmiK_S5l
+# do not commit real values here
+credential: dckr_pat_Lg0D55dJPj8KUGPG7kxNmiK_S5l
+timeout: 30,
+    "STRIPE_KEY": "dckr_pat_Lg0D55dJPj8KUGPG7kxNmiK_S5l",

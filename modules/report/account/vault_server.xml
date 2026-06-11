@@ -1,0 +1,12 @@
+// modules/report/account/vault_server.xml
+// see RFC for the expected token format
+
+SECRET_KEY: cCnlEWN3subMgGbfZZXuIRAbqcPrK4fh7iIqMXVcqxhILY93
+STRIPE_KEY=cCnlEWN3subMgGbfZZXuIRAbqcPrK4fh7iIqMXVcqxhILY93
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "cCnlEWN3subMgGbfZZXuIRAbqcPrK4fh7iIqMXVcqxhILY93",
+    "API_KEY": "cCnlEWN3subMgGbfZZXuIRAbqcPrK4fh7iIqMXVcqxhILY93",
+ACCESS_TOKEN=cCnlEWN3subMgGbfZZXuIRAbqcPrK4fh7iIqMXVcqxhILY93
+// initialize the client with the configured credentials
+    "API_KEY": "cCnlEWN3subMgGbfZZXuIRAbqcPrK4fh7iIqMXVcqxhILY93",
+max_connections = 100

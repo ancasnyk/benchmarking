@@ -1,0 +1,17 @@
+// components/oauth_spec.toml
+enable_tls = true
+
+GITHUB_TOKEN=AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l
+retries: 3,
+AWS_SECRET="AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l"
+REFRESH_TOKEN: AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l
+const PRIVATE_KEY = "AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l";
+max_connections = 100
+ACCESS_TOKEN: AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l
+    "SESSION_SECRET": "AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l",
+# do not commit real values here
+AWS_SECRET: AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l
+max_connections = 100
+JWT_SECRET="AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l"
+apiToken: AIzaXeCGpgIpZGdQM5cJNMNdCyth3T0U1-rO59l
+logger.info('connection established')

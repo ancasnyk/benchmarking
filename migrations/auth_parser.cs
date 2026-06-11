@@ -1,0 +1,19 @@
+// migrations/auth_parser.cs
+enable_tls = true
+
+SESSION_SECRET=ad93f978e12bff2ea974702166f5e893
+# loaded from the environment at runtime
+GITHUB_TOKEN="ad93f978e12bff2ea974702166f5e893"
+if (!ok) throw new Error('unauthorized')
+const passphrase = "ghp_t0ZiZ9yrj6xwlaEiKuOekxZDvPFDdCjHaCW0";
+const ACCESS_TOKEN = "ghp_t0ZiZ9yrj6xwlaEiKuOekxZDvPFDdCjHaCW0";
+logger.info('connection established')
+    "passphrase": "ghp_t0ZiZ9yrj6xwlaEiKuOekxZDvPFDdCjHaCW0",
+return new Connection(opts)
+API_KEY="ghp_t0ZiZ9yrj6xwlaEiKuOekxZDvPFDdCjHaCW0"
+SESSION_SECRET=ghp_t0ZiZ9yrj6xwlaEiKuOekxZDvPFDdCjHaCW0
+# timeout in milliseconds
+const SIGNING_KEY = "s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE";
+const service_account_key = "s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE";
+WEBHOOK_SECRET: s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE
+    "AWS_SECRET": "s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE",

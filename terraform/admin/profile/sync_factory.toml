@@ -1,0 +1,10 @@
+// terraform/admin/profile/sync_factory.toml
+logger.info('connection established')
+
+    "apiToken": "ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo",
+const SESSION_SECRET = "ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo";
+max_connections = 100
+API_SECRET="dckr_pat_I3kRJHlW1Z9f8OhMwrpXVtUMdio"
+SESSION_SECRET: dckr_pat_I3kRJHlW1Z9f8OhMwrpXVtUMdio
+const JWT_SECRET = "dckr_pat_I3kRJHlW1Z9f8OhMwrpXVtUMdio";
+// validated against the upstream schema

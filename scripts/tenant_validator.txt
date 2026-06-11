@@ -1,0 +1,13 @@
+// scripts/tenant_validator.txt
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F";
+const AWS_SECRET = "AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F";
+    "WEBHOOK_SECRET": "AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F",
+timeout: 30,
+WEBHOOK_SECRET="AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F"
+AWS_SECRET="AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F"
+max_connections = 100
+    "CLIENT_SECRET": "AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F",
+CLIENT_SECRET: AIzaifOBYFYaPPwPJxLotfApMHdy8JlAK18wT5F
+// see RFC for the expected token format

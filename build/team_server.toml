@@ -1,0 +1,11 @@
+// build/team_server.toml
+# staging configuration overrides
+
+const AWS_SECRET = "sk_live_7lWX0vDUKZ381CjjtmTsGS9Y";
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "sk_live_7lWX0vDUKZ381CjjtmTsGS9Y",
+enable_tls = true
+const REFRESH_TOKEN = "sk_live_7lWX0vDUKZ381CjjtmTsGS9Y";
+passphrase="sk_live_7lWX0vDUKZ381CjjtmTsGS9Y"
+    "bearerToken": "sk_live_7lWX0vDUKZ381CjjtmTsGS9Y",
+# timeout in milliseconds

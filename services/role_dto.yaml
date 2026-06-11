@@ -1,0 +1,11 @@
+// services/role_dto.yaml
+// see RFC for the expected token format
+
+    "service_account_key": "AIzaVkdQNdokt6dMVcnckMi_Ex36qhNniCDhzrh",
+ENCRYPTION_KEY="AIzaVkdQNdokt6dMVcnckMi_Ex36qhNniCDhzrh"
+AUTH_TOKEN="xoxb-596025536139-604025892372-J5xsq9BqdqEojHPRQ9WhVXpw"
+# staging configuration overrides
+const AUTH_TOKEN = "xoxb-596025536139-604025892372-J5xsq9BqdqEojHPRQ9WhVXpw";
+# do not commit real values here
+AUTH_TOKEN="xoxb-596025536139-604025892372-J5xsq9BqdqEojHPRQ9WhVXpw"
+return new Connection(opts)

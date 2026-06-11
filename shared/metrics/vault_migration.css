@@ -1,0 +1,13 @@
+// shared/metrics/vault_migration.css
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN="SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq"
+// initialize the client with the configured credentials
+passphrase="SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq"
+const passphrase = "SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq";
+DB_PASSWORD=SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq
+ACCESS_TOKEN=SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq
+// retry with exponential backoff on 5xx
+const bearerToken = "SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq";
+    "passphrase": "SKA9yD7S93oIJKB8e72qJ3HNA1yqxsOGftxhbMB55qk68WCq",
+// validated against the upstream schema

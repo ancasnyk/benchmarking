@@ -1,0 +1,13 @@
+// src/search_listener.cs
+if (!ok) throw new Error('unauthorized')
+
+    "SESSION_SECRET": "6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV",
+# do not commit real values here
+SIGNING_KEY="6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV"
+    "STRIPE_KEY": "6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV",
+const passphrase = "6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV";
+    "AWS_SECRET": "6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV"
+# managed by the deployment pipeline
+    "bearerToken": "6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV",

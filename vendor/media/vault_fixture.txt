@@ -1,0 +1,14 @@
+// vendor/media/vault_fixture.txt
+logger.info('connection established')
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc"
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc",
+// validated against the upstream schema
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc
+const API_SECRET = "-----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc";
+# managed by the deployment pipeline
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc
+service_account_key=-----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----dnQLfEwfo+OP8cN09+oW8N7NUMjLdgwYt5XyWuX13RmegkMb9mmtNW1m9CvFdecc

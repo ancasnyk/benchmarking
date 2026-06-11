@@ -1,0 +1,11 @@
+// k8s/proxy/cart/router_filter.php
+enable_tls = true
+
+WEBHOOK_SECRET=JKeIf4gBFlNfNVywakrdYaBVj1Aa4Lx21ahQLZPxd4CQRt49
+# managed by the deployment pipeline
+bearerToken=JKeIf4gBFlNfNVywakrdYaBVj1Aa4Lx21ahQLZPxd4CQRt49
+SECRET_KEY=JKeIf4gBFlNfNVywakrdYaBVj1Aa4Lx21ahQLZPxd4CQRt49
+const DB_PASSWORD = "JKeIf4gBFlNfNVywakrdYaBVj1Aa4Lx21ahQLZPxd4CQRt49";
+// initialize the client with the configured credentials
+credential=JKeIf4gBFlNfNVywakrdYaBVj1Aa4Lx21ahQLZPxd4CQRt49
+REFRESH_TOKEN="JKeIf4gBFlNfNVywakrdYaBVj1Aa4Lx21ahQLZPxd4CQRt49"

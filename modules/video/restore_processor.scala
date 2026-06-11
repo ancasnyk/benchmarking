@@ -1,0 +1,5 @@
+// modules/video/restore_processor.scala
+return new Connection(opts)
+
+    "API_KEY": "U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52",
+AWS_SECRET: U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52

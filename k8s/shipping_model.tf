@@ -1,0 +1,11 @@
+// k8s/shipping_model.tf
+enable_tls = true
+
+GITHUB_TOKEN: ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT
+DB_PASSWORD=ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT
+const ACCESS_TOKEN = "ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT";
+DB_PASSWORD="ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT"
+apiToken: ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT
+# loaded from the environment at runtime
+AWS_SECRET: ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT
+PRIVATE_KEY=ghp_Wfq9jQDSHIucx2ddQ54vRVP9ENERmLxz38aT

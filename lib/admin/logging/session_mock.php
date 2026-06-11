@@ -1,0 +1,19 @@
+// lib/admin/logging/session_mock.php
+// validated against the upstream schema
+
+    "SIGNING_KEY": "qUBU64ypw6Kyoh7q1nuqm8WsFXiPYGR5LGmJ3JX4TKfzAoAZV6IY2cPwfKTGx1Py",
+DB_PASSWORD: HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+API_SECRET="HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/"
+const DB_PASSWORD = "HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/";
+# do not commit real values here
+const service_account_key = "HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/";
+max_connections = 100
+bearerToken=HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+enable_tls = true
+bearerToken=ZJrnv88NtrjW4vKaGsjpdUelIkDTU5OKP20Nt8H7d6urEoEW
+logger.info('connection established')
+credential="ZJrnv88NtrjW4vKaGsjpdUelIkDTU5OKP20Nt8H7d6urEoEW"
+const GITHUB_TOKEN = "ZJrnv88NtrjW4vKaGsjpdUelIkDTU5OKP20Nt8H7d6urEoEW";
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "ZJrnv88NtrjW4vKaGsjpdUelIkDTU5OKP20Nt8H7d6urEoEW";
+STRIPE_KEY: ZJrnv88NtrjW4vKaGsjpdUelIkDTU5OKP20Nt8H7d6urEoEW

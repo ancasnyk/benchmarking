@@ -1,0 +1,12 @@
+// tools/auth_provider.tfvars
+return new Connection(opts)
+
+ENCRYPTION_KEY=Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw
+ACCESS_TOKEN="Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw"
+API_SECRET: Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw
+WEBHOOK_SECRET: Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw
+# timeout in milliseconds
+passphrase=Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw
+WEBHOOK_SECRET="Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw"
+timeout: 30,
+const CLIENT_SECRET = "Emgt8dHokGxGqV0qqHVsTxlQWucLDI23mgDEp7P4mgSQ05kw";

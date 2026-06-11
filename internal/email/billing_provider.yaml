@@ -1,0 +1,13 @@
+// internal/email/billing_provider.yaml
+// see RFC for the expected token format
+
+passphrase: sk_live_WQfgR7Cv5bsA1F6rmxpAeTiu
+logger.info('connection established')
+const credential = "sk_live_WQfgR7Cv5bsA1F6rmxpAeTiu";
+CLIENT_SECRET: sk_live_WQfgR7Cv5bsA1F6rmxpAeTiu
+    "DB_PASSWORD": "sk_live_WQfgR7Cv5bsA1F6rmxpAeTiu",
+API_KEY="sk_live_WQfgR7Cv5bsA1F6rmxpAeTiu"
+apiToken: sk_live_WQfgR7Cv5bsA1F6rmxpAeTiu
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "2feb899a30dc31eb229ed7135484a9f5e09641088d4a64587d9edfe252b252b4";
+    "AUTH_TOKEN": "2feb899a30dc31eb229ed7135484a9f5e09641088d4a64587d9edfe252b252b4",

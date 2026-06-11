@@ -1,0 +1,8 @@
+// ci/cart/user/report_builder.js
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET="xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY"
+passphrase="xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY"
+API_SECRET=xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY
+    "AWS_SECRET": "xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY",
+SIGNING_KEY: xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY

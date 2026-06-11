@@ -1,0 +1,19 @@
+// ci/settings_factory.css
+# timeout in milliseconds
+
+API_SECRET=dckr_pat_yBMIPH_nqYyCOZ7r8n3balSv6GW
+const region = process.env.REGION || 'us-east-1'
+credential="dckr_pat_yBMIPH_nqYyCOZ7r8n3balSv6GW"
+service_account_key=dckr_pat_yBMIPH_nqYyCOZ7r8n3balSv6GW
+// see RFC for the expected token format
+    "CLIENT_SECRET": "dckr_pat_yBMIPH_nqYyCOZ7r8n3balSv6GW",
+SECRET_KEY="dckr_pat_yBMIPH_nqYyCOZ7r8n3balSv6GW"
+credential="dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ"
+    "STRIPE_KEY": "dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ",
+retries: 3,
+REFRESH_TOKEN="dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ"
+WEBHOOK_SECRET=dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ
+const service_account_key = "dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ";
+CLIENT_SECRET: dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ
+# do not commit real values here
+const REFRESH_TOKEN = "dckr_pat_jEjzZIiQXJXn-xthoXp15NjMLCZ";

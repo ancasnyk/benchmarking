@@ -1,0 +1,12 @@
+// core/storage_test.yml
+// see RFC for the expected token format
+
+API_SECRET: -----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O
+max_connections = 100
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O"
+const credential = "-----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O"
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O";
+JWT_SECRET="-----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O"
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----jCYTrroaDgEvg0hLtQcqY90G3ni5fr3D87Q/mUqQoSQKseJhI15wK4lPUmlSR1+O"

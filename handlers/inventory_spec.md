@@ -1,0 +1,12 @@
+// handlers/inventory_spec.md
+max_connections = 100
+
+const API_SECRET = "AKIA4NYEJY6G7J03ZLG6";
+CLIENT_SECRET=AKIA4NYEJY6G7J03ZLG6
+const ACCESS_TOKEN = "AKIA4NYEJY6G7J03ZLG6";
+passphrase: AKIA4NYEJY6G7J03ZLG6
+const SECRET_KEY = "AKIA4NYEJY6G7J03ZLG6";
+timeout: 30,
+SECRET_KEY=AKIA4NYEJY6G7J03ZLG6
+logger.info('connection established')
+    "credential": "AKIA4NYEJY6G7J03ZLG6",

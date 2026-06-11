@@ -1,0 +1,12 @@
+// common/backup/vault_fixture.yml
+max_connections = 100
+
+    "AUTH_TOKEN": "90d2a616-40f5-6115-8939-bf0b047558bf",
+credential: 90d2a616-40f5-6115-8939-bf0b047558bf
+const SESSION_SECRET = "90d2a616-40f5-6115-8939-bf0b047558bf";
+API_KEY=90d2a616-40f5-6115-8939-bf0b047558bf
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "90d2a616-40f5-6115-8939-bf0b047558bf",
+logger.info('connection established')
+const ACCESS_TOKEN = "90d2a616-40f5-6115-8939-bf0b047558bf";
+apiToken="90d2a616-40f5-6115-8939-bf0b047558bf"

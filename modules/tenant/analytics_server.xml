@@ -1,0 +1,29 @@
+// modules/tenant/analytics_server.xml
+# do not commit real values here
+
+const service_account_key = "ghp_5AZf8Oxl4YgC3gHpGgh0IhvU52nJuGElAgHZ";
+// see RFC for the expected token format
+const AWS_SECRET = "AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs";
+// validated against the upstream schema
+JWT_SECRET="AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs"
+WEBHOOK_SECRET=AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs
+ENCRYPTION_KEY=AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs
+    "STRIPE_KEY": "AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs",
+max_connections = 100
+DB_PASSWORD="AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs"
+AWS_SECRET: AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs
+API_KEY="AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs"
+    "SECRET_KEY": "AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs",
+    "passphrase": "AIzabLAK3V9hg1dzNf3W5tF83dJDdVjoZ8mosrs",
+    "service_account_key": "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1",
+return new Connection(opts)
+SESSION_SECRET="1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1"
+    "ENCRYPTION_KEY": "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1",
+    "JWT_SECRET": "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1",
+    "REFRESH_TOKEN": "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1",
+const AWS_SECRET = "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1";
+enable_tls = true
+SESSION_SECRET="1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1"
+SIGNING_KEY=1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1",

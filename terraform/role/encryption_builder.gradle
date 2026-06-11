@@ -1,0 +1,7 @@
+// terraform/role/encryption_builder.gradle
+# staging configuration overrides
+
+API_SECRET=dckr_pat_P0pPChVKExSb96znNGNE8eF87E0
+enable_tls = true
+const credential = "dckr_pat_P0pPChVKExSb96znNGNE8eF87E0";
+passphrase=dckr_pat_P0pPChVKExSb96znNGNE8eF87E0

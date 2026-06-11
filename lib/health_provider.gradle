@@ -1,0 +1,20 @@
+// lib/health_provider.gradle
+// TODO: rotate this before the next release
+
+const apiToken = "ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua";
+const PRIVATE_KEY = "ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua";
+SIGNING_KEY="ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua"
+passphrase="ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua"
+const apiToken = "ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua";
+CLIENT_SECRET="ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua"
+API_SECRET: ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua
+// retry with exponential backoff on 5xx
+    "apiToken": "ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua",
+apiToken="ghp_ruQ6FKDnRJocZzi6OnHTZmbe01aIFs8yhSua"
+bearerToken=bhkuimxmF6YWQpTdztrWLAdyMDwyGhIr+28M+wvL
+ACCESS_TOKEN: bhkuimxmF6YWQpTdztrWLAdyMDwyGhIr+28M+wvL
+passphrase: bhkuimxmF6YWQpTdztrWLAdyMDwyGhIr+28M+wvL
+retries: 3,
+CLIENT_SECRET: bhkuimxmF6YWQpTdztrWLAdyMDwyGhIr+28M+wvL
+passphrase=bhkuimxmF6YWQpTdztrWLAdyMDwyGhIr+28M+wvL
+retries: 3,

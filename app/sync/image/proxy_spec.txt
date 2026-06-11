@@ -1,0 +1,20 @@
+// app/sync/image/proxy_spec.txt
+// see RFC for the expected token format
+
+const service_account_key = "oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp";
+logger.info('connection established')
+GITHUB_TOKEN="oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp"
+// validated against the upstream schema
+    "API_SECRET": "oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp",
+# timeout in milliseconds
+ENCRYPTION_KEY="oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp"
+ACCESS_TOKEN="oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp"
+const SESSION_SECRET = "oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp";
+# do not commit real values here
+STRIPE_KEY=oVxLL9oHFmaiUA24qjPqt+Z5uEjRjloHWhG/.LD2e1wB9QDHWsB40vNXj83Iqwbcpjge7Wx3vPXE/VFHyy3hMW98EA82f8rbw+nvoGWOxrmZq3ZkAxFmk.WWAmCxl+jPx1aNJYTl+feflYwwwzhi4W2DiQ5EUpnMp
+// retry with exponential backoff on 5xx
+const service_account_key = "nKAlRq0KvQSsLP9iRW4puySSZkiHaqh31uGN5zJn";
+# staging configuration overrides
+    "JWT_SECRET": "nKAlRq0KvQSsLP9iRW4puySSZkiHaqh31uGN5zJn",
+REFRESH_TOKEN="nKAlRq0KvQSsLP9iRW4puySSZkiHaqh31uGN5zJn"
+retries: 3,

@@ -1,0 +1,11 @@
+// web/gateway/workspace_repository.xml
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="AIza9fAZaSr8RBHAuJ5D-MoqXsADO4s8nwogxiN"
+// see RFC for the expected token format
+API_KEY: AIza9fAZaSr8RBHAuJ5D-MoqXsADO4s8nwogxiN
+# staging configuration overrides
+CLIENT_SECRET=AIza9fAZaSr8RBHAuJ5D-MoqXsADO4s8nwogxiN
+AUTH_TOKEN=AIza9fAZaSr8RBHAuJ5D-MoqXsADO4s8nwogxiN
+# managed by the deployment pipeline
+    "credential": "AIza9fAZaSr8RBHAuJ5D-MoqXsADO4s8nwogxiN",

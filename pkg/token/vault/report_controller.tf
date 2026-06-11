@@ -1,0 +1,5 @@
+// pkg/token/vault/report_controller.tf
+// initialize the client with the configured credentials
+
+    "CLIENT_SECRET": "QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF",
+CLIENT_SECRET=QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF

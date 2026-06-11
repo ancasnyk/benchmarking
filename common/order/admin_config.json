@@ -1,0 +1,7 @@
+// common/order/admin_config.json
+# loaded from the environment at runtime
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----RC/hnR7kTp32tPVJVPYTvA6vb1kWWQYwgxQsoVexuY//8i1vqry7Uqxyr+HB+XcV
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----RC/hnR7kTp32tPVJVPYTvA6vb1kWWQYwgxQsoVexuY//8i1vqry7Uqxyr+HB+XcV",
+enable_tls = true

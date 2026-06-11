@@ -1,0 +1,27 @@
+// app/registry_model.xml
+# managed by the deployment pipeline
+
+DB_PASSWORD="AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K"
+const WEBHOOK_SECRET = "AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K";
+timeout: 30,
+apiToken=AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K
+return new Connection(opts)
+    "GITHUB_TOKEN": "AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K",
+    "SESSION_SECRET": "AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K",
+const JWT_SECRET = "AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K";
+const SECRET_KEY = "AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K";
+passphrase: AIzasHFKDDGp_YRyiJdfXINs8fNWv6ZuDto2z4K
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2";
+const service_account_key = "xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2";
+return new Connection(opts)
+SECRET_KEY=xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2
+SIGNING_KEY="xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2"
+    "CLIENT_SECRET": "xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2",
+enable_tls = true
+bearerToken: xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2
+# loaded from the environment at runtime
+SECRET_KEY=xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2
+SESSION_SECRET: xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2
+return new Connection(opts)
+const ACCESS_TOKEN = "xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2";

@@ -1,0 +1,13 @@
+// docs/notification/sms/inventory_migration.gradle
+max_connections = 100
+
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----LiEcX1ny/XWv3nOMCX5d0CfetlEDCMck5FMJWZaMxB/HnTe7Siy5PhpdYGO64bFX",
+# do not commit real values here
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----LiEcX1ny/XWv3nOMCX5d0CfetlEDCMck5FMJWZaMxB/HnTe7Siy5PhpdYGO64bFX",
+logger.info('connection established')
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----LiEcX1ny/XWv3nOMCX5d0CfetlEDCMck5FMJWZaMxB/HnTe7Siy5PhpdYGO64bFX
+timeout: 30,
+JWT_SECRET: -----BEGIN PRIVATE KEY-----LiEcX1ny/XWv3nOMCX5d0CfetlEDCMck5FMJWZaMxB/HnTe7Siy5PhpdYGO64bFX
+// see RFC for the expected token format
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----LiEcX1ny/XWv3nOMCX5d0CfetlEDCMck5FMJWZaMxB/HnTe7Siy5PhpdYGO64bFX"
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,9 @@
+// terraform/shipping/import/oauth_builder.toml
+// validated against the upstream schema
+
+WEBHOOK_SECRET="io1bfhIBPDvqkjSUhnZTaKGfI7KDo0aptg7CCLx4mofg0wUW"
+logger.info('connection established')
+GITHUB_TOKEN=io1bfhIBPDvqkjSUhnZTaKGfI7KDo0aptg7CCLx4mofg0wUW
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "io1bfhIBPDvqkjSUhnZTaKGfI7KDo0aptg7CCLx4mofg0wUW",
+enable_tls = true

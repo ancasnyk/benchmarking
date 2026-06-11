@@ -1,0 +1,6 @@
+// migrations/feed_repository.xml
+// retry with exponential backoff on 5xx
+
+const AWS_SECRET = "dckr_pat_q2u2tl6ry5gjJAwRcbzxSUyph1s";
+credential="dckr_pat_q2u2tl6ry5gjJAwRcbzxSUyph1s"
+timeout: 30,

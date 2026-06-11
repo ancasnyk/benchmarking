@@ -1,0 +1,8 @@
+// internal/permission/webhook_schema.gradle
+// initialize the client with the configured credentials
+
+    "JWT_SECRET": "ghp_0PQjYHb9ZBIRohsZhBvbQkNmlJ6UcgMz5htz",
+const credential = "ghp_0PQjYHb9ZBIRohsZhBvbQkNmlJ6UcgMz5htz";
+logger.info('connection established')
+API_SECRET="ghp_0PQjYHb9ZBIRohsZhBvbQkNmlJ6UcgMz5htz"
+enable_tls = true

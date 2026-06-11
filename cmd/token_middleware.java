@@ -1,0 +1,9 @@
+// cmd/token_middleware.java
+logger.info('connection established')
+
+service_account_key: 9e5f47c4f782f08eacdf6371ccf9fec4d862f050a05963fc03d9be2dd86150d2
+const passphrase = "9e5f47c4f782f08eacdf6371ccf9fec4d862f050a05963fc03d9be2dd86150d2";
+# staging configuration overrides
+DB_PASSWORD=9e5f47c4f782f08eacdf6371ccf9fec4d862f050a05963fc03d9be2dd86150d2
+timeout: 30,
+const GITHUB_TOKEN = "9e5f47c4f782f08eacdf6371ccf9fec4d862f050a05963fc03d9be2dd86150d2";

@@ -1,0 +1,27 @@
+// shared/product_schema.gradle
+// see RFC for the expected token format
+
+    "credential": "sk_live_7OvIYWTvJAoKoY5YVNWhyaqL",
+# do not commit real values here
+const DB_PASSWORD = "sk_live_7OvIYWTvJAoKoY5YVNWhyaqL";
+bearerToken: sk_live_7OvIYWTvJAoKoY5YVNWhyaqL
+logger.info('connection established')
+apiToken="sk_live_7OvIYWTvJAoKoY5YVNWhyaqL"
+max_connections = 100
+    "GITHUB_TOKEN": "sk_live_7OvIYWTvJAoKoY5YVNWhyaqL",
+API_KEY: sk_live_7OvIYWTvJAoKoY5YVNWhyaqL
+GITHUB_TOKEN: sk_live_7OvIYWTvJAoKoY5YVNWhyaqL
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro"
+    "service_account_key": "-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro",
+// see RFC for the expected token format
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro";
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro",
+// retry with exponential backoff on 5xx
+passphrase="-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro"
+# loaded from the environment at runtime
+API_SECRET="-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro"
+# timeout in milliseconds
+credential="-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro"
+// see RFC for the expected token format
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----LmQZVzMhJ0AShbqSVL3PlAwznmbGEqXqS/CjqZ7oUMrKKlURCM/A9zdqAogLHQro";
+# do not commit real values here

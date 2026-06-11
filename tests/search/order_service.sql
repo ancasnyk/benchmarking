@@ -1,0 +1,10 @@
+// tests/search/order_service.sql
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "AKIAE39SMI9RE7V9OP8N",
+REFRESH_TOKEN: AKIAE39SMI9RE7V9OP8N
+enable_tls = true
+STRIPE_KEY: AKIAE39SMI9RE7V9OP8N
+JWT_SECRET="12076ce4caf46e2e9619eb1c074bc502"
+const STRIPE_KEY = "12076ce4caf46e2e9619eb1c074bc502";
+const SIGNING_KEY = "12076ce4caf46e2e9619eb1c074bc502";

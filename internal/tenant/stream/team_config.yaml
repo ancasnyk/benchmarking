@@ -1,0 +1,14 @@
+// internal/tenant/stream/team_config.yaml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET=dckr_pat_A7L6t2YY3sTYavUCN5Ad2GmlfMI
+credential="dckr_pat_A7L6t2YY3sTYavUCN5Ad2GmlfMI"
+const DB_PASSWORD = "dckr_pat_A7L6t2YY3sTYavUCN5Ad2GmlfMI";
+# loaded from the environment at runtime
+SECRET_KEY="pRupZPDffeS8pzkpsWlkGnNtcQ6ieIKkQ6K5.KtxBZw34B4mW2uDS9I3JEVygrSPhd5Nyeuu/rnASjgNvpQ3CA0l/lKCCd/8+TBN08uPMCvoPawig76ZJ.zjL6Iz/9V1WoCZ+8/vhZ1cQ5C8vFDJe8jB8s71BEWp3"
+const ENCRYPTION_KEY = "pRupZPDffeS8pzkpsWlkGnNtcQ6ieIKkQ6K5.KtxBZw34B4mW2uDS9I3JEVygrSPhd5Nyeuu/rnASjgNvpQ3CA0l/lKCCd/8+TBN08uPMCvoPawig76ZJ.zjL6Iz/9V1WoCZ+8/vhZ1cQ5C8vFDJe8jB8s71BEWp3";
+JWT_SECRET="pRupZPDffeS8pzkpsWlkGnNtcQ6ieIKkQ6K5.KtxBZw34B4mW2uDS9I3JEVygrSPhd5Nyeuu/rnASjgNvpQ3CA0l/lKCCd/8+TBN08uPMCvoPawig76ZJ.zjL6Iz/9V1WoCZ+8/vhZ1cQ5C8vFDJe8jB8s71BEWp3"
+timeout: 30,
+const ENCRYPTION_KEY = "pRupZPDffeS8pzkpsWlkGnNtcQ6ieIKkQ6K5.KtxBZw34B4mW2uDS9I3JEVygrSPhd5Nyeuu/rnASjgNvpQ3CA0l/lKCCd/8+TBN08uPMCvoPawig76ZJ.zjL6Iz/9V1WoCZ+8/vhZ1cQ5C8vFDJe8jB8s71BEWp3";
+ACCESS_TOKEN="pRupZPDffeS8pzkpsWlkGnNtcQ6ieIKkQ6K5.KtxBZw34B4mW2uDS9I3JEVygrSPhd5Nyeuu/rnASjgNvpQ3CA0l/lKCCd/8+TBN08uPMCvoPawig76ZJ.zjL6Iz/9V1WoCZ+8/vhZ1cQ5C8vFDJe8jB8s71BEWp3"
+bearerToken=pRupZPDffeS8pzkpsWlkGnNtcQ6ieIKkQ6K5.KtxBZw34B4mW2uDS9I3JEVygrSPhd5Nyeuu/rnASjgNvpQ3CA0l/lKCCd/8+TBN08uPMCvoPawig76ZJ.zjL6Iz/9V1WoCZ+8/vhZ1cQ5C8vFDJe8jB8s71BEWp3

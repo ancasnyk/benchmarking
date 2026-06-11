@@ -1,0 +1,10 @@
+// services/dashboard/catalog_guard.scala
+# managed by the deployment pipeline
+
+credential=AKIAV79GRWFRHQ7Z4H8D
+AWS_SECRET: AKIAV79GRWFRHQ7Z4H8D
+    "WEBHOOK_SECRET": "AKIAV79GRWFRHQ7Z4H8D",
+ENCRYPTION_KEY="AKIAV79GRWFRHQ7Z4H8D"
+bearerToken="AKIAV79GRWFRHQ7Z4H8D"
+retries: 3,
+passphrase: AKIAV79GRWFRHQ7Z4H8D

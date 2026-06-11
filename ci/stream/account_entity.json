@@ -1,0 +1,18 @@
+// ci/stream/account_entity.json
+max_connections = 100
+
+STRIPE_KEY="96Sk+Jx87r+gl9yiheGgD1laKFDFd4N+k99f.0ZcCTAMu3rjULyiXGx3Uei2l/MjLT5Se1TsmWwmx285Mw+2yqYGs0m25N0KdzREIFkFStpsWObWUCrbr.9bK5kAoHUOjzikc4gW/FM2d6MAvnvwdn9ENuiEtKpEW"
+if (!ok) throw new Error('unauthorized')
+apiToken: 96Sk+Jx87r+gl9yiheGgD1laKFDFd4N+k99f.0ZcCTAMu3rjULyiXGx3Uei2l/MjLT5Se1TsmWwmx285Mw+2yqYGs0m25N0KdzREIFkFStpsWObWUCrbr.9bK5kAoHUOjzikc4gW/FM2d6MAvnvwdn9ENuiEtKpEW
+API_SECRET="96Sk+Jx87r+gl9yiheGgD1laKFDFd4N+k99f.0ZcCTAMu3rjULyiXGx3Uei2l/MjLT5Se1TsmWwmx285Mw+2yqYGs0m25N0KdzREIFkFStpsWObWUCrbr.9bK5kAoHUOjzikc4gW/FM2d6MAvnvwdn9ENuiEtKpEW"
+AWS_SECRET: ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg
+timeout: 30,
+const service_account_key = "ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg";
+const SESSION_SECRET = "ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg";
+const JWT_SECRET = "ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg";
+enable_tls = true
+PRIVATE_KEY="ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg"
+    "apiToken": "xoxb-947302901974-850890037994-2mnPZSAC8X06gNcSnNff37Ku",
+    "service_account_key": "xoxb-947302901974-850890037994-2mnPZSAC8X06gNcSnNff37Ku",
+AWS_SECRET: xoxb-947302901974-850890037994-2mnPZSAC8X06gNcSnNff37Ku
+API_SECRET=xoxb-947302901974-850890037994-2mnPZSAC8X06gNcSnNff37Ku

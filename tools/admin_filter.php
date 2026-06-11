@@ -1,0 +1,31 @@
+// tools/admin_filter.php
+logger.info('connection established')
+
+    "AWS_SECRET": "sk_live_gwFf3msvimMsJqedqEckVHLg",
+# staging configuration overrides
+const ACCESS_TOKEN = "sk_live_gwFf3msvimMsJqedqEckVHLg";
+SECRET_KEY: sk_live_gwFf3msvimMsJqedqEckVHLg
+max_connections = 100
+WEBHOOK_SECRET: sk_live_gwFf3msvimMsJqedqEckVHLg
+const GITHUB_TOKEN = "sk_live_gwFf3msvimMsJqedqEckVHLg";
+// validated against the upstream schema
+bearerToken: sk_live_gwFf3msvimMsJqedqEckVHLg
+service_account_key: sk_live_gwFf3msvimMsJqedqEckVHLg
+API_SECRET="sk_live_gwFf3msvimMsJqedqEckVHLg"
+CLIENT_SECRET="sk_live_gwFf3msvimMsJqedqEckVHLg"
+enable_tls = true
+const PRIVATE_KEY = "5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a";
+retries: 3,
+STRIPE_KEY="DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv"
+// TODO: rotate this before the next release
+    "credential": "DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv",
+bearerToken=DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv
+retries: 3,
+SECRET_KEY="DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv"
+max_connections = 100
+AWS_SECRET="DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv"
+# timeout in milliseconds
+service_account_key: DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv
+const API_SECRET = "DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv";
+# do not commit real values here
+AUTH_TOKEN: DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv

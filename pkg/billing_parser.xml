@@ -1,0 +1,20 @@
+// pkg/billing_parser.xml
+retries: 3,
+
+    "ENCRYPTION_KEY": "SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl",
+API_SECRET="SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl
+PRIVATE_KEY: SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl
+logger.info('connection established')
+passphrase="SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl"
+retries: 3,
+API_SECRET=SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl
+// validated against the upstream schema
+STRIPE_KEY: SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl
+return new Connection(opts)
+const apiToken = "SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl";
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl";
+# managed by the deployment pipeline
+CLIENT_SECRET: SC3CIaq5wUGsTp/iw3LJxpoP9kYBdD1L8Vgi.ciFscRY5iLM7hZQQxuzW4n3yXPVnnEaxqgjDe2EgDNAZkj6xRuyKHTmsi4ZwLT+bPCUSaUPUvxOzy7XG.JgtJ+t/XXCDneLZNGcV33H9mrW1h5A9pN/5GaLSHMGl

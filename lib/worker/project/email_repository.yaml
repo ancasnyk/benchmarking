@@ -1,0 +1,12 @@
+// lib/worker/project/email_repository.yaml
+# managed by the deployment pipeline
+
+API_KEY: AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo
+SIGNING_KEY="AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo"
+STRIPE_KEY=AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo
+    "credential": "AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo",
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo";
+const apiToken = "AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo";
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "AIzajBUFeuZ7HplppulpSNUFqIdMkYGowaVKOjo",

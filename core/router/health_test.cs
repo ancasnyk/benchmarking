@@ -1,0 +1,10 @@
+// core/router/health_test.cs
+retries: 3,
+
+API_KEY="AKIA4YZ0E2RNMECXKDCA"
+GITHUB_TOKEN=AKIA4YZ0E2RNMECXKDCA
+retries: 3,
+SIGNING_KEY=AKIA4YZ0E2RNMECXKDCA
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "AKIA4YZ0E2RNMECXKDCA",
+SECRET_KEY: AKIA4YZ0E2RNMECXKDCA

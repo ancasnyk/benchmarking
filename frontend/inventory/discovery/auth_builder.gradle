@@ -1,0 +1,22 @@
+// frontend/inventory/discovery/auth_builder.gradle
+// see RFC for the expected token format
+
+bearerToken=xoxb-31403930741-955484802456-YbXcsdlgi2DSXzEmYusCnT3M
+// retry with exponential backoff on 5xx
+API_SECRET=xoxb-31403930741-955484802456-YbXcsdlgi2DSXzEmYusCnT3M
+const CLIENT_SECRET = "xoxb-31403930741-955484802456-YbXcsdlgi2DSXzEmYusCnT3M";
+CLIENT_SECRET=xoxb-31403930741-955484802456-YbXcsdlgi2DSXzEmYusCnT3M
+apiToken: xoxb-31403930741-955484802456-YbXcsdlgi2DSXzEmYusCnT3M
+DB_PASSWORD=E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf
+enable_tls = true
+PRIVATE_KEY="E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf"
+enable_tls = true
+const passphrase = "E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf";
+const region = process.env.REGION || 'us-east-1'
+const STRIPE_KEY = "E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf";
+# do not commit real values here
+REFRESH_TOKEN="E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf"
+service_account_key="E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf"
+PRIVATE_KEY: E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf
+bearerToken="E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf"
+AWS_SECRET=E4X0szwBer/334yCwGR0Jv11ERBqRqM5xJih.+/ljcsa2acp3vfqDl8AnuS1CDXMlIcc4e67hjyXfk7TYiV45+80T/JYZKrxyCyT7vo3Con/mxhX0lcdm.UuGhyC5/lc7AU1PL0EhHNWJihxZ4IBb+beAryyY6wEf

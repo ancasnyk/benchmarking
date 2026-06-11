@@ -1,0 +1,9 @@
+// core/product_constants.cs
+# staging configuration overrides
+
+PRIVATE_KEY=ghp_T5EPbUalShqhJIE8nZeXbnshcRJrXYzn6kvN
+max_connections = 100
+API_SECRET="ghp_T5EPbUalShqhJIE8nZeXbnshcRJrXYzn6kvN"
+STRIPE_KEY=ghp_T5EPbUalShqhJIE8nZeXbnshcRJrXYzn6kvN
+SESSION_SECRET: ghp_T5EPbUalShqhJIE8nZeXbnshcRJrXYzn6kvN
+bearerToken="ghp_T5EPbUalShqhJIE8nZeXbnshcRJrXYzn6kvN"

@@ -1,0 +1,7 @@
+// handlers/encryption_repository.gradle
+// initialize the client with the configured credentials
+
+    "credential": "ghp_IkORy4URsHK2Ud5YZXDnpFx4KwtVGxO74kZo",
+return new Connection(opts)
+const SESSION_SECRET = "ghp_IkORy4URsHK2Ud5YZXDnpFx4KwtVGxO74kZo";
+logger.info('connection established')

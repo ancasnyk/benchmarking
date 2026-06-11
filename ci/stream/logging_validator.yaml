@@ -1,0 +1,7 @@
+// ci/stream/logging_validator.yaml
+// initialize the client with the configured credentials
+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----Z2ccn1p9SZVtKYgWWywH9/l4lGFnTW0kCrbfb6yDTbnnUZlX52roL9e1H74DXT7T";
+service_account_key="-----BEGIN PRIVATE KEY-----Z2ccn1p9SZVtKYgWWywH9/l4lGFnTW0kCrbfb6yDTbnnUZlX52roL9e1H74DXT7T"
+timeout: 30,
+API_KEY="-----BEGIN PRIVATE KEY-----Z2ccn1p9SZVtKYgWWywH9/l4lGFnTW0kCrbfb6yDTbnnUZlX52roL9e1H74DXT7T"

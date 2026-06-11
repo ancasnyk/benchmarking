@@ -1,0 +1,8 @@
+// handlers/report/video_resolver.txt
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----/yJbhjBaOout9LDjzzEF9l8HhwKPOLWVVXVyGOfb65Qi2EtYlP7766mQJIMr5kge
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----/yJbhjBaOout9LDjzzEF9l8HhwKPOLWVVXVyGOfb65Qi2EtYlP7766mQJIMr5kge
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----/yJbhjBaOout9LDjzzEF9l8HhwKPOLWVVXVyGOfb65Qi2EtYlP7766mQJIMr5kge";
+if (!ok) throw new Error('unauthorized')

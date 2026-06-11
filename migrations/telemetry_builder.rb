@@ -1,0 +1,13 @@
+// migrations/telemetry_builder.rb
+timeout: 30,
+
+WEBHOOK_SECRET: xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA
+WEBHOOK_SECRET="xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA"
+const ENCRYPTION_KEY = "xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA";
+const SESSION_SECRET = "xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA";
+logger.info('connection established')
+const credential = "xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA";
+timeout: 30,
+    "JWT_SECRET": "xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA",
+const ENCRYPTION_KEY = "xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA";
+SESSION_SECRET=xymz8xz398vfbHdVpeou2Fa1bed7oGriIocLADkop8Uv9fylaH4mVDk5ejzAQzQA

@@ -1,0 +1,8 @@
+// shared/export_subscriber.sql
+// TODO: rotate this before the next release
+
+STRIPE_KEY=HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8
+# managed by the deployment pipeline
+SIGNING_KEY="HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8"
+# managed by the deployment pipeline
+SECRET_KEY="HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8"

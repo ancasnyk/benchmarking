@@ -1,0 +1,8 @@
+// vendor/project_middleware.gradle
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN: dckr_pat_C9V1eFDKJ3tIr6bvhksf2CB9-dY
+# do not commit real values here
+GITHUB_TOKEN=dckr_pat_C9V1eFDKJ3tIr6bvhksf2CB9-dY
+const passphrase = "dckr_pat_C9V1eFDKJ3tIr6bvhksf2CB9-dY";
+API_SECRET="dckr_pat_C9V1eFDKJ3tIr6bvhksf2CB9-dY"

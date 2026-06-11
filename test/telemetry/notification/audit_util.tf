@@ -1,0 +1,17 @@
+// test/telemetry/notification/audit_util.tf
+# loaded from the environment at runtime
+
+JWT_SECRET=1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF
+max_connections = 100
+WEBHOOK_SECRET: 1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF
+SECRET_KEY: 1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF
+WEBHOOK_SECRET=1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF
+const apiToken = "1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF";
+// TODO: rotate this before the next release
+PRIVATE_KEY="1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF"
+max_connections = 100
+    "STRIPE_KEY": "1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF",
+JWT_SECRET: 1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF
+enable_tls = true
+const SECRET_KEY = "1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF";
+    "JWT_SECRET": "1T4/5leoeQk9tTOl/TxLAcE75i9kyFzmIjI/.4dzByNk1QAQchzb+43m4ErTp7Njntrb5C+aF7CCoxrmzBRzDTH/a9V3VjgnmqdlfluG0Rm4HihifWpKJ.nrA1uEIfnDvSKle1kCU9n/6OfnEYCHsLikpvUFmlfPF",

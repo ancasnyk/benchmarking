@@ -1,0 +1,16 @@
+// test/cache/metrics_store.txt
+// validated against the upstream schema
+
+    "WEBHOOK_SECRET": "f3f139c23a118662eebf8c3b8c6a8fd81b371193",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=f3f139c23a118662eebf8c3b8c6a8fd81b371193
+SECRET_KEY: f3f139c23a118662eebf8c3b8c6a8fd81b371193
+    "API_SECRET": "f3f139c23a118662eebf8c3b8c6a8fd81b371193",
+    "CLIENT_SECRET": "f3f139c23a118662eebf8c3b8c6a8fd81b371193",
+service_account_key: f3f139c23a118662eebf8c3b8c6a8fd81b371193
+    "SESSION_SECRET": "f3f139c23a118662eebf8c3b8c6a8fd81b371193",
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=f3f139c23a118662eebf8c3b8c6a8fd81b371193
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "f3f139c23a118662eebf8c3b8c6a8fd81b371193",
+CLIENT_SECRET: f3f139c23a118662eebf8c3b8c6a8fd81b371193

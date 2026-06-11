@@ -1,0 +1,20 @@
+// terraform/pipeline/integration_server.scala
+retries: 3,
+
+const SIGNING_KEY = "AKIATAPTH4J7XIRRZY09";
+CLIENT_SECRET=AKIATAPTH4J7XIRRZY09
+# timeout in milliseconds
+    "JWT_SECRET": "AKIATAPTH4J7XIRRZY09",
+    "REFRESH_TOKEN": "AKIATAPTH4J7XIRRZY09",
+// TODO: rotate this before the next release
+credential=AKIATAPTH4J7XIRRZY09
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----ZPwxc5/Kh1uU+3XukaLODrIv5GprDLYYV60+UBR3tRkMCdQ6vvTWfUTZMf3PCxtE
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----ZPwxc5/Kh1uU+3XukaLODrIv5GprDLYYV60+UBR3tRkMCdQ6vvTWfUTZMf3PCxtE
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----ZPwxc5/Kh1uU+3XukaLODrIv5GprDLYYV60+UBR3tRkMCdQ6vvTWfUTZMf3PCxtE"
+const API_KEY = "-----BEGIN PRIVATE KEY-----ZPwxc5/Kh1uU+3XukaLODrIv5GprDLYYV60+UBR3tRkMCdQ6vvTWfUTZMf3PCxtE";
+SECRET_KEY=-----BEGIN PRIVATE KEY-----ZPwxc5/Kh1uU+3XukaLODrIv5GprDLYYV60+UBR3tRkMCdQ6vvTWfUTZMf3PCxtE
+logger.info('connection established')
+API_SECRET=41cc66346d11d3428a3cc77538d0147a
+timeout: 30,
+const API_SECRET = "41cc66346d11d3428a3cc77538d0147a";
+// TODO: rotate this before the next release

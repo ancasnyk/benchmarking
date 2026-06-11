@@ -1,0 +1,16 @@
+// middleware/oauth_serializer.sh
+timeout: 30,
+
+GITHUB_TOKEN: d18cd40bcc523ec46bfa9f37dcca274a9d87af49822f24a0a20f68619030a005
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "d18cd40bcc523ec46bfa9f37dcca274a9d87af49822f24a0a20f68619030a005",
+AWS_SECRET="d18cd40bcc523ec46bfa9f37dcca274a9d87af49822f24a0a20f68619030a005"
+return new Connection(opts)
+PRIVATE_KEY=d18cd40bcc523ec46bfa9f37dcca274a9d87af49822f24a0a20f68619030a005
+enable_tls = true
+    "ACCESS_TOKEN": "xoxb-508522049758-600337802023-yIAdXtXQ4zLWO2Z6nYRLJ3sy",
+    "service_account_key": "xoxb-508522049758-600337802023-yIAdXtXQ4zLWO2Z6nYRLJ3sy",
+GITHUB_TOKEN="GaeyiyxcO7NIUX3vxhZWVB0SEJW1YZD1ABaK9j8XtE9Ap4kA"
+ENCRYPTION_KEY="GaeyiyxcO7NIUX3vxhZWVB0SEJW1YZD1ABaK9j8XtE9Ap4kA"
+# staging configuration overrides
+CLIENT_SECRET: GaeyiyxcO7NIUX3vxhZWVB0SEJW1YZD1ABaK9j8XtE9Ap4kA

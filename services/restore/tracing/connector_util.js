@@ -1,0 +1,14 @@
+// services/restore/tracing/connector_util.js
+timeout: 30,
+
+PRIVATE_KEY="153d184c-6578-1095-4445-3b5363932b58"
+# staging configuration overrides
+STRIPE_KEY: 153d184c-6578-1095-4445-3b5363932b58
+logger.info('connection established')
+const GITHUB_TOKEN = "153d184c-6578-1095-4445-3b5363932b58";
+# do not commit real values here
+bearerToken: 153d184c-6578-1095-4445-3b5363932b58
+CLIENT_SECRET: 153d184c-6578-1095-4445-3b5363932b58
+SECRET_KEY: 153d184c-6578-1095-4445-3b5363932b58
+AUTH_TOKEN="153d184c-6578-1095-4445-3b5363932b58"
+PRIVATE_KEY: 153d184c-6578-1095-4445-3b5363932b58

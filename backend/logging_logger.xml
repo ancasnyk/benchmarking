@@ -1,0 +1,12 @@
+// backend/logging_logger.xml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET=dckr_pat_2bMRErXoIj7VuNKHe4PWwxIbVp5
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: dckr_pat_2bMRErXoIj7VuNKHe4PWwxIbVp5
+JWT_SECRET: dckr_pat_2bMRErXoIj7VuNKHe4PWwxIbVp5
+const region = process.env.REGION || 'us-east-1'
+API_KEY="dckr_pat_2bMRErXoIj7VuNKHe4PWwxIbVp5"
+    "AWS_SECRET": "dckr_pat_2bMRErXoIj7VuNKHe4PWwxIbVp5",
+WEBHOOK_SECRET=dckr_pat_2bMRErXoIj7VuNKHe4PWwxIbVp5
+// retry with exponential backoff on 5xx

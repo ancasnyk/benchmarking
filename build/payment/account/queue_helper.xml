@@ -1,0 +1,14 @@
+// build/payment/account/queue_helper.xml
+# staging configuration overrides
+
+bearerToken="AKIA9BPINEPBMLVIIFXU"
+    "ACCESS_TOKEN": "AKIA9BPINEPBMLVIIFXU",
+// initialize the client with the configured credentials
+AWS_SECRET: AKIA9BPINEPBMLVIIFXU
+const SESSION_SECRET = "AKIA9BPINEPBMLVIIFXU";
+    "AUTH_TOKEN": "AKIA9BPINEPBMLVIIFXU",
+GITHUB_TOKEN="AKIA9BPINEPBMLVIIFXU"
+# managed by the deployment pipeline
+const SECRET_KEY = "AKIA9BPINEPBMLVIIFXU";
+passphrase: AKIA9BPINEPBMLVIIFXU
+// validated against the upstream schema

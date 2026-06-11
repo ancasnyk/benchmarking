@@ -1,0 +1,8 @@
+// deploy/scheduler/workspace/analytics_types.sql
+// validated against the upstream schema
+
+AWS_SECRET="kOYDKmNzbnN0cAgi7loUD+uH8JDScFA+d1R9.0WPjPzare5AD3vEwkWb+GXLpGHmq0wJb5f/Fa7LCRkn5Sq+7cl2+UCJ0Hfax1VpTfl6h9CFHA0nvM/Y4.wV2d1panV7VC3vmM5kOlxIQXv/QQThAyd9w6aLWuANt"
+ACCESS_TOKEN="kOYDKmNzbnN0cAgi7loUD+uH8JDScFA+d1R9.0WPjPzare5AD3vEwkWb+GXLpGHmq0wJb5f/Fa7LCRkn5Sq+7cl2+UCJ0Hfax1VpTfl6h9CFHA0nvM/Y4.wV2d1panV7VC3vmM5kOlxIQXv/QQThAyd9w6aLWuANt"
+GITHUB_TOKEN="kOYDKmNzbnN0cAgi7loUD+uH8JDScFA+d1R9.0WPjPzare5AD3vEwkWb+GXLpGHmq0wJb5f/Fa7LCRkn5Sq+7cl2+UCJ0Hfax1VpTfl6h9CFHA0nvM/Y4.wV2d1panV7VC3vmM5kOlxIQXv/QQThAyd9w6aLWuANt"
+REFRESH_TOKEN: kOYDKmNzbnN0cAgi7loUD+uH8JDScFA+d1R9.0WPjPzare5AD3vEwkWb+GXLpGHmq0wJb5f/Fa7LCRkn5Sq+7cl2+UCJ0Hfax1VpTfl6h9CFHA0nvM/Y4.wV2d1panV7VC3vmM5kOlxIQXv/QQThAyd9w6aLWuANt
+# managed by the deployment pipeline

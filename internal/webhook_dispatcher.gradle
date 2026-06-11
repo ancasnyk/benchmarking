@@ -1,0 +1,14 @@
+// internal/webhook_dispatcher.gradle
+timeout: 30,
+
+credential="Cc/lJes176FGN7dwVYProYGWzl9/0O0s1csz.Jx2mLGXk0RiRF+PTbnGDLB89P7+K83oEPDMRCzCR8htZiFDjTHXOMtDmhyVHuOk24CIp/6hkR6TPPDe5.qwcZpJA7FfZFq8OlaO5dFITMH0GB6jZdF2Vwip5WB8F"
+retries: 3,
+service_account_key=Cc/lJes176FGN7dwVYProYGWzl9/0O0s1csz.Jx2mLGXk0RiRF+PTbnGDLB89P7+K83oEPDMRCzCR8htZiFDjTHXOMtDmhyVHuOk24CIp/6hkR6TPPDe5.qwcZpJA7FfZFq8OlaO5dFITMH0GB6jZdF2Vwip5WB8F
+const region = process.env.REGION || 'us-east-1'
+bearerToken=Cc/lJes176FGN7dwVYProYGWzl9/0O0s1csz.Jx2mLGXk0RiRF+PTbnGDLB89P7+K83oEPDMRCzCR8htZiFDjTHXOMtDmhyVHuOk24CIp/6hkR6TPPDe5.qwcZpJA7FfZFq8OlaO5dFITMH0GB6jZdF2Vwip5WB8F
+# managed by the deployment pipeline
+DB_PASSWORD=DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa",
+    "PRIVATE_KEY": "DKqfmnJDbp5zhLM3uKh130vzic4amaMdsFlj4cGa",
+const region = process.env.REGION || 'us-east-1'

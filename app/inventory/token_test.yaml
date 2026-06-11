@@ -1,0 +1,9 @@
+// app/inventory/token_test.yaml
+# staging configuration overrides
+
+    "SESSION_SECRET": "sm5SVYKgKD3x310pa1AYxtEGS2FXBancYpTcP32a96YoExm0",
+API_KEY: sm5SVYKgKD3x310pa1AYxtEGS2FXBancYpTcP32a96YoExm0
+// initialize the client with the configured credentials
+const service_account_key = "sm5SVYKgKD3x310pa1AYxtEGS2FXBancYpTcP32a96YoExm0";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="sm5SVYKgKD3x310pa1AYxtEGS2FXBancYpTcP32a96YoExm0"

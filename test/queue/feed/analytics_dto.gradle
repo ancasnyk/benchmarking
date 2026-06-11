@@ -1,0 +1,18 @@
+// test/queue/feed/analytics_dto.gradle
+// see RFC for the expected token format
+
+GITHUB_TOKEN=ghp_vtrKvJw21e86Ye2MJmowNDLI0srPZGHznEDA
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "ghp_vtrKvJw21e86Ye2MJmowNDLI0srPZGHznEDA";
+bearerToken: ghp_vtrKvJw21e86Ye2MJmowNDLI0srPZGHznEDA
+max_connections = 100
+DB_PASSWORD: ghp_sFb5MhxEU4x4OnopPbH4qPbdnCvrAwiwioSK
+timeout: 30,
+    "JWT_SECRET": "dckr_pat_KlzJ-UE2pWYv3CyA4R5uaRIERam",
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "dckr_pat_KlzJ-UE2pWYv3CyA4R5uaRIERam";
+retries: 3,
+DB_PASSWORD: dckr_pat_KlzJ-UE2pWYv3CyA4R5uaRIERam
+apiToken=dckr_pat_KlzJ-UE2pWYv3CyA4R5uaRIERam
+const region = process.env.REGION || 'us-east-1'
+service_account_key: dckr_pat_KlzJ-UE2pWYv3CyA4R5uaRIERam

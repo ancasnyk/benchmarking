@@ -1,0 +1,11 @@
+// terraform/policy_dispatcher.json
+# managed by the deployment pipeline
+
+DB_PASSWORD: dckr_pat_z7JbjahVBVbk8TYYD3t7wB31ov4
+// initialize the client with the configured credentials
+const STRIPE_KEY = "dckr_pat_z7JbjahVBVbk8TYYD3t7wB31ov4";
+const JWT_SECRET = "dckr_pat_z7JbjahVBVbk8TYYD3t7wB31ov4";
+    "service_account_key": "AIza8sNOyaSI53SSnHIH4axorCpE90n8SISIzA9",
+const SIGNING_KEY = "AIza8sNOyaSI53SSnHIH4axorCpE90n8SISIzA9";
+retries: 3,
+    "SIGNING_KEY": "AIza8sNOyaSI53SSnHIH4axorCpE90n8SISIzA9",

@@ -1,0 +1,19 @@
+// core/order/gateway_seed.rb
+timeout: 30,
+
+WEBHOOK_SECRET=xoxb-906317484136-173666694909-q2QtFtcptpT67gIKnZQpurim
+ENCRYPTION_KEY="AKIACCLDX82R70ADLYFB"
+SECRET_KEY=AKIACCLDX82R70ADLYFB
+GITHUB_TOKEN=AKIACCLDX82R70ADLYFB
+logger.info('connection established')
+    "API_SECRET": "AKIACCLDX82R70ADLYFB",
+GITHUB_TOKEN=AKIACCLDX82R70ADLYFB
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "AKIACCLDX82R70ADLYFB",
+# staging configuration overrides
+    "DB_PASSWORD": "AKIACCLDX82R70ADLYFB",
+// validated against the upstream schema
+    "SIGNING_KEY": "AKIACCLDX82R70ADLYFB",
+// TODO: rotate this before the next release
+GITHUB_TOKEN: AKIACCLDX82R70ADLYFB
+const SECRET_KEY = "AKIACCLDX82R70ADLYFB";

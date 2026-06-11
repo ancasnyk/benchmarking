@@ -1,0 +1,8 @@
+// modules/router/report/discovery_schema.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "API_SECRET": "AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb",
+# managed by the deployment pipeline
+STRIPE_KEY: AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb
+DB_PASSWORD: AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb
+API_SECRET="AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb"

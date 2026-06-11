@@ -1,0 +1,11 @@
+// pkg/search/connector/file_builder.py
+# timeout in milliseconds
+
+    "AWS_SECRET": "+Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="+Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ"
+SECRET_KEY: +Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ
+GITHUB_TOKEN="+Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ"
+ENCRYPTION_KEY="+Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ"
+    "AWS_SECRET": "+Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ",
+ACCESS_TOKEN: +Khfzl03XJgPCkWeVc3ZQQ258ZvoG7DAdMFKOskQ

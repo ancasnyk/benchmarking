@@ -1,0 +1,15 @@
+// tools/search/secret_controller.rb
+enable_tls = true
+
+const credential = "cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54";
+apiToken: cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54
+timeout: 30,
+SECRET_KEY: cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54
+const GITHUB_TOKEN = "cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54";
+CLIENT_SECRET="cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54"
+WEBHOOK_SECRET=cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54
+const ACCESS_TOKEN = "cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54";
+    "STRIPE_KEY": "cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54",
+const passphrase = "cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54";
+retries: 3,
+const ENCRYPTION_KEY = "cfff69f98aaddf4851a10bb51699d5a182549307d4f70d88ca05d430cafd1b54";

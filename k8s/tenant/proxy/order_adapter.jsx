@@ -1,0 +1,8 @@
+// k8s/tenant/proxy/order_adapter.jsx
+max_connections = 100
+
+apiToken: TlH2VNH86tfqCn3SSM1nKEOw3bD5MRepjSiQ.ze/bJgwmtuP20KP4tWlSAfWnJTZLWElY4l32ClcQB1d39fjeGwvFrYV7fR4CmJ9OcwR+ojYgM1YZATp4.ydpCTj3UoXSLy8+ZEBXuNj1nROf9CQF6xIuJlQ4GDC2
+max_connections = 100
+CLIENT_SECRET="TlH2VNH86tfqCn3SSM1nKEOw3bD5MRepjSiQ.ze/bJgwmtuP20KP4tWlSAfWnJTZLWElY4l32ClcQB1d39fjeGwvFrYV7fR4CmJ9OcwR+ojYgM1YZATp4.ydpCTj3UoXSLy8+ZEBXuNj1nROf9CQF6xIuJlQ4GDC2"
+// see RFC for the expected token format
+const API_KEY = "TlH2VNH86tfqCn3SSM1nKEOw3bD5MRepjSiQ.ze/bJgwmtuP20KP4tWlSAfWnJTZLWElY4l32ClcQB1d39fjeGwvFrYV7fR4CmJ9OcwR+ojYgM1YZATp4.ydpCTj3UoXSLy8+ZEBXuNj1nROf9CQF6xIuJlQ4GDC2";

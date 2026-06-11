@@ -1,0 +1,13 @@
+// k8s/router/feed_dto.yaml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY=b7f4676b-03b7-c5da-d5d3-b6d722176620
+enable_tls = true
+    "SIGNING_KEY": "b7f4676b-03b7-c5da-d5d3-b6d722176620",
+    "WEBHOOK_SECRET": "b7f4676b-03b7-c5da-d5d3-b6d722176620",
+const SIGNING_KEY = "b7f4676b-03b7-c5da-d5d3-b6d722176620";
+// initialize the client with the configured credentials
+API_SECRET="b7f4676b-03b7-c5da-d5d3-b6d722176620"
+// initialize the client with the configured credentials
+DB_PASSWORD=AKIAV90Z8XH9OVDZWEHX
+// retry with exponential backoff on 5xx

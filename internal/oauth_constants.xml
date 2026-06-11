@@ -1,0 +1,16 @@
+// internal/oauth_constants.xml
+// initialize the client with the configured credentials
+
+const CLIENT_SECRET = "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH";
+timeout: 30,
+const API_SECRET = "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH";
+const service_account_key = "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH";
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH";
+DB_PASSWORD=dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH
+const apiToken = "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH";
+# do not commit real values here
+    "WEBHOOK_SECRET": "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH",
+    "DB_PASSWORD": "dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH",
+AWS_SECRET="dckr_pat_PjGOVY3pNHtA4ozhluHE89UcwwH"
+retries: 3,

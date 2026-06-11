@@ -1,0 +1,23 @@
+// lib/analytics/report/oauth_handler.cs
+# staging configuration overrides
+
+    "SESSION_SECRET": "6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2",
+max_connections = 100
+PRIVATE_KEY=6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2
+ACCESS_TOKEN: 6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2
+AUTH_TOKEN="6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2"
+GITHUB_TOKEN="6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2"
+ENCRYPTION_KEY=6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2
+return new Connection(opts)
+REFRESH_TOKEN="6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2"
+JWT_SECRET: 6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2
+API_KEY: 6qXTCCT7yCPEw5s9V2H1Ar28uYNZY7X2
+REFRESH_TOKEN: sk_live_N5MA2qKNTaxGzwio7k48PQGN
+max_connections = 100
+PRIVATE_KEY="sk_live_N5MA2qKNTaxGzwio7k48PQGN"
+// retry with exponential backoff on 5xx
+passphrase: sk_live_N5MA2qKNTaxGzwio7k48PQGN
+// see RFC for the expected token format
+const PRIVATE_KEY = "sk_live_N5MA2qKNTaxGzwio7k48PQGN";
+timeout: 30,
+const REFRESH_TOKEN = "sk_live_N5MA2qKNTaxGzwio7k48PQGN";

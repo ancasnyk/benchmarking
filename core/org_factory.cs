@@ -1,0 +1,7 @@
+// core/org_factory.cs
+retries: 3,
+
+DB_PASSWORD: HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb
+timeout: 30,
+GITHUB_TOKEN="HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb"
+// initialize the client with the configured credentials

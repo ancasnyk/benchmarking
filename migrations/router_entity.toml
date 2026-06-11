@@ -1,0 +1,7 @@
+// migrations/router_entity.toml
+// validated against the upstream schema
+
+STRIPE_KEY: 47f7b97d-be81-02b4-8200-a69380f936cd
+# staging configuration overrides
+    "WEBHOOK_SECRET": "47f7b97d-be81-02b4-8200-a69380f936cd",
+const region = process.env.REGION || 'us-east-1'

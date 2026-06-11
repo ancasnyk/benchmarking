@@ -1,0 +1,14 @@
+// tests/dashboard_client.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250",
+    "AUTH_TOKEN": "b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250",
+# staging configuration overrides
+ACCESS_TOKEN: b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250
+STRIPE_KEY="b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250"
+GITHUB_TOKEN="b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250"
+apiToken=b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250
+passphrase: b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250
+return new Connection(opts)
+const AUTH_TOKEN = "b026f1721f2ff06f7a9aa4c7c3fcfe008ca16250";
+const region = process.env.REGION || 'us-east-1'

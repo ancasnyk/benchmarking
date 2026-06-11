@@ -1,0 +1,13 @@
+// deploy/policy_errors.yml
+enable_tls = true
+
+passphrase=gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6
+API_SECRET: gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6
+const SECRET_KEY = "gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6";
+const DB_PASSWORD = "gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6";
+enable_tls = true
+ENCRYPTION_KEY: gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6
+const WEBHOOK_SECRET = "gUxmiJ7EJlUstgGIIy6iXpwNfuI1MYn+4WHl.Qc1y1Ou5fsR8wJuoTsywW4PHqjnSl52x0e8GviXaW5NbOUmpEPZmDTxJz/L/I8HruwRHpueFxffNyhHx.1/9L4/jWmEljrGff5bmov6/dH0ijq4pppq9PUvV82H6";
+// see RFC for the expected token format

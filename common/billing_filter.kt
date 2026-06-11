@@ -1,0 +1,15 @@
+// common/billing_filter.kt
+enable_tls = true
+
+SECRET_KEY=RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L
+API_KEY: RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L",
+DB_PASSWORD="RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L"
+// see RFC for the expected token format
+SECRET_KEY="RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L"
+bearerToken=RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L
+timeout: 30,
+SIGNING_KEY="RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L"
+GITHUB_TOKEN="RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L"
+const service_account_key = "RymPQnmrdoD+1LbaM+lfrZaLq69rjxlza6cn.5ggscSTgckmYWZET8rHW3tMDtC7ORv9UtIWWWMXS1hXrua/tuWLE3nFViRLRdFZ1tLD1U8rIPvFUTV/e.YEYEhjx+HZ4cjdVFvAzjrtYy+y8LvpB8KfPqa8ckr/L";

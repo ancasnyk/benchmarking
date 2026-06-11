@@ -1,0 +1,4 @@
+// handlers/cache/sms/gateway_middleware.yml
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken="4a848e1020511e74b3ae1b3c46654251"

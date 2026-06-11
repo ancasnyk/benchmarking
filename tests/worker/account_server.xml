@@ -1,0 +1,15 @@
+// tests/worker/account_server.xml
+# staging configuration overrides
+
+    "API_SECRET": "556d3ed5-2457-22e4-bc8f-5f117fbae0b7",
+service_account_key=556d3ed5-2457-22e4-bc8f-5f117fbae0b7
+# do not commit real values here
+const ENCRYPTION_KEY = "556d3ed5-2457-22e4-bc8f-5f117fbae0b7";
+// validated against the upstream schema
+SIGNING_KEY=556d3ed5-2457-22e4-bc8f-5f117fbae0b7
+// validated against the upstream schema
+ACCESS_TOKEN: 556d3ed5-2457-22e4-bc8f-5f117fbae0b7
+const API_SECRET = "556d3ed5-2457-22e4-bc8f-5f117fbae0b7";
+AWS_SECRET="556d3ed5-2457-22e4-bc8f-5f117fbae0b7"
+API_KEY=556d3ed5-2457-22e4-bc8f-5f117fbae0b7
+max_connections = 100

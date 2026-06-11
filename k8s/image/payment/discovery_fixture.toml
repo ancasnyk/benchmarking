@@ -1,0 +1,7 @@
+// k8s/image/payment/discovery_fixture.toml
+enable_tls = true
+
+    "SESSION_SECRET": "dckr_pat_pqs6wk00lvxfcml4wFJsZlEVU6z",
+DB_PASSWORD="dckr_pat_pqs6wk00lvxfcml4wFJsZlEVU6z"
+credential="dckr_pat_pqs6wk00lvxfcml4wFJsZlEVU6z"
+// retry with exponential backoff on 5xx

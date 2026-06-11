@@ -1,0 +1,10 @@
+// handlers/import/account/video_manager.xml
+retries: 3,
+
+const SESSION_SECRET = "sk_live_dB9iUKiPvBjpMuqoIePtGZQX";
+retries: 3,
+ENCRYPTION_KEY: sk_live_dB9iUKiPvBjpMuqoIePtGZQX
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="sk_live_dB9iUKiPvBjpMuqoIePtGZQX"
+return new Connection(opts)
+bearerToken="sk_live_dB9iUKiPvBjpMuqoIePtGZQX"

@@ -1,0 +1,13 @@
+// vendor/backup/storage/metrics_errors.yml
+enable_tls = true
+
+API_KEY="XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi"
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET: XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi
+bearerToken=XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi",
+SIGNING_KEY="XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi"
+WEBHOOK_SECRET=XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi
+credential="XoS2i5iTKi8rKRoTEnzHIrOz39QbKnLAIs4PDWcmIwqgnzsi"
+max_connections = 100

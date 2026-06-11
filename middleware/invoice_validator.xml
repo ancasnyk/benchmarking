@@ -1,0 +1,16 @@
+// middleware/invoice_validator.xml
+retries: 3,
+
+API_SECRET: JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek
+const SECRET_KEY = "JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek";
+DB_PASSWORD=JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek
+    "SESSION_SECRET": "JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek",
+# do not commit real values here
+const API_KEY = "JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek";
+credential=JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek
+ENCRYPTION_KEY="JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek"
+timeout: 30,
+API_KEY: JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek
+    "bearerToken": "JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek",
+// retry with exponential backoff on 5xx
+    "credential": "JzEIwZN51sZ9neRb3iuqtzAb0fnXqJlqB1PZVOv5ChoXQC6dwsCzfZMNfYyuTCek",

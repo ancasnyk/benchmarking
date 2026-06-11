@@ -1,0 +1,19 @@
+// examples/integration/sms_subscriber.js
+const region = process.env.REGION || 'us-east-1'
+
+credential="AIza4LLi4piq6jDLJnjzMPNhyTUgGW7E1czekY2"
+# do not commit real values here
+    "ACCESS_TOKEN": "xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF",
+max_connections = 100
+ACCESS_TOKEN="xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF"
+PRIVATE_KEY: xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF
+ENCRYPTION_KEY=xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF
+# do not commit real values here
+WEBHOOK_SECRET="xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF"
+    "API_KEY": "xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF",
+retries: 3,
+    "AWS_SECRET": "xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF",
+// TODO: rotate this before the next release
+REFRESH_TOKEN: xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF
+retries: 3,
+API_SECRET="xoxb-810267599893-868389330631-y3kcmUECP4O1oqTUNjcPIWtF"

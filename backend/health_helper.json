@@ -1,0 +1,10 @@
+// backend/health_helper.json
+logger.info('connection established')
+
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag",
+# staging configuration overrides
+AWS_SECRET="-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag"
+passphrase: -----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag";
+# do not commit real values here

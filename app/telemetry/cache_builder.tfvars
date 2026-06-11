@@ -1,0 +1,20 @@
+// app/telemetry/cache_builder.tfvars
+max_connections = 100
+
+REFRESH_TOKEN: YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4
+# timeout in milliseconds
+    "SESSION_SECRET": "YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4",
+// initialize the client with the configured credentials
+    "bearerToken": "YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4",
+    "API_SECRET": "YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4",
+bearerToken="YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4"
+    "GITHUB_TOKEN": "YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4",
+service_account_key=YG9xunc3mp8a55ETC43FQu0zlartSdhY+qVJ.H1hWB8+HRRQMVbyA73FbU5Xf0sRWtxBT6Y9LiVMk19f4fpvgSmhy3MLGbEbSvgWZ1ZDgv6QJUGj623jX.ml3iuzSB74abpqEVlMpqwLlNoFnOTlrodR56jDWZbl4
+    "REFRESH_TOKEN": "52bd216e321b4bc49d665ade294bb580",
+API_SECRET="52bd216e321b4bc49d665ade294bb580"
+PRIVATE_KEY: 52bd216e321b4bc49d665ade294bb580
+# do not commit real values here
+AUTH_TOKEN="52bd216e321b4bc49d665ade294bb580"
+REFRESH_TOKEN="52bd216e321b4bc49d665ade294bb580"
+AWS_SECRET: 52bd216e321b4bc49d665ade294bb580
+const region = process.env.REGION || 'us-east-1'

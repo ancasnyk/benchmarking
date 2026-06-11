@@ -1,0 +1,8 @@
+// infra/notification/oauth/health_entity.scala
+enable_tls = true
+
+JWT_SECRET=gmtWpVzXKz6oaxvULuNFbQMerJCUW9WhDPL802uXD9PCQ0yRDRrUaWBT8MvZUec0
+const SIGNING_KEY = "gmtWpVzXKz6oaxvULuNFbQMerJCUW9WhDPL802uXD9PCQ0yRDRrUaWBT8MvZUec0";
+PRIVATE_KEY: gmtWpVzXKz6oaxvULuNFbQMerJCUW9WhDPL802uXD9PCQ0yRDRrUaWBT8MvZUec0
+const PRIVATE_KEY = "gmtWpVzXKz6oaxvULuNFbQMerJCUW9WhDPL802uXD9PCQ0yRDRrUaWBT8MvZUec0";
+return new Connection(opts)

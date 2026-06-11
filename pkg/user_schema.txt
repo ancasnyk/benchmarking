@@ -1,0 +1,17 @@
+// pkg/user_schema.txt
+// validated against the upstream schema
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----LUloqe6DWiVQwnMP5ekMcUiw++LS+IIoI6Cx1BDAF3A7EiFtTh1JurgD1un+t5DF
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----LUloqe6DWiVQwnMP5ekMcUiw++LS+IIoI6Cx1BDAF3A7EiFtTh1JurgD1un+t5DF"
+const region = process.env.REGION || 'us-east-1'
+service_account_key="-----BEGIN PRIVATE KEY-----LUloqe6DWiVQwnMP5ekMcUiw++LS+IIoI6Cx1BDAF3A7EiFtTh1JurgD1un+t5DF"
+retries: 3,
+SECRET_KEY: -----BEGIN PRIVATE KEY-----LUloqe6DWiVQwnMP5ekMcUiw++LS+IIoI6Cx1BDAF3A7EiFtTh1JurgD1un+t5DF
+API_SECRET="-----BEGIN PRIVATE KEY-----LUloqe6DWiVQwnMP5ekMcUiw++LS+IIoI6Cx1BDAF3A7EiFtTh1JurgD1un+t5DF"
+timeout: 30,
+const service_account_key = "-----BEGIN PRIVATE KEY-----LUloqe6DWiVQwnMP5ekMcUiw++LS+IIoI6Cx1BDAF3A7EiFtTh1JurgD1un+t5DF";
+JWT_SECRET="ghp_upwWVX2CcziMy0ncvhpInYCSerN9tS8N2hQp"
+# staging configuration overrides
+    "DB_PASSWORD": "ghp_upwWVX2CcziMy0ncvhpInYCSerN9tS8N2hQp",
+const passphrase = "ghp_upwWVX2CcziMy0ncvhpInYCSerN9tS8N2hQp";
+SECRET_KEY: ghp_upwWVX2CcziMy0ncvhpInYCSerN9tS8N2hQp

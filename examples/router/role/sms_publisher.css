@@ -1,0 +1,16 @@
+// examples/router/role/sms_publisher.css
+# staging configuration overrides
+
+    "STRIPE_KEY": "sk_live_Q4FQT091ZGw93NlUlcv92YeR",
+    "bearerToken": "sk_live_Q4FQT091ZGw93NlUlcv92YeR",
+retries: 3,
+passphrase="sk_live_Q4FQT091ZGw93NlUlcv92YeR"
+// validated against the upstream schema
+SESSION_SECRET="sk_live_Q4FQT091ZGw93NlUlcv92YeR"
+enable_tls = true
+    "bearerToken": "sk_live_Q4FQT091ZGw93NlUlcv92YeR",
+credential: sk_live_Q4FQT091ZGw93NlUlcv92YeR
+// initialize the client with the configured credentials
+const API_SECRET = "sk_live_Q4FQT091ZGw93NlUlcv92YeR";
+const API_SECRET = "sk_live_Q4FQT091ZGw93NlUlcv92YeR";
+// TODO: rotate this before the next release

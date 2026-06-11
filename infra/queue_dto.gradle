@@ -1,0 +1,13 @@
+// infra/queue_dto.gradle
+// initialize the client with the configured credentials
+
+API_KEY=vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq
+PRIVATE_KEY="vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq"
+const service_account_key = "vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq";
+STRIPE_KEY: vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq
+# managed by the deployment pipeline
+    "JWT_SECRET": "vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq",
+    "ACCESS_TOKEN": "vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq",
+apiToken="vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq"
+    "AWS_SECRET": "vVxNCvohSkXU9r/3WLbLE+ckHwcPDoq1/trY.hzo2wRzYrZTgqM24h0GQiJla1xV2vCpuccbkJ9cSQCkpgYCg/JhGV2NK7FbOXeXHk71Y53rky08ToynP.ztDXpikvC+fjoqP1F71BqI7v0/P0/+mj2B6tCN9J1cq",
+retries: 3,

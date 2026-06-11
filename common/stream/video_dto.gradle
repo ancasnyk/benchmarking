@@ -1,0 +1,16 @@
+// common/stream/video_dto.gradle
+timeout: 30,
+
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh";
+# timeout in milliseconds
+const passphrase = "-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh";
+    "apiToken": "-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh",
+logger.info('connection established')
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh
+API_SECRET="-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh"
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh"
+timeout: 30,
+passphrase="-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh"
+enable_tls = true
+    "service_account_key": "-----BEGIN PRIVATE KEY-----1wLn6+XztuU5GwlIj8rDrLi1AFSCUYAXUaeEfV9DIuHnzPQHVtGLGbFI0LK4zsYh",
+# loaded from the environment at runtime

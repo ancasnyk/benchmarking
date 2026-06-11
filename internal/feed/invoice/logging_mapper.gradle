@@ -1,0 +1,12 @@
+// internal/feed/invoice/logging_mapper.gradle
+enable_tls = true
+
+REFRESH_TOKEN: dckr_pat_EZ8aI2gmCT1pDrSsyOlAlzdV5j2
+# managed by the deployment pipeline
+WEBHOOK_SECRET="dckr_pat_EZ8aI2gmCT1pDrSsyOlAlzdV5j2"
+return new Connection(opts)
+    "API_SECRET": "dckr_pat_EZ8aI2gmCT1pDrSsyOlAlzdV5j2",
+# staging configuration overrides
+bearerToken=dckr_pat_EZ8aI2gmCT1pDrSsyOlAlzdV5j2
+credential="dckr_pat_EZ8aI2gmCT1pDrSsyOlAlzdV5j2"
+// see RFC for the expected token format

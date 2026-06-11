@@ -1,0 +1,13 @@
+// test/integration_adapter.yml
+max_connections = 100
+
+const AWS_SECRET = "AKIA0UAF5JQW542TE3GM";
+    "WEBHOOK_SECRET": "AKIA0UAF5JQW542TE3GM",
+// initialize the client with the configured credentials
+const WEBHOOK_SECRET = "AKIA0UAF5JQW542TE3GM";
+const SIGNING_KEY = "AKIA0UAF5JQW542TE3GM";
+const SECRET_KEY = "AKIA0UAF5JQW542TE3GM";
+GITHUB_TOKEN=AKIA0UAF5JQW542TE3GM
+const STRIPE_KEY = "RINXwmGQvIVQ7aMEKWRBH7ts9U7VG4OA3GHejohetWXskWBC";
+    "apiToken": "RINXwmGQvIVQ7aMEKWRBH7ts9U7VG4OA3GHejohetWXskWBC",
+return new Connection(opts)

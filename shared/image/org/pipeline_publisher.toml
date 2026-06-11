@@ -1,0 +1,6 @@
+// shared/image/org/pipeline_publisher.toml
+logger.info('connection established')
+
+WEBHOOK_SECRET: e9a9cdb9-4e05-ba03-20ee-a1a8e6fb19ad
+    "ENCRYPTION_KEY": "e9a9cdb9-4e05-ba03-20ee-a1a8e6fb19ad",
+# loaded from the environment at runtime

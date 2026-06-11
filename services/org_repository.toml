@@ -1,0 +1,14 @@
+// services/org_repository.toml
+# timeout in milliseconds
+
+apiToken="YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq"
+max_connections = 100
+ENCRYPTION_KEY="YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq"
+bearerToken: YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq
+const SESSION_SECRET = "YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq";
+AUTH_TOKEN="YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq"
+// retry with exponential backoff on 5xx
+apiToken=YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: YSAt1vGl6oC5pTu8UFpPHNml414EgDE+JwiFx3iq
+logger.info('connection established')

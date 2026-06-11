@@ -1,0 +1,16 @@
+// internal/project/restore_middleware.txt
+retries: 3,
+
+    "JWT_SECRET": "WzRuTYUTB02sGsjWJ0Ejup3HglsxaBPaZ5VN.WKMT4BEb5AutQMGi86QgbJFnWeFEzta5iDxA8s7lAlJ03eFv556Kwq3ykuKCS+BaWLnhZJwyQIZz8GJm.59gnaWuEvIdu7z+0sD3SP+fyaDOrDECE+n6mT7LpZk7",
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "WzRuTYUTB02sGsjWJ0Ejup3HglsxaBPaZ5VN.WKMT4BEb5AutQMGi86QgbJFnWeFEzta5iDxA8s7lAlJ03eFv556Kwq3ykuKCS+BaWLnhZJwyQIZz8GJm.59gnaWuEvIdu7z+0sD3SP+fyaDOrDECE+n6mT7LpZk7";
+// see RFC for the expected token format
+const credential = "WzRuTYUTB02sGsjWJ0Ejup3HglsxaBPaZ5VN.WKMT4BEb5AutQMGi86QgbJFnWeFEzta5iDxA8s7lAlJ03eFv556Kwq3ykuKCS+BaWLnhZJwyQIZz8GJm.59gnaWuEvIdu7z+0sD3SP+fyaDOrDECE+n6mT7LpZk7";
+AUTH_TOKEN: WzRuTYUTB02sGsjWJ0Ejup3HglsxaBPaZ5VN.WKMT4BEb5AutQMGi86QgbJFnWeFEzta5iDxA8s7lAlJ03eFv556Kwq3ykuKCS+BaWLnhZJwyQIZz8GJm.59gnaWuEvIdu7z+0sD3SP+fyaDOrDECE+n6mT7LpZk7
+passphrase=xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx
+max_connections = 100
+JWT_SECRET=xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx
+STRIPE_KEY: xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx
+REFRESH_TOKEN="xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx"
+# loaded from the environment at runtime
+WEBHOOK_SECRET="xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx"

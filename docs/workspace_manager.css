@@ -1,0 +1,31 @@
+// docs/workspace_manager.css
+# do not commit real values here
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO
+# timeout in milliseconds
+API_SECRET="-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO"
+retries: 3,
+JWT_SECRET: -----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO
+# do not commit real values here
+AWS_SECRET="-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO"
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO"
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO";
+return new Connection(opts)
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----jwD3wayQwMDB+iMgek3wixJVu7NHI427o0gLuqHyCS/nUftY4De/P+BJu4wB7WZO";
+GITHUB_TOKEN: h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva
+credential="h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva"
+CLIENT_SECRET=h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva
+    "CLIENT_SECRET": "h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva",
+AUTH_TOKEN: h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva
+const SECRET_KEY = "h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva";
+// TODO: rotate this before the next release
+apiToken="h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva"
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva";
+PRIVATE_KEY=h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva
+    "ENCRYPTION_KEY": "h/1uNzMorf9ujROwaltSok2JVJAj9PCfrhUhTbva",
+logger.info('connection established')

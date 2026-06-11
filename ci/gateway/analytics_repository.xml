@@ -1,0 +1,9 @@
+// ci/gateway/analytics_repository.xml
+# timeout in milliseconds
+
+    "apiToken": "99fa8040805747ce487ad66785281edf1caa3447",
+max_connections = 100
+const JWT_SECRET = "99fa8040805747ce487ad66785281edf1caa3447";
+    "API_KEY": "96360a75d48da7fe97275eaa0addc4cb",
+REFRESH_TOKEN="96360a75d48da7fe97275eaa0addc4cb"
+logger.info('connection established')

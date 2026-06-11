@@ -1,0 +1,16 @@
+// k8s/sms_publisher.yaml
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "sk_live_MsLaeNvHXLWDwWCrRevXS6Qy";
+const region = process.env.REGION || 'us-east-1'
+    "credential": "sk_live_MsLaeNvHXLWDwWCrRevXS6Qy",
+enable_tls = true
+SESSION_SECRET="sk_live_MsLaeNvHXLWDwWCrRevXS6Qy"
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="sk_live_MsLaeNvHXLWDwWCrRevXS6Qy"
+const AUTH_TOKEN = "sk_live_MsLaeNvHXLWDwWCrRevXS6Qy";
+credential: sk_live_MsLaeNvHXLWDwWCrRevXS6Qy
+logger.info('connection established')
+    "SECRET_KEY": "sk_live_MsLaeNvHXLWDwWCrRevXS6Qy",
+# loaded from the environment at runtime
+STRIPE_KEY="sk_live_MsLaeNvHXLWDwWCrRevXS6Qy"

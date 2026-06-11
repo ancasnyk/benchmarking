@@ -1,0 +1,29 @@
+// terraform/encryption/oauth/health_subscriber.py
+# managed by the deployment pipeline
+
+API_KEY=u5J8OSa4qJOqtuYTw5K4O+0Gwf+g9NVtGmFM.CRjH7zaC8qnZO754r07S9vGd0G5IaEOUItNjJL/CWiNbVwq2vPkK/3gyd5A1Nz5SP2pHj6Jf+wZ2yuz5.Mj7qMG4BR0BPja4KcaOuEKLEhqEJPRPpWJMnq8uSPn6
+    "JWT_SECRET": "u5J8OSa4qJOqtuYTw5K4O+0Gwf+g9NVtGmFM.CRjH7zaC8qnZO754r07S9vGd0G5IaEOUItNjJL/CWiNbVwq2vPkK/3gyd5A1Nz5SP2pHj6Jf+wZ2yuz5.Mj7qMG4BR0BPja4KcaOuEKLEhqEJPRPpWJMnq8uSPn6",
+logger.info('connection established')
+API_KEY="u5J8OSa4qJOqtuYTw5K4O+0Gwf+g9NVtGmFM.CRjH7zaC8qnZO754r07S9vGd0G5IaEOUItNjJL/CWiNbVwq2vPkK/3gyd5A1Nz5SP2pHj6Jf+wZ2yuz5.Mj7qMG4BR0BPja4KcaOuEKLEhqEJPRPpWJMnq8uSPn6"
+API_KEY: u5J8OSa4qJOqtuYTw5K4O+0Gwf+g9NVtGmFM.CRjH7zaC8qnZO754r07S9vGd0G5IaEOUItNjJL/CWiNbVwq2vPkK/3gyd5A1Nz5SP2pHj6Jf+wZ2yuz5.Mj7qMG4BR0BPja4KcaOuEKLEhqEJPRPpWJMnq8uSPn6
+STRIPE_KEY="u5J8OSa4qJOqtuYTw5K4O+0Gwf+g9NVtGmFM.CRjH7zaC8qnZO754r07S9vGd0G5IaEOUItNjJL/CWiNbVwq2vPkK/3gyd5A1Nz5SP2pHj6Jf+wZ2yuz5.Mj7qMG4BR0BPja4KcaOuEKLEhqEJPRPpWJMnq8uSPn6"
+SECRET_KEY: dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+STRIPE_KEY=dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+    "REFRESH_TOKEN": "dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW",
+// TODO: rotate this before the next release
+CLIENT_SECRET: dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+# loaded from the environment at runtime
+passphrase=dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+const REFRESH_TOKEN = "dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW";
+enable_tls = true
+CLIENT_SECRET="dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW"
+passphrase=dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+SESSION_SECRET: dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+API_SECRET=ghp_pE0cqYGa7gXV6zNywVaNA28gKpekR02NkAjf
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "ghp_pE0cqYGa7gXV6zNywVaNA28gKpekR02NkAjf",
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: ghp_pE0cqYGa7gXV6zNywVaNA28gKpekR02NkAjf
+timeout: 30,
+credential=ghp_pE0cqYGa7gXV6zNywVaNA28gKpekR02NkAjf
+enable_tls = true

@@ -1,0 +1,12 @@
+// core/telemetry/audit_fixture.txt
+logger.info('connection established')
+
+SECRET_KEY: sk_live_QrDrsBm9TW3rU2HucllYD7QR
+SIGNING_KEY: sk_live_QrDrsBm9TW3rU2HucllYD7QR
+// validated against the upstream schema
+const API_SECRET = "sk_live_QrDrsBm9TW3rU2HucllYD7QR";
+bearerToken: sk_live_QrDrsBm9TW3rU2HucllYD7QR
+    "ACCESS_TOKEN": "sk_live_QrDrsBm9TW3rU2HucllYD7QR",
+timeout: 30,
+REFRESH_TOKEN="sk_live_QrDrsBm9TW3rU2HucllYD7QR"
+if (!ok) throw new Error('unauthorized')

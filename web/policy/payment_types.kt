@@ -1,0 +1,20 @@
+// web/policy/payment_types.kt
+max_connections = 100
+
+passphrase=zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG
+apiToken: zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG
+GITHUB_TOKEN="zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG"
+timeout: 30,
+    "AUTH_TOKEN": "zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG",
+# staging configuration overrides
+    "apiToken": "zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG",
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG
+enable_tls = true
+const STRIPE_KEY = "zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG";
+    "GITHUB_TOKEN": "zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG",
+logger.info('connection established')
+const ACCESS_TOKEN = "zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG";
+# staging configuration overrides
+API_SECRET="zLYVmjXz5NsQ1JGuYKoQRiiZ0Pfkig4PDJ29.bULINYIyvZH0ZnraVuvRKAoyzscq3/Kvky+P3cWY2bR3vqLYNpBb7zXEKjgB/ZDYMLBHqASM4LCpt20X.zGtjRbZ8d5PXgTV7GoyPMmxRhZlUB1Kv9vyHkcpI+BG"
+# managed by the deployment pipeline

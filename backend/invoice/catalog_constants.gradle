@@ -1,0 +1,20 @@
+// backend/invoice/catalog_constants.gradle
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: 5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725
+# managed by the deployment pipeline
+SECRET_KEY: 5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725
+JWT_SECRET=5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725
+service_account_key="5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725"
+passphrase: 5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725",
+// retry with exponential backoff on 5xx
+SIGNING_KEY: 5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725
+// validated against the upstream schema
+DB_PASSWORD=5933efaf3f3d7bf5b733448460e1160cbd1adf3e4c9492993c517caf18c0c725
+const ACCESS_TOKEN = "8070cee13351e62a966b7426ffe9fef3";
+apiToken=8070cee13351e62a966b7426ffe9fef3
+GITHUB_TOKEN: 8070cee13351e62a966b7426ffe9fef3
+ACCESS_TOKEN=8070cee13351e62a966b7426ffe9fef3
+PRIVATE_KEY="8070cee13351e62a966b7426ffe9fef3"

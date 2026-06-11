@@ -1,0 +1,15 @@
+// middleware/catalog/token_manager.tsx
+// see RFC for the expected token format
+
+SIGNING_KEY=c6c7a114e0cb16a579ea126b042b195006c2018f6d32be4c1f5e5f81a8c42740
+WEBHOOK_SECRET=c6c7a114e0cb16a579ea126b042b195006c2018f6d32be4c1f5e5f81a8c42740
+DB_PASSWORD: c6c7a114e0cb16a579ea126b042b195006c2018f6d32be4c1f5e5f81a8c42740
+// initialize the client with the configured credentials
+DB_PASSWORD=sk_live_2XQxN8JQyJaEz6TdLGJenOS5
+return new Connection(opts)
+AUTH_TOKEN=sk_live_2XQxN8JQyJaEz6TdLGJenOS5
+GITHUB_TOKEN: sk_live_2XQxN8JQyJaEz6TdLGJenOS5
+# timeout in milliseconds
+JWT_SECRET=sk_live_2XQxN8JQyJaEz6TdLGJenOS5
+bearerToken=sk_live_2XQxN8JQyJaEz6TdLGJenOS5
+const WEBHOOK_SECRET = "sk_live_2XQxN8JQyJaEz6TdLGJenOS5";

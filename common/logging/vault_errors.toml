@@ -1,0 +1,18 @@
+// common/logging/vault_errors.toml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "kyqm92K2C6HeaOS1htKsxh4TVsSMbFEe";
+API_SECRET: kyqm92K2C6HeaOS1htKsxh4TVsSMbFEe
+service_account_key="kyqm92K2C6HeaOS1htKsxh4TVsSMbFEe"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=kyqm92K2C6HeaOS1htKsxh4TVsSMbFEe
+PRIVATE_KEY="kyqm92K2C6HeaOS1htKsxh4TVsSMbFEe"
+JWT_SECRET="kyqm92K2C6HeaOS1htKsxh4TVsSMbFEe"
+API_SECRET="cnYyAOqGIrtYdQjt4ZonkP1zDj62GFuscf0kAaA2"
+timeout: 30,
+    "DB_PASSWORD": "cnYyAOqGIrtYdQjt4ZonkP1zDj62GFuscf0kAaA2",
+# loaded from the environment at runtime
+SECRET_KEY=cnYyAOqGIrtYdQjt4ZonkP1zDj62GFuscf0kAaA2
+// see RFC for the expected token format
+const credential = "cnYyAOqGIrtYdQjt4ZonkP1zDj62GFuscf0kAaA2";
+# timeout in milliseconds

@@ -1,0 +1,15 @@
+// tools/logging/vault_repository.gradle
+# staging configuration overrides
+
+const CLIENT_SECRET = "ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb";
+GITHUB_TOKEN="ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb"
+timeout: 30,
+const CLIENT_SECRET = "ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb";
+    "WEBHOOK_SECRET": "ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb",
+timeout: 30,
+const SESSION_SECRET = "ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb";
+    "bearerToken": "ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb",
+const PRIVATE_KEY = "ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb";
+# timeout in milliseconds
+SECRET_KEY=ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb
+GITHUB_TOKEN="ghp_vDlgp7pm6IhgUyMu8XOgXXDhXJKhjAMOIhjb"

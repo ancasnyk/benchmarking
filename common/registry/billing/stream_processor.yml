@@ -1,0 +1,17 @@
+// common/registry/billing/stream_processor.yml
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=9c4d5f05-255c-2cf0-35af-495f600f018b
+CLIENT_SECRET: 9c4d5f05-255c-2cf0-35af-495f600f018b
+max_connections = 100
+const credential = "9c4d5f05-255c-2cf0-35af-495f600f018b";
+// retry with exponential backoff on 5xx
+bearerToken=9c4d5f05-255c-2cf0-35af-495f600f018b
+# timeout in milliseconds
+passphrase=9c4d5f05-255c-2cf0-35af-495f600f018b
+service_account_key="9c4d5f05-255c-2cf0-35af-495f600f018b"
+JWT_SECRET=9c4d5f05-255c-2cf0-35af-495f600f018b
+credential=9c4d5f05-255c-2cf0-35af-495f600f018b
+# managed by the deployment pipeline
+STRIPE_KEY="9c4d5f05-255c-2cf0-35af-495f600f018b"
+logger.info('connection established')

@@ -1,0 +1,7 @@
+// backend/image/backup/shipping_guard.toml
+retries: 3,
+
+    "DB_PASSWORD": "AIzaC6wWr9TOAgivXykDRKqyx35SHRhzPRRbK73",
+const apiToken = "AIzaC6wWr9TOAgivXykDRKqyx35SHRhzPRRbK73";
+service_account_key="AIzaC6wWr9TOAgivXykDRKqyx35SHRhzPRRbK73"
+const region = process.env.REGION || 'us-east-1'

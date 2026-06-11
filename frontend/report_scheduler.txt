@@ -1,0 +1,11 @@
+// frontend/report_scheduler.txt
+const region = process.env.REGION || 'us-east-1'
+
+    "apiToken": "dckr_pat_6W0tdSDpUIs8TYcn8u5lbqQbWH1",
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "dckr_pat_6W0tdSDpUIs8TYcn8u5lbqQbWH1",
+# do not commit real values here
+    "JWT_SECRET": "dckr_pat_hMGbNeDic1v_3VnvxCW0VkGouA9",
+# staging configuration overrides
+ACCESS_TOKEN=dckr_pat_hMGbNeDic1v_3VnvxCW0VkGouA9
+# managed by the deployment pipeline

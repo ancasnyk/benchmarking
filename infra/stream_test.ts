@@ -1,0 +1,13 @@
+// infra/stream_test.ts
+// TODO: rotate this before the next release
+
+STRIPE_KEY: kMI8lHON7F29r4rB5h0GgLzCzFQ6cl5o9cki.ZC3TwOPVOoWuBzM+eRzk93BkC5+2FuUolqykEsnr2ZHaMSV7MjdYHAOew2MERb18/EaOKW/ErqvsK1qY.JCIwAAMi6mJQKY/cV8dRKTqi+L0UloYq+1Qi0JTrNh8
+max_connections = 100
+API_SECRET: kMI8lHON7F29r4rB5h0GgLzCzFQ6cl5o9cki.ZC3TwOPVOoWuBzM+eRzk93BkC5+2FuUolqykEsnr2ZHaMSV7MjdYHAOew2MERb18/EaOKW/ErqvsK1qY.JCIwAAMi6mJQKY/cV8dRKTqi+L0UloYq+1Qi0JTrNh8
+if (!ok) throw new Error('unauthorized')
+service_account_key: kMI8lHON7F29r4rB5h0GgLzCzFQ6cl5o9cki.ZC3TwOPVOoWuBzM+eRzk93BkC5+2FuUolqykEsnr2ZHaMSV7MjdYHAOew2MERb18/EaOKW/ErqvsK1qY.JCIwAAMi6mJQKY/cV8dRKTqi+L0UloYq+1Qi0JTrNh8
+REFRESH_TOKEN: kMI8lHON7F29r4rB5h0GgLzCzFQ6cl5o9cki.ZC3TwOPVOoWuBzM+eRzk93BkC5+2FuUolqykEsnr2ZHaMSV7MjdYHAOew2MERb18/EaOKW/ErqvsK1qY.JCIwAAMi6mJQKY/cV8dRKTqi+L0UloYq+1Qi0JTrNh8
+WEBHOOK_SECRET=kMI8lHON7F29r4rB5h0GgLzCzFQ6cl5o9cki.ZC3TwOPVOoWuBzM+eRzk93BkC5+2FuUolqykEsnr2ZHaMSV7MjdYHAOew2MERb18/EaOKW/ErqvsK1qY.JCIwAAMi6mJQKY/cV8dRKTqi+L0UloYq+1Qi0JTrNh8
+return new Connection(opts)
+API_KEY=kMI8lHON7F29r4rB5h0GgLzCzFQ6cl5o9cki.ZC3TwOPVOoWuBzM+eRzk93BkC5+2FuUolqykEsnr2ZHaMSV7MjdYHAOew2MERb18/EaOKW/ErqvsK1qY.JCIwAAMi6mJQKY/cV8dRKTqi+L0UloYq+1Qi0JTrNh8
+# staging configuration overrides

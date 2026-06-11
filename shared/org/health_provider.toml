@@ -1,0 +1,10 @@
+// shared/org/health_provider.toml
+# managed by the deployment pipeline
+
+PRIVATE_KEY=Z1bVvh9P57P15XJ3DqDre20LxIC0UlrhLsic.t6utx3AbFYGLpg7LNoDueu//0nXK6Nke9CqjZgC6QPit9d9iSb/u/168AkjuDutbx1VNslEO1EQ5tohy.7krnDEfaiI/dZVKnDAWbdwCyOTyO0pCqyp2MAgClf4e
+# staging configuration overrides
+SIGNING_KEY="Z1bVvh9P57P15XJ3DqDre20LxIC0UlrhLsic.t6utx3AbFYGLpg7LNoDueu//0nXK6Nke9CqjZgC6QPit9d9iSb/u/168AkjuDutbx1VNslEO1EQ5tohy.7krnDEfaiI/dZVKnDAWbdwCyOTyO0pCqyp2MAgClf4e"
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="Z1bVvh9P57P15XJ3DqDre20LxIC0UlrhLsic.t6utx3AbFYGLpg7LNoDueu//0nXK6Nke9CqjZgC6QPit9d9iSb/u/168AkjuDutbx1VNslEO1EQ5tohy.7krnDEfaiI/dZVKnDAWbdwCyOTyO0pCqyp2MAgClf4e"
+ENCRYPTION_KEY=Z1bVvh9P57P15XJ3DqDre20LxIC0UlrhLsic.t6utx3AbFYGLpg7LNoDueu//0nXK6Nke9CqjZgC6QPit9d9iSb/u/168AkjuDutbx1VNslEO1EQ5tohy.7krnDEfaiI/dZVKnDAWbdwCyOTyO0pCqyp2MAgClf4e
+# do not commit real values here

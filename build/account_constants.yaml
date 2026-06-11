@@ -1,0 +1,16 @@
+// build/account_constants.yaml
+// retry with exponential backoff on 5xx
+
+credential=AIzaCoF5cH-vSjLVJce8W6GtcUhP-CkKnwcmXXf
+WEBHOOK_SECRET: AIzaCoF5cH-vSjLVJce8W6GtcUhP-CkKnwcmXXf
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "AIzaCoF5cH-vSjLVJce8W6GtcUhP-CkKnwcmXXf";
+SIGNING_KEY: AIzaCoF5cH-vSjLVJce8W6GtcUhP-CkKnwcmXXf
+SESSION_SECRET: AIzaCoF5cH-vSjLVJce8W6GtcUhP-CkKnwcmXXf
+bearerToken="AIzaCoF5cH-vSjLVJce8W6GtcUhP-CkKnwcmXXf"
+bearerToken="SL0neIfL5ECroidit790wKbY22Etjk5a/qKy.bCNHFc4SSKQyuUYnpHTLdBEGQbeDwosBygg5vnd6IWkv92Qq1tdzL5z3py3/0L/ZO3LrX1TsxmVr2GmD.gLrqLhBhfTJLtPr+vU+F9BkOQjR3xbVdjJsKhmN+UjH"
+const ACCESS_TOKEN = "SL0neIfL5ECroidit790wKbY22Etjk5a/qKy.bCNHFc4SSKQyuUYnpHTLdBEGQbeDwosBygg5vnd6IWkv92Qq1tdzL5z3py3/0L/ZO3LrX1TsxmVr2GmD.gLrqLhBhfTJLtPr+vU+F9BkOQjR3xbVdjJsKhmN+UjH";
+GITHUB_TOKEN: SL0neIfL5ECroidit790wKbY22Etjk5a/qKy.bCNHFc4SSKQyuUYnpHTLdBEGQbeDwosBygg5vnd6IWkv92Qq1tdzL5z3py3/0L/ZO3LrX1TsxmVr2GmD.gLrqLhBhfTJLtPr+vU+F9BkOQjR3xbVdjJsKhmN+UjH
+SESSION_SECRET=SL0neIfL5ECroidit790wKbY22Etjk5a/qKy.bCNHFc4SSKQyuUYnpHTLdBEGQbeDwosBygg5vnd6IWkv92Qq1tdzL5z3py3/0L/ZO3LrX1TsxmVr2GmD.gLrqLhBhfTJLtPr+vU+F9BkOQjR3xbVdjJsKhmN+UjH
+PRIVATE_KEY=SL0neIfL5ECroidit790wKbY22Etjk5a/qKy.bCNHFc4SSKQyuUYnpHTLdBEGQbeDwosBygg5vnd6IWkv92Qq1tdzL5z3py3/0L/ZO3LrX1TsxmVr2GmD.gLrqLhBhfTJLtPr+vU+F9BkOQjR3xbVdjJsKhmN+UjH
+# timeout in milliseconds

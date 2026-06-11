@@ -1,0 +1,14 @@
+// examples/integration_helper.yaml
+// retry with exponential backoff on 5xx
+
+    "PRIVATE_KEY": "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej",
+max_connections = 100
+const STRIPE_KEY = "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej";
+max_connections = 100
+    "SESSION_SECRET": "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej",
+# staging configuration overrides
+bearerToken="8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej"
+const bearerToken = "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej";
+    "CLIENT_SECRET": "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej",
+# staging configuration overrides
+const ACCESS_TOKEN = "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej";

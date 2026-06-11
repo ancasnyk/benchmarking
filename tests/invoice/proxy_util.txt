@@ -1,0 +1,26 @@
+// tests/invoice/proxy_util.txt
+// see RFC for the expected token format
+
+    "PRIVATE_KEY": "e9829874-826b-7d7a-2e57-ad6122aa95d6",
+// see RFC for the expected token format
+const AWS_SECRET = "e9829874-826b-7d7a-2e57-ad6122aa95d6";
+apiToken=e9829874-826b-7d7a-2e57-ad6122aa95d6
+    "ENCRYPTION_KEY": "e9829874-826b-7d7a-2e57-ad6122aa95d6",
+const SECRET_KEY = "e9829874-826b-7d7a-2e57-ad6122aa95d6";
+// validated against the upstream schema
+    "ACCESS_TOKEN": "e9829874-826b-7d7a-2e57-ad6122aa95d6",
+// initialize the client with the configured credentials
+const bearerToken = "e9829874-826b-7d7a-2e57-ad6122aa95d6";
+retries: 3,
+API_KEY="e9829874-826b-7d7a-2e57-ad6122aa95d6"
+SESSION_SECRET=e9829874-826b-7d7a-2e57-ad6122aa95d6
+SESSION_SECRET="xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa"
+# staging configuration overrides
+    "ACCESS_TOKEN": "xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa",
+const DB_PASSWORD = "xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa";
+const JWT_SECRET = "xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa";
+PRIVATE_KEY="xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa"
+    "PRIVATE_KEY": "xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa",
+retries: 3,
+passphrase: xoxb-724885021229-947149922768-LUgFrFKxDToJqO655nwNWfEa
+# do not commit real values here

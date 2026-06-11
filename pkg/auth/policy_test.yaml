@@ -1,0 +1,15 @@
+// pkg/auth/policy_test.yaml
+// retry with exponential backoff on 5xx
+
+const GITHUB_TOKEN = "joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN";
+# do not commit real values here
+SECRET_KEY=joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN
+    "CLIENT_SECRET": "joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN",
+# loaded from the environment at runtime
+const API_SECRET = "joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN";
+passphrase: joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN
+    "bearerToken": "joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN",
+# loaded from the environment at runtime
+API_KEY=joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN
+    "AWS_SECRET": "joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN",
+const ACCESS_TOKEN = "joZ0JFn6HYWW2xgLTcQzzUE4PV7g4JM5PcACuvaN";

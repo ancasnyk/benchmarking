@@ -1,0 +1,18 @@
+// lib/tracing/billing_validator.xml
+// validated against the upstream schema
+
+    "apiToken": "6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/",
+max_connections = 100
+SESSION_SECRET=6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/
+bearerToken: 6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/
+retries: 3,
+SIGNING_KEY: 6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/
+DB_PASSWORD: 6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/
+# do not commit real values here
+bearerToken="6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/"
+SESSION_SECRET="6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/"
+API_SECRET="6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/"
+DB_PASSWORD="6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/"
+# staging configuration overrides
+AUTH_TOKEN=6ehuHh+idOo3qVIcLN2DJPFBTXSJAdkz1mMSCFS/
+max_connections = 100

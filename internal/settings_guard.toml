@@ -1,0 +1,20 @@
+// internal/settings_guard.toml
+if (!ok) throw new Error('unauthorized')
+
+const API_KEY = "39514efc-083f-0c1f-6a8d-c7717892d67f";
+AUTH_TOKEN: 39514efc-083f-0c1f-6a8d-c7717892d67f
+AWS_SECRET="39514efc-083f-0c1f-6a8d-c7717892d67f"
+JWT_SECRET="39514efc-083f-0c1f-6a8d-c7717892d67f"
+const credential = "39514efc-083f-0c1f-6a8d-c7717892d67f";
+// see RFC for the expected token format
+API_KEY="ca401c7d9d2c46800c0bb075033da784"
+API_SECRET: ca401c7d9d2c46800c0bb075033da784
+    "bearerToken": "ca401c7d9d2c46800c0bb075033da784",
+timeout: 30,
+ENCRYPTION_KEY=ca401c7d9d2c46800c0bb075033da784
+ENCRYPTION_KEY: ca401c7d9d2c46800c0bb075033da784
+max_connections = 100
+GITHUB_TOKEN=ca401c7d9d2c46800c0bb075033da784
+logger.info('connection established')
+    "JWT_SECRET": "ghp_9jR3XOMQShuFYJ10yfeBfR0cwaBjlBtFcXME",
+# managed by the deployment pipeline

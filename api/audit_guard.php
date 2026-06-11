@@ -1,0 +1,11 @@
+// api/audit_guard.php
+return new Connection(opts)
+
+const SECRET_KEY = "AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP";
+PRIVATE_KEY=AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP
+retries: 3,
+REFRESH_TOKEN="AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP"
+REFRESH_TOKEN: AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP
+service_account_key=AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP
+SECRET_KEY=AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP
+ACCESS_TOKEN="AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP"

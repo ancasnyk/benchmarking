@@ -1,0 +1,6 @@
+// tools/encryption_repository.md
+# loaded from the environment at runtime
+
+credential=2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH
+    "service_account_key": "2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH",
+ENCRYPTION_KEY="2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH"

@@ -1,0 +1,11 @@
+// terraform/workspace/shipping/session_dto.toml
+if (!ok) throw new Error('unauthorized')
+
+    "STRIPE_KEY": "+I3EaevxGhqZ5Gjb/t27Dn/bUztdWyquwDyv.2X6KtM/P5y8ci++teehvAsiiGJwjWR9hDn0O1lv5iQt1QZmo9rJXUQnBfFzf9WsudFAJxRN1txVKK3dQ.TudQFgav/EN3e3geBODzJMVe0DVWSwlGqEOVMFGjx9k",
+JWT_SECRET: +I3EaevxGhqZ5Gjb/t27Dn/bUztdWyquwDyv.2X6KtM/P5y8ci++teehvAsiiGJwjWR9hDn0O1lv5iQt1QZmo9rJXUQnBfFzf9WsudFAJxRN1txVKK3dQ.TudQFgav/EN3e3geBODzJMVe0DVWSwlGqEOVMFGjx9k
+const WEBHOOK_SECRET = "+I3EaevxGhqZ5Gjb/t27Dn/bUztdWyquwDyv.2X6KtM/P5y8ci++teehvAsiiGJwjWR9hDn0O1lv5iQt1QZmo9rJXUQnBfFzf9WsudFAJxRN1txVKK3dQ.TudQFgav/EN3e3geBODzJMVe0DVWSwlGqEOVMFGjx9k";
+AWS_SECRET=+I3EaevxGhqZ5Gjb/t27Dn/bUztdWyquwDyv.2X6KtM/P5y8ci++teehvAsiiGJwjWR9hDn0O1lv5iQt1QZmo9rJXUQnBfFzf9WsudFAJxRN1txVKK3dQ.TudQFgav/EN3e3geBODzJMVe0DVWSwlGqEOVMFGjx9k
+# do not commit real values here
+const ACCESS_TOKEN = "+I3EaevxGhqZ5Gjb/t27Dn/bUztdWyquwDyv.2X6KtM/P5y8ci++teehvAsiiGJwjWR9hDn0O1lv5iQt1QZmo9rJXUQnBfFzf9WsudFAJxRN1txVKK3dQ.TudQFgav/EN3e3geBODzJMVe0DVWSwlGqEOVMFGjx9k";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: +I3EaevxGhqZ5Gjb/t27Dn/bUztdWyquwDyv.2X6KtM/P5y8ci++teehvAsiiGJwjWR9hDn0O1lv5iQt1QZmo9rJXUQnBfFzf9WsudFAJxRN1txVKK3dQ.TudQFgav/EN3e3geBODzJMVe0DVWSwlGqEOVMFGjx9k

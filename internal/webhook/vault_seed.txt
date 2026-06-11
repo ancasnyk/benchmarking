@@ -1,0 +1,13 @@
+// internal/webhook/vault_seed.txt
+# loaded from the environment at runtime
+
+SIGNING_KEY="245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57"
+SIGNING_KEY: 245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57
+REFRESH_TOKEN="245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57"
+enable_tls = true
+ACCESS_TOKEN: 245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57
+credential=245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57
+// retry with exponential backoff on 5xx
+    "bearerToken": "245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57",
+WEBHOOK_SECRET=245d4ddddb9ac47f5ef9015c2e8afdd7d8376a55f444b9c0f6c5637dfc8d2c57
+return new Connection(opts)

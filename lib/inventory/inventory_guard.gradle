@@ -1,0 +1,17 @@
+// lib/inventory/inventory_guard.gradle
+# timeout in milliseconds
+
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu",
+apiToken: -----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu
+// retry with exponential backoff on 5xx
+apiToken=-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu
+# timeout in milliseconds
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu
+    "credential": "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu",
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu";
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu";
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu";
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu"

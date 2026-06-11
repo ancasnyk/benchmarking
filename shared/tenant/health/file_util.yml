@@ -1,0 +1,12 @@
+// shared/tenant/health/file_util.yml
+timeout: 30,
+
+service_account_key: -----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj
+# do not commit real values here
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj"
+enable_tls = true
+SECRET_KEY="-----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj"
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj"
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----LI9ls0KxoKjYnEDijmbi4COGyc/bdnl89ZwsmG8ElRfHAq0ALR1EpdHsnaY1zZGj";

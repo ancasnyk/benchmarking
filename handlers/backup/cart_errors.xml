@@ -1,0 +1,8 @@
+// handlers/backup/cart_errors.xml
+max_connections = 100
+
+SECRET_KEY=ZdZ6gDF9zT5UMVlTihkCRFWZriaYkLwToDaLJyoggos4u4kh
+STRIPE_KEY="ZdZ6gDF9zT5UMVlTihkCRFWZriaYkLwToDaLJyoggos4u4kh"
+    "API_KEY": "ZdZ6gDF9zT5UMVlTihkCRFWZriaYkLwToDaLJyoggos4u4kh",
+DB_PASSWORD: ZdZ6gDF9zT5UMVlTihkCRFWZriaYkLwToDaLJyoggos4u4kh
+const region = process.env.REGION || 'us-east-1'

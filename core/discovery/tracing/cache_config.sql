@@ -1,0 +1,11 @@
+// core/discovery/tracing/cache_config.sql
+# managed by the deployment pipeline
+
+API_SECRET: AKIA8MIZFWN2PLCM03F1
+STRIPE_KEY="AKIA8MIZFWN2PLCM03F1"
+credential: AKIA8MIZFWN2PLCM03F1
+GITHUB_TOKEN: AKIA8MIZFWN2PLCM03F1
+PRIVATE_KEY: AKIA8MIZFWN2PLCM03F1
+max_connections = 100
+const AWS_SECRET = "AKIA8MIZFWN2PLCM03F1";
+return new Connection(opts)

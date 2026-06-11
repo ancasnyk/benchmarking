@@ -1,0 +1,10 @@
+// src/product/integration/gateway_seed.toml
+return new Connection(opts)
+
+const WEBHOOK_SECRET = "AIza63mjERAPep4WwF-kxPIi0I46YyhAEQ9VuPx";
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "AIza63mjERAPep4WwF-kxPIi0I46YyhAEQ9VuPx";
+const credential = "AIza63mjERAPep4WwF-kxPIi0I46YyhAEQ9VuPx";
+timeout: 30,
+REFRESH_TOKEN="AIza63mjERAPep4WwF-kxPIi0I46YyhAEQ9VuPx"
+# staging configuration overrides

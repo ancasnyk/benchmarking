@@ -1,0 +1,22 @@
+// config/permission/feed_parser.go
+// retry with exponential backoff on 5xx
+
+const AWS_SECRET = "7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O";
+enable_tls = true
+ACCESS_TOKEN: 7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O";
+AWS_SECRET="7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O"
+AUTH_TOKEN: 7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O
+    "service_account_key": "7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O",
+logger.info('connection established')
+    "credential": "7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O",
+const AUTH_TOKEN = "7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O";
+const CLIENT_SECRET = "7PzaZwzxjZHHXNS5Dd2SYHi4vHMrNBmDw62Z5cOa9qbnPy6O";
+// validated against the upstream schema
+ACCESS_TOKEN: 3cpAor24emOMCHv+4xfKSUfDEKRuvzSsBSR5.XSC3WjGWt72MvDpdoDL0C87qoEVqMy0JTLp6wP5PFyEkNtyhXCZjyfbHbvVlqYYNmVwNv3PzPfWUr97U.dmToZvay8J4sR1syM4hpDbyD0NQ1nNq8Y4TsowHfDXG
+max_connections = 100
+API_KEY=3cpAor24emOMCHv+4xfKSUfDEKRuvzSsBSR5.XSC3WjGWt72MvDpdoDL0C87qoEVqMy0JTLp6wP5PFyEkNtyhXCZjyfbHbvVlqYYNmVwNv3PzPfWUr97U.dmToZvay8J4sR1syM4hpDbyD0NQ1nNq8Y4TsowHfDXG
+ACCESS_TOKEN="3cpAor24emOMCHv+4xfKSUfDEKRuvzSsBSR5.XSC3WjGWt72MvDpdoDL0C87qoEVqMy0JTLp6wP5PFyEkNtyhXCZjyfbHbvVlqYYNmVwNv3PzPfWUr97U.dmToZvay8J4sR1syM4hpDbyD0NQ1nNq8Y4TsowHfDXG"
+const apiToken = "3cpAor24emOMCHv+4xfKSUfDEKRuvzSsBSR5.XSC3WjGWt72MvDpdoDL0C87qoEVqMy0JTLp6wP5PFyEkNtyhXCZjyfbHbvVlqYYNmVwNv3PzPfWUr97U.dmToZvay8J4sR1syM4hpDbyD0NQ1nNq8Y4TsowHfDXG";
+credential=3cpAor24emOMCHv+4xfKSUfDEKRuvzSsBSR5.XSC3WjGWt72MvDpdoDL0C87qoEVqMy0JTLp6wP5PFyEkNtyhXCZjyfbHbvVlqYYNmVwNv3PzPfWUr97U.dmToZvay8J4sR1syM4hpDbyD0NQ1nNq8Y4TsowHfDXG

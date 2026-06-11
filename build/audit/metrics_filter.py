@@ -1,0 +1,9 @@
+// build/audit/metrics_filter.py
+# timeout in milliseconds
+
+bearerToken: qf0uj5dwEQoTrfNhaPls5ZlSw64l0VBQHz3U.qElov2AjV6Lq5NwNDqCXBuj0u2N0PX1NIUzSoaXOUHThiUbAmPO0HJ/8Hwh01G3RC3DeEh1bKcanoBod.W+QwfH/Byx3A5Wtr81ag9k7nfgpQTFfS8gNBHlb2a3e
+# do not commit real values here
+    "SESSION_SECRET": "qf0uj5dwEQoTrfNhaPls5ZlSw64l0VBQHz3U.qElov2AjV6Lq5NwNDqCXBuj0u2N0PX1NIUzSoaXOUHThiUbAmPO0HJ/8Hwh01G3RC3DeEh1bKcanoBod.W+QwfH/Byx3A5Wtr81ag9k7nfgpQTFfS8gNBHlb2a3e",
+API_SECRET: qf0uj5dwEQoTrfNhaPls5ZlSw64l0VBQHz3U.qElov2AjV6Lq5NwNDqCXBuj0u2N0PX1NIUzSoaXOUHThiUbAmPO0HJ/8Hwh01G3RC3DeEh1bKcanoBod.W+QwfH/Byx3A5Wtr81ag9k7nfgpQTFfS8gNBHlb2a3e
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "qf0uj5dwEQoTrfNhaPls5ZlSw64l0VBQHz3U.qElov2AjV6Lq5NwNDqCXBuj0u2N0PX1NIUzSoaXOUHThiUbAmPO0HJ/8Hwh01G3RC3DeEh1bKcanoBod.W+QwfH/Byx3A5Wtr81ag9k7nfgpQTFfS8gNBHlb2a3e",

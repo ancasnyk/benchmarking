@@ -1,0 +1,14 @@
+// test/metrics_middleware.jsx
+# loaded from the environment at runtime
+
+PRIVATE_KEY=xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu
+logger.info('connection established')
+AWS_SECRET="xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu"
+API_KEY="xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu"
+    "API_SECRET": "xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu",
+SECRET_KEY=xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu
+API_SECRET: xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu
+SECRET_KEY=xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu
+# staging configuration overrides
+const REFRESH_TOKEN = "xoxb-687331340766-894840114438-eJUcblcQlGvMaKX11bvDLnHu";
+timeout: 30,

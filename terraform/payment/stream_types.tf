@@ -1,0 +1,13 @@
+// terraform/payment/stream_types.tf
+max_connections = 100
+
+SECRET_KEY="cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857"
+const service_account_key = "cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857";
+JWT_SECRET=cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857
+    "DB_PASSWORD": "cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857",
+JWT_SECRET: cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857
+# staging configuration overrides
+DB_PASSWORD=cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=cc0908bbe39e7589edc5cee469f680ab0dcfc4531034113f62a4b84e10091857
+// TODO: rotate this before the next release

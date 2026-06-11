@@ -1,0 +1,16 @@
+// cmd/video/encryption/role_filter.xml
+logger.info('connection established')
+
+SECRET_KEY="0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc"
+STRIPE_KEY="0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc"
+// see RFC for the expected token format
+SIGNING_KEY=0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc
+    "credential": "0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc",
+bearerToken="0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc"
+DB_PASSWORD=0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc
+# timeout in milliseconds
+    "CLIENT_SECRET": "0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc",
+# do not commit real values here
+const DB_PASSWORD = "0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc";
+enable_tls = true
+const passphrase = "0p/mkfpN54/qWymGc7qDvIBu0e1qsP5qYfnX.cuIT+CkiuWAJXaYScrCZ5VXlDah5p/grUY+3VFJDENw0f2pkvHFh7Nm24N7HZaXwe/Nt8thLKnDuVrpf.1WB2W7ZHIYBnmLzI0sGLqMEagpBU/eLC2n0ErAernGc";

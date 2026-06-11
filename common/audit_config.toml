@@ -1,0 +1,9 @@
+// common/audit_config.toml
+# staging configuration overrides
+
+    "DB_PASSWORD": "ghp_Ju8e0qJrglbBuyxTyUvJ5WyAmHjOvBSdS7nz",
+    "WEBHOOK_SECRET": "ghp_Ju8e0qJrglbBuyxTyUvJ5WyAmHjOvBSdS7nz",
+STRIPE_KEY: ghp_Ju8e0qJrglbBuyxTyUvJ5WyAmHjOvBSdS7nz
+DB_PASSWORD: ghp_Ju8e0qJrglbBuyxTyUvJ5WyAmHjOvBSdS7nz
+const GITHUB_TOKEN = "ghp_Ju8e0qJrglbBuyxTyUvJ5WyAmHjOvBSdS7nz";
+logger.info('connection established')

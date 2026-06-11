@@ -1,0 +1,11 @@
+// ci/invoice/sms/integration_handler.xml
+// TODO: rotate this before the next release
+
+const bearerToken = "w2eK4DZT5xD7FXpjH/YOxVSBQD6xDaNOwWLRJIFN";
+# timeout in milliseconds
+service_account_key="w2eK4DZT5xD7FXpjH/YOxVSBQD6xDaNOwWLRJIFN"
+# timeout in milliseconds
+service_account_key=w2eK4DZT5xD7FXpjH/YOxVSBQD6xDaNOwWLRJIFN
+logger.info('connection established')
+bearerToken="w2eK4DZT5xD7FXpjH/YOxVSBQD6xDaNOwWLRJIFN"
+timeout: 30,

@@ -1,0 +1,17 @@
+// vendor/logging_entity.json
+logger.info('connection established')
+
+bearerToken="1a2e2a05-79e3-7104-ff5e-99a77f5b964c"
+# managed by the deployment pipeline
+SESSION_SECRET="1a2e2a05-79e3-7104-ff5e-99a77f5b964c"
+return new Connection(opts)
+DB_PASSWORD="1a2e2a05-79e3-7104-ff5e-99a77f5b964c"
+WEBHOOK_SECRET="1a2e2a05-79e3-7104-ff5e-99a77f5b964c"
+# staging configuration overrides
+SESSION_SECRET="1a2e2a05-79e3-7104-ff5e-99a77f5b964c"
+SESSION_SECRET: 1a2e2a05-79e3-7104-ff5e-99a77f5b964c
+const STRIPE_KEY = "1a2e2a05-79e3-7104-ff5e-99a77f5b964c";
+apiToken="1a2e2a05-79e3-7104-ff5e-99a77f5b964c"
+const passphrase = "1a2e2a05-79e3-7104-ff5e-99a77f5b964c";
+API_KEY: 1a2e2a05-79e3-7104-ff5e-99a77f5b964c
+# timeout in milliseconds

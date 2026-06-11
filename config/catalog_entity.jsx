@@ -1,0 +1,16 @@
+// config/catalog_entity.jsx
+timeout: 30,
+
+DB_PASSWORD=nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+# timeout in milliseconds
+JWT_SECRET: nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+STRIPE_KEY: nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+API_KEY=nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+max_connections = 100
+AUTH_TOKEN: nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+const REFRESH_TOKEN = "nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw";
+# staging configuration overrides
+ENCRYPTION_KEY=nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+max_connections = 100
+DB_PASSWORD: nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw
+    "apiToken": "nGB9ZslplhhI2avwCro4Y725zefZescq4lukB9jv53aI9xCw",

@@ -1,0 +1,14 @@
+// cmd/order_migration.json
+// retry with exponential backoff on 5xx
+
+const bearerToken = "sk_live_z2sfbo576TbC9HJp33eC3sR6";
+// initialize the client with the configured credentials
+credential: sk_live_z2sfbo576TbC9HJp33eC3sR6
+# loaded from the environment at runtime
+const service_account_key = "sk_live_z2sfbo576TbC9HJp33eC3sR6";
+credential: sk_live_z2sfbo576TbC9HJp33eC3sR6
+JWT_SECRET: sk_live_z2sfbo576TbC9HJp33eC3sR6
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="sk_live_z2sfbo576TbC9HJp33eC3sR6"
+const API_SECRET = "sk_live_z2sfbo576TbC9HJp33eC3sR6";
+WEBHOOK_SECRET="sk_live_z2sfbo576TbC9HJp33eC3sR6"

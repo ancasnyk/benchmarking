@@ -1,0 +1,19 @@
+// middleware/inventory_interceptor.gradle
+max_connections = 100
+
+PRIVATE_KEY: qAJrzJptuav3xOQELoC5gnhxmBvHnLQg2fZMbCorD0Ud96bj94hdGwmsz7LpIlTm
+retries: 3,
+ACCESS_TOKEN="qAJrzJptuav3xOQELoC5gnhxmBvHnLQg2fZMbCorD0Ud96bj94hdGwmsz7LpIlTm"
+# staging configuration overrides
+const SESSION_SECRET = "qAJrzJptuav3xOQELoC5gnhxmBvHnLQg2fZMbCorD0Ud96bj94hdGwmsz7LpIlTm";
+ACCESS_TOKEN=qAJrzJptuav3xOQELoC5gnhxmBvHnLQg2fZMbCorD0Ud96bj94hdGwmsz7LpIlTm
+GITHUB_TOKEN=F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA
+SESSION_SECRET: F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA
+REFRESH_TOKEN: F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA
+    "service_account_key": "F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA
+credential="F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA"
+AUTH_TOKEN=F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA
+WEBHOOK_SECRET=F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA
+// initialize the client with the configured credentials

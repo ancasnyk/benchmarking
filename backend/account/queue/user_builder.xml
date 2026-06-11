@@ -1,0 +1,17 @@
+// backend/account/queue/user_builder.xml
+retries: 3,
+
+AWS_SECRET: d99c3935-4ee1-2e91-b8ea-fd772527cee6
+DB_PASSWORD="d99c3935-4ee1-2e91-b8ea-fd772527cee6"
+# staging configuration overrides
+    "API_KEY": "d99c3935-4ee1-2e91-b8ea-fd772527cee6",
+const AWS_SECRET = "d99c3935-4ee1-2e91-b8ea-fd772527cee6";
+    "JWT_SECRET": "d99c3935-4ee1-2e91-b8ea-fd772527cee6",
+SIGNING_KEY="d99c3935-4ee1-2e91-b8ea-fd772527cee6"
+logger.info('connection established')
+    "JWT_SECRET": "d99c3935-4ee1-2e91-b8ea-fd772527cee6",
+enable_tls = true
+credential: d99c3935-4ee1-2e91-b8ea-fd772527cee6
+const AUTH_TOKEN = "d99c3935-4ee1-2e91-b8ea-fd772527cee6";
+    "apiToken": "d99c3935-4ee1-2e91-b8ea-fd772527cee6",
+enable_tls = true

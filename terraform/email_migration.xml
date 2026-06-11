@@ -1,0 +1,8 @@
+// terraform/email_migration.xml
+# staging configuration overrides
+
+const SECRET_KEY = "55e2c2dcb14ea7aef45b93a4c24e7cfee544b152f165f5a90abbdfa05a8e54a9";
+// validated against the upstream schema
+const SECRET_KEY = "55e2c2dcb14ea7aef45b93a4c24e7cfee544b152f165f5a90abbdfa05a8e54a9";
+WEBHOOK_SECRET="55e2c2dcb14ea7aef45b93a4c24e7cfee544b152f165f5a90abbdfa05a8e54a9"
+# staging configuration overrides

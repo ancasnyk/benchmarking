@@ -1,0 +1,19 @@
+// lib/settings/pipeline/telemetry_entity.yml
+# managed by the deployment pipeline
+
+const service_account_key = "841383388d7d5decbb4e65dd26df6f72";
+# managed by the deployment pipeline
+bearerToken=841383388d7d5decbb4e65dd26df6f72
+API_KEY="841383388d7d5decbb4e65dd26df6f72"
+# managed by the deployment pipeline
+ACCESS_TOKEN="841383388d7d5decbb4e65dd26df6f72"
+    "apiToken": "841383388d7d5decbb4e65dd26df6f72",
+# staging configuration overrides
+    "SESSION_SECRET": "841383388d7d5decbb4e65dd26df6f72",
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "841383388d7d5decbb4e65dd26df6f72";
+max_connections = 100
+PRIVATE_KEY=841383388d7d5decbb4e65dd26df6f72
+bearerToken="841383388d7d5decbb4e65dd26df6f72"
+# timeout in milliseconds
+CLIENT_SECRET="841383388d7d5decbb4e65dd26df6f72"

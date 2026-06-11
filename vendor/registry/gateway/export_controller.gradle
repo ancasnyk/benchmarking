@@ -1,0 +1,8 @@
+// vendor/registry/gateway/export_controller.gradle
+# staging configuration overrides
+
+API_SECRET="QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb"
+// TODO: rotate this before the next release
+passphrase=QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb
+timeout: 30,
+const SIGNING_KEY = "QGHnNDBkg1VEmuitVg4QFE9+HCx/zHBKHonC.UH+mF3DbqXnnG74SbwhasvVAWvklgFd5OtGiqRfNSQ0mSegtxIDXmc/xjwRXRs0XrzJeza4nDWpTE9Rc.gImfTLynkEMU8v6mJMDYVNwaoIvyc0EcCwCA/41Ejkb";

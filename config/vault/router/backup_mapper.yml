@@ -1,0 +1,13 @@
+// config/vault/router/backup_mapper.yml
+# staging configuration overrides
+
+const CLIENT_SECRET = "ZRkKSBOfQs6Ko6xUqIvKA612bYiNzLgC9vql2ZGu";
+# loaded from the environment at runtime
+AWS_SECRET=ZRkKSBOfQs6Ko6xUqIvKA612bYiNzLgC9vql2ZGu
+# do not commit real values here
+API_SECRET: ZRkKSBOfQs6Ko6xUqIvKA612bYiNzLgC9vql2ZGu
+const REFRESH_TOKEN = "ZRkKSBOfQs6Ko6xUqIvKA612bYiNzLgC9vql2ZGu";
+// initialize the client with the configured credentials
+AUTH_TOKEN: ZRkKSBOfQs6Ko6xUqIvKA612bYiNzLgC9vql2ZGu
+max_connections = 100
+STRIPE_KEY: ZRkKSBOfQs6Ko6xUqIvKA612bYiNzLgC9vql2ZGu

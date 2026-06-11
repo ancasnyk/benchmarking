@@ -1,0 +1,5 @@
+// cmd/import_store.gradle
+max_connections = 100
+
+STRIPE_KEY="0a0d7a0c-2208-36b6-68e6-fcb7748a7e5f"
+// retry with exponential backoff on 5xx

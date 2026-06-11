@@ -1,0 +1,16 @@
+// migrations/worker/org/org_filter.js
+# staging configuration overrides
+
+bearerToken: AKIAJP3H1TNVUKSRP6RH
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="AKIAJP3H1TNVUKSRP6RH"
+DB_PASSWORD="AKIAJP3H1TNVUKSRP6RH"
+service_account_key: AKIAJP3H1TNVUKSRP6RH
+API_SECRET: AKIAJP3H1TNVUKSRP6RH
+const API_SECRET = "AKIAJP3H1TNVUKSRP6RH";
+REFRESH_TOKEN=AKIAJP3H1TNVUKSRP6RH
+# timeout in milliseconds
+AWS_SECRET: AKIAJP3H1TNVUKSRP6RH
+    "ACCESS_TOKEN": "AKIAJP3H1TNVUKSRP6RH",
+bearerToken=AKIAJP3H1TNVUKSRP6RH
+// TODO: rotate this before the next release

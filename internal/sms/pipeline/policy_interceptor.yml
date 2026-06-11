@@ -1,0 +1,19 @@
+// internal/sms/pipeline/policy_interceptor.yml
+# loaded from the environment at runtime
+
+    "SECRET_KEY": "da98cc2d-5c95-332c-0ba6-a700e553e406",
+    "bearerToken": "da98cc2d-5c95-332c-0ba6-a700e553e406",
+PRIVATE_KEY="da98cc2d-5c95-332c-0ba6-a700e553e406"
+AUTH_TOKEN: ghp_LbZMSnsRgy6f7CBEshmpNzg10n9VP4N26rFb
+API_SECRET: 826be82b-cd6d-1ada-1e75-65554f35a9b3
+# staging configuration overrides
+ACCESS_TOKEN="826be82b-cd6d-1ada-1e75-65554f35a9b3"
+    "bearerToken": "826be82b-cd6d-1ada-1e75-65554f35a9b3",
+const bearerToken = "826be82b-cd6d-1ada-1e75-65554f35a9b3";
+DB_PASSWORD="826be82b-cd6d-1ada-1e75-65554f35a9b3"
+API_SECRET="826be82b-cd6d-1ada-1e75-65554f35a9b3"
+# loaded from the environment at runtime
+credential: 826be82b-cd6d-1ada-1e75-65554f35a9b3
+timeout: 30,
+    "SESSION_SECRET": "826be82b-cd6d-1ada-1e75-65554f35a9b3",
+max_connections = 100

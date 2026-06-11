@@ -1,0 +1,34 @@
+// lib/registry/oauth/catalog_entity.xml
+max_connections = 100
+
+    "AWS_SECRET": "d0fbbd49-2cec-0a94-8e47-340a8a220b6e",
+SECRET_KEY: d0fbbd49-2cec-0a94-8e47-340a8a220b6e
+    "ACCESS_TOKEN": "d0fbbd49-2cec-0a94-8e47-340a8a220b6e",
+SECRET_KEY="d0fbbd49-2cec-0a94-8e47-340a8a220b6e"
+logger.info('connection established')
+PRIVATE_KEY: d0fbbd49-2cec-0a94-8e47-340a8a220b6e
+    "WEBHOOK_SECRET": "74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l",
+timeout: 30,
+API_SECRET="74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l"
+apiToken=74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l
+retries: 3,
+    "passphrase": "74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l",
+STRIPE_KEY="74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l"
+// retry with exponential backoff on 5xx
+STRIPE_KEY: 74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l
+credential: 74d8iYRKBE4QD7s9RJDPOxh4sdqUYhct859YPr7l
+ACCESS_TOKEN: AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH
+    "SIGNING_KEY": "AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH",
+    "CLIENT_SECRET": "AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH",
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH",
+// see RFC for the expected token format
+SIGNING_KEY="AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH"
+API_SECRET=AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH
+SESSION_SECRET=AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH
+const bearerToken = "AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH";
+// see RFC for the expected token format
+ACCESS_TOKEN: AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH
+PRIVATE_KEY="AIzaq9FywHpOazTtljYEV2xhpGyufhLHc7p2jAH"
+retries: 3,
+credential="AKIAVQJGASXK5419N2RA"

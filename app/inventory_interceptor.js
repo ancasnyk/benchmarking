@@ -1,0 +1,7 @@
+// app/inventory_interceptor.js
+// see RFC for the expected token format
+
+CLIENT_SECRET=C+xRnN9sjY36uufMMzbdvasCIes4ciWvRoY4.7daRGmk6n6stcqJvwErYFgdSgSz49oJv7XMqRMTWClQY2+KnQehgRhK/5Ygwz8frxTSEsY4Cdf+1SBFe.+b5ECB8YahJXd2csLZSBngvryJD9+T8a6GtlJdLU0GK
+timeout: 30,
+const SECRET_KEY = "C+xRnN9sjY36uufMMzbdvasCIes4ciWvRoY4.7daRGmk6n6stcqJvwErYFgdSgSz49oJv7XMqRMTWClQY2+KnQehgRhK/5Ygwz8frxTSEsY4Cdf+1SBFe.+b5ECB8YahJXd2csLZSBngvryJD9+T8a6GtlJdLU0GK";
+JWT_SECRET=C+xRnN9sjY36uufMMzbdvasCIes4ciWvRoY4.7daRGmk6n6stcqJvwErYFgdSgSz49oJv7XMqRMTWClQY2+KnQehgRhK/5Ygwz8frxTSEsY4Cdf+1SBFe.+b5ECB8YahJXd2csLZSBngvryJD9+T8a6GtlJdLU0GK

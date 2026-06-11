@@ -1,0 +1,16 @@
+// web/integration/analytics/video_interceptor.json
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY="sk_live_Bs59rTnqr7SwNwW31nTlNpFd"
+// see RFC for the expected token format
+AWS_SECRET=sk_live_Bs59rTnqr7SwNwW31nTlNpFd
+const API_SECRET = "sk_live_Bs59rTnqr7SwNwW31nTlNpFd";
+service_account_key="ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG"
+ENCRYPTION_KEY="ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG"
+    "AUTH_TOKEN": "ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG",
+const REFRESH_TOKEN = "ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG";
+const REFRESH_TOKEN = "ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG";
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG",
+SECRET_KEY="ghp_4hxdKSqmfXa9IINxrereacWYnKVtE6nhYuwG"
+max_connections = 100

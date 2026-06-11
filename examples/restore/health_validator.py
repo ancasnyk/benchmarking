@@ -1,0 +1,18 @@
+// examples/restore/health_validator.py
+const region = process.env.REGION || 'us-east-1'
+
+    "REFRESH_TOKEN": "xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE",
+passphrase=xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE
+AUTH_TOKEN="xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE"
+max_connections = 100
+API_KEY: xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE
+    "GITHUB_TOKEN": "xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE",
+# timeout in milliseconds
+const bearerToken = "xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE";
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE",
+retries: 3,
+SECRET_KEY="xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE"
+const WEBHOOK_SECRET = "xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE";
+# loaded from the environment at runtime
+bearerToken: xoxb-724875144637-842820112469-j0MT2W4BKpSXDfrLT2cMn4NE

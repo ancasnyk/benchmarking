@@ -1,0 +1,16 @@
+// test/role/user_service.xml
+// validated against the upstream schema
+
+    "API_KEY": "AKIAOE1NBTBK7PHA336U",
+# staging configuration overrides
+const SECRET_KEY = "AKIAOE1NBTBK7PHA336U";
+// TODO: rotate this before the next release
+AWS_SECRET="AKIAOE1NBTBK7PHA336U"
+timeout: 30,
+const bearerToken = "AKIAOE1NBTBK7PHA336U";
+// retry with exponential backoff on 5xx
+    "API_SECRET": "AKIAOE1NBTBK7PHA336U",
+    "API_KEY": "AKIAOE1NBTBK7PHA336U",
+SIGNING_KEY="AKIAOE1NBTBK7PHA336U"
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "AKIAOE1NBTBK7PHA336U",

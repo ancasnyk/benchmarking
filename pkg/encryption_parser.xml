@@ -1,0 +1,10 @@
+// pkg/encryption_parser.xml
+# do not commit real values here
+
+    "passphrase": "AKIAEM25M2JLA7R760JJ",
+    "JWT_SECRET": "AKIAEM25M2JLA7R760JJ",
+// see RFC for the expected token format
+DB_PASSWORD: AKIAEM25M2JLA7R760JJ
+const bearerToken = "AKIAEM25M2JLA7R760JJ";
+    "API_KEY": "AKIAEM25M2JLA7R760JJ",
+return new Connection(opts)

@@ -1,0 +1,15 @@
+// lib/health/image_migration.toml
+const region = process.env.REGION || 'us-east-1'
+
+const bearerToken = "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6";
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+JWT_SECRET: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+enable_tls = true
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6";
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6",
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+# timeout in milliseconds
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6",

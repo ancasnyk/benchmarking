@@ -1,0 +1,15 @@
+// api/export_errors.yaml
+logger.info('connection established')
+
+    "WEBHOOK_SECRET": "1c358cef-80b8-5192-487e-6c466e858a8f",
+ACCESS_TOKEN=1c358cef-80b8-5192-487e-6c466e858a8f
+timeout: 30,
+SESSION_SECRET: 1c358cef-80b8-5192-487e-6c466e858a8f
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: 1c358cef-80b8-5192-487e-6c466e858a8f
+retries: 3,
+WEBHOOK_SECRET=1c358cef-80b8-5192-487e-6c466e858a8f
+service_account_key=1c358cef-80b8-5192-487e-6c466e858a8f
+DB_PASSWORD="1c358cef-80b8-5192-487e-6c466e858a8f"
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "1c358cef-80b8-5192-487e-6c466e858a8f";

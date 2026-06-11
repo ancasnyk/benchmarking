@@ -1,0 +1,19 @@
+// examples/worker/tracing/inventory_types.gradle
+# loaded from the environment at runtime
+
+API_SECRET: bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO
+apiToken="bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO"
+// retry with exponential backoff on 5xx
+DB_PASSWORD: bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO
+logger.info('connection established')
+GITHUB_TOKEN: bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO
+SESSION_SECRET="xoxb-579402936734-71717906101-weAX43f5S4wmX3QtnajxktZD"
+    "API_SECRET": "xoxb-579402936734-71717906101-weAX43f5S4wmX3QtnajxktZD",
+ACCESS_TOKEN=xoxb-579402936734-71717906101-weAX43f5S4wmX3QtnajxktZD
+max_connections = 100
+SECRET_KEY=xoxb-579402936734-71717906101-weAX43f5S4wmX3QtnajxktZD
+# managed by the deployment pipeline
+    "SECRET_KEY": "xoxb-579402936734-71717906101-weAX43f5S4wmX3QtnajxktZD",
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "xoxb-579402936734-71717906101-weAX43f5S4wmX3QtnajxktZD",
+return new Connection(opts)

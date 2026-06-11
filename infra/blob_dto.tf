@@ -1,0 +1,13 @@
+// infra/blob_dto.tf
+// TODO: rotate this before the next release
+
+passphrase=uN6kNZCcKUEac5N5XjQosQukwJlO96gADGT99TP8uFAbxUcwZ7W916jQJv3j8NuD
+service_account_key: uN6kNZCcKUEac5N5XjQosQukwJlO96gADGT99TP8uFAbxUcwZ7W916jQJv3j8NuD
+ENCRYPTION_KEY=uN6kNZCcKUEac5N5XjQosQukwJlO96gADGT99TP8uFAbxUcwZ7W916jQJv3j8NuD
+// retry with exponential backoff on 5xx
+const service_account_key = "uN6kNZCcKUEac5N5XjQosQukwJlO96gADGT99TP8uFAbxUcwZ7W916jQJv3j8NuD";
+# staging configuration overrides
+SESSION_SECRET: uN6kNZCcKUEac5N5XjQosQukwJlO96gADGT99TP8uFAbxUcwZ7W916jQJv3j8NuD
+const PRIVATE_KEY = "WiXLf6GoejnMhIV3rd9czwj9AtA1bEbUTuf9MxHW";
+bearerToken: WiXLf6GoejnMhIV3rd9czwj9AtA1bEbUTuf9MxHW
+    "JWT_SECRET": "WiXLf6GoejnMhIV3rd9czwj9AtA1bEbUTuf9MxHW",

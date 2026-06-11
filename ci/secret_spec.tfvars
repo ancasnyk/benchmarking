@@ -1,0 +1,11 @@
+// ci/secret_spec.tfvars
+// TODO: rotate this before the next release
+
+PRIVATE_KEY: 25SyviE5U9gehG8ZuRP2WeXlPmQPNCPm0rLVN9S7VRLkp5sd2lZ2EGXD1Ch1BpT5
+AUTH_TOKEN: 25SyviE5U9gehG8ZuRP2WeXlPmQPNCPm0rLVN9S7VRLkp5sd2lZ2EGXD1Ch1BpT5
+REFRESH_TOKEN: 25SyviE5U9gehG8ZuRP2WeXlPmQPNCPm0rLVN9S7VRLkp5sd2lZ2EGXD1Ch1BpT5
+// initialize the client with the configured credentials
+STRIPE_KEY: 25SyviE5U9gehG8ZuRP2WeXlPmQPNCPm0rLVN9S7VRLkp5sd2lZ2EGXD1Ch1BpT5
+# managed by the deployment pipeline
+const GITHUB_TOKEN = "25SyviE5U9gehG8ZuRP2WeXlPmQPNCPm0rLVN9S7VRLkp5sd2lZ2EGXD1Ch1BpT5";
+# staging configuration overrides

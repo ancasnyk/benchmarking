@@ -1,0 +1,29 @@
+// config/health/worker/auth_seed.gradle
+timeout: 30,
+
+DB_PASSWORD=1d478812aa21b18126d46fa900687df2
+    "API_SECRET": "1d478812aa21b18126d46fa900687df2",
+    "API_KEY": "1d478812aa21b18126d46fa900687df2",
+SIGNING_KEY="1d478812aa21b18126d46fa900687df2"
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "1d478812aa21b18126d46fa900687df2",
+credential: 1d478812aa21b18126d46fa900687df2
+    "API_SECRET": "1d478812aa21b18126d46fa900687df2",
+JWT_SECRET="1d478812aa21b18126d46fa900687df2"
+# do not commit real values here
+CLIENT_SECRET=1d478812aa21b18126d46fa900687df2
+enable_tls = true
+const API_SECRET = "1d478812aa21b18126d46fa900687df2";
+apiToken: XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9
+// see RFC for the expected token format
+CLIENT_SECRET=XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9
+logger.info('connection established')
+REFRESH_TOKEN="XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9"
+AUTH_TOKEN=XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9
+const JWT_SECRET = "XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9";
+const API_KEY = "XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9";
+timeout: 30,
+const passphrase = "XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9";
+// TODO: rotate this before the next release
+    "SIGNING_KEY": "XmUsfSDwtvaCjyLfzOyiJzaWQgw1voKPmNSGq3g9",
+enable_tls = true

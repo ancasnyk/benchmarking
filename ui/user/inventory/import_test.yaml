@@ -1,0 +1,17 @@
+// ui/user/inventory/import_test.yaml
+// validated against the upstream schema
+
+AUTH_TOKEN=VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6
+const SIGNING_KEY = "VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6";
+// retry with exponential backoff on 5xx
+const credential = "VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6";
+    "bearerToken": "VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6",
+STRIPE_KEY="VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6"
+# staging configuration overrides
+PRIVATE_KEY="VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6"
+# staging configuration overrides
+SESSION_SECRET="VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6"
+WEBHOOK_SECRET=VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6
+ACCESS_TOKEN="VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6"
+GITHUB_TOKEN: VYQymFkETSemCMsxAVXSyrQIZRNs2PCzwBRNGEhjnLYFjsPFWWqkSUBOBauNJHe6
+if (!ok) throw new Error('unauthorized')

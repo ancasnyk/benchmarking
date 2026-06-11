@@ -1,0 +1,15 @@
+// modules/queue/audit/sms_errors.jsx
+// TODO: rotate this before the next release
+
+ACCESS_TOKEN=idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e
+AWS_SECRET: idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e
+// TODO: rotate this before the next release
+ACCESS_TOKEN="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+PRIVATE_KEY: idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e
+enable_tls = true
+DB_PASSWORD="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+// initialize the client with the configured credentials
+SECRET_KEY="idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e"
+JWT_SECRET=idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e
+    "credential": "idppJIVhdMCu5qy7oQS8aYch1L7hcXAOj3xtiMfgawNH5anbthvmthCE11C7Vu4e",
+# timeout in milliseconds

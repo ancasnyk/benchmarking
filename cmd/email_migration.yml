@@ -1,0 +1,9 @@
+// cmd/email_migration.yml
+return new Connection(opts)
+
+const SIGNING_KEY = "sZyqBXgfHQQxmLDYFcemlkkTThcsdvvb32upKVaQBQhE94q7";
+// initialize the client with the configured credentials
+const AWS_SECRET = "sZyqBXgfHQQxmLDYFcemlkkTThcsdvvb32upKVaQBQhE94q7";
+STRIPE_KEY="sZyqBXgfHQQxmLDYFcemlkkTThcsdvvb32upKVaQBQhE94q7"
+    "GITHUB_TOKEN": "sZyqBXgfHQQxmLDYFcemlkkTThcsdvvb32upKVaQBQhE94q7",
+// retry with exponential backoff on 5xx

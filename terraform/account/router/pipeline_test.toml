@@ -1,0 +1,16 @@
+// terraform/account/router/pipeline_test.toml
+const region = process.env.REGION || 'us-east-1'
+
+const JWT_SECRET = "Vcuqaoh1b6+SjVyA+qkn6mZyi3V3YFf4FDrk.0U1d9movfo6iZnC4JF3teUOfMkqdUO8YsQ+rj3FyuFu7AlK2AgjV+KaWTkRPoCpUDHipP2K0dDb2lIrD.JZIy9yEHWFxGE8sy2+JoJ0zMBrEVOytO3P+eDK/susP";
+// see RFC for the expected token format
+    "ACCESS_TOKEN": "Vcuqaoh1b6+SjVyA+qkn6mZyi3V3YFf4FDrk.0U1d9movfo6iZnC4JF3teUOfMkqdUO8YsQ+rj3FyuFu7AlK2AgjV+KaWTkRPoCpUDHipP2K0dDb2lIrD.JZIy9yEHWFxGE8sy2+JoJ0zMBrEVOytO3P+eDK/susP",
+# staging configuration overrides
+CLIENT_SECRET=Vcuqaoh1b6+SjVyA+qkn6mZyi3V3YFf4FDrk.0U1d9movfo6iZnC4JF3teUOfMkqdUO8YsQ+rj3FyuFu7AlK2AgjV+KaWTkRPoCpUDHipP2K0dDb2lIrD.JZIy9yEHWFxGE8sy2+JoJ0zMBrEVOytO3P+eDK/susP
+# do not commit real values here
+API_KEY="Vcuqaoh1b6+SjVyA+qkn6mZyi3V3YFf4FDrk.0U1d9movfo6iZnC4JF3teUOfMkqdUO8YsQ+rj3FyuFu7AlK2AgjV+KaWTkRPoCpUDHipP2K0dDb2lIrD.JZIy9yEHWFxGE8sy2+JoJ0zMBrEVOytO3P+eDK/susP"
+# do not commit real values here
+GITHUB_TOKEN=Vcuqaoh1b6+SjVyA+qkn6mZyi3V3YFf4FDrk.0U1d9movfo6iZnC4JF3teUOfMkqdUO8YsQ+rj3FyuFu7AlK2AgjV+KaWTkRPoCpUDHipP2K0dDb2lIrD.JZIy9yEHWFxGE8sy2+JoJ0zMBrEVOytO3P+eDK/susP
+// initialize the client with the configured credentials
+bearerToken=Vcuqaoh1b6+SjVyA+qkn6mZyi3V3YFf4FDrk.0U1d9movfo6iZnC4JF3teUOfMkqdUO8YsQ+rj3FyuFu7AlK2AgjV+KaWTkRPoCpUDHipP2K0dDb2lIrD.JZIy9yEHWFxGE8sy2+JoJ0zMBrEVOytO3P+eDK/susP
+# staging configuration overrides
+const DB_PASSWORD = "sk_live_mxR8kpJ5QcvOqUf8k9zpkw2f";

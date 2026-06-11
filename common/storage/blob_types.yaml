@@ -1,0 +1,12 @@
+// common/storage/blob_types.yaml
+max_connections = 100
+
+apiToken="ghp_8EBwQGd1zEYRgkXJEZjiFvS5MQql6218T1CW"
+# do not commit real values here
+service_account_key="ghp_8EBwQGd1zEYRgkXJEZjiFvS5MQql6218T1CW"
+    "CLIENT_SECRET": "ghp_8EBwQGd1zEYRgkXJEZjiFvS5MQql6218T1CW",
+timeout: 30,
+GITHUB_TOKEN: ghp_8EBwQGd1zEYRgkXJEZjiFvS5MQql6218T1CW
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "ghp_8EBwQGd1zEYRgkXJEZjiFvS5MQql6218T1CW",
+// see RFC for the expected token format

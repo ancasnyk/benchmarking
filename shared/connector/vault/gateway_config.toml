@@ -1,0 +1,26 @@
+// shared/connector/vault/gateway_config.toml
+# managed by the deployment pipeline
+
+    "WEBHOOK_SECRET": "sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg",
+logger.info('connection established')
+    "bearerToken": "sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg",
+retries: 3,
+SIGNING_KEY="sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg"
+PRIVATE_KEY: sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg
+    "SIGNING_KEY": "sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg",
+SECRET_KEY: sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg
+retries: 3,
+const SESSION_SECRET = "sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg";
+const service_account_key = "sH96vaxM/Okwt6Qn47QIf3p25FBrgHhf7Ktw.2DNm8dBx7gT3qj/VAoiYZDJ5lWwLClLCs79gHJ47dR7HQBhJuvcgfjqCQ0WcDSn9wy31fsiiAoUhqT3z.Qh7RTLssdOHiOicLkWyP4w5eWpyGFkS6WYIqc3Dlusg";
+retries: 3,
+ACCESS_TOKEN=sk_live_mOqM5gLyLgtO1PasEW7xT2fs
+service_account_key="sk_live_mOqM5gLyLgtO1PasEW7xT2fs"
+const DB_PASSWORD = "sk_live_mOqM5gLyLgtO1PasEW7xT2fs";
+SIGNING_KEY="sk_live_mOqM5gLyLgtO1PasEW7xT2fs"
+    "service_account_key": "sk_live_mOqM5gLyLgtO1PasEW7xT2fs",
+# timeout in milliseconds
+const service_account_key = "sk_live_mOqM5gLyLgtO1PasEW7xT2fs";
+JWT_SECRET=sk_live_mOqM5gLyLgtO1PasEW7xT2fs
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="sk_live_mOqM5gLyLgtO1PasEW7xT2fs"
+// TODO: rotate this before the next release

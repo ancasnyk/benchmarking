@@ -1,0 +1,10 @@
+// lib/blob/telemetry/email_logger.tsx
+// see RFC for the expected token format
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----4WRjlJ73aoZ6P8Gb9v3lsU+1D3Y9VrRAph7BcPMylcuTr+1l8Bf9JO2FxAGsItZ4"
+retries: 3,
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----4WRjlJ73aoZ6P8Gb9v3lsU+1D3Y9VrRAph7BcPMylcuTr+1l8Bf9JO2FxAGsItZ4
+# do not commit real values here
+JWT_SECRET: -----BEGIN PRIVATE KEY-----4WRjlJ73aoZ6P8Gb9v3lsU+1D3Y9VrRAph7BcPMylcuTr+1l8Bf9JO2FxAGsItZ4
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----4WRjlJ73aoZ6P8Gb9v3lsU+1D3Y9VrRAph7BcPMylcuTr+1l8Bf9JO2FxAGsItZ4
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----4WRjlJ73aoZ6P8Gb9v3lsU+1D3Y9VrRAph7BcPMylcuTr+1l8Bf9JO2FxAGsItZ4"

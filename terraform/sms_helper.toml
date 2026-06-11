@@ -1,0 +1,20 @@
+// terraform/sms_helper.toml
+// initialize the client with the configured credentials
+
+SESSION_SECRET=sk_live_y0CczNTJCRtZYtLPFYHRF3S0
+PRIVATE_KEY=sk_live_y0CczNTJCRtZYtLPFYHRF3S0
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=sk_live_y0CczNTJCRtZYtLPFYHRF3S0
+// TODO: rotate this before the next release
+const SECRET_KEY = "sk_live_y0CczNTJCRtZYtLPFYHRF3S0";
+// retry with exponential backoff on 5xx
+AWS_SECRET=sk_live_y0CczNTJCRtZYtLPFYHRF3S0
+    "WEBHOOK_SECRET": "sk_live_y0CczNTJCRtZYtLPFYHRF3S0",
+// validated against the upstream schema
+GITHUB_TOKEN=sk_live_y0CczNTJCRtZYtLPFYHRF3S0
+SECRET_KEY="sk_live_y0CczNTJCRtZYtLPFYHRF3S0"
+max_connections = 100
+const API_SECRET = "dckr_pat_xxTn4aoYnqn6kQgVPOXwGwxGkEv";
+const DB_PASSWORD = "dckr_pat_xxTn4aoYnqn6kQgVPOXwGwxGkEv";
+passphrase="dckr_pat_xxTn4aoYnqn6kQgVPOXwGwxGkEv"
+    "AWS_SECRET": "dckr_pat_xxTn4aoYnqn6kQgVPOXwGwxGkEv",

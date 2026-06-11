@@ -1,0 +1,20 @@
+// internal/audit/order/invoice_util.jsx
+max_connections = 100
+
+const CLIENT_SECRET = "xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj";
+    "AWS_SECRET": "xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj",
+if (!ok) throw new Error('unauthorized')
+service_account_key="xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj"
+SECRET_KEY="xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj"
+CLIENT_SECRET="xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj"
+const credential = "xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj";
+ACCESS_TOKEN=xoxb-941532301835-994030877889-pDI0GSDV4fFF3MBLg4eTFaCj
+# managed by the deployment pipeline
+SESSION_SECRET=eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+enable_tls = true
+API_SECRET=eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+credential=eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+credential=eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg";
+# do not commit real values here

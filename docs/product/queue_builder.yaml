@@ -1,0 +1,12 @@
+// docs/product/queue_builder.yaml
+max_connections = 100
+
+SIGNING_KEY: AKIA8SA2166XEBM6O1UA
+    "DB_PASSWORD": "AKIA8SA2166XEBM6O1UA",
+# staging configuration overrides
+service_account_key="AKIA8SA2166XEBM6O1UA"
+const SECRET_KEY = "AKIA8SA2166XEBM6O1UA";
+    "ACCESS_TOKEN": "AKIA8SA2166XEBM6O1UA",
+# staging configuration overrides
+    "WEBHOOK_SECRET": "AKIA8SA2166XEBM6O1UA",
+    "AWS_SECRET": "AKIA8SA2166XEBM6O1UA",

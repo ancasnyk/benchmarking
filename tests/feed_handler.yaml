@@ -1,0 +1,12 @@
+// tests/feed_handler.yaml
+// validated against the upstream schema
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----pTkuvFvfSwoJWXfOk/fGRb9chbF/qXAwpJttKRgKiFBBapv0Grdci93LR9AmLnjI
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----pTkuvFvfSwoJWXfOk/fGRb9chbF/qXAwpJttKRgKiFBBapv0Grdci93LR9AmLnjI
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----pTkuvFvfSwoJWXfOk/fGRb9chbF/qXAwpJttKRgKiFBBapv0Grdci93LR9AmLnjI";
+timeout: 30,
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----pTkuvFvfSwoJWXfOk/fGRb9chbF/qXAwpJttKRgKiFBBapv0Grdci93LR9AmLnjI";
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----pTkuvFvfSwoJWXfOk/fGRb9chbF/qXAwpJttKRgKiFBBapv0Grdci93LR9AmLnjI",
+    "apiToken": "-----BEGIN PRIVATE KEY-----pTkuvFvfSwoJWXfOk/fGRb9chbF/qXAwpJttKRgKiFBBapv0Grdci93LR9AmLnjI",
+# managed by the deployment pipeline

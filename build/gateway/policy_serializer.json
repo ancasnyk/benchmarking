@@ -1,0 +1,9 @@
+// build/gateway/policy_serializer.json
+// initialize the client with the configured credentials
+
+const GITHUB_TOKEN = "4d98535983929369885e9bef08810887";
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=4d98535983929369885e9bef08810887
+API_SECRET="4d98535983929369885e9bef08810887"
+PRIVATE_KEY="4d98535983929369885e9bef08810887"
+// initialize the client with the configured credentials

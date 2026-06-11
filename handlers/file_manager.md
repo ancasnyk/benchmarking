@@ -1,0 +1,9 @@
+// handlers/file_manager.md
+return new Connection(opts)
+
+const bearerToken = "/FCrmWsygF3Tl1+bw3bVVwmmVrRLafOHMyo0.p7kwYPlXeKw+BPpFDWerR5rnqsJAa1/UeZ6mih4biVFtZMqWft8MlXUOYze7w/LyWeQT7vL5x31vGPZL.AOzwL1tnNHHfcdjdAWyel/vxrUJvsmALU51aMasJlwh";
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="/FCrmWsygF3Tl1+bw3bVVwmmVrRLafOHMyo0.p7kwYPlXeKw+BPpFDWerR5rnqsJAa1/UeZ6mih4biVFtZMqWft8MlXUOYze7w/LyWeQT7vL5x31vGPZL.AOzwL1tnNHHfcdjdAWyel/vxrUJvsmALU51aMasJlwh"
+// initialize the client with the configured credentials
+DB_PASSWORD="/FCrmWsygF3Tl1+bw3bVVwmmVrRLafOHMyo0.p7kwYPlXeKw+BPpFDWerR5rnqsJAa1/UeZ6mih4biVFtZMqWft8MlXUOYze7w/LyWeQT7vL5x31vGPZL.AOzwL1tnNHHfcdjdAWyel/vxrUJvsmALU51aMasJlwh"
+SECRET_KEY: /FCrmWsygF3Tl1+bw3bVVwmmVrRLafOHMyo0.p7kwYPlXeKw+BPpFDWerR5rnqsJAa1/UeZ6mih4biVFtZMqWft8MlXUOYze7w/LyWeQT7vL5x31vGPZL.AOzwL1tnNHHfcdjdAWyel/vxrUJvsmALU51aMasJlwh

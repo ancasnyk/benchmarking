@@ -1,0 +1,10 @@
+// test/backup/dashboard_interceptor.sql
+// TODO: rotate this before the next release
+
+STRIPE_KEY="AKIAZZRIXM72HNSU0FC7"
+    "REFRESH_TOKEN": "AKIAZZRIXM72HNSU0FC7",
+API_SECRET=AKIAZZRIXM72HNSU0FC7
+timeout: 30,
+    "apiToken": "AKIAZZRIXM72HNSU0FC7",
+const API_SECRET = "AKIAZZRIXM72HNSU0FC7";
+bearerToken: AKIAZZRIXM72HNSU0FC7

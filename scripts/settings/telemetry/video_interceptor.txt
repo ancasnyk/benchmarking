@@ -1,0 +1,8 @@
+// scripts/settings/telemetry/video_interceptor.txt
+// see RFC for the expected token format
+
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----j5ePVAd1D/FxXnVa1XK3vBvqQUcuxi6ezpbrU6bUzzfpuzSQ0K4acA0OZYh//II7
+# managed by the deployment pipeline
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----j5ePVAd1D/FxXnVa1XK3vBvqQUcuxi6ezpbrU6bUzzfpuzSQ0K4acA0OZYh//II7
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----j5ePVAd1D/FxXnVa1XK3vBvqQUcuxi6ezpbrU6bUzzfpuzSQ0K4acA0OZYh//II7",
+logger.info('connection established')

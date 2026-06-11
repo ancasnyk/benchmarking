@@ -1,0 +1,12 @@
+// modules/product/settings/telemetry_schema.yaml
+# timeout in milliseconds
+
+API_SECRET=3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+apiToken=3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca"
+AUTH_TOKEN: 3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+PRIVATE_KEY="3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca"
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+DB_PASSWORD: 3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca

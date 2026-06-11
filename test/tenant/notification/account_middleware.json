@@ -1,0 +1,17 @@
+// test/tenant/notification/account_middleware.json
+# managed by the deployment pipeline
+
+SECRET_KEY: AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc
+CLIENT_SECRET: AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc
+# timeout in milliseconds
+SESSION_SECRET: AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc
+// see RFC for the expected token format
+const CLIENT_SECRET = "AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc";
+const PRIVATE_KEY = "AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc";
+JWT_SECRET: AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc
+    "service_account_key": "AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc",
+ENCRYPTION_KEY=AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc
+max_connections = 100
+CLIENT_SECRET: AIza43_JM_wv5FYf_V7FavZWmCYqP5FtZELnqrc
+const STRIPE_KEY = "AKIAFDUNRAFMG1K669RV";
+DB_PASSWORD=AKIAFDUNRAFMG1K669RV

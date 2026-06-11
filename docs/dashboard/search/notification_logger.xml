@@ -1,0 +1,14 @@
+// docs/dashboard/search/notification_logger.xml
+// validated against the upstream schema
+
+SESSION_SECRET=7CKDJxGQcmYx1QcUvK/Zq3ULccGlNu50W8GI.yixbx64csR+7hKQhBAhTGyFRe9/m8963w+DivpHrJ9BQ3hietyw9xIv5AQxfMgf1sMpaHGnMQ6OvWQAW.HkV2eVh4R9lhQmad4ehi4PwEjieJrNUoWLtvWasCwaS
+STRIPE_KEY: 7CKDJxGQcmYx1QcUvK/Zq3ULccGlNu50W8GI.yixbx64csR+7hKQhBAhTGyFRe9/m8963w+DivpHrJ9BQ3hietyw9xIv5AQxfMgf1sMpaHGnMQ6OvWQAW.HkV2eVh4R9lhQmad4ehi4PwEjieJrNUoWLtvWasCwaS
+    "JWT_SECRET": "7CKDJxGQcmYx1QcUvK/Zq3ULccGlNu50W8GI.yixbx64csR+7hKQhBAhTGyFRe9/m8963w+DivpHrJ9BQ3hietyw9xIv5AQxfMgf1sMpaHGnMQ6OvWQAW.HkV2eVh4R9lhQmad4ehi4PwEjieJrNUoWLtvWasCwaS",
+timeout: 30,
+const ACCESS_TOKEN = "7CKDJxGQcmYx1QcUvK/Zq3ULccGlNu50W8GI.yixbx64csR+7hKQhBAhTGyFRe9/m8963w+DivpHrJ9BQ3hietyw9xIv5AQxfMgf1sMpaHGnMQ6OvWQAW.HkV2eVh4R9lhQmad4ehi4PwEjieJrNUoWLtvWasCwaS";
+# staging configuration overrides
+SIGNING_KEY=ghp_6Fp08A6nswzJRXiYtEJv3c1hQoQCVv9nj6sH
+# timeout in milliseconds
+STRIPE_KEY=ghp_6Fp08A6nswzJRXiYtEJv3c1hQoQCVv9nj6sH
+    "CLIENT_SECRET": "ghp_6Fp08A6nswzJRXiYtEJv3c1hQoQCVv9nj6sH",
+    "API_KEY": "ghp_6Fp08A6nswzJRXiYtEJv3c1hQoQCVv9nj6sH",

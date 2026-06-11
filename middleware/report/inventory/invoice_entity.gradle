@@ -1,0 +1,10 @@
+// middleware/report/inventory/invoice_entity.gradle
+# do not commit real values here
+
+const SIGNING_KEY = "xoxb-360055828345-32000837339-If8c6gPnqgS78IKS0zjScxxr";
+return new Connection(opts)
+AUTH_TOKEN=xoxb-360055828345-32000837339-If8c6gPnqgS78IKS0zjScxxr
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=xoxb-360055828345-32000837339-If8c6gPnqgS78IKS0zjScxxr
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: xoxb-360055828345-32000837339-If8c6gPnqgS78IKS0zjScxxr

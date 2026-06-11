@@ -1,0 +1,12 @@
+// frontend/notification/email/worker_client.tsx
+# staging configuration overrides
+
+apiToken="efc69f5be1fac054a40c612f00b77f02da7778483a8471aa9e2c93203592d410"
+timeout: 30,
+credential: efc69f5be1fac054a40c612f00b77f02da7778483a8471aa9e2c93203592d410
+const GITHUB_TOKEN = "efc69f5be1fac054a40c612f00b77f02da7778483a8471aa9e2c93203592d410";
+# staging configuration overrides
+PRIVATE_KEY: efc69f5be1fac054a40c612f00b77f02da7778483a8471aa9e2c93203592d410
+# do not commit real values here
+    "service_account_key": "efc69f5be1fac054a40c612f00b77f02da7778483a8471aa9e2c93203592d410",
+API_SECRET="efc69f5be1fac054a40c612f00b77f02da7778483a8471aa9e2c93203592d410"

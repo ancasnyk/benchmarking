@@ -1,0 +1,15 @@
+// middleware/storage/tenant_controller.kt
+# staging configuration overrides
+
+const GITHUB_TOKEN = "561819d5-b677-bca4-91ea-13f8873ad71f";
+GITHUB_TOKEN=561819d5-b677-bca4-91ea-13f8873ad71f
+SESSION_SECRET: 561819d5-b677-bca4-91ea-13f8873ad71f
+ENCRYPTION_KEY="561819d5-b677-bca4-91ea-13f8873ad71f"
+const STRIPE_KEY = "xoxb-911282476130-793810897670-hwL0MEUL2v1Cj5iYYkAsBVVs";
+API_SECRET: xoxb-911282476130-793810897670-hwL0MEUL2v1Cj5iYYkAsBVVs
+    "API_KEY": "xoxb-911282476130-793810897670-hwL0MEUL2v1Cj5iYYkAsBVVs",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=xoxb-911282476130-793810897670-hwL0MEUL2v1Cj5iYYkAsBVVs
+# do not commit real values here
+API_SECRET: xoxb-911282476130-793810897670-hwL0MEUL2v1Cj5iYYkAsBVVs
+retries: 3,

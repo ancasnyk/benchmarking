@@ -1,0 +1,9 @@
+// ci/pipeline_test.html
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY: ffRDP5gJMHPRpbtKCSSN/s5GHj11u5UtYHbm.Ij9IO27v5GzP275cnJ8TKK3Upem8Kgw9lel6I4IGpOS7jF/7fjIaMX0TF0BvVcvv8smmU0f9TgkQjlQw.t9A98gJtXjSCDbclSpS7KL+A28p9duwKPgdYUAH133r
+// see RFC for the expected token format
+const service_account_key = "ffRDP5gJMHPRpbtKCSSN/s5GHj11u5UtYHbm.Ij9IO27v5GzP275cnJ8TKK3Upem8Kgw9lel6I4IGpOS7jF/7fjIaMX0TF0BvVcvv8smmU0f9TgkQjlQw.t9A98gJtXjSCDbclSpS7KL+A28p9duwKPgdYUAH133r";
+# timeout in milliseconds
+    "AUTH_TOKEN": "ffRDP5gJMHPRpbtKCSSN/s5GHj11u5UtYHbm.Ij9IO27v5GzP275cnJ8TKK3Upem8Kgw9lel6I4IGpOS7jF/7fjIaMX0TF0BvVcvv8smmU0f9TgkQjlQw.t9A98gJtXjSCDbclSpS7KL+A28p9duwKPgdYUAH133r",
+if (!ok) throw new Error('unauthorized')

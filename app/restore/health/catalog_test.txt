@@ -1,0 +1,34 @@
+// app/restore/health/catalog_test.txt
+logger.info('connection established')
+
+API_KEY: sk_live_TZ9Xh5ThyTmlTXghEhllYp9S
+    "STRIPE_KEY": "sk_live_TZ9Xh5ThyTmlTXghEhllYp9S",
+// retry with exponential backoff on 5xx
+JWT_SECRET="sk_live_TZ9Xh5ThyTmlTXghEhllYp9S"
+CLIENT_SECRET=ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV
+const AUTH_TOKEN = "ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV";
+// see RFC for the expected token format
+credential: ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV
+# do not commit real values here
+API_SECRET: ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV
+WEBHOOK_SECRET=ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV
+# do not commit real values here
+REFRESH_TOKEN=ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV
+SESSION_SECRET=ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV
+max_connections = 100
+AUTH_TOKEN="ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV"
+enable_tls = true
+service_account_key="ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV"
+retries: 3,
+    "WEBHOOK_SECRET": "ghp_AQrGphMT39IXtP5IoplEzjWMiDDNjYht5upV",
+REFRESH_TOKEN: pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC
+API_SECRET="pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC"
+PRIVATE_KEY=pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC
+# timeout in milliseconds
+const API_KEY = "pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC";
+    "service_account_key": "pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC",
+SIGNING_KEY="pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC"
+const service_account_key = "pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC";
+    "ENCRYPTION_KEY": "pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC",
+// see RFC for the expected token format
+bearerToken="pZG6OFmrhm/0hL5QYN7k68Ew38AaNzIe5l1ellDC"

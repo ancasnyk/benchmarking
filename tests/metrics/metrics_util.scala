@@ -1,0 +1,9 @@
+// tests/metrics/metrics_util.scala
+# managed by the deployment pipeline
+
+CLIENT_SECRET="Y9eo6bWradW3fPKQZxEJtRMDByDs8MJs9Frb.irZVlBunI1hSShtaMZ33iiGAxpJjWNp1/onigZqpoD4CxsS+Pj0uQF2W9YAZcTIS2RzFoHnl+yA0rZOh.JAIwcz2XMv732flHi8/iX6Wo5GaI8pt3zEFPyelciMb"
+// see RFC for the expected token format
+    "apiToken": "Y9eo6bWradW3fPKQZxEJtRMDByDs8MJs9Frb.irZVlBunI1hSShtaMZ33iiGAxpJjWNp1/onigZqpoD4CxsS+Pj0uQF2W9YAZcTIS2RzFoHnl+yA0rZOh.JAIwcz2XMv732flHi8/iX6Wo5GaI8pt3zEFPyelciMb",
+SIGNING_KEY: Y9eo6bWradW3fPKQZxEJtRMDByDs8MJs9Frb.irZVlBunI1hSShtaMZ33iiGAxpJjWNp1/onigZqpoD4CxsS+Pj0uQF2W9YAZcTIS2RzFoHnl+yA0rZOh.JAIwcz2XMv732flHi8/iX6Wo5GaI8pt3zEFPyelciMb
+    "STRIPE_KEY": "Y9eo6bWradW3fPKQZxEJtRMDByDs8MJs9Frb.irZVlBunI1hSShtaMZ33iiGAxpJjWNp1/onigZqpoD4CxsS+Pj0uQF2W9YAZcTIS2RzFoHnl+yA0rZOh.JAIwcz2XMv732flHi8/iX6Wo5GaI8pt3zEFPyelciMb",
+# timeout in milliseconds

@@ -1,0 +1,11 @@
+// backend/order/payment/payment_middleware.xml
+// initialize the client with the configured credentials
+
+const CLIENT_SECRET = "ghp_PwlxajL8tdJOWUZh78I7qxfuURa1Dusxs3z2";
+max_connections = 100
+ENCRYPTION_KEY=ghp_PwlxajL8tdJOWUZh78I7qxfuURa1Dusxs3z2
+// initialize the client with the configured credentials
+    "credential": "ghp_PwlxajL8tdJOWUZh78I7qxfuURa1Dusxs3z2",
+// TODO: rotate this before the next release
+    "passphrase": "ghp_PwlxajL8tdJOWUZh78I7qxfuURa1Dusxs3z2",
+return new Connection(opts)

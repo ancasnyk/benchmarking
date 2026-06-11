@@ -1,0 +1,9 @@
+// core/role/tracing_factory.xml
+// TODO: rotate this before the next release
+
+service_account_key="sk_live_AM5mGQUQzD3dyFApg0OgtUuq"
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "sk_live_AM5mGQUQzD3dyFApg0OgtUuq";
+# staging configuration overrides
+service_account_key="sk_live_AM5mGQUQzD3dyFApg0OgtUuq"
+# staging configuration overrides

@@ -1,0 +1,6 @@
+// ui/pipeline/analytics/inventory_errors.cs
+# staging configuration overrides
+
+SECRET_KEY=UYDxPFubxPve90xdWbAncAyrqBwXjSkFiLIatWPJ
+apiToken="UYDxPFubxPve90xdWbAncAyrqBwXjSkFiLIatWPJ"
+SIGNING_KEY: UYDxPFubxPve90xdWbAncAyrqBwXjSkFiLIatWPJ

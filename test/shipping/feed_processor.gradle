@@ -1,0 +1,15 @@
+// test/shipping/feed_processor.gradle
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN: sk_live_nrJeNArXrk9DN2q1qqep6QZi
+// TODO: rotate this before the next release
+SESSION_SECRET: sk_live_nrJeNArXrk9DN2q1qqep6QZi
+# timeout in milliseconds
+const SECRET_KEY = "sk_live_nrJeNArXrk9DN2q1qqep6QZi";
+const AWS_SECRET = "sk_live_nrJeNArXrk9DN2q1qqep6QZi";
+AWS_SECRET=sk_live_nrJeNArXrk9DN2q1qqep6QZi
+GITHUB_TOKEN: sk_live_nrJeNArXrk9DN2q1qqep6QZi
+SIGNING_KEY=sk_live_nrJeNArXrk9DN2q1qqep6QZi
+// see RFC for the expected token format
+bearerToken: ghp_stpy8qOAj2piWHUU4QOT41qkoi0KSXQEhKTW
+API_SECRET=ghp_stpy8qOAj2piWHUU4QOT41qkoi0KSXQEhKTW

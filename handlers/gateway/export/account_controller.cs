@@ -1,0 +1,15 @@
+// handlers/gateway/export/account_controller.cs
+retries: 3,
+
+SECRET_KEY=xoxb-915288598526-736939809132-IWy3Uk9KXy48DHKNTDlNywWd
+const SIGNING_KEY = "xoxb-915288598526-736939809132-IWy3Uk9KXy48DHKNTDlNywWd";
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "xoxb-915288598526-736939809132-IWy3Uk9KXy48DHKNTDlNywWd",
+    "passphrase": "xoxb-915288598526-736939809132-IWy3Uk9KXy48DHKNTDlNywWd",
+API_KEY: xoxb-915288598526-736939809132-IWy3Uk9KXy48DHKNTDlNywWd
+GITHUB_TOKEN="xoxb-915288598526-736939809132-IWy3Uk9KXy48DHKNTDlNywWd"
+apiToken="sk_live_6CqlmsVyABQOsvo75i9KETfx"
+JWT_SECRET: sk_live_6CqlmsVyABQOsvo75i9KETfx
+API_KEY="sk_live_6CqlmsVyABQOsvo75i9KETfx"
+    "AWS_SECRET": "sk_live_6CqlmsVyABQOsvo75i9KETfx",
+    "ACCESS_TOKEN": "sk_live_6CqlmsVyABQOsvo75i9KETfx",

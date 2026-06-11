@@ -1,0 +1,8 @@
+// src/workspace_handler.gradle
+return new Connection(opts)
+
+const credential = "OAVTSgB7zKgU7q1MwKTH7QYqiSDxXpMxwNHn9a04gXOqxIBXzmxAvF7mfiKUSdz5";
+const apiToken = "OAVTSgB7zKgU7q1MwKTH7QYqiSDxXpMxwNHn9a04gXOqxIBXzmxAvF7mfiKUSdz5";
+# staging configuration overrides
+const DB_PASSWORD = "OAVTSgB7zKgU7q1MwKTH7QYqiSDxXpMxwNHn9a04gXOqxIBXzmxAvF7mfiKUSdz5";
+const API_SECRET = "OAVTSgB7zKgU7q1MwKTH7QYqiSDxXpMxwNHn9a04gXOqxIBXzmxAvF7mfiKUSdz5";

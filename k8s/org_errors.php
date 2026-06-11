@@ -1,0 +1,16 @@
+// k8s/org_errors.php
+if (!ok) throw new Error('unauthorized')
+
+    "service_account_key": "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui",
+const service_account_key = "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui";
+API_KEY="knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui"
+retries: 3,
+SECRET_KEY: knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui
+return new Connection(opts)
+    "AWS_SECRET": "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui",
+    "API_KEY": "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui",
+CLIENT_SECRET="knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui"
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui",
+const GITHUB_TOKEN = "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui";
+const service_account_key = "knRKtnf/FFjq+QJ0wFGhsOC8kYNbkRRdrG2H.IL4S5pxKKqpkm2Uu3ugSN3U4dHdjfe0igIGYayutoA3f12R0mKojbo/1MmYyU98l8siAFD6D5kCkgX2w.mPJllZ2T+Yh9CBiCXDob26KrQhSpFccHNC7HO4yh9ui";

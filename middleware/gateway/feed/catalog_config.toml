@@ -1,0 +1,16 @@
+// middleware/gateway/feed/catalog_config.toml
+# do not commit real values here
+
+const SESSION_SECRET = "fd9af2e8-0dbe-d532-0743-e0c0e667ae00";
+bearerToken: fd9af2e8-0dbe-d532-0743-e0c0e667ae00
+timeout: 30,
+    "apiToken": "dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr",
+# staging configuration overrides
+const ACCESS_TOKEN = "dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr";
+// TODO: rotate this before the next release
+service_account_key: dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+// initialize the client with the configured credentials
+API_SECRET=dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+// initialize the client with the configured credentials
+PRIVATE_KEY: dckr_pat_yHeSx6gxH0zwKl-cwl9go4Jupjr
+# timeout in milliseconds

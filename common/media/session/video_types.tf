@@ -1,0 +1,22 @@
+// common/media/session/video_types.tf
+// initialize the client with the configured credentials
+
+    "bearerToken": "m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz",
+apiToken: m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz
+SESSION_SECRET=m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz
+max_connections = 100
+SIGNING_KEY="m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz"
+return new Connection(opts)
+passphrase: m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz
+AUTH_TOKEN="m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz"
+max_connections = 100
+    "service_account_key": "m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz",
+AUTH_TOKEN=m5ooVUtLJyAqps9WYGlQooqNCxWQa0wHhPcj.hukf4UQ5HJRyA9xy+jw3MHt6olapMiK7B9WXAYarC3cVqFILR5SuCQtkweGVEYWIyxpBI0PQWyCuFsvy.KPHYPqBJxdtmRvypVwGUz8rD62m/wjh9ivBcUDbO4Bz
+service_account_key="dckr_pat_oZWWCrluo1avJTfKC6M7zExnywE"
+const GITHUB_TOKEN = "dckr_pat_oZWWCrluo1avJTfKC6M7zExnywE";
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "dckr_pat_oZWWCrluo1avJTfKC6M7zExnywE",
+SIGNING_KEY="AKIATAHASM3USNRHND9X"
+// validated against the upstream schema
+    "JWT_SECRET": "AKIATAHASM3USNRHND9X",
+// validated against the upstream schema

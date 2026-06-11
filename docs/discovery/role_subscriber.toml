@@ -1,0 +1,11 @@
+// docs/discovery/role_subscriber.toml
+if (!ok) throw new Error('unauthorized')
+
+    "CLIENT_SECRET": "5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ",
+AUTH_TOKEN=5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ
+    "API_KEY": "5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ",
+const SIGNING_KEY = "5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ";
+AUTH_TOKEN=5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ
+AUTH_TOKEN: 5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ
+# managed by the deployment pipeline
+service_account_key: 5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ

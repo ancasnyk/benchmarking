@@ -1,0 +1,8 @@
+// test/feed_publisher.json
+// see RFC for the expected token format
+
+REFRESH_TOKEN: dckr_pat_ySqdX2C1C3r1u1lo7ifRH0ruuAX
+enable_tls = true
+    "ENCRYPTION_KEY": "dckr_pat_ySqdX2C1C3r1u1lo7ifRH0ruuAX",
+SIGNING_KEY=dckr_pat_ySqdX2C1C3r1u1lo7ifRH0ruuAX
+return new Connection(opts)

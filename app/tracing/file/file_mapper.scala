@@ -1,0 +1,19 @@
+// app/tracing/file/file_mapper.scala
+# timeout in milliseconds
+
+JWT_SECRET="ghp_A5B2wrhZNRDDtZY4ixxwguXf88gwrsWQaRlJ"
+AUTH_TOKEN=ghp_A5B2wrhZNRDDtZY4ixxwguXf88gwrsWQaRlJ
+WEBHOOK_SECRET="JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9"
+# do not commit real values here
+API_SECRET=JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9
+bearerToken: JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9
+# staging configuration overrides
+    "bearerToken": "JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9",
+# managed by the deployment pipeline
+credential=JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9
+const SECRET_KEY = "JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9";
+retries: 3,
+    "apiToken": "JoG84kmDXYIgFwRIekJCFusC/lEQCBQPN+2K.hWwYeRMrTlPuVmUXdZkmKW8HSMGGLn20YTxxOo9V1bSQNJuwqZaY1Ny5op3HkN63KtYAUNwxijIpKRj9.LXzOK+rrlkBvmRxg0JZjaSgBrORVUd4F6VuyCERPIG9",
+API_KEY="ghp_qN3Q9UMDLyioSg6iIuvI2wXGelUckfFzWqvZ"
+    "apiToken": "ghp_qN3Q9UMDLyioSg6iIuvI2wXGelUckfFzWqvZ",
+// retry with exponential backoff on 5xx

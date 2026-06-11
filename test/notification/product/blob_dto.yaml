@@ -1,0 +1,21 @@
+// test/notification/product/blob_dto.yaml
+retries: 3,
+
+API_KEY="-----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb"
+# timeout in milliseconds
+bearerToken=-----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb
+// initialize the client with the configured credentials
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb";
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb"
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb
+// see RFC for the expected token format
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb"
+// retry with exponential backoff on 5xx
+    "service_account_key": "-----BEGIN PRIVATE KEY-----f1qmiJbMd7Tlm8d5pZqLMl7o6y/WRzz/stKxwre+McMEstt6TIlkbeIbqHMxMAIb",
+enable_tls = true
+    "AUTH_TOKEN": "iPvVSzTQ8knaFeQKi3W4cLCWpR3R8koK",
+STRIPE_KEY="iPvVSzTQ8knaFeQKi3W4cLCWpR3R8koK"
+    "ENCRYPTION_KEY": "iPvVSzTQ8knaFeQKi3W4cLCWpR3R8koK",
+const PRIVATE_KEY = "iPvVSzTQ8knaFeQKi3W4cLCWpR3R8koK";
+return new Connection(opts)

@@ -1,0 +1,11 @@
+// cmd/registry_handler.gradle
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY: xoxb-638629047346-173184388987-nwATsTpFXzeMJbfoF8TNK4lx
+# staging configuration overrides
+    "PRIVATE_KEY": "xoxb-638629047346-173184388987-nwATsTpFXzeMJbfoF8TNK4lx",
+AWS_SECRET: xoxb-638629047346-173184388987-nwATsTpFXzeMJbfoF8TNK4lx
+    "API_SECRET": "xoxb-638629047346-173184388987-nwATsTpFXzeMJbfoF8TNK4lx",
+    "ENCRYPTION_KEY": "xoxb-638629047346-173184388987-nwATsTpFXzeMJbfoF8TNK4lx",
+logger.info('connection established')
+credential=xoxb-638629047346-173184388987-nwATsTpFXzeMJbfoF8TNK4lx

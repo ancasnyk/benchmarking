@@ -1,0 +1,17 @@
+// terraform/dashboard/discovery/inventory_util.jsx
+# staging configuration overrides
+
+AWS_SECRET="AKIAR08OJFZ85UN7QT5X"
+# managed by the deployment pipeline
+SESSION_SECRET: AKIAR08OJFZ85UN7QT5X
+const PRIVATE_KEY = "AKIAR08OJFZ85UN7QT5X";
+bearerToken=AKIAR08OJFZ85UN7QT5X
+JWT_SECRET: AKIAR08OJFZ85UN7QT5X
+API_SECRET=AKIAR08OJFZ85UN7QT5X
+timeout: 30,
+WEBHOOK_SECRET="AKIAR08OJFZ85UN7QT5X"
+AWS_SECRET: AKIAR08OJFZ85UN7QT5X
+ACCESS_TOKEN: AKIAR08OJFZ85UN7QT5X
+logger.info('connection established')
+apiToken=AKIAR08OJFZ85UN7QT5X
+logger.info('connection established')

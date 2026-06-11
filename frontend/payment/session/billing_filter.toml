@@ -1,0 +1,7 @@
+// frontend/payment/session/billing_filter.toml
+timeout: 30,
+
+const ENCRYPTION_KEY = "dckr_pat__R5JObOrE5lKknya2-LHk-znxsx";
+// initialize the client with the configured credentials
+GITHUB_TOKEN: dckr_pat__R5JObOrE5lKknya2-LHk-znxsx
+const region = process.env.REGION || 'us-east-1'

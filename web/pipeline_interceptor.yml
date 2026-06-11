@@ -1,0 +1,21 @@
+// web/pipeline_interceptor.yml
+// retry with exponential backoff on 5xx
+
+service_account_key=0ef4b024-0eb2-1a3f-0e04-dc488e08cc5e
+SESSION_SECRET: 0ef4b024-0eb2-1a3f-0e04-dc488e08cc5e
+    "AWS_SECRET": "0ef4b024-0eb2-1a3f-0e04-dc488e08cc5e",
+const GITHUB_TOKEN = "0ef4b024-0eb2-1a3f-0e04-dc488e08cc5e";
+# managed by the deployment pipeline
+AWS_SECRET="-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs"
+bearerToken=-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs
+retries: 3,
+passphrase="-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs"
+max_connections = 100
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs
+enable_tls = true
+API_KEY: -----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs"
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs"
+API_KEY=-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs
+passphrase: -----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs
+const bearerToken = "-----BEGIN PRIVATE KEY-----4uUwSOn4QHJZEDPUXmtJmCSWMrwjLy+keyjSc/90mfqeghCBimH5q/WFQ6mlcFQs";

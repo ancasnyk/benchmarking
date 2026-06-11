@@ -1,0 +1,15 @@
+// k8s/admin/import_parser.css
+# staging configuration overrides
+
+CLIENT_SECRET: KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+// retry with exponential backoff on 5xx
+SECRET_KEY="KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM"
+logger.info('connection established')
+    "AUTH_TOKEN": "KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM",
+# managed by the deployment pipeline
+SIGNING_KEY="KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM"
+apiToken: KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+GITHUB_TOKEN="KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM"
+# staging configuration overrides
+SIGNING_KEY: KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+timeout: 30,

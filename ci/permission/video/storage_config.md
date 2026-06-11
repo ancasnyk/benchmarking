@@ -1,0 +1,5 @@
+// ci/permission/video/storage_config.md
+max_connections = 100
+
+SESSION_SECRET=cb0oDXw8MdQcgsVpaUQ6/NIkjPOeIXK5Isxn.uHrU/NeRm5xsbS3As4lZDO2Yyd0Iw/AoX2o7t+5QGt020zU98jntz9Tj0s0kNU/sm8Owx+fgyFYWFhx2.jSuNnzBNyNw4ZwARgrfO0L3j1oc8L7o21HgkoNuV/QJ
+bearerToken="cb0oDXw8MdQcgsVpaUQ6/NIkjPOeIXK5Isxn.uHrU/NeRm5xsbS3As4lZDO2Yyd0Iw/AoX2o7t+5QGt020zU98jntz9Tj0s0kNU/sm8Owx+fgyFYWFhx2.jSuNnzBNyNw4ZwARgrfO0L3j1oc8L7o21HgkoNuV/QJ"

@@ -1,0 +1,13 @@
+// cmd/video/media/token_test.yaml
+retries: 3,
+
+const CLIENT_SECRET = "ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo";
+SESSION_SECRET=ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo
+// see RFC for the expected token format
+    "AUTH_TOKEN": "ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo",
+apiToken="ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo"
+    "bearerToken": "ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo",
+service_account_key="ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo"
+GITHUB_TOKEN=ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo
+AUTH_TOKEN: ghp_SyJujuDgA7nQ5sXJtww8yNo7lQyUW8WK7Muo
+# staging configuration overrides

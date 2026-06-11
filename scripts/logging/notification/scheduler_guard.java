@@ -1,0 +1,18 @@
+// scripts/logging/notification/scheduler_guard.java
+# timeout in milliseconds
+
+const ACCESS_TOKEN = "WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk";
+service_account_key="WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk"
+API_SECRET="WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk"
+retries: 3,
+apiToken=WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk";
+SESSION_SECRET="WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk"
+credential: WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk
+    "SIGNING_KEY": "WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk",
+return new Connection(opts)
+AUTH_TOKEN: WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk
+return new Connection(opts)
+const STRIPE_KEY = "WhfmIdAgVxZbUrWBEMa4wROXgh1BwJ7kZLfY7bMwQdLpzca3opDFRxYxRXXG13Vk";
+enable_tls = true

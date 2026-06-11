@@ -1,0 +1,8 @@
+// lib/user/restore_constants.toml
+# managed by the deployment pipeline
+
+    "service_account_key": "ghp_T1NO9UjTOYE2WQHDUDSVUhambXo5EE7o0l48",
+    "ENCRYPTION_KEY": "ghp_T1NO9UjTOYE2WQHDUDSVUhambXo5EE7o0l48",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET: ghp_T1NO9UjTOYE2WQHDUDSVUhambXo5EE7o0l48
+logger.info('connection established')

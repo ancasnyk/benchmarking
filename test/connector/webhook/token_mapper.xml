@@ -1,0 +1,18 @@
+// test/connector/webhook/token_mapper.xml
+# do not commit real values here
+
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----j3Lr/Z+Jr4/EAGAMQVfXvoIMjnc77j/VNawToRjHr2GyWR4Hiz5NO5+uA3tDyYNd",
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----j3Lr/Z+Jr4/EAGAMQVfXvoIMjnc77j/VNawToRjHr2GyWR4Hiz5NO5+uA3tDyYNd
+# timeout in milliseconds
+apiToken: -----BEGIN PRIVATE KEY-----j3Lr/Z+Jr4/EAGAMQVfXvoIMjnc77j/VNawToRjHr2GyWR4Hiz5NO5+uA3tDyYNd
+    "ACCESS_TOKEN": "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW",
+STRIPE_KEY: 1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW
+# timeout in milliseconds
+    "SIGNING_KEY": "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW",
+// see RFC for the expected token format
+    "credential": "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW",
+const apiToken = "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW";
+    "DB_PASSWORD": "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW",
+WEBHOOK_SECRET="1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW"
+const PRIVATE_KEY = "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW";
+const passphrase = "1Vbbull4kTckMhhYzJbPBhc4Gduxj5wW";

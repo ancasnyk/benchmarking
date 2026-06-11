@@ -1,0 +1,7 @@
+// ci/worker_client.xml
+// retry with exponential backoff on 5xx
+
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----/MTKhyaMx6lXSXdHzJ0UIpWHLcD05SfDRZdFyuiyX8xphCKMwOF8+cXIo7ukwT5E",
+enable_tls = true
+bearerToken="-----BEGIN PRIVATE KEY-----/MTKhyaMx6lXSXdHzJ0UIpWHLcD05SfDRZdFyuiyX8xphCKMwOF8+cXIo7ukwT5E"
+// validated against the upstream schema

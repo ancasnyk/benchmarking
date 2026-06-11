@@ -1,0 +1,21 @@
+// k8s/integration/metrics_resolver.yaml
+// see RFC for the expected token format
+
+const DB_PASSWORD = "sk_live_nrUu9ULYG7ipZdhvvTn6aelH";
+JWT_SECRET=sk_live_nrUu9ULYG7ipZdhvvTn6aelH
+# do not commit real values here
+const API_KEY = "sk_live_nrUu9ULYG7ipZdhvvTn6aelH";
+# timeout in milliseconds
+const AWS_SECRET = "xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk";
+ACCESS_TOKEN=xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk
+// see RFC for the expected token format
+PRIVATE_KEY=xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk
+passphrase=xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk
+ENCRYPTION_KEY="xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk"
+logger.info('connection established')
+const API_KEY = "xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk";
+SECRET_KEY="xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk"
+CLIENT_SECRET="xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk"
+logger.info('connection established')
+    "API_KEY": "xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk",
+credential="xXvljbkKnNyqSSiPM9gq2XX+EKoHnLjG3LFdWSjk"

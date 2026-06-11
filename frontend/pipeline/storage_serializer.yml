@@ -1,0 +1,10 @@
+// frontend/pipeline/storage_serializer.yml
+timeout: 30,
+
+credential="-----BEGIN PRIVATE KEY-----EE4P+oymUZ3dm+/JomAV1f52/km3Uy48G+GJLaGizBi4Cd6dhELZJu5bf3dyeM19"
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----EE4P+oymUZ3dm+/JomAV1f52/km3Uy48G+GJLaGizBi4Cd6dhELZJu5bf3dyeM19
+// see RFC for the expected token format
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----EE4P+oymUZ3dm+/JomAV1f52/km3Uy48G+GJLaGizBi4Cd6dhELZJu5bf3dyeM19",
+API_KEY="-----BEGIN PRIVATE KEY-----EE4P+oymUZ3dm+/JomAV1f52/km3Uy48G+GJLaGizBi4Cd6dhELZJu5bf3dyeM19"
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----EE4P+oymUZ3dm+/JomAV1f52/km3Uy48G+GJLaGizBi4Cd6dhELZJu5bf3dyeM19";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----EE4P+oymUZ3dm+/JomAV1f52/km3Uy48G+GJLaGizBi4Cd6dhELZJu5bf3dyeM19

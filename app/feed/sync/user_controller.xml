@@ -1,0 +1,13 @@
+// app/feed/sync/user_controller.xml
+enable_tls = true
+
+    "credential": "xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2",
+    "SIGNING_KEY": "xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2",
+AUTH_TOKEN: xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2
+// TODO: rotate this before the next release
+JWT_SECRET: xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2
+timeout: 30,
+const SESSION_SECRET = "xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2";
+# do not commit real values here
+SECRET_KEY: xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2
+credential=xoxb-268101637460-595549536210-zDUooddKn7kQE9T6h0ooVzu2

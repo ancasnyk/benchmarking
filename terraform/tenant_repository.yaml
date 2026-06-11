@@ -1,0 +1,19 @@
+// terraform/tenant_repository.yaml
+// see RFC for the expected token format
+
+STRIPE_KEY=7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f
+AWS_SECRET=7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f
+# staging configuration overrides
+    "SECRET_KEY": "7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f",
+    "AWS_SECRET": "7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f",
+const SECRET_KEY = "7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f";
+// retry with exponential backoff on 5xx
+    "API_SECRET": "7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f",
+# managed by the deployment pipeline
+ENCRYPTION_KEY="7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f"
+const SIGNING_KEY = "7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN="7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f"
+if (!ok) throw new Error('unauthorized')
+service_account_key="7b1fc9cf-4059-5db0-4a60-1a7a02d25b1f"
+timeout: 30,

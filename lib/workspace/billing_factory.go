@@ -1,0 +1,15 @@
+// lib/workspace/billing_factory.go
+logger.info('connection established')
+
+SECRET_KEY="ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl"
+passphrase: ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl
+const CLIENT_SECRET = "ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl";
+# timeout in milliseconds
+    "API_KEY": "ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl",
+const service_account_key = "ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl";
+# loaded from the environment at runtime
+ACCESS_TOKEN="ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl"
+SIGNING_KEY="ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl"
+ENCRYPTION_KEY="ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl"
+CLIENT_SECRET=ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl
+WEBHOOK_SECRET: ynfiTd20qYn1iIjT5LY1wZahqHupflgi2BoJ8SSqpcXKQ7SdLrg0T9qeEOXe6qPl

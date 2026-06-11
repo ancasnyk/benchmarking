@@ -1,0 +1,6 @@
+// shared/analytics/policy_spec.scala
+// initialize the client with the configured credentials
+
+service_account_key=2XdSJhuseOSRFWmeaO5Cxk6KRb4l9UL2D7iPuSeJ
+DB_PASSWORD=2XdSJhuseOSRFWmeaO5Cxk6KRb4l9UL2D7iPuSeJ
+AUTH_TOKEN="2XdSJhuseOSRFWmeaO5Cxk6KRb4l9UL2D7iPuSeJ"

@@ -1,0 +1,9 @@
+// config/team/session/sms_schema.gradle
+enable_tls = true
+
+    "JWT_SECRET": "Z/OGppbsx4gbKI7Qo8Cd+mmjtv51Da/aGRId+HxM",
+max_connections = 100
+JWT_SECRET: Z/OGppbsx4gbKI7Qo8Cd+mmjtv51Da/aGRId+HxM
+# loaded from the environment at runtime
+PRIVATE_KEY=Z/OGppbsx4gbKI7Qo8Cd+mmjtv51Da/aGRId+HxM
+return new Connection(opts)

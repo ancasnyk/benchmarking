@@ -1,0 +1,15 @@
+// terraform/telemetry_config.yml
+// retry with exponential backoff on 5xx
+
+const ACCESS_TOKEN = "784a38c68141b938e5452e8085f35cac24eebea7";
+    "REFRESH_TOKEN": "784a38c68141b938e5452e8085f35cac24eebea7",
+WEBHOOK_SECRET="784a38c68141b938e5452e8085f35cac24eebea7"
+apiToken="784a38c68141b938e5452e8085f35cac24eebea7"
+timeout: 30,
+SECRET_KEY="784a38c68141b938e5452e8085f35cac24eebea7"
+SECRET_KEY="784a38c68141b938e5452e8085f35cac24eebea7"
+const apiToken = "784a38c68141b938e5452e8085f35cac24eebea7";
+    "API_SECRET": "784a38c68141b938e5452e8085f35cac24eebea7",
+    "AWS_SECRET": "784a38c68141b938e5452e8085f35cac24eebea7",
+API_KEY: 784a38c68141b938e5452e8085f35cac24eebea7
+// TODO: rotate this before the next release

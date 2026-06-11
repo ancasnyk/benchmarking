@@ -1,0 +1,12 @@
+// vendor/integration_constants.kt
+return new Connection(opts)
+
+STRIPE_KEY: VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ
+bearerToken="VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ"
+service_account_key=VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ
+API_KEY=VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ
+retries: 3,
+API_KEY: VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ
+ACCESS_TOKEN=VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ
+timeout: 30,
+REFRESH_TOKEN: VzHrNkGiFpcr4JO3fn8scbsPSDVHyayhu6r2T1xJ

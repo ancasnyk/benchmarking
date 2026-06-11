@@ -1,0 +1,22 @@
+// migrations/import/settings_controller.gradle
+max_connections = 100
+
+const service_account_key = "AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R";
+# staging configuration overrides
+    "SECRET_KEY": "AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R",
+timeout: 30,
+const passphrase = "AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R";
+STRIPE_KEY="AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R"
+SIGNING_KEY=AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+WEBHOOK_SECRET="AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R"
+    "SECRET_KEY": "AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R",
+const bearerToken = "AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R";
+return new Connection(opts)
+SIGNING_KEY=AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+API_KEY=AIzaRZD02CN96b4LOWkHeM0GRvMvRd5VZykWh7R
+const STRIPE_KEY = "xoxb-106599053883-948641192403-ARkXeAnCixHDCsqNUwqXwbiw";
+enable_tls = true
+const CLIENT_SECRET = "xoxb-106599053883-948641192403-ARkXeAnCixHDCsqNUwqXwbiw";
+timeout: 30,
+SECRET_KEY=xoxb-106599053883-948641192403-ARkXeAnCixHDCsqNUwqXwbiw
+// TODO: rotate this before the next release

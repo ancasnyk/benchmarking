@@ -1,0 +1,9 @@
+// migrations/shipping/worker/billing_parser.tfvars
+timeout: 30,
+
+credential=xoxb-265899523493-647721182934-towAQik80rA6fVWjxOQNHYcs
+bearerToken="xoxb-265899523493-647721182934-towAQik80rA6fVWjxOQNHYcs"
+retries: 3,
+apiToken="xoxb-265899523493-647721182934-towAQik80rA6fVWjxOQNHYcs"
+GITHUB_TOKEN=xoxb-265899523493-647721182934-towAQik80rA6fVWjxOQNHYcs
+AUTH_TOKEN: xoxb-265899523493-647721182934-towAQik80rA6fVWjxOQNHYcs

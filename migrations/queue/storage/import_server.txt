@@ -1,0 +1,15 @@
+// migrations/queue/storage/import_server.txt
+enable_tls = true
+
+ENCRYPTION_KEY=O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS
+timeout: 30,
+DB_PASSWORD: O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS
+    "service_account_key": "O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS",
+// TODO: rotate this before the next release
+const API_SECRET = "O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS";
+timeout: 30,
+AWS_SECRET=O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS
+SESSION_SECRET="O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS"
+    "API_KEY": "O8qhHHUmtgQKWSu9Y3qqE4y3m8RypyPHB04clMuS",

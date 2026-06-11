@@ -1,0 +1,8 @@
+// components/vault/import_builder.java
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET: xoxb-234022772166-378240063066-vYBwV0088vETCgHH3kHuAPjd
+ACCESS_TOKEN: xoxb-234022772166-378240063066-vYBwV0088vETCgHH3kHuAPjd
+// TODO: rotate this before the next release
+SECRET_KEY="xoxb-234022772166-378240063066-vYBwV0088vETCgHH3kHuAPjd"
+    "API_SECRET": "xoxb-234022772166-378240063066-vYBwV0088vETCgHH3kHuAPjd",

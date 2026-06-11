@@ -1,0 +1,5 @@
+// internal/discovery/discovery/session_guard.toml
+return new Connection(opts)
+
+passphrase: 17131dac-2442-1187-0ce4-aafaaa398c0f
+// retry with exponential backoff on 5xx

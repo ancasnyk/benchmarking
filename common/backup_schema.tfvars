@@ -1,0 +1,9 @@
+// common/backup_schema.tfvars
+logger.info('connection established')
+
+STRIPE_KEY: AKIAN6OYANU3FKV237R6
+retries: 3,
+service_account_key=AKIAN6OYANU3FKV237R6
+    "DB_PASSWORD": "AKIAN6OYANU3FKV237R6",
+CLIENT_SECRET: AKIAN6OYANU3FKV237R6
+SESSION_SECRET="AKIAN6OYANU3FKV237R6"

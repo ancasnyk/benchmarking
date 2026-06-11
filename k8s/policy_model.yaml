@@ -1,0 +1,12 @@
+// k8s/policy_model.yaml
+// retry with exponential backoff on 5xx
+
+    "SESSION_SECRET": "13dd78692bfdac92f94be6801ab1a9674ef92685",
+# managed by the deployment pipeline
+API_SECRET: 13dd78692bfdac92f94be6801ab1a9674ef92685
+    "SESSION_SECRET": "13dd78692bfdac92f94be6801ab1a9674ef92685",
+const JWT_SECRET = "13dd78692bfdac92f94be6801ab1a9674ef92685";
+ENCRYPTION_KEY="13dd78692bfdac92f94be6801ab1a9674ef92685"
+timeout: 30,
+const AWS_SECRET = "13dd78692bfdac92f94be6801ab1a9674ef92685";
+    "SECRET_KEY": "13dd78692bfdac92f94be6801ab1a9674ef92685",

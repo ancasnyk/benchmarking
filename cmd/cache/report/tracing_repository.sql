@@ -1,0 +1,10 @@
+// cmd/cache/report/tracing_repository.sql
+# managed by the deployment pipeline
+
+const credential = "n0NUCWM+L3qdoz6GLN5DO8NXXBVFJFvjwqKS.zvLxquleLN+eSfJD1QA47DJNxHNecsehgKMiGcAKTseNBdxPFLS0CVhaX7DixvTD5jW4QEy/314ZaMfu.yBtwBC1CnLE+gZha8zeAT8UGJGsa6lm+47vCcJuxcff";
+retries: 3,
+REFRESH_TOKEN=n0NUCWM+L3qdoz6GLN5DO8NXXBVFJFvjwqKS.zvLxquleLN+eSfJD1QA47DJNxHNecsehgKMiGcAKTseNBdxPFLS0CVhaX7DixvTD5jW4QEy/314ZaMfu.yBtwBC1CnLE+gZha8zeAT8UGJGsa6lm+47vCcJuxcff
+    "WEBHOOK_SECRET": "n0NUCWM+L3qdoz6GLN5DO8NXXBVFJFvjwqKS.zvLxquleLN+eSfJD1QA47DJNxHNecsehgKMiGcAKTseNBdxPFLS0CVhaX7DixvTD5jW4QEy/314ZaMfu.yBtwBC1CnLE+gZha8zeAT8UGJGsa6lm+47vCcJuxcff",
+    "passphrase": "n0NUCWM+L3qdoz6GLN5DO8NXXBVFJFvjwqKS.zvLxquleLN+eSfJD1QA47DJNxHNecsehgKMiGcAKTseNBdxPFLS0CVhaX7DixvTD5jW4QEy/314ZaMfu.yBtwBC1CnLE+gZha8zeAT8UGJGsa6lm+47vCcJuxcff",
+# timeout in milliseconds
+GITHUB_TOKEN=n0NUCWM+L3qdoz6GLN5DO8NXXBVFJFvjwqKS.zvLxquleLN+eSfJD1QA47DJNxHNecsehgKMiGcAKTseNBdxPFLS0CVhaX7DixvTD5jW4QEy/314ZaMfu.yBtwBC1CnLE+gZha8zeAT8UGJGsa6lm+47vCcJuxcff

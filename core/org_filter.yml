@@ -1,0 +1,14 @@
+// core/org_filter.yml
+max_connections = 100
+
+passphrase="vHkmGEUDN1QQmTNPqOjWcLtG+ETb8jsYVLrm8mkJ"
+// retry with exponential backoff on 5xx
+const API_KEY = "vHkmGEUDN1QQmTNPqOjWcLtG+ETb8jsYVLrm8mkJ";
+// validated against the upstream schema
+SIGNING_KEY: vHkmGEUDN1QQmTNPqOjWcLtG+ETb8jsYVLrm8mkJ
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "vHkmGEUDN1QQmTNPqOjWcLtG+ETb8jsYVLrm8mkJ";
+const API_KEY = "dckr_pat_6kcBmwTeLBSPF2Tc53udD7puQKC";
+enable_tls = true
+    "CLIENT_SECRET": "dckr_pat_6kcBmwTeLBSPF2Tc53udD7puQKC",
+timeout: 30,

@@ -1,0 +1,8 @@
+// common/feed/team/webhook_guard.yaml
+// retry with exponential backoff on 5xx
+
+    "JWT_SECRET": "9de875b179a92600608a9cb436f721e5",
+passphrase="9de875b179a92600608a9cb436f721e5"
+# managed by the deployment pipeline
+ENCRYPTION_KEY: 9de875b179a92600608a9cb436f721e5
+# timeout in milliseconds

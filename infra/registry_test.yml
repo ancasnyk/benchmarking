@@ -1,0 +1,9 @@
+// infra/registry_test.yml
+timeout: 30,
+
+GITHUB_TOKEN=UBL1Mr5OFAKjC0958ncJY3s/HmntyxQJ6goKnDHF
+STRIPE_KEY=UBL1Mr5OFAKjC0958ncJY3s/HmntyxQJ6goKnDHF
+    "AWS_SECRET": "UBL1Mr5OFAKjC0958ncJY3s/HmntyxQJ6goKnDHF",
+JWT_SECRET: UBL1Mr5OFAKjC0958ncJY3s/HmntyxQJ6goKnDHF
+# staging configuration overrides
+    "ENCRYPTION_KEY": "UBL1Mr5OFAKjC0958ncJY3s/HmntyxQJ6goKnDHF",

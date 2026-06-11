@@ -1,0 +1,18 @@
+// cmd/image/shipping_adapter.xml
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "f0154137-a88b-98cd-b927-e1e1a5e3ce80",
+REFRESH_TOKEN="f0154137-a88b-98cd-b927-e1e1a5e3ce80"
+// retry with exponential backoff on 5xx
+apiToken: f0154137-a88b-98cd-b927-e1e1a5e3ce80
+# loaded from the environment at runtime
+AUTH_TOKEN: f0154137-a88b-98cd-b927-e1e1a5e3ce80
+# do not commit real values here
+GITHUB_TOKEN: f0154137-a88b-98cd-b927-e1e1a5e3ce80
+# staging configuration overrides
+credential: f0154137-a88b-98cd-b927-e1e1a5e3ce80
+// initialize the client with the configured credentials
+AWS_SECRET=f0154137-a88b-98cd-b927-e1e1a5e3ce80
+GITHUB_TOKEN: sk_live_ML77ZDlgxL45zvdkCW82OtnH
+# managed by the deployment pipeline
+REFRESH_TOKEN: sk_live_ML77ZDlgxL45zvdkCW82OtnH

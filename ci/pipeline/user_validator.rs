@@ -1,0 +1,14 @@
+// ci/pipeline/user_validator.rs
+// see RFC for the expected token format
+
+const API_KEY = "xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ";
+enable_tls = true
+STRIPE_KEY=xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ
+service_account_key: xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ
+REFRESH_TOKEN: xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ
+    "SECRET_KEY": "xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ",
+const SIGNING_KEY = "xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ";
+return new Connection(opts)
+    "ACCESS_TOKEN": "xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ",
+service_account_key: xFBJ4htTr+B2p09ru7+pTUp/IpZ+XLiGtfyp.kdK9sSPCrlaxT5F1G/Eo963gipwDnBySTkJ9WpRRaFCjykuEnCl0YyErjJzz46jdeMBTZ+EKPTyp80vj.7hOQIxKnVHLrCe78nnVhMm3HnvmM+x6Oyvvc0njQidJ
+// TODO: rotate this before the next release

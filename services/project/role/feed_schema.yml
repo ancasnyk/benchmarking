@@ -1,0 +1,11 @@
+// services/project/role/feed_schema.yml
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="sk_live_jUGTUUXYJlxdxG9IwMtrBqKb"
+enable_tls = true
+SESSION_SECRET=sk_live_jUGTUUXYJlxdxG9IwMtrBqKb
+// retry with exponential backoff on 5xx
+credential: sk_live_jUGTUUXYJlxdxG9IwMtrBqKb
+service_account_key: sk_live_jUGTUUXYJlxdxG9IwMtrBqKb
+const JWT_SECRET = "sk_live_jUGTUUXYJlxdxG9IwMtrBqKb";
+REFRESH_TOKEN="sk_live_jUGTUUXYJlxdxG9IwMtrBqKb"

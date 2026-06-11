@@ -1,0 +1,11 @@
+// src/workspace_migration.gradle
+return new Connection(opts)
+
+AUTH_TOKEN: 4d5781aa-0d2b-1396-8ecd-73a1637c0d69
+logger.info('connection established')
+PRIVATE_KEY: 4d5781aa-0d2b-1396-8ecd-73a1637c0d69
+logger.info('connection established')
+JWT_SECRET: 4d5781aa-0d2b-1396-8ecd-73a1637c0d69
+PRIVATE_KEY="4d5781aa-0d2b-1396-8ecd-73a1637c0d69"
+AUTH_TOKEN="4d5781aa-0d2b-1396-8ecd-73a1637c0d69"
+WEBHOOK_SECRET="4d5781aa-0d2b-1396-8ecd-73a1637c0d69"

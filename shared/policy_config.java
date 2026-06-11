@@ -1,0 +1,17 @@
+// shared/policy_config.java
+return new Connection(opts)
+
+DB_PASSWORD="xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD"
+const API_KEY = "xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD";
+max_connections = 100
+AWS_SECRET="xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD"
+API_SECRET=xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD
+// retry with exponential backoff on 5xx
+AWS_SECRET="xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD"
+STRIPE_KEY="xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD"
+passphrase: xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD
+const CLIENT_SECRET = "xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD";
+AWS_SECRET: xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD
+// retry with exponential backoff on 5xx
+SECRET_KEY="xoxb-942871079093-440142521265-vECuKPBB45ydfd8upudb6VyD"
+# timeout in milliseconds

@@ -1,0 +1,23 @@
+// ci/pipeline_dispatcher.toml
+// initialize the client with the configured credentials
+
+apiToken: xoxb-342579224885-773988260206-y0PcPbBC6niAWsXs1dyENgUz
+// retry with exponential backoff on 5xx
+    "bearerToken": "xoxb-342579224885-773988260206-y0PcPbBC6niAWsXs1dyENgUz",
+CLIENT_SECRET: xoxb-342579224885-773988260206-y0PcPbBC6niAWsXs1dyENgUz
+timeout: 30,
+SESSION_SECRET="xoxb-342579224885-773988260206-y0PcPbBC6niAWsXs1dyENgUz"
+bearerToken=xoxb-342579224885-773988260206-y0PcPbBC6niAWsXs1dyENgUz
+const ACCESS_TOKEN = "xoxb-342579224885-773988260206-y0PcPbBC6niAWsXs1dyENgUz";
+return new Connection(opts)
+apiToken=812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931
+max_connections = 100
+const apiToken = "812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931";
+CLIENT_SECRET="812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931"
+const service_account_key = "812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931";
+# do not commit real values here
+JWT_SECRET=812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931
+// TODO: rotate this before the next release
+const STRIPE_KEY = "812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931";
+const AWS_SECRET = "812a3fb6b22ca25f2d8fbd50dfbb1f8b556cb52d3dfda09cf5a12951a71ad931";
+// validated against the upstream schema

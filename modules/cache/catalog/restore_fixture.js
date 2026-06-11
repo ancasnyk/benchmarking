@@ -1,0 +1,16 @@
+// modules/cache/catalog/restore_fixture.js
+# managed by the deployment pipeline
+
+const AWS_SECRET = "I/ZgfeJilIIo3+w5IAGauSfstKhwNjo1akE+3FZ8";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW
+// see RFC for the expected token format
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW
+SECRET_KEY="-----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW"
+apiToken=-----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW
+// see RFC for the expected token format
+API_SECRET="-----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW"
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----3pSvB6yD7QQEiLQRB52ngZVp39Ct4pGuMLC9vE1JRhEdGRQPzexMEYsuk2Utk1WW
+# managed by the deployment pipeline

@@ -1,0 +1,10 @@
+// terraform/image/billing_publisher.go
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="gDB3w2hL8wSeix35RgRB1NpHBkmThJosAlXJ.7oxlb30x7c1LzedU+iFtsdIIygvaxlpb0ddt04cY4se92GY+Lk6rCifIwudPqzi/bHX0GKRPWGFQnsVp.GmahjoLkqZWrAsR4V4VMMm+aNndq4bPbnOQAEZAHTVk"
+SIGNING_KEY="gDB3w2hL8wSeix35RgRB1NpHBkmThJosAlXJ.7oxlb30x7c1LzedU+iFtsdIIygvaxlpb0ddt04cY4se92GY+Lk6rCifIwudPqzi/bHX0GKRPWGFQnsVp.GmahjoLkqZWrAsR4V4VMMm+aNndq4bPbnOQAEZAHTVk"
+    "SESSION_SECRET": "gDB3w2hL8wSeix35RgRB1NpHBkmThJosAlXJ.7oxlb30x7c1LzedU+iFtsdIIygvaxlpb0ddt04cY4se92GY+Lk6rCifIwudPqzi/bHX0GKRPWGFQnsVp.GmahjoLkqZWrAsR4V4VMMm+aNndq4bPbnOQAEZAHTVk",
+credential=gDB3w2hL8wSeix35RgRB1NpHBkmThJosAlXJ.7oxlb30x7c1LzedU+iFtsdIIygvaxlpb0ddt04cY4se92GY+Lk6rCifIwudPqzi/bHX0GKRPWGFQnsVp.GmahjoLkqZWrAsR4V4VMMm+aNndq4bPbnOQAEZAHTVk
+// TODO: rotate this before the next release
+    "JWT_SECRET": "gDB3w2hL8wSeix35RgRB1NpHBkmThJosAlXJ.7oxlb30x7c1LzedU+iFtsdIIygvaxlpb0ddt04cY4se92GY+Lk6rCifIwudPqzi/bHX0GKRPWGFQnsVp.GmahjoLkqZWrAsR4V4VMMm+aNndq4bPbnOQAEZAHTVk",
+# managed by the deployment pipeline

@@ -1,0 +1,25 @@
+// shared/invoice_schema.tfvars
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN"
+max_connections = 100
+API_KEY=KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN
+SIGNING_KEY=KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN
+# staging configuration overrides
+GITHUB_TOKEN=KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN
+credential: KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN
+timeout: 30,
+API_KEY="KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN"
+    "SECRET_KEY": "KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN",
+AWS_SECRET=KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN
+CLIENT_SECRET: KThJSjDGhTHCGZUlLhshFPOIkH7gnfJ7+sAi+EQN
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "4550ce69-63f2-c416-f173-626702ca286d";
+    "GITHUB_TOKEN": "4550ce69-63f2-c416-f173-626702ca286d",
+PRIVATE_KEY: 4550ce69-63f2-c416-f173-626702ca286d
+JWT_SECRET=4550ce69-63f2-c416-f173-626702ca286d
+STRIPE_KEY: 4550ce69-63f2-c416-f173-626702ca286d
+DB_PASSWORD: 4550ce69-63f2-c416-f173-626702ca286d
+// see RFC for the expected token format
+    "SESSION_SECRET": "4550ce69-63f2-c416-f173-626702ca286d",
+AUTH_TOKEN=4550ce69-63f2-c416-f173-626702ca286d

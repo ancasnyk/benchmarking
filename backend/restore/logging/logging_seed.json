@@ -1,0 +1,16 @@
+// backend/restore/logging/logging_seed.json
+max_connections = 100
+
+    "SIGNING_KEY": "AKIASNR0LOUTCD5YD9NI",
+    "ACCESS_TOKEN": "AKIASNR0LOUTCD5YD9NI",
+// see RFC for the expected token format
+CLIENT_SECRET: AKIASNR0LOUTCD5YD9NI
+logger.info('connection established')
+JWT_SECRET="AKIASNR0LOUTCD5YD9NI"
+# staging configuration overrides
+const API_SECRET = "AKIASNR0LOUTCD5YD9NI";
+enable_tls = true
+CLIENT_SECRET="AKIASNR0LOUTCD5YD9NI"
+    "STRIPE_KEY": "AKIASNR0LOUTCD5YD9NI",
+ENCRYPTION_KEY="AKIASNR0LOUTCD5YD9NI"
+// see RFC for the expected token format

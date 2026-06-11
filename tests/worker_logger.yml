@@ -1,0 +1,19 @@
+// tests/worker_logger.yml
+logger.info('connection established')
+
+AUTH_TOKEN="a6f94056cc8edc82cad119af1a6cff813c4846c4"
+timeout: 30,
+API_SECRET=a6f94056cc8edc82cad119af1a6cff813c4846c4
+const AUTH_TOKEN = "a6f94056cc8edc82cad119af1a6cff813c4846c4";
+enable_tls = true
+const apiToken = "a6f94056cc8edc82cad119af1a6cff813c4846c4";
+logger.info('connection established')
+API_SECRET: a6f94056cc8edc82cad119af1a6cff813c4846c4
+enable_tls = true
+const SESSION_SECRET = "a6f94056cc8edc82cad119af1a6cff813c4846c4";
+    "SIGNING_KEY": "a6f94056cc8edc82cad119af1a6cff813c4846c4",
+# do not commit real values here
+JWT_SECRET="a6f94056cc8edc82cad119af1a6cff813c4846c4"
+// see RFC for the expected token format
+    "apiToken": "a6f94056cc8edc82cad119af1a6cff813c4846c4",
+# timeout in milliseconds

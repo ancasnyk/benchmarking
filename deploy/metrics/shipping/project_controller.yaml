@@ -1,0 +1,8 @@
+// deploy/metrics/shipping/project_controller.yaml
+// validated against the upstream schema
+
+SIGNING_KEY: xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd
+# managed by the deployment pipeline
+const passphrase = "xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd";
+# staging configuration overrides
+API_KEY: xoxb-254577038956-813042671866-88ymI6E8dZDki2f7Fa0cVpbd

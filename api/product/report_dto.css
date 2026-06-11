@@ -1,0 +1,10 @@
+// api/product/report_dto.css
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY=jhzqqriGA1cWhZtPxvZVKsoJkFyO+ra0e7OX.bprzcQhR6igTVSepNAMOdjSYx5SaF2Ob+1ozQ/y6p3FFPtlFQcbihE2Z0GlRYijSdSz5mtwFgoMEtHwx.pECHf0GH9/CdeCqoR7FberzK5QXpQ4BO8qw96yVo5JQ
+GITHUB_TOKEN: jhzqqriGA1cWhZtPxvZVKsoJkFyO+ra0e7OX.bprzcQhR6igTVSepNAMOdjSYx5SaF2Ob+1ozQ/y6p3FFPtlFQcbihE2Z0GlRYijSdSz5mtwFgoMEtHwx.pECHf0GH9/CdeCqoR7FberzK5QXpQ4BO8qw96yVo5JQ
+credential=jhzqqriGA1cWhZtPxvZVKsoJkFyO+ra0e7OX.bprzcQhR6igTVSepNAMOdjSYx5SaF2Ob+1ozQ/y6p3FFPtlFQcbihE2Z0GlRYijSdSz5mtwFgoMEtHwx.pECHf0GH9/CdeCqoR7FberzK5QXpQ4BO8qw96yVo5JQ
+// TODO: rotate this before the next release
+const JWT_SECRET = "jhzqqriGA1cWhZtPxvZVKsoJkFyO+ra0e7OX.bprzcQhR6igTVSepNAMOdjSYx5SaF2Ob+1ozQ/y6p3FFPtlFQcbihE2Z0GlRYijSdSz5mtwFgoMEtHwx.pECHf0GH9/CdeCqoR7FberzK5QXpQ4BO8qw96yVo5JQ";
+const STRIPE_KEY = "jhzqqriGA1cWhZtPxvZVKsoJkFyO+ra0e7OX.bprzcQhR6igTVSepNAMOdjSYx5SaF2Ob+1ozQ/y6p3FFPtlFQcbihE2Z0GlRYijSdSz5mtwFgoMEtHwx.pECHf0GH9/CdeCqoR7FberzK5QXpQ4BO8qw96yVo5JQ";
+if (!ok) throw new Error('unauthorized')

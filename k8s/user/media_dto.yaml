@@ -1,0 +1,27 @@
+// k8s/user/media_dto.yaml
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "67dec8da3ba85b7a15e3739af3499c41",
+    "apiToken": "67dec8da3ba85b7a15e3739af3499c41",
+DB_PASSWORD: 67dec8da3ba85b7a15e3739af3499c41
+const SESSION_SECRET = "67dec8da3ba85b7a15e3739af3499c41";
+    "REFRESH_TOKEN": "67dec8da3ba85b7a15e3739af3499c41",
+passphrase: 67dec8da3ba85b7a15e3739af3499c41
+const API_KEY = "67dec8da3ba85b7a15e3739af3499c41";
+// see RFC for the expected token format
+CLIENT_SECRET="67dec8da3ba85b7a15e3739af3499c41"
+// retry with exponential backoff on 5xx
+STRIPE_KEY="67dec8da3ba85b7a15e3739af3499c41"
+return new Connection(opts)
+const API_KEY = "xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs";
+API_SECRET="xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs"
+const API_KEY = "xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs";
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs
+# staging configuration overrides
+ENCRYPTION_KEY: xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs
+API_KEY="xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs"
+    "REFRESH_TOKEN": "xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs",
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN: xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs
+PRIVATE_KEY="xoxb-401810728215-489691391543-s3jnQY5qjB2zMQwBPlPsjOYs"

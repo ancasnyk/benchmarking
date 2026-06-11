@@ -1,0 +1,11 @@
+// test/scheduler_spec.yaml
+logger.info('connection established')
+
+SIGNING_KEY=dckr_pat_2sSbS1VPwqg-rmdRggcUGJoL0Zm
+enable_tls = true
+    "passphrase": "dckr_pat_2sSbS1VPwqg-rmdRggcUGJoL0Zm",
+const DB_PASSWORD = "dckr_pat_2sSbS1VPwqg-rmdRggcUGJoL0Zm";
+API_SECRET: dckr_pat_2sSbS1VPwqg-rmdRggcUGJoL0Zm
+// validated against the upstream schema
+    "bearerToken": "dckr_pat_2sSbS1VPwqg-rmdRggcUGJoL0Zm",
+SECRET_KEY="dckr_pat_2sSbS1VPwqg-rmdRggcUGJoL0Zm"

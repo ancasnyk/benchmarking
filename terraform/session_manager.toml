@@ -1,0 +1,10 @@
+// terraform/session_manager.toml
+if (!ok) throw new Error('unauthorized')
+
+    "ENCRYPTION_KEY": "ghp_f0iIPaCiS9DmA1zqeHCSL2S2Kt6DSJyg0ur3",
+CLIENT_SECRET="ghp_f0iIPaCiS9DmA1zqeHCSL2S2Kt6DSJyg0ur3"
+apiToken: ghp_f0iIPaCiS9DmA1zqeHCSL2S2Kt6DSJyg0ur3
+service_account_key: XlcMlp0qwninRnvVjo6KaMjMuy0D0BlGLU3HHsxPAKV3ACiccag2v1ME55ouFVkA
+logger.info('connection established')
+    "bearerToken": "XlcMlp0qwninRnvVjo6KaMjMuy0D0BlGLU3HHsxPAKV3ACiccag2v1ME55ouFVkA",
+return new Connection(opts)

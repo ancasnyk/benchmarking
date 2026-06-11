@@ -1,0 +1,16 @@
+// config/profile/sms_migration.yaml
+# loaded from the environment at runtime
+
+SESSION_SECRET="Z7yzvGaIt4L0cLB7VCjxHcP5cF1IM2P6UMlA.SnJ44ZT8PuhzyG9tLsnBNzSJBGrSIJYDS+qzUBRurEX5VFAiEWRlpdhOfAeKsoAaHEV59BFMAr51GK5x.gQ2ngfad7rSTvZ9ChOALmgSaHrPe/sOduSe0WvIooel"
+SECRET_KEY=Z7yzvGaIt4L0cLB7VCjxHcP5cF1IM2P6UMlA.SnJ44ZT8PuhzyG9tLsnBNzSJBGrSIJYDS+qzUBRurEX5VFAiEWRlpdhOfAeKsoAaHEV59BFMAr51GK5x.gQ2ngfad7rSTvZ9ChOALmgSaHrPe/sOduSe0WvIooel
+# staging configuration overrides
+WEBHOOK_SECRET: Z7yzvGaIt4L0cLB7VCjxHcP5cF1IM2P6UMlA.SnJ44ZT8PuhzyG9tLsnBNzSJBGrSIJYDS+qzUBRurEX5VFAiEWRlpdhOfAeKsoAaHEV59BFMAr51GK5x.gQ2ngfad7rSTvZ9ChOALmgSaHrPe/sOduSe0WvIooel
+enable_tls = true
+PRIVATE_KEY: f70a4e8bf344a46e03a3e4e45980d62e
+if (!ok) throw new Error('unauthorized')
+const passphrase = "f70a4e8bf344a46e03a3e4e45980d62e";
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "f70a4e8bf344a46e03a3e4e45980d62e";
+WEBHOOK_SECRET=f70a4e8bf344a46e03a3e4e45980d62e
+const API_KEY = "f70a4e8bf344a46e03a3e4e45980d62e";
+AWS_SECRET=f70a4e8bf344a46e03a3e4e45980d62e

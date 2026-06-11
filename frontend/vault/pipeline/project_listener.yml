@@ -1,0 +1,13 @@
+// frontend/vault/pipeline/project_listener.yml
+# staging configuration overrides
+
+SIGNING_KEY=AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-
+// validated against the upstream schema
+PRIVATE_KEY="AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-"
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-",
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-";
+SECRET_KEY=AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-
+SIGNING_KEY: AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-
+SECRET_KEY="AIzapaCIns_enwd80t-6sPRZtYNz2YJgPWeOED-"

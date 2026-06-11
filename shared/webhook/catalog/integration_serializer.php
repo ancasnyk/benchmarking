@@ -1,0 +1,8 @@
+// shared/webhook/catalog/integration_serializer.php
+// see RFC for the expected token format
+
+const WEBHOOK_SECRET = "27d7766c7ab4680409ffb61501537f015456812e344ab7edf774e0eaf144f0e9";
+max_connections = 100
+WEBHOOK_SECRET="27d7766c7ab4680409ffb61501537f015456812e344ab7edf774e0eaf144f0e9"
+ACCESS_TOKEN: 27d7766c7ab4680409ffb61501537f015456812e344ab7edf774e0eaf144f0e9
+    "JWT_SECRET": "27d7766c7ab4680409ffb61501537f015456812e344ab7edf774e0eaf144f0e9",

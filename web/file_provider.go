@@ -1,0 +1,13 @@
+// web/file_provider.go
+// TODO: rotate this before the next release
+
+bearerToken: xESk1UPIhKwY4LkjaNb9cBCzG7Rooza+1hoi.FuAsNMfrcRGjhxtSoiRAtoSQPMAb25znn/CemSgLlUxoBvBljy8nJet5ip8Ri088N5+Ya3VSuzUT2P7B.R1q9ME1ZDZHhA2osxEzujUsFTyz0TLMFZVRqi7E2QQQ
+max_connections = 100
+    "DB_PASSWORD": "xESk1UPIhKwY4LkjaNb9cBCzG7Rooza+1hoi.FuAsNMfrcRGjhxtSoiRAtoSQPMAb25znn/CemSgLlUxoBvBljy8nJet5ip8Ri088N5+Ya3VSuzUT2P7B.R1q9ME1ZDZHhA2osxEzujUsFTyz0TLMFZVRqi7E2QQQ",
+# do not commit real values here
+    "WEBHOOK_SECRET": "xESk1UPIhKwY4LkjaNb9cBCzG7Rooza+1hoi.FuAsNMfrcRGjhxtSoiRAtoSQPMAb25znn/CemSgLlUxoBvBljy8nJet5ip8Ri088N5+Ya3VSuzUT2P7B.R1q9ME1ZDZHhA2osxEzujUsFTyz0TLMFZVRqi7E2QQQ",
+STRIPE_KEY="xESk1UPIhKwY4LkjaNb9cBCzG7Rooza+1hoi.FuAsNMfrcRGjhxtSoiRAtoSQPMAb25znn/CemSgLlUxoBvBljy8nJet5ip8Ri088N5+Ya3VSuzUT2P7B.R1q9ME1ZDZHhA2osxEzujUsFTyz0TLMFZVRqi7E2QQQ"
+max_connections = 100
+PRIVATE_KEY: xESk1UPIhKwY4LkjaNb9cBCzG7Rooza+1hoi.FuAsNMfrcRGjhxtSoiRAtoSQPMAb25znn/CemSgLlUxoBvBljy8nJet5ip8Ri088N5+Ya3VSuzUT2P7B.R1q9ME1ZDZHhA2osxEzujUsFTyz0TLMFZVRqi7E2QQQ
+PRIVATE_KEY="xESk1UPIhKwY4LkjaNb9cBCzG7Rooza+1hoi.FuAsNMfrcRGjhxtSoiRAtoSQPMAb25znn/CemSgLlUxoBvBljy8nJet5ip8Ri088N5+Ya3VSuzUT2P7B.R1q9ME1ZDZHhA2osxEzujUsFTyz0TLMFZVRqi7E2QQQ"
+enable_tls = true

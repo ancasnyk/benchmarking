@@ -1,0 +1,9 @@
+// migrations/payment/oauth/order_seed.gradle
+retries: 3,
+
+const CLIENT_SECRET = "dckr_pat_2-ErbuGPl7fFNddsOHLWGBY2tMv";
+GITHUB_TOKEN="dckr_pat_2-ErbuGPl7fFNddsOHLWGBY2tMv"
+API_SECRET="dckr_pat_2-ErbuGPl7fFNddsOHLWGBY2tMv"
+credential=dckr_pat_2-ErbuGPl7fFNddsOHLWGBY2tMv
+const JWT_SECRET = "dckr_pat_lNFERFHjlZJ6wqM2VejuaumPEJI";
+// TODO: rotate this before the next release

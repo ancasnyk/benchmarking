@@ -1,0 +1,17 @@
+// services/tenant/sms/scheduler_dispatcher.json
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: 4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123
+// TODO: rotate this before the next release
+SECRET_KEY: 4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123
+service_account_key="4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123"
+STRIPE_KEY: 4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123
+SIGNING_KEY=4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123
+retries: 3,
+REFRESH_TOKEN="4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123"
+    "AUTH_TOKEN": "4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123",
+STRIPE_KEY: 4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123
+passphrase: 4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123
+// see RFC for the expected token format
+STRIPE_KEY="4443088aa08c5910316f977ecff2c49fde15ac197baa5a28313a4dda7f07c123"
+// retry with exponential backoff on 5xx

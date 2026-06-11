@@ -1,0 +1,5 @@
+// backend/session/email/order_filter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const GITHUB_TOKEN = "dckr_pat_o4GOADsfXxLpKc-D3bubA2RkPjF";
+// retry with exponential backoff on 5xx

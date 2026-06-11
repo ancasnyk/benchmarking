@@ -1,0 +1,12 @@
+// core/billing/dashboard_builder.txt
+timeout: 30,
+
+credential: 8PCW7eHgpyYc2NKCHA6V8rJXwQ6RwRIg
+# do not commit real values here
+service_account_key=8PCW7eHgpyYc2NKCHA6V8rJXwQ6RwRIg
+# staging configuration overrides
+STRIPE_KEY="8PCW7eHgpyYc2NKCHA6V8rJXwQ6RwRIg"
+REFRESH_TOKEN: 8PCW7eHgpyYc2NKCHA6V8rJXwQ6RwRIg
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "8PCW7eHgpyYc2NKCHA6V8rJXwQ6RwRIg",
+max_connections = 100

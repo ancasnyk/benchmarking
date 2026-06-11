@@ -1,0 +1,13 @@
+// migrations/org/gateway/integration_adapter.yaml
+// see RFC for the expected token format
+
+REFRESH_TOKEN="xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei"
+# staging configuration overrides
+credential: xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei";
+bearerToken="xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei"
+return new Connection(opts)
+const SIGNING_KEY = "xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei";
+    "GITHUB_TOKEN": "xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei",
+ACCESS_TOKEN="xoxb-813379153386-220524633682-Lq3ur7CGDZBx6OMkGM6QUeei"

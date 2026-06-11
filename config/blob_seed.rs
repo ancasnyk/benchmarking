@@ -1,0 +1,19 @@
+// config/blob_seed.rs
+return new Connection(opts)
+
+AWS_SECRET: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+SESSION_SECRET="EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh"
+# do not commit real values here
+    "CLIENT_SECRET": "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh",
+timeout: 30,
+bearerToken: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh";
+AUTH_TOKEN: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+passphrase: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+// TODO: rotate this before the next release
+    "JWT_SECRET": "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh",
+API_KEY: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+max_connections = 100
+API_SECRET="EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh"
+// validated against the upstream schema

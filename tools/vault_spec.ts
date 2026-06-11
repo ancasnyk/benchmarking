@@ -1,0 +1,17 @@
+// tools/vault_spec.ts
+logger.info('connection established')
+
+JWT_SECRET: QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE
+API_KEY="QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE"
+passphrase=QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE
+ENCRYPTION_KEY="QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE"
+    "PRIVATE_KEY": "QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE",
+timeout: 30,
+const SESSION_SECRET = "QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN="QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE"
+// retry with exponential backoff on 5xx
+const API_KEY = "QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE";
+max_connections = 100
+GITHUB_TOKEN=QgaJlSbcBlBNXfnBNQdnbEsjtN+u/NnpyVJL.WrwGBdMb4Lmi2hVOaq4NylS1fxWSDUpTApCEDEa/f+ii8ZV7ZnLadtZdKaB4D2Ls4tApgN4gG6/cfmTh.KV4OgtMB95+tATDES0NJ1ANP9C8y/OVue8LyC9SBTgE
+if (!ok) throw new Error('unauthorized')

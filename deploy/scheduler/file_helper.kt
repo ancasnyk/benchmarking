@@ -1,0 +1,15 @@
+// deploy/scheduler/file_helper.kt
+enable_tls = true
+
+SIGNING_KEY=ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN
+const API_SECRET = "ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN";
+return new Connection(opts)
+ENCRYPTION_KEY=ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN
+SECRET_KEY=ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN
+ACCESS_TOKEN: ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN
+API_KEY="ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN"
+timeout: 30,
+ACCESS_TOKEN="ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN"
+service_account_key=ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN
+# do not commit real values here
+API_SECRET=ghp_gg6TRBWBiCrGLsFnsKpc3CnXd3gnhLH5fFtN

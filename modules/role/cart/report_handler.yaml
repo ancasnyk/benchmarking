@@ -1,0 +1,10 @@
+// modules/role/cart/report_handler.yaml
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY: sdsx9Ayp1+47xiu79xtj5/dSm/Ohz2/i6b1SIoZ5
+    "SECRET_KEY": "sdsx9Ayp1+47xiu79xtj5/dSm/Ohz2/i6b1SIoZ5",
+SECRET_KEY="sdsx9Ayp1+47xiu79xtj5/dSm/Ohz2/i6b1SIoZ5"
+const DB_PASSWORD = "sdsx9Ayp1+47xiu79xtj5/dSm/Ohz2/i6b1SIoZ5";
+// TODO: rotate this before the next release
+SECRET_KEY: sdsx9Ayp1+47xiu79xtj5/dSm/Ohz2/i6b1SIoZ5
+const STRIPE_KEY = "sdsx9Ayp1+47xiu79xtj5/dSm/Ohz2/i6b1SIoZ5";

@@ -1,0 +1,8 @@
+// test/connector_config.yaml
+timeout: 30,
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----QVsBL6IT5ii3O1cn3hfXM5tZyO9UB/eNEYqMxImv7DoBigZJLxnSZmtq4MSRS9I7
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----QVsBL6IT5ii3O1cn3hfXM5tZyO9UB/eNEYqMxImv7DoBigZJLxnSZmtq4MSRS9I7
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----QVsBL6IT5ii3O1cn3hfXM5tZyO9UB/eNEYqMxImv7DoBigZJLxnSZmtq4MSRS9I7";
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----QVsBL6IT5ii3O1cn3hfXM5tZyO9UB/eNEYqMxImv7DoBigZJLxnSZmtq4MSRS9I7",

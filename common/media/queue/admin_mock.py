@@ -1,0 +1,19 @@
+// common/media/queue/admin_mock.py
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY: gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY
+CLIENT_SECRET="gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY"
+API_SECRET=gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY
+DB_PASSWORD=gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY
+    "credential": "gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY",
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY
+apiToken="gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY"
+return new Connection(opts)
+AUTH_TOKEN: gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=sk_live_HNCXiRaaIQnfUvSmlNdyydFh
+    "apiToken": "sk_live_HNCXiRaaIQnfUvSmlNdyydFh",
+AUTH_TOKEN: sk_live_HNCXiRaaIQnfUvSmlNdyydFh
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "sk_live_HNCXiRaaIQnfUvSmlNdyydFh";

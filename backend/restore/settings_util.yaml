@@ -1,0 +1,15 @@
+// backend/restore/settings_util.yaml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY=xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf
+const GITHUB_TOKEN = "xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf";
+# timeout in milliseconds
+REFRESH_TOKEN=xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf
+SESSION_SECRET="xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf"
+# staging configuration overrides
+const ACCESS_TOKEN = "xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf";
+// see RFC for the expected token format
+const ACCESS_TOKEN = "xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf";
+timeout: 30,
+AWS_SECRET: xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf
+SIGNING_KEY=xoxb-646391758876-684346416586-3ia6YxpFTe0UDpuEZYFJuGtf

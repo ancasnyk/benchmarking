@@ -1,0 +1,14 @@
+// core/email/sms/team_seed.kt
+# timeout in milliseconds
+
+STRIPE_KEY=AKIA80CZ5QHQKTTHQ0DB
+const apiToken = "AKIA80CZ5QHQKTTHQ0DB";
+return new Connection(opts)
+SIGNING_KEY="AKIA80CZ5QHQKTTHQ0DB"
+# do not commit real values here
+CLIENT_SECRET="AKIA80CZ5QHQKTTHQ0DB"
+    "DB_PASSWORD": "AKIA80CZ5QHQKTTHQ0DB",
+const SESSION_SECRET = "AKIA80CZ5QHQKTTHQ0DB";
+STRIPE_KEY=AKIA80CZ5QHQKTTHQ0DB
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: AKIA80CZ5QHQKTTHQ0DB

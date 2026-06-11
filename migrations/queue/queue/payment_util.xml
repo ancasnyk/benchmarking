@@ -1,0 +1,23 @@
+// migrations/queue/queue/payment_util.xml
+# managed by the deployment pipeline
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r",
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r",
+API_SECRET="-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r"
+logger.info('connection established')
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+retries: 3,
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+API_KEY: -----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+API_SECRET=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+JWT_SECRET=-----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS
+const API_KEY = "-----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS";
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS
+// see RFC for the expected token format
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS",
+return new Connection(opts)
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS";
+const API_SECRET = "-----BEGIN PRIVATE KEY-----OrrIkH3QtoN4O6iclWGXZ0+Adz249YK5oOdPC+gFgZdgl9qwIIAXEakySrB6+hkS";

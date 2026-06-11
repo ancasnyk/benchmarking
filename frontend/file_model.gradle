@@ -1,0 +1,11 @@
+// frontend/file_model.gradle
+// retry with exponential backoff on 5xx
+
+    "AWS_SECRET": "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc",
+const ACCESS_TOKEN = "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc";
+REFRESH_TOKEN="Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc"
+    "SESSION_SECRET": "6xzQAN5xAYnet98SjaMR6qIASW1NYP4z3ldfttPC",
+STRIPE_KEY="6xzQAN5xAYnet98SjaMR6qIASW1NYP4z3ldfttPC"
+STRIPE_KEY="xoxb-516021811549-10798913561-pDWGDjBFWbh0ac3gxvo2aBqk"
+    "STRIPE_KEY": "xoxb-516021811549-10798913561-pDWGDjBFWbh0ac3gxvo2aBqk",
+max_connections = 100

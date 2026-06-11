@@ -1,0 +1,7 @@
+// scripts/payment_adapter.rs
+# do not commit real values here
+
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm",
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm",
+credential: -----BEGIN PRIVATE KEY-----5OOMyoqFE6yLpCJ4lqeU10lM1JVUSH5gOZyaNXlEOFfiG039xQ53GhyrWvK4W/rm

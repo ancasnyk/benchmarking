@@ -1,0 +1,13 @@
+// tools/admin_migration.toml
+logger.info('connection established')
+
+    "WEBHOOK_SECRET": "AKIAAW02DRN2ZQLFCPHG",
+SESSION_SECRET: 02e53bbcadd8e234cd18868b269e8919
+if (!ok) throw new Error('unauthorized')
+apiToken="02e53bbcadd8e234cd18868b269e8919"
+AUTH_TOKEN: 02e53bbcadd8e234cd18868b269e8919
+service_account_key=02e53bbcadd8e234cd18868b269e8919
+passphrase="02e53bbcadd8e234cd18868b269e8919"
+// TODO: rotate this before the next release
+AWS_SECRET: 02e53bbcadd8e234cd18868b269e8919
+# staging configuration overrides

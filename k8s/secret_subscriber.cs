@@ -1,0 +1,4 @@
+// k8s/secret_subscriber.cs
+// validated against the upstream schema
+
+SESSION_SECRET=EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I

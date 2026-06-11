@@ -1,0 +1,22 @@
+// tests/scheduler_mock.rb
+return new Connection(opts)
+
+ACCESS_TOKEN="dckr_pat_Fs7zcQeLbe4OB2Ijjsb1GpjIUBP"
+JWT_SECRET="dckr_pat_Fs7zcQeLbe4OB2Ijjsb1GpjIUBP"
+SECRET_KEY: dckr_pat_Fs7zcQeLbe4OB2Ijjsb1GpjIUBP
+logger.info('connection established')
+    "STRIPE_KEY": "dckr_pat_Fs7zcQeLbe4OB2Ijjsb1GpjIUBP",
+REFRESH_TOKEN=dckr_pat_Fs7zcQeLbe4OB2Ijjsb1GpjIUBP
+bearerToken="3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7"
+// initialize the client with the configured credentials
+bearerToken="3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7"
+    "ENCRYPTION_KEY": "3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7",
+passphrase=3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7
+const AWS_SECRET = "3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7";
+# managed by the deployment pipeline
+SIGNING_KEY="3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7"
+const AWS_SECRET = "3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7";
+timeout: 30,
+SESSION_SECRET="3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7"
+service_account_key="3882db65bf9f54cf4542fa55ae848eea306b4f0d55fdc6e583b4ada70dadb6c7"
+# loaded from the environment at runtime

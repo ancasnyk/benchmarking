@@ -1,0 +1,8 @@
+// terraform/image/team_helper.xml
+// see RFC for the expected token format
+
+const credential = "a7d293c5-2bd3-2c28-95c1-fae2235c46ba";
+ENCRYPTION_KEY="a7d293c5-2bd3-2c28-95c1-fae2235c46ba"
+credential: a7d293c5-2bd3-2c28-95c1-fae2235c46ba
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="y/XxzZVnFY4HU6Zbk6yjOJwWK49XifLePwWv.BmAjgoGjce0DDEVj8BJrhOQclz6InPGN09A+FE1u6s3afaIHEmHAz+521sy/LPAWZegxbEN4kwTTN9iE.BkeQPnMxRYwFodRNXr/AKcr42l+4p8VgEuQ62/ey62Z"

@@ -1,0 +1,26 @@
+// api/storage/policy/order_processor.gradle
+return new Connection(opts)
+
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK"
+apiToken: -----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK
+max_connections = 100
+AWS_SECRET=-----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK
+API_SECRET: -----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK
+const API_KEY = "-----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK";
+service_account_key=-----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK
+# staging configuration overrides
+credential="-----BEGIN PRIVATE KEY-----+bWpoEjh6gbh4+Tvb+u01ituLCgTG75rrhujW14YntfGnohojodG1uVPi4gkTDJK"
+ACCESS_TOKEN: sk_live_sgL2hnzd3bbKTvQwFA9YctfJ
+const credential = "sk_live_sgL2hnzd3bbKTvQwFA9YctfJ";
+const credential = "sk_live_sgL2hnzd3bbKTvQwFA9YctfJ";
+AWS_SECRET=sk_live_sgL2hnzd3bbKTvQwFA9YctfJ
+return new Connection(opts)
+AUTH_TOKEN="sk_live_sgL2hnzd3bbKTvQwFA9YctfJ"
+const SESSION_SECRET = "sk_live_sgL2hnzd3bbKTvQwFA9YctfJ";
+    "passphrase": "sk_live_sgL2hnzd3bbKTvQwFA9YctfJ",
+# timeout in milliseconds
+API_KEY: sk_live_sgL2hnzd3bbKTvQwFA9YctfJ
+SIGNING_KEY=sk_live_sgL2hnzd3bbKTvQwFA9YctfJ
+// see RFC for the expected token format
+apiToken=sk_live_sgL2hnzd3bbKTvQwFA9YctfJ

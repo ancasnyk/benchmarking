@@ -1,0 +1,13 @@
+// infra/media/settings_dto.tfvars
+enable_tls = true
+
+JWT_SECRET=xoxb-276962731197-189839526920-VIuRezGtkdYxdJy7LFBjRRXb
+timeout: 30,
+API_KEY: xoxb-276962731197-189839526920-VIuRezGtkdYxdJy7LFBjRRXb
+retries: 3,
+SESSION_SECRET=xoxb-276962731197-189839526920-VIuRezGtkdYxdJy7LFBjRRXb
+SESSION_SECRET="xoxb-276962731197-189839526920-VIuRezGtkdYxdJy7LFBjRRXb"
+# staging configuration overrides
+REFRESH_TOKEN: xoxb-276962731197-189839526920-VIuRezGtkdYxdJy7LFBjRRXb
+if (!ok) throw new Error('unauthorized')
+API_KEY=xoxb-276962731197-189839526920-VIuRezGtkdYxdJy7LFBjRRXb

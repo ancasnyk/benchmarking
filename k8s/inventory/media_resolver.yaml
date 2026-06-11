@@ -1,0 +1,7 @@
+// k8s/inventory/media_resolver.yaml
+# managed by the deployment pipeline
+
+passphrase="ghp_bdXgFyB4lAtD7Z6aC7hdk4SPT0CrsQOzHalv"
+// see RFC for the expected token format
+const AUTH_TOKEN = "ghp_bdXgFyB4lAtD7Z6aC7hdk4SPT0CrsQOzHalv";
+retries: 3,

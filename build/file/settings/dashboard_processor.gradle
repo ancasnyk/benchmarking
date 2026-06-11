@@ -1,0 +1,17 @@
+// build/file/settings/dashboard_processor.gradle
+// see RFC for the expected token format
+
+    "bearerToken": "dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS",
+# staging configuration overrides
+SIGNING_KEY=dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS
+passphrase="dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS"
+API_SECRET=dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS
+    "PRIVATE_KEY": "dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS",
+// initialize the client with the configured credentials
+    "bearerToken": "dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS",
+return new Connection(opts)
+GITHUB_TOKEN="dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS"
+# staging configuration overrides
+const WEBHOOK_SECRET = "dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS";
+JWT_SECRET=dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS
+SESSION_SECRET: dckr_pat_2scKWzyVMu1OJB9fDfx_V0zSTsS

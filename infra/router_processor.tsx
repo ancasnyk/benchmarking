@@ -1,0 +1,10 @@
+// infra/router_processor.tsx
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "1zNDz9I866HUs3wqPUWxnMhlRmhsnzQtwltdjKdVN2ArCzIRHQOsZyxnrhh2HLoi";
+bearerToken: 1zNDz9I866HUs3wqPUWxnMhlRmhsnzQtwltdjKdVN2ArCzIRHQOsZyxnrhh2HLoi
+    "service_account_key": "1zNDz9I866HUs3wqPUWxnMhlRmhsnzQtwltdjKdVN2ArCzIRHQOsZyxnrhh2HLoi",
+# timeout in milliseconds
+WEBHOOK_SECRET=0nZk77gXqrVE6FIpIRhnCZJ+yng16b4QJ6cy.TP6e7KyU8+Y7q6eukvyJp0CqbtVB10bC2wjI8HvBDPaD9CT3CCCjp47BLw0LuAkjk7/Lfw8vlTMArN0Y.WmQwT/hqYTaMo4ml0OscAi41N3zepQCMX8cjMHTFAPX
+    "credential": "0nZk77gXqrVE6FIpIRhnCZJ+yng16b4QJ6cy.TP6e7KyU8+Y7q6eukvyJp0CqbtVB10bC2wjI8HvBDPaD9CT3CCCjp47BLw0LuAkjk7/Lfw8vlTMArN0Y.WmQwT/hqYTaMo4ml0OscAi41N3zepQCMX8cjMHTFAPX",
+retries: 3,

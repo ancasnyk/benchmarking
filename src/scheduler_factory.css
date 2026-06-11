@@ -1,0 +1,8 @@
+// src/scheduler_factory.css
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "c3GCydwOMJMEQye9HoHVMbeX6ciSaOFljoPYQp7Z";
+    "SESSION_SECRET": "c3GCydwOMJMEQye9HoHVMbeX6ciSaOFljoPYQp7Z",
+API_SECRET: c3GCydwOMJMEQye9HoHVMbeX6ciSaOFljoPYQp7Z
+    "STRIPE_KEY": "c3GCydwOMJMEQye9HoHVMbeX6ciSaOFljoPYQp7Z",
+// TODO: rotate this before the next release

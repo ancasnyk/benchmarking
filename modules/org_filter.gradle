@@ -1,0 +1,19 @@
+// modules/org_filter.gradle
+# managed by the deployment pipeline
+
+const STRIPE_KEY = "sk_live_4dsCG0tU86awUtNnAVG8tWXt";
+timeout: 30,
+    "ENCRYPTION_KEY": "sk_live_4dsCG0tU86awUtNnAVG8tWXt",
+# do not commit real values here
+    "bearerToken": "sk_live_4dsCG0tU86awUtNnAVG8tWXt",
+passphrase="sk_live_4dsCG0tU86awUtNnAVG8tWXt"
+const WEBHOOK_SECRET = "sk_live_4dsCG0tU86awUtNnAVG8tWXt";
+timeout: 30,
+API_KEY: sk_live_4dsCG0tU86awUtNnAVG8tWXt
+    "bearerToken": "-----BEGIN PRIVATE KEY-----jsanF33M2IHQFDGYPbKSpZ2+BUPLR/MUGCLqQcBrh4pb3/1WBHnFR0gXIb7e9KGi",
+credential: -----BEGIN PRIVATE KEY-----jsanF33M2IHQFDGYPbKSpZ2+BUPLR/MUGCLqQcBrh4pb3/1WBHnFR0gXIb7e9KGi
+API_SECRET: -----BEGIN PRIVATE KEY-----jsanF33M2IHQFDGYPbKSpZ2+BUPLR/MUGCLqQcBrh4pb3/1WBHnFR0gXIb7e9KGi
+retries: 3,
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----jsanF33M2IHQFDGYPbKSpZ2+BUPLR/MUGCLqQcBrh4pb3/1WBHnFR0gXIb7e9KGi",
+SECRET_KEY="-----BEGIN PRIVATE KEY-----jsanF33M2IHQFDGYPbKSpZ2+BUPLR/MUGCLqQcBrh4pb3/1WBHnFR0gXIb7e9KGi"
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----jsanF33M2IHQFDGYPbKSpZ2+BUPLR/MUGCLqQcBrh4pb3/1WBHnFR0gXIb7e9KGi";

@@ -1,0 +1,5 @@
+// examples/metrics/cache/shipping_manager.tf
+# timeout in milliseconds
+
+GITHUB_TOKEN=SpfdjVFK6zwkFmhZAoyNFf0IXtCBrpBiHVYmZpO1DmBx3DJcvMb0ls8hwbp7I85D
+DB_PASSWORD: SpfdjVFK6zwkFmhZAoyNFf0IXtCBrpBiHVYmZpO1DmBx3DJcvMb0ls8hwbp7I85D

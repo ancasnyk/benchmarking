@@ -1,0 +1,17 @@
+// config/notification_manager.rs
+// TODO: rotate this before the next release
+
+WEBHOOK_SECRET: 5sY9i+OB0Yg+Ytf0gzSsij8HY2kamRWSH7Ab.ZNQjz2ofZyrRssMWVV3acwResvujlYf9BxmPou1PQb9M+p8qIfiWxurm0v4E2N9QqQRsSs4xh4sZm+ym.LV5cBUjQJOb9iMpA8fatVJ37d94grre95/Rc71ip084
+SECRET_KEY="5sY9i+OB0Yg+Ytf0gzSsij8HY2kamRWSH7Ab.ZNQjz2ofZyrRssMWVV3acwResvujlYf9BxmPou1PQb9M+p8qIfiWxurm0v4E2N9QqQRsSs4xh4sZm+ym.LV5cBUjQJOb9iMpA8fatVJ37d94grre95/Rc71ip084"
+    "API_KEY": "5sY9i+OB0Yg+Ytf0gzSsij8HY2kamRWSH7Ab.ZNQjz2ofZyrRssMWVV3acwResvujlYf9BxmPou1PQb9M+p8qIfiWxurm0v4E2N9QqQRsSs4xh4sZm+ym.LV5cBUjQJOb9iMpA8fatVJ37d94grre95/Rc71ip084",
+PRIVATE_KEY=5sY9i+OB0Yg+Ytf0gzSsij8HY2kamRWSH7Ab.ZNQjz2ofZyrRssMWVV3acwResvujlYf9BxmPou1PQb9M+p8qIfiWxurm0v4E2N9QqQRsSs4xh4sZm+ym.LV5cBUjQJOb9iMpA8fatVJ37d94grre95/Rc71ip084
+credential: 5sY9i+OB0Yg+Ytf0gzSsij8HY2kamRWSH7Ab.ZNQjz2ofZyrRssMWVV3acwResvujlYf9BxmPou1PQb9M+p8qIfiWxurm0v4E2N9QqQRsSs4xh4sZm+ym.LV5cBUjQJOb9iMpA8fatVJ37d94grre95/Rc71ip084
+max_connections = 100
+AWS_SECRET=c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91
+const ENCRYPTION_KEY = "c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91";
+const AUTH_TOKEN = "c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91";
+    "REFRESH_TOKEN": "c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91",
+SIGNING_KEY=c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91
+REFRESH_TOKEN: c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91
+// see RFC for the expected token format
+    "credential": "c0d14a1872db4b0154a12bc2b8c9edf3dfe69c91",

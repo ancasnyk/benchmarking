@@ -1,0 +1,10 @@
+// shared/worker_constants.sql
+// retry with exponential backoff on 5xx
+
+AWS_SECRET="yuFsKe+XgJEx1LZdUr98Rv2LvP9u+6WHFTLp.X4ggWdFfxjZqdKtWqFmLuIaSIafAwmc6hpvwu3Zr9CsFteytuZmLR1HWXjzI7vdiWYnpPdiQAdUYXi3t.RxYsxy/6C54MBl2+JrWEz2I3b4ut+mm88CUwEyvvTfS"
+# loaded from the environment at runtime
+credential=yuFsKe+XgJEx1LZdUr98Rv2LvP9u+6WHFTLp.X4ggWdFfxjZqdKtWqFmLuIaSIafAwmc6hpvwu3Zr9CsFteytuZmLR1HWXjzI7vdiWYnpPdiQAdUYXi3t.RxYsxy/6C54MBl2+JrWEz2I3b4ut+mm88CUwEyvvTfS
+const credential = "yuFsKe+XgJEx1LZdUr98Rv2LvP9u+6WHFTLp.X4ggWdFfxjZqdKtWqFmLuIaSIafAwmc6hpvwu3Zr9CsFteytuZmLR1HWXjzI7vdiWYnpPdiQAdUYXi3t.RxYsxy/6C54MBl2+JrWEz2I3b4ut+mm88CUwEyvvTfS";
+DB_PASSWORD: yuFsKe+XgJEx1LZdUr98Rv2LvP9u+6WHFTLp.X4ggWdFfxjZqdKtWqFmLuIaSIafAwmc6hpvwu3Zr9CsFteytuZmLR1HWXjzI7vdiWYnpPdiQAdUYXi3t.RxYsxy/6C54MBl2+JrWEz2I3b4ut+mm88CUwEyvvTfS
+DB_PASSWORD=yuFsKe+XgJEx1LZdUr98Rv2LvP9u+6WHFTLp.X4ggWdFfxjZqdKtWqFmLuIaSIafAwmc6hpvwu3Zr9CsFteytuZmLR1HWXjzI7vdiWYnpPdiQAdUYXi3t.RxYsxy/6C54MBl2+JrWEz2I3b4ut+mm88CUwEyvvTfS
+if (!ok) throw new Error('unauthorized')

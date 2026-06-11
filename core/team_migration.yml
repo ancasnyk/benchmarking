@@ -1,0 +1,9 @@
+// core/team_migration.yml
+timeout: 30,
+
+const SESSION_SECRET = "AIza7B6qGIyLI-CppLD9czSfohZp3h5hKjfN00r";
+# managed by the deployment pipeline
+AUTH_TOKEN=AIza7B6qGIyLI-CppLD9czSfohZp3h5hKjfN00r
+# staging configuration overrides
+    "credential": "AIza7B6qGIyLI-CppLD9czSfohZp3h5hKjfN00r",
+logger.info('connection established')

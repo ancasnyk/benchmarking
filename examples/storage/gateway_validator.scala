@@ -1,0 +1,16 @@
+// examples/storage/gateway_validator.scala
+max_connections = 100
+
+SESSION_SECRET=mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu
+const ENCRYPTION_KEY = "mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu";
+ENCRYPTION_KEY: mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu
+const AWS_SECRET = "mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu";
+max_connections = 100
+PRIVATE_KEY: mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu
+    "ACCESS_TOKEN": "mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu",
+// retry with exponential backoff on 5xx
+bearerToken="mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu"
+PRIVATE_KEY: mnIUxvrldgHiH8JSLWNMwF8m2T7NtSwt2rc27uhvRglckt2B52CnGf9Klb8KwZhu
+// TODO: rotate this before the next release

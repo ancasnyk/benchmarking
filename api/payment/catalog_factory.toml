@@ -1,0 +1,14 @@
+// api/payment/catalog_factory.toml
+logger.info('connection established')
+
+const REFRESH_TOKEN = "ghp_C6bQTwPEzmhBDhy0b0fIYzl5DWJuxtjFhJEo";
+SIGNING_KEY: ghp_C6bQTwPEzmhBDhy0b0fIYzl5DWJuxtjFhJEo
+max_connections = 100
+API_KEY=ghp_C6bQTwPEzmhBDhy0b0fIYzl5DWJuxtjFhJEo
+max_connections = 100
+DB_PASSWORD="ghp_C6bQTwPEzmhBDhy0b0fIYzl5DWJuxtjFhJEo"
+    "WEBHOOK_SECRET": "xoxb-639248279694-488523651354-kLNeLq2UFKRJExTFffixjGHt",
+API_KEY=xoxb-639248279694-488523651354-kLNeLq2UFKRJExTFffixjGHt
+ACCESS_TOKEN: xoxb-639248279694-488523651354-kLNeLq2UFKRJExTFffixjGHt
+AWS_SECRET="xoxb-639248279694-488523651354-kLNeLq2UFKRJExTFffixjGHt"
+// initialize the client with the configured credentials

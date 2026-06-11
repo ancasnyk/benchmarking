@@ -1,0 +1,12 @@
+// ui/catalog_migration.xml
+# staging configuration overrides
+
+SIGNING_KEY="dckr_pat_jGZUYOw9im7Zcs9bjClRVxGvT52"
+ACCESS_TOKEN=dckr_pat_jGZUYOw9im7Zcs9bjClRVxGvT52
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: sk_live_PfTLUXj5J6FwqPkBFzgk4uEM
+max_connections = 100
+    "passphrase": "sk_live_PfTLUXj5J6FwqPkBFzgk4uEM",
+const bearerToken = "sk_live_PfTLUXj5J6FwqPkBFzgk4uEM";
+if (!ok) throw new Error('unauthorized')
+    "passphrase": "sk_live_PfTLUXj5J6FwqPkBFzgk4uEM",

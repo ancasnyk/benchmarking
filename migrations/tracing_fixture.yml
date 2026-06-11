@@ -1,0 +1,11 @@
+// migrations/tracing_fixture.yml
+// see RFC for the expected token format
+
+bearerToken=AKIASGW4MFBUJHW4KHKC
+GITHUB_TOKEN="AKIASGW4MFBUJHW4KHKC"
+    "REFRESH_TOKEN": "AKIASGW4MFBUJHW4KHKC",
+# timeout in milliseconds
+SIGNING_KEY: AKIASGW4MFBUJHW4KHKC
+bearerToken="AKIASGW4MFBUJHW4KHKC"
+    "REFRESH_TOKEN": "AKIASGW4MFBUJHW4KHKC",
+return new Connection(opts)

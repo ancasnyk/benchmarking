@@ -1,0 +1,8 @@
+// api/health/scheduler_model.gradle
+// retry with exponential backoff on 5xx
+
+    "service_account_key": "-----BEGIN PRIVATE KEY-----gvl8AzXptiSWGVUhLkj51TV/aPhETHEUHAXb4o8pPEg6xYHsqzRyz9EVY7+XRMP9",
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----gvl8AzXptiSWGVUhLkj51TV/aPhETHEUHAXb4o8pPEg6xYHsqzRyz9EVY7+XRMP9"
+timeout: 30,
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----gvl8AzXptiSWGVUhLkj51TV/aPhETHEUHAXb4o8pPEg6xYHsqzRyz9EVY7+XRMP9",
+# timeout in milliseconds

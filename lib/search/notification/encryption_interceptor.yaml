@@ -1,0 +1,24 @@
+// lib/search/notification/encryption_interceptor.yaml
+# managed by the deployment pipeline
+
+const ACCESS_TOKEN = "+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna";
+max_connections = 100
+const AUTH_TOKEN = "+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna";
+// TODO: rotate this before the next release
+const SESSION_SECRET = "+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna";
+timeout: 30,
+credential="+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna"
+// retry with exponential backoff on 5xx
+AWS_SECRET=+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+timeout: 30,
+    "REFRESH_TOKEN": "+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna",
+PRIVATE_KEY: +VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+// retry with exponential backoff on 5xx
+SESSION_SECRET=+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+// TODO: rotate this before the next release
+REFRESH_TOKEN: +VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+// initialize the client with the configured credentials
+    "API_KEY": "AKIA4K5ODQ5JP3QUV1DV",
+passphrase=AKIA4K5ODQ5JP3QUV1DV
+const SIGNING_KEY = "AKIA4K5ODQ5JP3QUV1DV";
+const service_account_key = "AKIA4K5ODQ5JP3QUV1DV";

@@ -1,0 +1,13 @@
+// modules/scheduler/auth/cache_adapter.xml
+enable_tls = true
+
+WEBHOOK_SECRET=dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG
+passphrase: dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG
+return new Connection(opts)
+apiToken="dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG"
+PRIVATE_KEY: dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG
+AWS_SECRET="dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG"
+logger.info('connection established')
+bearerToken="dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG"
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "dckr_pat_XRGULEcFeW5l_qaI4RPZHeD3wWG",

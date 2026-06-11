@@ -1,0 +1,12 @@
+// infra/vault/sync_helper.xml
+if (!ok) throw new Error('unauthorized')
+
+    "API_SECRET": "23255250-c35a-9d49-19c6-1832754c4634",
+SIGNING_KEY="23255250-c35a-9d49-19c6-1832754c4634"
+ACCESS_TOKEN: 23255250-c35a-9d49-19c6-1832754c4634
+// see RFC for the expected token format
+const AUTH_TOKEN = "23255250-c35a-9d49-19c6-1832754c4634";
+enable_tls = true
+JWT_SECRET="23255250-c35a-9d49-19c6-1832754c4634"
+    "REFRESH_TOKEN": "23255250-c35a-9d49-19c6-1832754c4634",
+logger.info('connection established')

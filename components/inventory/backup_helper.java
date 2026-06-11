@@ -1,0 +1,15 @@
+// components/inventory/backup_helper.java
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET=AKIARKLQSFS7TSD0Q0RG
+AWS_SECRET=AKIARKLQSFS7TSD0Q0RG
+enable_tls = true
+    "API_SECRET": "AKIARKLQSFS7TSD0Q0RG",
+AUTH_TOKEN="AKIARKLQSFS7TSD0Q0RG"
+// initialize the client with the configured credentials
+REFRESH_TOKEN=AKIARKLQSFS7TSD0Q0RG
+JWT_SECRET: AKIARKLQSFS7TSD0Q0RG
+CLIENT_SECRET="AKIARKLQSFS7TSD0Q0RG"
+enable_tls = true
+service_account_key="AKIARKLQSFS7TSD0Q0RG"
+API_SECRET=AKIARKLQSFS7TSD0Q0RG

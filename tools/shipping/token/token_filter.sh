@@ -1,0 +1,16 @@
+// tools/shipping/token/token_filter.sh
+# timeout in milliseconds
+
+const credential = "01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010";
+STRIPE_KEY=01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+STRIPE_KEY=01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+// initialize the client with the configured credentials
+DB_PASSWORD: 01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+    "ACCESS_TOKEN": "01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010",
+max_connections = 100
+JWT_SECRET: 01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+bearerToken: 01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+const SIGNING_KEY = "01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010";
+logger.info('connection established')
+credential="01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010"
+const SECRET_KEY = "01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010";

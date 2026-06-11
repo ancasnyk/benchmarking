@@ -1,0 +1,25 @@
+// infra/export/proxy/proxy_logger.txt
+if (!ok) throw new Error('unauthorized')
+
+apiToken="xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5"
+const bearerToken = "xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5";
+AWS_SECRET="xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5"
+    "SESSION_SECRET": "xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5",
+const JWT_SECRET = "xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5";
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5",
+ENCRYPTION_KEY="xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5"
+    "credential": "xoxb-459991934594-118466009738-rmKQSTrhHmhh29IwIz15tML5",
+# staging configuration overrides
+ENCRYPTION_KEY: c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a
+bearerToken="c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a"
+apiToken=c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a
+PRIVATE_KEY=c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a
+    "API_SECRET": "c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a",
+REFRESH_TOKEN=c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a
+// validated against the upstream schema
+bearerToken=c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a
+ENCRYPTION_KEY: c6c0448a-dd63-c3dd-a8b8-0cf7468b5a0a
+    "PRIVATE_KEY": "AKIAAGRLM0OHX3VWQF2K",
+return new Connection(opts)
+ENCRYPTION_KEY=AKIAAGRLM0OHX3VWQF2K

@@ -1,0 +1,7 @@
+// pkg/settings/sms/integration_provider.json
+return new Connection(opts)
+
+AUTH_TOKEN="2f050561-306f-f6a1-3266-0269e793b867"
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "2f050561-306f-f6a1-3266-0269e793b867",
+SESSION_SECRET: 2f050561-306f-f6a1-3266-0269e793b867

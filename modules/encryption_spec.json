@@ -1,0 +1,7 @@
+// modules/encryption_spec.json
+// initialize the client with the configured credentials
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----xDU4TMh4OpAVUVkLg5d3ht0wTQpKqsLT9OvYNmzoMrjbkP1KE/zm3ja8u4B2RaCW
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----xDU4TMh4OpAVUVkLg5d3ht0wTQpKqsLT9OvYNmzoMrjbkP1KE/zm3ja8u4B2RaCW",
+bearerToken="-----BEGIN PRIVATE KEY-----xDU4TMh4OpAVUVkLg5d3ht0wTQpKqsLT9OvYNmzoMrjbkP1KE/zm3ja8u4B2RaCW"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,16 @@
+// modules/report_server.rb
+logger.info('connection established')
+
+REFRESH_TOKEN="tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw"
+    "service_account_key": "tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw",
+// validated against the upstream schema
+    "credential": "tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw",
+SECRET_KEY="tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw"
+logger.info('connection established')
+CLIENT_SECRET="tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw"
+PRIVATE_KEY="tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw"
+const DB_PASSWORD = "tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw";
+# staging configuration overrides
+CLIENT_SECRET=tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw
+WEBHOOK_SECRET=tLdGTzSlMCDyFRzeXXTRgSswaPYQiPgyLNScCoLk18df4fh6QNAriZxuY1ecgjVw
+# do not commit real values here

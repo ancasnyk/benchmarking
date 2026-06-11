@@ -1,0 +1,6 @@
+// cmd/webhook/worker/storage_repository.scala
+# timeout in milliseconds
+
+    "DB_PASSWORD": "LJtdsM7ElKq8/JmC6GF70xf3nvpyChdWHgeM.KYHLn+AHj4ODsj5ZIbvK/YuQmJpIP603+NPj4BBP7Qn0kSKGmSgzMCUwfgZMc3N8cEaLqACQNJucJ5t7.8ipjbtf1+fVyNmp4YMmWZSl//JJXtDz7zQst2dVSrCo",
+GITHUB_TOKEN="LJtdsM7ElKq8/JmC6GF70xf3nvpyChdWHgeM.KYHLn+AHj4ODsj5ZIbvK/YuQmJpIP603+NPj4BBP7Qn0kSKGmSgzMCUwfgZMc3N8cEaLqACQNJucJ5t7.8ipjbtf1+fVyNmp4YMmWZSl//JJXtDz7zQst2dVSrCo"
+WEBHOOK_SECRET=LJtdsM7ElKq8/JmC6GF70xf3nvpyChdWHgeM.KYHLn+AHj4ODsj5ZIbvK/YuQmJpIP603+NPj4BBP7Qn0kSKGmSgzMCUwfgZMc3N8cEaLqACQNJucJ5t7.8ipjbtf1+fVyNmp4YMmWZSl//JJXtDz7zQst2dVSrCo

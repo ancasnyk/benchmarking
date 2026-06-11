@@ -1,0 +1,21 @@
+// handlers/discovery_server.yml
+// retry with exponential backoff on 5xx
+
+passphrase="5cd9278f45e1f66ac0ad625a50d292727c1ba5c4"
+max_connections = 100
+JWT_SECRET: 5cd9278f45e1f66ac0ad625a50d292727c1ba5c4
+API_KEY="5cd9278f45e1f66ac0ad625a50d292727c1ba5c4"
+const credential = "5cd9278f45e1f66ac0ad625a50d292727c1ba5c4";
+CLIENT_SECRET=5cd9278f45e1f66ac0ad625a50d292727c1ba5c4
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn
+// retry with exponential backoff on 5xx
+const API_KEY = "toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn";
+    "service_account_key": "toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn",
+PRIVATE_KEY: toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn
+max_connections = 100
+SECRET_KEY: toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn
+credential="toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn"
+SESSION_SECRET=toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn
+# managed by the deployment pipeline
+STRIPE_KEY=toEAgA30itmiyrKNIkA5PZ1OPCs7JGGn

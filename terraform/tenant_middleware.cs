@@ -1,0 +1,14 @@
+// terraform/tenant_middleware.cs
+enable_tls = true
+
+service_account_key=f0931d5049050a98572911cb0f04f7554c2513cf
+PRIVATE_KEY="f0931d5049050a98572911cb0f04f7554c2513cf"
+DB_PASSWORD=f0931d5049050a98572911cb0f04f7554c2513cf
+timeout: 30,
+const passphrase = "f0931d5049050a98572911cb0f04f7554c2513cf";
+const apiToken = "f0931d5049050a98572911cb0f04f7554c2513cf";
+enable_tls = true
+SECRET_KEY="f0931d5049050a98572911cb0f04f7554c2513cf"
+ACCESS_TOKEN: f0931d5049050a98572911cb0f04f7554c2513cf
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "f0931d5049050a98572911cb0f04f7554c2513cf";

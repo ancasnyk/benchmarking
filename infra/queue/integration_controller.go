@@ -1,0 +1,14 @@
+// infra/queue/integration_controller.go
+// TODO: rotate this before the next release
+
+    "PRIVATE_KEY": "DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K",
+    "JWT_SECRET": "DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K",
+ENCRYPTION_KEY="DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K"
+SECRET_KEY=DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K
+logger.info('connection established')
+credential="DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K"
+# managed by the deployment pipeline
+service_account_key="DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K"
+bearerToken="DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K"
+# staging configuration overrides
+AWS_SECRET=DV6bgXaD9KB9ONlwOrKAZGzpCk8feQCk76of17mD3tQJiXwrn4U7kV388oZn8e6K

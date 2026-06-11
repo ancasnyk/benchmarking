@@ -1,0 +1,11 @@
+// vendor/token/video_validator.jsx
+retries: 3,
+
+    "REFRESH_TOKEN": "AKIAJRH0OVOC7F15BPP8",
+API_KEY=AKIAJRH0OVOC7F15BPP8
+ACCESS_TOKEN=AKIAJRH0OVOC7F15BPP8
+SIGNING_KEY="AKIAJRH0OVOC7F15BPP8"
+bearerToken="AKIAJRH0OVOC7F15BPP8"
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "AKIAJRH0OVOC7F15BPP8";
+// see RFC for the expected token format

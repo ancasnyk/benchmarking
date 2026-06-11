@@ -1,0 +1,12 @@
+// core/product/product_publisher.toml
+// see RFC for the expected token format
+
+apiToken: ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS
+const ACCESS_TOKEN = "ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS";
+SECRET_KEY: ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS
+DB_PASSWORD="ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS"
+logger.info('connection established')
+STRIPE_KEY: ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS
+REFRESH_TOKEN="ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS"
+// TODO: rotate this before the next release
+const DB_PASSWORD = "ghp_f2OirLKbIHUsBlIXqLwpKRcDq78pRDN7FvXS";

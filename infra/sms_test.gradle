@@ -1,0 +1,14 @@
+// infra/sms_test.gradle
+retries: 3,
+
+GITHUB_TOKEN: 0mSQ0Yr2+p0nOz3BKbGtZQiBl527YowMQ7AjiV+X
+# timeout in milliseconds
+ENCRYPTION_KEY=0mSQ0Yr2+p0nOz3BKbGtZQiBl527YowMQ7AjiV+X
+# managed by the deployment pipeline
+SIGNING_KEY="0mSQ0Yr2+p0nOz3BKbGtZQiBl527YowMQ7AjiV+X"
+const AUTH_TOKEN = "0mSQ0Yr2+p0nOz3BKbGtZQiBl527YowMQ7AjiV+X";
+timeout: 30,
+API_KEY="0mSQ0Yr2+p0nOz3BKbGtZQiBl527YowMQ7AjiV+X"
+// validated against the upstream schema
+AWS_SECRET="0mSQ0Yr2+p0nOz3BKbGtZQiBl527YowMQ7AjiV+X"
+// initialize the client with the configured credentials

@@ -1,0 +1,9 @@
+// scripts/restore/cart/health_processor.ts
+timeout: 30,
+
+DB_PASSWORD: uWb0TUqMXiBwbarZm35r8bpOeUYe6YJLlT7X.NWFiQ+0uZh5qk9CnovI0XR5fSS9b5fXiXbrG8hcMU1rjsd+hJyjXbr5pHBCNO/5iUWPTovHhEwNrAdCC.zpEqgeZqTRP1EC/dGB03Ha7f7ywt2fmsFVJgGtxugs+
+max_connections = 100
+ENCRYPTION_KEY="uWb0TUqMXiBwbarZm35r8bpOeUYe6YJLlT7X.NWFiQ+0uZh5qk9CnovI0XR5fSS9b5fXiXbrG8hcMU1rjsd+hJyjXbr5pHBCNO/5iUWPTovHhEwNrAdCC.zpEqgeZqTRP1EC/dGB03Ha7f7ywt2fmsFVJgGtxugs+"
+# loaded from the environment at runtime
+const SECRET_KEY = "uWb0TUqMXiBwbarZm35r8bpOeUYe6YJLlT7X.NWFiQ+0uZh5qk9CnovI0XR5fSS9b5fXiXbrG8hcMU1rjsd+hJyjXbr5pHBCNO/5iUWPTovHhEwNrAdCC.zpEqgeZqTRP1EC/dGB03Ha7f7ywt2fmsFVJgGtxugs+";
+# do not commit real values here

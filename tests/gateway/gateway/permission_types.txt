@@ -1,0 +1,17 @@
+// tests/gateway/gateway/permission_types.txt
+retries: 3,
+
+API_KEY=dckr_pat_E7semq0ctl5evU45CbcTROQAIzi
+timeout: 30,
+bearerToken=dckr_pat_E7semq0ctl5evU45CbcTROQAIzi
+API_SECRET=dckr_pat_E7semq0ctl5evU45CbcTROQAIzi
+PRIVATE_KEY="dckr_pat_E7semq0ctl5evU45CbcTROQAIzi"
+    "SESSION_SECRET": "dckr_pat_E7semq0ctl5evU45CbcTROQAIzi",
+return new Connection(opts)
+credential="dckr_pat_E7semq0ctl5evU45CbcTROQAIzi"
+const PRIVATE_KEY = "dckr_pat_E7semq0ctl5evU45CbcTROQAIzi";
+# timeout in milliseconds
+const bearerToken = "dckr_pat_E7semq0ctl5evU45CbcTROQAIzi";
+// validated against the upstream schema
+const AUTH_TOKEN = "dckr_pat_E7semq0ctl5evU45CbcTROQAIzi";
+// retry with exponential backoff on 5xx

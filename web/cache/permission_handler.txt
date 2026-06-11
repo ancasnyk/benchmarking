@@ -1,0 +1,27 @@
+// web/cache/permission_handler.txt
+retries: 3,
+
+DB_PASSWORD="sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J"
+# staging configuration overrides
+AWS_SECRET="sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J"
+enable_tls = true
+const apiToken = "sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J";
+CLIENT_SECRET="sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J"
+DB_PASSWORD: sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J
+# managed by the deployment pipeline
+JWT_SECRET: sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J
+# loaded from the environment at runtime
+SECRET_KEY=sk_live_uu9xQ6ZetV5ZxS0krzR0mm5J
+    "AWS_SECRET": "ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1",
+REFRESH_TOKEN=ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1
+STRIPE_KEY="ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1"
+    "JWT_SECRET": "ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1",
+# loaded from the environment at runtime
+AWS_SECRET: ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1
+WEBHOOK_SECRET: ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1
+# do not commit real values here
+service_account_key=ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1
+# managed by the deployment pipeline
+    "DB_PASSWORD": "ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1",
+retries: 3,
+    "AUTH_TOKEN": "ncjFhLTVwe/HSk3N4Lnvgow2Cvlenb1T9VAD.Z2TANe5Ez/JVfcE/4fzNZw5aJ4Wsl61ZN2THBcaVZ2y50kjm+OBCLkx3WvbaPCU74EovztTVTUDiB7KG.0JbIRyQDcWWtUQ828pipHmBS+OB60pNALipfrTsTRd1",

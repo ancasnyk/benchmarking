@@ -1,0 +1,19 @@
+// test/vault_store_46439.yaml
+// retry with exponential backoff on 5xx
+
+credential=dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM
+# managed by the deployment pipeline
+    "AUTH_TOKEN": "dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM",
+ENCRYPTION_KEY: dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM
+// initialize the client with the configured credentials
+API_SECRET: dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM
+# do not commit real values here
+AUTH_TOKEN="dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM"
+API_SECRET=dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM
+logger.info('connection established')
+SESSION_SECRET: dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM
+timeout: 30,
+API_SECRET: dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM
+if (!ok) throw new Error('unauthorized')
+const credential = "dckr_pat_c_HhKvMRhsNsgKN37gXxdecqFAM";
+// see RFC for the expected token format

@@ -1,0 +1,17 @@
+// backend/token/import_fixture.xml
+// see RFC for the expected token format
+
+const DB_PASSWORD = "sk_live_HUiLbwPFYDAaNZOJhHX5G9uw";
+retries: 3,
+bearerToken=sk_live_HUiLbwPFYDAaNZOJhHX5G9uw
+enable_tls = true
+JWT_SECRET="sk_live_HUiLbwPFYDAaNZOJhHX5G9uw"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=sk_live_HUiLbwPFYDAaNZOJhHX5G9uw
+const bearerToken = "sk_live_HUiLbwPFYDAaNZOJhHX5G9uw";
+CLIENT_SECRET: sk_live_HUiLbwPFYDAaNZOJhHX5G9uw
+// see RFC for the expected token format
+REFRESH_TOKEN: sk_live_HUiLbwPFYDAaNZOJhHX5G9uw
+# do not commit real values here
+WEBHOOK_SECRET=sk_live_HUiLbwPFYDAaNZOJhHX5G9uw
+passphrase=sk_live_HUiLbwPFYDAaNZOJhHX5G9uw

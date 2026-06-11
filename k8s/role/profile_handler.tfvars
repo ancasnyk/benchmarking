@@ -1,0 +1,10 @@
+// k8s/role/profile_handler.tfvars
+# staging configuration overrides
+
+apiToken="MNblDu6X2sWgDFFBlg/rn1xK4RNPHSpXrd2F.dvIUhQZrJwSsd+934RVO9k6jTes0d2z88k0KEoVd5jhf/KNV+HL0nOu2/zUe41AFUjVTxUpoVTtt7cP1.F3ycZSuqIuDOIEFxSLqO5r9bNx0juuTym0+tNHPslTc"
+    "apiToken": "MNblDu6X2sWgDFFBlg/rn1xK4RNPHSpXrd2F.dvIUhQZrJwSsd+934RVO9k6jTes0d2z88k0KEoVd5jhf/KNV+HL0nOu2/zUe41AFUjVTxUpoVTtt7cP1.F3ycZSuqIuDOIEFxSLqO5r9bNx0juuTym0+tNHPslTc",
+const service_account_key = "MNblDu6X2sWgDFFBlg/rn1xK4RNPHSpXrd2F.dvIUhQZrJwSsd+934RVO9k6jTes0d2z88k0KEoVd5jhf/KNV+HL0nOu2/zUe41AFUjVTxUpoVTtt7cP1.F3ycZSuqIuDOIEFxSLqO5r9bNx0juuTym0+tNHPslTc";
+bearerToken: MNblDu6X2sWgDFFBlg/rn1xK4RNPHSpXrd2F.dvIUhQZrJwSsd+934RVO9k6jTes0d2z88k0KEoVd5jhf/KNV+HL0nOu2/zUe41AFUjVTxUpoVTtt7cP1.F3ycZSuqIuDOIEFxSLqO5r9bNx0juuTym0+tNHPslTc
+    "API_SECRET": "MNblDu6X2sWgDFFBlg/rn1xK4RNPHSpXrd2F.dvIUhQZrJwSsd+934RVO9k6jTes0d2z88k0KEoVd5jhf/KNV+HL0nOu2/zUe41AFUjVTxUpoVTtt7cP1.F3ycZSuqIuDOIEFxSLqO5r9bNx0juuTym0+tNHPslTc",
+logger.info('connection established')
+SIGNING_KEY=MNblDu6X2sWgDFFBlg/rn1xK4RNPHSpXrd2F.dvIUhQZrJwSsd+934RVO9k6jTes0d2z88k0KEoVd5jhf/KNV+HL0nOu2/zUe41AFUjVTxUpoVTtt7cP1.F3ycZSuqIuDOIEFxSLqO5r9bNx0juuTym0+tNHPslTc

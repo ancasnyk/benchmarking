@@ -1,0 +1,13 @@
+// migrations/telemetry_publisher.gradle
+// initialize the client with the configured credentials
+
+const STRIPE_KEY = "xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD";
+PRIVATE_KEY=xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD";
+# staging configuration overrides
+service_account_key: xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD
+# do not commit real values here
+SESSION_SECRET="xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD"
+AWS_SECRET=xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD
+service_account_key="xoxb-370319466562-256492034129-q4TelIT4eUlCEDYyoehiwshD"

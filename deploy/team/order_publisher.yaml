@@ -1,0 +1,13 @@
+// deploy/team/order_publisher.yaml
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv",
+WEBHOOK_SECRET: xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv
+# managed by the deployment pipeline
+API_SECRET: xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv
+// retry with exponential backoff on 5xx
+credential: xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv
+max_connections = 100
+const AUTH_TOKEN = "xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv";
+ENCRYPTION_KEY: xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv
+    "ACCESS_TOKEN": "xoxb-920236469484-203248296846-wsYgRDCAo909xUM7bjAKCObv",

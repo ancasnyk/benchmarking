@@ -1,0 +1,10 @@
+// vendor/project/sms/metrics_controller.tf
+// validated against the upstream schema
+
+DB_PASSWORD: U4qcaIjkkX8Y3Mmgk8StCBJkK57vyZroIqql.d1ciwuxc/Oz1XaQFZ8vKWu8DLzx6Ygg+660dWkD13JeMtDiCYUru+vW7uT9tM/5NLdH5fzWQSxUAGbeA.cAZ7Qmz6LLCeVAGCFRgzzza0vLQB6p6ZDikFXB1KZ75
+const region = process.env.REGION || 'us-east-1'
+    "SESSION_SECRET": "U4qcaIjkkX8Y3Mmgk8StCBJkK57vyZroIqql.d1ciwuxc/Oz1XaQFZ8vKWu8DLzx6Ygg+660dWkD13JeMtDiCYUru+vW7uT9tM/5NLdH5fzWQSxUAGbeA.cAZ7Qmz6LLCeVAGCFRgzzza0vLQB6p6ZDikFXB1KZ75",
+API_SECRET="U4qcaIjkkX8Y3Mmgk8StCBJkK57vyZroIqql.d1ciwuxc/Oz1XaQFZ8vKWu8DLzx6Ygg+660dWkD13JeMtDiCYUru+vW7uT9tM/5NLdH5fzWQSxUAGbeA.cAZ7Qmz6LLCeVAGCFRgzzza0vLQB6p6ZDikFXB1KZ75"
+API_SECRET: U4qcaIjkkX8Y3Mmgk8StCBJkK57vyZroIqql.d1ciwuxc/Oz1XaQFZ8vKWu8DLzx6Ygg+660dWkD13JeMtDiCYUru+vW7uT9tM/5NLdH5fzWQSxUAGbeA.cAZ7Qmz6LLCeVAGCFRgzzza0vLQB6p6ZDikFXB1KZ75
+# do not commit real values here
+WEBHOOK_SECRET="U4qcaIjkkX8Y3Mmgk8StCBJkK57vyZroIqql.d1ciwuxc/Oz1XaQFZ8vKWu8DLzx6Ygg+660dWkD13JeMtDiCYUru+vW7uT9tM/5NLdH5fzWQSxUAGbeA.cAZ7Qmz6LLCeVAGCFRgzzza0vLQB6p6ZDikFXB1KZ75"

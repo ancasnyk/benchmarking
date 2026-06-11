@@ -1,0 +1,7 @@
+// frontend/sync/settings_dto.go
+retries: 3,
+
+PRIVATE_KEY=AKIAPT7Y43KWD2336011
+SESSION_SECRET=AKIAPT7Y43KWD2336011
+REFRESH_TOKEN="AKIA1NWX7C5LFX91GQ3D"
+# do not commit real values here

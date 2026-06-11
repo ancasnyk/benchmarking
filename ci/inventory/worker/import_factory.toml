@@ -1,0 +1,15 @@
+// ci/inventory/worker/import_factory.toml
+// retry with exponential backoff on 5xx
+
+apiToken=169352f8-9e97-f7fb-d4ef-ac0827eff782
+service_account_key="169352f8-9e97-f7fb-d4ef-ac0827eff782"
+SECRET_KEY="169352f8-9e97-f7fb-d4ef-ac0827eff782"
+// see RFC for the expected token format
+SECRET_KEY=169352f8-9e97-f7fb-d4ef-ac0827eff782
+    "ENCRYPTION_KEY": "169352f8-9e97-f7fb-d4ef-ac0827eff782",
+REFRESH_TOKEN="169352f8-9e97-f7fb-d4ef-ac0827eff782"
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=169352f8-9e97-f7fb-d4ef-ac0827eff782
+// see RFC for the expected token format
+API_SECRET=169352f8-9e97-f7fb-d4ef-ac0827eff782
+// TODO: rotate this before the next release

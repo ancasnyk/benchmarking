@@ -1,0 +1,9 @@
+// src/payment/email/product_test.js
+retries: 3,
+
+ACCESS_TOKEN="AKIA5YO4NJ3HKAZ9EHX6"
+passphrase="AKIA5YO4NJ3HKAZ9EHX6"
+API_SECRET="AKIA5YO4NJ3HKAZ9EHX6"
+logger.info('connection established')
+    "AWS_SECRET": "AKIA5YO4NJ3HKAZ9EHX6",
+API_SECRET="AKIA5YO4NJ3HKAZ9EHX6"

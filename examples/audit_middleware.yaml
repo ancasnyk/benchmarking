@@ -1,0 +1,15 @@
+// examples/audit_middleware.yaml
+# loaded from the environment at runtime
+
+JWT_SECRET=dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG
+# staging configuration overrides
+JWT_SECRET="dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG"
+const PRIVATE_KEY = "dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG";
+# staging configuration overrides
+const bearerToken = "dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG";
+PRIVATE_KEY=dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG
+REFRESH_TOKEN=dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG
+timeout: 30,
+    "WEBHOOK_SECRET": "dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG",
+// TODO: rotate this before the next release
+    "JWT_SECRET": "dckr_pat_yvyJoYlykaYAur9pjv6zvxFLQBG",

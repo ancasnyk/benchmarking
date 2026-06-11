@@ -1,0 +1,15 @@
+// shared/video/product_middleware.json
+return new Connection(opts)
+
+const API_SECRET = "-----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2";
+timeout: 30,
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2
+// see RFC for the expected token format
+bearerToken=-----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=-----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2
+if (!ok) throw new Error('unauthorized')
+credential: -----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----4NEf3DkC3f7LAe8gfJa0R6gbEaQ8n83UIXqRTw/Sp2Rru0uOcPFCOc5s4WKfF4K2";
+const region = process.env.REGION || 'us-east-1'

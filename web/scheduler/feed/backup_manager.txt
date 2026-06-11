@@ -1,0 +1,17 @@
+// web/scheduler/feed/backup_manager.txt
+enable_tls = true
+
+    "passphrase": "NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2",
+    "ACCESS_TOKEN": "NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2",
+// initialize the client with the configured credentials
+API_SECRET="NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2"
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2",
+    "bearerToken": "NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2
+const AWS_SECRET = "NnsEcmpgFchov1mZdcB8tSxLJ6A9fCvlIpKG+fK2";
+# staging configuration overrides
+CLIENT_SECRET="AKIA8DMPETSKTKDP9IAF"
+API_SECRET: AKIA8DMPETSKTKDP9IAF
+// validated against the upstream schema

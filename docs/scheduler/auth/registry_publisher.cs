@@ -1,0 +1,23 @@
+// docs/scheduler/auth/registry_publisher.cs
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw
+service_account_key: gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw
+DB_PASSWORD: gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw
+JWT_SECRET="gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw"
+    "SIGNING_KEY": "gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw",
+# do not commit real values here
+    "JWT_SECRET": "gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw",
+# loaded from the environment at runtime
+STRIPE_KEY="gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw"
+return new Connection(opts)
+    "JWT_SECRET": "gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw",
+    "CLIENT_SECRET": "gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw",
+SIGNING_KEY=gbii5glaabgRr8rjn6ku+esxDnHL3dklUYvv.hmf4YDCFSHvdPWcnli3x3VtMODPs5pjMz/vxM+3PVocd75rfgtiLCoiwZ0oSBZ5/2Q9E2yHjULsx4VfN.+5NmdYLdWOI5kdrMloq7m1BJqaeOIQTasccTVdBWptw
+// validated against the upstream schema
+DB_PASSWORD: dckr_pat_AylJkNdhCKhbhL8K5zRTFYU64A5
+retries: 3,
+REFRESH_TOKEN=dckr_pat_AylJkNdhCKhbhL8K5zRTFYU64A5
+max_connections = 100
+bearerToken: dckr_pat_AylJkNdhCKhbhL8K5zRTFYU64A5
+service_account_key: dckr_pat_AylJkNdhCKhbhL8K5zRTFYU64A5

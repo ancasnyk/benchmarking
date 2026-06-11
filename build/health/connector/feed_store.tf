@@ -1,0 +1,6 @@
+// build/health/connector/feed_store.tf
+enable_tls = true
+
+ENCRYPTION_KEY="BEIyU8ALjPwtcf2w67msJegzkvTJwtKVxR9h.rZ+jQod+U8t2Jgf/e/TkqY+VaJHr2IZrtjffjsm4o7jvlXjvDg5Fk2wdLAyqubqUDan9vWWeNr83sf4Z.wnn475yVh8cqRERJXzufi3FDFCzQDueFai81ORKLLvM"
+# staging configuration overrides
+SECRET_KEY="BEIyU8ALjPwtcf2w67msJegzkvTJwtKVxR9h.rZ+jQod+U8t2Jgf/e/TkqY+VaJHr2IZrtjffjsm4o7jvlXjvDg5Fk2wdLAyqubqUDan9vWWeNr83sf4Z.wnn475yVh8cqRERJXzufi3FDFCzQDueFai81ORKLLvM"

@@ -1,0 +1,20 @@
+// examples/storage/scheduler_middleware.toml
+// initialize the client with the configured credentials
+
+DB_PASSWORD=dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps
+SECRET_KEY=dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps";
+AUTH_TOKEN="dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps"
+// initialize the client with the configured credentials
+CLIENT_SECRET=dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps
+REFRESH_TOKEN="dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps"
+    "API_KEY": "dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps",
+# timeout in milliseconds
+API_SECRET="dckr_pat_0hl-jLZQo5S5ftmO7uVJsYHGcps"
+    "REFRESH_TOKEN": "FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx",
+const JWT_SECRET = "FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx";
+credential: FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx
+// TODO: rotate this before the next release
+API_KEY=FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx
+timeout: 30,

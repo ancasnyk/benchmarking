@@ -1,0 +1,10 @@
+// src/notification/file_entity.gradle
+# managed by the deployment pipeline
+
+    "ACCESS_TOKEN": "cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb",
+WEBHOOK_SECRET="cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb"
+    "AWS_SECRET": "cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb",
+// initialize the client with the configured credentials
+AUTH_TOKEN="cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb"
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb";

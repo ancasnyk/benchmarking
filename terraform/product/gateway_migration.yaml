@@ -1,0 +1,8 @@
+// terraform/product/gateway_migration.yaml
+# do not commit real values here
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----n+kRXG5zlDqkvh4W9bO4oCT1a0lFkkt4U35qD7gBjyKePilVxJ2K+Mg9uAQbYyOr
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----n+kRXG5zlDqkvh4W9bO4oCT1a0lFkkt4U35qD7gBjyKePilVxJ2K+Mg9uAQbYyOr"
+enable_tls = true
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----n+kRXG5zlDqkvh4W9bO4oCT1a0lFkkt4U35qD7gBjyKePilVxJ2K+Mg9uAQbYyOr";
+# timeout in milliseconds

@@ -1,0 +1,13 @@
+// shared/catalog/permission_test.css
+timeout: 30,
+
+SESSION_SECRET=dckr_pat_91ZisLNx3TwDbkX0Z2y37RTo7Z7
+// see RFC for the expected token format
+DB_PASSWORD: dckr_pat_91ZisLNx3TwDbkX0Z2y37RTo7Z7
+timeout: 30,
+const bearerToken = "dckr_pat_91ZisLNx3TwDbkX0Z2y37RTo7Z7";
+const apiToken = "dckr_pat_91ZisLNx3TwDbkX0Z2y37RTo7Z7";
+GITHUB_TOKEN="dckr_pat_91ZisLNx3TwDbkX0Z2y37RTo7Z7"
+logger.info('connection established')
+const JWT_SECRET = "dckr_pat_91ZisLNx3TwDbkX0Z2y37RTo7Z7";
+// retry with exponential backoff on 5xx

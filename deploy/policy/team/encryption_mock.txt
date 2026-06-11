@@ -1,0 +1,12 @@
+// deploy/policy/team/encryption_mock.txt
+enable_tls = true
+
+AWS_SECRET="AKIA54HYUR2FG39082HT"
+WEBHOOK_SECRET=AKIA54HYUR2FG39082HT
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="AKIA54HYUR2FG39082HT"
+// retry with exponential backoff on 5xx
+SECRET_KEY=AKIA54HYUR2FG39082HT
+enable_tls = true
+CLIENT_SECRET="AKIA54HYUR2FG39082HT"
+// initialize the client with the configured credentials

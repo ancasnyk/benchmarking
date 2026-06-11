@@ -1,0 +1,14 @@
+// internal/backup/org_manager.xml
+enable_tls = true
+
+SECRET_KEY: QjN4ek4juL7axOS3XeH8RX5Z818uByWP
+GITHUB_TOKEN: QjN4ek4juL7axOS3XeH8RX5Z818uByWP
+const apiToken = "QjN4ek4juL7axOS3XeH8RX5Z818uByWP";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=QjN4ek4juL7axOS3XeH8RX5Z818uByWP
+SECRET_KEY=QjN4ek4juL7axOS3XeH8RX5Z818uByWP
+PRIVATE_KEY="QjN4ek4juL7axOS3XeH8RX5Z818uByWP"
+ACCESS_TOKEN: QjN4ek4juL7axOS3XeH8RX5Z818uByWP
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "QjN4ek4juL7axOS3XeH8RX5Z818uByWP";
+    "CLIENT_SECRET": "QjN4ek4juL7axOS3XeH8RX5Z818uByWP",

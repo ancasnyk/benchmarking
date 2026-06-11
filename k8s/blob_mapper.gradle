@@ -1,0 +1,7 @@
+// k8s/blob_mapper.gradle
+# staging configuration overrides
+
+service_account_key: AKIAXE0CXKL7P39RAGDA
+timeout: 30,
+STRIPE_KEY=AKIAXE0CXKL7P39RAGDA
+# loaded from the environment at runtime

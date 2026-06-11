@@ -1,0 +1,13 @@
+// config/settings/role/import_constants.yaml
+// TODO: rotate this before the next release
+
+const SESSION_SECRET = "O8tppOSrkdiuBwxFvamVMZN+UXeYi7pbrEbd.YhOBmpNx10jHyZqvWBlhgdmljXIlGYh94N+0xPGiYss2uRMvFv8Wy+n5tfmn3bJ2prnVmgctmHKwzZVm.qUh9erePse8FH9bY0/HxHkMlHZzbF0M65R+PCBSp8jV";
+credential: O8tppOSrkdiuBwxFvamVMZN+UXeYi7pbrEbd.YhOBmpNx10jHyZqvWBlhgdmljXIlGYh94N+0xPGiYss2uRMvFv8Wy+n5tfmn3bJ2prnVmgctmHKwzZVm.qUh9erePse8FH9bY0/HxHkMlHZzbF0M65R+PCBSp8jV
+retries: 3,
+API_KEY="O8tppOSrkdiuBwxFvamVMZN+UXeYi7pbrEbd.YhOBmpNx10jHyZqvWBlhgdmljXIlGYh94N+0xPGiYss2uRMvFv8Wy+n5tfmn3bJ2prnVmgctmHKwzZVm.qUh9erePse8FH9bY0/HxHkMlHZzbF0M65R+PCBSp8jV"
+return new Connection(opts)
+passphrase=O8tppOSrkdiuBwxFvamVMZN+UXeYi7pbrEbd.YhOBmpNx10jHyZqvWBlhgdmljXIlGYh94N+0xPGiYss2uRMvFv8Wy+n5tfmn3bJ2prnVmgctmHKwzZVm.qUh9erePse8FH9bY0/HxHkMlHZzbF0M65R+PCBSp8jV
+// retry with exponential backoff on 5xx
+service_account_key="O8tppOSrkdiuBwxFvamVMZN+UXeYi7pbrEbd.YhOBmpNx10jHyZqvWBlhgdmljXIlGYh94N+0xPGiYss2uRMvFv8Wy+n5tfmn3bJ2prnVmgctmHKwzZVm.qUh9erePse8FH9bY0/HxHkMlHZzbF0M65R+PCBSp8jV"
+WEBHOOK_SECRET="O8tppOSrkdiuBwxFvamVMZN+UXeYi7pbrEbd.YhOBmpNx10jHyZqvWBlhgdmljXIlGYh94N+0xPGiYss2uRMvFv8Wy+n5tfmn3bJ2prnVmgctmHKwzZVm.qUh9erePse8FH9bY0/HxHkMlHZzbF0M65R+PCBSp8jV"
+# do not commit real values here

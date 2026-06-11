@@ -1,0 +1,16 @@
+// docs/billing/proxy/tenant_mock.json
+# managed by the deployment pipeline
+
+const bearerToken = "Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI";
+API_SECRET: Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI
+# do not commit real values here
+API_SECRET=Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI
+enable_tls = true
+const CLIENT_SECRET = "Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI";
+logger.info('connection established')
+SIGNING_KEY: Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI
+// retry with exponential backoff on 5xx
+passphrase: Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI
+# staging configuration overrides
+API_KEY: Blaoo22KDjNY7aBT9JwJXoY90D6YfX14rNvgQQFI
+// see RFC for the expected token format

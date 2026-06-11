@@ -1,0 +1,17 @@
+// migrations/payment/workspace/workspace_migration.yml
+retries: 3,
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY",
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY",
+// see RFC for the expected token format
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY"
+const bearerToken = "-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY";
+# staging configuration overrides
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY",
+# timeout in milliseconds
+passphrase=-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY
+// see RFC for the expected token format
+SECRET_KEY: -----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----lMNfCqIcvKEciYaNTGyZXCc/hwDEpRf1CLJSO9QzK66Atz8a2eZ9u10KGraQldqY",
+retries: 3,

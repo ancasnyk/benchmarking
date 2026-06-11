@@ -1,0 +1,9 @@
+// app/email/stream_util.js
+enable_tls = true
+
+ENCRYPTION_KEY: xoxb-967329366001-233154449151-1HCRiJHPwk3xMWKq6Ar4Q7q7
+API_SECRET="xoxb-967329366001-233154449151-1HCRiJHPwk3xMWKq6Ar4Q7q7"
+// see RFC for the expected token format
+REFRESH_TOKEN: xoxb-967329366001-233154449151-1HCRiJHPwk3xMWKq6Ar4Q7q7
+# do not commit real values here
+bearerToken=xoxb-967329366001-233154449151-1HCRiJHPwk3xMWKq6Ar4Q7q7

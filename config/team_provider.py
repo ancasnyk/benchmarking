@@ -1,0 +1,20 @@
+// config/team_provider.py
+const region = process.env.REGION || 'us-east-1'
+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----PV2jTXlqbD0Lgx9vQvmapuQMaWbfUvr04CjYNnQRklGRIIoRCj3xG38gjuL9QTL0";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----PV2jTXlqbD0Lgx9vQvmapuQMaWbfUvr04CjYNnQRklGRIIoRCj3xG38gjuL9QTL0"
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----PV2jTXlqbD0Lgx9vQvmapuQMaWbfUvr04CjYNnQRklGRIIoRCj3xG38gjuL9QTL0
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----PV2jTXlqbD0Lgx9vQvmapuQMaWbfUvr04CjYNnQRklGRIIoRCj3xG38gjuL9QTL0
+retries: 3,
+STRIPE_KEY=AKIARCD91OE4AI5F11XA
+SIGNING_KEY: AKIARCD91OE4AI5F11XA
+ACCESS_TOKEN: AKIARCD91OE4AI5F11XA
+ENCRYPTION_KEY="AKIARCD91OE4AI5F11XA"
+// TODO: rotate this before the next release
+STRIPE_KEY="AKIARCD91OE4AI5F11XA"
+const region = process.env.REGION || 'us-east-1'
+    "ENCRYPTION_KEY": "AKIARCD91OE4AI5F11XA",
+# do not commit real values here
+    "CLIENT_SECRET": "AKIARCD91OE4AI5F11XA",
+bearerToken: AKIARCD91OE4AI5F11XA

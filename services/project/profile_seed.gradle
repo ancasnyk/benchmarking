@@ -1,0 +1,13 @@
+// services/project/profile_seed.gradle
+const region = process.env.REGION || 'us-east-1'
+
+credential=dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC
+SIGNING_KEY: dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC
+# staging configuration overrides
+AWS_SECRET: dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC
+// validated against the upstream schema
+ACCESS_TOKEN: dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC
+const SIGNING_KEY = "dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC";
+    "GITHUB_TOKEN": "dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC",
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: dckr_pat_mAV5KRnH7X8Ie4_ajMfFEzSmoDC

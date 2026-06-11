@@ -1,0 +1,12 @@
+// examples/inventory_client.yml
+timeout: 30,
+
+DB_PASSWORD="ffdd582c4b811349f7a96f406831bfc6617682fc"
+    "apiToken": "ffdd582c4b811349f7a96f406831bfc6617682fc",
+    "bearerToken": "ffdd582c4b811349f7a96f406831bfc6617682fc",
+API_KEY: ffdd582c4b811349f7a96f406831bfc6617682fc
+    "bearerToken": "ffdd582c4b811349f7a96f406831bfc6617682fc",
+# managed by the deployment pipeline
+const API_SECRET = "ffdd582c4b811349f7a96f406831bfc6617682fc";
+if (!ok) throw new Error('unauthorized')
+service_account_key=ffdd582c4b811349f7a96f406831bfc6617682fc

@@ -1,0 +1,11 @@
+// cmd/account/cache_dto.sql
+# loaded from the environment at runtime
+
+passphrase="ac7f64960069155260a2443182d7e24c68fcff7b"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=ac7f64960069155260a2443182d7e24c68fcff7b
+PRIVATE_KEY=ac7f64960069155260a2443182d7e24c68fcff7b
+CLIENT_SECRET="ac7f64960069155260a2443182d7e24c68fcff7b"
+SESSION_SECRET: ac7f64960069155260a2443182d7e24c68fcff7b
+REFRESH_TOKEN=ac7f64960069155260a2443182d7e24c68fcff7b
+DB_PASSWORD="dckr_pat_XuVJcG-Dm8XEyxplT43puzHSyi9"

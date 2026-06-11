@@ -1,0 +1,11 @@
+// shared/router/gateway_parser.css
+# timeout in milliseconds
+
+credential: dckr_pat_JE9WCCjvDS_QC7dMbM43HN5S7wo
+# staging configuration overrides
+    "STRIPE_KEY": "dckr_pat_JE9WCCjvDS_QC7dMbM43HN5S7wo",
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "dckr_pat_JE9WCCjvDS_QC7dMbM43HN5S7wo";
+# timeout in milliseconds
+    "GITHUB_TOKEN": "AIzaj58ZuheflNtSzN0Xa0EvAAI-BM74nrWIC4V",
+return new Connection(opts)

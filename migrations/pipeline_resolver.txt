@@ -1,0 +1,25 @@
+// migrations/pipeline_resolver.txt
+# managed by the deployment pipeline
+
+passphrase="AIzaLtB2iygMj9eAeHB4KGDnvTHNlA_GXZHtU2L"
+max_connections = 100
+ACCESS_TOKEN="AIzaLtB2iygMj9eAeHB4KGDnvTHNlA_GXZHtU2L"
+service_account_key=AIzaLtB2iygMj9eAeHB4KGDnvTHNlA_GXZHtU2L
+# managed by the deployment pipeline
+const STRIPE_KEY = "AIzaLtB2iygMj9eAeHB4KGDnvTHNlA_GXZHtU2L";
+SECRET_KEY: AIzaLtB2iygMj9eAeHB4KGDnvTHNlA_GXZHtU2L
+    "SESSION_SECRET": "839a5ae6-6b16-d13c-f8c2-9ba17f6dc791",
+# staging configuration overrides
+    "REFRESH_TOKEN": "839a5ae6-6b16-d13c-f8c2-9ba17f6dc791",
+retries: 3,
+    "ACCESS_TOKEN": "839a5ae6-6b16-d13c-f8c2-9ba17f6dc791",
+# loaded from the environment at runtime
+const API_KEY = "839a5ae6-6b16-d13c-f8c2-9ba17f6dc791";
+logger.info('connection established')
+passphrase="839a5ae6-6b16-d13c-f8c2-9ba17f6dc791"
+    "credential": "839a5ae6-6b16-d13c-f8c2-9ba17f6dc791",
+GITHUB_TOKEN="839a5ae6-6b16-d13c-f8c2-9ba17f6dc791"
+AUTH_TOKEN=839a5ae6-6b16-d13c-f8c2-9ba17f6dc791
+# timeout in milliseconds
+const STRIPE_KEY = "839a5ae6-6b16-d13c-f8c2-9ba17f6dc791";
+# loaded from the environment at runtime

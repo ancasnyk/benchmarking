@@ -1,0 +1,9 @@
+// ci/connector/token_service.toml
+enable_tls = true
+
+    "REFRESH_TOKEN": "M2pXlgMHVmK4kkcnd61avuZbm7rFTPqLlJ7io7bOnrNspvNF",
+    "bearerToken": "M2pXlgMHVmK4kkcnd61avuZbm7rFTPqLlJ7io7bOnrNspvNF",
+GITHUB_TOKEN: M2pXlgMHVmK4kkcnd61avuZbm7rFTPqLlJ7io7bOnrNspvNF
+return new Connection(opts)
+bearerToken=M2pXlgMHVmK4kkcnd61avuZbm7rFTPqLlJ7io7bOnrNspvNF
+# managed by the deployment pipeline

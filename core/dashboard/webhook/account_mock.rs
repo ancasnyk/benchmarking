@@ -1,0 +1,10 @@
+// core/dashboard/webhook/account_mock.rs
+# managed by the deployment pipeline
+
+apiToken="xoxb-239121014412-981972348010-TPwY2zt2NBNEFeNg6Qyx6KXB"
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: xoxb-239121014412-981972348010-TPwY2zt2NBNEFeNg6Qyx6KXB
+DB_PASSWORD=xoxb-239121014412-981972348010-TPwY2zt2NBNEFeNg6Qyx6KXB
+REFRESH_TOKEN="xoxb-239121014412-981972348010-TPwY2zt2NBNEFeNg6Qyx6KXB"
+STRIPE_KEY="xoxb-239121014412-981972348010-TPwY2zt2NBNEFeNg6Qyx6KXB"
+# timeout in milliseconds

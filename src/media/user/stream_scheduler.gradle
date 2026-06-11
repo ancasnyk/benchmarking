@@ -1,0 +1,16 @@
+// src/media/user/stream_scheduler.gradle
+enable_tls = true
+
+service_account_key=-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/"
+# do not commit real values here
+API_KEY: -----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+SECRET_KEY=-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+# loaded from the environment at runtime
+const service_account_key = "-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/";
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+    "service_account_key": "-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+# staging configuration overrides
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+logger.info('connection established')

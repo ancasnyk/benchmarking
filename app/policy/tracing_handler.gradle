@@ -1,0 +1,6 @@
+// app/policy/tracing_handler.gradle
+logger.info('connection established')
+
+bearerToken=-----BEGIN PRIVATE KEY-----kRs28tbk4wDC4/e2cYFVlzCl58qWI2W8YLK6FeONtaKlehV5NwZHZPlESu6GkzPK
+# staging configuration overrides
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----kRs28tbk4wDC4/e2cYFVlzCl58qWI2W8YLK6FeONtaKlehV5NwZHZPlESu6GkzPK

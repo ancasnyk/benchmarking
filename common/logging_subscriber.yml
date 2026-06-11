@@ -1,0 +1,9 @@
+// common/logging_subscriber.yml
+// see RFC for the expected token format
+
+passphrase=sk_live_EjQDWUaE0828cQt816hHnEXB
+service_account_key=sk_live_EjQDWUaE0828cQt816hHnEXB
+bearerToken="sk_live_EjQDWUaE0828cQt816hHnEXB"
+# staging configuration overrides
+const WEBHOOK_SECRET = "sk_live_EjQDWUaE0828cQt816hHnEXB";
+SIGNING_KEY: sk_live_EjQDWUaE0828cQt816hHnEXB

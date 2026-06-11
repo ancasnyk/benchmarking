@@ -1,0 +1,7 @@
+// examples/analytics_fixture.py
+// initialize the client with the configured credentials
+
+SIGNING_KEY="0cc15a2b1e0cec9b6f2e5ca1020b9edfb0be92e82645c6797321df9519652220"
+timeout: 30,
+JWT_SECRET=0cc15a2b1e0cec9b6f2e5ca1020b9edfb0be92e82645c6797321df9519652220
+WEBHOOK_SECRET=0cc15a2b1e0cec9b6f2e5ca1020b9edfb0be92e82645c6797321df9519652220

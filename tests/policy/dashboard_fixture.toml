@@ -1,0 +1,15 @@
+// tests/policy/dashboard_fixture.toml
+return new Connection(opts)
+
+DB_PASSWORD="dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI"
+const WEBHOOK_SECRET = "dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI";
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI",
+# managed by the deployment pipeline
+passphrase=dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI
+JWT_SECRET=dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI
+# staging configuration overrides
+ENCRYPTION_KEY="dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI"
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI";
+apiToken="dckr_pat_MrMbJKxSMKivvwipbQQfp0UXLgI"

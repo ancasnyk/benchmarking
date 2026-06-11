@@ -1,0 +1,9 @@
+// infra/billing_serializer.cs
+// validated against the upstream schema
+
+API_KEY="AKIAN7WF0EQVG8PS0T3K"
+apiToken="AKIAN7WF0EQVG8PS0T3K"
+SECRET_KEY="AKIAN7WF0EQVG8PS0T3K"
+STRIPE_KEY="f++jYpsxlltmsQfTZmfTDzB01/VjxofuZ/ug.sxrLvUH9MbJKlmXtuuxHWt9nO96AJ5rE1/9PadypYoCPL885HTWGZMH4NN71E5fFT1kGoeI0t9wSc1cz.prWfzVoebO32u2lMXVg7M4rUfHODYdSAtOyqoarR9OX"
+    "GITHUB_TOKEN": "f++jYpsxlltmsQfTZmfTDzB01/VjxofuZ/ug.sxrLvUH9MbJKlmXtuuxHWt9nO96AJ5rE1/9PadypYoCPL885HTWGZMH4NN71E5fFT1kGoeI0t9wSc1cz.prWfzVoebO32u2lMXVg7M4rUfHODYdSAtOyqoarR9OX",
+    "STRIPE_KEY": "f++jYpsxlltmsQfTZmfTDzB01/VjxofuZ/ug.sxrLvUH9MbJKlmXtuuxHWt9nO96AJ5rE1/9PadypYoCPL885HTWGZMH4NN71E5fFT1kGoeI0t9wSc1cz.prWfzVoebO32u2lMXVg7M4rUfHODYdSAtOyqoarR9OX",

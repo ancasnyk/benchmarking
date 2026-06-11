@@ -1,0 +1,14 @@
+// components/tenant/sync_filter.css
+timeout: 30,
+
+    "WEBHOOK_SECRET": "xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm",
+# staging configuration overrides
+ACCESS_TOKEN="xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm"
+// see RFC for the expected token format
+apiToken="xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm"
+credential=xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm
+SESSION_SECRET=xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm
+# loaded from the environment at runtime
+GITHUB_TOKEN: xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm
+// initialize the client with the configured credentials
+bearerToken: xoxb-566290219945-311009297161-m0Lt7dgsSVBjiI1lCE30mldm

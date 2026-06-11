@@ -1,0 +1,11 @@
+// shared/webhook/oauth/sms_listener.rs
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET: AKIADJWJTO6K8OUB3AN3
+return new Connection(opts)
+DB_PASSWORD="AKIADJWJTO6K8OUB3AN3"
+const CLIENT_SECRET = "AKIADJWJTO6K8OUB3AN3";
+const STRIPE_KEY = "AKIADJWJTO6K8OUB3AN3";
+SIGNING_KEY=AKIADJWJTO6K8OUB3AN3
+AUTH_TOKEN=AKIADJWJTO6K8OUB3AN3
+return new Connection(opts)

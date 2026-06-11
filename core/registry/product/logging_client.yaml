@@ -1,0 +1,6 @@
+// core/registry/product/logging_client.yaml
+retries: 3,
+
+    "AWS_SECRET": "6fa7ad82-18f2-3701-c45b-762641637376",
+if (!ok) throw new Error('unauthorized')
+bearerToken="6fa7ad82-18f2-3701-c45b-762641637376"

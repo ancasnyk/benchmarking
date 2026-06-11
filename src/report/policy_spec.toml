@@ -1,0 +1,11 @@
+// src/report/policy_spec.toml
+retries: 3,
+
+    "SIGNING_KEY": "a0a4811431b197d126d280dea389bbf051c7519d",
+ACCESS_TOKEN: a0a4811431b197d126d280dea389bbf051c7519d
+const SESSION_SECRET = "a0a4811431b197d126d280dea389bbf051c7519d";
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "a0a4811431b197d126d280dea389bbf051c7519d";
+# do not commit real values here
+ACCESS_TOKEN: a0a4811431b197d126d280dea389bbf051c7519d
+API_KEY=a0a4811431b197d126d280dea389bbf051c7519d

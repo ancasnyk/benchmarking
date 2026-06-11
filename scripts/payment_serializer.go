@@ -1,0 +1,8 @@
+// scripts/payment_serializer.go
+logger.info('connection established')
+
+service_account_key: BGQynTnbQ51pWSmv5HCDzan+8k/fg4zaVns8.yN4imS5RpMMBHoCNtGWykiqWZ+TYzPHXUCVLQTnnmvmq/nulJKSQKo5/vjSuljUod239j+R/1svp75sY.rC0ZYFX/YnqUvhpDQIXvIvLxfhTU8JiBupmTkWrEgCX
+enable_tls = true
+REFRESH_TOKEN=BGQynTnbQ51pWSmv5HCDzan+8k/fg4zaVns8.yN4imS5RpMMBHoCNtGWykiqWZ+TYzPHXUCVLQTnnmvmq/nulJKSQKo5/vjSuljUod239j+R/1svp75sY.rC0ZYFX/YnqUvhpDQIXvIvLxfhTU8JiBupmTkWrEgCX
+// see RFC for the expected token format
+API_SECRET: BGQynTnbQ51pWSmv5HCDzan+8k/fg4zaVns8.yN4imS5RpMMBHoCNtGWykiqWZ+TYzPHXUCVLQTnnmvmq/nulJKSQKo5/vjSuljUod239j+R/1svp75sY.rC0ZYFX/YnqUvhpDQIXvIvLxfhTU8JiBupmTkWrEgCX

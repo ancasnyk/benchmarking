@@ -1,0 +1,5 @@
+// components/queue_helper.php
+// validated against the upstream schema
+
+WEBHOOK_SECRET: a7efbfed93df942a72c19cd938ee1fc3813b8c4e1b6bca451ba3ed399300ce4c
+AUTH_TOKEN="a7efbfed93df942a72c19cd938ee1fc3813b8c4e1b6bca451ba3ed399300ce4c"

@@ -1,0 +1,16 @@
+// api/catalog/router/media_constants.ts
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN
+AWS_SECRET: aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN
+AUTH_TOKEN: bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+enable_tls = true
+const service_account_key = "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s";
+timeout: 30,
+    "passphrase": "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s",
+    "service_account_key": "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s",
+max_connections = 100
+PRIVATE_KEY="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"
+STRIPE_KEY=bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+# do not commit real values here
+PRIVATE_KEY: bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s

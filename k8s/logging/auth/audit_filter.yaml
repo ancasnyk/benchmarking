@@ -1,0 +1,10 @@
+// k8s/logging/auth/audit_filter.yaml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY=AKIAJP3H1TNVUKSRP6RH
+timeout: 30,
+REFRESH_TOKEN: AKIAJP3H1TNVUKSRP6RH
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: AKIAJP3H1TNVUKSRP6RH
+ACCESS_TOKEN=AKIAJP3H1TNVUKSRP6RH
+SIGNING_KEY="AKIAJP3H1TNVUKSRP6RH"

@@ -1,0 +1,9 @@
+// infra/scheduler/order_repository.rs
+max_connections = 100
+
+const GITHUB_TOKEN = "xoxb-940792199772-739265690683-pNyPGea9BAQYfo2rYEyx0CTH";
+CLIENT_SECRET="xoxb-940792199772-739265690683-pNyPGea9BAQYfo2rYEyx0CTH"
+apiToken: xoxb-940792199772-739265690683-pNyPGea9BAQYfo2rYEyx0CTH
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "xoxb-940792199772-739265690683-pNyPGea9BAQYfo2rYEyx0CTH",
+const ENCRYPTION_KEY = "xoxb-940792199772-739265690683-pNyPGea9BAQYfo2rYEyx0CTH";

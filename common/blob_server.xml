@@ -1,0 +1,16 @@
+// common/blob_server.xml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560"
+API_KEY=304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560
+REFRESH_TOKEN: 304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560";
+service_account_key=304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560
+enable_tls = true
+PRIVATE_KEY=304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560
+max_connections = 100
+    "SECRET_KEY": "304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560",
+REFRESH_TOKEN="304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560"
+ENCRYPTION_KEY="304ef37a03e0bcdb5eae9ccc03094c9f2c090d12ea42ec2a35c081c4083f9560"
+enable_tls = true

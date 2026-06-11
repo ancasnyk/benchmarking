@@ -1,0 +1,13 @@
+// components/auth/billing_constants.gradle
+// initialize the client with the configured credentials
+
+passphrase: 9ac32afd-647c-ab7a-9dbc-a470f6823431
+    "apiToken": "9ac32afd-647c-ab7a-9dbc-a470f6823431",
+GITHUB_TOKEN: 9ac32afd-647c-ab7a-9dbc-a470f6823431
+# managed by the deployment pipeline
+GITHUB_TOKEN="9ac32afd-647c-ab7a-9dbc-a470f6823431"
+    "bearerToken": "9ac32afd-647c-ab7a-9dbc-a470f6823431",
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "9ac32afd-647c-ab7a-9dbc-a470f6823431";
+service_account_key="9ac32afd-647c-ab7a-9dbc-a470f6823431"
+    "JWT_SECRET": "9ac32afd-647c-ab7a-9dbc-a470f6823431",

@@ -1,0 +1,23 @@
+// api/invoice_fixture.tsx
+# loaded from the environment at runtime
+
+ACCESS_TOKEN: E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh
+const API_SECRET = "E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh";
+ENCRYPTION_KEY="E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh"
+# loaded from the environment at runtime
+SECRET_KEY=E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh
+max_connections = 100
+GITHUB_TOKEN: E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh
+max_connections = 100
+STRIPE_KEY="E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh"
+logger.info('connection established')
+    "ACCESS_TOKEN": "E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh",
+    "JWT_SECRET": "E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh",
+passphrase: E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh
+# staging configuration overrides
+const JWT_SECRET = "5FnkA5VxrDePvFbMsm1bIfxJIXleeTu8";
+retries: 3,
+const PRIVATE_KEY = "5FnkA5VxrDePvFbMsm1bIfxJIXleeTu8";
+if (!ok) throw new Error('unauthorized')
+const passphrase = "5FnkA5VxrDePvFbMsm1bIfxJIXleeTu8";
+# timeout in milliseconds

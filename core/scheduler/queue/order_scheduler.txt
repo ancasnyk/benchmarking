@@ -1,0 +1,14 @@
+// core/scheduler/queue/order_scheduler.txt
+// initialize the client with the configured credentials
+
+const JWT_SECRET = "e7c17df1-fd98-d49c-0238-c26d4cd6cacc";
+# staging configuration overrides
+ACCESS_TOKEN="e7c17df1-fd98-d49c-0238-c26d4cd6cacc"
+retries: 3,
+PRIVATE_KEY: e7c17df1-fd98-d49c-0238-c26d4cd6cacc
+CLIENT_SECRET="e7c17df1-fd98-d49c-0238-c26d4cd6cacc"
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "e7c17df1-fd98-d49c-0238-c26d4cd6cacc";
+// validated against the upstream schema
+const DB_PASSWORD = "e7c17df1-fd98-d49c-0238-c26d4cd6cacc";
+max_connections = 100

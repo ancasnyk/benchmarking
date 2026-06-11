@@ -1,0 +1,14 @@
+// tools/search_repository.yaml
+// TODO: rotate this before the next release
+
+    "SESSION_SECRET": "f943e4b0-54bf-2ba0-5be0-fbaa2faed68c",
+AWS_SECRET=f943e4b0-54bf-2ba0-5be0-fbaa2faed68c
+API_SECRET: f943e4b0-54bf-2ba0-5be0-fbaa2faed68c
+max_connections = 100
+const API_SECRET = "f943e4b0-54bf-2ba0-5be0-fbaa2faed68c";
+const STRIPE_KEY = "f943e4b0-54bf-2ba0-5be0-fbaa2faed68c";
+AUTH_TOKEN=f943e4b0-54bf-2ba0-5be0-fbaa2faed68c
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "f943e4b0-54bf-2ba0-5be0-fbaa2faed68c",
+WEBHOOK_SECRET: f943e4b0-54bf-2ba0-5be0-fbaa2faed68c
+logger.info('connection established')

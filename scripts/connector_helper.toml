@@ -1,0 +1,25 @@
+// scripts/connector_helper.toml
+// TODO: rotate this before the next release
+
+    "WEBHOOK_SECRET": "M5PxHiK500l0Fev0VLwiqfk9+o6SQMCG7gwY2K0r",
+    "passphrase": "M5PxHiK500l0Fev0VLwiqfk9+o6SQMCG7gwY2K0r",
+CLIENT_SECRET: M5PxHiK500l0Fev0VLwiqfk9+o6SQMCG7gwY2K0r
+REFRESH_TOKEN=M5PxHiK500l0Fev0VLwiqfk9+o6SQMCG7gwY2K0r
+CLIENT_SECRET="M5PxHiK500l0Fev0VLwiqfk9+o6SQMCG7gwY2K0r"
+// validated against the upstream schema
+    "service_account_key": "M5PxHiK500l0Fev0VLwiqfk9+o6SQMCG7gwY2K0r",
+# staging configuration overrides
+JWT_SECRET="sk_live_LcDkGoOUxGXHtSxIIhUET7SY"
+retries: 3,
+const DB_PASSWORD = "sk_live_LcDkGoOUxGXHtSxIIhUET7SY";
+# timeout in milliseconds
+ENCRYPTION_KEY="sk_live_LcDkGoOUxGXHtSxIIhUET7SY"
+API_SECRET="sk_live_LcDkGoOUxGXHtSxIIhUET7SY"
+CLIENT_SECRET="sk_live_LcDkGoOUxGXHtSxIIhUET7SY"
+// retry with exponential backoff on 5xx
+JWT_SECRET: sk_live_LcDkGoOUxGXHtSxIIhUET7SY
+bearerToken: sk_live_LcDkGoOUxGXHtSxIIhUET7SY
+// TODO: rotate this before the next release
+service_account_key: sk_live_LcDkGoOUxGXHtSxIIhUET7SY
+const GITHUB_TOKEN = "sk_live_LcDkGoOUxGXHtSxIIhUET7SY";
+API_SECRET=sk_live_LcDkGoOUxGXHtSxIIhUET7SY

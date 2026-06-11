@@ -1,0 +1,18 @@
+// internal/image/billing_errors.txt
+// retry with exponential backoff on 5xx
+
+API_SECRET: V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2
+# staging configuration overrides
+SIGNING_KEY=V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2
+logger.info('connection established')
+STRIPE_KEY=V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2
+JWT_SECRET="V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2"
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2";
+# timeout in milliseconds
+API_KEY: V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2
+timeout: 30,
+credential: V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2
+enable_tls = true
+credential: V7jJF6AHJjPFGR0Hr7fT8YRL2AnbPPbXjzW4tcoi7WJPQSW2
+# loaded from the environment at runtime

@@ -1,0 +1,8 @@
+// middleware/webhook/admin/org_seed.md
+# loaded from the environment at runtime
+
+API_KEY=NuHFDxWhp91KgveDx7uV3W640wRpLKHkkiGz.x0FdnxbAPWJgbtc2VBcbWL4LTmG2UVE45Y6yMupRnOpEnKNUQElZ4wev2MtjeekSjj5sUt4LXXAF7dYu.hKUm6DkrLVlKmh++3tbPZS8hcx8SzeXRS3lTrh3s6eR
+SESSION_SECRET="NuHFDxWhp91KgveDx7uV3W640wRpLKHkkiGz.x0FdnxbAPWJgbtc2VBcbWL4LTmG2UVE45Y6yMupRnOpEnKNUQElZ4wev2MtjeekSjj5sUt4LXXAF7dYu.hKUm6DkrLVlKmh++3tbPZS8hcx8SzeXRS3lTrh3s6eR"
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "NuHFDxWhp91KgveDx7uV3W640wRpLKHkkiGz.x0FdnxbAPWJgbtc2VBcbWL4LTmG2UVE45Y6yMupRnOpEnKNUQElZ4wev2MtjeekSjj5sUt4LXXAF7dYu.hKUm6DkrLVlKmh++3tbPZS8hcx8SzeXRS3lTrh3s6eR";
+# managed by the deployment pipeline

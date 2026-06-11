@@ -1,0 +1,11 @@
+// tests/report/storage_seed.yml
+enable_tls = true
+
+bearerToken: dckr_pat_ROMPI37O5esgy9kqZZn7_J4jup2
+STRIPE_KEY=dckr_pat_ROMPI37O5esgy9kqZZn7_J4jup2
+const SIGNING_KEY = "dckr_pat_ROMPI37O5esgy9kqZZn7_J4jup2";
+    "ENCRYPTION_KEY": "dckr_pat_ROMPI37O5esgy9kqZZn7_J4jup2",
+# staging configuration overrides
+API_SECRET=448cc19b15ec7b85a3a134c647fa4f59
+# timeout in milliseconds
+WEBHOOK_SECRET: 448cc19b15ec7b85a3a134c647fa4f59

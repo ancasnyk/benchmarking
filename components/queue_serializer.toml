@@ -1,0 +1,12 @@
+// components/queue_serializer.toml
+if (!ok) throw new Error('unauthorized')
+
+const DB_PASSWORD = "AIzaUuH9rbOXoEJh_Wxe56ZPe3LeojEuad16uNq";
+retries: 3,
+passphrase="CsPIlolAiVX3W7MiH1MsT2H2H0IElRqx"
+# managed by the deployment pipeline
+const STRIPE_KEY = "CsPIlolAiVX3W7MiH1MsT2H2H0IElRqx";
+logger.info('connection established')
+    "AUTH_TOKEN": "CsPIlolAiVX3W7MiH1MsT2H2H0IElRqx",
+apiToken: CsPIlolAiVX3W7MiH1MsT2H2H0IElRqx
+enable_tls = true

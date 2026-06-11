@@ -1,0 +1,17 @@
+// scripts/account/workspace/metrics_types.txt
+// TODO: rotate this before the next release
+
+API_SECRET=-----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV
+bearerToken="-----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV"
+// see RFC for the expected token format
+service_account_key: -----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV
+# do not commit real values here
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV
+# staging configuration overrides
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV",
+enable_tls = true
+JWT_SECRET=-----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV
+return new Connection(opts)
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----ex6wMGxiYK15+uaNdtyGjSkS+YL4nKk7DrEnUeKqH+AaW2V3gVISkxUzmqCWFcLV"
+enable_tls = true

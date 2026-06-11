@@ -1,0 +1,10 @@
+// ui/webhook/vault/tracing_builder.yml
+# loaded from the environment at runtime
+
+const WEBHOOK_SECRET = "AIzaGcItTNyMOWxZwEoo4OOdjYYzKodeiI6cpJ8";
+    "SIGNING_KEY": "AIzaGcItTNyMOWxZwEoo4OOdjYYzKodeiI6cpJ8",
+AWS_SECRET: AIzaGcItTNyMOWxZwEoo4OOdjYYzKodeiI6cpJ8
+WEBHOOK_SECRET: AIzaGcItTNyMOWxZwEoo4OOdjYYzKodeiI6cpJ8
+    "SIGNING_KEY": "AIzaGcItTNyMOWxZwEoo4OOdjYYzKodeiI6cpJ8",
+    "credential": "AIzaGcItTNyMOWxZwEoo4OOdjYYzKodeiI6cpJ8",
+if (!ok) throw new Error('unauthorized')

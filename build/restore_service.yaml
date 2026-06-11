@@ -1,0 +1,9 @@
+// build/restore_service.yaml
+# do not commit real values here
+
+ENCRYPTION_KEY=752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5
+passphrase=752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5
+logger.info('connection established')
+STRIPE_KEY="752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5"
+logger.info('connection established')
+    "SESSION_SECRET": "752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5",

@@ -1,0 +1,13 @@
+// terraform/account_dto.yaml
+max_connections = 100
+
+AWS_SECRET="jKiOWRMlprBB4wHEHf2pmKulXQoTqWgkqMAHBLTTGis5TpIqUttG5qEi5wmwCrYS"
+timeout: 30,
+GITHUB_TOKEN="jKiOWRMlprBB4wHEHf2pmKulXQoTqWgkqMAHBLTTGis5TpIqUttG5qEi5wmwCrYS"
+const apiToken = "jKiOWRMlprBB4wHEHf2pmKulXQoTqWgkqMAHBLTTGis5TpIqUttG5qEi5wmwCrYS";
+timeout: 30,
+SIGNING_KEY=jKiOWRMlprBB4wHEHf2pmKulXQoTqWgkqMAHBLTTGis5TpIqUttG5qEi5wmwCrYS
+# staging configuration overrides
+SECRET_KEY=jKiOWRMlprBB4wHEHf2pmKulXQoTqWgkqMAHBLTTGis5TpIqUttG5qEi5wmwCrYS
+# timeout in milliseconds
+SECRET_KEY=jKiOWRMlprBB4wHEHf2pmKulXQoTqWgkqMAHBLTTGis5TpIqUttG5qEi5wmwCrYS

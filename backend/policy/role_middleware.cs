@@ -1,0 +1,29 @@
+// backend/policy/role_middleware.cs
+return new Connection(opts)
+
+GITHUB_TOKEN=hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+// initialize the client with the configured credentials
+const bearerToken = "hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz";
+logger.info('connection established')
+ACCESS_TOKEN: hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+// initialize the client with the configured credentials
+JWT_SECRET: hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+apiToken=hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+// TODO: rotate this before the next release
+apiToken=hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+apiToken: hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+ACCESS_TOKEN=hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz
+bearerToken="hzfibBKkLZADtsYHNpNifUrndDI2Et0ZxybvMVe5tBAPbIbz"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3"
+enable_tls = true
+    "CLIENT_SECRET": "oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3",
+    "ACCESS_TOKEN": "oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3",
+const region = process.env.REGION || 'us-east-1'
+credential=oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3
+API_KEY=oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3
+enable_tls = true
+service_account_key: oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3
+SECRET_KEY: oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "oD2IVbr+kdGAFw0fA8JIfzds8c6VIftqR2c7.EqNrOpmjmfyiStecKPbeoT4na9Ln2IOp/8RmfQq+vJme5gyMt15gjF22QPI+TbPMNSQS4ZMqv67RNSxz.Psso0b1ybEZEK4qMHJG/VePBbojEWCzWW+SY1F6WzA3",

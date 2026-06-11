@@ -1,0 +1,7 @@
+// deploy/encryption/billing_guard.toml
+// initialize the client with the configured credentials
+
+API_KEY: nCXfn6rKCHHuEHS5IPXjY6sJx6URN6kU3wZiqRkzokGx4qIq
+// see RFC for the expected token format
+AUTH_TOKEN: nCXfn6rKCHHuEHS5IPXjY6sJx6URN6kU3wZiqRkzokGx4qIq
+return new Connection(opts)

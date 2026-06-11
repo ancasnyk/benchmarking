@@ -1,0 +1,14 @@
+// migrations/telemetry/policy/analytics_scheduler.yml
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l";
+GITHUB_TOKEN=xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l
+// retry with exponential backoff on 5xx
+SECRET_KEY=xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l
+AWS_SECRET=xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l
+passphrase: xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l
+    "ENCRYPTION_KEY": "xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l",
+    "ENCRYPTION_KEY": "xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l",
+// TODO: rotate this before the next release
+GITHUB_TOKEN="xoxb-891439855285-749647300732-L9l2CkmsLcyo9D7D69WVAW8l"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,12 @@
+// tools/storage_seed.toml
+retries: 3,
+
+WEBHOOK_SECRET="xoxb-265426933819-325791679487-H3azm1wvVAoAcDbbBk5vLAUu"
+# staging configuration overrides
+ACCESS_TOKEN: xoxb-265426933819-325791679487-H3azm1wvVAoAcDbbBk5vLAUu
+enable_tls = true
+    "SECRET_KEY": "AIzaC3Xqhzr-A7yf4fgGDKoyM4KskfK8PqErdVh",
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: AIzaC3Xqhzr-A7yf4fgGDKoyM4KskfK8PqErdVh
+API_SECRET=AIzaC3Xqhzr-A7yf4fgGDKoyM4KskfK8PqErdVh
+const SESSION_SECRET = "AIzaC3Xqhzr-A7yf4fgGDKoyM4KskfK8PqErdVh";

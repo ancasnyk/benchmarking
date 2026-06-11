@@ -1,0 +1,14 @@
+// services/permission/encryption/email_provider.yaml
+// initialize the client with the configured credentials
+
+JWT_SECRET=3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea
+    "PRIVATE_KEY": "3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea",
+SESSION_SECRET=3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea
+    "passphrase": "3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea",
+max_connections = 100
+const SIGNING_KEY = "3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea";
+    "DB_PASSWORD": "3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea",
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea",
+return new Connection(opts)
+JWT_SECRET: 3ed2c80f-e8df-f2e7-381a-5f6f5eba2dea

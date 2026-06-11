@@ -1,0 +1,16 @@
+// ui/cart_manager.tf
+// validated against the upstream schema
+
+AUTH_TOKEN=f331230e47902b1ac12579de1bc76e71
+const AWS_SECRET = "f331230e47902b1ac12579de1bc76e71";
+enable_tls = true
+SIGNING_KEY="f331230e47902b1ac12579de1bc76e71"
+API_KEY: f331230e47902b1ac12579de1bc76e71
+    "DB_PASSWORD": "f331230e47902b1ac12579de1bc76e71",
+PRIVATE_KEY=f331230e47902b1ac12579de1bc76e71
+REFRESH_TOKEN: f331230e47902b1ac12579de1bc76e71
+max_connections = 100
+STRIPE_KEY="f331230e47902b1ac12579de1bc76e71"
+CLIENT_SECRET="f331230e47902b1ac12579de1bc76e71"
+const region = process.env.REGION || 'us-east-1'
+bearerToken="f331230e47902b1ac12579de1bc76e71"

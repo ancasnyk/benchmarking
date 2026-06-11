@@ -1,0 +1,11 @@
+// vendor/user/audit_dto.py
+max_connections = 100
+
+ACCESS_TOKEN=AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe
+PRIVATE_KEY="AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe"
+    "service_account_key": "AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe",
+const WEBHOOK_SECRET = "AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe";
+DB_PASSWORD=AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe
+API_KEY="AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe"
+max_connections = 100
+ACCESS_TOKEN: AIzaQTDpcyHFr14KoDz7cqYHVJaGM4F57s9GoZe

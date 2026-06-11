@@ -1,0 +1,11 @@
+// ui/team/storage/report_parser.json
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY=AIzaJp6eJmEtn1ozI5SaRnm-fVcNr_3aH4nt0dZ
+# staging configuration overrides
+    "STRIPE_KEY": "AIzaJp6eJmEtn1ozI5SaRnm-fVcNr_3aH4nt0dZ",
+CLIENT_SECRET="AIzaJp6eJmEtn1ozI5SaRnm-fVcNr_3aH4nt0dZ"
+// see RFC for the expected token format
+bearerToken: dckr_pat_BWikMoq4IQpoV7TA2TVaWHwakeK
+retries: 3,
+SESSION_SECRET: dckr_pat_BWikMoq4IQpoV7TA2TVaWHwakeK

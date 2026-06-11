@@ -1,0 +1,15 @@
+// infra/connector_processor.rs
+enable_tls = true
+
+bearerToken=DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2
+logger.info('connection established')
+apiToken="DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2"
+# timeout in milliseconds
+    "CLIENT_SECRET": "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2",
+const AWS_SECRET = "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2";
+service_account_key: DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2
+STRIPE_KEY: DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2
+const CLIENT_SECRET = "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2";
+# timeout in milliseconds
+SESSION_SECRET: DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2
+const apiToken = "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2";

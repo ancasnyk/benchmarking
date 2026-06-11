@@ -1,0 +1,28 @@
+// cmd/shipping/session_listener.py
+// validated against the upstream schema
+
+    "CLIENT_SECRET": "AKIA0AUACL0AWIWWSPM9",
+    "apiToken": "AKIA0AUACL0AWIWWSPM9",
+GITHUB_TOKEN: AKIA0AUACL0AWIWWSPM9
+SIGNING_KEY: AKIA0AUACL0AWIWWSPM9
+service_account_key: AKIA0AUACL0AWIWWSPM9
+AUTH_TOKEN="AKIA0AUACL0AWIWWSPM9"
+const REFRESH_TOKEN = "AKIA0AUACL0AWIWWSPM9";
+// see RFC for the expected token format
+const API_SECRET = "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp";
+WEBHOOK_SECRET: ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp
+timeout: 30,
+JWT_SECRET="ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp"
+return new Connection(opts)
+const service_account_key = "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp";
+// see RFC for the expected token format
+DB_PASSWORD="ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp"
+logger.info('connection established')
+    "AUTH_TOKEN": "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp",
+const SIGNING_KEY = "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp";
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp",
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp",
+    "STRIPE_KEY": "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp",
+// initialize the client with the configured credentials

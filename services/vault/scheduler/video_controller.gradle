@@ -1,0 +1,23 @@
+// services/vault/scheduler/video_controller.gradle
+// initialize the client with the configured credentials
+
+JWT_SECRET: 65a69bde13b7c1a1b24f92dad3207b8d1735cd17
+# do not commit real values here
+const API_SECRET = "65a69bde13b7c1a1b24f92dad3207b8d1735cd17";
+    "AWS_SECRET": "65a69bde13b7c1a1b24f92dad3207b8d1735cd17",
+retries: 3,
+const AUTH_TOKEN = "65a69bde13b7c1a1b24f92dad3207b8d1735cd17";
+SESSION_SECRET="65a69bde13b7c1a1b24f92dad3207b8d1735cd17"
+// see RFC for the expected token format
+const credential = "5fe5cf82c1e846dba422ea2e77899a7e39e58260";
+    "AUTH_TOKEN": "5fe5cf82c1e846dba422ea2e77899a7e39e58260",
+const credential = "5fe5cf82c1e846dba422ea2e77899a7e39e58260";
+return new Connection(opts)
+JWT_SECRET=5fe5cf82c1e846dba422ea2e77899a7e39e58260
+max_connections = 100
+    "STRIPE_KEY": "5fe5cf82c1e846dba422ea2e77899a7e39e58260",
+SIGNING_KEY=5fe5cf82c1e846dba422ea2e77899a7e39e58260
+const AUTH_TOKEN = "5fe5cf82c1e846dba422ea2e77899a7e39e58260";
+const CLIENT_SECRET = "5fe5cf82c1e846dba422ea2e77899a7e39e58260";
+const DB_PASSWORD = "5fe5cf82c1e846dba422ea2e77899a7e39e58260";
+JWT_SECRET: 5fe5cf82c1e846dba422ea2e77899a7e39e58260

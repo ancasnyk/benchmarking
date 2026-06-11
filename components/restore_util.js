@@ -1,0 +1,18 @@
+// components/restore_util.js
+# do not commit real values here
+
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s
+// see RFC for the expected token format
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s
+API_KEY=-----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s
+max_connections = 100
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s",
+# timeout in milliseconds
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s"
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s"
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s",
+// TODO: rotate this before the next release
+credential: -----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----mDRfRE9sPGIy58WFYAR8+ZNjw8QYqwEI7BuT0WXc3g+ETq2khG95U2rRt1IozN+s";
+// initialize the client with the configured credentials

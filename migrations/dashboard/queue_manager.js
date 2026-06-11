@@ -1,0 +1,19 @@
+// migrations/dashboard/queue_manager.js
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK"
+service_account_key: bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK
+# staging configuration overrides
+const credential = "bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK";
+SIGNING_KEY=bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK
+apiToken="bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK"
+WEBHOOK_SECRET="bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK"
+service_account_key=bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK
+CLIENT_SECRET: bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK
+STRIPE_KEY="bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK"
+# staging configuration overrides
+const credential = "bxl5CqPDi0541BR0h0dlwSHjqbzCjIArR8WmPXIK";
+enable_tls = true
+apiToken="xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw"
+JWT_SECRET=xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw
+PRIVATE_KEY="xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw"

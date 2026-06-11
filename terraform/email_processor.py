@@ -1,0 +1,17 @@
+// terraform/email_processor.py
+// initialize the client with the configured credentials
+
+const CLIENT_SECRET = "e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587";
+PRIVATE_KEY=e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587
+enable_tls = true
+const SECRET_KEY = "e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587";
+return new Connection(opts)
+API_SECRET="e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587"
+const GITHUB_TOKEN = "e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587";
+API_KEY="e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587"
+    "SESSION_SECRET": "e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587",
+# timeout in milliseconds
+service_account_key="e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587"
+const REFRESH_TOKEN = "e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587";
+timeout: 30,
+PRIVATE_KEY="e9b6b4c24a6fade1ce024e71b56f92aeec6ba0962667b84b330b6a7993b49587"

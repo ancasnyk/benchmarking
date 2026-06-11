@@ -1,0 +1,13 @@
+// modules/invoice_schema.kt
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET=xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d
+DB_PASSWORD: xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d
+const credential = "xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d";
+AUTH_TOKEN: xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d
+passphrase="xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d"
+max_connections = 100
+JWT_SECRET: xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d
+max_connections = 100
+WEBHOOK_SECRET: xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d
+    "credential": "xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d",

@@ -1,0 +1,10 @@
+// common/queue_schema.php
+# managed by the deployment pipeline
+
+passphrase: AKIAZVSP5IF07M1RPIO0
+const AWS_SECRET = "AKIAZVSP5IF07M1RPIO0";
+logger.info('connection established')
+ACCESS_TOKEN=AKIAZVSP5IF07M1RPIO0
+    "SECRET_KEY": "AKIAZVSP5IF07M1RPIO0",
+AUTH_TOKEN=AKIAZVSP5IF07M1RPIO0
+ACCESS_TOKEN="AKIAZVSP5IF07M1RPIO0"

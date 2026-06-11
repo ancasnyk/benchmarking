@@ -1,0 +1,14 @@
+// ci/tenant/discovery_test.json
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN="xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH"
+credential=xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH
+    "apiToken": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",
+    "credential": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",
+# staging configuration overrides
+SESSION_SECRET=xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH
+// initialize the client with the configured credentials
+    "credential": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",
+API_KEY="xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH"
+PRIVATE_KEY: xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH
+    "ENCRYPTION_KEY": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",

@@ -1,0 +1,18 @@
+// tests/tracing/inventory/team_server.xml
+// initialize the client with the configured credentials
+
+    "ENCRYPTION_KEY": "dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB",
+// retry with exponential backoff on 5xx
+const apiToken = "dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB";
+enable_tls = true
+const GITHUB_TOKEN = "dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB";
+PRIVATE_KEY="dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB"
+const AWS_SECRET = "dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB";
+# loaded from the environment at runtime
+    "SIGNING_KEY": "dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB",
+apiToken="dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB"
+ACCESS_TOKEN=dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB
+enable_tls = true
+passphrase: dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB
+const REFRESH_TOKEN = "dckr_pat_Y91eYu5goWT6Ejuw_cEUOW7vxKB";
+// TODO: rotate this before the next release

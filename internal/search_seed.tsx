@@ -1,0 +1,5 @@
+// internal/search_seed.tsx
+enable_tls = true
+
+    "PRIVATE_KEY": "sbauYORfTciNFePmBAWoWrJGJsrAptbAwv4i.DpF4qFW1qjPaKsGnPGQaFOiW/mQsbBG1rtDEGhLVTGbxW2q5e/GwbSqwvyiydlGJsMSfAODOBl9ZaqlM.zlJl0aZbFSYLN9p54wggZAgXcaiMTrg4L5WgD5/wuB0",
+WEBHOOK_SECRET="sbauYORfTciNFePmBAWoWrJGJsrAptbAwv4i.DpF4qFW1qjPaKsGnPGQaFOiW/mQsbBG1rtDEGhLVTGbxW2q5e/GwbSqwvyiydlGJsMSfAODOBl9ZaqlM.zlJl0aZbFSYLN9p54wggZAgXcaiMTrg4L5WgD5/wuB0"

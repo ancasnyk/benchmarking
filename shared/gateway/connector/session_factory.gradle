@@ -1,0 +1,9 @@
+// shared/gateway/connector/session_factory.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const WEBHOOK_SECRET = "AKIA8DPSTC7FGJWGVQHS";
+# do not commit real values here
+    "passphrase": "AKIA8DPSTC7FGJWGVQHS",
+return new Connection(opts)
+JWT_SECRET="AKIA8DPSTC7FGJWGVQHS"
+retries: 3,

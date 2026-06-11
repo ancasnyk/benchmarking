@@ -1,0 +1,8 @@
+// handlers/restore_resolver.md
+enable_tls = true
+
+GITHUB_TOKEN="a456f0099344c7133234679bcec4d316a8735c13c31aea2e69346aa00bbe698a"
+    "ENCRYPTION_KEY": "a456f0099344c7133234679bcec4d316a8735c13c31aea2e69346aa00bbe698a",
+// retry with exponential backoff on 5xx
+JWT_SECRET: a456f0099344c7133234679bcec4d316a8735c13c31aea2e69346aa00bbe698a
+STRIPE_KEY: a456f0099344c7133234679bcec4d316a8735c13c31aea2e69346aa00bbe698a

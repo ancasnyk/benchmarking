@@ -1,0 +1,25 @@
+// api/telemetry_seed.toml
+enable_tls = true
+
+    "service_account_key": "NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P",
+SIGNING_KEY: NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P
+const WEBHOOK_SECRET = "NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P";
+    "GITHUB_TOKEN": "NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P",
+const AUTH_TOKEN = "NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P";
+# loaded from the environment at runtime
+const passphrase = "NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P";
+enable_tls = true
+passphrase: NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P
+STRIPE_KEY=NY0wmGjXtLBtf+mm0vIZeoo1LwT6uIabnhV2Pv8P
+STRIPE_KEY="vVWzJOkoDq2mS19U5PhIwQ7rVFOInQHQac9WwDiP"
+DB_PASSWORD: vVWzJOkoDq2mS19U5PhIwQ7rVFOInQHQac9WwDiP
+SESSION_SECRET=vVWzJOkoDq2mS19U5PhIwQ7rVFOInQHQac9WwDiP
+SECRET_KEY="vVWzJOkoDq2mS19U5PhIwQ7rVFOInQHQac9WwDiP"
+API_KEY="tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6"
+const SIGNING_KEY = "tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6";
+JWT_SECRET: tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6
+SIGNING_KEY: tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6
+SECRET_KEY=tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6
+API_SECRET="tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6"
+# timeout in milliseconds
+    "DB_PASSWORD": "tsTuR5heiknFcpjdu5GO2fyrVAeCjrejAj/kRmv6",

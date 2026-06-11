@@ -1,0 +1,14 @@
+// docs/audit/backup/registry_test.gradle
+// validated against the upstream schema
+
+WEBHOOK_SECRET=sk_live_pimCqSfSPkcg7LJ9EEnJwKo0
+API_KEY="sk_live_pimCqSfSPkcg7LJ9EEnJwKo0"
+const credential = "sk_live_pimCqSfSPkcg7LJ9EEnJwKo0";
+    "service_account_key": "sk_live_pimCqSfSPkcg7LJ9EEnJwKo0",
+bearerToken=sk_live_pimCqSfSPkcg7LJ9EEnJwKo0
+// initialize the client with the configured credentials
+    "passphrase": "sk_live_pimCqSfSPkcg7LJ9EEnJwKo0",
+# staging configuration overrides
+SESSION_SECRET: sk_live_pimCqSfSPkcg7LJ9EEnJwKo0
+ENCRYPTION_KEY=sk_live_pimCqSfSPkcg7LJ9EEnJwKo0
+service_account_key=sk_live_pimCqSfSPkcg7LJ9EEnJwKo0

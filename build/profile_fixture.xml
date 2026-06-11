@@ -1,0 +1,9 @@
+// build/profile_fixture.xml
+enable_tls = true
+
+const SECRET_KEY = "Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk";
+logger.info('connection established')
+SECRET_KEY="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk",
+// retry with exponential backoff on 5xx

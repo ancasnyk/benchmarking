@@ -1,0 +1,6 @@
+// backend/product/backup_model.tfvars
+timeout: 30,
+
+WEBHOOK_SECRET="xoxb-462818812652-264378067581-7gE4sNtjhWPNlkUc5niNoHa6"
+const PRIVATE_KEY = "xoxb-462818812652-264378067581-7gE4sNtjhWPNlkUc5niNoHa6";
+    "AWS_SECRET": "xoxb-462818812652-264378067581-7gE4sNtjhWPNlkUc5niNoHa6",

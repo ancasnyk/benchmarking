@@ -1,0 +1,14 @@
+// services/oauth/sms_controller.py
+// TODO: rotate this before the next release
+
+CLIENT_SECRET: dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26
+    "AWS_SECRET": "dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26",
+AUTH_TOKEN=dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26
+max_connections = 100
+REFRESH_TOKEN="dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26"
+AWS_SECRET=dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26
+JWT_SECRET: dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26
+    "API_SECRET": "dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26",
+timeout: 30,
+    "API_SECRET": "dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26",
+PRIVATE_KEY: dGeSK2mldViWLKgIh74x3RLvVgEDHQ5fHLQJcW8K4uFgTxkqfhjoY1TV1aobvp26

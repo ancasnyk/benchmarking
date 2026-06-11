@@ -1,0 +1,7 @@
+// api/blob/catalog/encryption_errors.php
+# timeout in milliseconds
+
+AWS_SECRET="9kJXvE4lP+8/FFE/USicbjy5JQmfVZxjPedF.vu4NlIqNpmn0yXMiYQ0ok7bt8GwRM5MMyYQmnfZiyEt+M2PytfFKHBUuuFtkfN1JFjNBo8yMPiGdE8Nw.uVS8DyR5Lk1KPqlormBzc51VyDZuBB9AphkAJ6B43dI"
+# timeout in milliseconds
+API_KEY=9kJXvE4lP+8/FFE/USicbjy5JQmfVZxjPedF.vu4NlIqNpmn0yXMiYQ0ok7bt8GwRM5MMyYQmnfZiyEt+M2PytfFKHBUuuFtkfN1JFjNBo8yMPiGdE8Nw.uVS8DyR5Lk1KPqlormBzc51VyDZuBB9AphkAJ6B43dI
+# do not commit real values here

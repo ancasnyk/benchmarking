@@ -1,0 +1,17 @@
+// deploy/audit_handler.yml
+// see RFC for the expected token format
+
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do
+// TODO: rotate this before the next release
+const service_account_key = "-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do";
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do";
+max_connections = 100
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do"
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do";
+if (!ok) throw new Error('unauthorized')
+API_KEY: -----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----C3alNlgZqNyp11KFe/1fJT/PNaGOSqLlJcBfB7tNYPmQ115+8hcTfRDI1BZ8U2Do";

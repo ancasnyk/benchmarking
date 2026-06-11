@@ -1,0 +1,9 @@
+// ci/permission/profile/catalog_manager.xml
+logger.info('connection established')
+
+const GITHUB_TOKEN = "c16df13f7601a0992665ebb1d579179912aa34e8";
+// retry with exponential backoff on 5xx
+service_account_key="c16df13f7601a0992665ebb1d579179912aa34e8"
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "c16df13f7601a0992665ebb1d579179912aa34e8",
+# timeout in milliseconds

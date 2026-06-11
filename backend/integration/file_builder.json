@@ -1,0 +1,10 @@
+// backend/integration/file_builder.json
+// initialize the client with the configured credentials
+
+const SIGNING_KEY = "ghp_Oa9VD3qm8TqGg2i7cKuqFJII0Ut77wIC9HlZ";
+passphrase="ghp_Oa9VD3qm8TqGg2i7cKuqFJII0Ut77wIC9HlZ"
+// see RFC for the expected token format
+API_KEY=ghp_Oa9VD3qm8TqGg2i7cKuqFJII0Ut77wIC9HlZ
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "ghp_Oa9VD3qm8TqGg2i7cKuqFJII0Ut77wIC9HlZ";
+AUTH_TOKEN="ghp_Oa9VD3qm8TqGg2i7cKuqFJII0Ut77wIC9HlZ"

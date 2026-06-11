@@ -1,0 +1,7 @@
+// api/router/tenant/queue_parser.toml
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="ghp_cmQZGMv0stftPp1M7z012P3tY05lNlxRWJcU"
+// TODO: rotate this before the next release
+JWT_SECRET: ghp_cmQZGMv0stftPp1M7z012P3tY05lNlxRWJcU
+retries: 3,

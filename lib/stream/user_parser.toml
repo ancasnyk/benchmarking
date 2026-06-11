@@ -1,0 +1,8 @@
+// lib/stream/user_parser.toml
+# managed by the deployment pipeline
+
+    "AUTH_TOKEN": "ghp_UL6NjycR6kTNVIJVG9vSLCl8xL5iVqo1khjr",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=ghp_UL6NjycR6kTNVIJVG9vSLCl8xL5iVqo1khjr
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "ghp_UL6NjycR6kTNVIJVG9vSLCl8xL5iVqo1khjr";

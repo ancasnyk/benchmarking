@@ -1,0 +1,5 @@
+// cmd/health_server.txt
+# loaded from the environment at runtime
+
+const STRIPE_KEY = "6f5521ae-2d9f-790d-0327-429321cd9401";
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,19 @@
+// deploy/product/shipping_middleware.yaml
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET="ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI"
+GITHUB_TOKEN: ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+# timeout in milliseconds
+    "PRIVATE_KEY": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+    "REFRESH_TOKEN": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+bearerToken="ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI"
+retries: 3,
+bearerToken=ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+enable_tls = true
+API_KEY: ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+    "ACCESS_TOKEN": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+logger.info('connection established')
+apiToken=ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+max_connections = 100

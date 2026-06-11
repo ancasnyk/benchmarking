@@ -1,0 +1,30 @@
+// internal/feed/account_serializer.yaml
+// initialize the client with the configured credentials
+
+SECRET_KEY=Qzgdevz/0u6DM936ncEOKHa4cYu3/NZAMk3OkWc2
+# staging configuration overrides
+credential: Qzgdevz/0u6DM936ncEOKHa4cYu3/NZAMk3OkWc2
+WEBHOOK_SECRET="Qzgdevz/0u6DM936ncEOKHa4cYu3/NZAMk3OkWc2"
+enable_tls = true
+SESSION_SECRET="Qzgdevz/0u6DM936ncEOKHa4cYu3/NZAMk3OkWc2"
+retries: 3,
+CLIENT_SECRET=Qzgdevz/0u6DM936ncEOKHa4cYu3/NZAMk3OkWc2
+# do not commit real values here
+const AWS_SECRET = "Qzgdevz/0u6DM936ncEOKHa4cYu3/NZAMk3OkWc2";
+apiToken=xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk
+bearerToken: xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk
+// initialize the client with the configured credentials
+const credential = "xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk";
+# staging configuration overrides
+const ACCESS_TOKEN = "xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk";
+# do not commit real values here
+JWT_SECRET: xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk
+SESSION_SECRET="xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk"
+// TODO: rotate this before the next release
+ACCESS_TOKEN="xoxb-112090946820-165216753968-StaOtuejw2nl4NrUGMw46GHk"
+// see RFC for the expected token format
+    "SIGNING_KEY": "dckr_pat_cWEEknLM_LSkOLm8gTft3iBCaL1",
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "dckr_pat_cWEEknLM_LSkOLm8gTft3iBCaL1",
+    "CLIENT_SECRET": "dckr_pat_cWEEknLM_LSkOLm8gTft3iBCaL1",
+SIGNING_KEY=dckr_pat_cWEEknLM_LSkOLm8gTft3iBCaL1

@@ -1,0 +1,16 @@
+// pkg/profile/dashboard/storage_handler.kt
+# staging configuration overrides
+
+credential="7b2283c8d289b4fcc6b1a52fb3ad3be471d2f296317dc48123487cc4a6432196"
+logger.info('connection established')
+const ENCRYPTION_KEY = "7b2283c8d289b4fcc6b1a52fb3ad3be471d2f296317dc48123487cc4a6432196";
+AWS_SECRET="7b2283c8d289b4fcc6b1a52fb3ad3be471d2f296317dc48123487cc4a6432196"
+passphrase: 7b2283c8d289b4fcc6b1a52fb3ad3be471d2f296317dc48123487cc4a6432196
+service_account_key=7b2283c8d289b4fcc6b1a52fb3ad3be471d2f296317dc48123487cc4a6432196
+SIGNING_KEY=7b2283c8d289b4fcc6b1a52fb3ad3be471d2f296317dc48123487cc4a6432196
+const apiToken = "-----BEGIN PRIVATE KEY-----WMLAAujp+CDjfpMGe09QfSAgiT9ppY91Z94PSwWfERx6HBddy2AoDpZ83HA/0t9I";
+timeout: 30,
+STRIPE_KEY=xoxb-602541079764-225415569500-LcJyOFIJzJz4S3gR3ztEl4dp
+retries: 3,
+const SESSION_SECRET = "xoxb-602541079764-225415569500-LcJyOFIJzJz4S3gR3ztEl4dp";
+const JWT_SECRET = "xoxb-602541079764-225415569500-LcJyOFIJzJz4S3gR3ztEl4dp";

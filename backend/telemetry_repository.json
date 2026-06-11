@@ -1,0 +1,10 @@
+// backend/telemetry_repository.json
+// retry with exponential backoff on 5xx
+
+SECRET_KEY: 9b0a51d0-90f3-242e-f220-b1fa8c650cbb
+// see RFC for the expected token format
+credential: 9b0a51d0-90f3-242e-f220-b1fa8c650cbb
+DB_PASSWORD="9b0a51d0-90f3-242e-f220-b1fa8c650cbb"
+logger.info('connection established')
+    "passphrase": "9b0a51d0-90f3-242e-f220-b1fa8c650cbb",
+AWS_SECRET: 9b0a51d0-90f3-242e-f220-b1fa8c650cbb

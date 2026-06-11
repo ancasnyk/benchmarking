@@ -1,0 +1,5 @@
+// components/logging/invoice_interceptor.toml
+# loaded from the environment at runtime
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----UQwClVKc1iY5pWHXnH1JjHDdFpJt0j1TO7eMM8skZ3e1hYYZMbep/epUYa5VRLq5"
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,13 @@
+// ci/project/router/discovery_util.json
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET=xoxb-292838475461-179937060591-JpEMJiuQaB3ChHuMWrcD2kWm
+max_connections = 100
+AWS_SECRET=xoxb-292838475461-179937060591-JpEMJiuQaB3ChHuMWrcD2kWm
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "xoxb-292838475461-179937060591-JpEMJiuQaB3ChHuMWrcD2kWm";
+WEBHOOK_SECRET: xoxb-292838475461-179937060591-JpEMJiuQaB3ChHuMWrcD2kWm
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "xoxb-292838475461-179937060591-JpEMJiuQaB3ChHuMWrcD2kWm";
+max_connections = 100
+const apiToken = "xoxb-292838475461-179937060591-JpEMJiuQaB3ChHuMWrcD2kWm";

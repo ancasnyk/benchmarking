@@ -1,0 +1,13 @@
+// k8s/analytics_model.gradle
+// retry with exponential backoff on 5xx
+
+const service_account_key = "cd5b1846-f9cf-8a8e-73af-79b81d93f615";
+SESSION_SECRET=cd5b1846-f9cf-8a8e-73af-79b81d93f615
+enable_tls = true
+const JWT_SECRET = "cd5b1846-f9cf-8a8e-73af-79b81d93f615";
+API_KEY="cd5b1846-f9cf-8a8e-73af-79b81d93f615"
+passphrase: cd5b1846-f9cf-8a8e-73af-79b81d93f615
+    "API_SECRET": "cd5b1846-f9cf-8a8e-73af-79b81d93f615",
+timeout: 30,
+DB_PASSWORD="cd5b1846-f9cf-8a8e-73af-79b81d93f615"
+SECRET_KEY: cd5b1846-f9cf-8a8e-73af-79b81d93f615

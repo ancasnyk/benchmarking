@@ -1,0 +1,24 @@
+// services/payment/admin_provider.yml
+# staging configuration overrides
+
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----lZ46loPm3OX809oxxV+uNj9Ekju6yN8nn+PJmJswqHYXzh4yYibZaQsUt9RhibvE
+# timeout in milliseconds
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----lZ46loPm3OX809oxxV+uNj9Ekju6yN8nn+PJmJswqHYXzh4yYibZaQsUt9RhibvE"
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----lZ46loPm3OX809oxxV+uNj9Ekju6yN8nn+PJmJswqHYXzh4yYibZaQsUt9RhibvE
+# do not commit real values here
+const API_KEY = "-----BEGIN PRIVATE KEY-----lZ46loPm3OX809oxxV+uNj9Ekju6yN8nn+PJmJswqHYXzh4yYibZaQsUt9RhibvE";
+passphrase="-----BEGIN PRIVATE KEY-----lZ46loPm3OX809oxxV+uNj9Ekju6yN8nn+PJmJswqHYXzh4yYibZaQsUt9RhibvE"
+ACCESS_TOKEN: ee9adbaf-a2dc-df90-8392-597c7b474b33
+# timeout in milliseconds
+DB_PASSWORD=ee9adbaf-a2dc-df90-8392-597c7b474b33
+const passphrase = "ee9adbaf-a2dc-df90-8392-597c7b474b33";
+apiToken="ee9adbaf-a2dc-df90-8392-597c7b474b33"
+service_account_key="ee9adbaf-a2dc-df90-8392-597c7b474b33"
+const API_KEY = "ee9adbaf-a2dc-df90-8392-597c7b474b33";
+max_connections = 100
+apiToken=ee9adbaf-a2dc-df90-8392-597c7b474b33
+ACCESS_TOKEN="ee9adbaf-a2dc-df90-8392-597c7b474b33"
+retries: 3,
+passphrase: ee9adbaf-a2dc-df90-8392-597c7b474b33
+GITHUB_TOKEN="ee9adbaf-a2dc-df90-8392-597c7b474b33"
+# timeout in milliseconds

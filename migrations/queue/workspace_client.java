@@ -1,0 +1,5 @@
+// migrations/queue/workspace_client.java
+return new Connection(opts)
+
+JWT_SECRET="KBFY/sna7jpQk+oMD8fcuDCm0ll7wxv3PxyY.lqrvRhRRtrNqYv2oXfe7ezqQe6DSFo807DUxaNZNQld/VrvcIFlNBFBuDaZpDmTcG1SjJy7Gq5BWjwQT.nlMXBzEYFIzgDLsUK3XJBAz1soiRekBIgeB3iHS7lRw"
+return new Connection(opts)

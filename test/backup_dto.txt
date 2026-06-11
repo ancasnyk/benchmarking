@@ -1,0 +1,17 @@
+// test/backup_dto.txt
+# managed by the deployment pipeline
+
+const AWS_SECRET = "bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF";
+// validated against the upstream schema
+PRIVATE_KEY: bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF
+// initialize the client with the configured credentials
+SECRET_KEY="bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF"
+# staging configuration overrides
+    "JWT_SECRET": "bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF",
+bearerToken=bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF
+    "credential": "bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF",
+const GITHUB_TOKEN = "bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF";
+AUTH_TOKEN="bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF"
+STRIPE_KEY="bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="bmDSKLON1tbv8dHzPGYJBkecVAj1lWHGC0Kv9JwtXrhaTJUVPpVRd0pkS9bfNpOF"

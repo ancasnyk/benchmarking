@@ -1,0 +1,31 @@
+// build/notification/session_mock.txt
+// initialize the client with the configured credentials
+
+const passphrase = "Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x";
+API_KEY: Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x
+retries: 3,
+apiToken: Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x
+SECRET_KEY="Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x"
+max_connections = 100
+ACCESS_TOKEN=Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x
+max_connections = 100
+GITHUB_TOKEN=Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x
+// validated against the upstream schema
+AWS_SECRET=Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x
+max_connections = 100
+JWT_SECRET: Kh6CF4sekrSWBySpoorXLzH1Zwinwk6Ik22G/l8x
+timeout: 30,
+STRIPE_KEY=b25c0499bdfe7efa5b6425caabebdd3ad96f3635
+retries: 3,
+    "API_SECRET": "b25c0499bdfe7efa5b6425caabebdd3ad96f3635",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=b25c0499bdfe7efa5b6425caabebdd3ad96f3635
+    "AUTH_TOKEN": "b25c0499bdfe7efa5b6425caabebdd3ad96f3635",
+ACCESS_TOKEN="b25c0499bdfe7efa5b6425caabebdd3ad96f3635"
+const apiToken = "b25c0499bdfe7efa5b6425caabebdd3ad96f3635";
+    "SESSION_SECRET": "b25c0499bdfe7efa5b6425caabebdd3ad96f3635",
+SIGNING_KEY="b25c0499bdfe7efa5b6425caabebdd3ad96f3635"
+const API_KEY = "b25c0499bdfe7efa5b6425caabebdd3ad96f3635";
+return new Connection(opts)
+SIGNING_KEY: b25c0499bdfe7efa5b6425caabebdd3ad96f3635
+// see RFC for the expected token format

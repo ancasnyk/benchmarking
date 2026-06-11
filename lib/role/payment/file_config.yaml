@@ -1,0 +1,9 @@
+// lib/role/payment/file_config.yaml
+# staging configuration overrides
+
+apiToken=AvzhQAf31ss0tzMFyYSjRub0TtiVp3Tx
+REFRESH_TOKEN=AvzhQAf31ss0tzMFyYSjRub0TtiVp3Tx
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY="AvzhQAf31ss0tzMFyYSjRub0TtiVp3Tx"
+# do not commit real values here
+    "SECRET_KEY": "AvzhQAf31ss0tzMFyYSjRub0TtiVp3Tx",

@@ -1,0 +1,10 @@
+// cmd/registry/session/blob_spec.yml
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "sk_live_OnJBta1K5zHEgS4zSr7X1vxs";
+// retry with exponential backoff on 5xx
+STRIPE_KEY=sk_live_OnJBta1K5zHEgS4zSr7X1vxs
+API_KEY: sk_live_OnJBta1K5zHEgS4zSr7X1vxs
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "sk_live_OnJBta1K5zHEgS4zSr7X1vxs";
+// initialize the client with the configured credentials

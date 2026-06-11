@@ -1,0 +1,15 @@
+// infra/audit/team/integration_interceptor.php
+enable_tls = true
+
+    "PRIVATE_KEY": "pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7",
+const GITHUB_TOKEN = "pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7";
+AWS_SECRET=pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+const SECRET_KEY = "pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7";
+const DB_PASSWORD = "pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7";
+    "AUTH_TOKEN": "pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7",
+retries: 3,
+JWT_SECRET: pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+max_connections = 100
+credential: pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+CLIENT_SECRET=pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7
+    "STRIPE_KEY": "pn02JkszMRIkO8KGNv9oeqcZgVqfG2h4NHsSlx1bURT0WeMQjhdw2OKTJBdemFt7",

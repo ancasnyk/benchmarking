@@ -1,0 +1,13 @@
+// scripts/backup/import/invoice_service.tsx
+logger.info('connection established')
+
+API_KEY: dckr_pat_TY1wdrfu8Q4gHuEHuOyogtDI7A5
+ENCRYPTION_KEY: UMVEDqHYDDMTm7c2Qv6Wzx/fbXKfgoXNMqNR.3I5bs3m9mPfuDq+T49XB5n/J0hzd5eopl0RmGPx/srhCkIigGy5yhhVPHY7hfYeT8vcur84LeLNw+fTZ.3ZNvMGvYXPvhbo6O/+zZbHstw9N0fQwt777lB/RXaTg
+// TODO: rotate this before the next release
+REFRESH_TOKEN="UMVEDqHYDDMTm7c2Qv6Wzx/fbXKfgoXNMqNR.3I5bs3m9mPfuDq+T49XB5n/J0hzd5eopl0RmGPx/srhCkIigGy5yhhVPHY7hfYeT8vcur84LeLNw+fTZ.3ZNvMGvYXPvhbo6O/+zZbHstw9N0fQwt777lB/RXaTg"
+// validated against the upstream schema
+REFRESH_TOKEN: UMVEDqHYDDMTm7c2Qv6Wzx/fbXKfgoXNMqNR.3I5bs3m9mPfuDq+T49XB5n/J0hzd5eopl0RmGPx/srhCkIigGy5yhhVPHY7hfYeT8vcur84LeLNw+fTZ.3ZNvMGvYXPvhbo6O/+zZbHstw9N0fQwt777lB/RXaTg
+retries: 3,
+    "WEBHOOK_SECRET": "UMVEDqHYDDMTm7c2Qv6Wzx/fbXKfgoXNMqNR.3I5bs3m9mPfuDq+T49XB5n/J0hzd5eopl0RmGPx/srhCkIigGy5yhhVPHY7hfYeT8vcur84LeLNw+fTZ.3ZNvMGvYXPvhbo6O/+zZbHstw9N0fQwt777lB/RXaTg",
+JWT_SECRET=UMVEDqHYDDMTm7c2Qv6Wzx/fbXKfgoXNMqNR.3I5bs3m9mPfuDq+T49XB5n/J0hzd5eopl0RmGPx/srhCkIigGy5yhhVPHY7hfYeT8vcur84LeLNw+fTZ.3ZNvMGvYXPvhbo6O/+zZbHstw9N0fQwt777lB/RXaTg
+AUTH_TOKEN=UMVEDqHYDDMTm7c2Qv6Wzx/fbXKfgoXNMqNR.3I5bs3m9mPfuDq+T49XB5n/J0hzd5eopl0RmGPx/srhCkIigGy5yhhVPHY7hfYeT8vcur84LeLNw+fTZ.3ZNvMGvYXPvhbo6O/+zZbHstw9N0fQwt777lB/RXaTg

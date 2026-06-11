@@ -1,0 +1,10 @@
+// terraform/invoice/analytics/permission_guard.yaml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: x6wf0AW5kQuYxSKcEgdZslXOV2kvRLPA7AyV56aQ
+# staging configuration overrides
+    "API_SECRET": "x6wf0AW5kQuYxSKcEgdZslXOV2kvRLPA7AyV56aQ",
+# managed by the deployment pipeline
+WEBHOOK_SECRET: x6wf0AW5kQuYxSKcEgdZslXOV2kvRLPA7AyV56aQ
+SECRET_KEY=x6wf0AW5kQuYxSKcEgdZslXOV2kvRLPA7AyV56aQ
+logger.info('connection established')

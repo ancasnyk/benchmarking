@@ -1,0 +1,7 @@
+// test/connector_middleware.toml
+// retry with exponential backoff on 5xx
+
+API_KEY=752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5
+// initialize the client with the configured credentials
+service_account_key="752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5"
+WEBHOOK_SECRET=752cbf06e9f55f4d28d731c27f9dccb0f818d74c32e0fc14c5a79c28d28bcfe5

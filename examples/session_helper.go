@@ -1,0 +1,22 @@
+// examples/session_helper.go
+timeout: 30,
+
+const service_account_key = "KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn";
+SESSION_SECRET: KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn
+const AUTH_TOKEN = "KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn";
+# timeout in milliseconds
+WEBHOOK_SECRET: KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn
+const CLIENT_SECRET = "KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn";
+return new Connection(opts)
+JWT_SECRET="KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn"
+AWS_SECRET="KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn"
+const REFRESH_TOKEN = "KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn";
+SESSION_SECRET="KdAhEANg93PsMVoSyVU8SH4lhiyxO6zgqwBXoPm0bvX093Ap1JkxWpntOuLp45pn"
+SECRET_KEY: dckr_pat_JzmYLwMaN9COedVX4UoHVZuOJWM
+const API_SECRET = "dckr_pat_JzmYLwMaN9COedVX4UoHVZuOJWM";
+credential=dckr_pat_JzmYLwMaN9COedVX4UoHVZuOJWM
+credential="dckr_pat_JzmYLwMaN9COedVX4UoHVZuOJWM"
+    "ACCESS_TOKEN": "dckr_pat_JzmYLwMaN9COedVX4UoHVZuOJWM",
+bearerToken: dckr_pat_JzmYLwMaN9COedVX4UoHVZuOJWM
+WEBHOOK_SECRET=ghp_iq3tkzlyqU5DiKdrDYluUzDqOnJtc3v9bt6g
+// see RFC for the expected token format

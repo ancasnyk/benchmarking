@@ -1,0 +1,14 @@
+// services/backup_dispatcher.yaml
+// TODO: rotate this before the next release
+
+apiToken="AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+API_KEY: AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+    "WEBHOOK_SECRET": "AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k",
+PRIVATE_KEY: AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+apiToken="AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k"
+enable_tls = true
+API_KEY="AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k"
+API_SECRET: AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+# do not commit real values here

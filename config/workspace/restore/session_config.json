@@ -1,0 +1,11 @@
+// config/workspace/restore/session_config.json
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x";
+    "API_SECRET": "dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x",
+GITHUB_TOKEN="dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x"
+apiToken: dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN="dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x"
+# managed by the deployment pipeline
+const STRIPE_KEY = "dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x";

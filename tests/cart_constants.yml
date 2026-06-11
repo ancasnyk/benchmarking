@@ -1,0 +1,13 @@
+// tests/cart_constants.yml
+logger.info('connection established')
+
+CLIENT_SECRET: AIzaCvp1Blex1VdgPk43VtM4Uh3Hd_wzFiMm3wa
+API_SECRET="AIzaCvp1Blex1VdgPk43VtM4Uh3Hd_wzFiMm3wa"
+// see RFC for the expected token format
+STRIPE_KEY=AIzaCvp1Blex1VdgPk43VtM4Uh3Hd_wzFiMm3wa
+enable_tls = true
+    "JWT_SECRET": "AIzaCvp1Blex1VdgPk43VtM4Uh3Hd_wzFiMm3wa",
+// initialize the client with the configured credentials
+    "apiToken": "AIzaCvp1Blex1VdgPk43VtM4Uh3Hd_wzFiMm3wa",
+// TODO: rotate this before the next release
+JWT_SECRET="AIzaCvp1Blex1VdgPk43VtM4Uh3Hd_wzFiMm3wa"

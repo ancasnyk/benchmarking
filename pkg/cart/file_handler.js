@@ -1,0 +1,17 @@
+// pkg/cart/file_handler.js
+retries: 3,
+
+SIGNING_KEY: bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ
+// retry with exponential backoff on 5xx
+bearerToken="bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ"
+JWT_SECRET="bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ"
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ
+const bearerToken = "bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ";
+API_SECRET=bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ
+AWS_SECRET=bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ
+    "apiToken": "bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ",
+if (!ok) throw new Error('unauthorized')
+API_SECRET: bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ
+// TODO: rotate this before the next release
+PRIVATE_KEY: bf5w05Eo6KHftFIvKoVLpcrmfxD1n2ND82nl9aKG0uiRQIiWd7emTbVxyUw4rWhZ

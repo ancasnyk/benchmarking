@@ -1,0 +1,7 @@
+// scripts/video_store.rb
+retries: 3,
+
+credential: xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH
+passphrase="xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH"
+PRIVATE_KEY="xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH"
+// TODO: rotate this before the next release

@@ -1,0 +1,15 @@
+// middleware/profile_migration.json
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0";
+const SESSION_SECRET = "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0";
+const bearerToken = "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0";
+const API_SECRET = "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0";
+GITHUB_TOKEN="xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0"
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0",
+const WEBHOOK_SECRET = "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0";
+    "GITHUB_TOKEN": "xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0",
+return new Connection(opts)
+SECRET_KEY="xoxb-80887550459-16191753442-Lgs1D1aqd2C01RPmMWqmL4D0"
+timeout: 30,

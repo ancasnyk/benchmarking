@@ -1,0 +1,13 @@
+// tests/health/proxy/encryption_model.xml
+# timeout in milliseconds
+
+ENCRYPTION_KEY=xoxb-706514929364-711305304823-zRiCqglmSEI9PD9qc8F57KsA
+# timeout in milliseconds
+const apiToken = "xoxb-706514929364-711305304823-zRiCqglmSEI9PD9qc8F57KsA";
+# staging configuration overrides
+ENCRYPTION_KEY="xoxb-706514929364-711305304823-zRiCqglmSEI9PD9qc8F57KsA"
+AUTH_TOKEN=xoxb-706514929364-711305304823-zRiCqglmSEI9PD9qc8F57KsA
+max_connections = 100
+AWS_SECRET: xoxb-706514929364-711305304823-zRiCqglmSEI9PD9qc8F57KsA
+credential="xoxb-706514929364-711305304823-zRiCqglmSEI9PD9qc8F57KsA"
+// initialize the client with the configured credentials

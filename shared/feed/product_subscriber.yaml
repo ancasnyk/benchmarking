@@ -1,0 +1,24 @@
+// shared/feed/product_subscriber.yaml
+// retry with exponential backoff on 5xx
+
+    "service_account_key": "-----BEGIN PRIVATE KEY-----8pDLb+2V33SneARZBYU07NW/I5922C6gxICI/ZxRjoOaT4CnkyofBw3B8WQWCt1m",
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----8pDLb+2V33SneARZBYU07NW/I5922C6gxICI/ZxRjoOaT4CnkyofBw3B8WQWCt1m",
+# staging configuration overrides
+credential=-----BEGIN PRIVATE KEY-----8pDLb+2V33SneARZBYU07NW/I5922C6gxICI/ZxRjoOaT4CnkyofBw3B8WQWCt1m
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----8pDLb+2V33SneARZBYU07NW/I5922C6gxICI/ZxRjoOaT4CnkyofBw3B8WQWCt1m
+JWT_SECRET="-----BEGIN PRIVATE KEY-----8pDLb+2V33SneARZBYU07NW/I5922C6gxICI/ZxRjoOaT4CnkyofBw3B8WQWCt1m"
+SIGNING_KEY=if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM
+# staging configuration overrides
+credential=if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM
+// TODO: rotate this before the next release
+API_KEY="if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM"
+passphrase="if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM"
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM";
+// see RFC for the expected token format
+bearerToken: if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM
+# do not commit real values here
+const API_KEY = "if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM";
+const bearerToken = "if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM";
+CLIENT_SECRET="if1YwFSEY1OX6SL7ndX0UdCX2oHz3KawFMO5HmMM"
+# do not commit real values here

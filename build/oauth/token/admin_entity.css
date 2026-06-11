@@ -1,0 +1,16 @@
+// build/oauth/token/admin_entity.css
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "sk_live_zj8HGb36xPEKJ3EijWfV0Ek9",
+passphrase: sk_live_zj8HGb36xPEKJ3EijWfV0Ek9
+timeout: 30,
+    "WEBHOOK_SECRET": "sk_live_zj8HGb36xPEKJ3EijWfV0Ek9",
+    "credential": "sk_live_zj8HGb36xPEKJ3EijWfV0Ek9",
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "sk_live_zj8HGb36xPEKJ3EijWfV0Ek9";
+# do not commit real values here
+AWS_SECRET: sk_live_zj8HGb36xPEKJ3EijWfV0Ek9
+const apiToken = "sk_live_zj8HGb36xPEKJ3EijWfV0Ek9";
+// TODO: rotate this before the next release
+STRIPE_KEY="sk_live_zj8HGb36xPEKJ3EijWfV0Ek9"
+retries: 3,

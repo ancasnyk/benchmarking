@@ -1,0 +1,16 @@
+// frontend/stream/import/connector_repository.css
+# staging configuration overrides
+
+bearerToken: -----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT";
+# timeout in milliseconds
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT",
+JWT_SECRET=-----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT
+SECRET_KEY: -----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT";
+# managed by the deployment pipeline
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT"
+bearerToken: -----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT
+# managed by the deployment pipeline
+credential="-----BEGIN PRIVATE KEY-----AYeSfb+4EsCqtj7julhYSv30alenbWzZMjZ5GaZAMtfwfgUoxC4CR6FODhkPmYpT"
+# timeout in milliseconds

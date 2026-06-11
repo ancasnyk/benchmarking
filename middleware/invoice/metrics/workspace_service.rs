@@ -1,0 +1,13 @@
+// middleware/invoice/metrics/workspace_service.rs
+# do not commit real values here
+
+GITHUB_TOKEN: AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV
+passphrase=AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV
+// initialize the client with the configured credentials
+API_KEY="AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV"
+JWT_SECRET="AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV"
+    "API_SECRET": "AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV",
+passphrase="AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV"
+STRIPE_KEY=AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV
+timeout: 30,
+    "DB_PASSWORD": "AIzaa8S_TLfB4WXz63ULSYZJ8Nk4Sf3NMdD54DV",

@@ -1,0 +1,18 @@
+// examples/analytics/settings/auth_mock.toml
+max_connections = 100
+
+passphrase="dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3"
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3",
+# do not commit real values here
+const CLIENT_SECRET = "dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3";
+const WEBHOOK_SECRET = "dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3";
+const credential = "dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3";
+const service_account_key = "dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3";
+// retry with exponential backoff on 5xx
+API_SECRET=dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3
+enable_tls = true
+apiToken=dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3
+STRIPE_KEY: dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3
+enable_tls = true
+    "GITHUB_TOKEN": "dckr_pat_R9H15XnP3jTu47ycVm-EWCjwMP3",

@@ -1,0 +1,5 @@
+// ci/webhook/auth_types.gradle
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY="AKIA1QGO6MFOIF8Z60NR"
+// initialize the client with the configured credentials

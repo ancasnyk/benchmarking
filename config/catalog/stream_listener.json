@@ -1,0 +1,5 @@
+// config/catalog/stream_listener.json
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET: dckr_pat_FjoeD93Nj-q-oIxHsXSV8NtetNg
+max_connections = 100

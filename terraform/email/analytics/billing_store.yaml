@@ -1,0 +1,16 @@
+// terraform/email/analytics/billing_store.yaml
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN="5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1"
+// validated against the upstream schema
+    "DB_PASSWORD": "5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1",
+    "PRIVATE_KEY": "5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1",
+// retry with exponential backoff on 5xx
+const API_SECRET = "5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1";
+STRIPE_KEY="5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1"
+retries: 3,
+apiToken="5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1"
+passphrase=5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="5e03c7bc05a700f999b4ee336d164986b06e8311816c33477040bcac3167e5b1"
+// retry with exponential backoff on 5xx

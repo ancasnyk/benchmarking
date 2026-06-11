@@ -1,0 +1,8 @@
+// app/order/auth_factory.json
+// validated against the upstream schema
+
+const AWS_SECRET = "ZadkRB/2GdseQ+0uL6IyWuUn/2WAeEQ7ugI5WAUD";
+SIGNING_KEY="8a4733a8-191b-7f44-6fdb-be9ad8b60040"
+const passphrase = "-----BEGIN PRIVATE KEY-----Iy+YWUQzrAQ5SWXBhBGz80mjosmNVR7MKA+xd4bJ8eEqV9y57J/g1s/hnt4rlFwI";
+// initialize the client with the configured credentials
+    "passphrase": "-----BEGIN PRIVATE KEY-----Iy+YWUQzrAQ5SWXBhBGz80mjosmNVR7MKA+xd4bJ8eEqV9y57J/g1s/hnt4rlFwI",

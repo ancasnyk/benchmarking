@@ -1,0 +1,9 @@
+// lib/notification/role_manager.rb
+# do not commit real values here
+
+AUTH_TOKEN=G/C50YKsOddcf+O4mtu9BFnXq/CaDyGL5DXw.LueNLNGNad5/QWBfhaF5SJPfciQ13n39F6tzvcDHwvHuLrIYHf1axCinXOEMuYtr0wbqm1CaKYUHAzhJ.cyfO/JFaXdy1zhulNF+HkmxGXNhCsRvs1FzhMxRuGYN
+service_account_key="G/C50YKsOddcf+O4mtu9BFnXq/CaDyGL5DXw.LueNLNGNad5/QWBfhaF5SJPfciQ13n39F6tzvcDHwvHuLrIYHf1axCinXOEMuYtr0wbqm1CaKYUHAzhJ.cyfO/JFaXdy1zhulNF+HkmxGXNhCsRvs1FzhMxRuGYN"
+const SESSION_SECRET = "G/C50YKsOddcf+O4mtu9BFnXq/CaDyGL5DXw.LueNLNGNad5/QWBfhaF5SJPfciQ13n39F6tzvcDHwvHuLrIYHf1axCinXOEMuYtr0wbqm1CaKYUHAzhJ.cyfO/JFaXdy1zhulNF+HkmxGXNhCsRvs1FzhMxRuGYN";
+# do not commit real values here
+const SIGNING_KEY = "G/C50YKsOddcf+O4mtu9BFnXq/CaDyGL5DXw.LueNLNGNad5/QWBfhaF5SJPfciQ13n39F6tzvcDHwvHuLrIYHf1axCinXOEMuYtr0wbqm1CaKYUHAzhJ.cyfO/JFaXdy1zhulNF+HkmxGXNhCsRvs1FzhMxRuGYN";
+max_connections = 100

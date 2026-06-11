@@ -1,0 +1,17 @@
+// web/dashboard/oauth/scheduler_provider.json
+const region = process.env.REGION || 'us-east-1'
+
+    "CLIENT_SECRET": "9d750e13-4390-db14-cb03-fe8bf76c9cd5",
+const GITHUB_TOKEN = "9d750e13-4390-db14-cb03-fe8bf76c9cd5";
+GITHUB_TOKEN: 9d750e13-4390-db14-cb03-fe8bf76c9cd5
+service_account_key: 9d750e13-4390-db14-cb03-fe8bf76c9cd5
+# managed by the deployment pipeline
+WEBHOOK_SECRET=9d750e13-4390-db14-cb03-fe8bf76c9cd5
+const credential = "9d750e13-4390-db14-cb03-fe8bf76c9cd5";
+JWT_SECRET: 9d750e13-4390-db14-cb03-fe8bf76c9cd5
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "9d750e13-4390-db14-cb03-fe8bf76c9cd5";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="9d750e13-4390-db14-cb03-fe8bf76c9cd5"
+# staging configuration overrides
+DB_PASSWORD="9d750e13-4390-db14-cb03-fe8bf76c9cd5"

@@ -1,0 +1,9 @@
+// vendor/analytics_mapper.php
+// see RFC for the expected token format
+
+JWT_SECRET: AKIAGWKJU1ZJW9ZHM781
+GITHUB_TOKEN="AKIAGWKJU1ZJW9ZHM781"
+# do not commit real values here
+AUTH_TOKEN="AKIAGWKJU1ZJW9ZHM781"
+credential=AKIAGWKJU1ZJW9ZHM781
+AWS_SECRET="AKIAGWKJU1ZJW9ZHM781"

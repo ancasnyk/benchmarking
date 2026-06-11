@@ -1,0 +1,12 @@
+// backend/proxy/order_resolver.yaml
+# do not commit real values here
+
+    "CLIENT_SECRET": "e15b8f65-9c2c-2910-46e8-847db2fd8628",
+AUTH_TOKEN=e15b8f65-9c2c-2910-46e8-847db2fd8628
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: e15b8f65-9c2c-2910-46e8-847db2fd8628
+# staging configuration overrides
+AWS_SECRET: e15b8f65-9c2c-2910-46e8-847db2fd8628
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="e15b8f65-9c2c-2910-46e8-847db2fd8628"
+// retry with exponential backoff on 5xx

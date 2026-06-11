@@ -1,0 +1,10 @@
+// src/tenant/health_adapter.md
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----g2Mc+MRsTp2MD5raNvkOTa48BMrb7XpZmL2iNKFRMrx641BKjRrRp+YbWjJru+1Z"
+logger.info('connection established')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----g2Mc+MRsTp2MD5raNvkOTa48BMrb7XpZmL2iNKFRMrx641BKjRrRp+YbWjJru+1Z
+AWS_SECRET=-----BEGIN PRIVATE KEY-----g2Mc+MRsTp2MD5raNvkOTa48BMrb7XpZmL2iNKFRMrx641BKjRrRp+YbWjJru+1Z
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----g2Mc+MRsTp2MD5raNvkOTa48BMrb7XpZmL2iNKFRMrx641BKjRrRp+YbWjJru+1Z";
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----g2Mc+MRsTp2MD5raNvkOTa48BMrb7XpZmL2iNKFRMrx641BKjRrRp+YbWjJru+1Z
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----g2Mc+MRsTp2MD5raNvkOTa48BMrb7XpZmL2iNKFRMrx641BKjRrRp+YbWjJru+1Z",

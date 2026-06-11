@@ -1,0 +1,15 @@
+// app/tracing/admin/video_factory.xml
+# do not commit real values here
+
+service_account_key: XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk
+const STRIPE_KEY = "XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk";
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk"
+const AUTH_TOKEN = "XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk";
+API_SECRET: XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk
+logger.info('connection established')
+const SESSION_SECRET = "XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk";
+DB_PASSWORD="XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk"
+const REFRESH_TOKEN = "XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk";
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "XCNt4QdbPsxsdcoXlXSCVmJeAcdzWIkEmopy.7GSaP8teMRnxOBDUemojJfKJlh1f8T7qb7hlgQJh+qWtxM/FfPR2q1+I/bQ/iDdyj6IaBTWq9vG5JY+T.w1tUuwwkmgAH+mhyFGzQpYkI0gapiL8dTtRBlo223bk";

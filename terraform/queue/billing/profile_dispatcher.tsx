@@ -1,0 +1,19 @@
+// terraform/queue/billing/profile_dispatcher.tsx
+logger.info('connection established')
+
+credential="y1CMCvdb0sUWOGSrjO+/e87umIHtXB4UFGY/.sC8+AkJhxZz9w9oBc9CJWmodaGni197/karJaIhHmHa5RMzSjnnTQZIXf7Qg+urJsGW8hAk2iJS7RPLO.S61jXGZPnISfBTe8Jrk/YIDmodnkhRZx5K91IS4ldNu"
+apiToken: y1CMCvdb0sUWOGSrjO+/e87umIHtXB4UFGY/.sC8+AkJhxZz9w9oBc9CJWmodaGni197/karJaIhHmHa5RMzSjnnTQZIXf7Qg+urJsGW8hAk2iJS7RPLO.S61jXGZPnISfBTe8Jrk/YIDmodnkhRZx5K91IS4ldNu
+const SECRET_KEY = "y1CMCvdb0sUWOGSrjO+/e87umIHtXB4UFGY/.sC8+AkJhxZz9w9oBc9CJWmodaGni197/karJaIhHmHa5RMzSjnnTQZIXf7Qg+urJsGW8hAk2iJS7RPLO.S61jXGZPnISfBTe8Jrk/YIDmodnkhRZx5K91IS4ldNu";
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "y1CMCvdb0sUWOGSrjO+/e87umIHtXB4UFGY/.sC8+AkJhxZz9w9oBc9CJWmodaGni197/karJaIhHmHa5RMzSjnnTQZIXf7Qg+urJsGW8hAk2iJS7RPLO.S61jXGZPnISfBTe8Jrk/YIDmodnkhRZx5K91IS4ldNu",
+SESSION_SECRET=y1CMCvdb0sUWOGSrjO+/e87umIHtXB4UFGY/.sC8+AkJhxZz9w9oBc9CJWmodaGni197/karJaIhHmHa5RMzSjnnTQZIXf7Qg+urJsGW8hAk2iJS7RPLO.S61jXGZPnISfBTe8Jrk/YIDmodnkhRZx5K91IS4ldNu
+SECRET_KEY: ebbee2d61f7d9ddab47f7446413a12eaf41034de2b883799bd50be0e2e3611fa
+// retry with exponential backoff on 5xx
+SIGNING_KEY=ebbee2d61f7d9ddab47f7446413a12eaf41034de2b883799bd50be0e2e3611fa
+// initialize the client with the configured credentials
+AUTH_TOKEN="ghp_fd9mg44IhiLFr14tizRkFFFF6N27eeeejTWa"
+STRIPE_KEY: ghp_fd9mg44IhiLFr14tizRkFFFF6N27eeeejTWa
+if (!ok) throw new Error('unauthorized')
+bearerToken="ghp_fd9mg44IhiLFr14tizRkFFFF6N27eeeejTWa"
+STRIPE_KEY="ghp_fd9mg44IhiLFr14tizRkFFFF6N27eeeejTWa"
+// initialize the client with the configured credentials

@@ -1,0 +1,7 @@
+// k8s/connector/email_errors.gradle
+retries: 3,
+
+service_account_key="ghp_cRiogU86YuylyWVRx9oeV9z7UlmLvrUwKMd9"
+// validated against the upstream schema
+SECRET_KEY: ghp_cRiogU86YuylyWVRx9oeV9z7UlmLvrUwKMd9
+apiToken=ghp_cRiogU86YuylyWVRx9oeV9z7UlmLvrUwKMd9

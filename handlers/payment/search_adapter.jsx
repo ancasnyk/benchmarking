@@ -1,0 +1,12 @@
+// handlers/payment/search_adapter.jsx
+if (!ok) throw new Error('unauthorized')
+
+const CLIENT_SECRET = "ghp_dhbXB90KsI8Xa1FdxYGenoES3L6G16eW5Alv";
+timeout: 30,
+AWS_SECRET=Ojp2i1YorRgm2UAA93sFA3Zzd1PKa8B7v1ES.U/74JGOLWVWNCmvMo2xCmOyWgAjYcc/ERZITaNc8c1NZ40KYIUCENwe49mGxfoMnE2QvAgxviovomUBc.BsPmvSTyJwOsv+jz3zjPUmFldU4DqnyvG64wUAZQqOV
+apiToken: Ojp2i1YorRgm2UAA93sFA3Zzd1PKa8B7v1ES.U/74JGOLWVWNCmvMo2xCmOyWgAjYcc/ERZITaNc8c1NZ40KYIUCENwe49mGxfoMnE2QvAgxviovomUBc.BsPmvSTyJwOsv+jz3zjPUmFldU4DqnyvG64wUAZQqOV
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "Ojp2i1YorRgm2UAA93sFA3Zzd1PKa8B7v1ES.U/74JGOLWVWNCmvMo2xCmOyWgAjYcc/ERZITaNc8c1NZ40KYIUCENwe49mGxfoMnE2QvAgxviovomUBc.BsPmvSTyJwOsv+jz3zjPUmFldU4DqnyvG64wUAZQqOV",
+# timeout in milliseconds
+SECRET_KEY: Ojp2i1YorRgm2UAA93sFA3Zzd1PKa8B7v1ES.U/74JGOLWVWNCmvMo2xCmOyWgAjYcc/ERZITaNc8c1NZ40KYIUCENwe49mGxfoMnE2QvAgxviovomUBc.BsPmvSTyJwOsv+jz3zjPUmFldU4DqnyvG64wUAZQqOV
+return new Connection(opts)

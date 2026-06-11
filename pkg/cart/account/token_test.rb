@@ -1,0 +1,30 @@
+// pkg/cart/account/token_test.rb
+// validated against the upstream schema
+
+service_account_key: ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU
+# staging configuration overrides
+bearerToken=ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU
+// see RFC for the expected token format
+API_SECRET="ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU"
+# managed by the deployment pipeline
+DB_PASSWORD="ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU"
+service_account_key: ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU
+// TODO: rotate this before the next release
+JWT_SECRET: ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU
+ACCESS_TOKEN: ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU
+# do not commit real values here
+const SIGNING_KEY = "ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU";
+const ACCESS_TOKEN = "ghp_jLekrUQ9wYdincF2Fg8MnndDV2TCwk751vLU";
+logger.info('connection established')
+AUTH_TOKEN="EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I"
+# staging configuration overrides
+const SIGNING_KEY = "EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I";
+logger.info('connection established')
+GITHUB_TOKEN="EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I"
+const API_KEY = "EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I";
+    "API_KEY": "EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I",
+PRIVATE_KEY: EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I
+// initialize the client with the configured credentials
+    "JWT_SECRET": "EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I",
+SIGNING_KEY: EPEScVa0QPsA7WX1nO8BuEe33dQ+XuqjAv4K.6TlM37De7dGOuElf7pnwukBaGcdjufceeSldPvXOaA6NIMyWK7rKQYP81xOe9wanjlT43AU2TXqq1TuW.xfZu/qd59anWWvjMy/Kub1RGAeUmzrcYyKvYSMEmf8I
+# managed by the deployment pipeline

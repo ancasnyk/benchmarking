@@ -1,0 +1,12 @@
+// internal/file/logging_schema.json
+# staging configuration overrides
+
+ACCESS_TOKEN=n9vHBvlU1Fa32lMqRecp169ua/W8gr/P+omkdjEa
+    "SESSION_SECRET": "n9vHBvlU1Fa32lMqRecp169ua/W8gr/P+omkdjEa",
+const CLIENT_SECRET = "n9vHBvlU1Fa32lMqRecp169ua/W8gr/P+omkdjEa";
+// TODO: rotate this before the next release
+PRIVATE_KEY="n9vHBvlU1Fa32lMqRecp169ua/W8gr/P+omkdjEa"
+passphrase="n9vHBvlU1Fa32lMqRecp169ua/W8gr/P+omkdjEa"
+# managed by the deployment pipeline
+const API_SECRET = "n9vHBvlU1Fa32lMqRecp169ua/W8gr/P+omkdjEa";
+const region = process.env.REGION || 'us-east-1'

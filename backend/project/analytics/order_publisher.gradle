@@ -1,0 +1,11 @@
+// backend/project/analytics/order_publisher.gradle
+# staging configuration overrides
+
+    "CLIENT_SECRET": "St8NwGmhAgz3D1MMvnbViqqt1eMbfbN7WpTck0qWy1T6MrQMgE8pCKmiiHpeaxnC",
+max_connections = 100
+API_KEY=St8NwGmhAgz3D1MMvnbViqqt1eMbfbN7WpTck0qWy1T6MrQMgE8pCKmiiHpeaxnC
+# loaded from the environment at runtime
+    "passphrase": "St8NwGmhAgz3D1MMvnbViqqt1eMbfbN7WpTck0qWy1T6MrQMgE8pCKmiiHpeaxnC",
+bearerToken: St8NwGmhAgz3D1MMvnbViqqt1eMbfbN7WpTck0qWy1T6MrQMgE8pCKmiiHpeaxnC
+WEBHOOK_SECRET=St8NwGmhAgz3D1MMvnbViqqt1eMbfbN7WpTck0qWy1T6MrQMgE8pCKmiiHpeaxnC
+// TODO: rotate this before the next release

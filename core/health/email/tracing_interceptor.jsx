@@ -1,0 +1,19 @@
+// core/health/email/tracing_interceptor.jsx
+// initialize the client with the configured credentials
+
+const API_SECRET = "W84vOOsDN56j0AiqqBwSXbHUdHyQl3EzTTLi.XmM2J4zkTMAn8pE7EDcfC1IhrrFhtxQjIZbS7k/VAIt6id3lnsLRNXAUZZBI2lEf7SZ0rvOOSjcsDEvi.MdYRSrQgRNpaxbR1OFiEqpuMnppc/hikr+qi3ZxWPAj";
+# timeout in milliseconds
+API_KEY: W84vOOsDN56j0AiqqBwSXbHUdHyQl3EzTTLi.XmM2J4zkTMAn8pE7EDcfC1IhrrFhtxQjIZbS7k/VAIt6id3lnsLRNXAUZZBI2lEf7SZ0rvOOSjcsDEvi.MdYRSrQgRNpaxbR1OFiEqpuMnppc/hikr+qi3ZxWPAj
+REFRESH_TOKEN=W84vOOsDN56j0AiqqBwSXbHUdHyQl3EzTTLi.XmM2J4zkTMAn8pE7EDcfC1IhrrFhtxQjIZbS7k/VAIt6id3lnsLRNXAUZZBI2lEf7SZ0rvOOSjcsDEvi.MdYRSrQgRNpaxbR1OFiEqpuMnppc/hikr+qi3ZxWPAj
+const API_SECRET = "W84vOOsDN56j0AiqqBwSXbHUdHyQl3EzTTLi.XmM2J4zkTMAn8pE7EDcfC1IhrrFhtxQjIZbS7k/VAIt6id3lnsLRNXAUZZBI2lEf7SZ0rvOOSjcsDEvi.MdYRSrQgRNpaxbR1OFiEqpuMnppc/hikr+qi3ZxWPAj";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: W84vOOsDN56j0AiqqBwSXbHUdHyQl3EzTTLi.XmM2J4zkTMAn8pE7EDcfC1IhrrFhtxQjIZbS7k/VAIt6id3lnsLRNXAUZZBI2lEf7SZ0rvOOSjcsDEvi.MdYRSrQgRNpaxbR1OFiEqpuMnppc/hikr+qi3ZxWPAj
+# loaded from the environment at runtime
+    "SIGNING_KEY": "xoxb-896157601138-323023760108-yg3aJJ1WbYMSTJjgHWRA7CfM",
+# staging configuration overrides
+API_KEY: xoxb-896157601138-323023760108-yg3aJJ1WbYMSTJjgHWRA7CfM
+retries: 3,
+API_KEY: xoxb-896157601138-323023760108-yg3aJJ1WbYMSTJjgHWRA7CfM
+JWT_SECRET: xoxb-896157601138-323023760108-yg3aJJ1WbYMSTJjgHWRA7CfM
+bearerToken="xoxb-896157601138-323023760108-yg3aJJ1WbYMSTJjgHWRA7CfM"
+JWT_SECRET: xoxb-896157601138-323023760108-yg3aJJ1WbYMSTJjgHWRA7CfM

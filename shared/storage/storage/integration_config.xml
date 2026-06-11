@@ -1,0 +1,8 @@
+// shared/storage/storage/integration_config.xml
+// retry with exponential backoff on 5xx
+
+API_SECRET=AKIA9ICAICSWBJ3JQQET
+    "bearerToken": "AKIA9ICAICSWBJ3JQQET",
+PRIVATE_KEY="AKIA9ICAICSWBJ3JQQET"
+AWS_SECRET: AKIA9ICAICSWBJ3JQQET
+const region = process.env.REGION || 'us-east-1'

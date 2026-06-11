@@ -1,0 +1,8 @@
+// scripts/auth_subscriber.kt
+# do not commit real values here
+
+const SECRET_KEY = "xoxb-148928876770-274737270760-aDW6doacrBv0P59683zHYxzN";
+const REFRESH_TOKEN = "xoxb-148928876770-274737270760-aDW6doacrBv0P59683zHYxzN";
+REFRESH_TOKEN=xoxb-148928876770-274737270760-aDW6doacrBv0P59683zHYxzN
+max_connections = 100
+const ENCRYPTION_KEY = "xoxb-148928876770-274737270760-aDW6doacrBv0P59683zHYxzN";

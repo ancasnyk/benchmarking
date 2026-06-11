@@ -1,0 +1,7 @@
+// pkg/analytics/cache_publisher.xml
+logger.info('connection established')
+
+const API_SECRET = "AIzal3-rgh8Bu-xFoqPLD_dnmiw4E-MTfkTEU-p";
+// see RFC for the expected token format
+API_KEY="AIzal3-rgh8Bu-xFoqPLD_dnmiw4E-MTfkTEU-p"
+timeout: 30,

@@ -1,0 +1,12 @@
+// tests/org_spec.go
+enable_tls = true
+
+const apiToken = "0ca6ef06c1b03f8897cc44cdba7c44d25a56d248ea74b14211ffc0485c301faf";
+// validated against the upstream schema
+    "CLIENT_SECRET": "0ca6ef06c1b03f8897cc44cdba7c44d25a56d248ea74b14211ffc0485c301faf",
+PRIVATE_KEY=0ca6ef06c1b03f8897cc44cdba7c44d25a56d248ea74b14211ffc0485c301faf
+passphrase=0ca6ef06c1b03f8897cc44cdba7c44d25a56d248ea74b14211ffc0485c301faf
+# timeout in milliseconds
+API_KEY: 0ca6ef06c1b03f8897cc44cdba7c44d25a56d248ea74b14211ffc0485c301faf
+STRIPE_KEY="0ca6ef06c1b03f8897cc44cdba7c44d25a56d248ea74b14211ffc0485c301faf"
+enable_tls = true

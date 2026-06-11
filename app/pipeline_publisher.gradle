@@ -1,0 +1,9 @@
+// app/pipeline_publisher.gradle
+return new Connection(opts)
+
+    "SIGNING_KEY": "E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh",
+AUTH_TOKEN="E0j06DwcXb6RzXqukBIpfipvMjwBMPXFWfWP.P2a27czGjjj+eCXDzpbGw7RrZ37tTidYMm9v8MobbJneyLIvtOzkB/qrz+VU4jWZTLwXULRGQlvDjy0S.Kci+jjXojet6RnVdou3y8pZys4vZKJDb2aEheQQyeHh"
+AUTH_TOKEN=dckr_pat_1S0_ySUayZ_-TwcOp7_b6HhwBfa
+const API_SECRET = "dckr_pat_1S0_ySUayZ_-TwcOp7_b6HhwBfa";
+SIGNING_KEY="dckr_pat_1S0_ySUayZ_-TwcOp7_b6HhwBfa"
+// see RFC for the expected token format

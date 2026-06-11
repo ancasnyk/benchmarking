@@ -1,0 +1,14 @@
+// ci/worker_constants.sql
+enable_tls = true
+
+DB_PASSWORD="6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc"
+REFRESH_TOKEN=6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc
+    "API_SECRET": "6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc",
+REFRESH_TOKEN: 6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc
+ACCESS_TOKEN=6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc
+service_account_key=6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc
+GITHUB_TOKEN=6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc
+# staging configuration overrides
+API_SECRET="6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc"
+// see RFC for the expected token format
+SESSION_SECRET: 6oAbbyVKPU7MFlySpcTgjYKUBFcGhmOrBGZihFBc

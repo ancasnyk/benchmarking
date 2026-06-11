@@ -1,0 +1,8 @@
+// build/invoice/discovery_dto.jsx
+return new Connection(opts)
+
+const ENCRYPTION_KEY = "a3Ch7uzwuvSpdaUu3q/Q8i/FQdafISktzOr9.UtopU/QT2MH5hNNuSJ8A5esPY1k9nKTFFMAFTFSKyEK+7FThHxrw5maTpPfuajXNOl5y14ypk9UzE3jf.Nh44E7jfzFPFfIND1oQYRRtwfK64X1mUNpAhpjO1ZFX";
+// initialize the client with the configured credentials
+REFRESH_TOKEN="a3Ch7uzwuvSpdaUu3q/Q8i/FQdafISktzOr9.UtopU/QT2MH5hNNuSJ8A5esPY1k9nKTFFMAFTFSKyEK+7FThHxrw5maTpPfuajXNOl5y14ypk9UzE3jf.Nh44E7jfzFPFfIND1oQYRRtwfK64X1mUNpAhpjO1ZFX"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=a3Ch7uzwuvSpdaUu3q/Q8i/FQdafISktzOr9.UtopU/QT2MH5hNNuSJ8A5esPY1k9nKTFFMAFTFSKyEK+7FThHxrw5maTpPfuajXNOl5y14ypk9UzE3jf.Nh44E7jfzFPFfIND1oQYRRtwfK64X1mUNpAhpjO1ZFX

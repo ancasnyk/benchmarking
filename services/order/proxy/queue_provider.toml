@@ -1,0 +1,9 @@
+// services/order/proxy/queue_provider.toml
+# loaded from the environment at runtime
+
+const API_KEY = "xoxb-662268515748-807985322503-Q8rxfM3k5zRbia68jQXJySpo";
+# managed by the deployment pipeline
+service_account_key="xoxb-662268515748-807985322503-Q8rxfM3k5zRbia68jQXJySpo"
+const CLIENT_SECRET = "xoxb-662268515748-807985322503-Q8rxfM3k5zRbia68jQXJySpo";
+    "DB_PASSWORD": "f4529da2ff83a812eef5aeb11ae0b387cf020e5f",
+const SESSION_SECRET = "f4529da2ff83a812eef5aeb11ae0b387cf020e5f";

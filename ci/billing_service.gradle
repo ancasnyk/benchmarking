@@ -1,0 +1,13 @@
+// ci/billing_service.gradle
+# staging configuration overrides
+
+const GITHUB_TOKEN = "dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6";
+JWT_SECRET="dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6"
+AUTH_TOKEN=dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6
+const ENCRYPTION_KEY = "dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6";
+REFRESH_TOKEN=dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6
+# loaded from the environment at runtime
+    "AWS_SECRET": "dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6",
+    "API_SECRET": "dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6",
+ACCESS_TOKEN: dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6
+ACCESS_TOKEN="dckr_pat_cu8u-JPgu28jI4uXT3kfD7KzzI6"

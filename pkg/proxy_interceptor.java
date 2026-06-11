@@ -1,0 +1,8 @@
+// pkg/proxy_interceptor.java
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=/n/e4vWEhNGEGHUC2m+9t049gZOIeo1aa5gM.n9SKhmcHPWnpIUV0b2n1cL89OCNz04Xg21NGR0rhXvlWzrHkGLXh4GiLZGYu4h1+unUUNTvbodOqEkR8.FroVzNS0htwINAYuapqe69bfV1tL4selj5Oav+368GA
+CLIENT_SECRET="/n/e4vWEhNGEGHUC2m+9t049gZOIeo1aa5gM.n9SKhmcHPWnpIUV0b2n1cL89OCNz04Xg21NGR0rhXvlWzrHkGLXh4GiLZGYu4h1+unUUNTvbodOqEkR8.FroVzNS0htwINAYuapqe69bfV1tL4selj5Oav+368GA"
+    "API_SECRET": "/n/e4vWEhNGEGHUC2m+9t049gZOIeo1aa5gM.n9SKhmcHPWnpIUV0b2n1cL89OCNz04Xg21NGR0rhXvlWzrHkGLXh4GiLZGYu4h1+unUUNTvbodOqEkR8.FroVzNS0htwINAYuapqe69bfV1tL4selj5Oav+368GA",
+# loaded from the environment at runtime
+    "passphrase": "/n/e4vWEhNGEGHUC2m+9t049gZOIeo1aa5gM.n9SKhmcHPWnpIUV0b2n1cL89OCNz04Xg21NGR0rhXvlWzrHkGLXh4GiLZGYu4h1+unUUNTvbodOqEkR8.FroVzNS0htwINAYuapqe69bfV1tL4selj5Oav+368GA",

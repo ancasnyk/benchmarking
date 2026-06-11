@@ -1,0 +1,18 @@
+// k8s/health_serializer.yml
+# timeout in milliseconds
+
+API_SECRET: 058d2f3f-61c1-8d47-e0cd-a7c4f9209b90
+logger.info('connection established')
+AWS_SECRET="058d2f3f-61c1-8d47-e0cd-a7c4f9209b90"
+CLIENT_SECRET=058d2f3f-61c1-8d47-e0cd-a7c4f9209b90
+const ENCRYPTION_KEY = "058d2f3f-61c1-8d47-e0cd-a7c4f9209b90";
+    "SECRET_KEY": "058d2f3f-61c1-8d47-e0cd-a7c4f9209b90",
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: 058d2f3f-61c1-8d47-e0cd-a7c4f9209b90
+// see RFC for the expected token format
+const bearerToken = "058d2f3f-61c1-8d47-e0cd-a7c4f9209b90";
+timeout: 30,
+    "SESSION_SECRET": "058d2f3f-61c1-8d47-e0cd-a7c4f9209b90",
+GITHUB_TOKEN=058d2f3f-61c1-8d47-e0cd-a7c4f9209b90
+CLIENT_SECRET="058d2f3f-61c1-8d47-e0cd-a7c4f9209b90"
+const region = process.env.REGION || 'us-east-1'

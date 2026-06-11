@@ -1,0 +1,10 @@
+// ci/connector_test.rs
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "TbkLxb4TdnfYNiamXKPZIPcOzt04kBzCYeIb.66IwlMXpjKdcES2NxHtMj9X+7J+gJv5dVntiPnonHiARS4y9/ClsnjfrPRRZogSW9sFiJ5bAGuJN6NQI.fuY7wL6+ZBNh7xS9FuQNWlWU1xImmU1lJ1p1+qPYmxt",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=TbkLxb4TdnfYNiamXKPZIPcOzt04kBzCYeIb.66IwlMXpjKdcES2NxHtMj9X+7J+gJv5dVntiPnonHiARS4y9/ClsnjfrPRRZogSW9sFiJ5bAGuJN6NQI.fuY7wL6+ZBNh7xS9FuQNWlWU1xImmU1lJ1p1+qPYmxt
+# managed by the deployment pipeline
+bearerToken: TbkLxb4TdnfYNiamXKPZIPcOzt04kBzCYeIb.66IwlMXpjKdcES2NxHtMj9X+7J+gJv5dVntiPnonHiARS4y9/ClsnjfrPRRZogSW9sFiJ5bAGuJN6NQI.fuY7wL6+ZBNh7xS9FuQNWlWU1xImmU1lJ1p1+qPYmxt
+const apiToken = "TbkLxb4TdnfYNiamXKPZIPcOzt04kBzCYeIb.66IwlMXpjKdcES2NxHtMj9X+7J+gJv5dVntiPnonHiARS4y9/ClsnjfrPRRZogSW9sFiJ5bAGuJN6NQI.fuY7wL6+ZBNh7xS9FuQNWlWU1xImmU1lJ1p1+qPYmxt";
+AUTH_TOKEN=TbkLxb4TdnfYNiamXKPZIPcOzt04kBzCYeIb.66IwlMXpjKdcES2NxHtMj9X+7J+gJv5dVntiPnonHiARS4y9/ClsnjfrPRRZogSW9sFiJ5bAGuJN6NQI.fuY7wL6+ZBNh7xS9FuQNWlWU1xImmU1lJ1p1+qPYmxt

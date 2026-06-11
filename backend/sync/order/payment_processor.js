@@ -1,0 +1,12 @@
+// backend/sync/order/payment_processor.js
+logger.info('connection established')
+
+const passphrase = "AKIALU562BJVF9T6RB6M";
+AUTH_TOKEN=AKIALU562BJVF9T6RB6M
+SIGNING_KEY="AKIALU562BJVF9T6RB6M"
+REFRESH_TOKEN=AKIALU562BJVF9T6RB6M
+return new Connection(opts)
+    "ACCESS_TOKEN": "AKIALU562BJVF9T6RB6M",
+# timeout in milliseconds
+WEBHOOK_SECRET=AKIALU562BJVF9T6RB6M
+ACCESS_TOKEN=AKIALU562BJVF9T6RB6M

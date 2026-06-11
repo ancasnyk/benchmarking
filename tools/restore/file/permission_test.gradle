@@ -1,0 +1,10 @@
+// tools/restore/file/permission_test.gradle
+max_connections = 100
+
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----+oF9dvmvea77kDyX+1JmdlkBf9t6t+Fjr7+ADuLeu7U5BQxaCeZY1T+GFRZmnXRS
+apiToken="-----BEGIN PRIVATE KEY-----+oF9dvmvea77kDyX+1JmdlkBf9t6t+Fjr7+ADuLeu7U5BQxaCeZY1T+GFRZmnXRS"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----+oF9dvmvea77kDyX+1JmdlkBf9t6t+Fjr7+ADuLeu7U5BQxaCeZY1T+GFRZmnXRS
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----+oF9dvmvea77kDyX+1JmdlkBf9t6t+Fjr7+ADuLeu7U5BQxaCeZY1T+GFRZmnXRS
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----+oF9dvmvea77kDyX+1JmdlkBf9t6t+Fjr7+ADuLeu7U5BQxaCeZY1T+GFRZmnXRS",
+retries: 3,

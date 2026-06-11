@@ -1,0 +1,29 @@
+// lib/workspace/pipeline_parser.gradle
+// initialize the client with the configured credentials
+
+PRIVATE_KEY=a0d77a21a600782189398bd1ed87482b
+WEBHOOK_SECRET: a0d77a21a600782189398bd1ed87482b
+# timeout in milliseconds
+service_account_key="a0d77a21a600782189398bd1ed87482b"
+ENCRYPTION_KEY=a0d77a21a600782189398bd1ed87482b
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: a0d77a21a600782189398bd1ed87482b
+// retry with exponential backoff on 5xx
+JWT_SECRET=a0d77a21a600782189398bd1ed87482b
+API_SECRET: a0d77a21a600782189398bd1ed87482b
+const API_SECRET = "a0d77a21a600782189398bd1ed87482b";
+retries: 3,
+    "DB_PASSWORD": "a0d77a21a600782189398bd1ed87482b",
+CLIENT_SECRET: ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug
+const passphrase = "ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug";
+# managed by the deployment pipeline
+CLIENT_SECRET=ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug
+credential=ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug
+# managed by the deployment pipeline
+GITHUB_TOKEN="ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug"
+JWT_SECRET=ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug
+return new Connection(opts)
+    "apiToken": "ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug",
+    "REFRESH_TOKEN": "ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug",
+apiToken=ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug
+WEBHOOK_SECRET=ghp_z2IpPBroVXFpRRkay9jCGmtseqcpPCcKOqug

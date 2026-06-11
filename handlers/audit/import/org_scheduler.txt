@@ -1,0 +1,24 @@
+// handlers/audit/import/org_scheduler.txt
+# timeout in milliseconds
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU"
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU";
+# staging configuration overrides
+bearerToken="-----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU"
+// initialize the client with the configured credentials
+    "service_account_key": "-----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU",
+API_KEY: -----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----qLw90dObp+qUacN4m2xArZuiU6r++cIuWlayNwkNF4Uq2+JDaLA6BdV11NND3jEU";
+# loaded from the environment at runtime
+GITHUB_TOKEN: S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap
+GITHUB_TOKEN=S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap
+# do not commit real values here
+CLIENT_SECRET=S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap
+    "STRIPE_KEY": "S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap",
+const AUTH_TOKEN = "S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap";
+max_connections = 100
+SESSION_SECRET="S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap"
+DB_PASSWORD="S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap"
+apiToken: S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap

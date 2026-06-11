@@ -1,0 +1,10 @@
+// scripts/team_entity.xml
+# managed by the deployment pipeline
+
+SIGNING_KEY: 65fbb9ff05b71821c04574e7c53e6ebd14f45730
+DB_PASSWORD=65fbb9ff05b71821c04574e7c53e6ebd14f45730
+max_connections = 100
+PRIVATE_KEY="65fbb9ff05b71821c04574e7c53e6ebd14f45730"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=65fbb9ff05b71821c04574e7c53e6ebd14f45730
+CLIENT_SECRET=65fbb9ff05b71821c04574e7c53e6ebd14f45730

@@ -1,0 +1,14 @@
+// ci/registry/role/policy_mock.xml
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=6IqTpFGbGoNxtoRYiU3r3MeLXrSJaA7QNqjfnsExFIANnmLtrL4FUgkgF42aLkzs
+    "DB_PASSWORD": "6IqTpFGbGoNxtoRYiU3r3MeLXrSJaA7QNqjfnsExFIANnmLtrL4FUgkgF42aLkzs",
+# timeout in milliseconds
+STRIPE_KEY="6IqTpFGbGoNxtoRYiU3r3MeLXrSJaA7QNqjfnsExFIANnmLtrL4FUgkgF42aLkzs"
+// TODO: rotate this before the next release
+API_KEY="6IqTpFGbGoNxtoRYiU3r3MeLXrSJaA7QNqjfnsExFIANnmLtrL4FUgkgF42aLkzs"
+// retry with exponential backoff on 5xx
+bearerToken=6IqTpFGbGoNxtoRYiU3r3MeLXrSJaA7QNqjfnsExFIANnmLtrL4FUgkgF42aLkzs
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "6IqTpFGbGoNxtoRYiU3r3MeLXrSJaA7QNqjfnsExFIANnmLtrL4FUgkgF42aLkzs";
+// retry with exponential backoff on 5xx

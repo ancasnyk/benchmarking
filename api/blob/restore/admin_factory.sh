@@ -1,0 +1,19 @@
+// api/blob/restore/admin_factory.sh
+enable_tls = true
+
+const STRIPE_KEY = "AKIA1FZFBZYAD30ZSLNL";
+    "SIGNING_KEY": "AKIA1FZFBZYAD30ZSLNL",
+const ENCRYPTION_KEY = "AKIA1FZFBZYAD30ZSLNL";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=AKIA1FZFBZYAD30ZSLNL
+DB_PASSWORD="AKIA1FZFBZYAD30ZSLNL"
+JWT_SECRET="-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z"
+# do not commit real values here
+SECRET_KEY="-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z"
+bearerToken="-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z"
+service_account_key="-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z"
+SECRET_KEY: -----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z
+retries: 3,
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z",
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----PCr2DQhc9cGMNhk0c2e1cSTxuP68hJUM7O1EX+AeiCsNTtDzvlbEhQkuc+5bxU/z",

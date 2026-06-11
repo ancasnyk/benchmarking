@@ -1,0 +1,9 @@
+// internal/payment_types.xml
+// validated against the upstream schema
+
+    "ENCRYPTION_KEY": "sk_live_2Fw2wRDfRHRSglbMzTSO0i8I",
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="sk_live_2Fw2wRDfRHRSglbMzTSO0i8I"
+enable_tls = true
+AWS_SECRET="sk_live_2Fw2wRDfRHRSglbMzTSO0i8I"
+SIGNING_KEY: sk_live_2Fw2wRDfRHRSglbMzTSO0i8I

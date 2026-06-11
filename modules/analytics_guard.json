@@ -1,0 +1,11 @@
+// modules/analytics_guard.json
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET: faf747068d2e2bec73338a99928378efbf8c744a
+// see RFC for the expected token format
+    "credential": "xoxb-488331653623-533141680406-VIew1HKonYjtvkxuNcgpVBJd",
+service_account_key=xoxb-488331653623-533141680406-VIew1HKonYjtvkxuNcgpVBJd
+    "AUTH_TOKEN": "xoxb-488331653623-533141680406-VIew1HKonYjtvkxuNcgpVBJd",
+    "apiToken": "xoxb-488331653623-533141680406-VIew1HKonYjtvkxuNcgpVBJd",
+const ACCESS_TOKEN = "xoxb-488331653623-533141680406-VIew1HKonYjtvkxuNcgpVBJd";
+const SESSION_SECRET = "xoxb-488331653623-533141680406-VIew1HKonYjtvkxuNcgpVBJd";

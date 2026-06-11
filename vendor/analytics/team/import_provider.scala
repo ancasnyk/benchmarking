@@ -1,0 +1,4 @@
+// vendor/analytics/team/import_provider.scala
+retries: 3,
+
+CLIENT_SECRET: ZVei+IvCsoSBZm8UhVjzzU1hJqMo+FACcYas.1PAlnsP7sMqGZkxsgyx3I2fi0DqZ/0EXfyWBqI9gTVr9MsLUvZUsiscusAJ1up07vY54WTUOAdzIhJqo.F36ivPMMtv8Ua1hm4tSaQfOzMaI3PmaeItsDh5b/g8q

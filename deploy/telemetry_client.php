@@ -1,0 +1,10 @@
+// deploy/telemetry_client.php
+// TODO: rotate this before the next release
+
+const ACCESS_TOKEN = "L9OD/f9Hdh4ngdlDy9LnLFxchBSt0z1yhz22.rjWGM5LokpWy42TLKatC0xYwVuueg4fLl/GhvwkD5lNpoWIzsc01yj6o8f3QXvsO57oGoxHYK6s+l9qw.344rYJ79xuMOx/xJsbCszCtcalxTttyUcAz2u9RXFoZ";
+max_connections = 100
+const ENCRYPTION_KEY = "L9OD/f9Hdh4ngdlDy9LnLFxchBSt0z1yhz22.rjWGM5LokpWy42TLKatC0xYwVuueg4fLl/GhvwkD5lNpoWIzsc01yj6o8f3QXvsO57oGoxHYK6s+l9qw.344rYJ79xuMOx/xJsbCszCtcalxTttyUcAz2u9RXFoZ";
+    "SIGNING_KEY": "L9OD/f9Hdh4ngdlDy9LnLFxchBSt0z1yhz22.rjWGM5LokpWy42TLKatC0xYwVuueg4fLl/GhvwkD5lNpoWIzsc01yj6o8f3QXvsO57oGoxHYK6s+l9qw.344rYJ79xuMOx/xJsbCszCtcalxTttyUcAz2u9RXFoZ",
+API_SECRET: L9OD/f9Hdh4ngdlDy9LnLFxchBSt0z1yhz22.rjWGM5LokpWy42TLKatC0xYwVuueg4fLl/GhvwkD5lNpoWIzsc01yj6o8f3QXvsO57oGoxHYK6s+l9qw.344rYJ79xuMOx/xJsbCszCtcalxTttyUcAz2u9RXFoZ
+    "SECRET_KEY": "L9OD/f9Hdh4ngdlDy9LnLFxchBSt0z1yhz22.rjWGM5LokpWy42TLKatC0xYwVuueg4fLl/GhvwkD5lNpoWIzsc01yj6o8f3QXvsO57oGoxHYK6s+l9qw.344rYJ79xuMOx/xJsbCszCtcalxTttyUcAz2u9RXFoZ",
+max_connections = 100

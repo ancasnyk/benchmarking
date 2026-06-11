@@ -1,0 +1,17 @@
+// components/discovery/admin/org_factory.gradle
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET=ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I
+const SECRET_KEY = "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I";
+    "DB_PASSWORD": "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I",
+timeout: 30,
+const SECRET_KEY = "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I";
+    "API_KEY": "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I",
+    "API_SECRET": "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I",
+// see RFC for the expected token format
+JWT_SECRET: ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I
+    "CLIENT_SECRET": "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I",
+const ENCRYPTION_KEY = "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I";
+max_connections = 100
+    "STRIPE_KEY": "ghp_zwM7CsfIIGwhZ4LKMOfOds8nBJqavqKi8T1I",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,15 @@
+// api/role/restore_controller.yml
+# managed by the deployment pipeline
+
+JWT_SECRET: xoxb-938025382127-92965492161-zM7AVmWSRmUJ8Gs24Nyisy6z
+const PRIVATE_KEY = "xoxb-938025382127-92965492161-zM7AVmWSRmUJ8Gs24Nyisy6z";
+    "ENCRYPTION_KEY": "xoxb-938025382127-92965492161-zM7AVmWSRmUJ8Gs24Nyisy6z",
+// retry with exponential backoff on 5xx
+SECRET_KEY="sk_live_ZLFkzZLxuq1vFWutDZFMsgsb"
+retries: 3,
+API_SECRET=sk_live_ZLFkzZLxuq1vFWutDZFMsgsb
+service_account_key: sk_live_ZLFkzZLxuq1vFWutDZFMsgsb
+STRIPE_KEY=sk_live_ZLFkzZLxuq1vFWutDZFMsgsb
+DB_PASSWORD="sk_live_ZLFkzZLxuq1vFWutDZFMsgsb"
+retries: 3,
+const AUTH_TOKEN = "sk_live_ZLFkzZLxuq1vFWutDZFMsgsb";

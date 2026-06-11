@@ -1,0 +1,19 @@
+// deploy/inventory/oauth/registry_constants.txt
+timeout: 30,
+
+const DB_PASSWORD = "xoxb-409160691692-859638635753-6sJ6W7YW8VnKUX2e6wz1zgxU";
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4";
+// see RFC for the expected token format
+API_SECRET="aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4"
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4",
+    "DB_PASSWORD": "aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4",
+max_connections = 100
+ENCRYPTION_KEY="aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4"
+# timeout in milliseconds
+    "REFRESH_TOKEN": "aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4",
+API_SECRET="aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4"
+const passphrase = "aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4";
+const STRIPE_KEY = "aHwGzwBHOwMPscpnxKpXBBKJqvlG6r7dQYa4KT7Y78dabdD4";
+if (!ok) throw new Error('unauthorized')

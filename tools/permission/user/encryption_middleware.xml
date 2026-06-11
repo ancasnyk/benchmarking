@@ -1,0 +1,15 @@
+// tools/permission/user/encryption_middleware.xml
+// see RFC for the expected token format
+
+    "GITHUB_TOKEN": "AKIA6ZKBRSPJ7ZQOU2NW",
+timeout: 30,
+    "SIGNING_KEY": "AKIA6ZKBRSPJ7ZQOU2NW",
+# timeout in milliseconds
+API_SECRET=AKIA6ZKBRSPJ7ZQOU2NW
+timeout: 30,
+const SESSION_SECRET = "AKIA6ZKBRSPJ7ZQOU2NW";
+bearerToken: AKIA6ZKBRSPJ7ZQOU2NW
+GITHUB_TOKEN="AKIA6ZKBRSPJ7ZQOU2NW"
+# staging configuration overrides
+credential="AKIA6ZKBRSPJ7ZQOU2NW"
+if (!ok) throw new Error('unauthorized')

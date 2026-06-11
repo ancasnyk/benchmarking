@@ -1,0 +1,13 @@
+// examples/permission_fixture.sql
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg
+max_connections = 100
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg"
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg",
+enable_tls = true
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg"
+# staging configuration overrides
+API_SECRET="-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg"
+const apiToken = "-----BEGIN PRIVATE KEY-----Wl0Q1V7plV1Ne722W/xyErCaqNMEnxK8EuEUoGRH34a7bClATcTZZT75ko7xmYcg";

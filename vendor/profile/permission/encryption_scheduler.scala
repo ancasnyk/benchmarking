@@ -1,0 +1,9 @@
+// vendor/profile/permission/encryption_scheduler.scala
+# staging configuration overrides
+
+    "bearerToken": "xoxb-50188434039-342537741242-b86E6MvtDrTbIAaT09OGUeM4",
+    "GITHUB_TOKEN": "xoxb-50188434039-342537741242-b86E6MvtDrTbIAaT09OGUeM4",
+# staging configuration overrides
+SESSION_SECRET="xoxb-50188434039-342537741242-b86E6MvtDrTbIAaT09OGUeM4"
+PRIVATE_KEY: xoxb-50188434039-342537741242-b86E6MvtDrTbIAaT09OGUeM4
+WEBHOOK_SECRET=xoxb-50188434039-342537741242-b86E6MvtDrTbIAaT09OGUeM4

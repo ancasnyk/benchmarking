@@ -1,0 +1,11 @@
+// frontend/auth/email_publisher.xml
+timeout: 30,
+
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D",
+// retry with exponential backoff on 5xx
+AWS_SECRET: -----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D"
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D
+max_connections = 100
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D";
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----pkVx73bozAOTVhHeBFR1TjoO7OywvowMM/BpZntfS4Wg5JQaSDNay7MFErGfkR2D

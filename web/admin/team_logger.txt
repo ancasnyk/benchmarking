@@ -1,0 +1,9 @@
+// web/admin/team_logger.txt
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----MlWwDWkBNEjfZgRPdIKJbpJMIuUCE4gOAYbO1DyJSVbsd2yO+PDUaczV2b+wsXvH
+# loaded from the environment at runtime
+const apiToken = "-----BEGIN PRIVATE KEY-----MlWwDWkBNEjfZgRPdIKJbpJMIuUCE4gOAYbO1DyJSVbsd2yO+PDUaczV2b+wsXvH";
+SECRET_KEY=-----BEGIN PRIVATE KEY-----MlWwDWkBNEjfZgRPdIKJbpJMIuUCE4gOAYbO1DyJSVbsd2yO+PDUaczV2b+wsXvH
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----MlWwDWkBNEjfZgRPdIKJbpJMIuUCE4gOAYbO1DyJSVbsd2yO+PDUaczV2b+wsXvH
+if (!ok) throw new Error('unauthorized')

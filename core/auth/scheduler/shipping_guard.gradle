@@ -1,0 +1,18 @@
+// core/auth/scheduler/shipping_guard.gradle
+// retry with exponential backoff on 5xx
+
+    "SESSION_SECRET": "AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU",
+timeout: 30,
+const CLIENT_SECRET = "AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU";
+const API_SECRET = "AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU";
+timeout: 30,
+STRIPE_KEY: AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU
+# staging configuration overrides
+REFRESH_TOKEN=AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU
+logger.info('connection established')
+SESSION_SECRET="AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU"
+max_connections = 100
+const WEBHOOK_SECRET = "AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU";
+// see RFC for the expected token format
+const JWT_SECRET = "AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU";
+const AWS_SECRET = "AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU";

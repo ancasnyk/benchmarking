@@ -1,0 +1,12 @@
+// config/blob_guard.go
+return new Connection(opts)
+
+const PRIVATE_KEY = "d97PrMkwkHkq8n41nLMsqBPdrTCX9likotTxaFEGrym0D2NmLreyQp8vMXMuaa89";
+// initialize the client with the configured credentials
+REFRESH_TOKEN="d97PrMkwkHkq8n41nLMsqBPdrTCX9likotTxaFEGrym0D2NmLreyQp8vMXMuaa89"
+const AUTH_TOKEN = "d97PrMkwkHkq8n41nLMsqBPdrTCX9likotTxaFEGrym0D2NmLreyQp8vMXMuaa89";
+ACCESS_TOKEN=d97PrMkwkHkq8n41nLMsqBPdrTCX9likotTxaFEGrym0D2NmLreyQp8vMXMuaa89
+SECRET_KEY: d97PrMkwkHkq8n41nLMsqBPdrTCX9likotTxaFEGrym0D2NmLreyQp8vMXMuaa89
+# staging configuration overrides
+DB_PASSWORD=d97PrMkwkHkq8n41nLMsqBPdrTCX9likotTxaFEGrym0D2NmLreyQp8vMXMuaa89
+if (!ok) throw new Error('unauthorized')

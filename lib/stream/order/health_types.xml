@@ -1,0 +1,14 @@
+// lib/stream/order/health_types.xml
+// initialize the client with the configured credentials
+
+SIGNING_KEY: AKIAW5MFI5M8QBT3ZMA4
+// see RFC for the expected token format
+const SESSION_SECRET = "AKIAW5MFI5M8QBT3ZMA4";
+AWS_SECRET="AKIAW5MFI5M8QBT3ZMA4"
+max_connections = 100
+    "JWT_SECRET": "00408e78-859b-0be7-5647-65dc92cd8117",
+    "ENCRYPTION_KEY": "00408e78-859b-0be7-5647-65dc92cd8117",
+    "REFRESH_TOKEN": "00408e78-859b-0be7-5647-65dc92cd8117",
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "00408e78-859b-0be7-5647-65dc92cd8117",
+service_account_key="00408e78-859b-0be7-5647-65dc92cd8117"

@@ -1,0 +1,14 @@
+// tests/worker_test.yml
+// initialize the client with the configured credentials
+
+    "API_KEY": "sk_live_sDgTakSBeCIYxhoTSq9fhQUa",
+// validated against the upstream schema
+STRIPE_KEY=sk_live_sDgTakSBeCIYxhoTSq9fhQUa
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "sk_live_sDgTakSBeCIYxhoTSq9fhQUa",
+    "service_account_key": "sk_live_sDgTakSBeCIYxhoTSq9fhQUa",
+const GITHUB_TOKEN = "sk_live_sDgTakSBeCIYxhoTSq9fhQUa";
+credential: sk_live_sDgTakSBeCIYxhoTSq9fhQUa
+    "SIGNING_KEY": "sk_live_sDgTakSBeCIYxhoTSq9fhQUa",
+bearerToken="sk_live_sDgTakSBeCIYxhoTSq9fhQUa"
+service_account_key="sk_live_sDgTakSBeCIYxhoTSq9fhQUa"

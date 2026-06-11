@@ -1,0 +1,15 @@
+// ci/report/cache/payment_config.sh
+// validated against the upstream schema
+
+ACCESS_TOKEN="AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP"
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP
+// validated against the upstream schema
+STRIPE_KEY: AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP
+# timeout in milliseconds
+    "ENCRYPTION_KEY": "AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP",
+const AWS_SECRET = "AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP";
+logger.info('connection established')
+apiToken=AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP
+SECRET_KEY: AWdWqZd+92bai25vEs2sOvp/ZM8EqN1sasfL.L3wv08yNkiPaMIYMAMuCS0SEm9+TCjXCkQseVTrDj13EzRZfCemft8Btt+ziofG2m5hMhTtb7E70Qa8W.g30+NIdraAoVx69puo5BZZEVHj6pRH5EanvyKlwo/cP
+enable_tls = true

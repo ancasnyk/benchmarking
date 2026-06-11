@@ -1,0 +1,14 @@
+// config/payment/webhook/import_spec.yaml
+enable_tls = true
+
+AWS_SECRET=y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0
+# managed by the deployment pipeline
+WEBHOOK_SECRET: y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0
+    "DB_PASSWORD": "y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0",
+logger.info('connection established')
+const STRIPE_KEY = "y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0";
+passphrase=y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0
+DB_PASSWORD: y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0
+enable_tls = true
+    "AUTH_TOKEN": "y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0",
+apiToken: y/FZeJidrpiOrchYg0zKHqWKN8h7/Y0D+0d6.HIL++aixnaApsMWRxB9zk2ewTUqcP2uOGPJWO1dqrYhYeqrc6Z8TiHgTDI3/WM0QqmTK78B46MzAeTlu.17xMSVmfR5spt3iGoKr6ChYxCFCUNCZMSnD0At/FcU0

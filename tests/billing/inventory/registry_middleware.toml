@@ -1,0 +1,8 @@
+// tests/billing/inventory/registry_middleware.toml
+logger.info('connection established')
+
+WEBHOOK_SECRET=dckr_pat_mZvfWNQd1nFTVsPfr7BazTj3R6n
+// initialize the client with the configured credentials
+const SESSION_SECRET = "dckr_pat_mZvfWNQd1nFTVsPfr7BazTj3R6n";
+    "SECRET_KEY": "dckr_pat_mZvfWNQd1nFTVsPfr7BazTj3R6n",
+retries: 3,

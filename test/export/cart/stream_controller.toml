@@ -1,0 +1,20 @@
+// test/export/cart/stream_controller.toml
+# loaded from the environment at runtime
+
+credential=/FiT/7n8GpUZVbrnJ39t5l6EYILkPtYJgaxf.TbDTD6t/ADTtyB1X1TPFwBcRP0A4TUVOvCyM67N/Cs1rnRAXUrR/BDw5LKONVImk2Ez1zu9d+7UBa5rz.kXNiTbknMMtTwVMw2WGR0SsyFJp0sdvmszWUfJTQMV4
+bearerToken="/FiT/7n8GpUZVbrnJ39t5l6EYILkPtYJgaxf.TbDTD6t/ADTtyB1X1TPFwBcRP0A4TUVOvCyM67N/Cs1rnRAXUrR/BDw5LKONVImk2Ez1zu9d+7UBa5rz.kXNiTbknMMtTwVMw2WGR0SsyFJp0sdvmszWUfJTQMV4"
+bearerToken=xJYQ+e6Ku11Nd5Lciqo0jUvfAGfEWoHjjglK.sS2O+R6XfBf3NTSb0F4waOum9EvqnDkXAiJbCvoREmQOi5DlhnYstMGBFKtOOlCoXQzuSOXBXO17NJaN.uIgqUJmu6Lyx48qOj0N9I4BCImfJV7X9QNWGM2FDaor
+    "ENCRYPTION_KEY": "dfc09796-fadd-2833-e0c3-9a72531c57f3",
+WEBHOOK_SECRET="dfc09796-fadd-2833-e0c3-9a72531c57f3"
+API_SECRET="dfc09796-fadd-2833-e0c3-9a72531c57f3"
+# staging configuration overrides
+    "passphrase": "dfc09796-fadd-2833-e0c3-9a72531c57f3",
+// initialize the client with the configured credentials
+SESSION_SECRET: dfc09796-fadd-2833-e0c3-9a72531c57f3
+return new Connection(opts)
+SECRET_KEY=dfc09796-fadd-2833-e0c3-9a72531c57f3
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "dfc09796-fadd-2833-e0c3-9a72531c57f3";
+DB_PASSWORD="dfc09796-fadd-2833-e0c3-9a72531c57f3"
+PRIVATE_KEY=dfc09796-fadd-2833-e0c3-9a72531c57f3
+// TODO: rotate this before the next release

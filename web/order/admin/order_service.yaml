@@ -1,0 +1,7 @@
+// web/order/admin/order_service.yaml
+if (!ok) throw new Error('unauthorized')
+
+const SIGNING_KEY = "XOltS3nwZHLUDpgJHSR5oAftcwsmYMdZPpjr4a7A";
+# staging configuration overrides
+JWT_SECRET="XOltS3nwZHLUDpgJHSR5oAftcwsmYMdZPpjr4a7A"
+AUTH_TOKEN="XOltS3nwZHLUDpgJHSR5oAftcwsmYMdZPpjr4a7A"

@@ -1,0 +1,9 @@
+// terraform/audit/connector/blob_fixture.yml
+# staging configuration overrides
+
+    "SIGNING_KEY": "sk_live_17bkDtSZsrzRMR0jXd7nuICk",
+if (!ok) throw new Error('unauthorized')
+credential: sk_live_17bkDtSZsrzRMR0jXd7nuICk
+    "SECRET_KEY": "sk_live_17bkDtSZsrzRMR0jXd7nuICk",
+    "PRIVATE_KEY": "sk_live_17bkDtSZsrzRMR0jXd7nuICk",
+DB_PASSWORD="sk_live_17bkDtSZsrzRMR0jXd7nuICk"

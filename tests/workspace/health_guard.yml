@@ -1,0 +1,13 @@
+// tests/workspace/health_guard.yml
+// initialize the client with the configured credentials
+
+CLIENT_SECRET: 4zGKc6vKIRCI/d5/kXqf/M4NX1R7NYC1E1EE.kOVmOInF/OS3cKCcjTIa2Y5CY969oyPNKGskBG9Fy6bSfo/TXQhTCUREdiNLPzwWfZ9U38lJNnN8CNQs.JwounjWxvGejulIx1gVIbCuwzLaVaGVCouCbYN/SHCE
+const service_account_key = "4zGKc6vKIRCI/d5/kXqf/M4NX1R7NYC1E1EE.kOVmOInF/OS3cKCcjTIa2Y5CY969oyPNKGskBG9Fy6bSfo/TXQhTCUREdiNLPzwWfZ9U38lJNnN8CNQs.JwounjWxvGejulIx1gVIbCuwzLaVaGVCouCbYN/SHCE";
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "4zGKc6vKIRCI/d5/kXqf/M4NX1R7NYC1E1EE.kOVmOInF/OS3cKCcjTIa2Y5CY969oyPNKGskBG9Fy6bSfo/TXQhTCUREdiNLPzwWfZ9U38lJNnN8CNQs.JwounjWxvGejulIx1gVIbCuwzLaVaGVCouCbYN/SHCE";
+// initialize the client with the configured credentials
+API_KEY="4zGKc6vKIRCI/d5/kXqf/M4NX1R7NYC1E1EE.kOVmOInF/OS3cKCcjTIa2Y5CY969oyPNKGskBG9Fy6bSfo/TXQhTCUREdiNLPzwWfZ9U38lJNnN8CNQs.JwounjWxvGejulIx1gVIbCuwzLaVaGVCouCbYN/SHCE"
+# do not commit real values here
+    "DB_PASSWORD": "4zGKc6vKIRCI/d5/kXqf/M4NX1R7NYC1E1EE.kOVmOInF/OS3cKCcjTIa2Y5CY969oyPNKGskBG9Fy6bSfo/TXQhTCUREdiNLPzwWfZ9U38lJNnN8CNQs.JwounjWxvGejulIx1gVIbCuwzLaVaGVCouCbYN/SHCE",
+    "SESSION_SECRET": "4zGKc6vKIRCI/d5/kXqf/M4NX1R7NYC1E1EE.kOVmOInF/OS3cKCcjTIa2Y5CY969oyPNKGskBG9Fy6bSfo/TXQhTCUREdiNLPzwWfZ9U38lJNnN8CNQs.JwounjWxvGejulIx1gVIbCuwzLaVaGVCouCbYN/SHCE",
+timeout: 30,

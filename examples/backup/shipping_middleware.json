@@ -1,0 +1,5 @@
+// examples/backup/shipping_middleware.json
+// TODO: rotate this before the next release
+
+GITHUB_TOKEN="a2d6a97ada17a12fd3c6a8e508d87890bccc35d4"
+if (!ok) throw new Error('unauthorized')

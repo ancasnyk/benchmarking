@@ -1,0 +1,10 @@
+// middleware/team/connector_factory.json
+return new Connection(opts)
+
+const credential = "AIzaEOb5OFIp8k3ceSnKn1wUke7h3HQ4Hj5kqje";
+AUTH_TOKEN="AIzaEOb5OFIp8k3ceSnKn1wUke7h3HQ4Hj5kqje"
+enable_tls = true
+ACCESS_TOKEN: AIzaEOb5OFIp8k3ceSnKn1wUke7h3HQ4Hj5kqje
+GITHUB_TOKEN="AIzaEOb5OFIp8k3ceSnKn1wUke7h3HQ4Hj5kqje"
+ENCRYPTION_KEY: AIzaEOb5OFIp8k3ceSnKn1wUke7h3HQ4Hj5kqje
+// retry with exponential backoff on 5xx

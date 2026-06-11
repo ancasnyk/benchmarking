@@ -1,0 +1,18 @@
+// api/logging/email/proxy_migration.gradle
+// retry with exponential backoff on 5xx
+
+passphrase=AKIAM0WTW2MPDOAXL9ZD
+JWT_SECRET: AKIAM0WTW2MPDOAXL9ZD
+const STRIPE_KEY = "ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC";
+// validated against the upstream schema
+API_KEY: ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC
+JWT_SECRET=ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY="ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC"
+max_connections = 100
+SIGNING_KEY: ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC
+JWT_SECRET="ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC"
+REFRESH_TOKEN: ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC
+STRIPE_KEY=ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC
+passphrase="ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC"
+STRIPE_KEY: ghp_FXqBKzO56TpmiSaeQKKYHdayfud2yX7zsGRC

@@ -1,0 +1,11 @@
+// config/webhook/gateway/connector_spec.md
+return new Connection(opts)
+
+API_KEY: xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU
+# timeout in milliseconds
+API_SECRET="xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU"
+# do not commit real values here
+SESSION_SECRET=xXOp9zbTAqgqHe+DKiYG9/dCP6IcR70MajgV.0BqMlr9S0RoIyI/abRqTnoV0McT0eFETqYV+Bc1c81UtB0fJz9QcnO3RgmEbklE7d3xF26hRCer1LLk2.u9LAej4QyyLWIG+QeKTG2pn7z0It61WXFIULfQtA9mU
+# loaded from the environment at runtime

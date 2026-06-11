@@ -1,0 +1,11 @@
+// api/org/cache_publisher.scala
+// retry with exponential backoff on 5xx
+
+API_SECRET: uh8CNXhgHqs7Ac4tTvqc3tfC3Yz/9Ysd7RLS.+ob6of2n/KGpvHMlaL2L7sVOa2809q960QI+pNnW/ZXDfUnxZAiItEqdFXl+azmWHX9P3RUaFx00fC9I.PNJZgXCtcbreZpHJZcuu/KyAKGM8rBTuP5AYVSmk+yJ
+const service_account_key = "uh8CNXhgHqs7Ac4tTvqc3tfC3Yz/9Ysd7RLS.+ob6of2n/KGpvHMlaL2L7sVOa2809q960QI+pNnW/ZXDfUnxZAiItEqdFXl+azmWHX9P3RUaFx00fC9I.PNJZgXCtcbreZpHJZcuu/KyAKGM8rBTuP5AYVSmk+yJ";
+const GITHUB_TOKEN = "uh8CNXhgHqs7Ac4tTvqc3tfC3Yz/9Ysd7RLS.+ob6of2n/KGpvHMlaL2L7sVOa2809q960QI+pNnW/ZXDfUnxZAiItEqdFXl+azmWHX9P3RUaFx00fC9I.PNJZgXCtcbreZpHJZcuu/KyAKGM8rBTuP5AYVSmk+yJ";
+STRIPE_KEY="uh8CNXhgHqs7Ac4tTvqc3tfC3Yz/9Ysd7RLS.+ob6of2n/KGpvHMlaL2L7sVOa2809q960QI+pNnW/ZXDfUnxZAiItEqdFXl+azmWHX9P3RUaFx00fC9I.PNJZgXCtcbreZpHJZcuu/KyAKGM8rBTuP5AYVSmk+yJ"
+API_SECRET=uh8CNXhgHqs7Ac4tTvqc3tfC3Yz/9Ysd7RLS.+ob6of2n/KGpvHMlaL2L7sVOa2809q960QI+pNnW/ZXDfUnxZAiItEqdFXl+azmWHX9P3RUaFx00fC9I.PNJZgXCtcbreZpHJZcuu/KyAKGM8rBTuP5AYVSmk+yJ
+enable_tls = true
+REFRESH_TOKEN=uh8CNXhgHqs7Ac4tTvqc3tfC3Yz/9Ysd7RLS.+ob6of2n/KGpvHMlaL2L7sVOa2809q960QI+pNnW/ZXDfUnxZAiItEqdFXl+azmWHX9P3RUaFx00fC9I.PNJZgXCtcbreZpHJZcuu/KyAKGM8rBTuP5AYVSmk+yJ
+// TODO: rotate this before the next release

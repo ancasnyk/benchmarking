@@ -1,0 +1,16 @@
+// core/workspace/feed_model.md
+// see RFC for the expected token format
+
+JWT_SECRET="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+credential="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+SIGNING_KEY="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+apiToken="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+    "REFRESH_TOKEN": "3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg",
+// TODO: rotate this before the next release
+API_SECRET="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+logger.info('connection established')
+API_KEY=3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+PRIVATE_KEY: 3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+retries: 3,
+AWS_SECRET="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+# timeout in milliseconds

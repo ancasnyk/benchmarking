@@ -1,0 +1,10 @@
+// infra/telemetry/session/metrics_factory.toml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY="dckr_pat_5Bq7LJBER8AhyZ73BTO7ACQzNcK"
+bearerToken="dckr_pat_5Bq7LJBER8AhyZ73BTO7ACQzNcK"
+API_KEY: dckr_pat_5Bq7LJBER8AhyZ73BTO7ACQzNcK
+SESSION_SECRET="dckr_pat_5Bq7LJBER8AhyZ73BTO7ACQzNcK"
+retries: 3,
+SESSION_SECRET="dckr_pat_5Bq7LJBER8AhyZ73BTO7ACQzNcK"
+max_connections = 100

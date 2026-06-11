@@ -1,0 +1,22 @@
+// ci/policy/catalog_mock.txt
+// see RFC for the expected token format
+
+AWS_SECRET=xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+API_SECRET="xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0"
+STRIPE_KEY=xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+# staging configuration overrides
+SIGNING_KEY="xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0"
+ACCESS_TOKEN=xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+# managed by the deployment pipeline
+SESSION_SECRET="xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0"
+ENCRYPTION_KEY: xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+const REFRESH_TOKEN = "71f2a6a8f241f0568ec3dccde5389931e4fcbedf";
+    "credential": "71f2a6a8f241f0568ec3dccde5389931e4fcbedf",
+DB_PASSWORD: 71f2a6a8f241f0568ec3dccde5389931e4fcbedf
+    "JWT_SECRET": "71f2a6a8f241f0568ec3dccde5389931e4fcbedf",
+SECRET_KEY="71f2a6a8f241f0568ec3dccde5389931e4fcbedf"
+passphrase="71f2a6a8f241f0568ec3dccde5389931e4fcbedf"
+    "GITHUB_TOKEN": "71f2a6a8f241f0568ec3dccde5389931e4fcbedf",
+credential: 71f2a6a8f241f0568ec3dccde5389931e4fcbedf
+PRIVATE_KEY: 71f2a6a8f241f0568ec3dccde5389931e4fcbedf
+    "DB_PASSWORD": "71f2a6a8f241f0568ec3dccde5389931e4fcbedf",

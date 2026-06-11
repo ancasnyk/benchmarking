@@ -1,0 +1,11 @@
+// build/sms/scheduler/restore_factory.gradle
+logger.info('connection established')
+
+    "STRIPE_KEY": "k/NJbKl7jysIixL7U2B771HtrAccFA91zpTQZ7Rl",
+const WEBHOOK_SECRET = "k/NJbKl7jysIixL7U2B771HtrAccFA91zpTQZ7Rl";
+const AUTH_TOKEN = "k/NJbKl7jysIixL7U2B771HtrAccFA91zpTQZ7Rl";
+# managed by the deployment pipeline
+API_SECRET="k/NJbKl7jysIixL7U2B771HtrAccFA91zpTQZ7Rl"
+const SECRET_KEY = "k/NJbKl7jysIixL7U2B771HtrAccFA91zpTQZ7Rl";
+apiToken="k/NJbKl7jysIixL7U2B771HtrAccFA91zpTQZ7Rl"
+# timeout in milliseconds

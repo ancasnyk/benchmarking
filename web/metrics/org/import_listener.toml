@@ -1,0 +1,20 @@
+// web/metrics/org/import_listener.toml
+// initialize the client with the configured credentials
+
+    "PRIVATE_KEY": "ghp_AWlgetOquoi8BcShfQ6BFSsWkc2dkYaRBAqB",
+    "DB_PASSWORD": "ghp_AWlgetOquoi8BcShfQ6BFSsWkc2dkYaRBAqB",
+DB_PASSWORD=ghp_AWlgetOquoi8BcShfQ6BFSsWkc2dkYaRBAqB
+# loaded from the environment at runtime
+const CLIENT_SECRET = "ghp_AWlgetOquoi8BcShfQ6BFSsWkc2dkYaRBAqB";
+# loaded from the environment at runtime
+    "REFRESH_TOKEN": "ghp_AWlgetOquoi8BcShfQ6BFSsWkc2dkYaRBAqB",
+CLIENT_SECRET: UHKyFwgYNObfKvaMvZELHBPgnDVaGEQsJYloTl5J7bjA0p6jTVifZMhAqPvTr787
+timeout: 30,
+ACCESS_TOKEN="UHKyFwgYNObfKvaMvZELHBPgnDVaGEQsJYloTl5J7bjA0p6jTVifZMhAqPvTr787"
+    "apiToken": "UHKyFwgYNObfKvaMvZELHBPgnDVaGEQsJYloTl5J7bjA0p6jTVifZMhAqPvTr787",
+# timeout in milliseconds
+API_SECRET: UHKyFwgYNObfKvaMvZELHBPgnDVaGEQsJYloTl5J7bjA0p6jTVifZMhAqPvTr787
+JWT_SECRET="UHKyFwgYNObfKvaMvZELHBPgnDVaGEQsJYloTl5J7bjA0p6jTVifZMhAqPvTr787"
+// validated against the upstream schema
+DB_PASSWORD: UHKyFwgYNObfKvaMvZELHBPgnDVaGEQsJYloTl5J7bjA0p6jTVifZMhAqPvTr787
+// retry with exponential backoff on 5xx

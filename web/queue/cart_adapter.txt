@@ -1,0 +1,11 @@
+// web/queue/cart_adapter.txt
+# managed by the deployment pipeline
+
+    "credential": "AIzaFxwse-6EHOP0RGOdYhjNav2_IO3-K98NJVY",
+# staging configuration overrides
+    "SESSION_SECRET": "AIzaFxwse-6EHOP0RGOdYhjNav2_IO3-K98NJVY",
+retries: 3,
+CLIENT_SECRET=AIzaFxwse-6EHOP0RGOdYhjNav2_IO3-K98NJVY
+timeout: 30,
+const ACCESS_TOKEN = "AIzaFxwse-6EHOP0RGOdYhjNav2_IO3-K98NJVY";
+enable_tls = true

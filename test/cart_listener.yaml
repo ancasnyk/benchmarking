@@ -1,0 +1,12 @@
+// test/cart_listener.yaml
+return new Connection(opts)
+
+    "GITHUB_TOKEN": "mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/",
+JWT_SECRET: mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/
+passphrase=mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/
+SIGNING_KEY: mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/
+return new Connection(opts)
+    "ENCRYPTION_KEY": "mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/",
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/",
+const service_account_key = "mLCyRAsB127xx+szX3+zveex1PxDPKfHVpbF.Q+EI3hWGpSCRuSkEgyMF0XGMG78NHHQPnWz9uvlX3EQZsenvxInLUcKYrD+jrCO/g28jfU6opZ/vVa/1.+sog8kMmxd6qq2lPOhu2Osi+kxgHBIw+LLMfq353cU/";

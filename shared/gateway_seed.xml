@@ -1,0 +1,13 @@
+// shared/gateway_seed.xml
+// retry with exponential backoff on 5xx
+
+service_account_key: W6E6pHSemxCE8JPNPscWDrqJTgi8g1aYoxe7AoK3CLrIiuhI5GiiOB6cy6pV5yr9
+    "apiToken": "W6E6pHSemxCE8JPNPscWDrqJTgi8g1aYoxe7AoK3CLrIiuhI5GiiOB6cy6pV5yr9",
+SESSION_SECRET=xoxb-468406280754-137508997137-vWEdOmyLTNr2ghPjY0msjXA3
+const PRIVATE_KEY = "xoxb-468406280754-137508997137-vWEdOmyLTNr2ghPjY0msjXA3";
+apiToken="xoxb-468406280754-137508997137-vWEdOmyLTNr2ghPjY0msjXA3"
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: xoxb-468406280754-137508997137-vWEdOmyLTNr2ghPjY0msjXA3
+max_connections = 100
+PRIVATE_KEY="xoxb-468406280754-137508997137-vWEdOmyLTNr2ghPjY0msjXA3"
+const region = process.env.REGION || 'us-east-1'

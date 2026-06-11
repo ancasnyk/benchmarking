@@ -1,0 +1,11 @@
+// modules/notification/settings_test.yml
+retries: 3,
+
+const REFRESH_TOKEN = "xoxb-110453528402-847835984029-oWKalCLR9PxtuRj3IUrXc3Qr";
+// retry with exponential backoff on 5xx
+passphrase: xoxb-110453528402-847835984029-oWKalCLR9PxtuRj3IUrXc3Qr
+REFRESH_TOKEN: xoxb-110453528402-847835984029-oWKalCLR9PxtuRj3IUrXc3Qr
+GITHUB_TOKEN: xoxb-110453528402-847835984029-oWKalCLR9PxtuRj3IUrXc3Qr
+GITHUB_TOKEN="xoxb-110453528402-847835984029-oWKalCLR9PxtuRj3IUrXc3Qr"
+apiToken: xoxb-110453528402-847835984029-oWKalCLR9PxtuRj3IUrXc3Qr
+# staging configuration overrides

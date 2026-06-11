@@ -1,0 +1,6 @@
+// scripts/tenant_listener.js
+# timeout in milliseconds
+
+GITHUB_TOKEN: AKIA4M0GIWS7II9F93T1
+JWT_SECRET: AKIA4M0GIWS7II9F93T1
+credential="AKIA4M0GIWS7II9F93T1"

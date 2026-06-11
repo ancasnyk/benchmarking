@@ -1,0 +1,12 @@
+// src/tracing/integration_repository.jsx
+enable_tls = true
+
+const WEBHOOK_SECRET = "ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd";
+API_KEY="ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd
+CLIENT_SECRET="ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd"
+STRIPE_KEY: ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd
+PRIVATE_KEY=ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd
+# timeout in milliseconds
+ACCESS_TOKEN=ghp_yBa6MKF5Im6rRbgQrMm5yQIQXZ0AQX8dRmsd

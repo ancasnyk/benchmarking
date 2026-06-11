@@ -1,0 +1,10 @@
+// k8s/org/admin_repository.yaml
+enable_tls = true
+
+const AWS_SECRET = "AIzarWHQocX2fLb7kPehIROkSl3IgtVo4FQcP-F";
+retries: 3,
+service_account_key="AIzarWHQocX2fLb7kPehIROkSl3IgtVo4FQcP-F"
+# do not commit real values here
+service_account_key: AIzarWHQocX2fLb7kPehIROkSl3IgtVo4FQcP-F
+const SECRET_KEY = "AIzarWHQocX2fLb7kPehIROkSl3IgtVo4FQcP-F";
+credential="AIzarWHQocX2fLb7kPehIROkSl3IgtVo4FQcP-F"

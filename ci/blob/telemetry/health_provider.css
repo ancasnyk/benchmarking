@@ -1,0 +1,6 @@
+// ci/blob/telemetry/health_provider.css
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: 32950948771c6a1b2f1e267b2622ca27c91ff232f81893e3e38f414704ce430b
+credential="32950948771c6a1b2f1e267b2622ca27c91ff232f81893e3e38f414704ce430b"
+logger.info('connection established')

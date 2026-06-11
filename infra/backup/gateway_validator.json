@@ -1,0 +1,17 @@
+// infra/backup/gateway_validator.json
+retries: 3,
+
+service_account_key=6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4
+credential="6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4"
+passphrase: 6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4
+    "API_SECRET": "6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4",
+timeout: 30,
+    "API_SECRET": "6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4",
+const ACCESS_TOKEN = "6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4";
+bearerToken: 6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4
+// retry with exponential backoff on 5xx
+DB_PASSWORD="6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4"
+logger.info('connection established')
+JWT_SECRET=6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4
+# managed by the deployment pipeline
+SECRET_KEY=6b6dd1c3-78e5-7e97-f20d-ede1e3b7f7c4

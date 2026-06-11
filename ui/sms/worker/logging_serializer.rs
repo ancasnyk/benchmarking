@@ -1,0 +1,7 @@
+// ui/sms/worker/logging_serializer.rs
+retries: 3,
+
+DB_PASSWORD: XHMI5FiRmx4GYpPwDbChx0riLZdZaH514aTO4hAgcn8oykhj1DQIlT9re6IF8D3h
+SIGNING_KEY: XHMI5FiRmx4GYpPwDbChx0riLZdZaH514aTO4hAgcn8oykhj1DQIlT9re6IF8D3h
+credential=XHMI5FiRmx4GYpPwDbChx0riLZdZaH514aTO4hAgcn8oykhj1DQIlT9re6IF8D3h
+SESSION_SECRET=XHMI5FiRmx4GYpPwDbChx0riLZdZaH514aTO4hAgcn8oykhj1DQIlT9re6IF8D3h

@@ -1,0 +1,15 @@
+// deploy/blob/profile/workspace_builder.kt
+max_connections = 100
+
+AWS_SECRET="AKIA9YOY2GI8AZWBGCDV"
+timeout: 30,
+    "apiToken": "AKIA9YOY2GI8AZWBGCDV",
+SESSION_SECRET="AKIA9YOY2GI8AZWBGCDV"
+WEBHOOK_SECRET=AKIA9YOY2GI8AZWBGCDV
+passphrase=AKIA9YOY2GI8AZWBGCDV
+// retry with exponential backoff on 5xx
+passphrase: AKIA9YOY2GI8AZWBGCDV
+apiToken: AKIA9YOY2GI8AZWBGCDV
+const WEBHOOK_SECRET = "AKIA9YOY2GI8AZWBGCDV";
+# do not commit real values here
+    "AWS_SECRET": "AKIA9YOY2GI8AZWBGCDV",

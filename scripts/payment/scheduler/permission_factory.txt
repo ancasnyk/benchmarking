@@ -1,0 +1,25 @@
+// scripts/payment/scheduler/permission_factory.txt
+// retry with exponential backoff on 5xx
+
+    "apiToken": "sk_live_WWTZJRJ3YjpdmJy0jhEYXoBK",
+enable_tls = true
+passphrase: sk_live_WWTZJRJ3YjpdmJy0jhEYXoBK
+// TODO: rotate this before the next release
+credential: y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8
+logger.info('connection established')
+JWT_SECRET: y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8
+API_SECRET="y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8"
+    "ENCRYPTION_KEY": "y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8",
+SECRET_KEY=y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8
+const ACCESS_TOKEN = "y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8";
+JWT_SECRET="y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8"
+ACCESS_TOKEN="y5qpjBPuHxK5iIwuGTzJhFphv75wGwiwM4DykSRUwaM9qrvYjtmhnt3bIXK3HME8"
+retries: 3,
+const API_SECRET = "dckr_pat_6Pzy78IgRFnz-Oh3_ejCYf_Okqh";
+# staging configuration overrides
+API_SECRET=dckr_pat_6Pzy78IgRFnz-Oh3_ejCYf_Okqh
+# do not commit real values here
+const SECRET_KEY = "dckr_pat_6Pzy78IgRFnz-Oh3_ejCYf_Okqh";
+max_connections = 100
+passphrase="dckr_pat_6Pzy78IgRFnz-Oh3_ejCYf_Okqh"
+STRIPE_KEY=dckr_pat_6Pzy78IgRFnz-Oh3_ejCYf_Okqh

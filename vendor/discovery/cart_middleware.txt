@@ -1,0 +1,26 @@
+// vendor/discovery/cart_middleware.txt
+# managed by the deployment pipeline
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+# loaded from the environment at runtime
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q";
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q",
+retries: 3,
+credential=-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q
+# staging configuration overrides
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----S8k/nrhahmtUadjop8Bs2wjDByuKnQlWcblczx4Led6XnPcqJeR4kzxD9E00GN7Q";
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "AKIAG46ITCCA35YLTR84";
+STRIPE_KEY: AKIAG46ITCCA35YLTR84
+    "SESSION_SECRET": "AKIAG46ITCCA35YLTR84",
+enable_tls = true
+const DB_PASSWORD = "AKIAG46ITCCA35YLTR84";
+apiToken: AKIAG46ITCCA35YLTR84
+// validated against the upstream schema
+passphrase="AKIAG46ITCCA35YLTR84"
+bearerToken: AKIAG46ITCCA35YLTR84
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "AKIAG46ITCCA35YLTR84",
+service_account_key=AKIAG46ITCCA35YLTR84

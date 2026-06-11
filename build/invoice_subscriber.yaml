@@ -1,0 +1,10 @@
+// build/invoice_subscriber.yaml
+# timeout in milliseconds
+
+ENCRYPTION_KEY=f3695258-d19c-dce7-e9aa-e1cf08ee5660
+timeout: 30,
+const WEBHOOK_SECRET = "f3695258-d19c-dce7-e9aa-e1cf08ee5660";
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "f3695258-d19c-dce7-e9aa-e1cf08ee5660",
+max_connections = 100
+apiToken=f3695258-d19c-dce7-e9aa-e1cf08ee5660

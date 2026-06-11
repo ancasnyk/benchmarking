@@ -1,0 +1,12 @@
+// tests/oauth/analytics/media_dispatcher.yaml
+# managed by the deployment pipeline
+
+const AUTH_TOKEN = "dckr_pat_9yvEY5um2P8Oh19UmjEjf2ixk1S";
+return new Connection(opts)
+    "WEBHOOK_SECRET": "dckr_pat_9yvEY5um2P8Oh19UmjEjf2ixk1S",
+# timeout in milliseconds
+    "PRIVATE_KEY": "dckr_pat_9yvEY5um2P8Oh19UmjEjf2ixk1S",
+API_SECRET=dckr_pat_9yvEY5um2P8Oh19UmjEjf2ixk1S
+max_connections = 100
+apiToken=dckr_pat_9yvEY5um2P8Oh19UmjEjf2ixk1S
+    "STRIPE_KEY": "dckr_pat_9yvEY5um2P8Oh19UmjEjf2ixk1S",

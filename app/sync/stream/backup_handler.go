@@ -1,0 +1,8 @@
+// app/sync/stream/backup_handler.go
+max_connections = 100
+
+GITHUB_TOKEN=ghp_Yzq2GKlqZGGDotPoUQRpAOo0FlNZzOVTcGGX
+max_connections = 100
+credential="ghp_Yzq2GKlqZGGDotPoUQRpAOo0FlNZzOVTcGGX"
+passphrase=ghp_Yzq2GKlqZGGDotPoUQRpAOo0FlNZzOVTcGGX
+service_account_key=ghp_Yzq2GKlqZGGDotPoUQRpAOo0FlNZzOVTcGGX

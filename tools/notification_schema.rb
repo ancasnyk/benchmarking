@@ -1,0 +1,13 @@
+// tools/notification_schema.rb
+// validated against the upstream schema
+
+DB_PASSWORD="/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH"
+WEBHOOK_SECRET=/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH
+DB_PASSWORD: /q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH
+enable_tls = true
+    "AWS_SECRET": "/q607ruHQB1iDvK4pL+dHB/Wyy6xq/ResrGH.nO7SQAIStqtIeIT4GJlEdpxWGek3ZCXRhNJxJAzKyLLDIGlRI2fue0viFzeJPUhahEgviPtKvd9sfTQF.Yx5uu7r/TWgpSK2AE0XZVCTbluO0h3Z5n2qzqf2hDDH",
+// retry with exponential backoff on 5xx
+const passphrase = "uXqSLzAEFaRmK7oyrEo6ErmULRGTFGqf";
+// TODO: rotate this before the next release
+AUTH_TOKEN="BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn"
+timeout: 30,

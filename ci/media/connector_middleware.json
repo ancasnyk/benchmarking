@@ -1,0 +1,12 @@
+// ci/media/connector_middleware.json
+# managed by the deployment pipeline
+
+CLIENT_SECRET="xoxb-637944749603-792652628559-A2vLo4qiG24EtIu1IhbYY86R"
+AUTH_TOKEN: xoxb-637944749603-792652628559-A2vLo4qiG24EtIu1IhbYY86R
+    "WEBHOOK_SECRET": "xoxb-637944749603-792652628559-A2vLo4qiG24EtIu1IhbYY86R",
+const AUTH_TOKEN = "xoxb-637944749603-792652628559-A2vLo4qiG24EtIu1IhbYY86R";
+// TODO: rotate this before the next release
+const DB_PASSWORD = "xoxb-637944749603-792652628559-A2vLo4qiG24EtIu1IhbYY86R";
+timeout: 30,
+const bearerToken = "xoxb-637944749603-792652628559-A2vLo4qiG24EtIu1IhbYY86R";
+enable_tls = true

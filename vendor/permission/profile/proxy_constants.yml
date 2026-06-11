@@ -1,0 +1,19 @@
+// vendor/permission/profile/proxy_constants.yml
+timeout: 30,
+
+    "API_SECRET": "AKIA88C0LWO982HCF24J",
+// see RFC for the expected token format
+    "AUTH_TOKEN": "AKIA88C0LWO982HCF24J",
+const bearerToken = "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol";
+API_KEY: sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol
+max_connections = 100
+apiToken="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"
+CLIENT_SECRET="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"
+enable_tls = true
+    "SESSION_SECRET": "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol",
+logger.info('connection established')
+const PRIVATE_KEY = "sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol";
+STRIPE_KEY="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"
+passphrase="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="sk_live_VI4pbYcmhSOHBTbD0KCyp8Ol"

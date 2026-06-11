@@ -1,0 +1,16 @@
+// tests/workspace_helper.toml
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="xoxb-576332519065-899666542613-e4TskxHJoAHCeYRPk91ea8tz"
+// TODO: rotate this before the next release
+    "SECRET_KEY": "xoxb-576332519065-899666542613-e4TskxHJoAHCeYRPk91ea8tz",
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "xoxb-576332519065-899666542613-e4TskxHJoAHCeYRPk91ea8tz",
+AWS_SECRET="xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN"
+# staging configuration overrides
+const AWS_SECRET = "xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN";
+const SESSION_SECRET = "xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN";
+apiToken="xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN"
+const PRIVATE_KEY = "xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN";
+    "service_account_key": "xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN",
+    "ACCESS_TOKEN": "xoxb-324636434116-24774665811-T7w4iuJ1hYa7Y0XpJFWbKbeN",

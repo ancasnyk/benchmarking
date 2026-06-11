@@ -1,0 +1,18 @@
+// terraform/vault/sync_mock.yml
+// TODO: rotate this before the next release
+
+SESSION_SECRET=cZMpAr2Tum+cAxCZFgeoUNl9r5ErSVzcIs6/.myuLYtnkTlrFjxp9BdkMWfF2pX2hiqx9mUV4iDmk4Wdj+mtAI/8mo66MSPYEakC5ZvypXlNz6b3U4uWr.Pi1dMovEAJKMhkULM9sxjzxFUBNK48c4ke8iNQ260jd
+SECRET_KEY: cZMpAr2Tum+cAxCZFgeoUNl9r5ErSVzcIs6/.myuLYtnkTlrFjxp9BdkMWfF2pX2hiqx9mUV4iDmk4Wdj+mtAI/8mo66MSPYEakC5ZvypXlNz6b3U4uWr.Pi1dMovEAJKMhkULM9sxjzxFUBNK48c4ke8iNQ260jd
+    "WEBHOOK_SECRET": "cZMpAr2Tum+cAxCZFgeoUNl9r5ErSVzcIs6/.myuLYtnkTlrFjxp9BdkMWfF2pX2hiqx9mUV4iDmk4Wdj+mtAI/8mo66MSPYEakC5ZvypXlNz6b3U4uWr.Pi1dMovEAJKMhkULM9sxjzxFUBNK48c4ke8iNQ260jd",
+# timeout in milliseconds
+SIGNING_KEY: cZMpAr2Tum+cAxCZFgeoUNl9r5ErSVzcIs6/.myuLYtnkTlrFjxp9BdkMWfF2pX2hiqx9mUV4iDmk4Wdj+mtAI/8mo66MSPYEakC5ZvypXlNz6b3U4uWr.Pi1dMovEAJKMhkULM9sxjzxFUBNK48c4ke8iNQ260jd
+    "STRIPE_KEY": "1fdc8fd5-dadd-5b69-cba2-ef354771d6e8",
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "1fdc8fd5-dadd-5b69-cba2-ef354771d6e8",
+# staging configuration overrides
+SIGNING_KEY="1fdc8fd5-dadd-5b69-cba2-ef354771d6e8"
+ENCRYPTION_KEY=1fdc8fd5-dadd-5b69-cba2-ef354771d6e8
+timeout: 30,
+AWS_SECRET="1fdc8fd5-dadd-5b69-cba2-ef354771d6e8"
+bearerToken: 1fdc8fd5-dadd-5b69-cba2-ef354771d6e8
+logger.info('connection established')

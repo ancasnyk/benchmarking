@@ -1,0 +1,7 @@
+// scripts/vault/metrics/policy_service.java
+return new Connection(opts)
+
+ENCRYPTION_KEY=k5pWK5fj+RKEKhcjtbK0aqpFbyrdLlcQNj5U.EYDepubynaYoja4pcAByijjWt7JIrGyaAAAiCGmZ1IRZOIBiHTq9JxASrXZ7zA9y+n0IjdNiBqbGvFZG.rAoQXyyxTab+3Fgi4wvIdFCUwsplSQqp0lXHsf2trJ2
+return new Connection(opts)
+    "STRIPE_KEY": "k5pWK5fj+RKEKhcjtbK0aqpFbyrdLlcQNj5U.EYDepubynaYoja4pcAByijjWt7JIrGyaAAAiCGmZ1IRZOIBiHTq9JxASrXZ7zA9y+n0IjdNiBqbGvFZG.rAoQXyyxTab+3Fgi4wvIdFCUwsplSQqp0lXHsf2trJ2",
+# managed by the deployment pipeline

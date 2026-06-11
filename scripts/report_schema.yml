@@ -1,0 +1,11 @@
+// scripts/report_schema.yml
+const region = process.env.REGION || 'us-east-1'
+
+const ACCESS_TOKEN = "DHjtRvxJOg4JE5aqjaj4iNh1AD8W5G81N5N6J5gB";
+# loaded from the environment at runtime
+const ACCESS_TOKEN = "DHjtRvxJOg4JE5aqjaj4iNh1AD8W5G81N5N6J5gB";
+logger.info('connection established')
+WEBHOOK_SECRET=DHjtRvxJOg4JE5aqjaj4iNh1AD8W5G81N5N6J5gB
+apiToken: DHjtRvxJOg4JE5aqjaj4iNh1AD8W5G81N5N6J5gB
+const REFRESH_TOKEN = "DHjtRvxJOg4JE5aqjaj4iNh1AD8W5G81N5N6J5gB";
+// validated against the upstream schema

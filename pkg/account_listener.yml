@@ -1,0 +1,13 @@
+// pkg/account_listener.yml
+retries: 3,
+
+PRIVATE_KEY=dckr_pat_fPBP0gvmyCqutTTLBKkxh1VsfX9
+const AWS_SECRET = "s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J";
+SESSION_SECRET="s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J"
+    "STRIPE_KEY": "s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J",
+SIGNING_KEY: s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+const SIGNING_KEY = "s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J";
+# staging configuration overrides
+const API_SECRET = "s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J";
+AUTH_TOKEN="s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J"
+max_connections = 100

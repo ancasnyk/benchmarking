@@ -1,0 +1,11 @@
+// k8s/notification/storage/scheduler_server.kt
+# timeout in milliseconds
+
+const PRIVATE_KEY = "Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9";
+    "credential": "Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9",
+retries: 3,
+CLIENT_SECRET=Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9";
+apiToken: Q8VW7V/xm2GBVzyAxmQ0CtKfea6I2mwMOTvJ.8HCiagBOqJQzGKQeAwbleNyRCTmvsNLirfZ9Kzd53jdVBZYlyOvz8BAn0+T4BglG5OL68+EpY0UkYGix.Y9f2N9dLgoAfD1Gy0iDjwBpA0yfCdRN4xwucUGQZOl9
+# managed by the deployment pipeline

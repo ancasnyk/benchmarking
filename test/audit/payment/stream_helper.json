@@ -1,0 +1,15 @@
+// test/audit/payment/stream_helper.json
+// validated against the upstream schema
+
+credential=AKIALT8LWX0K0ZBKW0C8
+# staging configuration overrides
+bearerToken: AKIALT8LWX0K0ZBKW0C8
+WEBHOOK_SECRET: AKIALT8LWX0K0ZBKW0C8
+passphrase=AKIALT8LWX0K0ZBKW0C8
+PRIVATE_KEY="AKIALT8LWX0K0ZBKW0C8"
+const WEBHOOK_SECRET = "AKIALT8LWX0K0ZBKW0C8";
+logger.info('connection established')
+WEBHOOK_SECRET=AKIALT8LWX0K0ZBKW0C8
+API_SECRET: AKIALT8LWX0K0ZBKW0C8
+# timeout in milliseconds
+GITHUB_TOKEN: AKIALT8LWX0K0ZBKW0C8

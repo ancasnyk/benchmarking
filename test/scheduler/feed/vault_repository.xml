@@ -1,0 +1,15 @@
+// test/scheduler/feed/vault_repository.xml
+enable_tls = true
+
+CLIENT_SECRET: afaa7b7c-bded-2239-00d0-baede64e95b5
+service_account_key: afaa7b7c-bded-2239-00d0-baede64e95b5
+DB_PASSWORD="afaa7b7c-bded-2239-00d0-baede64e95b5"
+// initialize the client with the configured credentials
+GITHUB_TOKEN: afaa7b7c-bded-2239-00d0-baede64e95b5
+return new Connection(opts)
+AUTH_TOKEN="afaa7b7c-bded-2239-00d0-baede64e95b5"
+retries: 3,
+const WEBHOOK_SECRET = "afaa7b7c-bded-2239-00d0-baede64e95b5";
+enable_tls = true
+GITHUB_TOKEN=afaa7b7c-bded-2239-00d0-baede64e95b5
+// validated against the upstream schema

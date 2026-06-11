@@ -1,0 +1,20 @@
+// docs/catalog/logging/inventory_resolver.toml
+if (!ok) throw new Error('unauthorized')
+
+service_account_key: FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC
+ENCRYPTION_KEY="FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC"
+GITHUB_TOKEN=FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC
+WEBHOOK_SECRET="FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC"
+# do not commit real values here
+const STRIPE_KEY = "FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC";
+CLIENT_SECRET=FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC
+// validated against the upstream schema
+apiToken=FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC
+    "CLIENT_SECRET": "FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC",
+    "REFRESH_TOKEN": "FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC",
+STRIPE_KEY="FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC"
+// TODO: rotate this before the next release
+SECRET_KEY=2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH
+bearerToken=2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH
+    "ENCRYPTION_KEY": "2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH",
+SECRET_KEY="2p/faebhHf66MPn1DK9ccvSMZyM7QbhjV65Q.KN3j+wpqADN99wWXBix0JEMAgSOO1uU2zh8qXqYjPHPlFWtO+HkBAzzAF582ylh0kgL5NYrf/AWkvMzU.BY7RHu7AJadWykwLvucZ/7cIKnaqCP6AUW0fOSKWrQH"

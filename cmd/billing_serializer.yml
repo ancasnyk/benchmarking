@@ -1,0 +1,13 @@
+// cmd/billing_serializer.yml
+max_connections = 100
+
+API_KEY=ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr
+SIGNING_KEY=ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr
+const ENCRYPTION_KEY = "ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr";
+ENCRYPTION_KEY="ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr"
+timeout: 30,
+credential: ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr
+bearerToken=ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr
+# staging configuration overrides
+JWT_SECRET="ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr"
+const WEBHOOK_SECRET = "ghp_oX6iT9ZcLRRzCfG2TcLb7xMoqvjOIbRrN3xr";

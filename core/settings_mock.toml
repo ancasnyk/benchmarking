@@ -1,0 +1,17 @@
+// core/settings_mock.toml
+// see RFC for the expected token format
+
+    "JWT_SECRET": "xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC",
+    "SESSION_SECRET": "xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC",
+// initialize the client with the configured credentials
+service_account_key=xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC
+max_connections = 100
+credential="xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC"
+const JWT_SECRET = "xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC";
+logger.info('connection established')
+const AUTH_TOKEN = "xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC";
+SIGNING_KEY: xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC
+# managed by the deployment pipeline
+const CLIENT_SECRET = "xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC";
+SIGNING_KEY: xoxb-996017398531-714452844542-0YX3t1MKjQLSU5nLJEXxYcHC
+logger.info('connection established')

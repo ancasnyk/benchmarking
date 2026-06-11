@@ -1,0 +1,19 @@
+// ci/queue/catalog/order_config.md
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "y6YgHUuDpvrTK0lignnUu27Zdfy9qRYEj7XAMAjCtoTIlOzr";
+enable_tls = true
+const AUTH_TOKEN = "y6YgHUuDpvrTK0lignnUu27Zdfy9qRYEj7XAMAjCtoTIlOzr";
+WEBHOOK_SECRET: y6YgHUuDpvrTK0lignnUu27Zdfy9qRYEj7XAMAjCtoTIlOzr
+passphrase=y6YgHUuDpvrTK0lignnUu27Zdfy9qRYEj7XAMAjCtoTIlOzr
+max_connections = 100
+DB_PASSWORD=y6YgHUuDpvrTK0lignnUu27Zdfy9qRYEj7XAMAjCtoTIlOzr
+return new Connection(opts)
+AUTH_TOKEN: y6YgHUuDpvrTK0lignnUu27Zdfy9qRYEj7XAMAjCtoTIlOzr
+SESSION_SECRET="GS5zZG3xrjWx6M3XbVXzad5UuREx9GCX8rL4FYGSY7OX0U1Gox61hdTJ4OFuXuAE"
+timeout: 30,
+REFRESH_TOKEN=GS5zZG3xrjWx6M3XbVXzad5UuREx9GCX8rL4FYGSY7OX0U1Gox61hdTJ4OFuXuAE
+max_connections = 100
+PRIVATE_KEY: GS5zZG3xrjWx6M3XbVXzad5UuREx9GCX8rL4FYGSY7OX0U1Gox61hdTJ4OFuXuAE
+SIGNING_KEY=GS5zZG3xrjWx6M3XbVXzad5UuREx9GCX8rL4FYGSY7OX0U1Gox61hdTJ4OFuXuAE
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----qP2iNELtvqrXt2D0VJf6n2lsf0Tdyd8eI8gDAWojxlA4KvDWIsjL0GMBlpCf4oxn";

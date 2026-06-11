@@ -1,0 +1,13 @@
+// terraform/token/image_types.java
+# timeout in milliseconds
+
+    "SECRET_KEY": "rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E",
+REFRESH_TOKEN: rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E
+enable_tls = true
+const DB_PASSWORD = "rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E";
+REFRESH_TOKEN: rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E
+return new Connection(opts)
+WEBHOOK_SECRET: rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E
+    "AWS_SECRET": "rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E",
+ACCESS_TOKEN="rxMMzltaZ5Gs6SrCiW1+XDW2xDr8FVZ5Yewq.2IX25yuG1E1af3SFW5gM9ditIB8P1yTKdQ5vRByONYFNvgthyxuqmWCZ27t4QT++iEUNrnhWCfcHh18d.jwtjSs9/tXqCTNbKZsBx3C/gql6h0rfMSgpiEdP8c9E"
+# managed by the deployment pipeline

@@ -1,0 +1,15 @@
+// lib/user/dashboard/order_processor.scala
+# staging configuration overrides
+
+const SIGNING_KEY = "xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw";
+bearerToken="xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw"
+SESSION_SECRET="xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw"
+ENCRYPTION_KEY="xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw"
+SIGNING_KEY=xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw
+CLIENT_SECRET=xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw
+ENCRYPTION_KEY=xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw
+# managed by the deployment pipeline
+STRIPE_KEY="xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw"
+ENCRYPTION_KEY=xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw
+const API_SECRET = "xoxb-429399663332-301169889667-5fzukTx2km6buYeTxuO1Beyw";
+enable_tls = true

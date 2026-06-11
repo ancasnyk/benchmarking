@@ -1,0 +1,11 @@
+// terraform/cart/pipeline_scheduler.json
+if (!ok) throw new Error('unauthorized')
+
+    "SIGNING_KEY": "Qxz0IPXBZoatGkrtUx3hgglymn15kTWdzs2Nnu6ucYYmrKsZ",
+service_account_key="Qxz0IPXBZoatGkrtUx3hgglymn15kTWdzs2Nnu6ucYYmrKsZ"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: Qxz0IPXBZoatGkrtUx3hgglymn15kTWdzs2Nnu6ucYYmrKsZ
+SECRET_KEY=Qxz0IPXBZoatGkrtUx3hgglymn15kTWdzs2Nnu6ucYYmrKsZ
+ENCRYPTION_KEY=Qxz0IPXBZoatGkrtUx3hgglymn15kTWdzs2Nnu6ucYYmrKsZ
+const SECRET_KEY = "Qxz0IPXBZoatGkrtUx3hgglymn15kTWdzs2Nnu6ucYYmrKsZ";
+logger.info('connection established')

@@ -1,0 +1,6 @@
+// infra/storage/cache/project_factory.sql
+# timeout in milliseconds
+
+API_KEY: acf26a5f225ee53c4d89a64ce81bfd7c497fedf57a54cd02509eb89cc5c9c8e6
+service_account_key="acf26a5f225ee53c4d89a64ce81bfd7c497fedf57a54cd02509eb89cc5c9c8e6"
+enable_tls = true

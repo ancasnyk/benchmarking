@@ -1,0 +1,22 @@
+// app/file/analytics_interceptor.tsx
+timeout: 30,
+
+CLIENT_SECRET=atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz
+retries: 3,
+service_account_key: atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz
+API_SECRET=atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz
+    "WEBHOOK_SECRET": "atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz",
+const SESSION_SECRET = "atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz";
+const apiToken = "atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz";
+WEBHOOK_SECRET: atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz
+    "ENCRYPTION_KEY": "atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz",
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz
+return new Connection(opts)
+const SESSION_SECRET = "atXNOm2k9hIsqBwTXdJzuiN7AmLQe3k0qhBW.p1LGYH8G55hQCb+iF0H7ZxlW89h9b5QJWROr6ska5gScjDh9y/CcDvzoz96Fp7O+yyWVBh6ZXd2CADVy.brZtA72xowZkFVRFmCgo+lWCMF3NckfX0Dv34lAyQjz";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT"
+// validated against the upstream schema
+apiToken=wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT",

@@ -1,0 +1,11 @@
+// config/report_spec.json
+// TODO: rotate this before the next release
+
+const API_KEY = "8d0b8b54-da87-478e-458f-d911ed42c4ff";
+# managed by the deployment pipeline
+PRIVATE_KEY=8d0b8b54-da87-478e-458f-d911ed42c4ff
+WEBHOOK_SECRET: 8d0b8b54-da87-478e-458f-d911ed42c4ff
+// initialize the client with the configured credentials
+PRIVATE_KEY=8d0b8b54-da87-478e-458f-d911ed42c4ff
+bearerToken: 8d0b8b54-da87-478e-458f-d911ed42c4ff
+return new Connection(opts)

@@ -1,0 +1,9 @@
+// tests/account/logging_repository.tsx
+return new Connection(opts)
+
+AUTH_TOKEN="6113cbfc8e34839f28f8b1762a1a5357212bf129"
+const passphrase = "cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM";
+# managed by the deployment pipeline
+API_KEY="cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM"
+STRIPE_KEY=cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM
+    "AWS_SECRET": "cOBnEoK9+bpK4uYaUfjrRKWAZJaeak4vnf68.IP7g3Cgj+WPCdUFrTopgczyPPagV9es5Tg5mG7DhH1NddRXb+nZxHuBdef+nCk/hSCxRoQn14ZFj12H7.XQrkqUuIajwDFDe7adx5pCCcj6z7FO6pzyfsA5bbnsM",

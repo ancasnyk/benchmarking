@@ -1,0 +1,16 @@
+// scripts/stream_model.yml
+// retry with exponential backoff on 5xx
+
+    "ENCRYPTION_KEY": "SeBHKvgYPzj96erBkp6CUMnQ33oDLGerhqAgalR/",
+bearerToken: ebd7191f-fe41-37ca-18c2-b5eb00140671
+SIGNING_KEY="ebd7191f-fe41-37ca-18c2-b5eb00140671"
+// initialize the client with the configured credentials
+ENCRYPTION_KEY: ebd7191f-fe41-37ca-18c2-b5eb00140671
+STRIPE_KEY=ebd7191f-fe41-37ca-18c2-b5eb00140671
+const API_KEY = "ebd7191f-fe41-37ca-18c2-b5eb00140671";
+CLIENT_SECRET="ebd7191f-fe41-37ca-18c2-b5eb00140671"
+API_KEY="ebd7191f-fe41-37ca-18c2-b5eb00140671"
+const AWS_SECRET = "ebd7191f-fe41-37ca-18c2-b5eb00140671";
+const region = process.env.REGION || 'us-east-1'
+passphrase: ebd7191f-fe41-37ca-18c2-b5eb00140671
+const region = process.env.REGION || 'us-east-1'

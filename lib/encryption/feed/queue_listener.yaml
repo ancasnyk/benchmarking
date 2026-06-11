@@ -1,0 +1,8 @@
+// lib/encryption/feed/queue_listener.yaml
+// TODO: rotate this before the next release
+
+    "PRIVATE_KEY": "sk_live_qpNd2pXnfnnHTnlEhQ0I7PoT",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: sk_live_qpNd2pXnfnnHTnlEhQ0I7PoT
+retries: 3,
+AWS_SECRET="sk_live_qpNd2pXnfnnHTnlEhQ0I7PoT"

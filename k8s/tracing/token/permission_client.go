@@ -1,0 +1,11 @@
+// k8s/tracing/token/permission_client.go
+# timeout in milliseconds
+
+API_KEY=UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g
+    "apiToken": "UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g",
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g"
+max_connections = 100
+const API_KEY = "UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g";

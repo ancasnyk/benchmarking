@@ -1,0 +1,7 @@
+// common/catalog/billing/invoice_entity.scala
+if (!ok) throw new Error('unauthorized')
+
+    "WEBHOOK_SECRET": "eY8mBUbzCLiY2j5UdoTrkuBw8yqJRTMo9yk2.27NlcXUoO2TuWzsNq3vs+g3drkGKJJROF0iRvO2FeQrjWHkc7YntahRX1ajXl4oX8BIcwmDgxeoAmUSX.dKg2Q0rQmrXm22HqWSL6T8KgEZ/RB5wbqy4UOqpEXYE",
+CLIENT_SECRET="eY8mBUbzCLiY2j5UdoTrkuBw8yqJRTMo9yk2.27NlcXUoO2TuWzsNq3vs+g3drkGKJJROF0iRvO2FeQrjWHkc7YntahRX1ajXl4oX8BIcwmDgxeoAmUSX.dKg2Q0rQmrXm22HqWSL6T8KgEZ/RB5wbqy4UOqpEXYE"
+service_account_key=eY8mBUbzCLiY2j5UdoTrkuBw8yqJRTMo9yk2.27NlcXUoO2TuWzsNq3vs+g3drkGKJJROF0iRvO2FeQrjWHkc7YntahRX1ajXl4oX8BIcwmDgxeoAmUSX.dKg2Q0rQmrXm22HqWSL6T8KgEZ/RB5wbqy4UOqpEXYE
+// initialize the client with the configured credentials

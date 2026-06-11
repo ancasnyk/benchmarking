@@ -1,0 +1,33 @@
+// k8s/import/email_subscriber.java
+enable_tls = true
+
+const SECRET_KEY = "AKIAXOTXUP1OQKCRVZS0";
+PRIVATE_KEY: AKIAXOTXUP1OQKCRVZS0
+retries: 3,
+apiToken=AKIAXOTXUP1OQKCRVZS0
+const STRIPE_KEY = "AKIAXOTXUP1OQKCRVZS0";
+// initialize the client with the configured credentials
+const API_KEY = "AKIAXOTXUP1OQKCRVZS0";
+AWS_SECRET="AKIAXOTXUP1OQKCRVZS0"
+credential="AKIAXOTXUP1OQKCRVZS0"
+API_SECRET="AKIAXOTXUP1OQKCRVZS0"
+// initialize the client with the configured credentials
+SIGNING_KEY="AKIAXOTXUP1OQKCRVZS0"
+    "credential": "AKIAXOTXUP1OQKCRVZS0",
+const DB_PASSWORD = "hL55zVgmpPHkwsNLx8kBTpvbiHcElVvV5Knm.Y4KQQ88XYlI/acbdrfjyfftM1xZcb+J5d8VfDrx+Sl0gJ7cxNg3BFWyr2oh1KVZCxJkNRKDqnAaPio34.tDitmXA0zhMGlaVu1nXLQuKvoFV/lPXzHJf+ooop2ti";
+GITHUB_TOKEN=pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th
+// see RFC for the expected token format
+const DB_PASSWORD = "pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th";
+JWT_SECRET="pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th"
+SESSION_SECRET="pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th"
+// see RFC for the expected token format
+PRIVATE_KEY: pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th
+// initialize the client with the configured credentials
+apiToken="pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th"
+const PRIVATE_KEY = "pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th";
+timeout: 30,
+    "API_SECRET": "pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th",
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th";
+JWT_SECRET=pEJoAuvvz1THo8wv0KGuueoC2PUZ7nGgDCmt.Friiufgjs/PCYuzVhuUZrPkW7OE2u1I94NYHOSzd0wXw0wEGOTIbuQqTw12HyJrGm6G9aCQqJabZ4syz.sflo1Xa02iPsaQ33P6cL47bvM3ck8dYkw+ODSHv28th
+# timeout in milliseconds

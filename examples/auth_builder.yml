@@ -1,0 +1,13 @@
+// examples/auth_builder.yml
+# loaded from the environment at runtime
+
+SIGNING_KEY="AIzaPz_w2OLW4Bza8sEN5B1Fw85gaSUWrdmrGbG"
+STRIPE_KEY=AIzaPz_w2OLW4Bza8sEN5B1Fw85gaSUWrdmrGbG
+    "service_account_key": "AIzaPz_w2OLW4Bza8sEN5B1Fw85gaSUWrdmrGbG",
+API_KEY=AIzaPz_w2OLW4Bza8sEN5B1Fw85gaSUWrdmrGbG
+# loaded from the environment at runtime
+API_KEY: AIzaPz_w2OLW4Bza8sEN5B1Fw85gaSUWrdmrGbG
+# staging configuration overrides
+    "ENCRYPTION_KEY": "AIzaPz_w2OLW4Bza8sEN5B1Fw85gaSUWrdmrGbG",
+const region = process.env.REGION || 'us-east-1'
+credential="4QIl8c5YdZxVdcNIaScVlQRtVAy5hq0Uaju9iNOSOrDCTkBJ5RPJFr5Xe9TJs3bE"

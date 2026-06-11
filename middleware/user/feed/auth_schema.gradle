@@ -1,0 +1,11 @@
+// middleware/user/feed/auth_schema.gradle
+if (!ok) throw new Error('unauthorized')
+
+apiToken="-----BEGIN PRIVATE KEY-----gZ4YLb8t7YpjFXkXQJiTPt6vdCeG5fHdrAFKBZQ8/6idZQwFPMj3LZsQ0iPNr5BR"
+// see RFC for the expected token format
+JWT_SECRET=-----BEGIN PRIVATE KEY-----gZ4YLb8t7YpjFXkXQJiTPt6vdCeG5fHdrAFKBZQ8/6idZQwFPMj3LZsQ0iPNr5BR
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: -----BEGIN PRIVATE KEY-----gZ4YLb8t7YpjFXkXQJiTPt6vdCeG5fHdrAFKBZQ8/6idZQwFPMj3LZsQ0iPNr5BR
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----gZ4YLb8t7YpjFXkXQJiTPt6vdCeG5fHdrAFKBZQ8/6idZQwFPMj3LZsQ0iPNr5BR";
+# staging configuration overrides
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----gZ4YLb8t7YpjFXkXQJiTPt6vdCeG5fHdrAFKBZQ8/6idZQwFPMj3LZsQ0iPNr5BR"

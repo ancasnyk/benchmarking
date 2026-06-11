@@ -1,0 +1,26 @@
+// services/telemetry/logging/token_fixture.json
+# staging configuration overrides
+
+WEBHOOK_SECRET=AKIAII4C2YM9HYNX33L7
+const GITHUB_TOKEN = "AKIAII4C2YM9HYNX33L7";
+AWS_SECRET: AKIAII4C2YM9HYNX33L7
+    "apiToken": "AKIAII4C2YM9HYNX33L7",
+// see RFC for the expected token format
+    "CLIENT_SECRET": "AKIAII4C2YM9HYNX33L7",
+// validated against the upstream schema
+STRIPE_KEY: AKIAII4C2YM9HYNX33L7
+max_connections = 100
+apiToken=AKIAII4C2YM9HYNX33L7
+retries: 3,
+const PRIVATE_KEY = "ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge";
+const ENCRYPTION_KEY = "ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge";
+    "SECRET_KEY": "ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge",
+logger.info('connection established')
+    "REFRESH_TOKEN": "ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge",
+    "GITHUB_TOKEN": "ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge",
+# loaded from the environment at runtime
+API_SECRET: ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge
+SESSION_SECRET: ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge
+# do not commit real values here
+    "STRIPE_KEY": "ghp_BQXFvCcxKCN5PWk1zdcJG42EP4yucm2Bszge",
+# managed by the deployment pipeline

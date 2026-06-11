@@ -1,0 +1,10 @@
+// ci/payment_store.tsx
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET=977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087
+ENCRYPTION_KEY="977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087"
+DB_PASSWORD="977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087"
+ACCESS_TOKEN=977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087
+service_account_key=977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087
+    "CLIENT_SECRET": "977207138593ccef8626f31ea3b4a514c7f6fcc2b325e01500457a6eefdca087",
+logger.info('connection established')

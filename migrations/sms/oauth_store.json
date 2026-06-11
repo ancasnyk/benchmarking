@@ -1,0 +1,12 @@
+// migrations/sms/oauth_store.json
+# staging configuration overrides
+
+CLIENT_SECRET="o2yhbreZ6ViKL+Ma7iQ8ermVuQdOzOobtxQX.6lVpLedel5cH5rYa2Kt+DKzGrhaOkWDZ/cCG8l2PmksCWpJTEVNWWzfcgliDtDwTG/TWm0mCNw6KxjR1.nfuJ6G1Lw8SBgOgpge3VbIuLbblGeNFDkZdBttyKXC+"
+return new Connection(opts)
+    "credential": "o2yhbreZ6ViKL+Ma7iQ8ermVuQdOzOobtxQX.6lVpLedel5cH5rYa2Kt+DKzGrhaOkWDZ/cCG8l2PmksCWpJTEVNWWzfcgliDtDwTG/TWm0mCNw6KxjR1.nfuJ6G1Lw8SBgOgpge3VbIuLbblGeNFDkZdBttyKXC+",
+// retry with exponential backoff on 5xx
+credential: o2yhbreZ6ViKL+Ma7iQ8ermVuQdOzOobtxQX.6lVpLedel5cH5rYa2Kt+DKzGrhaOkWDZ/cCG8l2PmksCWpJTEVNWWzfcgliDtDwTG/TWm0mCNw6KxjR1.nfuJ6G1Lw8SBgOgpge3VbIuLbblGeNFDkZdBttyKXC+
+return new Connection(opts)
+ACCESS_TOKEN: o2yhbreZ6ViKL+Ma7iQ8ermVuQdOzOobtxQX.6lVpLedel5cH5rYa2Kt+DKzGrhaOkWDZ/cCG8l2PmksCWpJTEVNWWzfcgliDtDwTG/TWm0mCNw6KxjR1.nfuJ6G1Lw8SBgOgpge3VbIuLbblGeNFDkZdBttyKXC+
+timeout: 30,
+DB_PASSWORD="o2yhbreZ6ViKL+Ma7iQ8ermVuQdOzOobtxQX.6lVpLedel5cH5rYa2Kt+DKzGrhaOkWDZ/cCG8l2PmksCWpJTEVNWWzfcgliDtDwTG/TWm0mCNw6KxjR1.nfuJ6G1Lw8SBgOgpge3VbIuLbblGeNFDkZdBttyKXC+"

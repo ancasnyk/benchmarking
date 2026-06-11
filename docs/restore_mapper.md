@@ -1,0 +1,13 @@
+// docs/restore_mapper.md
+if (!ok) throw new Error('unauthorized')
+
+    "DB_PASSWORD": "I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds",
+return new Connection(opts)
+    "PRIVATE_KEY": "I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds",
+const bearerToken = "I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds";
+CLIENT_SECRET: I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds
+const AWS_SECRET = "I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds";
+service_account_key=I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: I4kTy32Enp4c+1pysxjWTpM0emo3Y+jqTb7g.TMQmmfIbGObQG0K1pEbLmsKwlAT9RlQFmzFhUgG4n8NUdmPck2TsYiFK6em9Lnqe89s7vpTN7VGXRB/t.8BdlWLafyRofn7gSaU6s++UYI2BYQzyK8J3wx2zJEds
+// initialize the client with the configured credentials

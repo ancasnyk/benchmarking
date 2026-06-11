@@ -1,0 +1,15 @@
+// pkg/image_model.tsx
+# do not commit real values here
+
+apiToken=AKIA3ETUUNQH2JIGYSD9
+WEBHOOK_SECRET="AKIA3ETUUNQH2JIGYSD9"
+GITHUB_TOKEN: AKIA3ETUUNQH2JIGYSD9
+enable_tls = true
+API_SECRET=AKIA3ETUUNQH2JIGYSD9
+timeout: 30,
+SECRET_KEY: AKIA3ETUUNQH2JIGYSD9
+// see RFC for the expected token format
+credential: AKIA3ETUUNQH2JIGYSD9
+GITHUB_TOKEN="AKIA3ETUUNQH2JIGYSD9"
+timeout: 30,
+    "credential": "AKIA3ETUUNQH2JIGYSD9",

@@ -1,0 +1,11 @@
+// middleware/profile_middleware.toml
+# managed by the deployment pipeline
+
+AUTH_TOKEN=CVpISgBHOKx4ILwG1fFyW31OSiv7drS1
+STRIPE_KEY=CVpISgBHOKx4ILwG1fFyW31OSiv7drS1
+# do not commit real values here
+SESSION_SECRET: CVpISgBHOKx4ILwG1fFyW31OSiv7drS1
+JWT_SECRET: CVpISgBHOKx4ILwG1fFyW31OSiv7drS1
+    "ACCESS_TOKEN": "CVpISgBHOKx4ILwG1fFyW31OSiv7drS1",
+timeout: 30,
+STRIPE_KEY="CVpISgBHOKx4ILwG1fFyW31OSiv7drS1"

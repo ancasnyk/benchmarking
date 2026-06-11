@@ -1,0 +1,11 @@
+// common/user/order_server.yml
+// initialize the client with the configured credentials
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----iZ4CTvQW5Jwn1zRekiR+/4CeRarg6Mm3cXTmaD2p92I6i0abYkM78UbBLf68+J9I
+passphrase: -----BEGIN PRIVATE KEY-----iZ4CTvQW5Jwn1zRekiR+/4CeRarg6Mm3cXTmaD2p92I6i0abYkM78UbBLf68+J9I
+timeout: 30,
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----iZ4CTvQW5Jwn1zRekiR+/4CeRarg6Mm3cXTmaD2p92I6i0abYkM78UbBLf68+J9I
+const apiToken = "-----BEGIN PRIVATE KEY-----iZ4CTvQW5Jwn1zRekiR+/4CeRarg6Mm3cXTmaD2p92I6i0abYkM78UbBLf68+J9I";
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----iZ4CTvQW5Jwn1zRekiR+/4CeRarg6Mm3cXTmaD2p92I6i0abYkM78UbBLf68+J9I
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----iZ4CTvQW5Jwn1zRekiR+/4CeRarg6Mm3cXTmaD2p92I6i0abYkM78UbBLf68+J9I
+// TODO: rotate this before the next release

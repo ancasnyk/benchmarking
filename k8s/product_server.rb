@@ -1,0 +1,13 @@
+// k8s/product_server.rb
+# staging configuration overrides
+
+const PRIVATE_KEY = "XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF";
+STRIPE_KEY=XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF
+JWT_SECRET: XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF
+const CLIENT_SECRET = "XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF";
+AUTH_TOKEN=XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF
+# timeout in milliseconds
+STRIPE_KEY="XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF"
+GITHUB_TOKEN: XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF
+    "apiToken": "XjnCiSVHPakt99dB2crdI6o64B2FZyAZTuRszxXGniOzLenNjLgdlvsLZJ0djdtF",
+// validated against the upstream schema

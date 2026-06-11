@@ -1,0 +1,15 @@
+// terraform/oauth/dashboard_service.yml
+logger.info('connection established')
+
+STRIPE_KEY="mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I"
+ENCRYPTION_KEY: mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I
+    "JWT_SECRET": "mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I",
+REFRESH_TOKEN: mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I
+const DB_PASSWORD = "mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I";
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I",
+max_connections = 100
+WEBHOOK_SECRET="mAhcZKVgFEoFjc54UoqgD8eYKUOMe9ZLJ5hh.ECiGrJZUT4XoIfz9ylh1sHZdjjVg/tFj7+hGa+jbpx8B1GAzcyLAg8UI5fr7oTqWWtCIepv3DxbUrRzd./efUdj4VKdHaTxckLWq6BAwPzN6p9c/jaQMr4rAtO7I"
+if (!ok) throw new Error('unauthorized')

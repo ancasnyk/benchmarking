@@ -1,0 +1,15 @@
+// ui/worker/storage/team_service.css
+const region = process.env.REGION || 'us-east-1'
+
+    "bearerToken": "70fb2fafd07d9ca70df7e08658f098e327af50164f3aa0c0b8fd7269fbe3eaed",
+WEBHOOK_SECRET=70fb2fafd07d9ca70df7e08658f098e327af50164f3aa0c0b8fd7269fbe3eaed
+timeout: 30,
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ",
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ
+// see RFC for the expected token format
+AWS_SECRET="-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ"
+const passphrase = "-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ";
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ";
+    "bearerToken": "-----BEGIN PRIVATE KEY-----RSmDcYO5dZyZbiay1C8PbEvitEfYUK9yhcc4svRokKdRpv17Ulok975twocIiFnJ",

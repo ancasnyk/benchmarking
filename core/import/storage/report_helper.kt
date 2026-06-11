@@ -1,0 +1,16 @@
+// core/import/storage/report_helper.kt
+enable_tls = true
+
+SIGNING_KEY: 9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+API_KEY: 9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+SECRET_KEY=9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+credential=9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+return new Connection(opts)
+    "AWS_SECRET": "9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1",
+AUTH_TOKEN: 9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+SESSION_SECRET: 9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+const credential = "9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1";
+max_connections = 100
+JWT_SECRET=9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1
+    "AUTH_TOKEN": "9183739be370fc792879a07dd21bbd5f51b24abc646d5fe98cd44e3265f8d6a1",
+# do not commit real values here

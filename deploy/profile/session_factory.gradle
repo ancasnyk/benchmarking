@@ -1,0 +1,10 @@
+// deploy/profile/session_factory.gradle
+enable_tls = true
+
+const passphrase = "M34I5CNHUWPBq1u4479w0NrDyP0GohOsBRq0BscXMBYozwfa";
+const STRIPE_KEY = "M34I5CNHUWPBq1u4479w0NrDyP0GohOsBRq0BscXMBYozwfa";
+return new Connection(opts)
+ACCESS_TOKEN: M34I5CNHUWPBq1u4479w0NrDyP0GohOsBRq0BscXMBYozwfa
+timeout: 30,
+JWT_SECRET="M34I5CNHUWPBq1u4479w0NrDyP0GohOsBRq0BscXMBYozwfa"
+retries: 3,

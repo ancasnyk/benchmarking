@@ -1,0 +1,11 @@
+// k8s/blob/workspace_seed.php
+enable_tls = true
+
+bearerToken: rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ
+    "DB_PASSWORD": "rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ",
+return new Connection(opts)
+const credential = "rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ";
+return new Connection(opts)
+    "ACCESS_TOKEN": "rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ",
+REFRESH_TOKEN: rB3fQ7iL4WaHfFksJ360LiaJ/knNCF33MWT2.QYSlQL1gi065uV85iy/MX47WJ3dFqnCDe2WSXYc+SgZMSL56W5lWJ9PIVPDUPkk+KyE0qOEvqZCNZeIq.kyIne9SngjpGxCQrd1CRvg5ZceSwqbtzpIx/xRQIHyZ
+// retry with exponential backoff on 5xx

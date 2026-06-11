@@ -1,0 +1,16 @@
+// src/discovery/dashboard/restore_resolver.yml
+# managed by the deployment pipeline
+
+    "SIGNING_KEY": "ghp_ZGeOW896awDPlH5r570N2Evce2bl79JgsDBt",
+// initialize the client with the configured credentials
+    "SECRET_KEY": "ghp_ZGeOW896awDPlH5r570N2Evce2bl79JgsDBt",
+GITHUB_TOKEN: ghp_ZGeOW896awDPlH5r570N2Evce2bl79JgsDBt
+PRIVATE_KEY="FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l"
+enable_tls = true
+SESSION_SECRET: FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l
+SIGNING_KEY=FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l
+# loaded from the environment at runtime
+bearerToken=FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l
+# managed by the deployment pipeline
+    "SECRET_KEY": "FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l",
+const SIGNING_KEY = "FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l";

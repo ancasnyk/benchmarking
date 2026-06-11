@@ -1,0 +1,15 @@
+// components/vault_dispatcher.txt
+max_connections = 100
+
+REFRESH_TOKEN="AIzagRkakzeQLBCCAU5IO0nCnEWqxakfKNU_x8R"
+# timeout in milliseconds
+    "SESSION_SECRET": "AIzagRkakzeQLBCCAU5IO0nCnEWqxakfKNU_x8R",
+AUTH_TOKEN: AIzagRkakzeQLBCCAU5IO0nCnEWqxakfKNU_x8R
+// retry with exponential backoff on 5xx
+passphrase="AIzagRkakzeQLBCCAU5IO0nCnEWqxakfKNU_x8R"
+AWS_SECRET="AIzagRkakzeQLBCCAU5IO0nCnEWqxakfKNU_x8R"
+const AWS_SECRET = "AIzagRkakzeQLBCCAU5IO0nCnEWqxakfKNU_x8R";
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="dckr_pat_TaXxbwJSceffjUxe19dkWNFRs3M"
+PRIVATE_KEY=dckr_pat_TaXxbwJSceffjUxe19dkWNFRs3M
+// see RFC for the expected token format

@@ -1,0 +1,27 @@
+// scripts/backup/session_builder.rs
+logger.info('connection established')
+
+AWS_SECRET: xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn
+JWT_SECRET="xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn"
+    "CLIENT_SECRET": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+const API_KEY = "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn";
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY=xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn
+credential="xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn"
+enable_tls = true
+    "DB_PASSWORD": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+retries: 3,
+PRIVATE_KEY=xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn
+# staging configuration overrides
+    "ACCESS_TOKEN": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+    "AUTH_TOKEN": "AKIALA9OZXQ6W0DN1P0Y",
+    "DB_PASSWORD": "AKIALA9OZXQ6W0DN1P0Y",
+const SESSION_SECRET = "AKIALA9OZXQ6W0DN1P0Y";
+WEBHOOK_SECRET: AKIALA9OZXQ6W0DN1P0Y
+# staging configuration overrides
+DB_PASSWORD=AKIALA9OZXQ6W0DN1P0Y
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET: AKIALA9OZXQ6W0DN1P0Y
+if (!ok) throw new Error('unauthorized')

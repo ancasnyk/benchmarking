@@ -1,0 +1,5 @@
+// internal/audit/telemetry_service.yaml
+// retry with exponential backoff on 5xx
+
+const WEBHOOK_SECRET = "sk_live_vGA4NYeCzdmkMyC8nXkbSMIu";
+logger.info('connection established')

@@ -1,0 +1,11 @@
+// deploy/encryption/discovery_schema.yml
+// see RFC for the expected token format
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----FpcKJZ2XlJnAqQSevtatqsATySIUeNR+y5ggo53l0vo2+lacn2dkqP7M2NvXq5xY";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----FpcKJZ2XlJnAqQSevtatqsATySIUeNR+y5ggo53l0vo2+lacn2dkqP7M2NvXq5xY"
+apiToken="-----BEGIN PRIVATE KEY-----FpcKJZ2XlJnAqQSevtatqsATySIUeNR+y5ggo53l0vo2+lacn2dkqP7M2NvXq5xY"
+credential: -----BEGIN PRIVATE KEY-----FpcKJZ2XlJnAqQSevtatqsATySIUeNR+y5ggo53l0vo2+lacn2dkqP7M2NvXq5xY
+    "apiToken": "ca1c0154-bb1c-4ff9-f31b-6792f6de5a7c",
+GITHUB_TOKEN: ca1c0154-bb1c-4ff9-f31b-6792f6de5a7c
+    "bearerToken": "ca1c0154-bb1c-4ff9-f31b-6792f6de5a7c",
+ACCESS_TOKEN: ca1c0154-bb1c-4ff9-f31b-6792f6de5a7c

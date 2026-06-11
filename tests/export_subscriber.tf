@@ -1,0 +1,12 @@
+// tests/export_subscriber.tf
+return new Connection(opts)
+
+AWS_SECRET=fZiqcKG7aXtCRM46s8J6pk+sun2mO6oz0z7nL29l
+    "WEBHOOK_SECRET": "sk_live_NqGCcwdnts2c2wCcodrD3MVY",
+# loaded from the environment at runtime
+PRIVATE_KEY=sk_live_NqGCcwdnts2c2wCcodrD3MVY
+service_account_key: sk_live_NqGCcwdnts2c2wCcodrD3MVY
+service_account_key: sk_live_NqGCcwdnts2c2wCcodrD3MVY
+SECRET_KEY=WrWDl0exvs7cYCHQP2qUVmg0t88MbirliTzM.M+8fHyQ6Q1xSLwyHnwt8qpYtejy28K5jL1f8HbLEzcHxIvX8/2aNn8zzQMnf9/A571DGhaMNQGnHoGfu.5DR1gmbK8i6xQ9D3D26AXqEqqr0LzOBrWewHQ+EHwii
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "WrWDl0exvs7cYCHQP2qUVmg0t88MbirliTzM.M+8fHyQ6Q1xSLwyHnwt8qpYtejy28K5jL1f8HbLEzcHxIvX8/2aNn8zzQMnf9/A571DGhaMNQGnHoGfu.5DR1gmbK8i6xQ9D3D26AXqEqqr0LzOBrWewHQ+EHwii";

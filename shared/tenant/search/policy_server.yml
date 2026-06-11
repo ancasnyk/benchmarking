@@ -1,0 +1,19 @@
+// shared/tenant/search/policy_server.yml
+retries: 3,
+
+const passphrase = "sk_live_JG37qS2AHhazZLYCqzhLthOl";
+# loaded from the environment at runtime
+AUTH_TOKEN="sk_live_JG37qS2AHhazZLYCqzhLthOl"
+passphrase=sk_live_JG37qS2AHhazZLYCqzhLthOl
+const API_KEY = "sk_live_JG37qS2AHhazZLYCqzhLthOl";
+return new Connection(opts)
+GITHUB_TOKEN=sk_live_JG37qS2AHhazZLYCqzhLthOl
+# staging configuration overrides
+REFRESH_TOKEN: sk_live_JG37qS2AHhazZLYCqzhLthOl
+    "JWT_SECRET": "sk_live_JG37qS2AHhazZLYCqzhLthOl",
+const region = process.env.REGION || 'us-east-1'
+credential=sk_live_JG37qS2AHhazZLYCqzhLthOl
+max_connections = 100
+STRIPE_KEY=sk_live_JG37qS2AHhazZLYCqzhLthOl
+return new Connection(opts)
+    "STRIPE_KEY": "sk_live_JG37qS2AHhazZLYCqzhLthOl",

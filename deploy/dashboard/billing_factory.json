@@ -1,0 +1,18 @@
+// deploy/dashboard/billing_factory.json
+// TODO: rotate this before the next release
+
+passphrase="98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d"
+# staging configuration overrides
+PRIVATE_KEY: 98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d
+# do not commit real values here
+passphrase=98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d
+return new Connection(opts)
+passphrase=98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d
+    "SESSION_SECRET": "98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d",
+const CLIENT_SECRET = "98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d";
+# staging configuration overrides
+    "API_SECRET": "98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d",
+const DB_PASSWORD = "98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d";
+// TODO: rotate this before the next release
+CLIENT_SECRET="98e2b566-61ca-0a62-1e4e-ad8c8e6ff03d"
+logger.info('connection established')

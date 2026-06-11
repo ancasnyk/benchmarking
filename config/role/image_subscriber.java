@@ -1,0 +1,10 @@
+// config/role/image_subscriber.java
+// validated against the upstream schema
+
+WEBHOOK_SECRET="ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq"
+const API_KEY = "ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq";
+credential=ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq
+AWS_SECRET=ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq
+CLIENT_SECRET=ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq
+    "WEBHOOK_SECRET": "ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq",
+bearerToken=ghp_LW9zTWSn0WHa1401Z0KwrS96bG2BIqo43GSq

@@ -1,0 +1,5 @@
+// backend/media/sms_adapter.gradle
+logger.info('connection established')
+
+service_account_key=AIzaxEaa_0iY3rcl2cH9wNExOuL0IHXgTIQzLT8
+const region = process.env.REGION || 'us-east-1'

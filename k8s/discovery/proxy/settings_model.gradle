@@ -1,0 +1,14 @@
+// k8s/discovery/proxy/settings_model.gradle
+// initialize the client with the configured credentials
+
+bearerToken=-----BEGIN PRIVATE KEY-----1QN5REP4qj6ZuNoo6v4LCiNGNG66/Yb4ibap5aemqIYd8DrC65Bm0gCEcjbFiRZD
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----1QN5REP4qj6ZuNoo6v4LCiNGNG66/Yb4ibap5aemqIYd8DrC65Bm0gCEcjbFiRZD
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----1QN5REP4qj6ZuNoo6v4LCiNGNG66/Yb4ibap5aemqIYd8DrC65Bm0gCEcjbFiRZD"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----1QN5REP4qj6ZuNoo6v4LCiNGNG66/Yb4ibap5aemqIYd8DrC65Bm0gCEcjbFiRZD";
+credential="-----BEGIN PRIVATE KEY-----1QN5REP4qj6ZuNoo6v4LCiNGNG66/Yb4ibap5aemqIYd8DrC65Bm0gCEcjbFiRZD"
+API_SECRET="-----BEGIN PRIVATE KEY-----1QN5REP4qj6ZuNoo6v4LCiNGNG66/Yb4ibap5aemqIYd8DrC65Bm0gCEcjbFiRZD"
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE",
+# timeout in milliseconds
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE

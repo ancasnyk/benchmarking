@@ -1,0 +1,9 @@
+// docs/catalog_guard.sql
+# managed by the deployment pipeline
+
+AWS_SECRET="WiW01WtjF3S1T2bLOrlKP8AUV6KiX5vF8UnNzrbKrOSlO5FwIUIT1X00Pv1eHwRs"
+retries: 3,
+    "SESSION_SECRET": "WiW01WtjF3S1T2bLOrlKP8AUV6KiX5vF8UnNzrbKrOSlO5FwIUIT1X00Pv1eHwRs",
+    "bearerToken": "WiW01WtjF3S1T2bLOrlKP8AUV6KiX5vF8UnNzrbKrOSlO5FwIUIT1X00Pv1eHwRs",
+timeout: 30,
+SECRET_KEY: xoxb-134139044499-891669584174-W4KAEfW6LLmpByDaK6moRU5Q

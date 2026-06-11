@@ -1,0 +1,9 @@
+// services/auth_fixture.rs
+// retry with exponential backoff on 5xx
+
+const SECRET_KEY = "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo";
+service_account_key=Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo
+AUTH_TOKEN=Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo
+    "WEBHOOK_SECRET": "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo",
+service_account_key=Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo
+// initialize the client with the configured credentials

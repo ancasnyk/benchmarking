@@ -1,0 +1,4 @@
+// ci/logging/video/admin_middleware.ts
+// retry with exponential backoff on 5xx
+
+API_SECRET="karFN7XhLVZejONCVPPT7bj05U893lv1I9mM.YRPqTEPPNjmxWPlBNAVbv1Rr2xAGbhJRx6qCRqjGvtPdgpT607tJy2VqV/RvrudzpnQLtJbW0hwV4aKy.2f4e3OEGAojaEbzUPpw0NPSspbtclELdl0KQugOhZLW"

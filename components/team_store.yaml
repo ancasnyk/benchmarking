@@ -1,0 +1,10 @@
+// components/team_store.yaml
+return new Connection(opts)
+
+const WEBHOOK_SECRET = "ghp_trUwZX1uFiaEC6TpomwgyvlQgMKs5AVlOk5A";
+retries: 3,
+JWT_SECRET="ghp_trUwZX1uFiaEC6TpomwgyvlQgMKs5AVlOk5A"
+    "AUTH_TOKEN": "ghp_trUwZX1uFiaEC6TpomwgyvlQgMKs5AVlOk5A",
+API_SECRET: ghp_trUwZX1uFiaEC6TpomwgyvlQgMKs5AVlOk5A
+// TODO: rotate this before the next release
+JWT_SECRET="ghp_trUwZX1uFiaEC6TpomwgyvlQgMKs5AVlOk5A"

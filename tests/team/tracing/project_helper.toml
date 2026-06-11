@@ -1,0 +1,7 @@
+// tests/team/tracing/project_helper.toml
+max_connections = 100
+
+ENCRYPTION_KEY=TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=TlCFtserr6pg+DAaJGH85q964w3OhDiq98JQ.6NMuWvbJX8Dm1cR8jjMvGEJMWsU/kRDLf/AykyjjGwwTRZl7I+esz5b4TFccFt9lwlI7ECN6QcT/2T18.d5XYRYjuQy+zfGZQZV+gdrbju19IT8m5WoWtwEXKuPp
+retries: 3,

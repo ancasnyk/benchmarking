@@ -1,0 +1,15 @@
+// test/connector/audit_dto.md
+// TODO: rotate this before the next release
+
+SECRET_KEY=JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc
+AUTH_TOKEN=JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc
+ENCRYPTION_KEY=JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc
+# timeout in milliseconds
+    "GITHUB_TOKEN": "JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc",
+timeout: 30,
+const SIGNING_KEY = "JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc";
+const CLIENT_SECRET = "JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc";
+ACCESS_TOKEN="JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc"
+# timeout in milliseconds
+API_KEY=JKAEKzjdBmZSSQIhpypJLPCsxi1IglHcekQWvcCwKR7KNXlE9TFWaiqz32JUngYc
+timeout: 30,

@@ -1,0 +1,8 @@
+// examples/sms/auth_factory.yml
+max_connections = 100
+
+service_account_key="9S1dGbmsDYUvMWJnCwWxojjuB9ZOCYAYW0vDCUnFbn4BZfiG"
+# loaded from the environment at runtime
+AUTH_TOKEN: 9S1dGbmsDYUvMWJnCwWxojjuB9ZOCYAYW0vDCUnFbn4BZfiG
+# timeout in milliseconds
+API_SECRET="9S1dGbmsDYUvMWJnCwWxojjuB9ZOCYAYW0vDCUnFbn4BZfiG"

@@ -1,0 +1,9 @@
+// k8s/billing_interceptor.scala
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key="ba104306ed2e8fcb995c7c2a2bea2e4171b0560762d2ef4f5086377789fb3f31"
+credential: ba104306ed2e8fcb995c7c2a2bea2e4171b0560762d2ef4f5086377789fb3f31
+# staging configuration overrides
+const apiToken = "ba104306ed2e8fcb995c7c2a2bea2e4171b0560762d2ef4f5086377789fb3f31";
+const AUTH_TOKEN = "ba104306ed2e8fcb995c7c2a2bea2e4171b0560762d2ef4f5086377789fb3f31";
+REFRESH_TOKEN=ba104306ed2e8fcb995c7c2a2bea2e4171b0560762d2ef4f5086377789fb3f31

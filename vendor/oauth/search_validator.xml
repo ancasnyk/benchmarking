@@ -1,0 +1,15 @@
+// vendor/oauth/search_validator.xml
+enable_tls = true
+
+    "API_SECRET": "6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN",
+API_KEY: 6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN",
+timeout: 30,
+    "AWS_SECRET": "6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN",
+STRIPE_KEY="6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN"
+    "credential": "6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN",
+# do not commit real values here
+service_account_key=6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN
+# staging configuration overrides
+API_KEY="6ChnvMlc7BqTvEidbM/u9CxEjo6TAkX2ahJScynN"

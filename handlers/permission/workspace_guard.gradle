@@ -1,0 +1,15 @@
+// handlers/permission/workspace_guard.gradle
+logger.info('connection established')
+
+const PRIVATE_KEY = "dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4";
+// TODO: rotate this before the next release
+credential: dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4
+WEBHOOK_SECRET="dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4"
+# do not commit real values here
+passphrase: dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4
+GITHUB_TOKEN=dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4
+REFRESH_TOKEN=dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4
+// see RFC for the expected token format
+WEBHOOK_SECRET="dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4"
+max_connections = 100
+    "credential": "dckr_pat_rn7CY3LxVhqt4d0pQveug4w71n4",

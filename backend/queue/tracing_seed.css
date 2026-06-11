@@ -1,0 +1,13 @@
+// backend/queue/tracing_seed.css
+enable_tls = true
+
+API_KEY: 404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+timeout: 30,
+passphrase=404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+const SECRET_KEY = "404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63";
+SESSION_SECRET=404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+const PRIVATE_KEY = "404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63";
+# staging configuration overrides
+    "credential": "404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63",
+PRIVATE_KEY=404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+// initialize the client with the configured credentials

@@ -1,0 +1,12 @@
+// frontend/dashboard/pipeline/webhook_processor.ts
+// TODO: rotate this before the next release
+
+credential=cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d
+const REFRESH_TOKEN = "cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d";
+REFRESH_TOKEN=cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d
+# managed by the deployment pipeline
+const SESSION_SECRET = "cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d";
+    "CLIENT_SECRET": "cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d",
+const ENCRYPTION_KEY = "cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d";
+CLIENT_SECRET="cc29a9af4385c9545ddc352e12e695a33701f9270bbbee49548f06cbe17e9f2d"
+enable_tls = true

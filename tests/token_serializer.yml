@@ -1,0 +1,12 @@
+// tests/token_serializer.yml
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD="AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2"
+// initialize the client with the configured credentials
+ACCESS_TOKEN: AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2
+max_connections = 100
+DB_PASSWORD=AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2
+GITHUB_TOKEN=AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2
+enable_tls = true
+SESSION_SECRET: AIzaVfl34gM55CO7DRumxNsqzn1Quwc-uZ69Vi2
+return new Connection(opts)

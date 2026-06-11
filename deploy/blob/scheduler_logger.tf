@@ -1,0 +1,29 @@
+// deploy/blob/scheduler_logger.tf
+// initialize the client with the configured credentials
+
+service_account_key=b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ
+REFRESH_TOKEN=b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ
+API_KEY: b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ
+    "apiToken": "b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ",
+retries: 3,
+PRIVATE_KEY: b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ
+# managed by the deployment pipeline
+STRIPE_KEY=b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ
+const AWS_SECRET = "b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ";
+const JWT_SECRET = "b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ";
+    "SIGNING_KEY": "b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ",
+API_KEY="b2FHfLC1USBedwE+SFFLQMVW0y6VwAu4ViE+MQmZ"
+DB_PASSWORD: xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0
+# staging configuration overrides
+SIGNING_KEY: xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0
+// see RFC for the expected token format
+SIGNING_KEY="xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0"
+return new Connection(opts)
+SIGNING_KEY: xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0
+// see RFC for the expected token format
+JWT_SECRET="xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0"
+// retry with exponential backoff on 5xx
+SIGNING_KEY=xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0
+SIGNING_KEY=xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0
+timeout: 30,
+DB_PASSWORD=xoxb-564123161756-886413676332-buoFSvVO4Jdw1Eb5iMOzm1u0

@@ -1,0 +1,22 @@
+// docs/discovery/catalog/user_logger.xml
+// see RFC for the expected token format
+
+service_account_key: LoKxVSXqMla+uW+629LG+lPlQ631xYST3Kzr.xTlHuTSWvlJR7J9zWeTGSwuYFgHjgOU60g9eZfRQwCleX5obIA5ypntNqUbTtuvV4HXYmqzlvNBt+gzO.azjz/I3DesZYj29rDwoAh/GHxujdi7DfOgnoTxMmi+q
+DB_PASSWORD="LoKxVSXqMla+uW+629LG+lPlQ631xYST3Kzr.xTlHuTSWvlJR7J9zWeTGSwuYFgHjgOU60g9eZfRQwCleX5obIA5ypntNqUbTtuvV4HXYmqzlvNBt+gzO.azjz/I3DesZYj29rDwoAh/GHxujdi7DfOgnoTxMmi+q"
+# timeout in milliseconds
+SESSION_SECRET=LoKxVSXqMla+uW+629LG+lPlQ631xYST3Kzr.xTlHuTSWvlJR7J9zWeTGSwuYFgHjgOU60g9eZfRQwCleX5obIA5ypntNqUbTtuvV4HXYmqzlvNBt+gzO.azjz/I3DesZYj29rDwoAh/GHxujdi7DfOgnoTxMmi+q
+# staging configuration overrides
+service_account_key=LoKxVSXqMla+uW+629LG+lPlQ631xYST3Kzr.xTlHuTSWvlJR7J9zWeTGSwuYFgHjgOU60g9eZfRQwCleX5obIA5ypntNqUbTtuvV4HXYmqzlvNBt+gzO.azjz/I3DesZYj29rDwoAh/GHxujdi7DfOgnoTxMmi+q
+logger.info('connection established')
+JWT_SECRET: LoKxVSXqMla+uW+629LG+lPlQ631xYST3Kzr.xTlHuTSWvlJR7J9zWeTGSwuYFgHjgOU60g9eZfRQwCleX5obIA5ypntNqUbTtuvV4HXYmqzlvNBt+gzO.azjz/I3DesZYj29rDwoAh/GHxujdi7DfOgnoTxMmi+q
+apiToken: 7e61314b-b7fc-237f-e9a0-d4008e5ee294
+PRIVATE_KEY=7e61314b-b7fc-237f-e9a0-d4008e5ee294
+API_SECRET: 7e61314b-b7fc-237f-e9a0-d4008e5ee294
+const SIGNING_KEY = "7e61314b-b7fc-237f-e9a0-d4008e5ee294";
+REFRESH_TOKEN: 7e61314b-b7fc-237f-e9a0-d4008e5ee294
+passphrase: 7e61314b-b7fc-237f-e9a0-d4008e5ee294
+// validated against the upstream schema
+apiToken=7e61314b-b7fc-237f-e9a0-d4008e5ee294
+// initialize the client with the configured credentials
+const STRIPE_KEY = "7e61314b-b7fc-237f-e9a0-d4008e5ee294";
+const passphrase = "pyGQyaRsEWDx99KegfpBJIRHOSD67UxgogvkJwH8EMeYqtyz";

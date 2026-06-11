@@ -1,0 +1,25 @@
+// deploy/search/project_model.tfvars
+timeout: 30,
+
+API_SECRET="v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b"
+bearerToken="v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b"
+    "STRIPE_KEY": "v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b",
+max_connections = 100
+STRIPE_KEY: v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b
+DB_PASSWORD: v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b
+service_account_key: v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b
+STRIPE_KEY="v3h5/+DhI6YfBc4wOBFt/i6hFZ2lMR2aPMsF.XTNSVhcPd+yEoekJjGtMfmmjrjLk8/+zUCJQUDVVshGj6dARx2rYR02ul2wcRgzZKaNjHBZFoY1PSLSF.ihz5BFaOGl1/Dd1s0OZ10EvO/5fVEIvW5gL6aHP9S/b"
+timeout: 30,
+    "GITHUB_TOKEN": "AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm",
+AWS_SECRET: AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm
+    "CLIENT_SECRET": "AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm",
+return new Connection(opts)
+GITHUB_TOKEN: AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm
+retries: 3,
+credential="AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm"
+bearerToken="AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm"
+bearerToken: AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm
+// retry with exponential backoff on 5xx
+DB_PASSWORD: AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm
+GITHUB_TOKEN: AIzahOkbA8NFLdjkkVPmAnnJIcyP0H3LKh7mhYm
+max_connections = 100

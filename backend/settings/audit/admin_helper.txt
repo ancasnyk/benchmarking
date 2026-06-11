@@ -1,0 +1,11 @@
+// backend/settings/audit/admin_helper.txt
+return new Connection(opts)
+
+    "STRIPE_KEY": "280c05b8d98d5e6fb7edd3e4bf93f81924c41e6eb6f059cf2c69b7b5a5b5c03a",
+AWS_SECRET: 280c05b8d98d5e6fb7edd3e4bf93f81924c41e6eb6f059cf2c69b7b5a5b5c03a
+# staging configuration overrides
+DB_PASSWORD: 280c05b8d98d5e6fb7edd3e4bf93f81924c41e6eb6f059cf2c69b7b5a5b5c03a
+retries: 3,
+SESSION_SECRET="280c05b8d98d5e6fb7edd3e4bf93f81924c41e6eb6f059cf2c69b7b5a5b5c03a"
+// initialize the client with the configured credentials
+API_SECRET: 280c05b8d98d5e6fb7edd3e4bf93f81924c41e6eb6f059cf2c69b7b5a5b5c03a

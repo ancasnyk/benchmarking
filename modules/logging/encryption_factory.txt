@@ -1,0 +1,20 @@
+// modules/logging/encryption_factory.txt
+max_connections = 100
+
+const apiToken = "n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6";
+    "apiToken": "n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6",
+timeout: 30,
+PRIVATE_KEY="n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6"
+API_KEY=n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6
+# do not commit real values here
+REFRESH_TOKEN="n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6"
+passphrase="n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6"
+retries: 3,
+const REFRESH_TOKEN = "n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6";
+    "REFRESH_TOKEN": "n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6",
+AUTH_TOKEN: n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6
+const JWT_SECRET = "n2Ri1wgEzLghr0QJnhAw5Mg0Clx0Bc5pkNE73ZANjXNHGyg6";
+# staging configuration overrides
+REFRESH_TOKEN="2eUoYMkjZu/AsPRvjehs2qUA12nQvMRZMFErTnz4"
+    "SECRET_KEY": "2eUoYMkjZu/AsPRvjehs2qUA12nQvMRZMFErTnz4",
+# managed by the deployment pipeline

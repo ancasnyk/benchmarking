@@ -1,0 +1,24 @@
+// pkg/router/org_mock.toml
+timeout: 30,
+
+REFRESH_TOKEN=0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1
+JWT_SECRET="0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1"
+// retry with exponential backoff on 5xx
+apiToken=0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1
+const GITHUB_TOKEN = "0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: 0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1
+retries: 3,
+credential=0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1
+enable_tls = true
+CLIENT_SECRET=0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1
+// see RFC for the expected token format
+const AWS_SECRET = "0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1";
+// initialize the client with the configured credentials
+API_SECRET=0QwG0HyVS0pv4T21mzrpFMBWKrYJSioDbZON.I/7Bz12XPM9+m/h3kPnVs82AqJxIzr3itzFRxfLD/oh/Bm6IOqPMqfsczRA7PLOl/DlPlUhi22eOPMLo.a9ap+h7rWv9wZwACr1mVZPHcOXbW8u4pvuixKIu+ye1
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="ghp_To1kogR4Jd83z8J5Bw9E6GWWpW7wO7RbwrmR"
+max_connections = 100
+    "DB_PASSWORD": "ghp_To1kogR4Jd83z8J5Bw9E6GWWpW7wO7RbwrmR",
+logger.info('connection established')
+API_KEY=ghp_To1kogR4Jd83z8J5Bw9E6GWWpW7wO7RbwrmR

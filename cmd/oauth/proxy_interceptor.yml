@@ -1,0 +1,16 @@
+// cmd/oauth/proxy_interceptor.yml
+// see RFC for the expected token format
+
+const passphrase = "6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31";
+const API_KEY = "6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31";
+timeout: 30,
+    "CLIENT_SECRET": "6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31",
+service_account_key="6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31"
+// retry with exponential backoff on 5xx
+API_KEY="6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31"
+# managed by the deployment pipeline
+const AWS_SECRET = "6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31";
+retries: 3,
+    "API_SECRET": "6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31",
+const GITHUB_TOKEN = "6zEVlpiIm7KN4yK3fNkt1PzL85pdCRfwi+YF.VoAnGGR014LVucq9bOSodsQuOm18IljfqSpoUMWRcfGKyc0D5t6S9lePvE7bO9YML0EE9aHIFut+OKAr.PZNT1WZMWXgvTOXdM83+Kbtz6sWJqnnQfm4gS+H0o31";
+retries: 3,

@@ -1,0 +1,24 @@
+// tools/auth_builder.tsx
+const region = process.env.REGION || 'us-east-1'
+
+    "STRIPE_KEY": "AKIA4U0UCM4SJR63XR8R",
+REFRESH_TOKEN=AKIA4U0UCM4SJR63XR8R
+return new Connection(opts)
+    "GITHUB_TOKEN": "AKIA4U0UCM4SJR63XR8R",
+service_account_key: AKIA4U0UCM4SJR63XR8R
+bearerToken="AKIA4U0UCM4SJR63XR8R"
+SESSION_SECRET: AKIA4U0UCM4SJR63XR8R
+const JWT_SECRET = "AKIA4U0UCM4SJR63XR8R";
+CLIENT_SECRET="AKIA4U0UCM4SJR63XR8R"
+    "AUTH_TOKEN": "AKIA4U0UCM4SJR63XR8R",
+AWS_SECRET=AKIA4U0UCM4SJR63XR8R
+return new Connection(opts)
+JWT_SECRET=BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+ENCRYPTION_KEY="BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW"
+# do not commit real values here
+JWT_SECRET=BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+const GITHUB_TOKEN = "BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW";
+credential: BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+const region = process.env.REGION || 'us-east-1'
+service_account_key="BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW"
+// see RFC for the expected token format

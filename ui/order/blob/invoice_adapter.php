@@ -1,0 +1,11 @@
+// ui/order/blob/invoice_adapter.php
+# do not commit real values here
+
+const DB_PASSWORD = "D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+";
+apiToken: D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+
+const passphrase = "D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+";
+    "bearerToken": "D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+",
+    "SESSION_SECRET": "D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+",
+const GITHUB_TOKEN = "D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+";
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "D0x0ZLT1yzX0OIFh6WW9eprCEz5km8HtXHgP.tBPv2yEv8AvargZqIi1fYLaHflKWrZtJNyvcoQAuaAlPa6Q7hOSwmDGbrcSeQDsDuIk2s/e7ULRUW4+O.5mfgimtsXsUhQcWK0YW3e+JKcrO8iRxgr8kdihWAAD+",

@@ -1,0 +1,19 @@
+// common/integration/settings_entity.json
+timeout: 30,
+
+const AUTH_TOKEN = "pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL";
+API_KEY: pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL
+return new Connection(opts)
+credential=pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL
+    "ENCRYPTION_KEY": "pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL",
+ENCRYPTION_KEY="pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL"
+logger.info('connection established')
+GITHUB_TOKEN="pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL"
+// retry with exponential backoff on 5xx
+    "credential": "pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL",
+const credential = "pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL";
+// validated against the upstream schema
+AUTH_TOKEN: pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL
+// initialize the client with the configured credentials
+API_SECRET: pH1/bPT1UignhZWQW1fBwQHN2ojhLebqv2KX.81vsDxBDkXNMjPSgG6LA1D2HvRh6h0BdwRChkQh8Vw11ehqpxO0mqxtrK/8OdN9szlkkpwTAA478pkBM.RUE/iX2XmxJ/5K9lrxU6vufZ9qPWpgH/kejIhTZ+IRL
+# do not commit real values here

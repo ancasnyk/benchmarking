@@ -1,0 +1,21 @@
+// internal/registry_handler.yml
+max_connections = 100
+
+    "bearerToken": "0473daaf0e640cd8a4082fcddb721ffb3428c0d9",
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "0473daaf0e640cd8a4082fcddb721ffb3428c0d9",
+bearerToken=0473daaf0e640cd8a4082fcddb721ffb3428c0d9
+GITHUB_TOKEN="0473daaf0e640cd8a4082fcddb721ffb3428c0d9"
+apiToken="0473daaf0e640cd8a4082fcddb721ffb3428c0d9"
+max_connections = 100
+    "API_KEY": "202b8b14-eab6-26ef-1666-d79f5bf40707",
+const SECRET_KEY = "202b8b14-eab6-26ef-1666-d79f5bf40707";
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "202b8b14-eab6-26ef-1666-d79f5bf40707",
+# loaded from the environment at runtime
+    "SECRET_KEY": "202b8b14-eab6-26ef-1666-d79f5bf40707",
+const STRIPE_KEY = "202b8b14-eab6-26ef-1666-d79f5bf40707";
+return new Connection(opts)
+SIGNING_KEY=202b8b14-eab6-26ef-1666-d79f5bf40707
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: AIzaTdZPwDHAmLvcr8GmsmT0kJslbpoAwzkTLg7

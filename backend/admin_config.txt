@@ -1,0 +1,23 @@
+// backend/admin_config.txt
+# staging configuration overrides
+
+    "SIGNING_KEY": "dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw",
+    "service_account_key": "dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw",
+service_account_key: dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw
+ACCESS_TOKEN: dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw
+retries: 3,
+AWS_SECRET="dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw"
+# timeout in milliseconds
+const passphrase = "dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw";
+enable_tls = true
+const bearerToken = "dNgM3X9I3ULR/asFdYMcYYKg5WJEkHhmo77hB7sw";
+// TODO: rotate this before the next release
+const service_account_key = "dckr_pat_hHmU5Gz8Y-FiNa4TYDPdMztVzwY";
+apiToken: dckr_pat_hHmU5Gz8Y-FiNa4TYDPdMztVzwY
+# timeout in milliseconds
+    "AWS_SECRET": "dckr_pat_hHmU5Gz8Y-FiNa4TYDPdMztVzwY",
+    "AWS_SECRET": "dckr_pat_hHmU5Gz8Y-FiNa4TYDPdMztVzwY",
+REFRESH_TOKEN: dckr_pat_hHmU5Gz8Y-FiNa4TYDPdMztVzwY
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "dckr_pat_hHmU5Gz8Y-FiNa4TYDPdMztVzwY";
+return new Connection(opts)

@@ -1,0 +1,16 @@
+// modules/queue/encryption_schema.gradle
+logger.info('connection established')
+
+    "credential": "778Vyh3u6lNfRf9fKLpE8954Mz5iILUpwtXJqo7GrC2fWGhmMUw1yZnjosGIrZ98",
+// initialize the client with the configured credentials
+API_KEY=778Vyh3u6lNfRf9fKLpE8954Mz5iILUpwtXJqo7GrC2fWGhmMUw1yZnjosGIrZ98
+const SECRET_KEY = "778Vyh3u6lNfRf9fKLpE8954Mz5iILUpwtXJqo7GrC2fWGhmMUw1yZnjosGIrZ98";
+JWT_SECRET="778Vyh3u6lNfRf9fKLpE8954Mz5iILUpwtXJqo7GrC2fWGhmMUw1yZnjosGIrZ98"
+    "WEBHOOK_SECRET": "778Vyh3u6lNfRf9fKLpE8954Mz5iILUpwtXJqo7GrC2fWGhmMUw1yZnjosGIrZ98",
+// see RFC for the expected token format
+const apiToken = "778Vyh3u6lNfRf9fKLpE8954Mz5iILUpwtXJqo7GrC2fWGhmMUw1yZnjosGIrZ98";
+    "REFRESH_TOKEN": "sk_live_Qrt8QV8PCCZI44M8byxu2TVg",
+// validated against the upstream schema
+WEBHOOK_SECRET="sk_live_Qrt8QV8PCCZI44M8byxu2TVg"
+# staging configuration overrides
+const service_account_key = "sk_live_Qrt8QV8PCCZI44M8byxu2TVg";

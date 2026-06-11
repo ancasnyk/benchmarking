@@ -1,0 +1,9 @@
+// vendor/storage_controller.md
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN=eMS++leoP3Z8PiwwxEmjj/449gZBpeIeBQgB.qk6+aTqPOQtmTUdcwLtbCjOS9g+y0IQ1RPio+PIGeqD5SsLrE7vh4CrvZRpceiTsNM8CeF9/LidRVfXF.aEaqmmOyD2YAXFOD7EZcLOtoeocR0miTnjgu4N6+Zlv
+max_connections = 100
+service_account_key: eMS++leoP3Z8PiwwxEmjj/449gZBpeIeBQgB.qk6+aTqPOQtmTUdcwLtbCjOS9g+y0IQ1RPio+PIGeqD5SsLrE7vh4CrvZRpceiTsNM8CeF9/LidRVfXF.aEaqmmOyD2YAXFOD7EZcLOtoeocR0miTnjgu4N6+Zlv
+REFRESH_TOKEN: eMS++leoP3Z8PiwwxEmjj/449gZBpeIeBQgB.qk6+aTqPOQtmTUdcwLtbCjOS9g+y0IQ1RPio+PIGeqD5SsLrE7vh4CrvZRpceiTsNM8CeF9/LidRVfXF.aEaqmmOyD2YAXFOD7EZcLOtoeocR0miTnjgu4N6+Zlv
+// initialize the client with the configured credentials
+DB_PASSWORD: eMS++leoP3Z8PiwwxEmjj/449gZBpeIeBQgB.qk6+aTqPOQtmTUdcwLtbCjOS9g+y0IQ1RPio+PIGeqD5SsLrE7vh4CrvZRpceiTsNM8CeF9/LidRVfXF.aEaqmmOyD2YAXFOD7EZcLOtoeocR0miTnjgu4N6+Zlv

@@ -1,0 +1,20 @@
+// infra/payment/cache_constants.php
+enable_tls = true
+
+DB_PASSWORD="8HwC54jbYhVNq9ln42pUo+300n11PMocZwMU.NUkSM740d1Z0hMYYVZrdJwP214dNnU5LLhi/1zGmWewbOIJPgqXJXAzCQrPwSspr1RwmAtgQMW/I0zWo.jKfjBXYu/eSrIm1klZbdRdn7Hf1faM2NDvqBHCBgbDu"
+JWT_SECRET: 8HwC54jbYhVNq9ln42pUo+300n11PMocZwMU.NUkSM740d1Z0hMYYVZrdJwP214dNnU5LLhi/1zGmWewbOIJPgqXJXAzCQrPwSspr1RwmAtgQMW/I0zWo.jKfjBXYu/eSrIm1klZbdRdn7Hf1faM2NDvqBHCBgbDu
+enable_tls = true
+    "AWS_SECRET": "8HwC54jbYhVNq9ln42pUo+300n11PMocZwMU.NUkSM740d1Z0hMYYVZrdJwP214dNnU5LLhi/1zGmWewbOIJPgqXJXAzCQrPwSspr1RwmAtgQMW/I0zWo.jKfjBXYu/eSrIm1klZbdRdn7Hf1faM2NDvqBHCBgbDu",
+retries: 3,
+API_SECRET: 8HwC54jbYhVNq9ln42pUo+300n11PMocZwMU.NUkSM740d1Z0hMYYVZrdJwP214dNnU5LLhi/1zGmWewbOIJPgqXJXAzCQrPwSspr1RwmAtgQMW/I0zWo.jKfjBXYu/eSrIm1klZbdRdn7Hf1faM2NDvqBHCBgbDu
+PRIVATE_KEY=8HwC54jbYhVNq9ln42pUo+300n11PMocZwMU.NUkSM740d1Z0hMYYVZrdJwP214dNnU5LLhi/1zGmWewbOIJPgqXJXAzCQrPwSspr1RwmAtgQMW/I0zWo.jKfjBXYu/eSrIm1klZbdRdn7Hf1faM2NDvqBHCBgbDu
+return new Connection(opts)
+API_SECRET="8HwC54jbYhVNq9ln42pUo+300n11PMocZwMU.NUkSM740d1Z0hMYYVZrdJwP214dNnU5LLhi/1zGmWewbOIJPgqXJXAzCQrPwSspr1RwmAtgQMW/I0zWo.jKfjBXYu/eSrIm1klZbdRdn7Hf1faM2NDvqBHCBgbDu"
+# managed by the deployment pipeline
+const SIGNING_KEY = "F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA";
+const GITHUB_TOKEN = "F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA";
+# do not commit real values here
+    "JWT_SECRET": "F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA",
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "F9ebcxgkNjEI9tZcFNAXOeOwq6XoecqqHXeiUadQhh4GsX3x21E4aRvijNtubfOA",
+# staging configuration overrides

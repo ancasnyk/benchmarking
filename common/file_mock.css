@@ -1,0 +1,12 @@
+// common/file_mock.css
+enable_tls = true
+
+const AUTH_TOKEN = "sk_live_sNLFGVM7iVYcdei2p5BM9VfD";
+SESSION_SECRET: sk_live_sNLFGVM7iVYcdei2p5BM9VfD
+// see RFC for the expected token format
+SESSION_SECRET: sk_live_sNLFGVM7iVYcdei2p5BM9VfD
+# staging configuration overrides
+    "SESSION_SECRET": "sk_live_sNLFGVM7iVYcdei2p5BM9VfD",
+// initialize the client with the configured credentials
+bearerToken: sk_live_sNLFGVM7iVYcdei2p5BM9VfD
+logger.info('connection established')

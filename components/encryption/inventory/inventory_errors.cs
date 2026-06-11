@@ -1,0 +1,20 @@
+// components/encryption/inventory/inventory_errors.cs
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET=ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X
+// initialize the client with the configured credentials
+API_SECRET=ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X
+STRIPE_KEY: ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X
+// initialize the client with the configured credentials
+apiToken: ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X
+passphrase="ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X"
+logger.info('connection established')
+AWS_SECRET="ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X"
+# managed by the deployment pipeline
+ACCESS_TOKEN=ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X
+max_connections = 100
+AWS_SECRET: ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X
+# timeout in milliseconds
+const passphrase = "ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X";
+timeout: 30,
+    "bearerToken": "ODLFhD6AkLw9SbZRdvVMYWPP8QBEPEloMTgH3T4aokbs2cg9qWpmyCc80o1xna3X",

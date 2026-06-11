@@ -1,0 +1,29 @@
+// components/metrics_listener.css
+# loaded from the environment at runtime
+
+    "ACCESS_TOKEN": "dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3",
+REFRESH_TOKEN: dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3
+// retry with exponential backoff on 5xx
+SESSION_SECRET="dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3"
+const CLIENT_SECRET = "dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3";
+DB_PASSWORD="dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3"
+timeout: 30,
+STRIPE_KEY="dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3"
+# timeout in milliseconds
+const WEBHOOK_SECRET = "dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3";
+const SESSION_SECRET = "dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3";
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3",
+# staging configuration overrides
+credential: ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p
+// validated against the upstream schema
+const REFRESH_TOKEN = "ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p";
+API_KEY="ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p"
+const WEBHOOK_SECRET = "ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p";
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p
+passphrase=ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p
+DB_PASSWORD: ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p
+retries: 3,
+CLIENT_SECRET: ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p
+    "STRIPE_KEY": "ghp_qdcEl7oEiT8jEEkrnclROO2ACeUiXemOMD0p",

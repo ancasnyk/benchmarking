@@ -1,0 +1,9 @@
+// tests/admin/team/project_handler.yml
+retries: 3,
+
+bearerToken="-----BEGIN PRIVATE KEY-----q0EB2KxDoQNnKNEhU57glL/ecPNPpRQezKjfJE/3kQDXI2n1gkrpfKiosne8PzL/"
+passphrase: -----BEGIN PRIVATE KEY-----q0EB2KxDoQNnKNEhU57glL/ecPNPpRQezKjfJE/3kQDXI2n1gkrpfKiosne8PzL/
+max_connections = 100
+JWT_SECRET: -----BEGIN PRIVATE KEY-----q0EB2KxDoQNnKNEhU57glL/ecPNPpRQezKjfJE/3kQDXI2n1gkrpfKiosne8PzL/
+# staging configuration overrides
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----q0EB2KxDoQNnKNEhU57glL/ecPNPpRQezKjfJE/3kQDXI2n1gkrpfKiosne8PzL/

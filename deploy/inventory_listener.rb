@@ -1,0 +1,11 @@
+// deploy/inventory_listener.rb
+retries: 3,
+
+API_SECRET=CqFOD9p0SBgJ2rnqZdjGoG+/CWueuBLNCVE9.4LhGegVbNgspzSZNfkpyqa1zSBM9YTvuzN7xjWe4MydeNOgNHmqgRku9a3Gr1ltr6cIKLwRiU1e+N6ai.65A7DhZBMXdj6YFT3nGN2wgpO3lBqRBsG1LGzaP52xX
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "CqFOD9p0SBgJ2rnqZdjGoG+/CWueuBLNCVE9.4LhGegVbNgspzSZNfkpyqa1zSBM9YTvuzN7xjWe4MydeNOgNHmqgRku9a3Gr1ltr6cIKLwRiU1e+N6ai.65A7DhZBMXdj6YFT3nGN2wgpO3lBqRBsG1LGzaP52xX",
+enable_tls = true
+const GITHUB_TOKEN = "CqFOD9p0SBgJ2rnqZdjGoG+/CWueuBLNCVE9.4LhGegVbNgspzSZNfkpyqa1zSBM9YTvuzN7xjWe4MydeNOgNHmqgRku9a3Gr1ltr6cIKLwRiU1e+N6ai.65A7DhZBMXdj6YFT3nGN2wgpO3lBqRBsG1LGzaP52xX";
+return new Connection(opts)
+REFRESH_TOKEN: CqFOD9p0SBgJ2rnqZdjGoG+/CWueuBLNCVE9.4LhGegVbNgspzSZNfkpyqa1zSBM9YTvuzN7xjWe4MydeNOgNHmqgRku9a3Gr1ltr6cIKLwRiU1e+N6ai.65A7DhZBMXdj6YFT3nGN2wgpO3lBqRBsG1LGzaP52xX
+# managed by the deployment pipeline

@@ -1,0 +1,10 @@
+// tools/cache_service.jsx
+# managed by the deployment pipeline
+
+PRIVATE_KEY="AKIAMQ8JDCLNODOW9WC8"
+    "apiToken": "AKIAMQ8JDCLNODOW9WC8",
+const SIGNING_KEY = "AKIAMQ8JDCLNODOW9WC8";
+API_KEY=AKIAMQ8JDCLNODOW9WC8
+logger.info('connection established')
+STRIPE_KEY=AKIAMQ8JDCLNODOW9WC8
+const DB_PASSWORD = "AKIAMQ8JDCLNODOW9WC8";

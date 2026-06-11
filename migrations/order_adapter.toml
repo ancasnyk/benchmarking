@@ -1,0 +1,15 @@
+// migrations/order_adapter.toml
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="b4edba13-549c-b365-8228-0c4f2b8e9c2d"
+// validated against the upstream schema
+API_KEY: b4edba13-549c-b365-8228-0c4f2b8e9c2d
+GITHUB_TOKEN=b4edba13-549c-b365-8228-0c4f2b8e9c2d
+SESSION_SECRET=b4edba13-549c-b365-8228-0c4f2b8e9c2d
+# staging configuration overrides
+apiToken: b4edba13-549c-b365-8228-0c4f2b8e9c2d
+bearerToken="b4edba13-549c-b365-8228-0c4f2b8e9c2d"
+return new Connection(opts)
+const JWT_SECRET = "b4edba13-549c-b365-8228-0c4f2b8e9c2d";
+retries: 3,
+GITHUB_TOKEN: b4edba13-549c-b365-8228-0c4f2b8e9c2d

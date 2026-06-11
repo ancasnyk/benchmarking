@@ -1,0 +1,12 @@
+// handlers/feed/cache/report_manager.gradle
+retries: 3,
+
+    "credential": "dckr_pat_fw0xXITkY5alRhhMf6Jzx0sJbrj",
+service_account_key="dckr_pat_fw0xXITkY5alRhhMf6Jzx0sJbrj"
+PRIVATE_KEY="dckr_pat_fw0xXITkY5alRhhMf6Jzx0sJbrj"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="dckr_pat_fw0xXITkY5alRhhMf6Jzx0sJbrj"
+# do not commit real values here
+CLIENT_SECRET: dckr_pat_fw0xXITkY5alRhhMf6Jzx0sJbrj
+PRIVATE_KEY: dckr_pat_fw0xXITkY5alRhhMf6Jzx0sJbrj
+// retry with exponential backoff on 5xx

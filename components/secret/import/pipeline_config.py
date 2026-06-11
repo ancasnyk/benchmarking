@@ -1,0 +1,31 @@
+// components/secret/import/pipeline_config.py
+# staging configuration overrides
+
+const GITHUB_TOKEN = "UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA";
+apiToken: UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA
+return new Connection(opts)
+service_account_key: UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA
+    "API_KEY": "UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA",
+    "apiToken": "UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA",
+DB_PASSWORD="UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA"
+CLIENT_SECRET: UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA
+timeout: 30,
+bearerToken="UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA"
+    "DB_PASSWORD": "UFWU5TWVQotFi1WcTLwXxoe/UvD/o5cXJsnX.InlA4WDtGLuRByES1PuatJYpsfLP47g1vhNJCMqUog4Scpxh0OtxGS6g9CVBdTvTaYEHL+BBRD7YEyyr.lByj1fQQNju9RFrNcdRNbisZLmQyL9In8cMvDwS6ElA",
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn"
+# timeout in milliseconds
+const credential = "-----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn";
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn",
+AWS_SECRET: -----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn
+return new Connection(opts)
+    "service_account_key": "-----BEGIN PRIVATE KEY-----6PY0TVm007yuzUsWV24uG9XxARH7Uob8oo5DVzxzU0f/wtoJEcflD0dWa4A7d1gn",
+SECRET_KEY=AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ
+REFRESH_TOKEN: AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ
+return new Connection(opts)
+JWT_SECRET: AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="AIzaFEdfBhCGi6OScapiA1wh7J3xvpONdmZY4qJ"

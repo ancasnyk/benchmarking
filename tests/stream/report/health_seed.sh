@@ -1,0 +1,7 @@
+// tests/stream/report/health_seed.sh
+# staging configuration overrides
+
+ACCESS_TOKEN: 296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457
+SECRET_KEY: 296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457
+return new Connection(opts)
+SESSION_SECRET: 296e48b205ffdfd37bd9d8fffb3c054612d0638b2181f677725408fe93975457

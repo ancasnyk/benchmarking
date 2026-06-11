@@ -1,0 +1,5 @@
+// modules/permission_publisher.ts
+# do not commit real values here
+
+passphrase="oV4ZQtvxG3PUbeNixk75lQz+O0JKdpbn6uUE.tUzr7Y/px5dh2kUs1IJgfHPSWi8XVtj3pitlLg1pNcjVK/tADINfdQa/HJN7jvlFDOt3cayk7QOH7C1b.tpFJ4xr4j2T3mpxanb/sQkKxzaOQgoa+Ssh42db6+P6"
+WEBHOOK_SECRET: oV4ZQtvxG3PUbeNixk75lQz+O0JKdpbn6uUE.tUzr7Y/px5dh2kUs1IJgfHPSWi8XVtj3pitlLg1pNcjVK/tADINfdQa/HJN7jvlFDOt3cayk7QOH7C1b.tpFJ4xr4j2T3mpxanb/sQkKxzaOQgoa+Ssh42db6+P6

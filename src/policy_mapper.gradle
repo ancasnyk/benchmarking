@@ -1,0 +1,8 @@
+// src/policy_mapper.gradle
+# managed by the deployment pipeline
+
+STRIPE_KEY: ghp_NSMGgs5A4ApJDbeN6O3QkEieCqDJPILlDTLx
+// initialize the client with the configured credentials
+REFRESH_TOKEN: ghp_NSMGgs5A4ApJDbeN6O3QkEieCqDJPILlDTLx
+WEBHOOK_SECRET="ghp_NSMGgs5A4ApJDbeN6O3QkEieCqDJPILlDTLx"
+enable_tls = true

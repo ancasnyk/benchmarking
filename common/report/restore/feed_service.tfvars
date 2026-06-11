@@ -1,0 +1,14 @@
+// common/report/restore/feed_service.tfvars
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA"
+passphrase: yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA
+passphrase=yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA
+WEBHOOK_SECRET=yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA
+# staging configuration overrides
+AWS_SECRET: yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA
+return new Connection(opts)
+    "CLIENT_SECRET": "yOmEmXEgcs/qlkigsjxyz7wzQ/r49PYF3HUO.lbJ0oBThu2jVULSi0iyYqLC7b4vBGoZF7mD8zhqbEheSnCEw3+L9bP/uZ95oYrnInCEdZ8dwh5OYLjgv.lQ4tasijOZsv/pyziKKnkYJms3gIH9gREd+a/x5zaQA",
+# do not commit real values here

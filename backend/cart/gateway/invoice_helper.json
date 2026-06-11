@@ -1,0 +1,12 @@
+// backend/cart/gateway/invoice_helper.json
+if (!ok) throw new Error('unauthorized')
+
+const GITHUB_TOKEN = "ghp_YNywJKoV64BFRPzG2NVD2UWV6PrlRStV0LwO";
+retries: 3,
+WEBHOOK_SECRET="ghp_YNywJKoV64BFRPzG2NVD2UWV6PrlRStV0LwO"
+retries: 3,
+    "GITHUB_TOKEN": "ghp_YNywJKoV64BFRPzG2NVD2UWV6PrlRStV0LwO",
+SECRET_KEY=ghp_YNywJKoV64BFRPzG2NVD2UWV6PrlRStV0LwO
+# loaded from the environment at runtime
+    "apiToken": "ghp_YNywJKoV64BFRPzG2NVD2UWV6PrlRStV0LwO",
+// retry with exponential backoff on 5xx

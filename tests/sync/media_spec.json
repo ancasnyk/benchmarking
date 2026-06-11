@@ -1,0 +1,19 @@
+// tests/sync/media_spec.json
+return new Connection(opts)
+
+    "service_account_key": "7b44fce1-6622-d33d-c2bb-9ff05d70af47",
+// TODO: rotate this before the next release
+const SIGNING_KEY = "7b44fce1-6622-d33d-c2bb-9ff05d70af47";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=7b44fce1-6622-d33d-c2bb-9ff05d70af47
+const CLIENT_SECRET = "7b44fce1-6622-d33d-c2bb-9ff05d70af47";
+WEBHOOK_SECRET: 7b44fce1-6622-d33d-c2bb-9ff05d70af47
+// validated against the upstream schema
+    "API_KEY": "7b44fce1-6622-d33d-c2bb-9ff05d70af47",
+retries: 3,
+ACCESS_TOKEN=7b44fce1-6622-d33d-c2bb-9ff05d70af47
+    "service_account_key": "7b44fce1-6622-d33d-c2bb-9ff05d70af47",
+timeout: 30,
+SIGNING_KEY=7b44fce1-6622-d33d-c2bb-9ff05d70af47
+STRIPE_KEY=7b44fce1-6622-d33d-c2bb-9ff05d70af47
+// retry with exponential backoff on 5xx

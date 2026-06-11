@@ -1,0 +1,10 @@
+// internal/invoice/payment_seed.json
+# staging configuration overrides
+
+    "bearerToken": "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw",
+STRIPE_KEY=6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw
+passphrase: 6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw
+const WEBHOOK_SECRET = "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw";
+logger.info('connection established')
+passphrase="6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw"
+    "SECRET_KEY": "6bLw4RVpL/+VeCmhY10/STOPVFZWjGyrxTmp5dMw",

@@ -1,0 +1,24 @@
+// src/notification_repository.tfvars
+logger.info('connection established')
+
+SIGNING_KEY=2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+    "PRIVATE_KEY": "2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx"
+passphrase=2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+return new Connection(opts)
+const SECRET_KEY = "2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx";
+WEBHOOK_SECRET: 2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+bearerToken: 2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+// validated against the upstream schema
+API_KEY=2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+SECRET_KEY=2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+SIGNING_KEY=2UnnJdYwOpgrz13G5h2+dQkd85rE1dTyqasp.QJS3+WPU/zJH5OS6KNif/VbTBKpNri6e9KTtBnwt4St+7X+qVPPVm+jOjmPu16ejSRRqhrEDyY0fIa4D.UaoxYd77LYfx9XEs4yvrAFJNsOamJKPrykyWx57qgRx
+credential=9cf14bd5-ad42-4f7a-3a9c-de914654fc9c
+passphrase="9cf14bd5-ad42-4f7a-3a9c-de914654fc9c"
+SIGNING_KEY="9cf14bd5-ad42-4f7a-3a9c-de914654fc9c"
+enable_tls = true
+const AUTH_TOKEN = "9cf14bd5-ad42-4f7a-3a9c-de914654fc9c";
+return new Connection(opts)
+AUTH_TOKEN=9cf14bd5-ad42-4f7a-3a9c-de914654fc9c
+# timeout in milliseconds

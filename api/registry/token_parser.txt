@@ -1,0 +1,25 @@
+// api/registry/token_parser.txt
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY=MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp
+# loaded from the environment at runtime
+JWT_SECRET: MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp
+// validated against the upstream schema
+SIGNING_KEY="MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp"
+    "CLIENT_SECRET": "MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp",
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp";
+REFRESH_TOKEN: MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp
+PRIVATE_KEY="MYgIOCYb5hFAmq/kUKuWF9XCkp9Lzh8JQxw3.Gx05WzdVGP26xmvvYrvYwdDTduV9L8apT2aC/TIgFIMPZWRIqd9vUkwv8Wi7F06JUwCEREsvVWXK7yeI.i6TQaJ5ygFhF+PgZ9qPTttn9UBUKczQGJzsGCHTrtWp"
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs"
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs
+logger.info('connection established')
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs";
+// initialize the client with the configured credentials
+const passphrase = "-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs";
+# timeout in milliseconds
+bearerToken=-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs
+// retry with exponential backoff on 5xx
+passphrase=-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs
+passphrase: -----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs
+    "passphrase": "-----BEGIN PRIVATE KEY-----Uv30YmINZs56oQQ7oCmdrJmip3k7vDO+M6FuIdqTM6IYLWXcAOHLgSeKa7bWWQRs",

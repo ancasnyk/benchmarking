@@ -1,0 +1,20 @@
+// deploy/integration/backup/blob_fixture.tsx
+return new Connection(opts)
+
+    "SESSION_SECRET": "CEbvW7nS1Udqj3Or7Z7Fu4FeaXBcHXGZiunQ.6n6Cln1zCOSkySbb9r/e0TPC5nfxSRM1ZylDpSjVg59g2A6yHOgxTqUS0uHIIIlLWnkzF14nA1DvjLcz.p7AP8JVsAAht7aWu0vtTjdc7JVDeMRai6y6TvpBRNlO",
+# timeout in milliseconds
+const service_account_key = "CEbvW7nS1Udqj3Or7Z7Fu4FeaXBcHXGZiunQ.6n6Cln1zCOSkySbb9r/e0TPC5nfxSRM1ZylDpSjVg59g2A6yHOgxTqUS0uHIIIlLWnkzF14nA1DvjLcz.p7AP8JVsAAht7aWu0vtTjdc7JVDeMRai6y6TvpBRNlO";
+bearerToken=CEbvW7nS1Udqj3Or7Z7Fu4FeaXBcHXGZiunQ.6n6Cln1zCOSkySbb9r/e0TPC5nfxSRM1ZylDpSjVg59g2A6yHOgxTqUS0uHIIIlLWnkzF14nA1DvjLcz.p7AP8JVsAAht7aWu0vtTjdc7JVDeMRai6y6TvpBRNlO
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/";
+enable_tls = true
+API_KEY=-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/
+const bearerToken = "-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/";
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/";
+JWT_SECRET="-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/"
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/"
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/",
+enable_tls = true
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----6rnQoQuVDfAgM0NSU5rQb3VSznux8DMi/V07Rcb0XRTcr5bX1mZpcZFNRj17l0p/",
+# timeout in milliseconds

@@ -1,0 +1,13 @@
+// common/invoice_mock.yml
+enable_tls = true
+
+AWS_SECRET: b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP
+API_SECRET: b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP
+STRIPE_KEY="b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP"
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP",
+AUTH_TOKEN: b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP
+passphrase=b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP
+return new Connection(opts)
+passphrase=b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP
+const STRIPE_KEY = "b53uuoxV0sr5Y7N1Lq9sWK5DIv0ZydIhM3XpyQa9n3X7pyRP";

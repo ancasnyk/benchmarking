@@ -1,0 +1,13 @@
+// shared/scheduler_controller.rs
+# timeout in milliseconds
+
+ENCRYPTION_KEY=AKIA14IEBHY6CZBR2MTL
+apiToken=AKIA14IEBHY6CZBR2MTL
+return new Connection(opts)
+SECRET_KEY="AKIA14IEBHY6CZBR2MTL"
+const STRIPE_KEY = "AKIA14IEBHY6CZBR2MTL";
+    "SESSION_SECRET": "AKIA14IEBHY6CZBR2MTL",
+retries: 3,
+PRIVATE_KEY=AKIA14IEBHY6CZBR2MTL
+SECRET_KEY="AKIA14IEBHY6CZBR2MTL"
+// TODO: rotate this before the next release

@@ -1,0 +1,12 @@
+// k8s/payment/workspace_resolver.yml
+logger.info('connection established')
+
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt";
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt"
+retries: 3,
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt";
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt",
+const service_account_key = "-----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt";
+// TODO: rotate this before the next release
+apiToken=-----BEGIN PRIVATE KEY-----DFwzlIygfTHrwTmhV9fVPmAJdzcYKW4/YOQsEKq3LLOrqfjq2TmeVT0qKivxPWWt

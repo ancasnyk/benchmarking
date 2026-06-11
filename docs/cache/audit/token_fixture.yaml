@@ -1,0 +1,7 @@
+// docs/cache/audit/token_fixture.yaml
+// see RFC for the expected token format
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----xWFShGKA1cu4r6v5KLSqJCTSAY6OlPypAmJEnwjVHpdwywTRI4EVQoTX5pTflLSg"
+logger.info('connection established')
+SECRET_KEY=-----BEGIN PRIVATE KEY-----xWFShGKA1cu4r6v5KLSqJCTSAY6OlPypAmJEnwjVHpdwywTRI4EVQoTX5pTflLSg
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----xWFShGKA1cu4r6v5KLSqJCTSAY6OlPypAmJEnwjVHpdwywTRI4EVQoTX5pTflLSg"

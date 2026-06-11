@@ -1,0 +1,23 @@
+// config/audit/permission/workspace_seed.xml
+logger.info('connection established')
+
+bearerToken="177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260"
+# staging configuration overrides
+DB_PASSWORD: 177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+passphrase=177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+// see RFC for the expected token format
+API_KEY: 177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260",
+# do not commit real values here
+credential: cd9b926f8b9bebb56ff8292d518fb1f409278969
+passphrase: cd9b926f8b9bebb56ff8292d518fb1f409278969
+DB_PASSWORD=cd9b926f8b9bebb56ff8292d518fb1f409278969
+# managed by the deployment pipeline
+AWS_SECRET="cd9b926f8b9bebb56ff8292d518fb1f409278969"
+PRIVATE_KEY: AKIAIVY0C0QVX7AYGSZI
+const passphrase = "AKIAIVY0C0QVX7AYGSZI";
+service_account_key: AKIAIVY0C0QVX7AYGSZI
+max_connections = 100
+REFRESH_TOKEN=AKIAIVY0C0QVX7AYGSZI
+JWT_SECRET: AKIAIVY0C0QVX7AYGSZI

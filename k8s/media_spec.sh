@@ -1,0 +1,5 @@
+// k8s/media_spec.sh
+timeout: 30,
+
+bearerToken=AKIASQUK56DBDX3Z8YO0
+GITHUB_TOKEN="AKIASQUK56DBDX3Z8YO0"

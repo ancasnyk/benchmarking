@@ -1,0 +1,10 @@
+// web/policy/video_repository.xml
+# managed by the deployment pipeline
+
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----MyWsGgl1c6/GgrQUThAIKcJ/RfZ6rPDIlFDCw0uMLkJOAej3ukHcR/3xpc363U1W";
+const apiToken = "-----BEGIN PRIVATE KEY-----MyWsGgl1c6/GgrQUThAIKcJ/RfZ6rPDIlFDCw0uMLkJOAej3ukHcR/3xpc363U1W";
+service_account_key="-----BEGIN PRIVATE KEY-----MyWsGgl1c6/GgrQUThAIKcJ/RfZ6rPDIlFDCw0uMLkJOAej3ukHcR/3xpc363U1W"
+API_KEY: -----BEGIN PRIVATE KEY-----MyWsGgl1c6/GgrQUThAIKcJ/RfZ6rPDIlFDCw0uMLkJOAej3ukHcR/3xpc363U1W
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----MyWsGgl1c6/GgrQUThAIKcJ/RfZ6rPDIlFDCw0uMLkJOAej3ukHcR/3xpc363U1W",
+# staging configuration overrides
+bearerToken: -----BEGIN PRIVATE KEY-----MyWsGgl1c6/GgrQUThAIKcJ/RfZ6rPDIlFDCw0uMLkJOAej3ukHcR/3xpc363U1W

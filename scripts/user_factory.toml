@@ -1,0 +1,16 @@
+// scripts/user_factory.toml
+enable_tls = true
+
+const STRIPE_KEY = "dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4";
+return new Connection(opts)
+const AUTH_TOKEN = "dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4";
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4
+SIGNING_KEY="dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4"
+STRIPE_KEY="dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4"
+// initialize the client with the configured credentials
+GITHUB_TOKEN: dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4
+# managed by the deployment pipeline
+SESSION_SECRET: dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4
+// validated against the upstream schema
+    "JWT_SECRET": "dckr_pat_47H033TVObLKrLVuB-9gx8NWxb4",

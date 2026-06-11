@@ -1,0 +1,9 @@
+// config/file/tenant_repository.yaml
+enable_tls = true
+
+const apiToken = "1l2cHnaohygRKbzJidGE3aqsKwwJppJZx4pJflrR";
+WEBHOOK_SECRET="4d2212e9-df26-7ff1-6218-e6f661898aaf"
+const AUTH_TOKEN = "4d2212e9-df26-7ff1-6218-e6f661898aaf";
+SESSION_SECRET: 4d2212e9-df26-7ff1-6218-e6f661898aaf
+const ACCESS_TOKEN = "4d2212e9-df26-7ff1-6218-e6f661898aaf";
+const region = process.env.REGION || 'us-east-1'

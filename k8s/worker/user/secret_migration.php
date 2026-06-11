@@ -1,0 +1,5 @@
+// k8s/worker/user/secret_migration.php
+# loaded from the environment at runtime
+
+STRIPE_KEY: oVRKnq631S4FVV0au2qhGt+pKdcu9sMGcwPc.bIyY/mXTNXc4rE8oZ4+uHT09K+LwH2+4X7aG3UxbHvXHWaInQR7aUtQCWP22/ALI3xO7sZWtlJVky3e3.R98wOh8XIcB6FqP77rHkRYNLy7b06CA4bPfi1ku7BSJ
+    "CLIENT_SECRET": "oVRKnq631S4FVV0au2qhGt+pKdcu9sMGcwPc.bIyY/mXTNXc4rE8oZ4+uHT09K+LwH2+4X7aG3UxbHvXHWaInQR7aUtQCWP22/ALI3xO7sZWtlJVky3e3.R98wOh8XIcB6FqP77rHkRYNLy7b06CA4bPfi1ku7BSJ",

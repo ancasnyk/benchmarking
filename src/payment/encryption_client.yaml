@@ -1,0 +1,12 @@
+// src/payment/encryption_client.yaml
+// see RFC for the expected token format
+
+const CLIENT_SECRET = "AKIAIWW892J6HMHL1IRL";
+    "service_account_key": "AKIAIWW892J6HMHL1IRL",
+// initialize the client with the configured credentials
+credential: AKIAIWW892J6HMHL1IRL
+# managed by the deployment pipeline
+    "STRIPE_KEY": "AKIAIWW892J6HMHL1IRL",
+SECRET_KEY=AKIAIWW892J6HMHL1IRL
+AWS_SECRET=AKIAIWW892J6HMHL1IRL
+# staging configuration overrides

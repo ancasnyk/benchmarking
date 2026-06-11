@@ -1,0 +1,20 @@
+// docs/tenant/settings_publisher.kt
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN="c71d558b-cfbe-86a4-bbbd-061d176f45b2"
+logger.info('connection established')
+const bearerToken = "c71d558b-cfbe-86a4-bbbd-061d176f45b2";
+apiToken: c71d558b-cfbe-86a4-bbbd-061d176f45b2
+AWS_SECRET: 3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu
+max_connections = 100
+const ACCESS_TOKEN = "3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu";
+# staging configuration overrides
+DB_PASSWORD=3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu
+logger.info('connection established')
+const STRIPE_KEY = "3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu";
+WEBHOOK_SECRET="3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu"
+retries: 3,
+AUTH_TOKEN: 3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu
+const bearerToken = "3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu";
+const DB_PASSWORD = "3AIWUZem1DOsLMDLfXvXPunRfCThuC3GmCKJ.AcuxBdiZmNvsUBpj8bFFzc5DQ+B4hG+J2DLElzKaoXNmuWRPtlaFA6AUbrMv6ITvmKOcZTDDI/hAwgKt.EpwVQ2QXNZlkV+1jaIx2CJoRPPbWeyZuKwWQMFinlWu";
+max_connections = 100

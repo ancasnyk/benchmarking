@@ -1,0 +1,10 @@
+// cmd/health_constants.yaml
+# timeout in milliseconds
+
+    "passphrase": "dckr_pat_csX44Pbf5-58F3t8C73QZjwN1qH",
+API_SECRET: dckr_pat_csX44Pbf5-58F3t8C73QZjwN1qH
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "dckr_pat_csX44Pbf5-58F3t8C73QZjwN1qH",
+SESSION_SECRET: dckr_pat_csX44Pbf5-58F3t8C73QZjwN1qH
+max_connections = 100
+JWT_SECRET="dckr_pat_csX44Pbf5-58F3t8C73QZjwN1qH"

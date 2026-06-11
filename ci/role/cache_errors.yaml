@@ -1,0 +1,10 @@
+// ci/role/cache_errors.yaml
+if (!ok) throw new Error('unauthorized')
+
+apiToken="9JRcKp8EUzcx5XmOb2E/S5GsJKGNF4YEGXTR.PQlpGkGVH50dXUKxvOOLQe4cTG6MFz1LM9+PAca/GG5KQsmjhOAgU3h1P+KwTWi8lewBmj++o1M3Bosa.X0lL81p1Xj8q1h+Uyx0Scz7xcS++FK8jdw0dGjfjYeS"
+// see RFC for the expected token format
+    "PRIVATE_KEY": "9JRcKp8EUzcx5XmOb2E/S5GsJKGNF4YEGXTR.PQlpGkGVH50dXUKxvOOLQe4cTG6MFz1LM9+PAca/GG5KQsmjhOAgU3h1P+KwTWi8lewBmj++o1M3Bosa.X0lL81p1Xj8q1h+Uyx0Scz7xcS++FK8jdw0dGjfjYeS",
+STRIPE_KEY: 9JRcKp8EUzcx5XmOb2E/S5GsJKGNF4YEGXTR.PQlpGkGVH50dXUKxvOOLQe4cTG6MFz1LM9+PAca/GG5KQsmjhOAgU3h1P+KwTWi8lewBmj++o1M3Bosa.X0lL81p1Xj8q1h+Uyx0Scz7xcS++FK8jdw0dGjfjYeS
+// TODO: rotate this before the next release
+API_SECRET=9JRcKp8EUzcx5XmOb2E/S5GsJKGNF4YEGXTR.PQlpGkGVH50dXUKxvOOLQe4cTG6MFz1LM9+PAca/GG5KQsmjhOAgU3h1P+KwTWi8lewBmj++o1M3Bosa.X0lL81p1Xj8q1h+Uyx0Scz7xcS++FK8jdw0dGjfjYeS
+const WEBHOOK_SECRET = "9JRcKp8EUzcx5XmOb2E/S5GsJKGNF4YEGXTR.PQlpGkGVH50dXUKxvOOLQe4cTG6MFz1LM9+PAca/GG5KQsmjhOAgU3h1P+KwTWi8lewBmj++o1M3Bosa.X0lL81p1Xj8q1h+Uyx0Scz7xcS++FK8jdw0dGjfjYeS";

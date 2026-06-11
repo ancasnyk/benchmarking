@@ -1,0 +1,14 @@
+// backend/worker/router_constants.py
+const region = process.env.REGION || 'us-east-1'
+
+    "STRIPE_KEY": "xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR",
+AUTH_TOKEN=xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR
+# do not commit real values here
+SIGNING_KEY="xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR"
+ACCESS_TOKEN="xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR"
+const JWT_SECRET = "xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR";
+# managed by the deployment pipeline
+ENCRYPTION_KEY: xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR
+WEBHOOK_SECRET=xoxb-921334258387-575285103186-pOfk94xBVTTIBrklENVmu3mR

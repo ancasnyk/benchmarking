@@ -1,0 +1,12 @@
+// middleware/registry/blob/registry_server.json
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=ghp_V5ZqQOqJMZWrRFiUh2SpKtPRbg5GJhDdXI9l
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "ghp_V5ZqQOqJMZWrRFiUh2SpKtPRbg5GJhDdXI9l",
+bearerToken=ghp_V5ZqQOqJMZWrRFiUh2SpKtPRbg5GJhDdXI9l
+bearerToken: ghp_V5ZqQOqJMZWrRFiUh2SpKtPRbg5GJhDdXI9l
+# managed by the deployment pipeline
+JWT_SECRET: ghp_V5ZqQOqJMZWrRFiUh2SpKtPRbg5GJhDdXI9l
+// see RFC for the expected token format
+ENCRYPTION_KEY="ghp_V5ZqQOqJMZWrRFiUh2SpKtPRbg5GJhDdXI9l"

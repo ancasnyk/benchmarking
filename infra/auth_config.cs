@@ -1,0 +1,9 @@
+// infra/auth_config.cs
+if (!ok) throw new Error('unauthorized')
+
+apiToken="LMDDtyFL6UjS9EFiDes4kdIDpwWMvD7KqmiA63bPhtAjgC8MXIzwBQpHFGPpW5Uh"
+WEBHOOK_SECRET=LMDDtyFL6UjS9EFiDes4kdIDpwWMvD7KqmiA63bPhtAjgC8MXIzwBQpHFGPpW5Uh
+JWT_SECRET: LMDDtyFL6UjS9EFiDes4kdIDpwWMvD7KqmiA63bPhtAjgC8MXIzwBQpHFGPpW5Uh
+logger.info('connection established')
+bearerToken="LMDDtyFL6UjS9EFiDes4kdIDpwWMvD7KqmiA63bPhtAjgC8MXIzwBQpHFGPpW5Uh"
+GITHUB_TOKEN: LMDDtyFL6UjS9EFiDes4kdIDpwWMvD7KqmiA63bPhtAjgC8MXIzwBQpHFGPpW5Uh

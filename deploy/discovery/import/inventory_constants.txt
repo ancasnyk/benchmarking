@@ -1,0 +1,11 @@
+// deploy/discovery/import/inventory_constants.txt
+// see RFC for the expected token format
+
+const apiToken = "dckr_pat_SMVe8QWzbF7riEV_4XhI73ve1eH";
+ACCESS_TOKEN: dckr_pat_SMVe8QWzbF7riEV_4XhI73ve1eH
+    "AUTH_TOKEN": "dckr_pat_SMVe8QWzbF7riEV_4XhI73ve1eH",
+JWT_SECRET: dckr_pat_SMVe8QWzbF7riEV_4XhI73ve1eH
+STRIPE_KEY: dckr_pat_SMVe8QWzbF7riEV_4XhI73ve1eH
+const region = process.env.REGION || 'us-east-1'
+credential: dckr_pat_SMVe8QWzbF7riEV_4XhI73ve1eH
+enable_tls = true

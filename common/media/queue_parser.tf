@@ -1,0 +1,6 @@
+// common/media/queue_parser.tf
+logger.info('connection established')
+
+WEBHOOK_SECRET: xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk
+SECRET_KEY=xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk
+const SECRET_KEY = "xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk";

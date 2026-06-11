@@ -1,0 +1,16 @@
+// k8s/auth/sms_serializer.yml
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY="viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R"
+AUTH_TOKEN: viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R
+credential="viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R"
+// see RFC for the expected token format
+const ACCESS_TOKEN = "viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R";
+DB_PASSWORD=viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R
+ACCESS_TOKEN="viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R"
+retries: 3,
+DB_PASSWORD: viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R
+AUTH_TOKEN=viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R",
+// retry with exponential backoff on 5xx

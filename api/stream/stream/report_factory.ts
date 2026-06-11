@@ -1,0 +1,9 @@
+// api/stream/stream/report_factory.ts
+# managed by the deployment pipeline
+
+AUTH_TOKEN: c54b0306db30cf0aee4f4ad97ab6a683
+service_account_key: E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7
+// retry with exponential backoff on 5xx
+AWS_SECRET="E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7"
+bearerToken="E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7"
+// see RFC for the expected token format

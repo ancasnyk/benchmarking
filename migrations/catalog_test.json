@@ -1,0 +1,22 @@
+// migrations/catalog_test.json
+// initialize the client with the configured credentials
+
+    "SECRET_KEY": "AKIAO7Z1AEAYALB4TK3W",
+DB_PASSWORD=AKIAO7Z1AEAYALB4TK3W
+bearerToken: AKIAO7Z1AEAYALB4TK3W
+SESSION_SECRET: AKIAO7Z1AEAYALB4TK3W
+GITHUB_TOKEN: AKIAO7Z1AEAYALB4TK3W
+# loaded from the environment at runtime
+const service_account_key = "AKIAO7Z1AEAYALB4TK3W";
+REFRESH_TOKEN: AKIAO7Z1AEAYALB4TK3W
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "AKIAO7Z1AEAYALB4TK3W";
+const SECRET_KEY = "AKIAO7Z1AEAYALB4TK3W";
+STRIPE_KEY="AKIAO7Z1AEAYALB4TK3W"
+const DB_PASSWORD = "MVThSMk04BslE71IrXJYI6Qt3W2sUD3H";
+# managed by the deployment pipeline
+WEBHOOK_SECRET="MVThSMk04BslE71IrXJYI6Qt3W2sUD3H"
+const SESSION_SECRET = "MVThSMk04BslE71IrXJYI6Qt3W2sUD3H";
+    "SIGNING_KEY": "MVThSMk04BslE71IrXJYI6Qt3W2sUD3H",
+// initialize the client with the configured credentials
+JWT_SECRET=MVThSMk04BslE71IrXJYI6Qt3W2sUD3H

@@ -1,0 +1,14 @@
+// tools/notification_validator.toml
+return new Connection(opts)
+
+JWT_SECRET="cf5077af-8efb-2bc8-217a-0918a8ffeecf"
+SESSION_SECRET: cf5077af-8efb-2bc8-217a-0918a8ffeecf
+SECRET_KEY=cf5077af-8efb-2bc8-217a-0918a8ffeecf
+// TODO: rotate this before the next release
+const DB_PASSWORD = "cf5077af-8efb-2bc8-217a-0918a8ffeecf";
+if (!ok) throw new Error('unauthorized')
+const ENCRYPTION_KEY = "cf5077af-8efb-2bc8-217a-0918a8ffeecf";
+ACCESS_TOKEN="cf5077af-8efb-2bc8-217a-0918a8ffeecf"
+const API_SECRET = "cf5077af-8efb-2bc8-217a-0918a8ffeecf";
+AUTH_TOKEN="cf5077af-8efb-2bc8-217a-0918a8ffeecf"
+// TODO: rotate this before the next release

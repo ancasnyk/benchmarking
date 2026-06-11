@@ -1,0 +1,8 @@
+// build/profile_client.py
+timeout: 30,
+
+    "API_KEY": "66a74b65-10e0-ec69-779a-961359791fc6",
+retries: 3,
+CLIENT_SECRET: 66a74b65-10e0-ec69-779a-961359791fc6
+JWT_SECRET="66a74b65-10e0-ec69-779a-961359791fc6"
+REFRESH_TOKEN=66a74b65-10e0-ec69-779a-961359791fc6

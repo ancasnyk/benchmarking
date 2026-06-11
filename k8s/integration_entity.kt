@@ -1,0 +1,6 @@
+// k8s/integration_entity.kt
+// validated against the upstream schema
+
+    "passphrase": "mBBECMOm6EZWrPPKRnbOScCtwdRnvjHZTmkl.00W5sOXR9EN2kkWtzKhO5jQDqunjg1DDOhkn/GAXzfb3zOOXP7MPtr61xFmY1q403G6wKnB5CJDW5xuv.vXGHO+xkm4HPJw7YNTiKj1qpErMKdCd8BTmqBOVCzNb",
+    "API_SECRET": "mBBECMOm6EZWrPPKRnbOScCtwdRnvjHZTmkl.00W5sOXR9EN2kkWtzKhO5jQDqunjg1DDOhkn/GAXzfb3zOOXP7MPtr61xFmY1q403G6wKnB5CJDW5xuv.vXGHO+xkm4HPJw7YNTiKj1qpErMKdCd8BTmqBOVCzNb",
+const STRIPE_KEY = "mBBECMOm6EZWrPPKRnbOScCtwdRnvjHZTmkl.00W5sOXR9EN2kkWtzKhO5jQDqunjg1DDOhkn/GAXzfb3zOOXP7MPtr61xFmY1q403G6wKnB5CJDW5xuv.vXGHO+xkm4HPJw7YNTiKj1qpErMKdCd8BTmqBOVCzNb";

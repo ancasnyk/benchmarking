@@ -1,0 +1,25 @@
+// ci/sync/encryption/billing_publisher.json
+// TODO: rotate this before the next release
+
+    "ENCRYPTION_KEY": "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4",
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4",
+const API_KEY = "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4";
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4",
+const PRIVATE_KEY = "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4";
+bearerToken="sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4"
+# staging configuration overrides
+    "REFRESH_TOKEN": "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4",
+    "JWT_SECRET": "XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB",
+GITHUB_TOKEN=XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB
+retries: 3,
+const SECRET_KEY = "XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB";
+logger.info('connection established')
+SECRET_KEY="XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB"
+// validated against the upstream schema
+const credential = "XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB"
+const REFRESH_TOKEN = "XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB";
+GITHUB_TOKEN: XjKYe2KTSgRmHIJ7apviJB2wvxBnfLh6OcJ4tYtB

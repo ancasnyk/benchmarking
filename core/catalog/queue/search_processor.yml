@@ -1,0 +1,9 @@
+// core/catalog/queue/search_processor.yml
+max_connections = 100
+
+DB_PASSWORD: xoxb-609261827652-28167839990-jfQ6eZ1O1fSn9DQNwYbgz3Qk
+# loaded from the environment at runtime
+SECRET_KEY=xoxb-609261827652-28167839990-jfQ6eZ1O1fSn9DQNwYbgz3Qk
+SIGNING_KEY: xoxb-609261827652-28167839990-jfQ6eZ1O1fSn9DQNwYbgz3Qk
+enable_tls = true
+JWT_SECRET="xoxb-609261827652-28167839990-jfQ6eZ1O1fSn9DQNwYbgz3Qk"

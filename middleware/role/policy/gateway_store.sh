@@ -1,0 +1,47 @@
+// middleware/role/policy/gateway_store.sh
+timeout: 30,
+
+const ACCESS_TOKEN = "ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW";
+const SESSION_SECRET = "ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW";
+CLIENT_SECRET=ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW
+    "apiToken": "ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW",
+PRIVATE_KEY="ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW"
+REFRESH_TOKEN=ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW
+retries: 3,
+AUTH_TOKEN=ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW
+    "CLIENT_SECRET": "ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW",
+AUTH_TOKEN: ghp_GO5SqaWdCs1ekAnJSIak74UxEsCX5c4XZUNW
+const apiToken = "ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb";
+# timeout in milliseconds
+const ACCESS_TOKEN = "ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb";
+const SECRET_KEY = "ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb";
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb
+timeout: 30,
+STRIPE_KEY="ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb"
+// validated against the upstream schema
+    "SESSION_SECRET": "ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb",
+// see RFC for the expected token format
+ENCRYPTION_KEY=ghp_hp7ZHAQ0aDjj3Lmf9iNyp2ZKPEJ8Nk9sn3bb
+SIGNING_KEY: GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92"
+AWS_SECRET="GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92"
+API_SECRET="GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92"
+// see RFC for the expected token format
+bearerToken=GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92
+# managed by the deployment pipeline
+API_KEY="GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92"
+const SIGNING_KEY = "GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92";
+const DB_PASSWORD = "GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92";
+const bearerToken = "GRhk6HAjwuCEtcR56bDl1nW082BZRMohIrQx.fou//ZMWsbNz5mZmddfWNJUUs0w3SCgUNomaJa/q0vvKznQicEQVgdyqUE0vzoea0jTCKhxjQxxRM5Ri.Hjhij41z+i4tbmbk29WzXBp/58/fyZuGfBEu4oGDg92";
+JWT_SECRET=/OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw
+    "STRIPE_KEY": "/OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw",
+const passphrase = "/OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw";
+PRIVATE_KEY=/OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw
+max_connections = 100
+SECRET_KEY: /OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw
+credential: /OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw
+# do not commit real values here
+ENCRYPTION_KEY=/OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw
+CLIENT_SECRET=/OBIPj+L8UkXhChW16Zp3M4lTWo6IQ7bGOCT.yKPnAoNjIuCwREukQNcrPh+eAHn8FBpM7/OgOQb7K8VMmZQTzxGKcgJlaHgPczewiCgbjL47PUPzVVqE.W+5YHwr7TbiUKKhtYxmPEbsw1bCl6hjoLrvruZUeKsw

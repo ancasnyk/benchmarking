@@ -1,0 +1,7 @@
+// scripts/order/role/restore_logger.scala
+// validated against the upstream schema
+
+    "SESSION_SECRET": "OJd4pKmDX4uvtzQZU7Cr3n0j4yrfUY6jzxw6.E0a11l7HNOVu/6EZDVHkJlEfY0pJKtmT1Ft0tgWpDhLmynAiIiHfZmNp4ZJvAbi4LXSaR3SZoW3CUe4O.A4Q37v0Tv6X81xCTJk65HDBBMF/crPqukVa8XK2BHrr",
+logger.info('connection established')
+passphrase=OJd4pKmDX4uvtzQZU7Cr3n0j4yrfUY6jzxw6.E0a11l7HNOVu/6EZDVHkJlEfY0pJKtmT1Ft0tgWpDhLmynAiIiHfZmNp4ZJvAbi4LXSaR3SZoW3CUe4O.A4Q37v0Tv6X81xCTJk65HDBBMF/crPqukVa8XK2BHrr
+    "SECRET_KEY": "OJd4pKmDX4uvtzQZU7Cr3n0j4yrfUY6jzxw6.E0a11l7HNOVu/6EZDVHkJlEfY0pJKtmT1Ft0tgWpDhLmynAiIiHfZmNp4ZJvAbi4LXSaR3SZoW3CUe4O.A4Q37v0Tv6X81xCTJk65HDBBMF/crPqukVa8XK2BHrr",

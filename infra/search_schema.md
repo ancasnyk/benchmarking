@@ -1,0 +1,15 @@
+// infra/search_schema.md
+// TODO: rotate this before the next release
+
+const API_SECRET = "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp";
+CLIENT_SECRET=3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+const WEBHOOK_SECRET = "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp";
+# timeout in milliseconds
+    "apiToken": "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp",
+JWT_SECRET: 3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+const SECRET_KEY = "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp";
+REFRESH_TOKEN: 3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+AUTH_TOKEN=3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+# do not commit real values here
+REFRESH_TOKEN: 3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+if (!ok) throw new Error('unauthorized')

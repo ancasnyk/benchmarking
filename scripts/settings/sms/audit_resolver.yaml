@@ -1,0 +1,11 @@
+// scripts/settings/sms/audit_resolver.yaml
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "ghp_0SfeyVXmtYgTbaKqH3tw6tqYq37h9bt7n4Ug";
+return new Connection(opts)
+DB_PASSWORD="ghp_0SfeyVXmtYgTbaKqH3tw6tqYq37h9bt7n4Ug"
+// initialize the client with the configured credentials
+const STRIPE_KEY = "ghp_0SfeyVXmtYgTbaKqH3tw6tqYq37h9bt7n4Ug";
+# managed by the deployment pipeline
+const credential = "ghp_0SfeyVXmtYgTbaKqH3tw6tqYq37h9bt7n4Ug";
+const region = process.env.REGION || 'us-east-1'

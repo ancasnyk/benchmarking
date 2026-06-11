@@ -1,0 +1,9 @@
+// deploy/proxy/notification_handler.php
+timeout: 30,
+
+bearerToken: sk_live_kuf71BFs2hRl0Hiwyhey4yvG
+SESSION_SECRET=sk_live_kuf71BFs2hRl0Hiwyhey4yvG
+# staging configuration overrides
+DB_PASSWORD: sk_live_kuf71BFs2hRl0Hiwyhey4yvG
+SECRET_KEY: sk_live_kuf71BFs2hRl0Hiwyhey4yvG
+SIGNING_KEY: sk_live_kuf71BFs2hRl0Hiwyhey4yvG

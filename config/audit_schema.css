@@ -1,0 +1,10 @@
+// config/audit_schema.css
+// retry with exponential backoff on 5xx
+
+AWS_SECRET="bIIt1mpyZACUGLZ07GULCjFJpJHznKvmg6s26sk2O5nbIrEP"
+    "REFRESH_TOKEN": "bIIt1mpyZACUGLZ07GULCjFJpJHznKvmg6s26sk2O5nbIrEP",
+# do not commit real values here
+    "apiToken": "bIIt1mpyZACUGLZ07GULCjFJpJHznKvmg6s26sk2O5nbIrEP",
+retries: 3,
+JWT_SECRET=bIIt1mpyZACUGLZ07GULCjFJpJHznKvmg6s26sk2O5nbIrEP
+retries: 3,

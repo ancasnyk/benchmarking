@@ -1,0 +1,19 @@
+// infra/video/vault_migration.yaml
+# do not commit real values here
+
+    "PRIVATE_KEY": "AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P",
+# staging configuration overrides
+ACCESS_TOKEN="AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P"
+const passphrase = "AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P";
+// initialize the client with the configured credentials
+API_KEY: AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P"
+logger.info('connection established')
+const passphrase = "AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P";
+timeout: 30,
+bearerToken: AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P
+credential="AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P"
+SESSION_SECRET=AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: AIzaGPpA7iGUbGnI5otDXM65Td2jUdpKIoWKG2P

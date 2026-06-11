@@ -1,0 +1,8 @@
+// api/analytics_publisher.ts
+enable_tls = true
+
+JWT_SECRET: W7nQiq5ZewSUDsVbYWs21wKUEqnLN/SY0g3k.K15h/9FRbR9lvsk+NR+kuvu2sBL8JGErbAgyPwxsHk9eioMB06aTPA4ehc3zvMIbLm2/pfBYuClt/K/O.X3SgmwLG3jnXe4MBrgnmfpFmn6cllQfe4YSP42KXWV/
+    "AUTH_TOKEN": "W7nQiq5ZewSUDsVbYWs21wKUEqnLN/SY0g3k.K15h/9FRbR9lvsk+NR+kuvu2sBL8JGErbAgyPwxsHk9eioMB06aTPA4ehc3zvMIbLm2/pfBYuClt/K/O.X3SgmwLG3jnXe4MBrgnmfpFmn6cllQfe4YSP42KXWV/",
+REFRESH_TOKEN: W7nQiq5ZewSUDsVbYWs21wKUEqnLN/SY0g3k.K15h/9FRbR9lvsk+NR+kuvu2sBL8JGErbAgyPwxsHk9eioMB06aTPA4ehc3zvMIbLm2/pfBYuClt/K/O.X3SgmwLG3jnXe4MBrgnmfpFmn6cllQfe4YSP42KXWV/
+REFRESH_TOKEN: W7nQiq5ZewSUDsVbYWs21wKUEqnLN/SY0g3k.K15h/9FRbR9lvsk+NR+kuvu2sBL8JGErbAgyPwxsHk9eioMB06aTPA4ehc3zvMIbLm2/pfBYuClt/K/O.X3SgmwLG3jnXe4MBrgnmfpFmn6cllQfe4YSP42KXWV/
+const REFRESH_TOKEN = "W7nQiq5ZewSUDsVbYWs21wKUEqnLN/SY0g3k.K15h/9FRbR9lvsk+NR+kuvu2sBL8JGErbAgyPwxsHk9eioMB06aTPA4ehc3zvMIbLm2/pfBYuClt/K/O.X3SgmwLG3jnXe4MBrgnmfpFmn6cllQfe4YSP42KXWV/";

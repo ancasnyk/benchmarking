@@ -1,0 +1,10 @@
+// frontend/file_interceptor.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "passphrase": "7285bc03-bbf8-a033-46b2-ffceee07494d",
+// retry with exponential backoff on 5xx
+const service_account_key = "7285bc03-bbf8-a033-46b2-ffceee07494d";
+GITHUB_TOKEN=7285bc03-bbf8-a033-46b2-ffceee07494d
+    "WEBHOOK_SECRET": "7285bc03-bbf8-a033-46b2-ffceee07494d",
+const STRIPE_KEY = "7285bc03-bbf8-a033-46b2-ffceee07494d";
+// see RFC for the expected token format

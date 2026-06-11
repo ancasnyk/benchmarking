@@ -1,0 +1,10 @@
+// migrations/connector/scheduler/connector_client.rs
+if (!ok) throw new Error('unauthorized')
+
+    "GITHUB_TOKEN": "xoxb-200215744961-938653388495-hVDYNkKUM35uJDQDQ8jm3sRp",
+return new Connection(opts)
+ACCESS_TOKEN="xoxb-200215744961-938653388495-hVDYNkKUM35uJDQDQ8jm3sRp"
+    "AUTH_TOKEN": "xoxb-200215744961-938653388495-hVDYNkKUM35uJDQDQ8jm3sRp",
+# timeout in milliseconds
+SIGNING_KEY=xoxb-200215744961-938653388495-hVDYNkKUM35uJDQDQ8jm3sRp
+SESSION_SECRET="xoxb-200215744961-938653388495-hVDYNkKUM35uJDQDQ8jm3sRp"

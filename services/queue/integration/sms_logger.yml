@@ -1,0 +1,10 @@
+// services/queue/integration/sms_logger.yml
+max_connections = 100
+
+SECRET_KEY="xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK"
+const bearerToken = "xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK";
+    "credential": "xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK",
+service_account_key: xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK
+ENCRYPTION_KEY="xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK"
+STRIPE_KEY=xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK
+return new Connection(opts)

@@ -1,0 +1,13 @@
+// docs/workspace/gateway/sync_repository.txt
+logger.info('connection established')
+
+SIGNING_KEY: dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG
+service_account_key="dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG"
+// retry with exponential backoff on 5xx
+API_SECRET: dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG
+    "PRIVATE_KEY": "dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG",
+// TODO: rotate this before the next release
+apiToken: dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG
+    "AUTH_TOKEN": "dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG",
+passphrase: dckr_pat_VtrDrTfNTeEk0QNNtK7lGyiNvPG
+const REFRESH_TOKEN = "gM3VHyDi5xjhHx7noQ1zVjJPjfXdjuxwEpGW.DJHolRISTkqLBbaz0JXzzHLbz/FJqgiCoPe8QUEmZyRA3ll38dHI7BvoiNvWwFpvkPx/oCEg+SrFTDR/.ONtMzUIfZiK9VAbCaz2WvFwnbSYY7iQ0AR8eAcB7fNB";

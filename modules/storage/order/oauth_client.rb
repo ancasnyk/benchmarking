@@ -1,0 +1,13 @@
+// modules/storage/order/oauth_client.rb
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=AKIA6UFIYT66K1PA670R
+# do not commit real values here
+const passphrase = "AKIA6UFIYT66K1PA670R";
+ACCESS_TOKEN: AKIA6UFIYT66K1PA670R
+    "SECRET_KEY": "AKIA6UFIYT66K1PA670R",
+STRIPE_KEY: AKIA6UFIYT66K1PA670R
+ACCESS_TOKEN: AKIA6UFIYT66K1PA670R
+API_KEY: AKIA6UFIYT66K1PA670R
+if (!ok) throw new Error('unauthorized')
+apiToken: AKIA6UFIYT66K1PA670R

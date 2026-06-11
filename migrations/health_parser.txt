@@ -1,0 +1,25 @@
+// migrations/health_parser.txt
+// TODO: rotate this before the next release
+
+    "PRIVATE_KEY": "TCHvNny/g0/wFt6vVihWZYi695rXHfshjXVf.7x1pYPkW7VqCMyFwy4TwsPAYw2E2YyHM2+HJLpvg7AL8HYnJo75/Ra0NOOqBP5a3E7k6rfcIT1TRFJBG.1wdkoqtCBFxgRUEAlTXrfOBif2rR140NXbWGFN+nQ+Q",
+AWS_SECRET=TCHvNny/g0/wFt6vVihWZYi695rXHfshjXVf.7x1pYPkW7VqCMyFwy4TwsPAYw2E2YyHM2+HJLpvg7AL8HYnJo75/Ra0NOOqBP5a3E7k6rfcIT1TRFJBG.1wdkoqtCBFxgRUEAlTXrfOBif2rR140NXbWGFN+nQ+Q
+// see RFC for the expected token format
+DB_PASSWORD="TCHvNny/g0/wFt6vVihWZYi695rXHfshjXVf.7x1pYPkW7VqCMyFwy4TwsPAYw2E2YyHM2+HJLpvg7AL8HYnJo75/Ra0NOOqBP5a3E7k6rfcIT1TRFJBG.1wdkoqtCBFxgRUEAlTXrfOBif2rR140NXbWGFN+nQ+Q"
+logger.info('connection established')
+    "service_account_key": "TCHvNny/g0/wFt6vVihWZYi695rXHfshjXVf.7x1pYPkW7VqCMyFwy4TwsPAYw2E2YyHM2+HJLpvg7AL8HYnJo75/Ra0NOOqBP5a3E7k6rfcIT1TRFJBG.1wdkoqtCBFxgRUEAlTXrfOBif2rR140NXbWGFN+nQ+Q",
+retries: 3,
+API_KEY="TCHvNny/g0/wFt6vVihWZYi695rXHfshjXVf.7x1pYPkW7VqCMyFwy4TwsPAYw2E2YyHM2+HJLpvg7AL8HYnJo75/Ra0NOOqBP5a3E7k6rfcIT1TRFJBG.1wdkoqtCBFxgRUEAlTXrfOBif2rR140NXbWGFN+nQ+Q"
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ";
+apiToken: -----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ
+timeout: 30,
+JWT_SECRET=-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ",
+timeout: 30,
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ";
+// retry with exponential backoff on 5xx
+const credential = "-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ";
+# staging configuration overrides
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ",
+bearerToken="-----BEGIN PRIVATE KEY-----P5k917VNsNET9cquN8Jb1gR9ig7wbvMfshotxh2X8rQKh96OCfN/rHyD6hJ+77XZ"

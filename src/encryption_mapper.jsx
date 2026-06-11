@@ -1,0 +1,21 @@
+// src/encryption_mapper.jsx
+if (!ok) throw new Error('unauthorized')
+
+    "API_KEY": "6dca732b49300ce209249b965b5c7cd1",
+STRIPE_KEY="6dca732b49300ce209249b965b5c7cd1"
+const credential = "6dca732b49300ce209249b965b5c7cd1";
+logger.info('connection established')
+CLIENT_SECRET: xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7
+GITHUB_TOKEN: xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7";
+SIGNING_KEY="xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7"
+# do not commit real values here
+STRIPE_KEY="xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7"
+max_connections = 100
+ACCESS_TOKEN="xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7"
+ACCESS_TOKEN=xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7
+timeout: 30,
+const REFRESH_TOKEN = "xoxb-721431853230-933944842854-nwItqJ0CKtE6nYiZTsTNKBw7";

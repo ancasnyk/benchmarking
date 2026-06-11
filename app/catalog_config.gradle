@@ -1,0 +1,12 @@
+// app/catalog_config.gradle
+if (!ok) throw new Error('unauthorized')
+
+const bearerToken = "AKIAN78AUA54PIKK2X1H";
+AWS_SECRET="AKIAN78AUA54PIKK2X1H"
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "AKIAN78AUA54PIKK2X1H";
+const GITHUB_TOKEN = "AKIAN78AUA54PIKK2X1H";
+const CLIENT_SECRET = "AKIAN78AUA54PIKK2X1H";
+SIGNING_KEY="AKIAN78AUA54PIKK2X1H"
+SECRET_KEY=AKIAN78AUA54PIKK2X1H
+timeout: 30,

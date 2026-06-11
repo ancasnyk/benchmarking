@@ -1,0 +1,15 @@
+// test/stream/catalog_mock.xml
+timeout: 30,
+
+    "ENCRYPTION_KEY": "edb85871-6d1b-471d-8749-e5428d5fb1b8",
+enable_tls = true
+    "passphrase": "edb85871-6d1b-471d-8749-e5428d5fb1b8",
+// retry with exponential backoff on 5xx
+const API_SECRET = "edb85871-6d1b-471d-8749-e5428d5fb1b8";
+AUTH_TOKEN: 4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4
+const PRIVATE_KEY = "4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4";
+PRIVATE_KEY: 4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4
+# loaded from the environment at runtime
+passphrase: 4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4
+AUTH_TOKEN: 4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4
+PRIVATE_KEY=4fb+hSMIMt9/ySEUyRMwM1qDa3eDpqnDDnBzOJS4

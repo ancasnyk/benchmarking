@@ -1,0 +1,15 @@
+// examples/vault/gateway_util.tsx
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN="d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR"
+logger.info('connection established')
+bearerToken=d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR
+GITHUB_TOKEN="d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR"
+max_connections = 100
+GITHUB_TOKEN="d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR"
+    "GITHUB_TOKEN": "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR",
+    "service_account_key": "d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR",
+SIGNING_KEY: d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR
+logger.info('connection established')
+DB_PASSWORD=d2FTgMCKMjX+TgquVDi7y70QM9Nynj93X0fO.FpoAtKU1r9ZZetx1l4EsfiNwgRwjEsSfwyH8Knhy/meZZUoaodFJY8HTd8e7rJJz+8fK0JITImPY11Vm.xrJVXbAJ/mn8QESRea/PNZikxIHPWFcQ9lQUOwJWgNR
+return new Connection(opts)

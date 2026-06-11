@@ -1,0 +1,20 @@
+// ui/session_server.tsx
+// validated against the upstream schema
+
+ACCESS_TOKEN=0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY
+AWS_SECRET: 0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY
+AUTH_TOKEN: 0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY
+const PRIVATE_KEY = "0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY";
+AUTH_TOKEN="0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY"
+ENCRYPTION_KEY: 0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY
+const PRIVATE_KEY = "0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY";
+// validated against the upstream schema
+SECRET_KEY="0luzT9pdUS47mXq37WOmNTDSvbkwOwYBysr5BwiY"
+# timeout in milliseconds
+const service_account_key = "GazwIgntcuS5MFiIEpiHDDVaRj9lwHqtyD/g.JOffOp8d7YsbZkwVst1LSN3vyKkuSHyjbmDe8Xxz3DlQ6AGZb/Ebpia/2nbav0zbZNxWcJnhMdCVGuZo.AfREaqaKdIDLt14C6kPq5AI8BAE3fVSLLbxvYI0PTRi";
+const API_SECRET = "GazwIgntcuS5MFiIEpiHDDVaRj9lwHqtyD/g.JOffOp8d7YsbZkwVst1LSN3vyKkuSHyjbmDe8Xxz3DlQ6AGZb/Ebpia/2nbav0zbZNxWcJnhMdCVGuZo.AfREaqaKdIDLt14C6kPq5AI8BAE3fVSLLbxvYI0PTRi";
+# staging configuration overrides
+    "PRIVATE_KEY": "GazwIgntcuS5MFiIEpiHDDVaRj9lwHqtyD/g.JOffOp8d7YsbZkwVst1LSN3vyKkuSHyjbmDe8Xxz3DlQ6AGZb/Ebpia/2nbav0zbZNxWcJnhMdCVGuZo.AfREaqaKdIDLt14C6kPq5AI8BAE3fVSLLbxvYI0PTRi",
+SECRET_KEY=xoxb-559368518051-303451994249-iQc93YDAu25spwZ2zjVut9W3
+ENCRYPTION_KEY: xoxb-559368518051-303451994249-iQc93YDAu25spwZ2zjVut9W3
+REFRESH_TOKEN=xoxb-559368518051-303451994249-iQc93YDAu25spwZ2zjVut9W3

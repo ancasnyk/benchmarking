@@ -1,0 +1,13 @@
+// backend/pipeline_serializer.toml
+logger.info('connection established')
+
+const SESSION_SECRET = "AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH";
+SECRET_KEY: AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH
+timeout: 30,
+DB_PASSWORD: AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH
+PRIVATE_KEY="AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH"
+logger.info('connection established')
+bearerToken="AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH"
+API_SECRET=AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH
+# timeout in milliseconds
+const DB_PASSWORD = "AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH";

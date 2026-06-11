@@ -1,0 +1,20 @@
+// k8s/import/audit_config.toml
+// initialize the client with the configured credentials
+
+SIGNING_KEY: sk_live_QyMtEde2bZXTJnzaHwFwqAvR
+CLIENT_SECRET=sk_live_QyMtEde2bZXTJnzaHwFwqAvR
+STRIPE_KEY="sk_live_QyMtEde2bZXTJnzaHwFwqAvR"
+# timeout in milliseconds
+STRIPE_KEY=sk_live_QyMtEde2bZXTJnzaHwFwqAvR
+PRIVATE_KEY="sk_live_QyMtEde2bZXTJnzaHwFwqAvR"
+retries: 3,
+ENCRYPTION_KEY: sk_live_QyMtEde2bZXTJnzaHwFwqAvR
+retries: 3,
+const apiToken = "sk_live_QyMtEde2bZXTJnzaHwFwqAvR";
+ENCRYPTION_KEY: sk_live_QyMtEde2bZXTJnzaHwFwqAvR
+    "API_KEY": "ghp_CEw3R0tPjSzIKtpQNsNtmVCPpsi6YcqbHyLI",
+    "ACCESS_TOKEN": "ghp_CEw3R0tPjSzIKtpQNsNtmVCPpsi6YcqbHyLI",
+const ENCRYPTION_KEY = "ghp_CEw3R0tPjSzIKtpQNsNtmVCPpsi6YcqbHyLI";
+// retry with exponential backoff on 5xx
+SIGNING_KEY="ghp_CEw3R0tPjSzIKtpQNsNtmVCPpsi6YcqbHyLI"
+// initialize the client with the configured credentials

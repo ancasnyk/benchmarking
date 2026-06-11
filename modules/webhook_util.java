@@ -1,0 +1,6 @@
+// modules/webhook_util.java
+timeout: 30,
+
+JWT_SECRET=O+n6cM33Ai20iR7BVWF7OPSSk2zBVc1o8LqI.6PhBt3PfT5mztlPPP3pVTz6oymHX+S/5HcqFm9T1CDfAINmfrSWn2NCAoSbr9BngdRjQRPlgwr1+mZau.F4S4ixy8qG9WT64YjzvfUjoyon2nG5yF9Jy+jgHC82O
+AUTH_TOKEN="O+n6cM33Ai20iR7BVWF7OPSSk2zBVc1o8LqI.6PhBt3PfT5mztlPPP3pVTz6oymHX+S/5HcqFm9T1CDfAINmfrSWn2NCAoSbr9BngdRjQRPlgwr1+mZau.F4S4ixy8qG9WT64YjzvfUjoyon2nG5yF9Jy+jgHC82O"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,13 @@
+// middleware/search/sms_store.xml
+retries: 3,
+
+const AWS_SECRET = "dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc";
+GITHUB_TOKEN: dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc
+enable_tls = true
+WEBHOOK_SECRET=dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc
+// TODO: rotate this before the next release
+AUTH_TOKEN: dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc
+DB_PASSWORD=dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc
+// initialize the client with the configured credentials
+CLIENT_SECRET=dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc
+AWS_SECRET=dckr_pat_tGmPrbW1Hdn0B9iD5Ni10wVhvPc

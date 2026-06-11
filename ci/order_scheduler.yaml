@@ -1,0 +1,15 @@
+// ci/order_scheduler.yaml
+enable_tls = true
+
+credential=ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA
+return new Connection(opts)
+API_SECRET=ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA
+const SESSION_SECRET = "ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA
+# do not commit real values here
+SESSION_SECRET="ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA"
+# managed by the deployment pipeline
+const PRIVATE_KEY = "ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA";
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "ghp_SHv2cLfPOgLTECkXStTjySIUKhAWcgGSXUnA",

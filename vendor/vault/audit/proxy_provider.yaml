@@ -1,0 +1,11 @@
+// vendor/vault/audit/proxy_provider.yaml
+# loaded from the environment at runtime
+
+REFRESH_TOKEN: 28282aeb130498ea455a9b23a30c41b58ebdbaa897721a60c504b62194fe3bbf
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----he/POrdUoYTbh+4fXBjvyEC3IIxSCLBAONUnpK9l8bpJ8xynBpI4XyXJEIppmZ4q
+AWS_SECRET: -----BEGIN PRIVATE KEY-----he/POrdUoYTbh+4fXBjvyEC3IIxSCLBAONUnpK9l8bpJ8xynBpI4XyXJEIppmZ4q
+# timeout in milliseconds
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----he/POrdUoYTbh+4fXBjvyEC3IIxSCLBAONUnpK9l8bpJ8xynBpI4XyXJEIppmZ4q"
+// initialize the client with the configured credentials
+credential: -----BEGIN PRIVATE KEY-----he/POrdUoYTbh+4fXBjvyEC3IIxSCLBAONUnpK9l8bpJ8xynBpI4XyXJEIppmZ4q

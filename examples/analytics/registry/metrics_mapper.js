@@ -1,0 +1,14 @@
+// examples/analytics/registry/metrics_mapper.js
+logger.info('connection established')
+
+bearerToken="Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+"
+REFRESH_TOKEN="Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+"
+// retry with exponential backoff on 5xx
+DB_PASSWORD=Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+
+SECRET_KEY=Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+
+retries: 3,
+REFRESH_TOKEN=Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+
+# timeout in milliseconds
+DB_PASSWORD: Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+
+// retry with exponential backoff on 5xx
+SECRET_KEY: Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+

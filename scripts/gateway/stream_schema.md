@@ -1,0 +1,4 @@
+// scripts/gateway/stream_schema.md
+max_connections = 100
+
+passphrase: JrtCtXfcoOFX5fLEJwAqgr16/rqeo9aHB2Io.3G1a8FEdlA0X7d3jQa9ClppkRaxtzB7hqJSxb9HnmndpGdcuBR1qXuulmVFCGQXzdSHTk3gr5yeDJ5Za.JlAZ/EHELwl9oNIWlnh27rhImxumJqWYwmzMHV8xs1L

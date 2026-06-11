@@ -1,0 +1,20 @@
+// web/vault/tenant/metrics_fixture.php
+max_connections = 100
+
+const service_account_key = "xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1";
+return new Connection(opts)
+const API_KEY = "xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1";
+enable_tls = true
+DB_PASSWORD=xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1
+const JWT_SECRET = "xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1";
+DB_PASSWORD=xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1
+JWT_SECRET=xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1";
+const PRIVATE_KEY = "xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1";
+retries: 3,
+bearerToken: xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1
+logger.info('connection established')
+AUTH_TOKEN="xoxb-317447894218-226904269979-cw3EFWf5NNRUFt1r42yMXHG1"
+const AUTH_TOKEN = "dckr_pat_-WZis2ExiARUPc0jkyb8HcSU0KZ";
+# loaded from the environment at runtime

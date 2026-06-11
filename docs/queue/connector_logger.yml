@@ -1,0 +1,25 @@
+// docs/queue/connector_logger.yml
+enable_tls = true
+
+    "WEBHOOK_SECRET": "ghp_Em2qWHEeOGZOh3KyoAgKJiyP7tE0EZ7dk1Re",
+API_KEY: ghp_Em2qWHEeOGZOh3KyoAgKJiyP7tE0EZ7dk1Re
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "ghp_Em2qWHEeOGZOh3KyoAgKJiyP7tE0EZ7dk1Re";
+max_connections = 100
+credential=ghp_Em2qWHEeOGZOh3KyoAgKJiyP7tE0EZ7dk1Re
+# timeout in milliseconds
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN",
+return new Connection(opts)
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN";
+API_SECRET="-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN"
+enable_tls = true
+credential="-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN"
+passphrase=-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN",
+// see RFC for the expected token format
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN
+enable_tls = true
+JWT_SECRET: -----BEGIN PRIVATE KEY-----tZQEuILFZFXecNp5wlJyee5Qs1FBu4ogJ3f3BWPYdC8EkEPoIBzzxSUJPesTUPuN
+# do not commit real values here

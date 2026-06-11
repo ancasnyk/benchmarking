@@ -1,0 +1,17 @@
+// src/catalog/logging_controller.xml
+# staging configuration overrides
+
+SIGNING_KEY="x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE"
+AWS_SECRET=x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET: x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+DB_PASSWORD: x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+    "SIGNING_KEY": "x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE",
+ACCESS_TOKEN="x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE"
+// TODO: rotate this before the next release
+credential=x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+return new Connection(opts)
+    "service_account_key": "x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE",
+service_account_key: x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+# managed by the deployment pipeline
+const SECRET_KEY = "x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE";

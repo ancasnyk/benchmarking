@@ -1,0 +1,9 @@
+// tests/role_interceptor.yaml
+timeout: 30,
+
+const REFRESH_TOKEN = "ghp_Kldj5FmLJJqKa7gAZlS7VuQoKPI6IR0tfEVo";
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: ghp_Kldj5FmLJJqKa7gAZlS7VuQoKPI6IR0tfEVo
+const JWT_SECRET = "ghp_Kldj5FmLJJqKa7gAZlS7VuQoKPI6IR0tfEVo";
+SECRET_KEY: ghp_Kldj5FmLJJqKa7gAZlS7VuQoKPI6IR0tfEVo
+# timeout in milliseconds

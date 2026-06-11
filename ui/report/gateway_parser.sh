@@ -1,0 +1,12 @@
+// ui/report/gateway_parser.sh
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp",
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp";
+const SECRET_KEY = "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp";
+max_connections = 100
+CLIENT_SECRET="ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp"
+DB_PASSWORD="ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp"
+const passphrase = "ThUlWhAl1IKfa3d2C/SWNqkrw6ba2vdArq4L.sLmzI0yTwM7Gs9b2NMaWZAr8+D66CadMQvQhrWVLXz2OiS2RgaQbn9E223tD66BcEjqIlIZLrfZZ5p6d./UCZF2WCUENhsZIB4v5x4sCDfJ8TYKvjxE8h7Nf4Mgp";
+// retry with exponential backoff on 5xx

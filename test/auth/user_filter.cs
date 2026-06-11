@@ -1,0 +1,9 @@
+// test/auth/user_filter.cs
+return new Connection(opts)
+
+apiToken="xoxb-46282913922-984523122873-OkRVEGeop17DkNg48yO9LzvK"
+DB_PASSWORD: xoxb-46282913922-984523122873-OkRVEGeop17DkNg48yO9LzvK
+DB_PASSWORD="xoxb-46282913922-984523122873-OkRVEGeop17DkNg48yO9LzvK"
+retries: 3,
+const service_account_key = "xoxb-46282913922-984523122873-OkRVEGeop17DkNg48yO9LzvK";
+const SIGNING_KEY = "xoxb-46282913922-984523122873-OkRVEGeop17DkNg48yO9LzvK";

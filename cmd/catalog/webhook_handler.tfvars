@@ -1,0 +1,12 @@
+// cmd/catalog/webhook_handler.tfvars
+max_connections = 100
+
+credential: Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw
+const apiToken = "Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw";
+WEBHOOK_SECRET: Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw
+passphrase: Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw
+credential="Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw"
+    "ENCRYPTION_KEY": "Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw",
+const SESSION_SECRET = "Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw";
+timeout: 30,
+ACCESS_TOKEN=Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw

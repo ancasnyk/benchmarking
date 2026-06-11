@@ -1,0 +1,14 @@
+// tests/account/cache_provider.json
+timeout: 30,
+
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV",
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV",
+SECRET_KEY="-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV"
+API_SECRET: -----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV
+# staging configuration overrides
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV",
+SECRET_KEY=-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV
+# loaded from the environment at runtime

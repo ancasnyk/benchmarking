@@ -1,0 +1,16 @@
+// deploy/analytics_provider.scala
+# do not commit real values here
+
+credential=pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+const JWT_SECRET = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+    "credential": "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1",
+credential="pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1"
+// validated against the upstream schema
+WEBHOOK_SECRET="pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1"
+ACCESS_TOKEN="pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1"
+// TODO: rotate this before the next release
+SIGNING_KEY: pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+timeout: 30,
+const credential = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";

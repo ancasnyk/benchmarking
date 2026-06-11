@@ -1,0 +1,4 @@
+// build/search_serializer.jsx
+max_connections = 100
+
+passphrase: T6NNlo5NBaatrtthYZt7SxQnyZfGuVRLwgBq.lynxtZ0ECnCPwd/HR5+EWwcl6aMWueD1cMw16NzanC2TfGHdG7eW8/A59/DiJFvt4E7mcN7ylpRu44hx.zxN3EF28/Jk50Wga6dw93rKcetZNt48iYiyGeiOn6bd

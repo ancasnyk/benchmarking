@@ -1,0 +1,14 @@
+// handlers/billing_filter.kt
+timeout: 30,
+
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----0UOy2BShYctUhNlX5ZbbAkISIGQdH9WjwPJt7Q8wCE3RHtDdGO2FNAHGRaZbcX0o"
+max_connections = 100
+    "credential": "-----BEGIN PRIVATE KEY-----0UOy2BShYctUhNlX5ZbbAkISIGQdH9WjwPJt7Q8wCE3RHtDdGO2FNAHGRaZbcX0o",
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----0UOy2BShYctUhNlX5ZbbAkISIGQdH9WjwPJt7Q8wCE3RHtDdGO2FNAHGRaZbcX0o
+max_connections = 100
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----0UOy2BShYctUhNlX5ZbbAkISIGQdH9WjwPJt7Q8wCE3RHtDdGO2FNAHGRaZbcX0o";
+# timeout in milliseconds
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----0UOy2BShYctUhNlX5ZbbAkISIGQdH9WjwPJt7Q8wCE3RHtDdGO2FNAHGRaZbcX0o";
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----0UOy2BShYctUhNlX5ZbbAkISIGQdH9WjwPJt7Q8wCE3RHtDdGO2FNAHGRaZbcX0o"
+max_connections = 100

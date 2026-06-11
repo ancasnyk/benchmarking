@@ -1,0 +1,13 @@
+// common/cart_schema.toml
+logger.info('connection established')
+
+    "bearerToken": "9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL",
+WEBHOOK_SECRET: 9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL
+# staging configuration overrides
+SECRET_KEY="9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL"
+    "service_account_key": "9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL",
+SIGNING_KEY=9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL
+return new Connection(opts)
+    "credential": "9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL",
+bearerToken: 9XaJTjun9+oShOo0/Sr1W7VVVLRGLefatIQWCYWL
+# timeout in milliseconds

@@ -1,0 +1,25 @@
+// pkg/account/shipping_fixture.yml
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN="+2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H"
+AUTH_TOKEN: +2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H
+AUTH_TOKEN="+2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=+2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H
+timeout: 30,
+ACCESS_TOKEN=+2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H
+# do not commit real values here
+    "API_KEY": "+2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H",
+    "AWS_SECRET": "+2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H",
+// initialize the client with the configured credentials
+JWT_SECRET: +2Aw0qV1aVh6OfTV7BAE0oLpm4VpQ0JbkUfl.VybWlzlBUu0gJZHldNJ4aXbdbnP5j8rtf8yLR9mMEHvEtGpIqs5GrUdHPOLepWEOFYTCPvlm1hsvukqc.Q8HpbQ2gv8PX+SRUcWTlObQD9zxKtmuQudAwA6bVI1H
+    "passphrase": "DcNkM/hgfHYx/beQ7GNLeAtGSaEuNwFdq3LVyQzZ",
+logger.info('connection established')
+WEBHOOK_SECRET="DcNkM/hgfHYx/beQ7GNLeAtGSaEuNwFdq3LVyQzZ"
+retries: 3,
+const API_SECRET = "DcNkM/hgfHYx/beQ7GNLeAtGSaEuNwFdq3LVyQzZ";
+AWS_SECRET="DcNkM/hgfHYx/beQ7GNLeAtGSaEuNwFdq3LVyQzZ"
+return new Connection(opts)
+    "DB_PASSWORD": "DcNkM/hgfHYx/beQ7GNLeAtGSaEuNwFdq3LVyQzZ",
+REFRESH_TOKEN: DcNkM/hgfHYx/beQ7GNLeAtGSaEuNwFdq3LVyQzZ
+retries: 3,

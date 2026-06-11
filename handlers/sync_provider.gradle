@@ -1,0 +1,8 @@
+// handlers/sync_provider.gradle
+# do not commit real values here
+
+DB_PASSWORD: dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB",
+max_connections = 100
+JWT_SECRET: dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB

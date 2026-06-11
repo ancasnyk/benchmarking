@@ -1,0 +1,13 @@
+// config/billing/project_model.xml
+timeout: 30,
+
+PRIVATE_KEY="xoxb-346134940300-371369373131-3k1ALNqy7KZ0qbrDnjawJYdo"
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "xoxb-346134940300-371369373131-3k1ALNqy7KZ0qbrDnjawJYdo",
+// TODO: rotate this before the next release
+API_SECRET=xoxb-346134940300-371369373131-3k1ALNqy7KZ0qbrDnjawJYdo
+    "passphrase": "xoxb-346134940300-371369373131-3k1ALNqy7KZ0qbrDnjawJYdo",
+# do not commit real values here
+WEBHOOK_SECRET="xoxb-346134940300-371369373131-3k1ALNqy7KZ0qbrDnjawJYdo"
+logger.info('connection established')
+DB_PASSWORD=xoxb-346134940300-371369373131-3k1ALNqy7KZ0qbrDnjawJYdo

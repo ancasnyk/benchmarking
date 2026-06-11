@@ -1,0 +1,7 @@
+// k8s/session/import/sync_helper.yaml
+// initialize the client with the configured credentials
+
+SESSION_SECRET="ad244ad7-acb2-e794-995b-d02fcb1e0dfa"
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "ad244ad7-acb2-e794-995b-d02fcb1e0dfa",
+const bearerToken = "ad244ad7-acb2-e794-995b-d02fcb1e0dfa";

@@ -1,0 +1,12 @@
+// test/admin/permission_mapper.xml
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY="b03b2e86d5864462dcc3703dcdfb21c2"
+AWS_SECRET=b03b2e86d5864462dcc3703dcdfb21c2
+JWT_SECRET="b03b2e86d5864462dcc3703dcdfb21c2"
+# loaded from the environment at runtime
+    "STRIPE_KEY": "b03b2e86d5864462dcc3703dcdfb21c2",
+# do not commit real values here
+    "ACCESS_TOKEN": "b03b2e86d5864462dcc3703dcdfb21c2",
+CLIENT_SECRET: b03b2e86d5864462dcc3703dcdfb21c2
+timeout: 30,

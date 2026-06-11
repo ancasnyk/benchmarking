@@ -1,0 +1,6 @@
+// handlers/billing/admin_filter.yml
+logger.info('connection established')
+
+API_SECRET="xoxb-97054600152-487545438770-59hLQBSg2JV6oZi9wzKH7HkK"
+credential="xoxb-97054600152-487545438770-59hLQBSg2JV6oZi9wzKH7HkK"
+const region = process.env.REGION || 'us-east-1'

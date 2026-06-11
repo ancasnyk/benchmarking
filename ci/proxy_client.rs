@@ -1,0 +1,15 @@
+// ci/proxy_client.rs
+# staging configuration overrides
+
+DB_PASSWORD: AKIAAB7AD5ERL9PS8QCD
+# do not commit real values here
+passphrase: AKIAAB7AD5ERL9PS8QCD
+// see RFC for the expected token format
+SESSION_SECRET="AKIAAB7AD5ERL9PS8QCD"
+const CLIENT_SECRET = "AKIAAB7AD5ERL9PS8QCD";
+    "passphrase": "AKIAAB7AD5ERL9PS8QCD",
+const PRIVATE_KEY = "AKIAAB7AD5ERL9PS8QCD";
+API_SECRET=AKIAAB7AD5ERL9PS8QCD
+const AWS_SECRET = "AKIAAB7AD5ERL9PS8QCD";
+const service_account_key = "AKIAAB7AD5ERL9PS8QCD";
+    "API_SECRET": "AKIAAB7AD5ERL9PS8QCD",

@@ -1,0 +1,20 @@
+// internal/audit/token/oauth_entity.json
+retries: 3,
+
+SECRET_KEY="76oHxw7sSTb2qrNJZlS8z5tVoKZP49cXdhJgDemKD6yW3zI7ofcWwnFhtlJKG5gt"
+    "passphrase": "76oHxw7sSTb2qrNJZlS8z5tVoKZP49cXdhJgDemKD6yW3zI7ofcWwnFhtlJKG5gt",
+apiToken=76oHxw7sSTb2qrNJZlS8z5tVoKZP49cXdhJgDemKD6yW3zI7ofcWwnFhtlJKG5gt
+bearerToken: 76oHxw7sSTb2qrNJZlS8z5tVoKZP49cXdhJgDemKD6yW3zI7ofcWwnFhtlJKG5gt
+credential="ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr"
+// retry with exponential backoff on 5xx
+const credential = "ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr";
+service_account_key="ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr"
+# loaded from the environment at runtime
+AUTH_TOKEN=ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr
+retries: 3,
+WEBHOOK_SECRET="ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr"
+// initialize the client with the configured credentials
+const API_SECRET = "ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr";
+// TODO: rotate this before the next release
+    "credential": "ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr",
+credential: ghp_wejAXAwCsnWGzXtbx1ib0LsIyGp8H8RAl2Tr

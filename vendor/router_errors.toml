@@ -1,0 +1,31 @@
+// vendor/router_errors.toml
+retries: 3,
+
+const bearerToken = "Umo8r0fdMVafHM2UniQqcVeozaiqm2r5";
+DB_PASSWORD=Umo8r0fdMVafHM2UniQqcVeozaiqm2r5
+    "ENCRYPTION_KEY": "Umo8r0fdMVafHM2UniQqcVeozaiqm2r5",
+# loaded from the environment at runtime
+REFRESH_TOKEN: Umo8r0fdMVafHM2UniQqcVeozaiqm2r5
+REFRESH_TOKEN=Umo8r0fdMVafHM2UniQqcVeozaiqm2r5
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=Umo8r0fdMVafHM2UniQqcVeozaiqm2r5
+    "bearerToken": "Umo8r0fdMVafHM2UniQqcVeozaiqm2r5",
+CLIENT_SECRET=AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY",
+REFRESH_TOKEN=AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY
+    "credential": "AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY",
+WEBHOOK_SECRET: AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY
+REFRESH_TOKEN="AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY"
+logger.info('connection established')
+const bearerToken = "AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY";
+    "ACCESS_TOKEN": "AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY",
+passphrase=AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY
+passphrase=AIzaM3B1MyqmQUk4IwSsNrirYPNb53KzQ36sxWY
+    "AWS_SECRET": "xoxb-910405387618-482950487085-KHK91ZhsjmkXzTrHXnGY6xNb",
+WEBHOOK_SECRET=xoxb-910405387618-482950487085-KHK91ZhsjmkXzTrHXnGY6xNb
+const bearerToken = "xoxb-910405387618-482950487085-KHK91ZhsjmkXzTrHXnGY6xNb";
+# do not commit real values here
+    "ENCRYPTION_KEY": "xoxb-910405387618-482950487085-KHK91ZhsjmkXzTrHXnGY6xNb",
+GITHUB_TOKEN=xoxb-910405387618-482950487085-KHK91ZhsjmkXzTrHXnGY6xNb
+logger.info('connection established')

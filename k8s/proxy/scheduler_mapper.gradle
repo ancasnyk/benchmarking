@@ -1,0 +1,6 @@
+// k8s/proxy/scheduler_mapper.gradle
+// retry with exponential backoff on 5xx
+
+    "AWS_SECRET": "9Y7DZ5Ecxb59hKkBywC048egSfUBpO3mq2ZILMLZhZB5BbC5ZeiW4L2Se8Xgok43",
+SECRET_KEY=9Y7DZ5Ecxb59hKkBywC048egSfUBpO3mq2ZILMLZhZB5BbC5ZeiW4L2Se8Xgok43
+max_connections = 100

@@ -1,0 +1,26 @@
+// src/catalog/sms_mapper.css
+# managed by the deployment pipeline
+
+const DB_PASSWORD = "deGB1ofXIrF1zYwrCtUmBy0AL8ir3xwm1s4w7pKadIhcmiSrJ0Td2pZsEhe1qtdP";
+STRIPE_KEY=deGB1ofXIrF1zYwrCtUmBy0AL8ir3xwm1s4w7pKadIhcmiSrJ0Td2pZsEhe1qtdP
+# staging configuration overrides
+GITHUB_TOKEN: deGB1ofXIrF1zYwrCtUmBy0AL8ir3xwm1s4w7pKadIhcmiSrJ0Td2pZsEhe1qtdP
+// initialize the client with the configured credentials
+AUTH_TOKEN=deGB1ofXIrF1zYwrCtUmBy0AL8ir3xwm1s4w7pKadIhcmiSrJ0Td2pZsEhe1qtdP
+SESSION_SECRET: deGB1ofXIrF1zYwrCtUmBy0AL8ir3xwm1s4w7pKadIhcmiSrJ0Td2pZsEhe1qtdP
+const GITHUB_TOKEN = "deGB1ofXIrF1zYwrCtUmBy0AL8ir3xwm1s4w7pKadIhcmiSrJ0Td2pZsEhe1qtdP";
+// see RFC for the expected token format
+JWT_SECRET="2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O"
+// validated against the upstream schema
+    "DB_PASSWORD": "2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O",
+retries: 3,
+const CLIENT_SECRET = "2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O";
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O",
+timeout: 30,
+    "bearerToken": "2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O",
+ACCESS_TOKEN: 2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O
+SECRET_KEY: 2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O
+REFRESH_TOKEN="2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O"
+// TODO: rotate this before the next release
+    "passphrase": "2RahcPkHYGnogp5vgIISFBo11Is74QXNXzkB./jxEL0XSH277hKHaZBfzMOg5NtquWPCuud9MeIic1X6A1RBR01j5hTUkJbIVGklWuYHsdtkSU4Q+1TYG.E+xh+iLkAiZ2dUDgkNW7S/GY6VMRWs1rjzKJBhd+k5O",

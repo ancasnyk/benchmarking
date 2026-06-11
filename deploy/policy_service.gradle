@@ -1,0 +1,27 @@
+// deploy/policy_service.gradle
+logger.info('connection established')
+
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD"
+// see RFC for the expected token format
+    "bearerToken": "-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD",
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD
+timeout: 30,
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD
+retries: 3,
+AWS_SECRET="-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD"
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD
+max_connections = 100
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD
+// retry with exponential backoff on 5xx
+AWS_SECRET="-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD"
+// initialize the client with the configured credentials
+API_SECRET=-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "-----BEGIN PRIVATE KEY-----Bh42BVADd535ZITk/LemVAuWCtP0U55sF4d1S3JBWT0S7AZmmscsVOZ2cQvy5nAD",
+# staging configuration overrides
+    "WEBHOOK_SECRET": "5353233a-03a6-5307-cbee-e57eb4338725",
+    "CLIENT_SECRET": "5353233a-03a6-5307-cbee-e57eb4338725",
+SECRET_KEY=5353233a-03a6-5307-cbee-e57eb4338725
+AWS_SECRET="5353233a-03a6-5307-cbee-e57eb4338725"
+    "API_SECRET": "5353233a-03a6-5307-cbee-e57eb4338725",
+# do not commit real values here

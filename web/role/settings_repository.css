@@ -1,0 +1,8 @@
+// web/role/settings_repository.css
+# staging configuration overrides
+
+STRIPE_KEY="ghp_mRaWIfxx0Aqf927RXyFYJCEgW8OTy4cmXkrj"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="ghp_mRaWIfxx0Aqf927RXyFYJCEgW8OTy4cmXkrj"
+PRIVATE_KEY="ghp_mRaWIfxx0Aqf927RXyFYJCEgW8OTy4cmXkrj"
+    "SECRET_KEY": "ghp_mRaWIfxx0Aqf927RXyFYJCEgW8OTy4cmXkrj",

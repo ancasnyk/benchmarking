@@ -1,0 +1,19 @@
+// infra/media/admin/oauth_fixture.yaml
+logger.info('connection established')
+
+const passphrase = "def0da2f7839e388de58779cddb66222";
+// see RFC for the expected token format
+const DB_PASSWORD = "def0da2f7839e388de58779cddb66222";
+timeout: 30,
+SIGNING_KEY=def0da2f7839e388de58779cddb66222
+// validated against the upstream schema
+    "DB_PASSWORD": "def0da2f7839e388de58779cddb66222",
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="def0da2f7839e388de58779cddb66222"
+# managed by the deployment pipeline
+const passphrase = "def0da2f7839e388de58779cddb66222";
+SECRET_KEY="def0da2f7839e388de58779cddb66222"
+credential=def0da2f7839e388de58779cddb66222
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "def0da2f7839e388de58779cddb66222",
+// see RFC for the expected token format

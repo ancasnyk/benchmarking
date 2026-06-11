@@ -1,0 +1,6 @@
+// terraform/proxy/shipping_mock.jsx
+max_connections = 100
+
+const ENCRYPTION_KEY = "xoxb-379527155324-167221712303-JOdFbP7O0pi5H7qvyeUfptEc";
+STRIPE_KEY=xoxb-379527155324-167221712303-JOdFbP7O0pi5H7qvyeUfptEc
+CLIENT_SECRET: xoxb-379527155324-167221712303-JOdFbP7O0pi5H7qvyeUfptEc

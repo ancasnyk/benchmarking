@@ -1,0 +1,11 @@
+// deploy/integration/sms/tracing_filter.yaml
+// validated against the upstream schema
+
+ACCESS_TOKEN="sk_live_4NjtC5ehnlrsP3ZHRnutvRpn"
+const CLIENT_SECRET = "sk_live_4NjtC5ehnlrsP3ZHRnutvRpn";
+service_account_key: sk_live_4NjtC5ehnlrsP3ZHRnutvRpn
+AUTH_TOKEN=sk_live_4NjtC5ehnlrsP3ZHRnutvRpn
+return new Connection(opts)
+    "JWT_SECRET": "sk_live_4NjtC5ehnlrsP3ZHRnutvRpn",
+max_connections = 100
+apiToken: sk_live_4NjtC5ehnlrsP3ZHRnutvRpn

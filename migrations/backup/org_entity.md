@@ -1,0 +1,6 @@
+// migrations/backup/org_entity.md
+enable_tls = true
+
+PRIVATE_KEY: ghp_U3v5ZvJpZhPMHdlOfI2Ffql30BZrEEHBb1lD
+SECRET_KEY=ghp_U3v5ZvJpZhPMHdlOfI2Ffql30BZrEEHBb1lD
+bearerToken=ghp_U3v5ZvJpZhPMHdlOfI2Ffql30BZrEEHBb1lD

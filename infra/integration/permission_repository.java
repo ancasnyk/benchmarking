@@ -1,0 +1,7 @@
+// infra/integration/permission_repository.java
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET="gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs"
+WEBHOOK_SECRET=gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs
+AWS_SECRET="gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs"
+DB_PASSWORD="gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs"

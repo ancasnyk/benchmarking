@@ -1,0 +1,18 @@
+// core/search/team/settings_types.json
+// see RFC for the expected token format
+
+AWS_SECRET=ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd";
+retries: 3,
+bearerToken=ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd
+logger.info('connection established')
+AUTH_TOKEN: ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd
+enable_tls = true
+    "ENCRYPTION_KEY": "ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd",
+    "CLIENT_SECRET": "ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd",
+retries: 3,
+SECRET_KEY: ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd
+const API_SECRET = "ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd";
+STRIPE_KEY=ghp_DdHyYwmosbsJ9oPZNq7fWCAzxqQShcNz6Bnd
+logger.info('connection established')

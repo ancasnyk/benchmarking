@@ -1,0 +1,10 @@
+// config/video_migration.txt
+return new Connection(opts)
+
+REFRESH_TOKEN: 3657a1aeec8e46e13ae9a25b0f2be235f52650fce96e3eb5be56e0a4c8294385
+max_connections = 100
+API_SECRET: 3657a1aeec8e46e13ae9a25b0f2be235f52650fce96e3eb5be56e0a4c8294385
+logger.info('connection established')
+JWT_SECRET: 3657a1aeec8e46e13ae9a25b0f2be235f52650fce96e3eb5be56e0a4c8294385
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "3657a1aeec8e46e13ae9a25b0f2be235f52650fce96e3eb5be56e0a4c8294385",

@@ -1,0 +1,22 @@
+// frontend/metrics_helper.gradle
+// TODO: rotate this before the next release
+
+SECRET_KEY: AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf
+# managed by the deployment pipeline
+const service_account_key = "AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf";
+const SIGNING_KEY = "AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf";
+const region = process.env.REGION || 'us-east-1'
+    "API_SECRET": "AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf",
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf"
+// TODO: rotate this before the next release
+const API_SECRET = "AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf";
+    "ACCESS_TOKEN": "AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf",
+    "CLIENT_SECRET": "AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf",
+apiToken: AIzahlA1p5kZEiseG4AYgnebvnMElQZPh6wZDKf
+SECRET_KEY="94aa754d0a644aabfa04ee8d25d9c0eea54d761a4122e0908bfc2406506842f8"
+const ENCRYPTION_KEY = "94aa754d0a644aabfa04ee8d25d9c0eea54d761a4122e0908bfc2406506842f8";
+# do not commit real values here
+service_account_key=94aa754d0a644aabfa04ee8d25d9c0eea54d761a4122e0908bfc2406506842f8
+const API_SECRET = "94aa754d0a644aabfa04ee8d25d9c0eea54d761a4122e0908bfc2406506842f8";
+STRIPE_KEY=94aa754d0a644aabfa04ee8d25d9c0eea54d761a4122e0908bfc2406506842f8

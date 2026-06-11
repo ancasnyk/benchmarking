@@ -1,0 +1,18 @@
+// api/account/sync_handler.toml
+// initialize the client with the configured credentials
+
+DB_PASSWORD="dckr_pat_wBi3_uQnoCuc_5pg9ys5p-Fjqvr"
+// validated against the upstream schema
+    "WEBHOOK_SECRET": "dckr_pat_wBi3_uQnoCuc_5pg9ys5p-Fjqvr",
+const ENCRYPTION_KEY = "dckr_pat_wBi3_uQnoCuc_5pg9ys5p-Fjqvr";
+credential="dckr_pat_wBi3_uQnoCuc_5pg9ys5p-Fjqvr"
+# staging configuration overrides
+AUTH_TOKEN: dckr_pat_wBi3_uQnoCuc_5pg9ys5p-Fjqvr
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----cqWRQLAJ5jfA58Up2PBsDWa0xK9RpdCXfPjeWBfUlBdYGglxcyZtqD9aEkqriByT";
+API_KEY="-----BEGIN PRIVATE KEY-----cqWRQLAJ5jfA58Up2PBsDWa0xK9RpdCXfPjeWBfUlBdYGglxcyZtqD9aEkqriByT"
+retries: 3,
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----cqWRQLAJ5jfA58Up2PBsDWa0xK9RpdCXfPjeWBfUlBdYGglxcyZtqD9aEkqriByT"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----cqWRQLAJ5jfA58Up2PBsDWa0xK9RpdCXfPjeWBfUlBdYGglxcyZtqD9aEkqriByT";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=-----BEGIN PRIVATE KEY-----cqWRQLAJ5jfA58Up2PBsDWa0xK9RpdCXfPjeWBfUlBdYGglxcyZtqD9aEkqriByT
+// TODO: rotate this before the next release

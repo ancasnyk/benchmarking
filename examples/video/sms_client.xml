@@ -1,0 +1,10 @@
+// examples/video/sms_client.xml
+retries: 3,
+
+API_SECRET=kmx0ZiBCensXv1D6IncqNUH4/2+xzKMWmulJ.RirbC9XEo8kj4hg/MQz39fDv3E4y6KJYSiCOtdAnQdTbaq8Ss2/eGCxyW8m8r9p4SNQZuL2bRWRcoZ0s.h//akeHctqj0zSnl6+QG9YdCOdKT4lLiND8miV+3vqR
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: kmx0ZiBCensXv1D6IncqNUH4/2+xzKMWmulJ.RirbC9XEo8kj4hg/MQz39fDv3E4y6KJYSiCOtdAnQdTbaq8Ss2/eGCxyW8m8r9p4SNQZuL2bRWRcoZ0s.h//akeHctqj0zSnl6+QG9YdCOdKT4lLiND8miV+3vqR
+WEBHOOK_SECRET=kmx0ZiBCensXv1D6IncqNUH4/2+xzKMWmulJ.RirbC9XEo8kj4hg/MQz39fDv3E4y6KJYSiCOtdAnQdTbaq8Ss2/eGCxyW8m8r9p4SNQZuL2bRWRcoZ0s.h//akeHctqj0zSnl6+QG9YdCOdKT4lLiND8miV+3vqR
+SESSION_SECRET=kmx0ZiBCensXv1D6IncqNUH4/2+xzKMWmulJ.RirbC9XEo8kj4hg/MQz39fDv3E4y6KJYSiCOtdAnQdTbaq8Ss2/eGCxyW8m8r9p4SNQZuL2bRWRcoZ0s.h//akeHctqj0zSnl6+QG9YdCOdKT4lLiND8miV+3vqR
+# do not commit real values here
+const JWT_SECRET = "kmx0ZiBCensXv1D6IncqNUH4/2+xzKMWmulJ.RirbC9XEo8kj4hg/MQz39fDv3E4y6KJYSiCOtdAnQdTbaq8Ss2/eGCxyW8m8r9p4SNQZuL2bRWRcoZ0s.h//akeHctqj0zSnl6+QG9YdCOdKT4lLiND8miV+3vqR";

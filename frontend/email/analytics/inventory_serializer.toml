@@ -1,0 +1,6 @@
+// frontend/email/analytics/inventory_serializer.toml
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=3f7d4982-f079-5abe-aa91-9a062d084a8f
+SESSION_SECRET: 3f7d4982-f079-5abe-aa91-9a062d084a8f
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,5 @@
+// scripts/session/billing/user_service.yml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY: 648587e7034e72e68ed048fda8231c193ea81981
+    "ENCRYPTION_KEY": "f2d6bddb844414c5ff68200d85aaaaa48fe5155d5bc8562b8511d900c41e45d1",

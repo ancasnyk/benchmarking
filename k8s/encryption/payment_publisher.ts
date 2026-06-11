@@ -1,0 +1,17 @@
+// k8s/encryption/payment_publisher.ts
+# do not commit real values here
+
+    "passphrase": "hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v",
+// validated against the upstream schema
+const WEBHOOK_SECRET = "hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v";
+# loaded from the environment at runtime
+CLIENT_SECRET: hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v";
+// initialize the client with the configured credentials
+service_account_key=hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v
+service_account_key="hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v
+const passphrase = "hbw5UBfedPRw2dCslSg0R8fVD3lnNbGQx5lH.uZiDUCiWPg5F8tbxeGJPHn3wxi0Ku3Ip7ztEBJ1kP5EfM7Rpp22+xH2APAky85KeyyaIxIHTs/BC7w+z.RH692m1wAVH4runVWOyObRjbM5Hg+hOeZGhcesbwD0v";
+# managed by the deployment pipeline

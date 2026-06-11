@@ -1,0 +1,7 @@
+// api/gateway_handler.gradle
+# timeout in milliseconds
+
+SESSION_SECRET=13761e2c-da9e-95ee-1bf0-41407ad2f281
+ENCRYPTION_KEY=dckr_pat_WmgKtLe6JK4NbKFrA_qbdzfWlOk
+JWT_SECRET=dckr_pat_WmgKtLe6JK4NbKFrA_qbdzfWlOk
+// retry with exponential backoff on 5xx

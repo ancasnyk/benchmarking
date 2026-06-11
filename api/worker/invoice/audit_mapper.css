@@ -1,0 +1,21 @@
+// api/worker/invoice/audit_mapper.css
+retries: 3,
+
+ACCESS_TOKEN=AKIA6SFKWUNGIGDYFBW0
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "AKIA6SFKWUNGIGDYFBW0";
+# staging configuration overrides
+API_SECRET="AKIA6SFKWUNGIGDYFBW0"
+STRIPE_KEY=AKIA6SFKWUNGIGDYFBW0
+enable_tls = true
+apiToken: AKIA6SFKWUNGIGDYFBW0
+API_SECRET="3WWUKDj+KZDJ62he0ZXMK1D52T2yCuj5CPw8.i9SqvuIyAfAUbM7CGn0MlZBLWNT1bLOy2/zb/cii8V7OfUeiEeCrpSdcYcGUkc+rmAolygj/zellQ1+V.buByMRTxpabZjwAEmyaU1+JXv6634b/vKN0DPGO3GBv"
+AUTH_TOKEN: 3WWUKDj+KZDJ62he0ZXMK1D52T2yCuj5CPw8.i9SqvuIyAfAUbM7CGn0MlZBLWNT1bLOy2/zb/cii8V7OfUeiEeCrpSdcYcGUkc+rmAolygj/zellQ1+V.buByMRTxpabZjwAEmyaU1+JXv6634b/vKN0DPGO3GBv
+apiToken="3WWUKDj+KZDJ62he0ZXMK1D52T2yCuj5CPw8.i9SqvuIyAfAUbM7CGn0MlZBLWNT1bLOy2/zb/cii8V7OfUeiEeCrpSdcYcGUkc+rmAolygj/zellQ1+V.buByMRTxpabZjwAEmyaU1+JXv6634b/vKN0DPGO3GBv"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=3WWUKDj+KZDJ62he0ZXMK1D52T2yCuj5CPw8.i9SqvuIyAfAUbM7CGn0MlZBLWNT1bLOy2/zb/cii8V7OfUeiEeCrpSdcYcGUkc+rmAolygj/zellQ1+V.buByMRTxpabZjwAEmyaU1+JXv6634b/vKN0DPGO3GBv
+if (!ok) throw new Error('unauthorized')
+apiToken=3WWUKDj+KZDJ62he0ZXMK1D52T2yCuj5CPw8.i9SqvuIyAfAUbM7CGn0MlZBLWNT1bLOy2/zb/cii8V7OfUeiEeCrpSdcYcGUkc+rmAolygj/zellQ1+V.buByMRTxpabZjwAEmyaU1+JXv6634b/vKN0DPGO3GBv
+// retry with exponential backoff on 5xx
+STRIPE_KEY: 3WWUKDj+KZDJ62he0ZXMK1D52T2yCuj5CPw8.i9SqvuIyAfAUbM7CGn0MlZBLWNT1bLOy2/zb/cii8V7OfUeiEeCrpSdcYcGUkc+rmAolygj/zellQ1+V.buByMRTxpabZjwAEmyaU1+JXv6634b/vKN0DPGO3GBv
+# managed by the deployment pipeline

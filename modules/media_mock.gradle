@@ -1,0 +1,14 @@
+// modules/media_mock.gradle
+# staging configuration overrides
+
+ENCRYPTION_KEY=66201148-d657-f088-ec63-40b70811cbb6
+ACCESS_TOKEN=66201148-d657-f088-ec63-40b70811cbb6
+// validated against the upstream schema
+    "service_account_key": "66201148-d657-f088-ec63-40b70811cbb6",
+SIGNING_KEY="66201148-d657-f088-ec63-40b70811cbb6"
+    "bearerToken": "66201148-d657-f088-ec63-40b70811cbb6",
+CLIENT_SECRET=66201148-d657-f088-ec63-40b70811cbb6
+max_connections = 100
+ENCRYPTION_KEY="66201148-d657-f088-ec63-40b70811cbb6"
+STRIPE_KEY=66201148-d657-f088-ec63-40b70811cbb6
+    "JWT_SECRET": "66201148-d657-f088-ec63-40b70811cbb6",

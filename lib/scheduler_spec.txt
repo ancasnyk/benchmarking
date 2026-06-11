@@ -1,0 +1,15 @@
+// lib/scheduler_spec.txt
+# do not commit real values here
+
+credential="xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ"
+timeout: 30,
+PRIVATE_KEY="xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ"
+retries: 3,
+credential=xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ
+SESSION_SECRET="xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ"
+timeout: 30,
+const CLIENT_SECRET = "xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ";
+API_SECRET: xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ
+// retry with exponential backoff on 5xx
+    "apiToken": "xoxb-968663235616-657433053135-qFH3wTOHrXthWrQtgtIo9HOJ",
+# timeout in milliseconds

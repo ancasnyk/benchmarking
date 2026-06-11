@@ -1,0 +1,11 @@
+// tools/tenant/discovery/tracing_model.rb
+# staging configuration overrides
+
+const passphrase = "AKIASVXQTIEL1D1UDZ9M";
+passphrase: AKIASVXQTIEL1D1UDZ9M
+const CLIENT_SECRET = "AKIASVXQTIEL1D1UDZ9M";
+const GITHUB_TOKEN = "AKIASVXQTIEL1D1UDZ9M";
+    "GITHUB_TOKEN": "AKIASVXQTIEL1D1UDZ9M",
+bearerToken: AKIASVXQTIEL1D1UDZ9M
+timeout: 30,
+REFRESH_TOKEN: AKIASVXQTIEL1D1UDZ9M

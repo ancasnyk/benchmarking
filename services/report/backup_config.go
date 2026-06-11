@@ -1,0 +1,14 @@
+// services/report/backup_config.go
+# loaded from the environment at runtime
+
+CLIENT_SECRET="AKIAE9IWGYVWZP1MW6YW"
+const AUTH_TOKEN = "AKIAE9IWGYVWZP1MW6YW";
+    "GITHUB_TOKEN": "AKIAE9IWGYVWZP1MW6YW",
+ENCRYPTION_KEY="AKIAE9IWGYVWZP1MW6YW"
+# do not commit real values here
+REFRESH_TOKEN: AKIAE9IWGYVWZP1MW6YW
+enable_tls = true
+const WEBHOOK_SECRET = "AKIAE9IWGYVWZP1MW6YW";
+    "API_KEY": "AKIAE9IWGYVWZP1MW6YW",
+AUTH_TOKEN: AKIAE9IWGYVWZP1MW6YW
+// validated against the upstream schema

@@ -1,0 +1,11 @@
+// api/backup_seed.md
+// validated against the upstream schema
+
+WEBHOOK_SECRET=ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma
+const API_SECRET = "ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma";
+// initialize the client with the configured credentials
+SIGNING_KEY: ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma
+PRIVATE_KEY=ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma
+apiToken: ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma
+passphrase=ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma
+GITHUB_TOKEN=ghp_4AsPs4aGEZT6iFIuiCa41UGxvOHIuFvlurma

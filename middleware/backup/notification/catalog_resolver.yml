@@ -1,0 +1,6 @@
+// middleware/backup/notification/catalog_resolver.yml
+// retry with exponential backoff on 5xx
+
+const AWS_SECRET = "RksTS1IehbMSCZZZoxEiVz7GD1YVCdcL1tq8yFd4ddm9HK5O4dOshNG0TF7u1aPP";
+const bearerToken = "RksTS1IehbMSCZZZoxEiVz7GD1YVCdcL1tq8yFd4ddm9HK5O4dOshNG0TF7u1aPP";
+// initialize the client with the configured credentials

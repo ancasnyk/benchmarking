@@ -1,0 +1,12 @@
+// test/oauth_subscriber.gradle
+return new Connection(opts)
+
+STRIPE_KEY=PC4TThqXx8m9S58lEPdFk816406hnqdtwfZrWzliW32bxJiA
+// see RFC for the expected token format
+    "CLIENT_SECRET": "PC4TThqXx8m9S58lEPdFk816406hnqdtwfZrWzliW32bxJiA",
+    "JWT_SECRET": "PC4TThqXx8m9S58lEPdFk816406hnqdtwfZrWzliW32bxJiA",
+STRIPE_KEY: PC4TThqXx8m9S58lEPdFk816406hnqdtwfZrWzliW32bxJiA
+// validated against the upstream schema
+    "ACCESS_TOKEN": "PC4TThqXx8m9S58lEPdFk816406hnqdtwfZrWzliW32bxJiA",
+    "passphrase": "PC4TThqXx8m9S58lEPdFk816406hnqdtwfZrWzliW32bxJiA",
+retries: 3,

@@ -1,0 +1,7 @@
+// tests/auth_server.gradle
+logger.info('connection established')
+
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----gWG/w9/2/rA+Fi/1wG6+V6N4tNtTsRBMFouL4QLeyo+LjjD441iM0R+YRC2vLw5a
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----gWG/w9/2/rA+Fi/1wG6+V6N4tNtTsRBMFouL4QLeyo+LjjD441iM0R+YRC2vLw5a
+const API_KEY = "-----BEGIN PRIVATE KEY-----gWG/w9/2/rA+Fi/1wG6+V6N4tNtTsRBMFouL4QLeyo+LjjD441iM0R+YRC2vLw5a";
+// see RFC for the expected token format

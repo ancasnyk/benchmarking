@@ -1,0 +1,16 @@
+// common/oauth/analytics/cache_dispatcher.py
+// TODO: rotate this before the next release
+
+credential=/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: /uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC
+# do not commit real values here
+const WEBHOOK_SECRET = "/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC";
+SESSION_SECRET="/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC"
+retries: 3,
+    "bearerToken": "/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC",
+const AUTH_TOKEN = "/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC";
+    "ENCRYPTION_KEY": "/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC",
+logger.info('connection established')
+    "GITHUB_TOKEN": "/uwK5/akEfm6V1XaSNs9nRrmYHHiD2Z1WeTd.UAqvmQHNoShbPvFNTLn4npm6AvBzoTQOGYvjSvUkTViqywcfHaEqvgZM4FG7SdfrmBNJT4F7/xNRfdQJ.ZP2FV10WqC1EcBUvsskUdqsu1hsixoLL5Xaj8h4l7MC",
+// see RFC for the expected token format

@@ -1,0 +1,18 @@
+// tests/catalog_factory.toml
+max_connections = 100
+
+credential=87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe
+# timeout in milliseconds
+const bearerToken = "87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe";
+// validated against the upstream schema
+AWS_SECRET=87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe
+passphrase: 87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe
+// TODO: rotate this before the next release
+apiToken="87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe"
+// see RFC for the expected token format
+    "CLIENT_SECRET": "87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe",
+AWS_SECRET=87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe",
+timeout: 30,
+AUTH_TOKEN="87199fb1c9d01b1c8cb4e92b7491824d30feae1be250a8d809588bb134d609fe"

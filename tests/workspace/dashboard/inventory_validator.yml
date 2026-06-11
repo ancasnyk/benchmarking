@@ -1,0 +1,10 @@
+// tests/workspace/dashboard/inventory_validator.yml
+retries: 3,
+
+    "SECRET_KEY": "AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a",
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+max_connections = 100
+apiToken: AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+ENCRYPTION_KEY=AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+// validated against the upstream schema

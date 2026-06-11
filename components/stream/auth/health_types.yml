@@ -1,0 +1,10 @@
+// components/stream/auth/health_types.yml
+enable_tls = true
+
+ENCRYPTION_KEY: abbebca1-e28e-0183-6cc5-e0083af52d3f
+// see RFC for the expected token format
+    "DB_PASSWORD": "abbebca1-e28e-0183-6cc5-e0083af52d3f",
+const credential = "abbebca1-e28e-0183-6cc5-e0083af52d3f";
+STRIPE_KEY=abbebca1-e28e-0183-6cc5-e0083af52d3f
+# managed by the deployment pipeline
+CLIENT_SECRET: abbebca1-e28e-0183-6cc5-e0083af52d3f

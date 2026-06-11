@@ -1,0 +1,15 @@
+// internal/vault_migration.txt
+// see RFC for the expected token format
+
+const AWS_SECRET = "ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic";
+API_KEY="ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic"
+const AUTH_TOKEN = "ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic";
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic"
+// validated against the upstream schema
+SECRET_KEY=ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic
+# timeout in milliseconds
+STRIPE_KEY=ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic
+const GITHUB_TOKEN = "ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic";
+const passphrase = "ShugI+2vll0sYgpWVy75IctFPLUwTHHyL2eP.M9uvKAj0V5AQZ/piKb6xGj6VR9FDLzgYsx9mGnfDs3Lrfeh2WF7dH7Xj3X76/8jFc4JdEpHFqVrJGQd4.F64OInbwFkS+IXPPRlhWF/MHkvb3iGufkupLbfNpQic";
+if (!ok) throw new Error('unauthorized')

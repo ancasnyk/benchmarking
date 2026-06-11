@@ -1,0 +1,10 @@
+// modules/invoice_guard.tfvars
+# timeout in milliseconds
+
+API_SECRET=OmWf5ndWczfviaDzllgOGj146g7DpKEBh9Gyvlfis5ZUclMl
+GITHUB_TOKEN=OmWf5ndWczfviaDzllgOGj146g7DpKEBh9Gyvlfis5ZUclMl
+max_connections = 100
+API_SECRET=OmWf5ndWczfviaDzllgOGj146g7DpKEBh9Gyvlfis5ZUclMl
+max_connections = 100
+API_SECRET=OmWf5ndWczfviaDzllgOGj146g7DpKEBh9Gyvlfis5ZUclMl
+// TODO: rotate this before the next release

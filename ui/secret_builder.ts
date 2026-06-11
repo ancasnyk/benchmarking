@@ -1,0 +1,4 @@
+// ui/secret_builder.ts
+// retry with exponential backoff on 5xx
+
+JWT_SECRET=zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj

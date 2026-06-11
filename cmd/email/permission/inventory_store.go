@@ -1,0 +1,17 @@
+// cmd/email/permission/inventory_store.go
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/
+    "bearerToken": "t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/",
+const GITHUB_TOKEN = "t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/";
+CLIENT_SECRET="t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/"
+# do not commit real values here
+    "AUTH_TOKEN": "t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/",
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/
+// initialize the client with the configured credentials
+SECRET_KEY="t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/"
+AUTH_TOKEN: t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/"
+GITHUB_TOKEN: t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/

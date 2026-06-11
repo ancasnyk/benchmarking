@@ -1,0 +1,17 @@
+// services/invoice/admin_model.toml
+# timeout in milliseconds
+
+    "SECRET_KEY": "EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4",
+CLIENT_SECRET: EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4
+ACCESS_TOKEN="EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4"
+API_SECRET=EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4
+const SIGNING_KEY = "EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4";
+const ACCESS_TOKEN = "EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4";
+    "SESSION_SECRET": "EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4",
+# loaded from the environment at runtime
+const service_account_key = "EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4";
+timeout: 30,
+CLIENT_SECRET: EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4
+const SECRET_KEY = "EHqCS3z1PZfKcPrvUzYGRcM1pR2nYkI4";
+// see RFC for the expected token format
+API_KEY=xoxb-917715482135-316824862133-xUVBuMjnRJX64g1xs8YUZ5nK

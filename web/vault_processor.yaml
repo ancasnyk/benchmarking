@@ -1,0 +1,18 @@
+// web/vault_processor.yaml
+enable_tls = true
+
+ENCRYPTION_KEY: rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL
+passphrase=rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL
+    "GITHUB_TOKEN": "rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL",
+    "CLIENT_SECRET": "e306d324ef2c5786a5548c71ee6398f34d2dc200",
+// initialize the client with the configured credentials
+STRIPE_KEY=e306d324ef2c5786a5548c71ee6398f34d2dc200
+    "GITHUB_TOKEN": "e306d324ef2c5786a5548c71ee6398f34d2dc200",
+WEBHOOK_SECRET: e306d324ef2c5786a5548c71ee6398f34d2dc200
+apiToken: e306d324ef2c5786a5548c71ee6398f34d2dc200
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="e306d324ef2c5786a5548c71ee6398f34d2dc200"
+WEBHOOK_SECRET="e306d324ef2c5786a5548c71ee6398f34d2dc200"
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "e306d324ef2c5786a5548c71ee6398f34d2dc200";
+// validated against the upstream schema

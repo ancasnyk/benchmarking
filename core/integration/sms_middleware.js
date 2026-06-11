@@ -1,0 +1,7 @@
+// core/integration/sms_middleware.js
+timeout: 30,
+
+STRIPE_KEY: AKIADJOVS1S9NWC7U19K
+WEBHOOK_SECRET=AKIADJOVS1S9NWC7U19K
+const REFRESH_TOKEN = "AKIADJOVS1S9NWC7U19K";
+enable_tls = true

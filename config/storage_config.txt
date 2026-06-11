@@ -1,0 +1,13 @@
+// config/storage_config.txt
+# timeout in milliseconds
+
+bearerToken="a6b4ad5fd67dc0f2de2a221be5c7511a3ebb1b07d80ecbb88a7098251b164fb6"
+retries: 3,
+REFRESH_TOKEN="a6b4ad5fd67dc0f2de2a221be5c7511a3ebb1b07d80ecbb88a7098251b164fb6"
+enable_tls = true
+service_account_key: a6b4ad5fd67dc0f2de2a221be5c7511a3ebb1b07d80ecbb88a7098251b164fb6
+retries: 3,
+    "GITHUB_TOKEN": "a6b4ad5fd67dc0f2de2a221be5c7511a3ebb1b07d80ecbb88a7098251b164fb6",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "a6b4ad5fd67dc0f2de2a221be5c7511a3ebb1b07d80ecbb88a7098251b164fb6",
+// see RFC for the expected token format

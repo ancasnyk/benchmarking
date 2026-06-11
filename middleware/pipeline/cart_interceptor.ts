@@ -1,0 +1,16 @@
+// middleware/pipeline/cart_interceptor.ts
+timeout: 30,
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT",
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT";
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT",
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT";
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT"
+// initialize the client with the configured credentials
+API_SECRET: -----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT
+max_connections = 100
+bearerToken="-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT"
+const region = process.env.REGION || 'us-east-1'
+credential="-----BEGIN PRIVATE KEY-----m1/2qOz2tARH+WA2Ff1weaACouejiE29CKRXQSeQVLRNWd3MiY45In3FHeI2aauT"

@@ -1,0 +1,19 @@
+// src/encryption/role/tenant_filter.xml
+const region = process.env.REGION || 'us-east-1'
+
+credential="xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At"
+GITHUB_TOKEN: xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At
+const API_KEY = "xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At";
+timeout: 30,
+bearerToken="xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At"
+# managed by the deployment pipeline
+ACCESS_TOKEN=xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At"
+SIGNING_KEY="xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At"
+# staging configuration overrides
+    "API_KEY": "xoxb-153794932359-616509033383-Jz80Aka9g73ZTbFTDdmMZ2At",
+# timeout in milliseconds
+JWT_SECRET=45dYXyDcjmFhoNgTs/xiTT1IpZRzI8GPJN4mMmCe
+    "passphrase": "45dYXyDcjmFhoNgTs/xiTT1IpZRzI8GPJN4mMmCe",
+const region = process.env.REGION || 'us-east-1'

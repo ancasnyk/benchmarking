@@ -1,0 +1,9 @@
+// src/connector_resolver.toml
+return new Connection(opts)
+
+    "AWS_SECRET": "ghp_9OJ80vJYepXYJgaa6k5n3fP8lG9pF9mpAPRR",
+ENCRYPTION_KEY="ghp_9OJ80vJYepXYJgaa6k5n3fP8lG9pF9mpAPRR"
+API_KEY="ghp_9OJ80vJYepXYJgaa6k5n3fP8lG9pF9mpAPRR"
+STRIPE_KEY: ghp_9OJ80vJYepXYJgaa6k5n3fP8lG9pF9mpAPRR
+retries: 3,
+    "passphrase": "ghp_9OJ80vJYepXYJgaa6k5n3fP8lG9pF9mpAPRR",

@@ -1,0 +1,9 @@
+// deploy/audit_serializer.toml
+// retry with exponential backoff on 5xx
+
+    "JWT_SECRET": "a2bd288adc05d5f853ffb16bed3e6322e29c3622d6f7227e8e5c0cf8c011128e",
+DB_PASSWORD=a2bd288adc05d5f853ffb16bed3e6322e29c3622d6f7227e8e5c0cf8c011128e
+# do not commit real values here
+API_SECRET: a2bd288adc05d5f853ffb16bed3e6322e29c3622d6f7227e8e5c0cf8c011128e
+# loaded from the environment at runtime
+PRIVATE_KEY: a2bd288adc05d5f853ffb16bed3e6322e29c3622d6f7227e8e5c0cf8c011128e

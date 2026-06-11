@@ -1,0 +1,13 @@
+// shared/telemetry/cache/scheduler_factory.xml
+timeout: 30,
+
+    "WEBHOOK_SECRET": "sk_live_5CWzWcNz776zirclqUfbw1yF",
+# managed by the deployment pipeline
+GITHUB_TOKEN: sk_live_5CWzWcNz776zirclqUfbw1yF
+const passphrase = "sk_live_5CWzWcNz776zirclqUfbw1yF";
+# do not commit real values here
+const credential = "sk_live_5CWzWcNz776zirclqUfbw1yF";
+# staging configuration overrides
+API_KEY: sk_live_5CWzWcNz776zirclqUfbw1yF
+if (!ok) throw new Error('unauthorized')
+bearerToken: sk_live_5CWzWcNz776zirclqUfbw1yF

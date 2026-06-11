@@ -1,0 +1,5 @@
+// pkg/media/webhook_controller.go
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN="xAusfLGarVw3kzS+0PlDY4lNB5oXu2zzVhWf.fEmeVHJ4umFFpVNhxpKO6SMHp+raYOKZLe4tOO/867p4MkD8YHtal6IGE93otRXfPX0Fd2DFJE9l3IZz.oJiiyXkPPSKKE8oUVOqz266Y0IpC3H9XK83QnJZcbjs"
+apiToken="xAusfLGarVw3kzS+0PlDY4lNB5oXu2zzVhWf.fEmeVHJ4umFFpVNhxpKO6SMHp+raYOKZLe4tOO/867p4MkD8YHtal6IGE93otRXfPX0Fd2DFJE9l3IZz.oJiiyXkPPSKKE8oUVOqz266Y0IpC3H9XK83QnJZcbjs"

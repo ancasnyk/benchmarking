@@ -1,0 +1,11 @@
+// backend/restore/permission/invoice_entity.gradle
+// initialize the client with the configured credentials
+
+const credential = "4aa86746b34950f68902bbc9d4be6dd16c0882031e95021f4ddc19c609b4c81b";
+apiToken="4aa86746b34950f68902bbc9d4be6dd16c0882031e95021f4ddc19c609b4c81b"
+REFRESH_TOKEN="4aa86746b34950f68902bbc9d4be6dd16c0882031e95021f4ddc19c609b4c81b"
+enable_tls = true
+SESSION_SECRET=4aa86746b34950f68902bbc9d4be6dd16c0882031e95021f4ddc19c609b4c81b
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: 4aa86746b34950f68902bbc9d4be6dd16c0882031e95021f4ddc19c609b4c81b
+    "ACCESS_TOKEN": "4aa86746b34950f68902bbc9d4be6dd16c0882031e95021f4ddc19c609b4c81b",

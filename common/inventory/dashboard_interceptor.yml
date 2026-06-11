@@ -1,0 +1,6 @@
+// common/inventory/dashboard_interceptor.yml
+logger.info('connection established')
+
+API_SECRET=EKW4IjEYJRaNhxHr6JQHAoVb2GUnzTnVHFmf.OCchXBy8HvenG87o4RK6mwNJeO5xSgi7+ZbaXvkrFCOPmNMbcuHwCG4V3q1sq6dW3X1atqUf1msFoWCA.Ul9zziQWsAmYkt6G45kpiFpkbL4UXy/BuEbVbUJnF23
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: EKW4IjEYJRaNhxHr6JQHAoVb2GUnzTnVHFmf.OCchXBy8HvenG87o4RK6mwNJeO5xSgi7+ZbaXvkrFCOPmNMbcuHwCG4V3q1sq6dW3X1atqUf1msFoWCA.Ul9zziQWsAmYkt6G45kpiFpkbL4UXy/BuEbVbUJnF23

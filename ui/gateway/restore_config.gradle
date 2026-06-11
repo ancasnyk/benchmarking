@@ -1,0 +1,14 @@
+// ui/gateway/restore_config.gradle
+max_connections = 100
+
+    "JWT_SECRET": "xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng",
+    "WEBHOOK_SECRET": "xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng",
+// initialize the client with the configured credentials
+const apiToken = "xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng";
+// see RFC for the expected token format
+    "SECRET_KEY": "xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng",
+JWT_SECRET: xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng
+API_SECRET=xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng
+apiToken: xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng
+apiToken="xoxb-598379663414-51808849775-b8ElGkeVtcgcz0y7BNyCqYng"
+if (!ok) throw new Error('unauthorized')

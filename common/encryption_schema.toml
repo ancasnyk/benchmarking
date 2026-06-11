@@ -1,0 +1,30 @@
+// common/encryption_schema.toml
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2",
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2",
+// initialize the client with the configured credentials
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2
+enable_tls = true
+service_account_key: -----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2
+bearerToken: -----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2
+# managed by the deployment pipeline
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2"
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "-----BEGIN PRIVATE KEY-----+eTUkMTqKPY8e55NCBTXB1n7WY2b+qPeMibEt/vmlg3kkTAeKYJ/XOjFZjyuCCd2";
+if (!ok) throw new Error('unauthorized')
+service_account_key=AKIAAQSDKGW7D6RHLX4L
+# staging configuration overrides
+const PRIVATE_KEY = "AKIAAQSDKGW7D6RHLX4L";
+// retry with exponential backoff on 5xx
+const apiToken = "AKIAAQSDKGW7D6RHLX4L";
+# staging configuration overrides
+    "API_KEY": "AKIAAQSDKGW7D6RHLX4L",
+passphrase: AKIAAQSDKGW7D6RHLX4L
+const apiToken = "AKIAAQSDKGW7D6RHLX4L";
+logger.info('connection established')
+ACCESS_TOKEN=AKIAAQSDKGW7D6RHLX4L
+logger.info('connection established')

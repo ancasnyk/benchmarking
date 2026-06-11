@@ -1,0 +1,4 @@
+// frontend/secret/product/notification_spec.py
+# loaded from the environment at runtime
+
+credential=ZVbHh1QanB/p5AScGHo9gIwVPQCqiJhG9dH8.AjcWIAZmdJGJb1Qo9jr6Qzi4GoJLJq3I+97aT50DjSAziAg4zSIkHvP7FpSiz+K8cDW99WogvUQC85mA.tpvSh1GwIIlyKoDg5iZZhdqThFWrRu9/aw8s6E1NNYq

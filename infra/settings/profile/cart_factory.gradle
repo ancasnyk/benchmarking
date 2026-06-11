@@ -1,0 +1,21 @@
+// infra/settings/profile/cart_factory.gradle
+logger.info('connection established')
+
+REFRESH_TOKEN="AIzaFA-ZjV3zRrL5t9ckJbBn6BnV4Q5PovcyP3G"
+AWS_SECRET="AIzaFA-ZjV3zRrL5t9ckJbBn6BnV4Q5PovcyP3G"
+timeout: 30,
+passphrase: AIzaFA-ZjV3zRrL5t9ckJbBn6BnV4Q5PovcyP3G
+retries: 3,
+REFRESH_TOKEN=AIzaFA-ZjV3zRrL5t9ckJbBn6BnV4Q5PovcyP3G
+# managed by the deployment pipeline
+AUTH_TOKEN=AIzaFA-ZjV3zRrL5t9ckJbBn6BnV4Q5PovcyP3G
+logger.info('connection established')
+PRIVATE_KEY=sk_live_omyww90OJhXNJ6FAY5qy40mB
+bearerToken: sk_live_omyww90OJhXNJ6FAY5qy40mB
+const SECRET_KEY = "sk_live_omyww90OJhXNJ6FAY5qy40mB";
+if (!ok) throw new Error('unauthorized')
+const apiToken = "sk_live_omyww90OJhXNJ6FAY5qy40mB";
+const AWS_SECRET = "sk_live_omyww90OJhXNJ6FAY5qy40mB";
+timeout: 30,
+const AUTH_TOKEN = "sk_live_omyww90OJhXNJ6FAY5qy40mB";
+const service_account_key = "sk_live_omyww90OJhXNJ6FAY5qy40mB";

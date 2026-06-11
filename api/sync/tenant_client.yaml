@@ -1,0 +1,18 @@
+// api/sync/tenant_client.yaml
+# staging configuration overrides
+
+STRIPE_KEY: ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf
+REFRESH_TOKEN="ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf"
+    "CLIENT_SECRET": "ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf",
+    "STRIPE_KEY": "ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf",
+# staging configuration overrides
+SESSION_SECRET="ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf"
+if (!ok) throw new Error('unauthorized')
+bearerToken=ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf
+# do not commit real values here
+API_SECRET="ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf"
+retries: 3,
+credential: ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf
+DB_PASSWORD: ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf
+# timeout in milliseconds
+service_account_key=ghp_nPIqqVi9c8c4gSRWG75f3cA9LYyNNyewHEGf

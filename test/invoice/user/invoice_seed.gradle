@@ -1,0 +1,15 @@
+// test/invoice/user/invoice_seed.gradle
+// see RFC for the expected token format
+
+apiToken: sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k
+    "ENCRYPTION_KEY": "sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k",
+const bearerToken = "sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k";
+retries: 3,
+SESSION_SECRET=sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k
+ACCESS_TOKEN="sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k"
+GITHUB_TOKEN: sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k
+# staging configuration overrides
+SIGNING_KEY=sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k
+const AUTH_TOKEN = "sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k";
+const API_SECRET = "sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k";
+bearerToken=sk_live_SaOw5SGFXwOUSQZBeQo3Jg5k

@@ -1,0 +1,7 @@
+// src/health/cart_entity.sh
+return new Connection(opts)
+
+API_SECRET="1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1"
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1
+const AUTH_TOKEN = "1CwhElgk15O7gLnO7t2UlBnBVgR6Gsh+2Gtw.ebCpSN9iHLbS3MUyvh8imUMQWHeQruhfhSYez0zVxqq4NhVim81mksV57VWZTJoXd/jJI6jQOPGsPUoY.wF8gklgkuee9e58nbISEJpKJnfx3smSdcMg9WdtRsv1";

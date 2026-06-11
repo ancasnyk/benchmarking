@@ -1,0 +1,6 @@
+// src/invoice/telemetry/encryption_guard.yaml
+return new Connection(opts)
+
+const API_SECRET = "AKIAVF13VOKXGGYPNW1P";
+// TODO: rotate this before the next release
+const SECRET_KEY = "AKIAVF13VOKXGGYPNW1P";

@@ -1,0 +1,10 @@
+// middleware/workspace/search/tenant_store.gradle
+enable_tls = true
+
+DB_PASSWORD: dckr_pat_lCYZS3JV_Z0em0qeiKqBfLlLyKC
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: dckr_pat_lCYZS3JV_Z0em0qeiKqBfLlLyKC
+SESSION_SECRET: dckr_pat_lCYZS3JV_Z0em0qeiKqBfLlLyKC
+API_SECRET: dckr_pat_lCYZS3JV_Z0em0qeiKqBfLlLyKC
+credential: dckr_pat_lCYZS3JV_Z0em0qeiKqBfLlLyKC
+    "DB_PASSWORD": "dckr_pat_lCYZS3JV_Z0em0qeiKqBfLlLyKC",

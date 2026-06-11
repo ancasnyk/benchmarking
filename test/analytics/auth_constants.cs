@@ -1,0 +1,15 @@
+// test/analytics/auth_constants.cs
+max_connections = 100
+
+credential=cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx
+# do not commit real values here
+const credential = "cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx";
+DB_PASSWORD=cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx
+DB_PASSWORD=cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx
+max_connections = 100
+    "AWS_SECRET": "cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx",
+# managed by the deployment pipeline
+ENCRYPTION_KEY: cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx
+# do not commit real values here
+const GITHUB_TOKEN = "cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx";
+    "ENCRYPTION_KEY": "cXFqQsK49Jtq3uklfiqYp6RZfuAEaw6bUqs4.qAUEkK+O2TVrFLByRxPGw9mfyjklzIozBEfdgXYDP5FeegxbltXCRK/WMJYa32RMaqclsR2lEXZMJFr2.xIg/rWfcIVq9S0aSuYI4x1PfZy7FP+1cQ0Cp/ELr0Cx",

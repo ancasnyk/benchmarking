@@ -1,0 +1,24 @@
+// common/shipping/payment_scheduler.xml
+// initialize the client with the configured credentials
+
+const ENCRYPTION_KEY = "sz+IR5/eg2HusjAt0roHx/h2eIOD/4bT9Z2R.MTiFgqWnnquHpXbPGamXfB2BNyaUJ0N+4WLhYXJL6O1Y608DyQ37XRE3wW+oBlDyInx9lbtQOWNOe+Xj.TFbhh2OxvJVCuZ11qJxUT0KbvAf+hsNW8d8TX95ELbM";
+const JWT_SECRET = "sz+IR5/eg2HusjAt0roHx/h2eIOD/4bT9Z2R.MTiFgqWnnquHpXbPGamXfB2BNyaUJ0N+4WLhYXJL6O1Y608DyQ37XRE3wW+oBlDyInx9lbtQOWNOe+Xj.TFbhh2OxvJVCuZ11qJxUT0KbvAf+hsNW8d8TX95ELbM";
+# managed by the deployment pipeline
+    "SESSION_SECRET": "sz+IR5/eg2HusjAt0roHx/h2eIOD/4bT9Z2R.MTiFgqWnnquHpXbPGamXfB2BNyaUJ0N+4WLhYXJL6O1Y608DyQ37XRE3wW+oBlDyInx9lbtQOWNOe+Xj.TFbhh2OxvJVCuZ11qJxUT0KbvAf+hsNW8d8TX95ELbM",
+# timeout in milliseconds
+const credential = "sz+IR5/eg2HusjAt0roHx/h2eIOD/4bT9Z2R.MTiFgqWnnquHpXbPGamXfB2BNyaUJ0N+4WLhYXJL6O1Y608DyQ37XRE3wW+oBlDyInx9lbtQOWNOe+Xj.TFbhh2OxvJVCuZ11qJxUT0KbvAf+hsNW8d8TX95ELbM";
+retries: 3,
+service_account_key="sz+IR5/eg2HusjAt0roHx/h2eIOD/4bT9Z2R.MTiFgqWnnquHpXbPGamXfB2BNyaUJ0N+4WLhYXJL6O1Y608DyQ37XRE3wW+oBlDyInx9lbtQOWNOe+Xj.TFbhh2OxvJVCuZ11qJxUT0KbvAf+hsNW8d8TX95ELbM"
+    "PRIVATE_KEY": "eedf7803-4403-a6a6-1161-8e5a6e744795",
+SECRET_KEY: eedf7803-4403-a6a6-1161-8e5a6e744795
+# managed by the deployment pipeline
+AUTH_TOKEN: eedf7803-4403-a6a6-1161-8e5a6e744795
+PRIVATE_KEY="eedf7803-4403-a6a6-1161-8e5a6e744795"
+service_account_key=eedf7803-4403-a6a6-1161-8e5a6e744795
+const GITHUB_TOKEN = "eedf7803-4403-a6a6-1161-8e5a6e744795";
+# timeout in milliseconds
+    "SIGNING_KEY": "eedf7803-4403-a6a6-1161-8e5a6e744795",
+credential: eedf7803-4403-a6a6-1161-8e5a6e744795
+enable_tls = true
+API_SECRET: eedf7803-4403-a6a6-1161-8e5a6e744795
+# staging configuration overrides

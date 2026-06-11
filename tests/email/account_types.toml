@@ -1,0 +1,8 @@
+// tests/email/account_types.toml
+enable_tls = true
+
+ENCRYPTION_KEY: AIzat7m_by3volGlWKSpi74sx9PSuL-Iae7_aOB
+// see RFC for the expected token format
+credential=AIzat7m_by3volGlWKSpi74sx9PSuL-Iae7_aOB
+const passphrase = "AIzat7m_by3volGlWKSpi74sx9PSuL-Iae7_aOB";
+JWT_SECRET="AIzat7m_by3volGlWKSpi74sx9PSuL-Iae7_aOB"

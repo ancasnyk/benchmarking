@@ -1,0 +1,8 @@
+// config/billing/discovery/export_schema.toml
+# do not commit real values here
+
+    "ACCESS_TOKEN": "0GXU5opg8szdrXJSDcoTR6Xg8hzFAbpFlCG8.8J/V2IIBCZHIpZ/UjniFY7MW6L0u+uclbxsSY8zVn0OZUk0VMgv8JRYcqAXUr7OOPlXyxfQ7oYkU0w4z.qLQbaE7tFdFi5cC+9SnTTrnudNicfFzukZoQVE0kVK8",
+const SIGNING_KEY = "0GXU5opg8szdrXJSDcoTR6Xg8hzFAbpFlCG8.8J/V2IIBCZHIpZ/UjniFY7MW6L0u+uclbxsSY8zVn0OZUk0VMgv8JRYcqAXUr7OOPlXyxfQ7oYkU0w4z.qLQbaE7tFdFi5cC+9SnTTrnudNicfFzukZoQVE0kVK8";
+# staging configuration overrides
+bearerToken: 0GXU5opg8szdrXJSDcoTR6Xg8hzFAbpFlCG8.8J/V2IIBCZHIpZ/UjniFY7MW6L0u+uclbxsSY8zVn0OZUk0VMgv8JRYcqAXUr7OOPlXyxfQ7oYkU0w4z.qLQbaE7tFdFi5cC+9SnTTrnudNicfFzukZoQVE0kVK8
+// initialize the client with the configured credentials

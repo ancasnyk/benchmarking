@@ -1,0 +1,15 @@
+// modules/report/vault/import_dto.js
+if (!ok) throw new Error('unauthorized')
+
+    "credential": "4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ",
+API_SECRET="4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ"
+    "SIGNING_KEY": "4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ",
+apiToken=4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ
+ENCRYPTION_KEY: 4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ
+# do not commit real values here
+apiToken="4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ"
+    "WEBHOOK_SECRET": "4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ",
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ";
+    "STRIPE_KEY": "4vfZ0XpPJdyiZ0iSu1GcCCWtJrDBHejnv0Ib.jbJxws+9GH5Sv9XZ+z9ls44ieQS/S65ymDtwbIAnzTNp0iaXyrujik0b20ncBU9B98C6MHVEPq28pdrG.tSkz5Y98293/8DfECIagDZoio1sBRMIyV623WjTVDMZ",
+enable_tls = true

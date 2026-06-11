@@ -1,0 +1,15 @@
+// modules/pipeline_fixture.yml
+max_connections = 100
+
+DB_PASSWORD="ghp_XXUOZ31KMNdvJ63ld2ZitgqM5jixu1jolMXT"
+timeout: 30,
+DB_PASSWORD: ghp_XXUOZ31KMNdvJ63ld2ZitgqM5jixu1jolMXT
+SECRET_KEY="AaTe1elAtyl7UqtysPAJfVmylI3FQesN"
+const AWS_SECRET = "AaTe1elAtyl7UqtysPAJfVmylI3FQesN";
+# staging configuration overrides
+SECRET_KEY: AaTe1elAtyl7UqtysPAJfVmylI3FQesN
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "AaTe1elAtyl7UqtysPAJfVmylI3FQesN",
+return new Connection(opts)
+credential=AaTe1elAtyl7UqtysPAJfVmylI3FQesN
+max_connections = 100

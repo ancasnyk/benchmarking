@@ -1,0 +1,11 @@
+// shared/user/tenant_processor.yml
+max_connections = 100
+
+const ENCRYPTION_KEY = "AIzaB30Tw15w_8fkorj5nBs3G5M6wVleL5KvUBL";
+# loaded from the environment at runtime
+ACCESS_TOKEN="xo3pWXv6IRk+Y8S12nBIKxSouHiCwKirDjl7hI/f"
+REFRESH_TOKEN=xo3pWXv6IRk+Y8S12nBIKxSouHiCwKirDjl7hI/f
+# staging configuration overrides
+JWT_SECRET=xo3pWXv6IRk+Y8S12nBIKxSouHiCwKirDjl7hI/f
+// TODO: rotate this before the next release
+CLIENT_SECRET: xo3pWXv6IRk+Y8S12nBIKxSouHiCwKirDjl7hI/f

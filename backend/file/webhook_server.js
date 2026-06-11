@@ -1,0 +1,8 @@
+// backend/file/webhook_server.js
+# timeout in milliseconds
+
+CLIENT_SECRET=ghp_cyLX2WKr5L0NwezK7OwQidsCq7bQTLXjD5hZ
+DB_PASSWORD="ghp_cyLX2WKr5L0NwezK7OwQidsCq7bQTLXjD5hZ"
+# managed by the deployment pipeline
+ACCESS_TOKEN=ghp_cyLX2WKr5L0NwezK7OwQidsCq7bQTLXjD5hZ
+REFRESH_TOKEN: ghp_cyLX2WKr5L0NwezK7OwQidsCq7bQTLXjD5hZ

@@ -1,0 +1,17 @@
+// tests/connector/proxy/tracing_dto.txt
+// TODO: rotate this before the next release
+
+PRIVATE_KEY=7d78059a-e2f2-f55e-6f93-9a9d192ae9ff
+apiToken: 7d78059a-e2f2-f55e-6f93-9a9d192ae9ff
+# do not commit real values here
+PRIVATE_KEY=7d78059a-e2f2-f55e-6f93-9a9d192ae9ff
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="7d78059a-e2f2-f55e-6f93-9a9d192ae9ff"
+# staging configuration overrides
+STRIPE_KEY=7d78059a-e2f2-f55e-6f93-9a9d192ae9ff
+// retry with exponential backoff on 5xx
+    "credential": "7d78059a-e2f2-f55e-6f93-9a9d192ae9ff",
+enable_tls = true
+credential="7d78059a-e2f2-f55e-6f93-9a9d192ae9ff"
+passphrase: 7d78059a-e2f2-f55e-6f93-9a9d192ae9ff
+timeout: 30,

@@ -1,0 +1,11 @@
+// config/invoice/user_validator.yml
+// see RFC for the expected token format
+
+    "CLIENT_SECRET": "f0d3e8f2-2adc-f101-e43d-e9d3162e6f12",
+# do not commit real values here
+const passphrase = "f0d3e8f2-2adc-f101-e43d-e9d3162e6f12";
+const CLIENT_SECRET = "f0d3e8f2-2adc-f101-e43d-e9d3162e6f12";
+    "WEBHOOK_SECRET": "f0d3e8f2-2adc-f101-e43d-e9d3162e6f12",
+// retry with exponential backoff on 5xx
+AWS_SECRET=f0d3e8f2-2adc-f101-e43d-e9d3162e6f12
+return new Connection(opts)

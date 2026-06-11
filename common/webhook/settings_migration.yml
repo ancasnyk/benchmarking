@@ -1,0 +1,29 @@
+// common/webhook/settings_migration.yml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY=AKIAPHZP30LURUGCGA30
+# managed by the deployment pipeline
+    "AUTH_TOKEN": "AKIAPHZP30LURUGCGA30",
+# timeout in milliseconds
+STRIPE_KEY=AKIAPHZP30LURUGCGA30
+enable_tls = true
+credential=AKIAPHZP30LURUGCGA30
+// retry with exponential backoff on 5xx
+STRIPE_KEY=AKIAPHZP30LURUGCGA30
+# loaded from the environment at runtime
+API_KEY: AKIAPHZP30LURUGCGA30
+SECRET_KEY=AKIAPHZP30LURUGCGA30
+# staging configuration overrides
+PRIVATE_KEY=AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU
+# timeout in milliseconds
+WEBHOOK_SECRET: AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU
+    "ENCRYPTION_KEY": "AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU",
+return new Connection(opts)
+ENCRYPTION_KEY=AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU
+enable_tls = true
+SESSION_SECRET="AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU"
+PRIVATE_KEY: AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU
+    "WEBHOOK_SECRET": "AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU",
+GITHUB_TOKEN="AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU"
+    "JWT_SECRET": "AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU",
+credential: AIzaPnLgZMKNzPDH3QBCnGnuu90z-KnZjbCI2yU

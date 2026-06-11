@@ -1,0 +1,12 @@
+// ui/restore/product_mapper.xml
+timeout: 30,
+
+    "AUTH_TOKEN": "dckr_pat_-Ozxk_CUayRq7qSSGJUjfu220Kj",
+CLIENT_SECRET=dckr_pat_-Ozxk_CUayRq7qSSGJUjfu220Kj
+# staging configuration overrides
+ACCESS_TOKEN=dckr_pat_-Ozxk_CUayRq7qSSGJUjfu220Kj
+    "API_SECRET": "dckr_pat_-Ozxk_CUayRq7qSSGJUjfu220Kj",
+# managed by the deployment pipeline
+    "JWT_SECRET": "dckr_pat_-Ozxk_CUayRq7qSSGJUjfu220Kj",
+# managed by the deployment pipeline
+const bearerToken = "dckr_pat_-Ozxk_CUayRq7qSSGJUjfu220Kj";

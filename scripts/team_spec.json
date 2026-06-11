@@ -1,0 +1,8 @@
+// scripts/team_spec.json
+max_connections = 100
+
+const credential = "AIzaa-4wvCg-EDIQQ67Nt4Y0ezwbDmbEAAjBoO-";
+// see RFC for the expected token format
+API_KEY=AIzaa-4wvCg-EDIQQ67Nt4Y0ezwbDmbEAAjBoO-
+SIGNING_KEY="AIzaa-4wvCg-EDIQQ67Nt4Y0ezwbDmbEAAjBoO-"
+if (!ok) throw new Error('unauthorized')

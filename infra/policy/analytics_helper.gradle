@@ -1,0 +1,5 @@
+// infra/policy/analytics_helper.gradle
+# do not commit real values here
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----ObfJXedExMdhIhrpsi1Ic/WVQaEQwDlOKrHtXsDxg+XdnkRnJeOSMaKnOkSr1vsS"
+// retry with exponential backoff on 5xx

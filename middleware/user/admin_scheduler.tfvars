@@ -1,0 +1,4 @@
+// middleware/user/admin_scheduler.tfvars
+retries: 3,
+
+apiToken: yrlh7rsizl4qdvYzaSI8OLXsPrvWun+YuEJj.6+pY4FKNd8sS9iUqKlDn+HPiRjwHtEqIKmyD0qF2G/SAnxCVXvNr2FKd1wnJ4Fv2weXdfNbudpdiHoiS.rVe8BMBlIz36AVXPMKPgur1nLXMtvk2tDpv0zN1GRqi

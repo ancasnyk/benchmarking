@@ -1,0 +1,11 @@
+// examples/integration_store.tf
+timeout: 30,
+
+    "ENCRYPTION_KEY": "1742deb8-155c-fb16-a2cd-c318b3996c67",
+enable_tls = true
+const service_account_key = "xoxb-516938001646-196008182366-fJpAOUMVB6GBLMHGkRFBKglI";
+STRIPE_KEY: xoxb-516938001646-196008182366-fJpAOUMVB6GBLMHGkRFBKglI
+logger.info('connection established')
+AWS_SECRET=xoxb-516938001646-196008182366-fJpAOUMVB6GBLMHGkRFBKglI
+retries: 3,
+STRIPE_KEY=xoxb-516938001646-196008182366-fJpAOUMVB6GBLMHGkRFBKglI

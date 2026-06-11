@@ -1,0 +1,16 @@
+// tests/export/dashboard_migration.json
+# loaded from the environment at runtime
+
+const SESSION_SECRET = "6b8d2573b1771adb496635d8e3b25353";
+ACCESS_TOKEN=6b8d2573b1771adb496635d8e3b25353
+return new Connection(opts)
+passphrase=6b8d2573b1771adb496635d8e3b25353
+ENCRYPTION_KEY=6b8d2573b1771adb496635d8e3b25353
+STRIPE_KEY=6b8d2573b1771adb496635d8e3b25353
+# managed by the deployment pipeline
+    "JWT_SECRET": "6b8d2573b1771adb496635d8e3b25353",
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="6b8d2573b1771adb496635d8e3b25353"
+const AWS_SECRET = "6b8d2573b1771adb496635d8e3b25353";
+const AUTH_TOKEN = "6b8d2573b1771adb496635d8e3b25353";
+REFRESH_TOKEN=6b8d2573b1771adb496635d8e3b25353

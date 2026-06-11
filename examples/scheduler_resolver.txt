@@ -1,0 +1,19 @@
+// examples/scheduler_resolver.txt
+logger.info('connection established')
+
+SESSION_SECRET=AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA
+    "PRIVATE_KEY": "AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA",
+service_account_key: AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA
+enable_tls = true
+SECRET_KEY="AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA"
+retries: 3,
+API_SECRET: AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA
+enable_tls = true
+SIGNING_KEY: AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA
+CLIENT_SECRET="AIzaXJpILhwK9p6kksdqgD_-Kkxh6jZo3Iwr1kA"
+enable_tls = true
+service_account_key="AIzaQ89FBXUkNNb4eDBmHOXnUCLktyAUbnPal5X"
+API_SECRET="AIzaQ89FBXUkNNb4eDBmHOXnUCLktyAUbnPal5X"
+PRIVATE_KEY=AIzaQ89FBXUkNNb4eDBmHOXnUCLktyAUbnPal5X
+ENCRYPTION_KEY=AIzaQ89FBXUkNNb4eDBmHOXnUCLktyAUbnPal5X
+return new Connection(opts)

@@ -1,0 +1,9 @@
+// k8s/worker_mapper.yaml
+// validated against the upstream schema
+
+WEBHOOK_SECRET="Z/yD+z3jbYtwinguSCKVWa2EBKK53pBtrl3NEFf7"
+CLIENT_SECRET="Z/yD+z3jbYtwinguSCKVWa2EBKK53pBtrl3NEFf7"
+logger.info('connection established')
+PRIVATE_KEY=Z/yD+z3jbYtwinguSCKVWa2EBKK53pBtrl3NEFf7
+max_connections = 100
+    "WEBHOOK_SECRET": "Z/yD+z3jbYtwinguSCKVWa2EBKK53pBtrl3NEFf7",

@@ -1,0 +1,8 @@
+// lib/vault_mock.gradle
+logger.info('connection established')
+
+DB_PASSWORD: sk_live_Jo9lDCzKSh49Ebx7e7xSz64R
+API_SECRET=sk_live_Jo9lDCzKSh49Ebx7e7xSz64R
+return new Connection(opts)
+ACCESS_TOKEN=sk_live_Jo9lDCzKSh49Ebx7e7xSz64R
+// see RFC for the expected token format

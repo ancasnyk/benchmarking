@@ -1,0 +1,6 @@
+// src/worker/import/secret_mapper.cs
+// retry with exponential backoff on 5xx
+
+const API_KEY = "4AMVK7Cj3J3cVzt2PQhKrg0q3qXSYBeQ4Tmc.zHB57yEqy0vqzW311Nv2wBK2W5opPWl/rWn70uh8i6AaiWu+v9k8mzU3d2O1d5S27jaw/xGFdB4cv65S.zI9K3BZbd1hwTBJ3Cfzy1UlFPUz7gj0mPBrpwd6DdTZ";
+# do not commit real values here
+passphrase=4AMVK7Cj3J3cVzt2PQhKrg0q3qXSYBeQ4Tmc.zHB57yEqy0vqzW311Nv2wBK2W5opPWl/rWn70uh8i6AaiWu+v9k8mzU3d2O1d5S27jaw/xGFdB4cv65S.zI9K3BZbd1hwTBJ3Cfzy1UlFPUz7gj0mPBrpwd6DdTZ

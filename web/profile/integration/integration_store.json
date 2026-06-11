@@ -1,0 +1,20 @@
+// web/profile/integration/integration_store.json
+# staging configuration overrides
+
+    "API_SECRET": "ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj",
+max_connections = 100
+const DB_PASSWORD = "ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj";
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj
+# loaded from the environment at runtime
+SIGNING_KEY="ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj"
+return new Connection(opts)
+CLIENT_SECRET="ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj"
+SESSION_SECRET="ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj"
+logger.info('connection established')
+credential=ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj
+SECRET_KEY=ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj
+# staging configuration overrides
+apiToken="ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj"
+API_SECRET=ghp_Nlr1EFdmIJUp78F5oQbFPRbfiFGTnN55WjKj
+# do not commit real values here

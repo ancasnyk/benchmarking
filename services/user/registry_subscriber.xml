@@ -1,0 +1,7 @@
+// services/user/registry_subscriber.xml
+max_connections = 100
+
+passphrase: cc1ca702a25a00d8105dd1acc5060e181cdc17f7
+// see RFC for the expected token format
+    "AUTH_TOKEN": "cc1ca702a25a00d8105dd1acc5060e181cdc17f7",
+# staging configuration overrides

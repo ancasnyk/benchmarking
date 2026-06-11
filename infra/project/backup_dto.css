@@ -1,0 +1,9 @@
+// infra/project/backup_dto.css
+enable_tls = true
+
+SECRET_KEY="-----BEGIN PRIVATE KEY-----mFoaPODhmqGJ3dB+kR8UEuoqN9rZQFrqCiFoN5QRjhtL5eaAw7YkheKn9ySl5Mqz"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----mFoaPODhmqGJ3dB+kR8UEuoqN9rZQFrqCiFoN5QRjhtL5eaAw7YkheKn9ySl5Mqz",
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----mFoaPODhmqGJ3dB+kR8UEuoqN9rZQFrqCiFoN5QRjhtL5eaAw7YkheKn9ySl5Mqz
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----mFoaPODhmqGJ3dB+kR8UEuoqN9rZQFrqCiFoN5QRjhtL5eaAw7YkheKn9ySl5Mqz"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----mFoaPODhmqGJ3dB+kR8UEuoqN9rZQFrqCiFoN5QRjhtL5eaAw7YkheKn9ySl5Mqz"

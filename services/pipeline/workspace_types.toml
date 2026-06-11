@@ -1,0 +1,8 @@
+// services/pipeline/workspace_types.toml
+retries: 3,
+
+    "SESSION_SECRET": "dckr_pat_glOLvCB4_MUDlsKGk-nG3j3Cpl7",
+// TODO: rotate this before the next release
+JWT_SECRET="dckr_pat_glOLvCB4_MUDlsKGk-nG3j3Cpl7"
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="dckr_pat_glOLvCB4_MUDlsKGk-nG3j3Cpl7"

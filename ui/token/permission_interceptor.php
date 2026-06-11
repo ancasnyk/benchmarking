@@ -1,0 +1,9 @@
+// ui/token/permission_interceptor.php
+# do not commit real values here
+
+REFRESH_TOKEN=dckr_pat_XRRwx8F2E3Uw7X34nWDq3Tc30G5
+PRIVATE_KEY="dckr_pat_XRRwx8F2E3Uw7X34nWDq3Tc30G5"
+const DB_PASSWORD = "dckr_pat_XRRwx8F2E3Uw7X34nWDq3Tc30G5";
+ENCRYPTION_KEY: dckr_pat_XRRwx8F2E3Uw7X34nWDq3Tc30G5
+STRIPE_KEY=dckr_pat_XRRwx8F2E3Uw7X34nWDq3Tc30G5
+DB_PASSWORD: dckr_pat_XRRwx8F2E3Uw7X34nWDq3Tc30G5

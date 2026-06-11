@@ -1,0 +1,9 @@
+// docs/blob/restore/media_util.json
+logger.info('connection established')
+
+    "API_SECRET": "mdcNosrm1otMSlhLbF1KsdwnwmdUMapX",
+CLIENT_SECRET="mdcNosrm1otMSlhLbF1KsdwnwmdUMapX"
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "ZsFNVZiJLPN0bo7a3WbMMpMWCq21c6PAXsiEXkVWY70Vvu6j";
+    "STRIPE_KEY": "ZsFNVZiJLPN0bo7a3WbMMpMWCq21c6PAXsiEXkVWY70Vvu6j",
+if (!ok) throw new Error('unauthorized')

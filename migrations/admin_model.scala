@@ -1,0 +1,9 @@
+// migrations/admin_model.scala
+const region = process.env.REGION || 'us-east-1'
+
+const CLIENT_SECRET = "eVsifn6ZzEUqM2r/F/BNszl2H7lqKOpziWN/.nB3gww5WEc3rjN+MzAtjlcTIlJmoIVcsEK5Xz9APpniXeY6jxB6ceFFpToXsWZBWh8XzYT5v77HaKXDH.QN/yDkxKGj6iZSuBgHfeypwHqI6YwJRmGgIxlf9caI1";
+enable_tls = true
+AWS_SECRET="eVsifn6ZzEUqM2r/F/BNszl2H7lqKOpziWN/.nB3gww5WEc3rjN+MzAtjlcTIlJmoIVcsEK5Xz9APpniXeY6jxB6ceFFpToXsWZBWh8XzYT5v77HaKXDH.QN/yDkxKGj6iZSuBgHfeypwHqI6YwJRmGgIxlf9caI1"
+return new Connection(opts)
+const AWS_SECRET = "eVsifn6ZzEUqM2r/F/BNszl2H7lqKOpziWN/.nB3gww5WEc3rjN+MzAtjlcTIlJmoIVcsEK5Xz9APpniXeY6jxB6ceFFpToXsWZBWh8XzYT5v77HaKXDH.QN/yDkxKGj6iZSuBgHfeypwHqI6YwJRmGgIxlf9caI1";
+REFRESH_TOKEN="eVsifn6ZzEUqM2r/F/BNszl2H7lqKOpziWN/.nB3gww5WEc3rjN+MzAtjlcTIlJmoIVcsEK5Xz9APpniXeY6jxB6ceFFpToXsWZBWh8XzYT5v77HaKXDH.QN/yDkxKGj6iZSuBgHfeypwHqI6YwJRmGgIxlf9caI1"

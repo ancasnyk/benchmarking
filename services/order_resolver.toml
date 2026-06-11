@@ -1,0 +1,14 @@
+// services/order_resolver.toml
+# managed by the deployment pipeline
+
+const PRIVATE_KEY = "fG47UbcSXFF11vMGkRoWP5UiXNB7LDNT";
+apiToken: Blici7QAVEG+3nYPodxJDNdrcrBOfzuCxX5uZnzc
+max_connections = 100
+service_account_key=Blici7QAVEG+3nYPodxJDNdrcrBOfzuCxX5uZnzc
+# do not commit real values here
+AWS_SECRET: Blici7QAVEG+3nYPodxJDNdrcrBOfzuCxX5uZnzc
+    "SESSION_SECRET": "Blici7QAVEG+3nYPodxJDNdrcrBOfzuCxX5uZnzc",
+SIGNING_KEY="Blici7QAVEG+3nYPodxJDNdrcrBOfzuCxX5uZnzc"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: Blici7QAVEG+3nYPodxJDNdrcrBOfzuCxX5uZnzc
+// retry with exponential backoff on 5xx

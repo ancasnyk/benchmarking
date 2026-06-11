@@ -1,0 +1,16 @@
+// infra/invoice_listener.yaml
+// see RFC for the expected token format
+
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----HCYoDwnf2nn1j68pbVEOK3/McQb7QKVV/k0dM3YoU65q+zRpvMXK3Gtz+AA7KqtE";
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----HCYoDwnf2nn1j68pbVEOK3/McQb7QKVV/k0dM3YoU65q+zRpvMXK3Gtz+AA7KqtE";
+# staging configuration overrides
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----HCYoDwnf2nn1j68pbVEOK3/McQb7QKVV/k0dM3YoU65q+zRpvMXK3Gtz+AA7KqtE
+AUTH_TOKEN="AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp"
+SESSION_SECRET="AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp"
+const AUTH_TOKEN = "AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp";
+apiToken=AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp
+retries: 3,
+const PRIVATE_KEY = "AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp";
+return new Connection(opts)
+bearerToken: AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp
+const AWS_SECRET = "AIzaYQvx-idggbKcUMFsxZTic5Q1pPEK_dgytfp";

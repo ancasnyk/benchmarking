@@ -1,0 +1,5 @@
+// handlers/settings_migration.php
+max_connections = 100
+
+const apiToken = "aXMGWMxMyIM6CIj/EqiODWcLHhwrRgrJrX7x.zMLaro+WN9ch4D5j4bhWRqviPPCuR2TWzHqnI8+u7M84nhEBXPBmM1p7d4S2dz4qyWGrmtcDkWPymMw6.DBRV4v6LI9K116WYuQrkWyUZDDSOsrEnIiGRAGLOXok";
+const ENCRYPTION_KEY = "aXMGWMxMyIM6CIj/EqiODWcLHhwrRgrJrX7x.zMLaro+WN9ch4D5j4bhWRqviPPCuR2TWzHqnI8+u7M84nhEBXPBmM1p7d4S2dz4qyWGrmtcDkWPymMw6.DBRV4v6LI9K116WYuQrkWyUZDDSOsrEnIiGRAGLOXok";

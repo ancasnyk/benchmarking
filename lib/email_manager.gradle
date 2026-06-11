@@ -1,0 +1,18 @@
+// lib/email_manager.gradle
+timeout: 30,
+
+    "ACCESS_TOKEN": "AKIA1PRADQI414X9GDTH",
+API_SECRET=AKIA1PRADQI414X9GDTH
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "AKIA1PRADQI414X9GDTH",
+# staging configuration overrides
+STRIPE_KEY="AKIA1PRADQI414X9GDTH"
+// retry with exponential backoff on 5xx
+passphrase="AKIA1PRADQI414X9GDTH"
+# loaded from the environment at runtime
+WEBHOOK_SECRET="AKIA1PRADQI414X9GDTH"
+passphrase=AKIA1PRADQI414X9GDTH
+apiToken=AKIA1PRADQI414X9GDTH
+enable_tls = true
+    "bearerToken": "AKIA1PRADQI414X9GDTH",
+timeout: 30,

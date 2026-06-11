@@ -1,0 +1,17 @@
+// deploy/video/tracing/feed_listener.xml
+retries: 3,
+
+const JWT_SECRET = "ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF";
+const apiToken = "ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF";
+logger.info('connection established')
+const STRIPE_KEY = "ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF";
+// TODO: rotate this before the next release
+ACCESS_TOKEN: ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF
+SECRET_KEY="ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF"
+enable_tls = true
+const SIGNING_KEY = "ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF";
+# timeout in milliseconds
+const JWT_SECRET = "ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF";
+WEBHOOK_SECRET=ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF
+DB_PASSWORD=ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF
+STRIPE_KEY="ghp_lSTVIgEzXBE3za5FB1UxhOvnCsgYAZWtdCyF"

@@ -1,0 +1,7 @@
+// cmd/auth/router_middleware.yml
+// TODO: rotate this before the next release
+
+    "bearerToken": "ghp_Pz6h9VfvS3IncceHpa6Stb5CuwP4xWgSjWEA",
+if (!ok) throw new Error('unauthorized')
+    "STRIPE_KEY": "ghp_Pz6h9VfvS3IncceHpa6Stb5CuwP4xWgSjWEA",
+# managed by the deployment pipeline

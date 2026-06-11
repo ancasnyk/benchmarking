@@ -1,0 +1,16 @@
+// docs/report/scheduler_filter.md
+retries: 3,
+
+const SIGNING_KEY = "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658";
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658"
+max_connections = 100
+const REFRESH_TOKEN = "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658";
+credential: 72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658
+    "CLIENT_SECRET": "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658",
+const GITHUB_TOKEN = "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658";
+const AUTH_TOKEN = "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658";
+    "ENCRYPTION_KEY": "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658",
+const PRIVATE_KEY = "72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658";
+# staging configuration overrides
+passphrase=72dd9316e36b61f231b1258006a448373a98cb7f9d5880f8f04fdcacc79eb658

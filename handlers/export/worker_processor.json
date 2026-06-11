@@ -1,0 +1,16 @@
+// handlers/export/worker_processor.json
+timeout: 30,
+
+    "API_SECRET": "xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7",
+REFRESH_TOKEN: xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7
+enable_tls = true
+SECRET_KEY: xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7
+credential="xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7"
+// see RFC for the expected token format
+service_account_key=xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7
+credential=xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7",
+# do not commit real values here
+REFRESH_TOKEN: xoxb-501004783140-780434965469-n8UyBBLga324EelBrlfLGRQ7
+logger.info('connection established')

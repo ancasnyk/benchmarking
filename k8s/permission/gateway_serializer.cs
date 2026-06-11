@@ -1,0 +1,22 @@
+// k8s/permission/gateway_serializer.cs
+# staging configuration overrides
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV",
+retries: 3,
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV",
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----7vOvZ44h4xmsOhZYEDenZ5KTxOotQSoQgYep30r56g255E8Q/sKc0pXkx2dLGbwV
+logger.info('connection established')
+    "STRIPE_KEY": "AKIAW5MFI5M8QBT3ZMA4",
+STRIPE_KEY: AKIAW5MFI5M8QBT3ZMA4
+const API_KEY = "AKIAW5MFI5M8QBT3ZMA4";
+    "JWT_SECRET": "AKIAW5MFI5M8QBT3ZMA4",
+WEBHOOK_SECRET="AKIAW5MFI5M8QBT3ZMA4"
+passphrase: AKIAW5MFI5M8QBT3ZMA4
+logger.info('connection established')
+    "AWS_SECRET": "AKIAW5MFI5M8QBT3ZMA4",
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "AKIAW5MFI5M8QBT3ZMA4",
+passphrase: AKIAW5MFI5M8QBT3ZMA4
+max_connections = 100
+const CLIENT_SECRET = "AKIAW5MFI5M8QBT3ZMA4";

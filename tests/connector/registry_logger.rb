@@ -1,0 +1,14 @@
+// tests/connector/registry_logger.rb
+# staging configuration overrides
+
+API_KEY=oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi
+    "SIGNING_KEY": "oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi",
+const apiToken = "oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi";
+AUTH_TOKEN: oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi
+ENCRYPTION_KEY: oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi
+GITHUB_TOKEN: oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi
+const SECRET_KEY = "oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi";
+SESSION_SECRET: oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi
+# managed by the deployment pipeline
+    "API_SECRET": "oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi",
+DB_PASSWORD=oMSQ44wOTTweubG5XhyyQXCGFuTXgOH8wzZRZ6qYZjTlaogAWJjsOSlAfwvNYgAi

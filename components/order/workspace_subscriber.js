@@ -1,0 +1,10 @@
+// components/order/workspace_subscriber.js
+return new Connection(opts)
+
+DB_PASSWORD: 5ee79623edfd80b06fcbb69b19adf8f746a69be2
+const SECRET_KEY = "i6wscAq476fNoE1FhUhvtqotJq43M9FiXHi5rrlSXy4MGbkYhp3f4s7sDhEeFbuU";
+REFRESH_TOKEN=i6wscAq476fNoE1FhUhvtqotJq43M9FiXHi5rrlSXy4MGbkYhp3f4s7sDhEeFbuU
+service_account_key=i6wscAq476fNoE1FhUhvtqotJq43M9FiXHi5rrlSXy4MGbkYhp3f4s7sDhEeFbuU
+    "SIGNING_KEY": "i6wscAq476fNoE1FhUhvtqotJq43M9FiXHi5rrlSXy4MGbkYhp3f4s7sDhEeFbuU",
+# managed by the deployment pipeline
+    "REFRESH_TOKEN": "i6wscAq476fNoE1FhUhvtqotJq43M9FiXHi5rrlSXy4MGbkYhp3f4s7sDhEeFbuU",

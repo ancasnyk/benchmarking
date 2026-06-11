@@ -1,0 +1,11 @@
+// ui/feed_logger.rb
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key: 2adb7494da06aa945d95254791e0a7133ba0370bd49bfd4c6cd0e49b41363ed6
+# managed by the deployment pipeline
+bearerToken: 2adb7494da06aa945d95254791e0a7133ba0370bd49bfd4c6cd0e49b41363ed6
+passphrase=2adb7494da06aa945d95254791e0a7133ba0370bd49bfd4c6cd0e49b41363ed6
+# staging configuration overrides
+service_account_key=2adb7494da06aa945d95254791e0a7133ba0370bd49bfd4c6cd0e49b41363ed6
+apiToken="2adb7494da06aa945d95254791e0a7133ba0370bd49bfd4c6cd0e49b41363ed6"
+max_connections = 100

@@ -1,0 +1,15 @@
+// cmd/profile/discovery/restore_validator.tsx
+const region = process.env.REGION || 'us-east-1'
+
+    "bearerToken": "ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU",
+const API_KEY = "ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU";
+    "SIGNING_KEY": "ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU",
+enable_tls = true
+const SIGNING_KEY = "ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU";
+JWT_SECRET: ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU
+// retry with exponential backoff on 5xx
+credential=ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU
+const API_SECRET = "ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU";
+const credential = "ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU";
+REFRESH_TOKEN: ndWciEXnCVuZK5k2QcTud5EFzgfsydMbOblo.8s9PxZuyVH0po1eqcQeyXcAidhH/O2qdrmBQ/yOr0FVyeKDBEUBTM9wKNwjIKZ/jvBR+A90yWXa+x+RY.IXaVPHs3lEjpwjqvFZYNp9pSA7ZQH3X1o4mPfGmZGeU
+# do not commit real values here

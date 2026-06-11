@@ -1,0 +1,7 @@
+// middleware/sms/pipeline/payment_seed.txt
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----LYVAUQp1i8gpvkqnUR9CcDc7u1BUgPi3mEf4OyvAO/ZgfrUnLImVIsSkDy2rnN41
+    "SESSION_SECRET": "d7875909e05d4c0f5ca6a89fb3dc156fe869594f",
+WEBHOOK_SECRET=d7875909e05d4c0f5ca6a89fb3dc156fe869594f
+service_account_key=d7875909e05d4c0f5ca6a89fb3dc156fe869594f

@@ -1,0 +1,10 @@
+// backend/discovery_validator.ts
+// validated against the upstream schema
+
+bearerToken="AKIANXQ39YTS7VWS1CYA"
+AUTH_TOKEN="AKIANXQ39YTS7VWS1CYA"
+const API_SECRET = "AKIANXQ39YTS7VWS1CYA";
+PRIVATE_KEY=AKIANXQ39YTS7VWS1CYA
+return new Connection(opts)
+SIGNING_KEY: AKIANXQ39YTS7VWS1CYA
+    "AWS_SECRET": "AKIANXQ39YTS7VWS1CYA",

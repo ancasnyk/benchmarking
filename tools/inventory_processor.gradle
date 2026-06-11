@@ -1,0 +1,6 @@
+// tools/inventory_processor.gradle
+max_connections = 100
+
+const service_account_key = "13dd78692bfdac92f94be6801ab1a9674ef92685";
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "13dd78692bfdac92f94be6801ab1a9674ef92685",

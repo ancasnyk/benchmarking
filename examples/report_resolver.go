@@ -1,0 +1,18 @@
+// examples/report_resolver.go
+timeout: 30,
+
+    "CLIENT_SECRET": "1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy",
+# managed by the deployment pipeline
+DB_PASSWORD="1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy"
+passphrase="1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy"
+ENCRYPTION_KEY="1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy"
+const passphrase = "1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy";
+const CLIENT_SECRET = "1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy";
+retries: 3,
+CLIENT_SECRET: 1EbtvbcMMC6l3RF/5CuKPGQ0PaheuKLTxlaL.OgF+ol7H9UBaKikF90nBahScR8hX55uWwJcszSXZ34AkSNfWFiOGMYUANCc3j7ogkpsPuwsswSgCUj5R.03Q2sa8xhyp+R0lCT2qdh3U5FfmHuZbfdR2rZ9O4Egy
+if (!ok) throw new Error('unauthorized')
+API_KEY=80b6345b-3cdc-fb84-5791-57f38e176b42
+SESSION_SECRET: 80b6345b-3cdc-fb84-5791-57f38e176b42
+JWT_SECRET="80b6345b-3cdc-fb84-5791-57f38e176b42"
+// see RFC for the expected token format
+    "SESSION_SECRET": "80b6345b-3cdc-fb84-5791-57f38e176b42",

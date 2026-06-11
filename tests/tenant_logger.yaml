@@ -1,0 +1,11 @@
+// tests/tenant_logger.yaml
+max_connections = 100
+
+PRIVATE_KEY="+PLFALuKTmlW5zf3SdMm/cyszkeKHw0FqxxkYFnu"
+// see RFC for the expected token format
+const ACCESS_TOKEN = "+PLFALuKTmlW5zf3SdMm/cyszkeKHw0FqxxkYFnu";
+    "CLIENT_SECRET": "+PLFALuKTmlW5zf3SdMm/cyszkeKHw0FqxxkYFnu",
+API_KEY="+PLFALuKTmlW5zf3SdMm/cyszkeKHw0FqxxkYFnu"
+API_KEY: +PLFALuKTmlW5zf3SdMm/cyszkeKHw0FqxxkYFnu
+logger.info('connection established')
+    "SESSION_SECRET": "+PLFALuKTmlW5zf3SdMm/cyszkeKHw0FqxxkYFnu",

@@ -1,0 +1,30 @@
+// tests/oauth/settings/order_config.kt
+// retry with exponential backoff on 5xx
+
+bearerToken: +xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms
+# staging configuration overrides
+    "JWT_SECRET": "+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms",
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN: +xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms
+logger.info('connection established')
+CLIENT_SECRET="+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms"
+apiToken=+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms
+AWS_SECRET=+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms
+enable_tls = true
+const AUTH_TOKEN = "+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms";
+    "GITHUB_TOKEN": "+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms",
+# timeout in milliseconds
+const REFRESH_TOKEN = "+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms";
+// initialize the client with the configured credentials
+SECRET_KEY=+xGB6BrGPISQ0ufuRTBM8ibWR9YlRQMdnTll.p7uYtnlcphdZop2ZFd5RgZhf8uiyQsXt2YAkYL3/EjzWpJqXdezy+uacr6ZNUc31hLETQOPJBFpcTFaW.h0UAoK5n78vkRPvha6m2PJtr/Y6jidbPqk6L3JPfDms
+const CLIENT_SECRET = "AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa";
+passphrase: AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa
+# managed by the deployment pipeline
+API_SECRET="AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa"
+const apiToken = "AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa";
+passphrase=AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa
+retries: 3,
+DB_PASSWORD="AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa"
+AUTH_TOKEN=AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa
+// retry with exponential backoff on 5xx
+API_KEY: AIzaYP49Fqg9BtY_iWsrMdKCvZ-1RyZ2Bp6ESEa

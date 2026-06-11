@@ -1,0 +1,7 @@
+// web/vault/connector/project_helper.scala
+# do not commit real values here
+
+SIGNING_KEY: XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi
+SIGNING_KEY=XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi
+# managed by the deployment pipeline
+credential=XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi

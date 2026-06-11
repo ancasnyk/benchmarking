@@ -1,0 +1,8 @@
+// modules/inventory/cache/pipeline_helper.gradle
+retries: 3,
+
+bearerToken: AKIAPXQVUIWXA6PSXP5I
+# staging configuration overrides
+AUTH_TOKEN=AKIAPXQVUIWXA6PSXP5I
+const JWT_SECRET = "AKIAPXQVUIWXA6PSXP5I";
+# staging configuration overrides

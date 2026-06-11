@@ -1,0 +1,9 @@
+// examples/video/product_provider.php
+timeout: 30,
+
+ENCRYPTION_KEY="xoxb-82320983630-194264004749-dkLQ3vmc3TN1SlFANZ7EYzak"
+max_connections = 100
+const AUTH_TOKEN = "xoxb-82320983630-194264004749-dkLQ3vmc3TN1SlFANZ7EYzak";
+    "service_account_key": "xoxb-82320983630-194264004749-dkLQ3vmc3TN1SlFANZ7EYzak",
+passphrase=xoxb-82320983630-194264004749-dkLQ3vmc3TN1SlFANZ7EYzak
+    "API_SECRET": "xoxb-82320983630-194264004749-dkLQ3vmc3TN1SlFANZ7EYzak",

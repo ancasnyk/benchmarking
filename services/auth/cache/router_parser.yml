@@ -1,0 +1,12 @@
+// services/auth/cache/router_parser.yml
+logger.info('connection established')
+
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2"
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2"
+// retry with exponential backoff on 5xx
+    "passphrase": "-----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2",
+service_account_key: -----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2
+    "apiToken": "-----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2",
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----UKsI2R37k22LqM0R8ZTxutLd8yfUp8EysJHmoRP0UvWGBcKFTsp5mwzxog1hhTL2"
+// initialize the client with the configured credentials

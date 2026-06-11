@@ -1,0 +1,7 @@
+// k8s/product/report_adapter.gradle
+// see RFC for the expected token format
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----6BF2Ba+mb1sUC9s6c9ycUQSGrkQbIP5iuBcaXX6bcchWJXzkHzRLHQhWS0pGalsr"
+const bearerToken = "-----BEGIN PRIVATE KEY-----6BF2Ba+mb1sUC9s6c9ycUQSGrkQbIP5iuBcaXX6bcchWJXzkHzRLHQhWS0pGalsr";
+apiToken: -----BEGIN PRIVATE KEY-----6BF2Ba+mb1sUC9s6c9ycUQSGrkQbIP5iuBcaXX6bcchWJXzkHzRLHQhWS0pGalsr
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----6BF2Ba+mb1sUC9s6c9ycUQSGrkQbIP5iuBcaXX6bcchWJXzkHzRLHQhWS0pGalsr

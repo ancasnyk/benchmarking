@@ -1,0 +1,26 @@
+// shared/settings_factory.sh
+// see RFC for the expected token format
+
+ACCESS_TOKEN=aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4";
+WEBHOOK_SECRET: aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4
+// retry with exponential backoff on 5xx
+API_SECRET=aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4
+    "ENCRYPTION_KEY": "aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4",
+timeout: 30,
+ACCESS_TOKEN=aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4
+# timeout in milliseconds
+credential=aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4
+    "SECRET_KEY": "aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4",
+PRIVATE_KEY=aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4
+timeout: 30,
+    "ACCESS_TOKEN": "aNundU3k9w4VBEpGmegzFMKKyzgNqNd+znz3.Pu0kudXCRe2aDuVsFz68i3/qTywesUUfRMApdyEk2tk/N1Iq6BbBAJWehCVEBZm1lzs3dlPC4zaFEG14.rhYSNP/pyFzqHFApMdny/RN8JvXUu1w65THTyroqeU4",
+// see RFC for the expected token format
+AWS_SECRET: AIzaDOAsfLpFjD7IkW_WORGMWW89DIkijfu0UHB
+STRIPE_KEY: AIzaDOAsfLpFjD7IkW_WORGMWW89DIkijfu0UHB
+SESSION_SECRET="6o8PeMHObAIICWAe3RsWzpxQ00MEfISP"
+STRIPE_KEY: 6o8PeMHObAIICWAe3RsWzpxQ00MEfISP
+// see RFC for the expected token format
+const API_KEY = "6o8PeMHObAIICWAe3RsWzpxQ00MEfISP";
+apiToken="6o8PeMHObAIICWAe3RsWzpxQ00MEfISP"

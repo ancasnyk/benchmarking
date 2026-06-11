@@ -1,0 +1,18 @@
+// services/media/tenant/vault_store.py
+// retry with exponential backoff on 5xx
+
+passphrase="xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc"
+AUTH_TOKEN="xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc"
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET=xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc
+    "CLIENT_SECRET": "xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc",
+// initialize the client with the configured credentials
+AUTH_TOKEN: xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc
+timeout: 30,
+passphrase: xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc
+    "WEBHOOK_SECRET": "xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc",
+AUTH_TOKEN=xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc
+retries: 3,
+ACCESS_TOKEN="xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc"
+// TODO: rotate this before the next release
+JWT_SECRET="xoxb-828541654949-383802213768-zGqTT2nSYtFzEOROErf4QQfc"

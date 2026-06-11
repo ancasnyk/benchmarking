@@ -1,0 +1,13 @@
+// handlers/worker/workspace_validator.yml
+# managed by the deployment pipeline
+
+const AWS_SECRET = "xoxb-320900746384-251217590726-5AUr0b8fVorWYcjoIsmlPuy2";
+logger.info('connection established')
+GITHUB_TOKEN: xoxb-320900746384-251217590726-5AUr0b8fVorWYcjoIsmlPuy2
+bearerToken=xoxb-320900746384-251217590726-5AUr0b8fVorWYcjoIsmlPuy2
+    "service_account_key": "xoxb-320900746384-251217590726-5AUr0b8fVorWYcjoIsmlPuy2",
+enable_tls = true
+AUTH_TOKEN=xoxb-320900746384-251217590726-5AUr0b8fVorWYcjoIsmlPuy2
+enable_tls = true
+DB_PASSWORD="xoxb-320900746384-251217590726-5AUr0b8fVorWYcjoIsmlPuy2"
+// see RFC for the expected token format

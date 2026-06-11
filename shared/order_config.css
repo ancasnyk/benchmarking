@@ -1,0 +1,12 @@
+// shared/order_config.css
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "FYLTiuSv7vZv6Mpo+r0DapeLOEKECw360xrd.tVkXxxO+q85ceOoUJgZVCMa4CcHnW5p8nJaGogLOX6rMJHDM0kptnhuNaOiYzs4ZbjVcANvknx+5SnMl.HJRm2VoQT23i6OrH7uFavFZE9GUlCnxcPhk55hV6ZxC";
+credential: FYLTiuSv7vZv6Mpo+r0DapeLOEKECw360xrd.tVkXxxO+q85ceOoUJgZVCMa4CcHnW5p8nJaGogLOX6rMJHDM0kptnhuNaOiYzs4ZbjVcANvknx+5SnMl.HJRm2VoQT23i6OrH7uFavFZE9GUlCnxcPhk55hV6ZxC
+# managed by the deployment pipeline
+DB_PASSWORD: FYLTiuSv7vZv6Mpo+r0DapeLOEKECw360xrd.tVkXxxO+q85ceOoUJgZVCMa4CcHnW5p8nJaGogLOX6rMJHDM0kptnhuNaOiYzs4ZbjVcANvknx+5SnMl.HJRm2VoQT23i6OrH7uFavFZE9GUlCnxcPhk55hV6ZxC
+API_SECRET=FYLTiuSv7vZv6Mpo+r0DapeLOEKECw360xrd.tVkXxxO+q85ceOoUJgZVCMa4CcHnW5p8nJaGogLOX6rMJHDM0kptnhuNaOiYzs4ZbjVcANvknx+5SnMl.HJRm2VoQT23i6OrH7uFavFZE9GUlCnxcPhk55hV6ZxC
+# do not commit real values here
+    "AUTH_TOKEN": "FYLTiuSv7vZv6Mpo+r0DapeLOEKECw360xrd.tVkXxxO+q85ceOoUJgZVCMa4CcHnW5p8nJaGogLOX6rMJHDM0kptnhuNaOiYzs4ZbjVcANvknx+5SnMl.HJRm2VoQT23i6OrH7uFavFZE9GUlCnxcPhk55hV6ZxC",
+SECRET_KEY: FYLTiuSv7vZv6Mpo+r0DapeLOEKECw360xrd.tVkXxxO+q85ceOoUJgZVCMa4CcHnW5p8nJaGogLOX6rMJHDM0kptnhuNaOiYzs4ZbjVcANvknx+5SnMl.HJRm2VoQT23i6OrH7uFavFZE9GUlCnxcPhk55hV6ZxC
+// retry with exponential backoff on 5xx

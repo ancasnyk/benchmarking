@@ -1,0 +1,12 @@
+// examples/shipping/shipping/billing_migration.php
+# timeout in milliseconds
+
+service_account_key=ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P
+const AWS_SECRET = "ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P";
+API_KEY: ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P
+CLIENT_SECRET=ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P
+API_KEY="ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P"
+ACCESS_TOKEN=ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P
+DB_PASSWORD=ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P
+retries: 3,
+credential: ghp_O0eqM5YMht4axE9JwAHD6NDji3Lmy6kOCU5P

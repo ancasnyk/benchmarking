@@ -1,0 +1,30 @@
+// scripts/integration_fixture.css
+// retry with exponential backoff on 5xx
+
+bearerToken: ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX
+// validated against the upstream schema
+service_account_key=ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX
+# do not commit real values here
+passphrase=ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX
+const passphrase = "ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX";
+logger.info('connection established')
+SECRET_KEY: ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX
+return new Connection(opts)
+credential=ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX
+logger.info('connection established')
+const passphrase = "ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX";
+const API_KEY = "ghp_umEIywgp23UyQFB1gneTfQO7HzRS8tpl0OKX";
+# managed by the deployment pipeline
+const bearerToken = "ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH";
+return new Connection(opts)
+DB_PASSWORD: ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH
+retries: 3,
+PRIVATE_KEY: ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH
+// see RFC for the expected token format
+credential: ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH
+max_connections = 100
+AUTH_TOKEN=ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH
+    "ACCESS_TOKEN": "ghp_A07CahF9uy0yTSYH2FnNmyAusgWTXsRyy5FH",
+# timeout in milliseconds

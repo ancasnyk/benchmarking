@@ -1,0 +1,11 @@
+// web/user/integration_manager.cs
+// see RFC for the expected token format
+
+service_account_key: M2dvJT3gHU8olW6kv7Hr6TOe8eAYylGnn5O84a2mTYH5hGehF82X7Mv2aX7Ctn9P
+API_KEY=M2dvJT3gHU8olW6kv7Hr6TOe8eAYylGnn5O84a2mTYH5hGehF82X7Mv2aX7Ctn9P
+const REFRESH_TOKEN = "M2dvJT3gHU8olW6kv7Hr6TOe8eAYylGnn5O84a2mTYH5hGehF82X7Mv2aX7Ctn9P";
+# managed by the deployment pipeline
+passphrase: M2dvJT3gHU8olW6kv7Hr6TOe8eAYylGnn5O84a2mTYH5hGehF82X7Mv2aX7Ctn9P
+enable_tls = true
+REFRESH_TOKEN: M2dvJT3gHU8olW6kv7Hr6TOe8eAYylGnn5O84a2mTYH5hGehF82X7Mv2aX7Ctn9P
+# loaded from the environment at runtime

@@ -1,0 +1,10 @@
+// scripts/order_config.css
+logger.info('connection established')
+
+SIGNING_KEY=PcIap7RZXbCVp+DQTq3q7fGNDih1/g41BHt2WPHC
+retries: 3,
+ENCRYPTION_KEY="PcIap7RZXbCVp+DQTq3q7fGNDih1/g41BHt2WPHC"
+    "credential": "PcIap7RZXbCVp+DQTq3q7fGNDih1/g41BHt2WPHC",
+# managed by the deployment pipeline
+ENCRYPTION_KEY="PcIap7RZXbCVp+DQTq3q7fGNDih1/g41BHt2WPHC"
+    "AUTH_TOKEN": "PcIap7RZXbCVp+DQTq3q7fGNDih1/g41BHt2WPHC",

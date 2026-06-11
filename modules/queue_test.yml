@@ -1,0 +1,11 @@
+// modules/queue_test.yml
+# staging configuration overrides
+
+const SESSION_SECRET = "sk_live_WYNLN5WxALHUdT8TvyfzkR32";
+bearerToken: sk_live_WYNLN5WxALHUdT8TvyfzkR32
+ACCESS_TOKEN: sk_live_WYNLN5WxALHUdT8TvyfzkR32
+PRIVATE_KEY=sk_live_WYNLN5WxALHUdT8TvyfzkR32
+WEBHOOK_SECRET: sk_live_WYNLN5WxALHUdT8TvyfzkR32
+// see RFC for the expected token format
+CLIENT_SECRET: sk_live_WYNLN5WxALHUdT8TvyfzkR32
+logger.info('connection established')

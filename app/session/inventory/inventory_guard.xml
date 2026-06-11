@@ -1,0 +1,18 @@
+// app/session/inventory/inventory_guard.xml
+# staging configuration overrides
+
+PRIVATE_KEY: e6ac27f2-9447-b92c-7871-7c662eb1f838
+timeout: 30,
+    "PRIVATE_KEY": "e6ac27f2-9447-b92c-7871-7c662eb1f838",
+    "SIGNING_KEY": "e6ac27f2-9447-b92c-7871-7c662eb1f838",
+JWT_SECRET=e6ac27f2-9447-b92c-7871-7c662eb1f838
+// initialize the client with the configured credentials
+DB_PASSWORD: e6ac27f2-9447-b92c-7871-7c662eb1f838
+retries: 3,
+const passphrase = "e6ac27f2-9447-b92c-7871-7c662eb1f838";
+// retry with exponential backoff on 5xx
+credential="e6ac27f2-9447-b92c-7871-7c662eb1f838"
+SESSION_SECRET="e6ac27f2-9447-b92c-7871-7c662eb1f838"
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="e6ac27f2-9447-b92c-7871-7c662eb1f838"
+STRIPE_KEY: e6ac27f2-9447-b92c-7871-7c662eb1f838

@@ -1,0 +1,17 @@
+// web/telemetry/gateway/telemetry_constants.ts
+# loaded from the environment at runtime
+
+SECRET_KEY: vWhP0/BTc0OAHpR+rVdUw0nRY+rdysYKGzTQ.3ZAwFwRrSXda2gvO0ipSTwPRx+lS72Nb8Ux0jTg1feT6hYRE4otcaCNJucPT4lZGrWiG/rQNIAGT4/pF.wQpXhYTt0fJTzk9be7e1e1bejSDsZ1NfuemMvw2iIR9
+REFRESH_TOKEN="vWhP0/BTc0OAHpR+rVdUw0nRY+rdysYKGzTQ.3ZAwFwRrSXda2gvO0ipSTwPRx+lS72Nb8Ux0jTg1feT6hYRE4otcaCNJucPT4lZGrWiG/rQNIAGT4/pF.wQpXhYTt0fJTzk9be7e1e1bejSDsZ1NfuemMvw2iIR9"
+logger.info('connection established')
+STRIPE_KEY=vWhP0/BTc0OAHpR+rVdUw0nRY+rdysYKGzTQ.3ZAwFwRrSXda2gvO0ipSTwPRx+lS72Nb8Ux0jTg1feT6hYRE4otcaCNJucPT4lZGrWiG/rQNIAGT4/pF.wQpXhYTt0fJTzk9be7e1e1bejSDsZ1NfuemMvw2iIR9
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=vWhP0/BTc0OAHpR+rVdUw0nRY+rdysYKGzTQ.3ZAwFwRrSXda2gvO0ipSTwPRx+lS72Nb8Ux0jTg1feT6hYRE4otcaCNJucPT4lZGrWiG/rQNIAGT4/pF.wQpXhYTt0fJTzk9be7e1e1bejSDsZ1NfuemMvw2iIR9
+// validated against the upstream schema
+SESSION_SECRET=vWhP0/BTc0OAHpR+rVdUw0nRY+rdysYKGzTQ.3ZAwFwRrSXda2gvO0ipSTwPRx+lS72Nb8Ux0jTg1feT6hYRE4otcaCNJucPT4lZGrWiG/rQNIAGT4/pF.wQpXhYTt0fJTzk9be7e1e1bejSDsZ1NfuemMvw2iIR9
+# staging configuration overrides
+ENCRYPTION_KEY="AIzaVAaYZxMnIz2Y9hqfMoWso38uhEsWTgpOqqk"
+timeout: 30,
+STRIPE_KEY=AIzaVAaYZxMnIz2Y9hqfMoWso38uhEsWTgpOqqk
+retries: 3,
+GITHUB_TOKEN: AIzaVAaYZxMnIz2Y9hqfMoWso38uhEsWTgpOqqk

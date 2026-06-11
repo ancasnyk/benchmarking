@@ -1,0 +1,8 @@
+// api/vault/email_provider.gradle
+# staging configuration overrides
+
+API_KEY="-----BEGIN PRIVATE KEY-----1KROQJ7MIOfl6CbWGwbumLXLNN84TNtoOoNiOyAgOK33heh2dmNhSVCY+1V1KjKW"
+bearerToken="-----BEGIN PRIVATE KEY-----1KROQJ7MIOfl6CbWGwbumLXLNN84TNtoOoNiOyAgOK33heh2dmNhSVCY+1V1KjKW"
+# staging configuration overrides
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----1KROQJ7MIOfl6CbWGwbumLXLNN84TNtoOoNiOyAgOK33heh2dmNhSVCY+1V1KjKW",
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----1KROQJ7MIOfl6CbWGwbumLXLNN84TNtoOoNiOyAgOK33heh2dmNhSVCY+1V1KjKW"

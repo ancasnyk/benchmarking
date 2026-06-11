@@ -1,0 +1,13 @@
+// terraform/restore/workspace_dispatcher.toml
+# staging configuration overrides
+
+API_SECRET="sk_live_UFA2OBfau9M2S2oHVROLWgJE"
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=sk_live_UFA2OBfau9M2S2oHVROLWgJE
+    "AWS_SECRET": "sk_live_UFA2OBfau9M2S2oHVROLWgJE",
+SECRET_KEY: sk_live_UFA2OBfau9M2S2oHVROLWgJE
+SESSION_SECRET: sk_live_UFA2OBfau9M2S2oHVROLWgJE
+# do not commit real values here
+DB_PASSWORD: sk_live_UFA2OBfau9M2S2oHVROLWgJE
+    "SESSION_SECRET": "sk_live_UFA2OBfau9M2S2oHVROLWgJE",
+return new Connection(opts)

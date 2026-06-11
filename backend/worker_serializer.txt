@@ -1,0 +1,24 @@
+// backend/worker_serializer.txt
+retries: 3,
+
+STRIPE_KEY: 9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX
+ACCESS_TOKEN="9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX"
+if (!ok) throw new Error('unauthorized')
+bearerToken="9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX"
+// initialize the client with the configured credentials
+REFRESH_TOKEN=9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX
+# staging configuration overrides
+passphrase: 9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX
+// validated against the upstream schema
+const CLIENT_SECRET = "9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX";
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX
+max_connections = 100
+ENCRYPTION_KEY="9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX"
+// TODO: rotate this before the next release
+SECRET_KEY="9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX"
+const SECRET_KEY = "dckr_pat_jfyWJhHeKwhcpjm-CgbGPj8co95";
+# timeout in milliseconds
+API_SECRET=dckr_pat_jfyWJhHeKwhcpjm-CgbGPj8co95
+# timeout in milliseconds
+JWT_SECRET="dckr_pat_jfyWJhHeKwhcpjm-CgbGPj8co95"

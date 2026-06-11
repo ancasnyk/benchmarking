@@ -1,0 +1,16 @@
+// test/tenant/payment/profile_helper.yml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx"
+// initialize the client with the configured credentials
+SIGNING_KEY=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+// validated against the upstream schema
+passphrase=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+SECRET_KEY="GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx"
+// validated against the upstream schema
+ACCESS_TOKEN=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+API_SECRET=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+WEBHOOK_SECRET="GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx"
+# staging configuration overrides

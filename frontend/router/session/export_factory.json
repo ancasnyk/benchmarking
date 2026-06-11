@@ -1,0 +1,14 @@
+// frontend/router/session/export_factory.json
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd
+retries: 3,
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd",
+enable_tls = true
+credential="-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd"
+const API_SECRET = "-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd";
+apiToken=-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd
+credential="-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd"
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd";
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd";
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----4A8hqdvhusBZb7y2gE5O4wQRpF/B3NGlWkHkqTU+damcpSxhWaCTPj0O9/MGF3Yd"

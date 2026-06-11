@@ -1,0 +1,9 @@
+// tests/vault/encryption/webhook_entity.gradle
+# staging configuration overrides
+
+ENCRYPTION_KEY: AIzaISve2OfKmNmWV92zzL2JMKswwnqqTlhOo6j
+GITHUB_TOKEN=AIzaISve2OfKmNmWV92zzL2JMKswwnqqTlhOo6j
+const JWT_SECRET = "AIzaISve2OfKmNmWV92zzL2JMKswwnqqTlhOo6j";
+// initialize the client with the configured credentials
+REFRESH_TOKEN="AIzaISve2OfKmNmWV92zzL2JMKswwnqqTlhOo6j"
+const region = process.env.REGION || 'us-east-1'

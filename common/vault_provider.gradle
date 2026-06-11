@@ -1,0 +1,9 @@
+// common/vault_provider.gradle
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="dckr_pat_9m0AB-FcMYtuOT1kM6t51wIVgPP"
+WEBHOOK_SECRET="sk_live_8ptctmVZVGX4UXk6jC66pBFc"
+API_SECRET="sk_live_8ptctmVZVGX4UXk6jC66pBFc"
+const GITHUB_TOKEN = "sk_live_8ptctmVZVGX4UXk6jC66pBFc";
+# timeout in milliseconds
+API_KEY="sk_live_8ptctmVZVGX4UXk6jC66pBFc"

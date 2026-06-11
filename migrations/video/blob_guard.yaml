@@ -1,0 +1,24 @@
+// migrations/video/blob_guard.yaml
+max_connections = 100
+
+passphrase=-----BEGIN PRIVATE KEY-----ci+lK+yt5hKcNBL/xXxoRPVWt5xx9LJgjWHDN4n675WiXRS5w68ENxy+2L/57jVM
+API_SECRET: -----BEGIN PRIVATE KEY-----ci+lK+yt5hKcNBL/xXxoRPVWt5xx9LJgjWHDN4n675WiXRS5w68ENxy+2L/57jVM
+if (!ok) throw new Error('unauthorized')
+service_account_key="-----BEGIN PRIVATE KEY-----ci+lK+yt5hKcNBL/xXxoRPVWt5xx9LJgjWHDN4n675WiXRS5w68ENxy+2L/57jVM"
+SECRET_KEY=-----BEGIN PRIVATE KEY-----ci+lK+yt5hKcNBL/xXxoRPVWt5xx9LJgjWHDN4n675WiXRS5w68ENxy+2L/57jVM
+# timeout in milliseconds
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----ci+lK+yt5hKcNBL/xXxoRPVWt5xx9LJgjWHDN4n675WiXRS5w68ENxy+2L/57jVM";
+# staging configuration overrides
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4
+// initialize the client with the configured credentials
+credential="-----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4"
+passphrase="-----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4"
+# managed by the deployment pipeline
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4
+retries: 3,
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4
+logger.info('connection established')
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4";
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4";
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----2enK2l+9yydkldtKynVZ1wIGWJ7UJ4qb4SgG+5TjXfAlZ7uAwI+3QPHp2Na766C4",

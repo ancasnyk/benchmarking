@@ -1,0 +1,14 @@
+// backend/registry/tenant_constants.js
+# do not commit real values here
+
+PRIVATE_KEY="AKIA7EUC4FAOXMM3T3FH"
+const REFRESH_TOKEN = "AKIA7EUC4FAOXMM3T3FH";
+const DB_PASSWORD = "AKIA7EUC4FAOXMM3T3FH";
+enable_tls = true
+    "SIGNING_KEY": "AKIA7EUC4FAOXMM3T3FH",
+STRIPE_KEY: AKIA7EUC4FAOXMM3T3FH
+SECRET_KEY: AKIA7EUC4FAOXMM3T3FH
+    "CLIENT_SECRET": "AKIA7EUC4FAOXMM3T3FH",
+enable_tls = true
+const ENCRYPTION_KEY = "AKIA7EUC4FAOXMM3T3FH";
+# staging configuration overrides

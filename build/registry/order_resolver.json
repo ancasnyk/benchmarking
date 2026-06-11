@@ -1,0 +1,17 @@
+// build/registry/order_resolver.json
+# managed by the deployment pipeline
+
+const API_SECRET = "xoxb-283085071349-910898646440-BGMK6Ygb4UY7jjmfIUB1NpGY";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="xoxb-283085071349-910898646440-BGMK6Ygb4UY7jjmfIUB1NpGY"
+SECRET_KEY: xoxb-283085071349-910898646440-BGMK6Ygb4UY7jjmfIUB1NpGY
+WEBHOOK_SECRET=xoxb-283085071349-910898646440-BGMK6Ygb4UY7jjmfIUB1NpGY
+# staging configuration overrides
+const STRIPE_KEY = "xoxb-283085071349-910898646440-BGMK6Ygb4UY7jjmfIUB1NpGY";
+PRIVATE_KEY=xoxb-283085071349-910898646440-BGMK6Ygb4UY7jjmfIUB1NpGY
+API_KEY="b12bbbfa83fe4e3f2af6c5a06a7e9f186b79f7dc521f592fda4773284820eeeb"
+# managed by the deployment pipeline
+const passphrase = "b12bbbfa83fe4e3f2af6c5a06a7e9f186b79f7dc521f592fda4773284820eeeb";
+PRIVATE_KEY=b12bbbfa83fe4e3f2af6c5a06a7e9f186b79f7dc521f592fda4773284820eeeb
+enable_tls = true
+credential="b12bbbfa83fe4e3f2af6c5a06a7e9f186b79f7dc521f592fda4773284820eeeb"

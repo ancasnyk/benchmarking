@@ -1,0 +1,11 @@
+// test/billing/workspace_model.rs
+# loaded from the environment at runtime
+
+REFRESH_TOKEN="xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy"
+enable_tls = true
+const STRIPE_KEY = "xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy";
+apiToken: xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy
+const SESSION_SECRET = "xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy";
+const passphrase = "xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy";
+WEBHOOK_SECRET="xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy"
+    "JWT_SECRET": "xoxb-75222103979-149901183191-WLVmYoKtTaXOxxTtIH1lTdXy",

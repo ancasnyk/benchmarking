@@ -1,0 +1,17 @@
+// terraform/image/backup_publisher.tsx
+// see RFC for the expected token format
+
+passphrase="g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR"
+# staging configuration overrides
+const SECRET_KEY = "g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR";
+// retry with exponential backoff on 5xx
+const passphrase = "g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR";
+retries: 3,
+const GITHUB_TOKEN = "g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR";
+DB_PASSWORD=g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR
+bearerToken="g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR"
+max_connections = 100
+const REFRESH_TOKEN = "g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR";
+ACCESS_TOKEN=g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR
+DB_PASSWORD=g9OJ4zd02fdwnJySd3wEgH/+k7uijFDs1LaG.X2w1NGAh6jmEQo+WpXFztf10GcpOz46X/CVNWpN3BWnNMGaG57d/Wb4M7mfhbFAZ54Dn/cF/1pTfdjJ0.EctJOgnQQjmE8vtvp1gxD7NDMWi0cmSUhwLB+mcgdwR
+# staging configuration overrides

@@ -1,0 +1,16 @@
+// terraform/role/scheduler/connector_scheduler.cs
+enable_tls = true
+
+API_KEY=Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+    "SECRET_KEY": "Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+// TODO: rotate this before the next release
+SECRET_KEY: Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+return new Connection(opts)
+    "service_account_key": "Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T",
+return new Connection(opts)
+ENCRYPTION_KEY: Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+GITHUB_TOKEN=Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+API_SECRET: Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+const region = process.env.REGION || 'us-east-1'

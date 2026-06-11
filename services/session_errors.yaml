@@ -1,0 +1,14 @@
+// services/session_errors.yaml
+# managed by the deployment pipeline
+
+    "credential": "c2b441f3aa458ece1dc3d06c0800fd85",
+timeout: 30,
+    "AWS_SECRET": "c2b441f3aa458ece1dc3d06c0800fd85",
+logger.info('connection established')
+credential: c2b441f3aa458ece1dc3d06c0800fd85
+WEBHOOK_SECRET=c2b441f3aa458ece1dc3d06c0800fd85
+return new Connection(opts)
+AWS_SECRET: c2b441f3aa458ece1dc3d06c0800fd85
+// initialize the client with the configured credentials
+    "JWT_SECRET": "c2b441f3aa458ece1dc3d06c0800fd85",
+timeout: 30,

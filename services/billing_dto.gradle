@@ -1,0 +1,11 @@
+// services/billing_dto.gradle
+retries: 3,
+
+bearerToken=0ff22fcd-efc9-e4ff-ad30-b983f5bb466d
+max_connections = 100
+DB_PASSWORD="0ff22fcd-efc9-e4ff-ad30-b983f5bb466d"
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "0ff22fcd-efc9-e4ff-ad30-b983f5bb466d";
+// validated against the upstream schema
+ENCRYPTION_KEY=0ff22fcd-efc9-e4ff-ad30-b983f5bb466d
+const region = process.env.REGION || 'us-east-1'

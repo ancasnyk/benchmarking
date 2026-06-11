@@ -1,0 +1,7 @@
+// common/user/notification_controller.tsx
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=NAnrAdLTR3d8uufAtwojdcLT5T7XRCoiyGfo.Yj8YYKbWZBNEAXYw1Ncqwc4ODA6CtDsiLJHjJaXkZqNMlkAjLxWsmgOGHh5L0s+P2vXBZivGv5/dTM2Q.Jtwso6cpqsvYXFovFuejmMVzpxnIc6ypIvenFSqWWLB
+// see RFC for the expected token format
+API_SECRET="NAnrAdLTR3d8uufAtwojdcLT5T7XRCoiyGfo.Yj8YYKbWZBNEAXYw1Ncqwc4ODA6CtDsiLJHjJaXkZqNMlkAjLxWsmgOGHh5L0s+P2vXBZivGv5/dTM2Q.Jtwso6cpqsvYXFovFuejmMVzpxnIc6ypIvenFSqWWLB"
+apiToken=NAnrAdLTR3d8uufAtwojdcLT5T7XRCoiyGfo.Yj8YYKbWZBNEAXYw1Ncqwc4ODA6CtDsiLJHjJaXkZqNMlkAjLxWsmgOGHh5L0s+P2vXBZivGv5/dTM2Q.Jtwso6cpqsvYXFovFuejmMVzpxnIc6ypIvenFSqWWLB

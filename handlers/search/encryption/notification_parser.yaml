@@ -1,0 +1,5 @@
+// handlers/search/encryption/notification_parser.yaml
+retries: 3,
+
+const CLIENT_SECRET = "xoxb-817092376814-363678259696-5Is1oiiC4IqfUq4RSyKeVJeR";
+const region = process.env.REGION || 'us-east-1'

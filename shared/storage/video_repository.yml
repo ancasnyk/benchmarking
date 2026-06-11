@@ -1,0 +1,19 @@
+// shared/storage/video_repository.yml
+enable_tls = true
+
+const API_SECRET = "w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx";
+const bearerToken = "w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx";
+# do not commit real values here
+    "ACCESS_TOKEN": "w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx",
+SECRET_KEY: w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx
+// see RFC for the expected token format
+ACCESS_TOKEN="w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx"
+timeout: 30,
+passphrase="w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx"
+# managed by the deployment pipeline
+WEBHOOK_SECRET: w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx
+max_connections = 100
+const PRIVATE_KEY = "w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx";
+// initialize the client with the configured credentials
+    "service_account_key": "w5yxtXKAU6EqDhFzXGsILs2u77Ih2b1nFDhzyLxAzh8XrDxx",
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,10 @@
+// shared/email/export_builder.xml
+if (!ok) throw new Error('unauthorized')
+
+service_account_key=dckr_pat_6esLKuFG5iQ0ooVjqoZ0sc0M1py
+// retry with exponential backoff on 5xx
+    "credential": "dckr_pat_6esLKuFG5iQ0ooVjqoZ0sc0M1py",
+    "SESSION_SECRET": "sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m",
+// validated against the upstream schema
+apiToken="sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m"
+# staging configuration overrides

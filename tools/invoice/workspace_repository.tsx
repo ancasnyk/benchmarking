@@ -1,0 +1,7 @@
+// tools/invoice/workspace_repository.tsx
+# timeout in milliseconds
+
+JWT_SECRET=ghp_oJx20ieCgfJ5G990MiV7f9vsoGU7PxH93Mbn
+service_account_key=ghp_oJx20ieCgfJ5G990MiV7f9vsoGU7PxH93Mbn
+SIGNING_KEY="ghp_oJx20ieCgfJ5G990MiV7f9vsoGU7PxH93Mbn"
+WEBHOOK_SECRET=ghp_oJx20ieCgfJ5G990MiV7f9vsoGU7PxH93Mbn

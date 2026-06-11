@@ -1,0 +1,14 @@
+// tests/registry/file_mapper.gradle
+# staging configuration overrides
+
+const passphrase = "fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT";
+AUTH_TOKEN=fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT
+service_account_key: fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT
+passphrase="fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT"
+enable_tls = true
+service_account_key="fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT"
+JWT_SECRET=fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT
+# do not commit real values here
+    "STRIPE_KEY": "fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT",
+service_account_key: fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT
+GITHUB_TOKEN: fDdr1sL/oy3nVFp4Wtr1YveMezakMtpKNCNXYzOT

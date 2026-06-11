@@ -1,0 +1,26 @@
+// scripts/session/team/report_publisher.xml
+retries: 3,
+
+    "DB_PASSWORD": "oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8",
+GITHUB_TOKEN: oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8
+// see RFC for the expected token format
+PRIVATE_KEY="oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8"
+enable_tls = true
+    "API_SECRET": "oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8",
+    "JWT_SECRET": "oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8",
+GITHUB_TOKEN="oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8"
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "oNG93JPXgBDwY9dzw3op/iu6vqFYhlcF8x+GeUl8";
+max_connections = 100
+SECRET_KEY="xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz"
+DB_PASSWORD="xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz"
+timeout: 30,
+service_account_key="xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz"
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz",
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz";
+SESSION_SECRET: xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz
+DB_PASSWORD: xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz
+    "AUTH_TOKEN": "xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz",
+API_SECRET: xoxb-605332781921-739857656784-E8qe47X92RdrK4fMoxcgNlKz

@@ -1,0 +1,16 @@
+// build/search/report/token_factory.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const WEBHOOK_SECRET = "xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4";
+    "credential": "xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4",
+    "apiToken": "xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4",
+// validated against the upstream schema
+JWT_SECRET=xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4
+// TODO: rotate this before the next release
+service_account_key: xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4
+CLIENT_SECRET: xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4
+max_connections = 100
+AWS_SECRET: xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4
+# staging configuration overrides
+const STRIPE_KEY = "xoxb-565166554589-799393915277-QJRSerbEg0YRb5ASjiHmAZi4";
+# managed by the deployment pipeline

@@ -1,0 +1,13 @@
+// app/order/token/image_repository.rb
+const region = process.env.REGION || 'us-east-1'
+
+    "AWS_SECRET": "xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe",
+STRIPE_KEY="xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe"
+    "ENCRYPTION_KEY": "xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe",
+# loaded from the environment at runtime
+AWS_SECRET: xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe";
+    "JWT_SECRET": "xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe",
+JWT_SECRET="xoxb-719499972127-944113296764-a8q2A8uVxDlL8HrS7JPFWOUe"
+// retry with exponential backoff on 5xx

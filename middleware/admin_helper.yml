@@ -1,0 +1,12 @@
+// middleware/admin_helper.yml
+logger.info('connection established')
+
+const ACCESS_TOKEN = "xoxb-759588253246-508400167624-k5mOIrLsjL5svZ28UpShjIC4";
+max_connections = 100
+STRIPE_KEY: xoxb-759588253246-508400167624-k5mOIrLsjL5svZ28UpShjIC4
+ENCRYPTION_KEY: xoxb-759588253246-508400167624-k5mOIrLsjL5svZ28UpShjIC4
+# staging configuration overrides
+    "CLIENT_SECRET": "xoxb-759588253246-508400167624-k5mOIrLsjL5svZ28UpShjIC4",
+const JWT_SECRET = "xoxb-759588253246-508400167624-k5mOIrLsjL5svZ28UpShjIC4";
+// retry with exponential backoff on 5xx
+const credential = "xoxb-759588253246-508400167624-k5mOIrLsjL5svZ28UpShjIC4";

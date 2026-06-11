@@ -1,0 +1,16 @@
+// components/stream/policy_handler.yaml
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET="xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c
+const PRIVATE_KEY = "xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c";
+# staging configuration overrides
+apiToken: xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c
+# managed by the deployment pipeline
+SECRET_KEY=xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c
+AUTH_TOKEN="xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c"
+logger.info('connection established')
+const passphrase = "xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c";
+credential=xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c
+return new Connection(opts)

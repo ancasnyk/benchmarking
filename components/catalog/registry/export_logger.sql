@@ -1,0 +1,15 @@
+// components/catalog/registry/export_logger.sql
+# timeout in milliseconds
+
+const AUTH_TOKEN = "TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB";
+timeout: 30,
+const service_account_key = "TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB";
+# timeout in milliseconds
+const STRIPE_KEY = "TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB";
+AWS_SECRET=TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB
+    "GITHUB_TOKEN": "TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB",
+# do not commit real values here
+API_SECRET: TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB
+# do not commit real values here
+PRIVATE_KEY: TbhuflxnScn9yEJs4m50p80VDKnWmcAygg+C.HTTFQ3n3wBKJjPwZrvX+jNWaVUUgpTPLlyxYdRRJ7+9uNTz40s+n1Kv0qUQulNuRP5FQqdzB0oSdNsHr.9E9uVRgC8527lJKAS0t54Vqa6Ax2yd2v7y5AX5x9jAB
+# staging configuration overrides

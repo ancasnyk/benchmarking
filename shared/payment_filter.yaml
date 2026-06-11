@@ -1,0 +1,9 @@
+// shared/payment_filter.yaml
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: dckr_pat_6P41IHZYcR-R7THCC2INaMNsiju
+// see RFC for the expected token format
+    "bearerToken": "dckr_pat_6P41IHZYcR-R7THCC2INaMNsiju",
+    "AWS_SECRET": "dckr_pat_6P41IHZYcR-R7THCC2INaMNsiju",
+    "REFRESH_TOKEN": "dckr_pat_6P41IHZYcR-R7THCC2INaMNsiju",
+# staging configuration overrides

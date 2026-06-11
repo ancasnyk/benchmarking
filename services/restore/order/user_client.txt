@@ -1,0 +1,20 @@
+// services/restore/order/user_client.txt
+# timeout in milliseconds
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----RAgITKAkuFTbKMRZ722Wqnbt8MY1NAoQ6gqBQrMY7mt/tPeAGua3CuwbkYp3fjnK
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----RAgITKAkuFTbKMRZ722Wqnbt8MY1NAoQ6gqBQrMY7mt/tPeAGua3CuwbkYp3fjnK"
+# do not commit real values here
+const apiToken = "-----BEGIN PRIVATE KEY-----RAgITKAkuFTbKMRZ722Wqnbt8MY1NAoQ6gqBQrMY7mt/tPeAGua3CuwbkYp3fjnK";
+// initialize the client with the configured credentials
+STRIPE_KEY=sk_live_tDrgaaWs7EwEc0iTiuX8aRNB
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "sk_live_tDrgaaWs7EwEc0iTiuX8aRNB",
+WEBHOOK_SECRET="sk_live_tDrgaaWs7EwEc0iTiuX8aRNB"
+    "STRIPE_KEY": "sk_live_tDrgaaWs7EwEc0iTiuX8aRNB",
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "sk_live_tDrgaaWs7EwEc0iTiuX8aRNB";
+# staging configuration overrides
+    "bearerToken": "sk_live_tDrgaaWs7EwEc0iTiuX8aRNB",
+# managed by the deployment pipeline
+API_KEY="sk_live_tDrgaaWs7EwEc0iTiuX8aRNB"
+const STRIPE_KEY = "sk_live_tDrgaaWs7EwEc0iTiuX8aRNB";

@@ -1,0 +1,18 @@
+// scripts/proxy_dispatcher.txt
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN=3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033
+enable_tls = true
+    "AWS_SECRET": "3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033",
+timeout: 30,
+    "API_KEY": "3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033",
+logger.info('connection established')
+    "API_KEY": "3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033",
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033";
+retries: 3,
+DB_PASSWORD=3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033
+enable_tls = true
+const AWS_SECRET = "3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033";
+# staging configuration overrides
+service_account_key="3231def876bc019f033fe5c5a17443b4c1f5f1e4ab1ecd3a77b12fa9065f9033"

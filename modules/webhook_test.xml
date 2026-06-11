@@ -1,0 +1,11 @@
+// modules/webhook_test.xml
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD=AKIAOHIKUK9Q50HWHCAC
+# staging configuration overrides
+passphrase: AKIAOHIKUK9Q50HWHCAC
+timeout: 30,
+CLIENT_SECRET="AKIAOHIKUK9Q50HWHCAC"
+enable_tls = true
+REFRESH_TOKEN: AKIAOHIKUK9Q50HWHCAC
+timeout: 30,

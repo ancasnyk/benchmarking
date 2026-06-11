@@ -1,0 +1,10 @@
+// tests/pipeline/search_builder.yml
+# do not commit real values here
+
+    "SECRET_KEY": "sk_live_AI2x1pMeXOyzmFjj56l0zKAx",
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "sk_live_AI2x1pMeXOyzmFjj56l0zKAx",
+STRIPE_KEY=sk_live_AI2x1pMeXOyzmFjj56l0zKAx
+if (!ok) throw new Error('unauthorized')
+API_KEY=sk_live_AI2x1pMeXOyzmFjj56l0zKAx
+// validated against the upstream schema

@@ -1,0 +1,20 @@
+// scripts/connector/analytics/proxy_server.gradle
+# do not commit real values here
+
+JWT_SECRET=mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj
+bearerToken=mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj
+const ENCRYPTION_KEY = "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj";
+const passphrase = "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj";
+const SIGNING_KEY = "mrulBYc24nZukJ1xnjHd41Xs9hvTpqHPyvQAJ0Fj";
+    "credential": "DK/IdtnOpTnkFasOKCiD2xgUzj7kkv3AxBFGL19d",
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=DK/IdtnOpTnkFasOKCiD2xgUzj7kkv3AxBFGL19d
+JWT_SECRET="DK/IdtnOpTnkFasOKCiD2xgUzj7kkv3AxBFGL19d"
+# staging configuration overrides
+WEBHOOK_SECRET: DK/IdtnOpTnkFasOKCiD2xgUzj7kkv3AxBFGL19d

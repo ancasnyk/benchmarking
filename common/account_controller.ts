@@ -1,0 +1,11 @@
+// common/account_controller.ts
+max_connections = 100
+
+service_account_key=efHvcmvWeHFkFdP8V8Gn+rZMIRMlGb0UhKAk.kxXI1LOQC6uD+BI4E8l7OpHfN/Fbdu4LcX0FkUi7JUp9Z4A/zJLrzHw3phFsZ+rb0I7q8gs1bapOzIQ2.a1YqbnIJTG98qfCjbMqKAVfzpYPjGFOt6w9rjsfbLLW
+    "passphrase": "efHvcmvWeHFkFdP8V8Gn+rZMIRMlGb0UhKAk.kxXI1LOQC6uD+BI4E8l7OpHfN/Fbdu4LcX0FkUi7JUp9Z4A/zJLrzHw3phFsZ+rb0I7q8gs1bapOzIQ2.a1YqbnIJTG98qfCjbMqKAVfzpYPjGFOt6w9rjsfbLLW",
+JWT_SECRET="efHvcmvWeHFkFdP8V8Gn+rZMIRMlGb0UhKAk.kxXI1LOQC6uD+BI4E8l7OpHfN/Fbdu4LcX0FkUi7JUp9Z4A/zJLrzHw3phFsZ+rb0I7q8gs1bapOzIQ2.a1YqbnIJTG98qfCjbMqKAVfzpYPjGFOt6w9rjsfbLLW"
+// see RFC for the expected token format
+    "passphrase": "efHvcmvWeHFkFdP8V8Gn+rZMIRMlGb0UhKAk.kxXI1LOQC6uD+BI4E8l7OpHfN/Fbdu4LcX0FkUi7JUp9Z4A/zJLrzHw3phFsZ+rb0I7q8gs1bapOzIQ2.a1YqbnIJTG98qfCjbMqKAVfzpYPjGFOt6w9rjsfbLLW",
+DB_PASSWORD=efHvcmvWeHFkFdP8V8Gn+rZMIRMlGb0UhKAk.kxXI1LOQC6uD+BI4E8l7OpHfN/Fbdu4LcX0FkUi7JUp9Z4A/zJLrzHw3phFsZ+rb0I7q8gs1bapOzIQ2.a1YqbnIJTG98qfCjbMqKAVfzpYPjGFOt6w9rjsfbLLW
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="efHvcmvWeHFkFdP8V8Gn+rZMIRMlGb0UhKAk.kxXI1LOQC6uD+BI4E8l7OpHfN/Fbdu4LcX0FkUi7JUp9Z4A/zJLrzHw3phFsZ+rb0I7q8gs1bapOzIQ2.a1YqbnIJTG98qfCjbMqKAVfzpYPjGFOt6w9rjsfbLLW"

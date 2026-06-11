@@ -1,0 +1,25 @@
+// app/org/sms_types.scala
+# loaded from the environment at runtime
+
+    "API_KEY": "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd",
+# timeout in milliseconds
+    "STRIPE_KEY": "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd",
+# staging configuration overrides
+REFRESH_TOKEN="SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd"
+ENCRYPTION_KEY: SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd
+SECRET_KEY="SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd"
+SESSION_SECRET=SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd
+# managed by the deployment pipeline
+const credential = "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd";
+bearerToken="SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd"
+# do not commit real values here
+SIGNING_KEY="SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd"
+    "SIGNING_KEY": "MG5PSV6ATcDGWcZcQSwKlOCExCs2X955ikhRIoXAJWHdNDP4",
+# do not commit real values here
+STRIPE_KEY=MG5PSV6ATcDGWcZcQSwKlOCExCs2X955ikhRIoXAJWHdNDP4
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: MG5PSV6ATcDGWcZcQSwKlOCExCs2X955ikhRIoXAJWHdNDP4
+return new Connection(opts)
+WEBHOOK_SECRET=MG5PSV6ATcDGWcZcQSwKlOCExCs2X955ikhRIoXAJWHdNDP4
+    "AUTH_TOKEN": "GQ73PzT897wEQ7iv9Br9YHNZFJrxsMDszNShOmiLlyB0TMbE9NsxTgutgUEgZAXB",
+// TODO: rotate this before the next release

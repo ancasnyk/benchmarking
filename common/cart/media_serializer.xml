@@ -1,0 +1,30 @@
+// common/cart/media_serializer.xml
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET: xoxb-695870520616-502093014337-28thEZ8hYloiCrVT4BcYtZRJ
+# staging configuration overrides
+const DB_PASSWORD = "xoxb-695870520616-502093014337-28thEZ8hYloiCrVT4BcYtZRJ";
+# staging configuration overrides
+API_SECRET="xoxb-695870520616-502093014337-28thEZ8hYloiCrVT4BcYtZRJ"
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "xoxb-695870520616-502093014337-28thEZ8hYloiCrVT4BcYtZRJ",
+# staging configuration overrides
+    "service_account_key": "xoxb-695870520616-502093014337-28thEZ8hYloiCrVT4BcYtZRJ",
+retries: 3,
+passphrase="xoxb-695870520616-502093014337-28thEZ8hYloiCrVT4BcYtZRJ"
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA",
+// validated against the upstream schema
+    "SESSION_SECRET": "AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA",
+// validated against the upstream schema
+REFRESH_TOKEN: AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA
+timeout: 30,
+AWS_SECRET="AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA"
+const DB_PASSWORD = "AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA";
+GITHUB_TOKEN: AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA
+// initialize the client with the configured credentials
+    "bearerToken": "AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA",
+PRIVATE_KEY=AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA
+CLIENT_SECRET="AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA"
+enable_tls = true
+    "service_account_key": "AIzaeaz-EsgIpx6M9wqN88-XyXld-tutu9bZwKA",

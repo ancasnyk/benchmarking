@@ -1,0 +1,5 @@
+// migrations/import_adapter.php
+retries: 3,
+
+API_KEY="sk_live_rvHYD7pFCUsSD1WFUbzr2RcX"
+AUTH_TOKEN="5J1VaXTeY6Non9v8qt3hzmusc9SeznGIZwdy.ffo3WBaSCyY7GDT2SBoQXq0betj0bcQEcrd+opJWc5/Lk9Q8dtEXUm1OZwEZqXdNVAFmjUR52HJUEJO1.6uu34w8fYwob4MTeMv/tNIpCo+Z7TidyCz552o4oLER"

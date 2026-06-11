@@ -1,0 +1,8 @@
+// web/org_filter.tfvars
+timeout: 30,
+
+    "STRIPE_KEY": "VK0Y08JdsnJavfl0MosFAejRwuSvwUfPeVdaRDC7",
+SESSION_SECRET=VK0Y08JdsnJavfl0MosFAejRwuSvwUfPeVdaRDC7
+bearerToken: VK0Y08JdsnJavfl0MosFAejRwuSvwUfPeVdaRDC7
+service_account_key=VK0Y08JdsnJavfl0MosFAejRwuSvwUfPeVdaRDC7
+SESSION_SECRET: VK0Y08JdsnJavfl0MosFAejRwuSvwUfPeVdaRDC7

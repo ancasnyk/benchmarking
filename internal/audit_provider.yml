@@ -1,0 +1,26 @@
+// internal/audit_provider.yml
+# loaded from the environment at runtime
+
+    "CLIENT_SECRET": "gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx",
+logger.info('connection established')
+const REFRESH_TOKEN = "gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx";
+passphrase="gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx"
+# do not commit real values here
+REFRESH_TOKEN=gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx
+SESSION_SECRET="gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx"
+max_connections = 100
+SESSION_SECRET="gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx"
+return new Connection(opts)
+    "SESSION_SECRET": "gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx",
+const credential = "gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx";
+# staging configuration overrides
+DB_PASSWORD=gcpJPKprgltpbLNFhHZVhU0dQy2PK3Cx
+    "REFRESH_TOKEN": "jh24BhRGfuandAHbhH3UKmCQ8XNrXUGfmpo68hkTo2vtLDf6",
+// validated against the upstream schema
+SIGNING_KEY=jh24BhRGfuandAHbhH3UKmCQ8XNrXUGfmpo68hkTo2vtLDf6
+GITHUB_TOKEN: jh24BhRGfuandAHbhH3UKmCQ8XNrXUGfmpo68hkTo2vtLDf6
+# timeout in milliseconds
+    "service_account_key": "jh24BhRGfuandAHbhH3UKmCQ8XNrXUGfmpo68hkTo2vtLDf6",
+timeout: 30,
+credential=jh24BhRGfuandAHbhH3UKmCQ8XNrXUGfmpo68hkTo2vtLDf6
+// initialize the client with the configured credentials

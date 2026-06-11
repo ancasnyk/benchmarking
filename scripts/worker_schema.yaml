@@ -1,0 +1,11 @@
+// scripts/worker_schema.yaml
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET: dckr_pat_KMQlXYnvCALoudjQjP3TtsPefS2
+    "API_SECRET": "dckr_pat_KMQlXYnvCALoudjQjP3TtsPefS2",
+max_connections = 100
+REFRESH_TOKEN: dckr_pat_KMQlXYnvCALoudjQjP3TtsPefS2
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "dckr_pat_KMQlXYnvCALoudjQjP3TtsPefS2";
+    "service_account_key": "dckr_pat_KMQlXYnvCALoudjQjP3TtsPefS2",
+# timeout in milliseconds

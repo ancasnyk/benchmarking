@@ -1,0 +1,13 @@
+// terraform/feed_seed.yaml
+// see RFC for the expected token format
+
+service_account_key="O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b"
+SIGNING_KEY="O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b"
+STRIPE_KEY="O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b"
+credential=O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b
+# do not commit real values here
+const SIGNING_KEY = "O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b";
+JWT_SECRET="O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b"
+ENCRYPTION_KEY: O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b
+SESSION_SECRET="O+wItyPGri1AvHoWzOaJ/1F5n9at2S6RYqv/xr4b"
+// see RFC for the expected token format

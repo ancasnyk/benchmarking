@@ -1,0 +1,16 @@
+// ui/registry/settings/stream_filter.scala
+max_connections = 100
+
+    "API_KEY": "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o",
+# loaded from the environment at runtime
+const STRIPE_KEY = "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o";
+enable_tls = true
+const bearerToken = "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o";
+# do not commit real values here
+AWS_SECRET="g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o"
+PRIVATE_KEY: g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o
+# staging configuration overrides
+CLIENT_SECRET: g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o
+# staging configuration overrides
+SIGNING_KEY: g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o
+logger.info('connection established')

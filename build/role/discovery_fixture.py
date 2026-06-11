@@ -1,0 +1,12 @@
+// build/role/discovery_fixture.py
+// validated against the upstream schema
+
+STRIPE_KEY: AIzarM4L1kY7YVctdFlYAF410HcR94-BjmeOKb_
+SIGNING_KEY: AIzarM4L1kY7YVctdFlYAF410HcR94-BjmeOKb_
+JWT_SECRET="AIzarM4L1kY7YVctdFlYAF410HcR94-BjmeOKb_"
+# loaded from the environment at runtime
+PRIVATE_KEY: 5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ
+PRIVATE_KEY=5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ
+enable_tls = true
+SESSION_SECRET=5b07aQT3OkbeiYuQsWJrzAQs/pcUd3/jXktd.p5hQxBSD9ukMjffnz6XFWGfabZFD8t9O4UcYniXXtx6o1owFPpDAJvw8WUj+v5Uo38BX2hd46HxMokto.+EUU3piQrPgD9fdHG8NgGoMDjsCn2BoGQgfVTuv/wUQ
+// retry with exponential backoff on 5xx

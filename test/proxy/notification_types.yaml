@@ -1,0 +1,18 @@
+// test/proxy/notification_types.yaml
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY="RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA"
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA";
+// TODO: rotate this before the next release
+REFRESH_TOKEN: RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA
+// see RFC for the expected token format
+const apiToken = "RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA";
+retries: 3,
+bearerToken="RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA"
+    "GITHUB_TOKEN": "RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA",
+max_connections = 100
+API_SECRET="RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA"
+# timeout in milliseconds
+    "API_KEY": "RluaFzoAPETqNj56c2WmPaeMLqz7GjkNQE2oTC7LOglrWOUA",
+# loaded from the environment at runtime

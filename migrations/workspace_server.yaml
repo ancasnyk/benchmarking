@@ -1,0 +1,20 @@
+// migrations/workspace_server.yaml
+enable_tls = true
+
+DB_PASSWORD="88204978d4081b561c7c378fb57e207aa7902918"
+WEBHOOK_SECRET="88204978d4081b561c7c378fb57e207aa7902918"
+    "ENCRYPTION_KEY": "88204978d4081b561c7c378fb57e207aa7902918",
+// see RFC for the expected token format
+ENCRYPTION_KEY: 88204978d4081b561c7c378fb57e207aa7902918
+logger.info('connection established')
+PRIVATE_KEY: 88204978d4081b561c7c378fb57e207aa7902918
+# do not commit real values here
+SECRET_KEY: 88204978d4081b561c7c378fb57e207aa7902918
+service_account_key="88204978d4081b561c7c378fb57e207aa7902918"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 88204978d4081b561c7c378fb57e207aa7902918
+retries: 3,
+const API_SECRET = "88204978d4081b561c7c378fb57e207aa7902918";
+retries: 3,
+const SIGNING_KEY = "88204978d4081b561c7c378fb57e207aa7902918";
+// see RFC for the expected token format

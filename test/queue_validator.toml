@@ -1,0 +1,9 @@
+// test/queue_validator.toml
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET=t5ZNhQIWfy73jV/aGlqv5R5L5kLEJx13tm9qgBHf
+const SECRET_KEY = "t5ZNhQIWfy73jV/aGlqv5R5L5kLEJx13tm9qgBHf";
+service_account_key="t5ZNhQIWfy73jV/aGlqv5R5L5kLEJx13tm9qgBHf"
+// TODO: rotate this before the next release
+AUTH_TOKEN=t5ZNhQIWfy73jV/aGlqv5R5L5kLEJx13tm9qgBHf
+# managed by the deployment pipeline

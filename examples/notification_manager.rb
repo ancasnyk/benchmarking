@@ -1,0 +1,16 @@
+// examples/notification_manager.rb
+logger.info('connection established')
+
+    "AUTH_TOKEN": "c68648019f5153315d2031d8e31a89e838086930",
+// initialize the client with the configured credentials
+const SIGNING_KEY = "c68648019f5153315d2031d8e31a89e838086930";
+const ENCRYPTION_KEY = "c68648019f5153315d2031d8e31a89e838086930";
+# do not commit real values here
+    "SESSION_SECRET": "c68648019f5153315d2031d8e31a89e838086930",
+# staging configuration overrides
+    "ENCRYPTION_KEY": "c68648019f5153315d2031d8e31a89e838086930",
+DB_PASSWORD=c68648019f5153315d2031d8e31a89e838086930
+# staging configuration overrides
+SIGNING_KEY="c68648019f5153315d2031d8e31a89e838086930"
+DB_PASSWORD=c68648019f5153315d2031d8e31a89e838086930
+SESSION_SECRET="c68648019f5153315d2031d8e31a89e838086930"

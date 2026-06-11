@@ -1,0 +1,15 @@
+// middleware/report/stream_listener.tfvars
+# do not commit real values here
+
+    "API_SECRET": "w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc",
+const CLIENT_SECRET = "w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc";
+CLIENT_SECRET=w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc
+# managed by the deployment pipeline
+API_KEY: w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc
+CLIENT_SECRET: w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc
+SIGNING_KEY="w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc"
+ACCESS_TOKEN="w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc"
+PRIVATE_KEY=w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "w0ra3LQtZPsSQKm8iggiHAUgEroBrm6FKJLIZACl54Jw4GVUZMMrLvi6uy727qBc";
+# staging configuration overrides

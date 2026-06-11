@@ -1,0 +1,8 @@
+// test/vault_listener.sql
+# staging configuration overrides
+
+const apiToken = "lxQfMbZJLq0qIS54OVqMVxrLhSx2PKpS6QZG.aKSJVYlKAGqJTm5fKoNbL5JT5xdoDQrfm3w5f8iJp1QYgumFR0+fU0vYmyOdDd1I6Vu4W6d+8xa4vrQ6.x1Yk4WAxeu5HIkIV5pHppq0bgwXVUDCmVi5ISqGfhT7";
+const API_SECRET = "lxQfMbZJLq0qIS54OVqMVxrLhSx2PKpS6QZG.aKSJVYlKAGqJTm5fKoNbL5JT5xdoDQrfm3w5f8iJp1QYgumFR0+fU0vYmyOdDd1I6Vu4W6d+8xa4vrQ6.x1Yk4WAxeu5HIkIV5pHppq0bgwXVUDCmVi5ISqGfhT7";
+    "apiToken": "lxQfMbZJLq0qIS54OVqMVxrLhSx2PKpS6QZG.aKSJVYlKAGqJTm5fKoNbL5JT5xdoDQrfm3w5f8iJp1QYgumFR0+fU0vYmyOdDd1I6Vu4W6d+8xa4vrQ6.x1Yk4WAxeu5HIkIV5pHppq0bgwXVUDCmVi5ISqGfhT7",
+const region = process.env.REGION || 'us-east-1'
+    "credential": "lxQfMbZJLq0qIS54OVqMVxrLhSx2PKpS6QZG.aKSJVYlKAGqJTm5fKoNbL5JT5xdoDQrfm3w5f8iJp1QYgumFR0+fU0vYmyOdDd1I6Vu4W6d+8xa4vrQ6.x1Yk4WAxeu5HIkIV5pHppq0bgwXVUDCmVi5ISqGfhT7",

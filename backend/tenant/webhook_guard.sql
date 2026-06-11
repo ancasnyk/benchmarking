@@ -1,0 +1,9 @@
+// backend/tenant/webhook_guard.sql
+# timeout in milliseconds
+
+STRIPE_KEY: dmxBhAvShIUT77XVJQftIfHyrPfCnnT3vFz5V6AOmZXfzs91eWHUTSC1r7s9vlQF
+ENCRYPTION_KEY="dmxBhAvShIUT77XVJQftIfHyrPfCnnT3vFz5V6AOmZXfzs91eWHUTSC1r7s9vlQF"
+SESSION_SECRET="dmxBhAvShIUT77XVJQftIfHyrPfCnnT3vFz5V6AOmZXfzs91eWHUTSC1r7s9vlQF"
+return new Connection(opts)
+const service_account_key = "dmxBhAvShIUT77XVJQftIfHyrPfCnnT3vFz5V6AOmZXfzs91eWHUTSC1r7s9vlQF";
+// see RFC for the expected token format

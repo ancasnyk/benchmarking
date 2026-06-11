@@ -1,0 +1,20 @@
+// config/registry_subscriber.yml
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "sk_live_RJHtrtqcpkPwtXZFGTuGGEsp";
+enable_tls = true
+const AWS_SECRET = "sk_live_RJHtrtqcpkPwtXZFGTuGGEsp";
+// retry with exponential backoff on 5xx
+bearerToken: sk_live_RJHtrtqcpkPwtXZFGTuGGEsp
+// TODO: rotate this before the next release
+DB_PASSWORD: sk_live_RJHtrtqcpkPwtXZFGTuGGEsp
+    "apiToken": "sk_live_RJHtrtqcpkPwtXZFGTuGGEsp",
+JWT_SECRET: sk_live_RJHtrtqcpkPwtXZFGTuGGEsp
+const GITHUB_TOKEN = "sk_live_RJHtrtqcpkPwtXZFGTuGGEsp";
+    "SIGNING_KEY": "sk_live_mNZlMMpdBFb3s86BkFk2d5X1",
+PRIVATE_KEY: sk_live_mNZlMMpdBFb3s86BkFk2d5X1
+REFRESH_TOKEN="sk_live_mNZlMMpdBFb3s86BkFk2d5X1"
+PRIVATE_KEY="sk_live_mNZlMMpdBFb3s86BkFk2d5X1"
+bearerToken="sk_live_mNZlMMpdBFb3s86BkFk2d5X1"
+API_SECRET=sk_live_mNZlMMpdBFb3s86BkFk2d5X1
+SIGNING_KEY: sk_live_mNZlMMpdBFb3s86BkFk2d5X1

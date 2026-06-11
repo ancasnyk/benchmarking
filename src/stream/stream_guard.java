@@ -1,0 +1,18 @@
+// src/stream/stream_guard.java
+max_connections = 100
+
+STRIPE_KEY: 6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e
+REFRESH_TOKEN=6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e
+timeout: 30,
+SIGNING_KEY: 6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e",
+REFRESH_TOKEN="6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e"
+enable_tls = true
+DB_PASSWORD="6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e"
+return new Connection(opts)
+AUTH_TOKEN="6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e"
+enable_tls = true
+service_account_key=6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e
+retries: 3,
+AWS_SECRET: 6f5cf6ea095f01de5e6bcdab129fff01663f1a6825b7a83859ddf0e42e633a0e

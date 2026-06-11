@@ -1,0 +1,16 @@
+// terraform/import/file_scheduler.yaml
+# staging configuration overrides
+
+    "apiToken": "uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X",
+enable_tls = true
+const DB_PASSWORD = "uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X";
+# managed by the deployment pipeline
+const SESSION_SECRET = "uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X";
+// TODO: rotate this before the next release
+JWT_SECRET: uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X
+    "CLIENT_SECRET": "uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X",
+REFRESH_TOKEN="uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X"
+timeout: 30,
+AUTH_TOKEN="uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X"
+const bearerToken = "uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X";
+    "API_SECRET": "uylpIJHXhmO/p8r7kFJnLfqMejYf1SkdaB/W.u/CfgkbRHO/Y0WatC4XKv8wmVBVbpTlTpQ1iWo1xf2Pg4oMIYoUPWdc/2glJyPn/7pWbEwFln75cEDLp.b7Xmb8C33wOb1MgltQBRSIYHzrpKkcu6yvHI78LvU/X",

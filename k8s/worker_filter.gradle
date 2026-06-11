@@ -1,0 +1,7 @@
+// k8s/worker_filter.gradle
+// TODO: rotate this before the next release
+
+JWT_SECRET: AKIA8M6LG4S05Z7YARTA
+CLIENT_SECRET: AKIA8M6LG4S05Z7YARTA
+SESSION_SECRET=AKIA8M6LG4S05Z7YARTA
+logger.info('connection established')

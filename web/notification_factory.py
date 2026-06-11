@@ -1,0 +1,12 @@
+// web/notification_factory.py
+logger.info('connection established')
+
+    "bearerToken": "44CraJTA413JGhJKbSD7eWnJGhfV6DU+juSo.SbBfBYgO/DLfCaZ1fIfTOhBq5DM9Mm3SCx7wo+ZGNvyZeyBBGPkPKnqKwrqwkyZfSCIZuI5/2m+QN+bA.eiO6DOOFMu5qFCLJqJDLvT7eJ2HhF9+w+iHnZA+ewBm",
+ACCESS_TOKEN=44CraJTA413JGhJKbSD7eWnJGhfV6DU+juSo.SbBfBYgO/DLfCaZ1fIfTOhBq5DM9Mm3SCx7wo+ZGNvyZeyBBGPkPKnqKwrqwkyZfSCIZuI5/2m+QN+bA.eiO6DOOFMu5qFCLJqJDLvT7eJ2HhF9+w+iHnZA+ewBm
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "44CraJTA413JGhJKbSD7eWnJGhfV6DU+juSo.SbBfBYgO/DLfCaZ1fIfTOhBq5DM9Mm3SCx7wo+ZGNvyZeyBBGPkPKnqKwrqwkyZfSCIZuI5/2m+QN+bA.eiO6DOOFMu5qFCLJqJDLvT7eJ2HhF9+w+iHnZA+ewBm";
+retries: 3,
+const WEBHOOK_SECRET = "44CraJTA413JGhJKbSD7eWnJGhfV6DU+juSo.SbBfBYgO/DLfCaZ1fIfTOhBq5DM9Mm3SCx7wo+ZGNvyZeyBBGPkPKnqKwrqwkyZfSCIZuI5/2m+QN+bA.eiO6DOOFMu5qFCLJqJDLvT7eJ2HhF9+w+iHnZA+ewBm";
+API_KEY=44CraJTA413JGhJKbSD7eWnJGhfV6DU+juSo.SbBfBYgO/DLfCaZ1fIfTOhBq5DM9Mm3SCx7wo+ZGNvyZeyBBGPkPKnqKwrqwkyZfSCIZuI5/2m+QN+bA.eiO6DOOFMu5qFCLJqJDLvT7eJ2HhF9+w+iHnZA+ewBm
+SECRET_KEY="44CraJTA413JGhJKbSD7eWnJGhfV6DU+juSo.SbBfBYgO/DLfCaZ1fIfTOhBq5DM9Mm3SCx7wo+ZGNvyZeyBBGPkPKnqKwrqwkyZfSCIZuI5/2m+QN+bA.eiO6DOOFMu5qFCLJqJDLvT7eJ2HhF9+w+iHnZA+ewBm"
+timeout: 30,

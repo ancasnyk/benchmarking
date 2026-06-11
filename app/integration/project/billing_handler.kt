@@ -1,0 +1,11 @@
+// app/integration/project/billing_handler.kt
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "dckr_pat_S4y55mGVLa6isZHgFgXMXSpCIhm",
+JWT_SECRET: LyicAntye/NJnDBiWfNyPExS1lkyGIYDAnzc.SrjsHo/YGzPtHJT6UBRO4nQ6ZHNh6mIIXZF57bNmVSiQ2We4DAli+OLzVqougpSJbox989MUkNe7Gld4.u9jYG0b9ZLoJ9ciI9rOUPblsQJCZhUxMto+usn0IDuX
+# do not commit real values here
+credential=LyicAntye/NJnDBiWfNyPExS1lkyGIYDAnzc.SrjsHo/YGzPtHJT6UBRO4nQ6ZHNh6mIIXZF57bNmVSiQ2We4DAli+OLzVqougpSJbox989MUkNe7Gld4.u9jYG0b9ZLoJ9ciI9rOUPblsQJCZhUxMto+usn0IDuX
+retries: 3,
+    "AUTH_TOKEN": "LyicAntye/NJnDBiWfNyPExS1lkyGIYDAnzc.SrjsHo/YGzPtHJT6UBRO4nQ6ZHNh6mIIXZF57bNmVSiQ2We4DAli+OLzVqougpSJbox989MUkNe7Gld4.u9jYG0b9ZLoJ9ciI9rOUPblsQJCZhUxMto+usn0IDuX",
+PRIVATE_KEY=LyicAntye/NJnDBiWfNyPExS1lkyGIYDAnzc.SrjsHo/YGzPtHJT6UBRO4nQ6ZHNh6mIIXZF57bNmVSiQ2We4DAli+OLzVqougpSJbox989MUkNe7Gld4.u9jYG0b9ZLoJ9ciI9rOUPblsQJCZhUxMto+usn0IDuX
+# managed by the deployment pipeline

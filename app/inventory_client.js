@@ -1,0 +1,11 @@
+// app/inventory_client.js
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+const ENCRYPTION_KEY = "RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW";
+SIGNING_KEY="AIza1YMitrQesnzKICapAD6yrPbnqLyY0Act_ME"
+const JWT_SECRET = "AIza1YMitrQesnzKICapAD6yrPbnqLyY0Act_ME";
+# managed by the deployment pipeline
+const credential = "AIza1YMitrQesnzKICapAD6yrPbnqLyY0Act_ME";

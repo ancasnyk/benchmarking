@@ -1,0 +1,9 @@
+// backend/payment/invoice_model.txt
+logger.info('connection established')
+
+bearerToken: -----BEGIN PRIVATE KEY-----gCTcIQO/LqyOmJLeTEQws7TfPmKeGnc3OTh6TSweA9nk6k7bycj68sPFXLXtyqvJ
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----gCTcIQO/LqyOmJLeTEQws7TfPmKeGnc3OTh6TSweA9nk6k7bycj68sPFXLXtyqvJ",
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----gCTcIQO/LqyOmJLeTEQws7TfPmKeGnc3OTh6TSweA9nk6k7bycj68sPFXLXtyqvJ
+# do not commit real values here
+const API_SECRET = "-----BEGIN PRIVATE KEY-----gCTcIQO/LqyOmJLeTEQws7TfPmKeGnc3OTh6TSweA9nk6k7bycj68sPFXLXtyqvJ";
+# timeout in milliseconds

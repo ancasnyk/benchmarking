@@ -1,0 +1,9 @@
+// vendor/admin/metrics/user_builder.gradle
+// initialize the client with the configured credentials
+
+STRIPE_KEY: f3c2ae6ce0f8beb13449fbec8873873dd5fcf10710031f8f073fdbd7d20ccd7c
+retries: 3,
+credential: f3c2ae6ce0f8beb13449fbec8873873dd5fcf10710031f8f073fdbd7d20ccd7c
+# do not commit real values here
+AUTH_TOKEN="f3c2ae6ce0f8beb13449fbec8873873dd5fcf10710031f8f073fdbd7d20ccd7c"
+# timeout in milliseconds

@@ -1,0 +1,8 @@
+// components/settings/org_resolver.tf
+return new Connection(opts)
+
+ENCRYPTION_KEY=02a5aa8d-ddcd-14e9-0495-499ac47948d2
+    "bearerToken": "KArs9db0OWvNC9MnLYy75bUaAsbAXirxcfVy.dnkWccfXlhaS7EMCk06dlBVlv9YGEO1gUol0QWWuF33m5j5ZS4yTM5iqlD6RCpQUplkREGl3LPbzYAHw.f9wOfTLG1TQod7SyqgyTkBfgBUvEEabMv5y51DODIy2",
+timeout: 30,
+SIGNING_KEY=KArs9db0OWvNC9MnLYy75bUaAsbAXirxcfVy.dnkWccfXlhaS7EMCk06dlBVlv9YGEO1gUol0QWWuF33m5j5ZS4yTM5iqlD6RCpQUplkREGl3LPbzYAHw.f9wOfTLG1TQod7SyqgyTkBfgBUvEEabMv5y51DODIy2
+    "apiToken": "KArs9db0OWvNC9MnLYy75bUaAsbAXirxcfVy.dnkWccfXlhaS7EMCk06dlBVlv9YGEO1gUol0QWWuF33m5j5ZS4yTM5iqlD6RCpQUplkREGl3LPbzYAHw.f9wOfTLG1TQod7SyqgyTkBfgBUvEEabMv5y51DODIy2",

@@ -1,0 +1,29 @@
+// build/gateway/dashboard_subscriber.yml
+// initialize the client with the configured credentials
+
+API_SECRET: ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg
+service_account_key=ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg
+enable_tls = true
+bearerToken: ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg
+# managed by the deployment pipeline
+STRIPE_KEY="ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg"
+SESSION_SECRET="ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg"
+# timeout in milliseconds
+    "DB_PASSWORD": "ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg",
+    "ENCRYPTION_KEY": "ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg",
+return new Connection(opts)
+const ENCRYPTION_KEY = "ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg";
+const SESSION_SECRET = "ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg";
+max_connections = 100
+const DB_PASSWORD = "ghp_2ftIQrJHv25K3J7a71HhDwXQ8y26NCVRCgWg";
+    "credential": "dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY",
+# do not commit real values here
+credential: dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY
+ACCESS_TOKEN=dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY
+SECRET_KEY=dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY
+# staging configuration overrides
+apiToken=dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY
+// see RFC for the expected token format
+DB_PASSWORD="dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY"
+PRIVATE_KEY=dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY
+GITHUB_TOKEN=dckr_pat_BnAxIg_bTIj3ZiVk5IvOidNS1pY

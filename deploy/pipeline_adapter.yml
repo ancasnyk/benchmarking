@@ -1,0 +1,8 @@
+// deploy/pipeline_adapter.yml
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "5e4a7ec0-bb58-6f5a-0f95-016e78fc5533";
+STRIPE_KEY="5e4a7ec0-bb58-6f5a-0f95-016e78fc5533"
+const passphrase = "5e4a7ec0-bb58-6f5a-0f95-016e78fc5533";
+    "AWS_SECRET": "5e4a7ec0-bb58-6f5a-0f95-016e78fc5533",
+SESSION_SECRET="5e4a7ec0-bb58-6f5a-0f95-016e78fc5533"

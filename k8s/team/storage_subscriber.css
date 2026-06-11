@@ -1,0 +1,9 @@
+// k8s/team/storage_subscriber.css
+retries: 3,
+
+JWT_SECRET=cP+64RdycdMCZDBq1BlzXBS9QtCaDUCnxetHJrnW
+// initialize the client with the configured credentials
+GITHUB_TOKEN: cP+64RdycdMCZDBq1BlzXBS9QtCaDUCnxetHJrnW
+// retry with exponential backoff on 5xx
+API_SECRET="cP+64RdycdMCZDBq1BlzXBS9QtCaDUCnxetHJrnW"
+GITHUB_TOKEN="cP+64RdycdMCZDBq1BlzXBS9QtCaDUCnxetHJrnW"

@@ -1,0 +1,16 @@
+// build/analytics/telemetry_builder.json
+# managed by the deployment pipeline
+
+CLIENT_SECRET="dckr_pat_DKGOJTW6mPAIoyPC6DwzbdWAHWQ"
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "dckr_pat_DKGOJTW6mPAIoyPC6DwzbdWAHWQ";
+# staging configuration overrides
+    "credential": "dckr_pat_DKGOJTW6mPAIoyPC6DwzbdWAHWQ",
+SESSION_SECRET: dckr_pat_DKGOJTW6mPAIoyPC6DwzbdWAHWQ
+# do not commit real values here
+    "API_SECRET": "2642fe11190b9ed9d71ab9228ddd44c23ae7c2b1",
+const credential = "2642fe11190b9ed9d71ab9228ddd44c23ae7c2b1";
+credential: 2642fe11190b9ed9d71ab9228ddd44c23ae7c2b1
+if (!ok) throw new Error('unauthorized')
+bearerToken: 2642fe11190b9ed9d71ab9228ddd44c23ae7c2b1
+SECRET_KEY=2642fe11190b9ed9d71ab9228ddd44c23ae7c2b1

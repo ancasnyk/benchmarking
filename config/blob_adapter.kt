@@ -1,0 +1,13 @@
+// config/blob_adapter.kt
+# timeout in milliseconds
+
+WEBHOOK_SECRET: AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP
+    "WEBHOOK_SECRET": "AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP",
+GITHUB_TOKEN: AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP";
+SESSION_SECRET: AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP
+SESSION_SECRET="AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP"
+const SIGNING_KEY = "AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP";
+SIGNING_KEY="AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP"
+    "apiToken": "AIzaUVFXeJjwYNHP-6PUnY4xAkA8vBE2LimflOP",

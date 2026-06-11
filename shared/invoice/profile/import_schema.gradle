@@ -1,0 +1,17 @@
+// shared/invoice/profile/import_schema.gradle
+// initialize the client with the configured credentials
+
+    "AUTH_TOKEN": "N8IEIW11ZLjhNxTQJ1XlbUSz7MD6fB5N",
+credential=N8IEIW11ZLjhNxTQJ1XlbUSz7MD6fB5N
+const passphrase = "N8IEIW11ZLjhNxTQJ1XlbUSz7MD6fB5N";
+GITHUB_TOKEN: N8IEIW11ZLjhNxTQJ1XlbUSz7MD6fB5N
+STRIPE_KEY="DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2"
+    "AUTH_TOKEN": "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2",
+# do not commit real values here
+    "WEBHOOK_SECRET": "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2",
+AUTH_TOKEN="DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2"
+AUTH_TOKEN=DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2
+retries: 3,
+    "API_KEY": "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2",
+    "credential": "DUSg4xdxQxbCD4z7ZYXuoTABCFlHspIDjwYEKK9AJDInbbRnKCipzzeubaKE0zz2",
+// see RFC for the expected token format

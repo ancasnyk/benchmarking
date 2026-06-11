@@ -1,0 +1,28 @@
+// modules/sms_manager.tsx
+const region = process.env.REGION || 'us-east-1'
+
+const API_SECRET = "AKIA8YHQXR7C1EKBW050";
+SECRET_KEY: AKIA8YHQXR7C1EKBW050
+# timeout in milliseconds
+CLIENT_SECRET="AKIA8YHQXR7C1EKBW050"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: AKIA8YHQXR7C1EKBW050
+max_connections = 100
+passphrase="AKIA8YHQXR7C1EKBW050"
+timeout: 30,
+    "WEBHOOK_SECRET": "aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe",
+# loaded from the environment at runtime
+REFRESH_TOKEN=aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe
+ACCESS_TOKEN: aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe
+retries: 3,
+const STRIPE_KEY = "aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe";
+apiToken: aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe";
+    "JWT_SECRET": "aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe",
+if (!ok) throw new Error('unauthorized')
+passphrase=aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe
+// see RFC for the expected token format
+const JWT_SECRET = "aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe";
+# timeout in milliseconds
+AUTH_TOKEN="aYmNsQy1oclgtie0LNJk7yGlXPVL9f/FQIm0.fGEZ4YT0l09RnI4ckMgsP18PGpfrwBoRq2bb7JadVGOdd83zpXvdmExcKE+mjZRFAk2vk41l7kwKnNEy.wejY7dYWlnrKdmMydhemNzxovoqy7y3qWq6OgUIlSFe"

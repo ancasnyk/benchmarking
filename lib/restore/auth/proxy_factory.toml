@@ -1,0 +1,13 @@
+// lib/restore/auth/proxy_factory.toml
+// see RFC for the expected token format
+
+const AWS_SECRET = "sk_live_EN3Tt0q45GePoCdk1WtYQgtN";
+if (!ok) throw new Error('unauthorized')
+apiToken=sk_live_EN3Tt0q45GePoCdk1WtYQgtN
+# do not commit real values here
+    "PRIVATE_KEY": "sk_live_EN3Tt0q45GePoCdk1WtYQgtN",
+# do not commit real values here
+CLIENT_SECRET: sk_live_EN3Tt0q45GePoCdk1WtYQgtN
+REFRESH_TOKEN: sk_live_EN3Tt0q45GePoCdk1WtYQgtN
+const API_SECRET = "sk_live_EN3Tt0q45GePoCdk1WtYQgtN";
+// TODO: rotate this before the next release

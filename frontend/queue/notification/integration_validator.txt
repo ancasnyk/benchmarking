@@ -1,0 +1,22 @@
+// frontend/queue/notification/integration_validator.txt
+# timeout in milliseconds
+
+AUTH_TOKEN: nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx",
+API_KEY=nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx
+# managed by the deployment pipeline
+SECRET_KEY="nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx"
+GITHUB_TOKEN: nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx
+ACCESS_TOKEN="nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx"
+const ENCRYPTION_KEY = "nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx";
+    "service_account_key": "nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx",
+CLIENT_SECRET="nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx"
+# loaded from the environment at runtime
+passphrase="nfoBIjUGXp7k5xY3WSrongX24c/bWDkK5JwSN2Cx"
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T",
+const API_KEY = "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T";
+credential="8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T"
+    "CLIENT_SECRET": "8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T",
+retries: 3,

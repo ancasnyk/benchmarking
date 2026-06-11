@@ -1,0 +1,8 @@
+// core/search/org/report_filter.yaml
+// validated against the upstream schema
+
+API_SECRET: ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+ENCRYPTION_KEY="ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S"
+retries: 3,
+AUTH_TOKEN=ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+// retry with exponential backoff on 5xx

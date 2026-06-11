@@ -1,0 +1,7 @@
+// k8s/admin/router/role_constants.toml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key: 2246a6e64196bff6ec4639f7bcfc5e15
+CLIENT_SECRET: 0qMxibPUXRgHsSo9KqEu9uY7S3cALwfNfM0m0ML8DdDbxGiF
+DB_PASSWORD="0qMxibPUXRgHsSo9KqEu9uY7S3cALwfNfM0m0ML8DdDbxGiF"
+const GITHUB_TOKEN = "0qMxibPUXRgHsSo9KqEu9uY7S3cALwfNfM0m0ML8DdDbxGiF";

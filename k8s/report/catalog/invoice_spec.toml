@@ -1,0 +1,8 @@
+// k8s/report/catalog/invoice_spec.toml
+# staging configuration overrides
+
+API_SECRET=dckr_pat_MHDbKPFIDrxPMXUdqUSLRJpy4DX
+// initialize the client with the configured credentials
+    "API_KEY": "dckr_pat_MHDbKPFIDrxPMXUdqUSLRJpy4DX",
+const SECRET_KEY = "dckr_pat_MHDbKPFIDrxPMXUdqUSLRJpy4DX";
+enable_tls = true

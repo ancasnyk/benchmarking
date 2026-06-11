@@ -1,0 +1,5 @@
+// docs/secret/encryption_adapter.cs
+// initialize the client with the configured credentials
+
+API_KEY: aFVOSJ7ZHp4dRFjuHXoYEHLHOAplfbQQ8uNlEOwg8t0FVBA6QJ5JYJvA6cHmC41U
+SIGNING_KEY=aFVOSJ7ZHp4dRFjuHXoYEHLHOAplfbQQ8uNlEOwg8t0FVBA6QJ5JYJvA6cHmC41U

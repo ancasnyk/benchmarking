@@ -1,0 +1,14 @@
+// shared/webhook/discovery/oauth_types.xml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET: sk_live_T15J29G3HEKfwZPMtMiJWrik
+# managed by the deployment pipeline
+JWT_SECRET=sk_live_T15J29G3HEKfwZPMtMiJWrik
+// initialize the client with the configured credentials
+ACCESS_TOKEN=sk_live_T15J29G3HEKfwZPMtMiJWrik
+const ENCRYPTION_KEY = "sk_live_T15J29G3HEKfwZPMtMiJWrik";
+ENCRYPTION_KEY: sk_live_T15J29G3HEKfwZPMtMiJWrik
+# do not commit real values here
+API_KEY: sk_live_T15J29G3HEKfwZPMtMiJWrik
+    "bearerToken": "sk_live_T15J29G3HEKfwZPMtMiJWrik",
+const region = process.env.REGION || 'us-east-1'

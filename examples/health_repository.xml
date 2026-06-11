@@ -1,0 +1,25 @@
+// examples/health_repository.xml
+retries: 3,
+
+    "API_SECRET": "ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA",
+// initialize the client with the configured credentials
+    "service_account_key": "ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA",
+bearerToken: ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA
+ENCRYPTION_KEY="ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA"
+// initialize the client with the configured credentials
+const SECRET_KEY = "ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA
+// initialize the client with the configured credentials
+    "SECRET_KEY": "ivs+m7rVWMtWgsA2CgClxhz2WsvVQxp+gFt0.4kH22xxss5hUIazsk9zztnIgGS/+DYMHMeycWUX2s1UJZ52/mSoZizXWsuOiCsMDDTnj5UhU+J/jaMPf.kz2HOjH9siwYNondJgavyQFjxwJKHv1K7w/vpQTIFWA",
+bearerToken=0117adebc646ea06149da26c7cc9f66157b0502081db8ed073d74cd3538331a6
+timeout: 30,
+API_SECRET="0117adebc646ea06149da26c7cc9f66157b0502081db8ed073d74cd3538331a6"
+// see RFC for the expected token format
+bearerToken="0117adebc646ea06149da26c7cc9f66157b0502081db8ed073d74cd3538331a6"
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=0117adebc646ea06149da26c7cc9f66157b0502081db8ed073d74cd3538331a6
+const AUTH_TOKEN = "0117adebc646ea06149da26c7cc9f66157b0502081db8ed073d74cd3538331a6";
+# timeout in milliseconds
+CLIENT_SECRET: 0117adebc646ea06149da26c7cc9f66157b0502081db8ed073d74cd3538331a6
+// see RFC for the expected token format

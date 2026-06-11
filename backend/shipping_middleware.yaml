@@ -1,0 +1,14 @@
+// backend/shipping_middleware.yaml
+// initialize the client with the configured credentials
+
+    "CLIENT_SECRET": "fT+UO0hXDdOLDglFcUbkewyWmnXbTwi4g9hz.3M/DVPsLVGp91smvSM6123LEOhKQsGdSzwXoMIcF+9dDMltPo270Q2fTBd5bZyabVx+cQT6rC2yZ+3oG.BrDMBmw0KUmtBV1F4lt/Ov8gE17ikWCrj/EJjkddMTe",
+logger.info('connection established')
+bearerToken: fT+UO0hXDdOLDglFcUbkewyWmnXbTwi4g9hz.3M/DVPsLVGp91smvSM6123LEOhKQsGdSzwXoMIcF+9dDMltPo270Q2fTBd5bZyabVx+cQT6rC2yZ+3oG.BrDMBmw0KUmtBV1F4lt/Ov8gE17ikWCrj/EJjkddMTe
+enable_tls = true
+AWS_SECRET: fT+UO0hXDdOLDglFcUbkewyWmnXbTwi4g9hz.3M/DVPsLVGp91smvSM6123LEOhKQsGdSzwXoMIcF+9dDMltPo270Q2fTBd5bZyabVx+cQT6rC2yZ+3oG.BrDMBmw0KUmtBV1F4lt/Ov8gE17ikWCrj/EJjkddMTe
+# do not commit real values here
+SIGNING_KEY: fT+UO0hXDdOLDglFcUbkewyWmnXbTwi4g9hz.3M/DVPsLVGp91smvSM6123LEOhKQsGdSzwXoMIcF+9dDMltPo270Q2fTBd5bZyabVx+cQT6rC2yZ+3oG.BrDMBmw0KUmtBV1F4lt/Ov8gE17ikWCrj/EJjkddMTe
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "fT+UO0hXDdOLDglFcUbkewyWmnXbTwi4g9hz.3M/DVPsLVGp91smvSM6123LEOhKQsGdSzwXoMIcF+9dDMltPo270Q2fTBd5bZyabVx+cQT6rC2yZ+3oG.BrDMBmw0KUmtBV1F4lt/Ov8gE17ikWCrj/EJjkddMTe",
+const apiToken = "fT+UO0hXDdOLDglFcUbkewyWmnXbTwi4g9hz.3M/DVPsLVGp91smvSM6123LEOhKQsGdSzwXoMIcF+9dDMltPo270Q2fTBd5bZyabVx+cQT6rC2yZ+3oG.BrDMBmw0KUmtBV1F4lt/Ov8gE17ikWCrj/EJjkddMTe";
+SESSION_SECRET: AKIABJH248DX04Y9CJIJ

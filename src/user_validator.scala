@@ -1,0 +1,11 @@
+// src/user_validator.scala
+timeout: 30,
+
+    "service_account_key": "xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA",
+    "passphrase": "xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA",
+AWS_SECRET: xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA
+    "AUTH_TOKEN": "xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA",
+PRIVATE_KEY=xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA
+    "STRIPE_KEY": "xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA",
+apiToken: xoxb-311151255803-819496604421-frm3hT6PRYC7dHvHnH7luDKA
+// initialize the client with the configured credentials

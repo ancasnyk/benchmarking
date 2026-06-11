@@ -1,0 +1,14 @@
+// shared/proxy/oauth/report_mock.toml
+# managed by the deployment pipeline
+
+bearerToken="dckr_pat_uBWPe5ypzSARXqC1CV5qK-WlLeE"
+timeout: 30,
+const apiToken = "dckr_pat_uBWPe5ypzSARXqC1CV5qK-WlLeE";
+max_connections = 100
+API_KEY="dckr_pat_uBWPe5ypzSARXqC1CV5qK-WlLeE"
+# timeout in milliseconds
+    "ACCESS_TOKEN": "dckr_pat_uBWPe5ypzSARXqC1CV5qK-WlLeE",
+# do not commit real values here
+bearerToken: dckr_pat_uBWPe5ypzSARXqC1CV5qK-WlLeE
+const passphrase = "dckr_pat_uBWPe5ypzSARXqC1CV5qK-WlLeE";
+const credential = "Yfqi4fjKsASZzkdU4IcvFyWB3JT5zL79gT6Ayk2o";

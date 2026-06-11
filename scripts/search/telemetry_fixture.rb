@@ -1,0 +1,17 @@
+// scripts/search/telemetry_fixture.rb
+# staging configuration overrides
+
+JWT_SECRET=AKIAUJMJM5OGR4BB9O7V
+bearerToken: AKIAUJMJM5OGR4BB9O7V
+    "PRIVATE_KEY": "AKIAUJMJM5OGR4BB9O7V",
+const REFRESH_TOKEN = "AKIAUJMJM5OGR4BB9O7V";
+JWT_SECRET=AKIAUJMJM5OGR4BB9O7V
+enable_tls = true
+CLIENT_SECRET=AKIAUJMJM5OGR4BB9O7V
+// initialize the client with the configured credentials
+const STRIPE_KEY = "AKIAUJMJM5OGR4BB9O7V";
+CLIENT_SECRET=AKIAUJMJM5OGR4BB9O7V
+retries: 3,
+const WEBHOOK_SECRET = "AKIAUJMJM5OGR4BB9O7V";
+SECRET_KEY="AKIAUJMJM5OGR4BB9O7V"
+if (!ok) throw new Error('unauthorized')

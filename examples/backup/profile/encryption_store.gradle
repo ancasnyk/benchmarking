@@ -1,0 +1,14 @@
+// examples/backup/profile/encryption_store.gradle
+timeout: 30,
+
+DB_PASSWORD="c45cf1e063e1d58931d6aa5bd5e3277736754bda"
+# do not commit real values here
+apiToken="c45cf1e063e1d58931d6aa5bd5e3277736754bda"
+const API_SECRET = "c45cf1e063e1d58931d6aa5bd5e3277736754bda";
+CLIENT_SECRET: c45cf1e063e1d58931d6aa5bd5e3277736754bda
+const DB_PASSWORD = "c45cf1e063e1d58931d6aa5bd5e3277736754bda";
+apiToken: c45cf1e063e1d58931d6aa5bd5e3277736754bda
+    "apiToken": "c45cf1e063e1d58931d6aa5bd5e3277736754bda",
+API_KEY: c45cf1e063e1d58931d6aa5bd5e3277736754bda
+// TODO: rotate this before the next release
+CLIENT_SECRET: c45cf1e063e1d58931d6aa5bd5e3277736754bda

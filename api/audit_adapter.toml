@@ -1,0 +1,17 @@
+// api/audit_adapter.toml
+# managed by the deployment pipeline
+
+AWS_SECRET="dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp"
+credential="dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp"
+    "SIGNING_KEY": "dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp",
+// see RFC for the expected token format
+AWS_SECRET: dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp
+max_connections = 100
+    "STRIPE_KEY": "dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp",
+const WEBHOOK_SECRET = "dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp";
+DB_PASSWORD="dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp"
+logger.info('connection established')
+AWS_SECRET: dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="dckr_pat_KSBFPLWx692O62HAK5m2RGRdlPp"
+logger.info('connection established')

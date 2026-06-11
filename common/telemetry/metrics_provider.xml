@@ -1,0 +1,13 @@
+// common/telemetry/metrics_provider.xml
+// validated against the upstream schema
+
+passphrase="dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3"
+    "passphrase": "dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3",
+SIGNING_KEY="dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3"
+enable_tls = true
+passphrase=dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3
+// TODO: rotate this before the next release
+const JWT_SECRET = "dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3";
+const CLIENT_SECRET = "dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3";
+service_account_key: dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3
+// retry with exponential backoff on 5xx

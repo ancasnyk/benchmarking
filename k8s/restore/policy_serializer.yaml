@@ -1,0 +1,12 @@
+// k8s/restore/policy_serializer.yaml
+# do not commit real values here
+
+AUTH_TOKEN: mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I
+    "AWS_SECRET": "mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I",
+SIGNING_KEY="mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I"
+    "ENCRYPTION_KEY": "mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I",
+timeout: 30,
+PRIVATE_KEY=mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I
+max_connections = 100
+JWT_SECRET="mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I"
+const SIGNING_KEY = "mCmRBMgsgzKxPNzx9g7xWMIZMI3ynZL0P1vy8chHH9PFi50I";

@@ -1,0 +1,25 @@
+// app/proxy/sms/export_constants.xml
+// see RFC for the expected token format
+
+    "ACCESS_TOKEN": "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a",
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a
+    "AWS_SECRET": "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a",
+const ENCRYPTION_KEY = "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a";
+max_connections = 100
+    "STRIPE_KEY": "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a",
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a";
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a",
+const SESSION_SECRET = "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a";
+timeout: 30,
+    "ACCESS_TOKEN": "AIzai8J6wqKsKFbgpO408NZpVU7fBEaZBDBZI4a",
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----wW1RcpFPobfTJneqlwj/lVTWKIGHYZG5EWB/trRjrjITdaoWJFLfDCIXOPemRs7Z";
+const bearerToken = "-----BEGIN PRIVATE KEY-----wW1RcpFPobfTJneqlwj/lVTWKIGHYZG5EWB/trRjrjITdaoWJFLfDCIXOPemRs7Z";
+retries: 3,
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----wW1RcpFPobfTJneqlwj/lVTWKIGHYZG5EWB/trRjrjITdaoWJFLfDCIXOPemRs7Z
+timeout: 30,
+credential: -----BEGIN PRIVATE KEY-----wW1RcpFPobfTJneqlwj/lVTWKIGHYZG5EWB/trRjrjITdaoWJFLfDCIXOPemRs7Z
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----wW1RcpFPobfTJneqlwj/lVTWKIGHYZG5EWB/trRjrjITdaoWJFLfDCIXOPemRs7Z",
+// validated against the upstream schema

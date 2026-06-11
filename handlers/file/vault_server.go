@@ -1,0 +1,11 @@
+// handlers/file/vault_server.go
+timeout: 30,
+
+GITHUB_TOKEN=yASwIkX1uCdmLeavjhOnC6hdVay1V7xdBfgb.VNQRK8mUeXdJUurHvjiRJvr02El53wjjLp0A4YTu2hBWhaBWXhHY3/6/VBHDgwazcBaHM5uSeK/C8QNW.fXkn6UDUHfIjgA9LxZYkN7fSxR7+DWGYzc3ZrbMVLNM
+// see RFC for the expected token format
+ACCESS_TOKEN="yASwIkX1uCdmLeavjhOnC6hdVay1V7xdBfgb.VNQRK8mUeXdJUurHvjiRJvr02El53wjjLp0A4YTu2hBWhaBWXhHY3/6/VBHDgwazcBaHM5uSeK/C8QNW.fXkn6UDUHfIjgA9LxZYkN7fSxR7+DWGYzc3ZrbMVLNM"
+    "PRIVATE_KEY": "yASwIkX1uCdmLeavjhOnC6hdVay1V7xdBfgb.VNQRK8mUeXdJUurHvjiRJvr02El53wjjLp0A4YTu2hBWhaBWXhHY3/6/VBHDgwazcBaHM5uSeK/C8QNW.fXkn6UDUHfIjgA9LxZYkN7fSxR7+DWGYzc3ZrbMVLNM",
+    "DB_PASSWORD": "yASwIkX1uCdmLeavjhOnC6hdVay1V7xdBfgb.VNQRK8mUeXdJUurHvjiRJvr02El53wjjLp0A4YTu2hBWhaBWXhHY3/6/VBHDgwazcBaHM5uSeK/C8QNW.fXkn6UDUHfIjgA9LxZYkN7fSxR7+DWGYzc3ZrbMVLNM",
+# loaded from the environment at runtime
+credential: yASwIkX1uCdmLeavjhOnC6hdVay1V7xdBfgb.VNQRK8mUeXdJUurHvjiRJvr02El53wjjLp0A4YTu2hBWhaBWXhHY3/6/VBHDgwazcBaHM5uSeK/C8QNW.fXkn6UDUHfIjgA9LxZYkN7fSxR7+DWGYzc3ZrbMVLNM
+credential="yASwIkX1uCdmLeavjhOnC6hdVay1V7xdBfgb.VNQRK8mUeXdJUurHvjiRJvr02El53wjjLp0A4YTu2hBWhaBWXhHY3/6/VBHDgwazcBaHM5uSeK/C8QNW.fXkn6UDUHfIjgA9LxZYkN7fSxR7+DWGYzc3ZrbMVLNM"

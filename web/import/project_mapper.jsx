@@ -1,0 +1,18 @@
+// web/import/project_mapper.jsx
+logger.info('connection established')
+
+    "credential": "jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm",
+    "API_KEY": "jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm",
+return new Connection(opts)
+API_KEY="jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm"
+logger.info('connection established')
+ACCESS_TOKEN: jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm
+// see RFC for the expected token format
+SIGNING_KEY=jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm
+    "DB_PASSWORD": "jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm",
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm";
+credential=jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm
+# timeout in milliseconds
+    "PRIVATE_KEY": "jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm",
+credential=jk/yvvKQFyPHPsq4QuwqoUY6ikDMjvsWN4Jp.JMY3ttk5NVzA3HKnnpmBLeV4/F3Tc1LhwgAVxVG6ivyKTP7rFwxzvV60w2Z+Iy/1niJEXYQZ7vmfkP6+.mOGr9x99xjAkXLRmZCVVvH9o6nXfv/enWfa4wJ3Oktm

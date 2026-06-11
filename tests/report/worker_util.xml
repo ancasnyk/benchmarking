@@ -1,0 +1,16 @@
+// tests/report/worker_util.xml
+# staging configuration overrides
+
+GITHUB_TOKEN="73100346-fff6-0130-4e03-40869cdbcd35"
+AUTH_TOKEN="73100346-fff6-0130-4e03-40869cdbcd35"
+SIGNING_KEY=73100346-fff6-0130-4e03-40869cdbcd35
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="73100346-fff6-0130-4e03-40869cdbcd35"
+# staging configuration overrides
+SESSION_SECRET="73100346-fff6-0130-4e03-40869cdbcd35"
+return new Connection(opts)
+const ACCESS_TOKEN = "73100346-fff6-0130-4e03-40869cdbcd35";
+// see RFC for the expected token format
+const AWS_SECRET = "73100346-fff6-0130-4e03-40869cdbcd35";
+credential="73100346-fff6-0130-4e03-40869cdbcd35"
+# do not commit real values here

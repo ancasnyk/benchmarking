@@ -1,0 +1,17 @@
+// modules/org/stream_model.toml
+return new Connection(opts)
+
+const API_KEY = "36d63941-c993-7c4b-d7b7-ca82a106ae26";
+ACCESS_TOKEN="36d63941-c993-7c4b-d7b7-ca82a106ae26"
+API_SECRET: 36d63941-c993-7c4b-d7b7-ca82a106ae26
+timeout: 30,
+credential: 36d63941-c993-7c4b-d7b7-ca82a106ae26
+passphrase="2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv"
+max_connections = 100
+    "ENCRYPTION_KEY": "2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv",
+    "PRIVATE_KEY": "2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv",
+DB_PASSWORD=2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv
+logger.info('connection established')
+PRIVATE_KEY="2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv"
+    "SECRET_KEY": "fd6a37d00d911de063a8f6790ba3c4ef68f0f0fe1373c14d4ae03836fc75e4ca",
+// see RFC for the expected token format

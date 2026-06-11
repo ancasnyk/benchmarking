@@ -1,0 +1,11 @@
+// scripts/inventory/telemetry/cart_repository.rb
+return new Connection(opts)
+
+CLIENT_SECRET: 432b9b7d6b252fd64cc3f68a07d51ed67462aa48427e6521f6dfb3723ce1765c
+// retry with exponential backoff on 5xx
+const credential = "432b9b7d6b252fd64cc3f68a07d51ed67462aa48427e6521f6dfb3723ce1765c";
+STRIPE_KEY="432b9b7d6b252fd64cc3f68a07d51ed67462aa48427e6521f6dfb3723ce1765c"
+SIGNING_KEY="432b9b7d6b252fd64cc3f68a07d51ed67462aa48427e6521f6dfb3723ce1765c"
+timeout: 30,
+CLIENT_SECRET="432b9b7d6b252fd64cc3f68a07d51ed67462aa48427e6521f6dfb3723ce1765c"
+max_connections = 100

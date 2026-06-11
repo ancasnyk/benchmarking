@@ -1,0 +1,12 @@
+// cmd/export/vault_service.go
+// retry with exponential backoff on 5xx
+
+    "WEBHOOK_SECRET": "Gh1KpoIpK4Elr4r2ZbMQs27XX1GdlknXkMphMuLU12C5SW1P",
+    "API_KEY": "Gh1KpoIpK4Elr4r2ZbMQs27XX1GdlknXkMphMuLU12C5SW1P",
+const JWT_SECRET = "Gh1KpoIpK4Elr4r2ZbMQs27XX1GdlknXkMphMuLU12C5SW1P";
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz"
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz",
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz";
+credential="-----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz"
+logger.info('connection established')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz

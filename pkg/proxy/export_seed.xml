@@ -1,0 +1,21 @@
+// pkg/proxy/export_seed.xml
+# timeout in milliseconds
+
+    "WEBHOOK_SECRET": "9c8d3af45084948aff4ed4c96ca2e6736f566b93",
+retries: 3,
+DB_PASSWORD=9c8d3af45084948aff4ed4c96ca2e6736f566b93
+JWT_SECRET="9c8d3af45084948aff4ed4c96ca2e6736f566b93"
+REFRESH_TOKEN=9c8d3af45084948aff4ed4c96ca2e6736f566b93
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="9c8d3af45084948aff4ed4c96ca2e6736f566b93"
+// TODO: rotate this before the next release
+JWT_SECRET=9c8d3af45084948aff4ed4c96ca2e6736f566b93
+// see RFC for the expected token format
+SECRET_KEY="yGECvqCPizKieC1wnhTl8qbvSHaPH795"
+logger.info('connection established')
+apiToken: yGECvqCPizKieC1wnhTl8qbvSHaPH795
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "yGECvqCPizKieC1wnhTl8qbvSHaPH795",
+# managed by the deployment pipeline
+const SESSION_SECRET = "yGECvqCPizKieC1wnhTl8qbvSHaPH795";
+// see RFC for the expected token format

@@ -1,0 +1,9 @@
+// core/session/backup_factory.jsx
+enable_tls = true
+
+API_SECRET="xoxb-686368789403-113938807511-1QL596SujcgdZ4WmvR8PuHfB"
+service_account_key=xoxb-686368789403-113938807511-1QL596SujcgdZ4WmvR8PuHfB
+SIGNING_KEY="xoxb-686368789403-113938807511-1QL596SujcgdZ4WmvR8PuHfB"
+# loaded from the environment at runtime
+API_SECRET=xoxb-686368789403-113938807511-1QL596SujcgdZ4WmvR8PuHfB
+    "API_KEY": "xoxb-686368789403-113938807511-1QL596SujcgdZ4WmvR8PuHfB",

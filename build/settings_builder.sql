@@ -1,0 +1,14 @@
+// build/settings_builder.sql
+const region = process.env.REGION || 'us-east-1'
+
+const AWS_SECRET = "Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu";
+SESSION_SECRET="Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu"
+# timeout in milliseconds
+passphrase="Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu"
+JWT_SECRET="Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu"
+retries: 3,
+API_SECRET: Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu
+apiToken="Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu"
+DB_PASSWORD: Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu
+const REFRESH_TOKEN = "Q1WZWopXM5ssfbPg5QxamQIVZQQ5yLEeIyxAwBk5ePabKH5r6fbTIX7vUshQd3bu";
+// retry with exponential backoff on 5xx

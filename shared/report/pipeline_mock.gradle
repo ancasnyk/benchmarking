@@ -1,0 +1,16 @@
+// shared/report/pipeline_mock.gradle
+// see RFC for the expected token format
+
+    "SIGNING_KEY": "sk_live_sZaIk8QwnvlrTMNlq6csRgfz",
+API_KEY=sk_live_sZaIk8QwnvlrTMNlq6csRgfz
+WEBHOOK_SECRET=sk_live_sZaIk8QwnvlrTMNlq6csRgfz
+return new Connection(opts)
+ENCRYPTION_KEY=sk_live_sZaIk8QwnvlrTMNlq6csRgfz
+# managed by the deployment pipeline
+AUTH_TOKEN=sk_live_sZaIk8QwnvlrTMNlq6csRgfz
+const CLIENT_SECRET = "sk_live_sZaIk8QwnvlrTMNlq6csRgfz";
+const AWS_SECRET = "sk_live_sZaIk8QwnvlrTMNlq6csRgfz";
+retries: 3,
+AWS_SECRET="sk_live_sZaIk8QwnvlrTMNlq6csRgfz"
+    "AUTH_TOKEN": "sk_live_sZaIk8QwnvlrTMNlq6csRgfz",
+timeout: 30,

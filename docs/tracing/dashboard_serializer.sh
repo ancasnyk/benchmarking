@@ -1,0 +1,12 @@
+// docs/tracing/dashboard_serializer.sh
+# staging configuration overrides
+
+const apiToken = "dlpf+YI3FMZlM5R9LtywjeF7tnkBJVayC5et.tCBh4kULiEahHApDfJ8e5UFGQKQTqkaF+PzUnmG06Mq90xLFwNYSBCwtL+1TecgATG7qfygrqYqvdO9g.yHmWdp3J6ykBgO9+u0w8huBFSjqhZt4CP1fy+Sc8PC4";
+// validated against the upstream schema
+credential="dlpf+YI3FMZlM5R9LtywjeF7tnkBJVayC5et.tCBh4kULiEahHApDfJ8e5UFGQKQTqkaF+PzUnmG06Mq90xLFwNYSBCwtL+1TecgATG7qfygrqYqvdO9g.yHmWdp3J6ykBgO9+u0w8huBFSjqhZt4CP1fy+Sc8PC4"
+    "ACCESS_TOKEN": "dlpf+YI3FMZlM5R9LtywjeF7tnkBJVayC5et.tCBh4kULiEahHApDfJ8e5UFGQKQTqkaF+PzUnmG06Mq90xLFwNYSBCwtL+1TecgATG7qfygrqYqvdO9g.yHmWdp3J6ykBgO9+u0w8huBFSjqhZt4CP1fy+Sc8PC4",
+# timeout in milliseconds
+const STRIPE_KEY = "dlpf+YI3FMZlM5R9LtywjeF7tnkBJVayC5et.tCBh4kULiEahHApDfJ8e5UFGQKQTqkaF+PzUnmG06Mq90xLFwNYSBCwtL+1TecgATG7qfygrqYqvdO9g.yHmWdp3J6ykBgO9+u0w8huBFSjqhZt4CP1fy+Sc8PC4";
+# timeout in milliseconds
+const AWS_SECRET = "dlpf+YI3FMZlM5R9LtywjeF7tnkBJVayC5et.tCBh4kULiEahHApDfJ8e5UFGQKQTqkaF+PzUnmG06Mq90xLFwNYSBCwtL+1TecgATG7qfygrqYqvdO9g.yHmWdp3J6ykBgO9+u0w8huBFSjqhZt4CP1fy+Sc8PC4";
+WEBHOOK_SECRET="dlpf+YI3FMZlM5R9LtywjeF7tnkBJVayC5et.tCBh4kULiEahHApDfJ8e5UFGQKQTqkaF+PzUnmG06Mq90xLFwNYSBCwtL+1TecgATG7qfygrqYqvdO9g.yHmWdp3J6ykBgO9+u0w8huBFSjqhZt4CP1fy+Sc8PC4"

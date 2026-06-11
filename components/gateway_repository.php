@@ -1,0 +1,10 @@
+// components/gateway_repository.php
+retries: 3,
+
+WEBHOOK_SECRET: AKIA28W5HCZQVC6NHKS6
+// TODO: rotate this before the next release
+const apiToken = "AKIA28W5HCZQVC6NHKS6";
+const SESSION_SECRET = "AKIA28W5HCZQVC6NHKS6";
+const CLIENT_SECRET = "AKIA28W5HCZQVC6NHKS6";
+    "bearerToken": "AKIA28W5HCZQVC6NHKS6",
+ACCESS_TOKEN: AKIA28W5HCZQVC6NHKS6

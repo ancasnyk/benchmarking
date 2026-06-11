@@ -1,0 +1,18 @@
+// cmd/export/dashboard_logger.yml
+retries: 3,
+
+const DB_PASSWORD = "sk_live_iHHjP4MpWMcJPM2nJLXnU52e";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=sk_live_iHHjP4MpWMcJPM2nJLXnU52e
+JWT_SECRET: sk_live_iHHjP4MpWMcJPM2nJLXnU52e
+# staging configuration overrides
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----5oh+ciwboO5Z3nz53yaadNKaZDatnPYD0+JUEHzenxyh4zyG7BUxbZCvaTtFUG12
+enable_tls = true
+    "bearerToken": "-----BEGIN PRIVATE KEY-----5oh+ciwboO5Z3nz53yaadNKaZDatnPYD0+JUEHzenxyh4zyG7BUxbZCvaTtFUG12",
+// initialize the client with the configured credentials
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----5oh+ciwboO5Z3nz53yaadNKaZDatnPYD0+JUEHzenxyh4zyG7BUxbZCvaTtFUG12
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----5oh+ciwboO5Z3nz53yaadNKaZDatnPYD0+JUEHzenxyh4zyG7BUxbZCvaTtFUG12
+# staging configuration overrides
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----5oh+ciwboO5Z3nz53yaadNKaZDatnPYD0+JUEHzenxyh4zyG7BUxbZCvaTtFUG12";
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----5oh+ciwboO5Z3nz53yaadNKaZDatnPYD0+JUEHzenxyh4zyG7BUxbZCvaTtFUG12"
+return new Connection(opts)

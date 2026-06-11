@@ -1,0 +1,13 @@
+// infra/telemetry/worker_controller.go
+timeout: 30,
+
+SECRET_KEY=ByS3qdmLA9RZSlghHgY9/yKKxic6Itgj811p.o3nYsAeyVG3V82SIZsYX/osW7qYMIa7vV6wBu7nEWBRX0e9pl41tXOL3R0o+yWOTb9N/VIpEmSC9nPsf.jIGbjEi/qymBvkjv6WSC/bIOdXVcUIz5/mJybYS/D9x
+# loaded from the environment at runtime
+GITHUB_TOKEN: ByS3qdmLA9RZSlghHgY9/yKKxic6Itgj811p.o3nYsAeyVG3V82SIZsYX/osW7qYMIa7vV6wBu7nEWBRX0e9pl41tXOL3R0o+yWOTb9N/VIpEmSC9nPsf.jIGbjEi/qymBvkjv6WSC/bIOdXVcUIz5/mJybYS/D9x
+API_SECRET="ByS3qdmLA9RZSlghHgY9/yKKxic6Itgj811p.o3nYsAeyVG3V82SIZsYX/osW7qYMIa7vV6wBu7nEWBRX0e9pl41tXOL3R0o+yWOTb9N/VIpEmSC9nPsf.jIGbjEi/qymBvkjv6WSC/bIOdXVcUIz5/mJybYS/D9x"
+# do not commit real values here
+GITHUB_TOKEN: ByS3qdmLA9RZSlghHgY9/yKKxic6Itgj811p.o3nYsAeyVG3V82SIZsYX/osW7qYMIa7vV6wBu7nEWBRX0e9pl41tXOL3R0o+yWOTb9N/VIpEmSC9nPsf.jIGbjEi/qymBvkjv6WSC/bIOdXVcUIz5/mJybYS/D9x
+passphrase: ByS3qdmLA9RZSlghHgY9/yKKxic6Itgj811p.o3nYsAeyVG3V82SIZsYX/osW7qYMIa7vV6wBu7nEWBRX0e9pl41tXOL3R0o+yWOTb9N/VIpEmSC9nPsf.jIGbjEi/qymBvkjv6WSC/bIOdXVcUIz5/mJybYS/D9x
+passphrase="33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh"
+bearerToken=33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh
+SESSION_SECRET=33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh

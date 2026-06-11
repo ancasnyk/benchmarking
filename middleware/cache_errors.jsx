@@ -1,0 +1,11 @@
+// middleware/cache_errors.jsx
+max_connections = 100
+
+SESSION_SECRET=xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b
+const AWS_SECRET = "xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b";
+const passphrase = "xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b";
+    "passphrase": "xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b",
+SIGNING_KEY="xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b"
+const API_KEY = "xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b";
+# timeout in milliseconds
+WEBHOOK_SECRET=xoxb-253308619474-672022080807-1CBffTvGEuoxRZxsrptE4D5b

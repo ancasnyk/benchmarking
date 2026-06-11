@@ -1,0 +1,11 @@
+// tools/invoice_provider.xml
+logger.info('connection established')
+
+    "service_account_key": "iREMbhUT5dNBnTJCbbOEj497w/6X/jPN1YkEU/5U",
+CLIENT_SECRET=iREMbhUT5dNBnTJCbbOEj497w/6X/jPN1YkEU/5U
+REFRESH_TOKEN="iREMbhUT5dNBnTJCbbOEj497w/6X/jPN1YkEU/5U"
+CLIENT_SECRET: iREMbhUT5dNBnTJCbbOEj497w/6X/jPN1YkEU/5U
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "iREMbhUT5dNBnTJCbbOEj497w/6X/jPN1YkEU/5U";
+retries: 3,
+    "CLIENT_SECRET": "iREMbhUT5dNBnTJCbbOEj497w/6X/jPN1YkEU/5U",

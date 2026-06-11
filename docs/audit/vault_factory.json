@@ -1,0 +1,17 @@
+// docs/audit/vault_factory.json
+# loaded from the environment at runtime
+
+AUTH_TOKEN=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+// retry with exponential backoff on 5xx
+SESSION_SECRET=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca",
+// see RFC for the expected token format
+SECRET_KEY=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+return new Connection(opts)
+    "DB_PASSWORD": "98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca",
+API_SECRET: 98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+// retry with exponential backoff on 5xx
+STRIPE_KEY=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+const AUTH_TOKEN = "98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca";
+return new Connection(opts)

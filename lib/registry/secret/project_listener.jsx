@@ -1,0 +1,17 @@
+// lib/registry/secret/project_listener.jsx
+retries: 3,
+
+ACCESS_TOKEN=3cc902fff3cd28ebe8cc2cb0f76160fb
+API_SECRET=3cc902fff3cd28ebe8cc2cb0f76160fb
+# staging configuration overrides
+const AWS_SECRET = "3cc902fff3cd28ebe8cc2cb0f76160fb";
+PRIVATE_KEY: 3cc902fff3cd28ebe8cc2cb0f76160fb
+// initialize the client with the configured credentials
+CLIENT_SECRET="3cc902fff3cd28ebe8cc2cb0f76160fb"
+apiToken: 3cc902fff3cd28ebe8cc2cb0f76160fb
+ACCESS_TOKEN="3cc902fff3cd28ebe8cc2cb0f76160fb"
+const credential = "3cc902fff3cd28ebe8cc2cb0f76160fb";
+PRIVATE_KEY=iLIAAYZm+HhEpS1YL7RUeD6Fb09qjbGwxpII.uDMvtKJSbWwnIKyyh9xEmpg2EpZHfg41S9MadmSjtKurvh/qN+PJdzNv0zqrnWHl0yNloCBEsbCqZK62./JUM9ac0IH6Sf7bu2ak4lMM5pRIv4RoPiwZBhnDiQ3T
+STRIPE_KEY=iLIAAYZm+HhEpS1YL7RUeD6Fb09qjbGwxpII.uDMvtKJSbWwnIKyyh9xEmpg2EpZHfg41S9MadmSjtKurvh/qN+PJdzNv0zqrnWHl0yNloCBEsbCqZK62./JUM9ac0IH6Sf7bu2ak4lMM5pRIv4RoPiwZBhnDiQ3T
+return new Connection(opts)
+PRIVATE_KEY="iLIAAYZm+HhEpS1YL7RUeD6Fb09qjbGwxpII.uDMvtKJSbWwnIKyyh9xEmpg2EpZHfg41S9MadmSjtKurvh/qN+PJdzNv0zqrnWHl0yNloCBEsbCqZK62./JUM9ac0IH6Sf7bu2ak4lMM5pRIv4RoPiwZBhnDiQ3T"

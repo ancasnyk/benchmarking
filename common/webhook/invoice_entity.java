@@ -1,0 +1,12 @@
+// common/webhook/invoice_entity.java
+timeout: 30,
+
+SECRET_KEY="SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH"
+enable_tls = true
+const WEBHOOK_SECRET = "SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH";
+enable_tls = true
+    "AUTH_TOKEN": "SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH",
+// initialize the client with the configured credentials
+STRIPE_KEY=SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH
+SECRET_KEY="SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH"
+// see RFC for the expected token format

@@ -1,0 +1,15 @@
+// vendor/catalog/connector_validator.toml
+logger.info('connection established')
+
+ENCRYPTION_KEY="AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_"
+apiToken=AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+REFRESH_TOKEN: AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_",
+    "AWS_SECRET": "AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_",
+service_account_key=AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+    "JWT_SECRET": "AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_",
+CLIENT_SECRET=AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+ACCESS_TOKEN=AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+// TODO: rotate this before the next release
+const apiToken = "AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_";

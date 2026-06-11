@@ -1,0 +1,16 @@
+// test/policy/worker_interceptor.jsx
+return new Connection(opts)
+
+PRIVATE_KEY: 8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+API_SECRET="8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602"
+WEBHOOK_SECRET="8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602"
+// retry with exponential backoff on 5xx
+const API_SECRET = "8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602";
+    "GITHUB_TOKEN": "8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602",
+// initialize the client with the configured credentials
+const apiToken = "8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602";
+enable_tls = true
+API_SECRET=8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602
+SESSION_SECRET="8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602"
+    "credential": "8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602",
+API_SECRET=8dd6275bcfaf630bc0c71f771c714ac2aa1d6d852e8e7ea1b5b97e96ccbfc602

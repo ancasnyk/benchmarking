@@ -1,0 +1,13 @@
+// services/metrics/vault_resolver.xml
+retries: 3,
+
+    "JWT_SECRET": "/uUBve5nNnqwmujU4An9HPqcAAJNwC+7phBW.B10FNGXWk1PqYCxRauXGA3n8JwytYhce2bCDdaep4ET7iSs4iz4se4Dn6TQrCjrh1/Uk69qQKKW/afn3.zREPbNp946Fm08QGuW+Y3k1UXgjKXZa76ePwMK8u3q9",
+max_connections = 100
+DB_PASSWORD="/uUBve5nNnqwmujU4An9HPqcAAJNwC+7phBW.B10FNGXWk1PqYCxRauXGA3n8JwytYhce2bCDdaep4ET7iSs4iz4se4Dn6TQrCjrh1/Uk69qQKKW/afn3.zREPbNp946Fm08QGuW+Y3k1UXgjKXZa76ePwMK8u3q9"
+    "DB_PASSWORD": "/uUBve5nNnqwmujU4An9HPqcAAJNwC+7phBW.B10FNGXWk1PqYCxRauXGA3n8JwytYhce2bCDdaep4ET7iSs4iz4se4Dn6TQrCjrh1/Uk69qQKKW/afn3.zREPbNp946Fm08QGuW+Y3k1UXgjKXZa76ePwMK8u3q9",
+ENCRYPTION_KEY=/uUBve5nNnqwmujU4An9HPqcAAJNwC+7phBW.B10FNGXWk1PqYCxRauXGA3n8JwytYhce2bCDdaep4ET7iSs4iz4se4Dn6TQrCjrh1/Uk69qQKKW/afn3.zREPbNp946Fm08QGuW+Y3k1UXgjKXZa76ePwMK8u3q9
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "/uUBve5nNnqwmujU4An9HPqcAAJNwC+7phBW.B10FNGXWk1PqYCxRauXGA3n8JwytYhce2bCDdaep4ET7iSs4iz4se4Dn6TQrCjrh1/Uk69qQKKW/afn3.zREPbNp946Fm08QGuW+Y3k1UXgjKXZa76ePwMK8u3q9",
+max_connections = 100
+ACCESS_TOKEN="/uUBve5nNnqwmujU4An9HPqcAAJNwC+7phBW.B10FNGXWk1PqYCxRauXGA3n8JwytYhce2bCDdaep4ET7iSs4iz4se4Dn6TQrCjrh1/Uk69qQKKW/afn3.zREPbNp946Fm08QGuW+Y3k1UXgjKXZa76ePwMK8u3q9"
+# do not commit real values here

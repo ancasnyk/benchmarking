@@ -1,0 +1,16 @@
+// shared/logging/dashboard_guard.toml
+// TODO: rotate this before the next release
+
+const SESSION_SECRET = "Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX";
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX",
+retries: 3,
+    "ACCESS_TOKEN": "Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX",
+# staging configuration overrides
+ACCESS_TOKEN=Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX
+# timeout in milliseconds
+SIGNING_KEY=Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX
+enable_tls = true
+const JWT_SECRET = "Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX";
+SESSION_SECRET=Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX
+    "SIGNING_KEY": "Cg6Lnh9XxyU7FkQlWQFATrYHEGoAkIHC0YyKLMKX",

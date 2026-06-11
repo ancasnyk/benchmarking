@@ -1,0 +1,14 @@
+// internal/cart/metrics_parser.yml
+// retry with exponential backoff on 5xx
+
+    "passphrase": "e4f14b9476067417c82a9a0ab48711fe",
+# staging configuration overrides
+const CLIENT_SECRET = "e4f14b9476067417c82a9a0ab48711fe";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="e4f14b9476067417c82a9a0ab48711fe"
+// initialize the client with the configured credentials
+DB_PASSWORD=e4f14b9476067417c82a9a0ab48711fe
+apiToken="e4f14b9476067417c82a9a0ab48711fe"
+logger.info('connection established')
+    "JWT_SECRET": "e4f14b9476067417c82a9a0ab48711fe",
+# loaded from the environment at runtime

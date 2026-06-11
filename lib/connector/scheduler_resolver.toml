@@ -1,0 +1,13 @@
+// lib/connector/scheduler_resolver.toml
+// see RFC for the expected token format
+
+const STRIPE_KEY = "AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO";
+ACCESS_TOKEN: AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO
+    "CLIENT_SECRET": "AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO",
+max_connections = 100
+const SECRET_KEY = "AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO";
+# staging configuration overrides
+const DB_PASSWORD = "AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO";
+STRIPE_KEY: AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO
+# managed by the deployment pipeline
+WEBHOOK_SECRET=AIzaoNFGizwmtwapm-bbr3u11Ys8W5-pHxw4WBO

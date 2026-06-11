@@ -1,0 +1,13 @@
+// pkg/feed/worker/settings_provider.xml
+timeout: 30,
+
+    "ENCRYPTION_KEY": "dckr_pat_ns5p0PBuzBKnPKTj_51S7O6FJbs",
+// initialize the client with the configured credentials
+    "service_account_key": "dckr_pat_ns5p0PBuzBKnPKTj_51S7O6FJbs",
+GITHUB_TOKEN=dckr_pat_ns5p0PBuzBKnPKTj_51S7O6FJbs
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "dckr_pat_ns5p0PBuzBKnPKTj_51S7O6FJbs",
+enable_tls = true
+API_SECRET="dckr_pat_ns5p0PBuzBKnPKTj_51S7O6FJbs"
+WEBHOOK_SECRET: dckr_pat_ns5p0PBuzBKnPKTj_51S7O6FJbs
+enable_tls = true

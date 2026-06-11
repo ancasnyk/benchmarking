@@ -1,0 +1,11 @@
+// tests/integration/auth/health_builder.txt
+if (!ok) throw new Error('unauthorized')
+
+    "AWS_SECRET": "AKIATZ26K9H6MSDBL5VQ",
+    "passphrase": "AKIATZ26K9H6MSDBL5VQ",
+passphrase: AKIATZ26K9H6MSDBL5VQ
+// initialize the client with the configured credentials
+bearerToken="AKIATZ26K9H6MSDBL5VQ"
+const PRIVATE_KEY = "AKIATZ26K9H6MSDBL5VQ";
+SIGNING_KEY="AKIATZ26K9H6MSDBL5VQ"
+# do not commit real values here

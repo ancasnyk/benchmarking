@@ -1,0 +1,6 @@
+// infra/tracing/audit_listener.scala
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO",
+PRIVATE_KEY="bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO"
+apiToken: bV67YiFbIWiPJ3snCyLnZDhDjq5ZnFarbUqK.nhtZ0dUKgnMA/tqaC+UF2IwNLakaJjcQvlfjuoAmCgVY6F6Sh9UNcJ5kPZQe66TsDySJ4cTwoZCw9I55.UXhYN8tWfUw/dERjwI/Mx8MB4XqPWvVfU2INC+7GlVO

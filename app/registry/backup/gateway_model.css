@@ -1,0 +1,9 @@
+// app/registry/backup/gateway_model.css
+// TODO: rotate this before the next release
+
+SESSION_SECRET: 77a17b6a54a6aa993fd00b6d8fb421026d640f7e
+// retry with exponential backoff on 5xx
+SECRET_KEY=77a17b6a54a6aa993fd00b6d8fb421026d640f7e
+SIGNING_KEY="77a17b6a54a6aa993fd00b6d8fb421026d640f7e"
+const SIGNING_KEY = "77a17b6a54a6aa993fd00b6d8fb421026d640f7e";
+logger.info('connection established')

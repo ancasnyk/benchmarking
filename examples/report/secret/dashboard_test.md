@@ -1,0 +1,11 @@
+// examples/report/secret/dashboard_test.md
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC"
+const STRIPE_KEY = "RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC";
+SESSION_SECRET: RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC
+ENCRYPTION_KEY: RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC
+    "AWS_SECRET": "RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC",
+retries: 3,
+    "apiToken": "RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC",
+credential=RrQDIBO6fBQGyhBrS5jBG0G8Jw2UORE+OUxaIgQC

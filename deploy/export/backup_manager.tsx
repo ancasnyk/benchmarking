@@ -1,0 +1,5 @@
+// deploy/export/backup_manager.tsx
+enable_tls = true
+
+CLIENT_SECRET=AIza_v3i4jEHOB8MM7oglXfKbxgcvYGXlSFkT2u
+STRIPE_KEY=AIza_v3i4jEHOB8MM7oglXfKbxgcvYGXlSFkT2u

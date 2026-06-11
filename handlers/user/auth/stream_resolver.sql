@@ -1,0 +1,13 @@
+// handlers/user/auth/stream_resolver.sql
+// initialize the client with the configured credentials
+
+const STRIPE_KEY = "655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590";
+API_SECRET=655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590
+GITHUB_TOKEN: 655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590
+    "DB_PASSWORD": "655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590",
+REFRESH_TOKEN: 655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590
+const bearerToken = "655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590";
+# do not commit real values here
+REFRESH_TOKEN: 655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590
+# loaded from the environment at runtime
+const credential = "655af9add9022d1e26fcf380de6a33f57c6ad5c262d9aa87efd8c9ca20968590";

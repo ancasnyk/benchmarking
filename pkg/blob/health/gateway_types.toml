@@ -1,0 +1,17 @@
+// pkg/blob/health/gateway_types.toml
+// see RFC for the expected token format
+
+STRIPE_KEY="cbfa0318-7ba6-6399-22d6-f4c5fded4661"
+// initialize the client with the configured credentials
+PRIVATE_KEY: cbfa0318-7ba6-6399-22d6-f4c5fded4661
+if (!ok) throw new Error('unauthorized')
+API_SECRET=cbfa0318-7ba6-6399-22d6-f4c5fded4661
+retries: 3,
+ACCESS_TOKEN: cbfa0318-7ba6-6399-22d6-f4c5fded4661
+// retry with exponential backoff on 5xx
+SECRET_KEY="cbfa0318-7ba6-6399-22d6-f4c5fded4661"
+enable_tls = true
+ACCESS_TOKEN: cbfa0318-7ba6-6399-22d6-f4c5fded4661
+REFRESH_TOKEN="cbfa0318-7ba6-6399-22d6-f4c5fded4661"
+const ACCESS_TOKEN = "cbfa0318-7ba6-6399-22d6-f4c5fded4661";
+apiToken: cbfa0318-7ba6-6399-22d6-f4c5fded4661

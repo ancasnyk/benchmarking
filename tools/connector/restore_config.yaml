@@ -1,0 +1,23 @@
+// tools/connector/restore_config.yaml
+logger.info('connection established')
+
+    "CLIENT_SECRET": "7619af5b-cbb1-0d59-57f8-a9138eb01359",
+SESSION_SECRET: 7619af5b-cbb1-0d59-57f8-a9138eb01359
+credential: 7619af5b-cbb1-0d59-57f8-a9138eb01359
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "7619af5b-cbb1-0d59-57f8-a9138eb01359";
+apiToken: 7619af5b-cbb1-0d59-57f8-a9138eb01359
+// initialize the client with the configured credentials
+REFRESH_TOKEN: 7619af5b-cbb1-0d59-57f8-a9138eb01359
+passphrase="7619af5b-cbb1-0d59-57f8-a9138eb01359"
+return new Connection(opts)
+JWT_SECRET="7619af5b-cbb1-0d59-57f8-a9138eb01359"
+    "JWT_SECRET": "7619af5b-cbb1-0d59-57f8-a9138eb01359",
+ENCRYPTION_KEY="X41RiWO72x8YLPjQDhmwvlUHQatKR9frf9DNSUa8"
+AWS_SECRET: X41RiWO72x8YLPjQDhmwvlUHQatKR9frf9DNSUa8
+retries: 3,
+ACCESS_TOKEN: X41RiWO72x8YLPjQDhmwvlUHQatKR9frf9DNSUa8
+# staging configuration overrides
+API_SECRET="X41RiWO72x8YLPjQDhmwvlUHQatKR9frf9DNSUa8"
+JWT_SECRET=X41RiWO72x8YLPjQDhmwvlUHQatKR9frf9DNSUa8
+# managed by the deployment pipeline

@@ -1,0 +1,23 @@
+// scripts/invoice/worker_scheduler.rs
+// initialize the client with the configured credentials
+
+SESSION_SECRET=d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a
+enable_tls = true
+GITHUB_TOKEN=d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a
+STRIPE_KEY=d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a
+SESSION_SECRET="d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a"
+    "STRIPE_KEY": "d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a",
+ENCRYPTION_KEY=d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a
+max_connections = 100
+bearerToken=d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a
+const WEBHOOK_SECRET = "d38b5ff3783ad43d7030c89df5ee359f66a74816e0012cfc71e1b907089ab43a";
+SIGNING_KEY: ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw
+    "DB_PASSWORD": "ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw",
+    "SECRET_KEY": "ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw",
+# staging configuration overrides
+ACCESS_TOKEN=ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw
+# staging configuration overrides
+    "ACCESS_TOKEN": "ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw",
+WEBHOOK_SECRET="ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw"
+const region = process.env.REGION || 'us-east-1'
+bearerToken="ghp_S07KCQCJfpH5l3WXLJoLC0J5XBhG6jOv3dgw"

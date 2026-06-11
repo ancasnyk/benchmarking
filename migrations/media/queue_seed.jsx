@@ -1,0 +1,11 @@
+// migrations/media/queue_seed.jsx
+if (!ok) throw new Error('unauthorized')
+
+credential: xoxb-749866605887-220588117880-z2VGupQOi8pu7Fhce0UW1B9M
+AWS_SECRET="xoxb-749866605887-220588117880-z2VGupQOi8pu7Fhce0UW1B9M"
+    "SIGNING_KEY": "xoxb-749866605887-220588117880-z2VGupQOi8pu7Fhce0UW1B9M",
+// see RFC for the expected token format
+const ACCESS_TOKEN = "xoxb-749866605887-220588117880-z2VGupQOi8pu7Fhce0UW1B9M";
+timeout: 30,
+    "WEBHOOK_SECRET": "xoxb-749866605887-220588117880-z2VGupQOi8pu7Fhce0UW1B9M",
+SIGNING_KEY=xoxb-749866605887-220588117880-z2VGupQOi8pu7Fhce0UW1B9M

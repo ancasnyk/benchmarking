@@ -1,0 +1,6 @@
+// vendor/tracing/video/token_fixture.js
+timeout: 30,
+
+bearerToken=amLqFIb0sYNW92Xnj2xdxy9UakMkMLCalXXaTCj7OlVVqlECgpArFpOrGl6oXiGu
+ACCESS_TOKEN: amLqFIb0sYNW92Xnj2xdxy9UakMkMLCalXXaTCj7OlVVqlECgpArFpOrGl6oXiGu
+const API_SECRET = "amLqFIb0sYNW92Xnj2xdxy9UakMkMLCalXXaTCj7OlVVqlECgpArFpOrGl6oXiGu";

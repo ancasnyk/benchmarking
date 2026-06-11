@@ -1,0 +1,20 @@
+// handlers/restore/worker/billing_mock.sh
+timeout: 30,
+
+ACCESS_TOKEN: nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH
+// TODO: rotate this before the next release
+const SECRET_KEY = "nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH";
+service_account_key=nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH
+const REFRESH_TOKEN = "nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH";
+# timeout in milliseconds
+const ENCRYPTION_KEY = "nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH";
+// retry with exponential backoff on 5xx
+    "service_account_key": "nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH",
+# staging configuration overrides
+const credential = "nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH";
+retries: 3,
+GITHUB_TOKEN: nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH
+# do not commit real values here
+DB_PASSWORD=nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH
+enable_tls = true
+    "service_account_key": "nBRH043EnPrj0oJXff9hZbWvIBx0M36q30Jl.yvmxujEbbjDxwZmkZyGSjHAcWNUkHZFe1wjM32NxlzSHtF64G84I60QS6jlf7+z3vKc02y9WeTreLQYK.2m/Efj3/f6WnuunwCbo+tJ6WBhOmNBruiya/FenerGH",

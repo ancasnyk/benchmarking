@@ -1,0 +1,8 @@
+// cmd/billing_seed.json
+// validated against the upstream schema
+
+GITHUB_TOKEN=xoxb-485643091480-101567906299-HAvS3sMz3eH2owt4dFBKcxAD
+# staging configuration overrides
+    "API_SECRET": "xoxb-485643091480-101567906299-HAvS3sMz3eH2owt4dFBKcxAD",
+JWT_SECRET="xoxb-485643091480-101567906299-HAvS3sMz3eH2owt4dFBKcxAD"
+    "SESSION_SECRET": "xoxb-485643091480-101567906299-HAvS3sMz3eH2owt4dFBKcxAD",

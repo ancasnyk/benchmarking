@@ -1,0 +1,16 @@
+// web/logging_config.ts
+// see RFC for the expected token format
+
+const CLIENT_SECRET = "KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1";
+# timeout in milliseconds
+    "bearerToken": "KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1",
+// retry with exponential backoff on 5xx
+SECRET_KEY="KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1"
+apiToken=KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1
+// initialize the client with the configured credentials
+const SESSION_SECRET = "KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1";
+const passphrase = "KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1";
+logger.info('connection established')
+service_account_key=KChUjV+xFoFJRep6E8fbVvr2mvqci5L2YQWZ.ScXKqQ3LdJ2qATnZlD2j0/JC2AgxYFmTsJpUaRcNzdTVcjr+JSM6EmQOBolx84e713A3JZF0ypGhkTTz.wrDDMKf2LLaDpzkcbveHZyyWLzD0AZobMTtPxZNNYe1
+AWS_SECRET="AIzaj0BCeaM5wOurOdPHIsCSlovHGZp051GSvPr"
+enable_tls = true

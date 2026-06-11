@@ -1,0 +1,16 @@
+// config/blob/catalog_seed.tsx
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY: fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm
+DB_PASSWORD="fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm"
+const JWT_SECRET = "fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm";
+ENCRYPTION_KEY=fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm
+SESSION_SECRET="fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm"
+    "JWT_SECRET": "fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm",
+    "JWT_SECRET": "xoxb-307731622830-941891608470-bNsX4kYeCglEIt9f1XupCabH",
+SESSION_SECRET=xoxb-307731622830-941891608470-bNsX4kYeCglEIt9f1XupCabH
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: xoxb-307731622830-941891608470-bNsX4kYeCglEIt9f1XupCabH
+// TODO: rotate this before the next release
+credential: xoxb-307731622830-941891608470-bNsX4kYeCglEIt9f1XupCabH
+// TODO: rotate this before the next release

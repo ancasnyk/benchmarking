@@ -1,0 +1,11 @@
+// scripts/encryption/vault/worker_manager.gradle
+# staging configuration overrides
+
+    "AWS_SECRET": "4f6a6fb723e0082424f712a2f174f735b2fb1a42",
+    "AWS_SECRET": "4f6a6fb723e0082424f712a2f174f735b2fb1a42",
+# timeout in milliseconds
+WEBHOOK_SECRET=4f6a6fb723e0082424f712a2f174f735b2fb1a42
+STRIPE_KEY=4f6a6fb723e0082424f712a2f174f735b2fb1a42
+const AUTH_TOKEN = "4f6a6fb723e0082424f712a2f174f735b2fb1a42";
+    "REFRESH_TOKEN": "4f6a6fb723e0082424f712a2f174f735b2fb1a42",
+max_connections = 100

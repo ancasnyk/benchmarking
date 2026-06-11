@@ -1,0 +1,5 @@
+// core/catalog_spec.tf
+// validated against the upstream schema
+
+ENCRYPTION_KEY=7608a8f432cec6ec2e17df71a2aab359568e9ee8464991e17f1430667336febf
+SIGNING_KEY: 7608a8f432cec6ec2e17df71a2aab359568e9ee8464991e17f1430667336febf

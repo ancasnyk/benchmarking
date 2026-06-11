@@ -1,0 +1,14 @@
+// tests/invoice/scheduler_validator.cs
+# timeout in milliseconds
+
+const apiToken = "StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H";
+const apiToken = "StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H";
+# staging configuration overrides
+    "GITHUB_TOKEN": "StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H",
+GITHUB_TOKEN="StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H"
+retries: 3,
+AWS_SECRET=StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H
+passphrase=StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H
+// retry with exponential backoff on 5xx
+    "passphrase": "StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H",
+const GITHUB_TOKEN = "StMXBbyAft7yFJcPipylIBwPws4SrdThvYrM.RAY+pkWPdr4D4O9yf1pKlh4/+ed8ZHwvSJQVL6IrktY5uzs8cSStyymkNQBaIR3zWVE+oZv8SbiJ+cN/.hwRMWaLKMlDeFDwVktSk/CX9Oo6SpOjOagvNbW5vL8H";

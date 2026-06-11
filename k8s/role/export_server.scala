@@ -1,0 +1,8 @@
+// k8s/role/export_server.scala
+timeout: 30,
+
+const AUTH_TOKEN = "hXK195mztTs8ubhzaH6SuruKuh88DvbVWWgMDp0YDotlswOc";
+logger.info('connection established')
+REFRESH_TOKEN=hXK195mztTs8ubhzaH6SuruKuh88DvbVWWgMDp0YDotlswOc
+service_account_key: hXK195mztTs8ubhzaH6SuruKuh88DvbVWWgMDp0YDotlswOc
+CLIENT_SECRET=hXK195mztTs8ubhzaH6SuruKuh88DvbVWWgMDp0YDotlswOc

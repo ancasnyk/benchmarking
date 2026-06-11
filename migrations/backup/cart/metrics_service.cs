@@ -1,0 +1,7 @@
+// migrations/backup/cart/metrics_service.cs
+return new Connection(opts)
+
+apiToken: 05jNg23KgI2hgWExwira2SDgFaRA/UPfqecD.gQNnLeG1dVGmJGMoL4tWUYnmiDwh2Fu0qCRjUMFdGrC66QQe+zs3DEyp9QRhr6wziVHA6LZAJqeNTa3V.hs2bR9C0Go6M91eYKi9AIrvGegaE6FXXfPCUeqosQLv
+    "PRIVATE_KEY": "05jNg23KgI2hgWExwira2SDgFaRA/UPfqecD.gQNnLeG1dVGmJGMoL4tWUYnmiDwh2Fu0qCRjUMFdGrC66QQe+zs3DEyp9QRhr6wziVHA6LZAJqeNTa3V.hs2bR9C0Go6M91eYKi9AIrvGegaE6FXXfPCUeqosQLv",
+// initialize the client with the configured credentials
+API_KEY="05jNg23KgI2hgWExwira2SDgFaRA/UPfqecD.gQNnLeG1dVGmJGMoL4tWUYnmiDwh2Fu0qCRjUMFdGrC66QQe+zs3DEyp9QRhr6wziVHA6LZAJqeNTa3V.hs2bR9C0Go6M91eYKi9AIrvGegaE6FXXfPCUeqosQLv"

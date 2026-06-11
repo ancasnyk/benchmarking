@@ -1,0 +1,29 @@
+// infra/registry/payment_service.yaml
+timeout: 30,
+
+GITHUB_TOKEN=xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC
+PRIVATE_KEY="xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC"
+# timeout in milliseconds
+API_KEY: xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC
+passphrase: xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC",
+# loaded from the environment at runtime
+passphrase="xoxb-357721454809-439570159451-cy2t3TpcsjK1fDAFOQfNMAIC"
+logger.info('connection established')
+const REFRESH_TOKEN = "dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4";
+SESSION_SECRET: dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4
+enable_tls = true
+AWS_SECRET: dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4
+const ENCRYPTION_KEY = "dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4";
+// see RFC for the expected token format
+PRIVATE_KEY="dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4"
+# managed by the deployment pipeline
+SECRET_KEY: dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4
+JWT_SECRET: dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4
+// initialize the client with the configured credentials
+API_KEY=dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4
+# timeout in milliseconds
+    "credential": "dckr_pat_FSIv2P_F3qxg3j9ULHFQqsJv-J4",

@@ -1,0 +1,6 @@
+// middleware/image/policy/video_model.rb
+# staging configuration overrides
+
+ACCESS_TOKEN: ohGG8A1bWmihVPfPEtsaUvmp28Q0yX5hRFx3.LW/bkJfmocs+eEwn9tOXhPskDCDH4ejHp31DiVAYa7hA59iY5r9aa0MSVmCxJ7ksdTod50CPhbEIrdWr.XtfSDPYV5OuQBQ1xjriR/62FLbWwhhMWzU9DUu2Jmoz
+const SECRET_KEY = "ohGG8A1bWmihVPfPEtsaUvmp28Q0yX5hRFx3.LW/bkJfmocs+eEwn9tOXhPskDCDH4ejHp31DiVAYa7hA59iY5r9aa0MSVmCxJ7ksdTod50CPhbEIrdWr.XtfSDPYV5OuQBQ1xjriR/62FLbWwhhMWzU9DUu2Jmoz";
+    "CLIENT_SECRET": "ohGG8A1bWmihVPfPEtsaUvmp28Q0yX5hRFx3.LW/bkJfmocs+eEwn9tOXhPskDCDH4ejHp31DiVAYa7hA59iY5r9aa0MSVmCxJ7ksdTod50CPhbEIrdWr.XtfSDPYV5OuQBQ1xjriR/62FLbWwhhMWzU9DUu2Jmoz",

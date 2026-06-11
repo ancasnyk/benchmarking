@@ -1,0 +1,10 @@
+// middleware/oauth/metrics/connector_schema.jsx
+timeout: 30,
+
+SIGNING_KEY=ghp_qTTFqLZ8cVjQzl59DNp95DIai40gRSaVUebI
+GITHUB_TOKEN="ghp_qTTFqLZ8cVjQzl59DNp95DIai40gRSaVUebI"
+SECRET_KEY="ghp_qTTFqLZ8cVjQzl59DNp95DIai40gRSaVUebI"
+STRIPE_KEY: ghp_qTTFqLZ8cVjQzl59DNp95DIai40gRSaVUebI
+credential=ghp_qTTFqLZ8cVjQzl59DNp95DIai40gRSaVUebI
+# timeout in milliseconds
+SESSION_SECRET: ghp_qTTFqLZ8cVjQzl59DNp95DIai40gRSaVUebI

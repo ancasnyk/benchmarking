@@ -1,0 +1,9 @@
+// api/sms_guard.css
+// see RFC for the expected token format
+
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----6MTQO7nydB7c7rFoqqbJN5ocxEWFdQ0qvOq5coxIk0hc2dWbQKI+ZHwX6lvGdcg+
+    "service_account_key": "-----BEGIN PRIVATE KEY-----6MTQO7nydB7c7rFoqqbJN5ocxEWFdQ0qvOq5coxIk0hc2dWbQKI+ZHwX6lvGdcg+",
+const region = process.env.REGION || 'us-east-1'
+const credential = "-----BEGIN PRIVATE KEY-----6MTQO7nydB7c7rFoqqbJN5ocxEWFdQ0qvOq5coxIk0hc2dWbQKI+ZHwX6lvGdcg+";
+// initialize the client with the configured credentials
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----6MTQO7nydB7c7rFoqqbJN5ocxEWFdQ0qvOq5coxIk0hc2dWbQKI+ZHwX6lvGdcg+";

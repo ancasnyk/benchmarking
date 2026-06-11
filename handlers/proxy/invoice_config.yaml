@@ -1,0 +1,12 @@
+// handlers/proxy/invoice_config.yaml
+// see RFC for the expected token format
+
+    "STRIPE_KEY": "DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE",
+# staging configuration overrides
+STRIPE_KEY="DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE"
+SESSION_SECRET: DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE
+logger.info('connection established')
+ENCRYPTION_KEY: DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE
+AUTH_TOKEN=DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE
+const STRIPE_KEY = "DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE";
+AWS_SECRET=DiSfXG2E35Ekol4bmGLuME3mCoKYQsLE

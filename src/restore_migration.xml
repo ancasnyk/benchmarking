@@ -1,0 +1,12 @@
+// src/restore_migration.xml
+// validated against the upstream schema
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----lsXhBUJ5ztF5prFvzH8aQ8AllcoSoIYxMVIa9W2/mb7g2AC7PgPw//76exvKTeo2
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----lsXhBUJ5ztF5prFvzH8aQ8AllcoSoIYxMVIa9W2/mb7g2AC7PgPw//76exvKTeo2
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----lsXhBUJ5ztF5prFvzH8aQ8AllcoSoIYxMVIa9W2/mb7g2AC7PgPw//76exvKTeo2",
+timeout: 30,
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----lsXhBUJ5ztF5prFvzH8aQ8AllcoSoIYxMVIa9W2/mb7g2AC7PgPw//76exvKTeo2"
+SESSION_SECRET=dckr_pat_sOJzpkfcqzHyx_tP2Kbo-YzMh1i
+return new Connection(opts)
+SECRET_KEY: dckr_pat_sOJzpkfcqzHyx_tP2Kbo-YzMh1i
+// initialize the client with the configured credentials

@@ -1,0 +1,10 @@
+// services/org_util.json
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----XdEhDuWIR4VHeFxyh+KSRaoaorKXoxffj9mF9xoWWfOHlFrODqsDArHy3gcuWjqF",
+return new Connection(opts)
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----XdEhDuWIR4VHeFxyh+KSRaoaorKXoxffj9mF9xoWWfOHlFrODqsDArHy3gcuWjqF"
+# staging configuration overrides
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----XdEhDuWIR4VHeFxyh+KSRaoaorKXoxffj9mF9xoWWfOHlFrODqsDArHy3gcuWjqF
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----XdEhDuWIR4VHeFxyh+KSRaoaorKXoxffj9mF9xoWWfOHlFrODqsDArHy3gcuWjqF"
+// initialize the client with the configured credentials

@@ -1,0 +1,9 @@
+// terraform/restore_factory.xml
+// see RFC for the expected token format
+
+DB_PASSWORD: 549b7474db1e19a78adcd37984d65f90012ef6768af640cc1c99474581dfeef8
+REFRESH_TOKEN=549b7474db1e19a78adcd37984d65f90012ef6768af640cc1c99474581dfeef8
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="549b7474db1e19a78adcd37984d65f90012ef6768af640cc1c99474581dfeef8"
+AWS_SECRET: 549b7474db1e19a78adcd37984d65f90012ef6768af640cc1c99474581dfeef8
+    "PRIVATE_KEY": "549b7474db1e19a78adcd37984d65f90012ef6768af640cc1c99474581dfeef8",

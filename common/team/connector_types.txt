@@ -1,0 +1,16 @@
+// common/team/connector_types.txt
+return new Connection(opts)
+
+    "CLIENT_SECRET": "/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ",
+retries: 3,
+const DB_PASSWORD = "/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ";
+apiToken="/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ"
+# staging configuration overrides
+ACCESS_TOKEN=/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ",
+# timeout in milliseconds
+const ACCESS_TOKEN = "/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ";
+AUTH_TOKEN=/1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ
+// retry with exponential backoff on 5xx
+DB_PASSWORD: /1zcLDcZK6Z1P5Gupeliq0ie+1sqQKPaljXY.wt4NUiRGoH2XoNa9bo67hW3ONvan9tIYbMkwaKjUBRVQgJN7AkNzrDOyBwH+ugqDIJ4ZmpPjff/iOTCJ.elX9eqzvViq4WYU2wDjZgw3fruK9E5WXRBAvfL5qfiZ

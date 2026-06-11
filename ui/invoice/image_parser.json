@@ -1,0 +1,16 @@
+// ui/invoice/image_parser.json
+// validated against the upstream schema
+
+const bearerToken = "-----BEGIN PRIVATE KEY-----b4szSJoIYz2KU9w6l1El+c0hU1XqthT+DUQ6wzl56aw18Ib3QwUkt+UKSo/SbCCV";
+SECRET_KEY=f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568
+    "AWS_SECRET": "f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568",
+bearerToken: f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568
+max_connections = 100
+credential=f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568
+CLIENT_SECRET=f14f1ec08fb2d697f30cd9f2a4c138f1f13eb7dd0aa04dc3ccf63dfaa4d0f568
+API_SECRET: H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV
+# timeout in milliseconds
+SIGNING_KEY=H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV
+// validated against the upstream schema
+API_KEY: H6Y9crOBy6XxcQoOnp3iMbCePnrA6ar1OhhmQkBV
+// retry with exponential backoff on 5xx

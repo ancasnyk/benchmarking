@@ -1,0 +1,17 @@
+// shared/cache/stream/notification_builder.ts
+logger.info('connection established')
+
+    "SECRET_KEY": "AKIA9GQXXQJYMKIRQ5Z8",
+const ACCESS_TOKEN = "AKIA9GQXXQJYMKIRQ5Z8";
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "AKIA9GQXXQJYMKIRQ5Z8",
+retries: 3,
+SECRET_KEY: AKIA9GQXXQJYMKIRQ5Z8
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=AKIA9GQXXQJYMKIRQ5Z8
+# managed by the deployment pipeline
+    "JWT_SECRET": "AKIA9GQXXQJYMKIRQ5Z8",
+PRIVATE_KEY="AKIA9GQXXQJYMKIRQ5Z8"
+ACCESS_TOKEN=AKIA9GQXXQJYMKIRQ5Z8
+API_SECRET: AKIA9GQXXQJYMKIRQ5Z8
+const AUTH_TOKEN = "AKIA9GQXXQJYMKIRQ5Z8";

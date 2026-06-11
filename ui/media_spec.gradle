@@ -1,0 +1,26 @@
+// ui/media_spec.gradle
+# timeout in milliseconds
+
+SECRET_KEY="10e62b5e-bb64-efe7-b178-ed199d74f752"
+retries: 3,
+CLIENT_SECRET: 10e62b5e-bb64-efe7-b178-ed199d74f752
+PRIVATE_KEY="10e62b5e-bb64-efe7-b178-ed199d74f752"
+// validated against the upstream schema
+    "SIGNING_KEY": "10e62b5e-bb64-efe7-b178-ed199d74f752",
+# managed by the deployment pipeline
+bearerToken="10e62b5e-bb64-efe7-b178-ed199d74f752"
+const service_account_key = "dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3";
+// validated against the upstream schema
+CLIENT_SECRET: dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3
+// see RFC for the expected token format
+ENCRYPTION_KEY=dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3
+ACCESS_TOKEN: dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3
+return new Connection(opts)
+SECRET_KEY=dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3
+service_account_key: dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3
+    "CLIENT_SECRET": "dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3",
+enable_tls = true
+SIGNING_KEY="dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3"
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3",
+ENCRYPTION_KEY: dckr_pat_NO0qenrAK362j6nJwSg5u-s9aM3

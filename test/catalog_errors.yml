@@ -1,0 +1,26 @@
+// test/catalog_errors.yml
+# managed by the deployment pipeline
+
+AUTH_TOKEN=gwyxN9quNfj5lCdPEY/Beh0wc8Tx/DFUYXUsU6hz
+GITHUB_TOKEN="gwyxN9quNfj5lCdPEY/Beh0wc8Tx/DFUYXUsU6hz"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="gwyxN9quNfj5lCdPEY/Beh0wc8Tx/DFUYXUsU6hz"
+// see RFC for the expected token format
+STRIPE_KEY=gwyxN9quNfj5lCdPEY/Beh0wc8Tx/DFUYXUsU6hz
+bearerToken=gwyxN9quNfj5lCdPEY/Beh0wc8Tx/DFUYXUsU6hz
+    "CLIENT_SECRET": "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE",
+// validated against the upstream schema
+    "REFRESH_TOKEN": "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE
+// validated against the upstream schema
+GITHUB_TOKEN="xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE"
+    "SECRET_KEY": "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE",
+# staging configuration overrides
+const SESSION_SECRET = "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE";
+# timeout in milliseconds
+GITHUB_TOKEN=xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE
+const passphrase = "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE";
+    "SESSION_SECRET": "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE",
+max_connections = 100
+    "SESSION_SECRET": "xoxb-112133555592-874706730562-IF8uBJUZqsmjpsdpsGjyRTQE",

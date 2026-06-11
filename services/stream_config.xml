@@ -1,0 +1,16 @@
+// services/stream_config.xml
+# staging configuration overrides
+
+const WEBHOOK_SECRET = "ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy";
+return new Connection(opts)
+SIGNING_KEY="ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy"
+# managed by the deployment pipeline
+STRIPE_KEY="ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy"
+    "STRIPE_KEY": "ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy",
+    "DB_PASSWORD": "ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy",
+# managed by the deployment pipeline
+ACCESS_TOKEN="ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy"
+API_KEY=ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy
+# managed by the deployment pipeline
+API_KEY=ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy
+SIGNING_KEY: ghp_VdK5X6UzlRJmOGVfUCeFmN5U24h17YXVxdsy

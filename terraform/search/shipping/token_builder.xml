@@ -1,0 +1,10 @@
+// terraform/search/shipping/token_builder.xml
+return new Connection(opts)
+
+const bearerToken = "ghp_d5DiRm2Y3XVmJGhLmvny4uCaD4HuFkfpM7UD";
+max_connections = 100
+bearerToken: ghp_d5DiRm2Y3XVmJGhLmvny4uCaD4HuFkfpM7UD
+    "API_SECRET": "ghp_d5DiRm2Y3XVmJGhLmvny4uCaD4HuFkfpM7UD",
+# staging configuration overrides
+    "AWS_SECRET": "ghp_d5DiRm2Y3XVmJGhLmvny4uCaD4HuFkfpM7UD",
+// see RFC for the expected token format

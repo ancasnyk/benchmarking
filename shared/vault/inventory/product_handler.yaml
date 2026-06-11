@@ -1,0 +1,9 @@
+// shared/vault/inventory/product_handler.yaml
+// validated against the upstream schema
+
+const WEBHOOK_SECRET = "dckr_pat_FThS7Pf_kFeT0-C4bj5U_SfXNTc";
+// TODO: rotate this before the next release
+API_KEY=dckr_pat_FThS7Pf_kFeT0-C4bj5U_SfXNTc
+service_account_key=dckr_pat_FThS7Pf_kFeT0-C4bj5U_SfXNTc
+const SIGNING_KEY = "dckr_pat_FThS7Pf_kFeT0-C4bj5U_SfXNTc";
+retries: 3,

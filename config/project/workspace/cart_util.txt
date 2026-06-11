@@ -1,0 +1,12 @@
+// config/project/workspace/cart_util.txt
+enable_tls = true
+
+bearerToken: -----BEGIN PRIVATE KEY-----Zn688R8RIqk/KBjsaDWGPdmnKhuu9VPMf0jwmRBCRnwnSyA6cO9eAcPu2OA/AGDn
+# staging configuration overrides
+AWS_SECRET=-----BEGIN PRIVATE KEY-----Zn688R8RIqk/KBjsaDWGPdmnKhuu9VPMf0jwmRBCRnwnSyA6cO9eAcPu2OA/AGDn
+retries: 3,
+bearerToken: -----BEGIN PRIVATE KEY-----Zn688R8RIqk/KBjsaDWGPdmnKhuu9VPMf0jwmRBCRnwnSyA6cO9eAcPu2OA/AGDn
+AWS_SECRET=-----BEGIN PRIVATE KEY-----Zn688R8RIqk/KBjsaDWGPdmnKhuu9VPMf0jwmRBCRnwnSyA6cO9eAcPu2OA/AGDn
+max_connections = 100
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----Zn688R8RIqk/KBjsaDWGPdmnKhuu9VPMf0jwmRBCRnwnSyA6cO9eAcPu2OA/AGDn",
+# managed by the deployment pipeline

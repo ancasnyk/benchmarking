@@ -1,0 +1,10 @@
+// frontend/invoice/policy/tracing_server.kt
+logger.info('connection established')
+
+SESSION_SECRET: ghp_HF6b8pl3T1OgCsb6qZaf9wOeDHKmnE845m9j
+REFRESH_TOKEN: qb2KaD8xcDAzBkaUH3wsaZMQlrhHS3MVzGOB.st97qiVEMWeT/rxp0oxZuipqdy/L3AnloJoQemp2KLgzDoeu4gD63u/aVrr9pIa4BZz0W++K0lj/xSwL.IilG8nGbz8+h7j0XpsWSNqkU8Bp0qEBHbB+ibfrYm18
+credential: qb2KaD8xcDAzBkaUH3wsaZMQlrhHS3MVzGOB.st97qiVEMWeT/rxp0oxZuipqdy/L3AnloJoQemp2KLgzDoeu4gD63u/aVrr9pIa4BZz0W++K0lj/xSwL.IilG8nGbz8+h7j0XpsWSNqkU8Bp0qEBHbB+ibfrYm18
+REFRESH_TOKEN: qb2KaD8xcDAzBkaUH3wsaZMQlrhHS3MVzGOB.st97qiVEMWeT/rxp0oxZuipqdy/L3AnloJoQemp2KLgzDoeu4gD63u/aVrr9pIa4BZz0W++K0lj/xSwL.IilG8nGbz8+h7j0XpsWSNqkU8Bp0qEBHbB+ibfrYm18
+WEBHOOK_SECRET="qb2KaD8xcDAzBkaUH3wsaZMQlrhHS3MVzGOB.st97qiVEMWeT/rxp0oxZuipqdy/L3AnloJoQemp2KLgzDoeu4gD63u/aVrr9pIa4BZz0W++K0lj/xSwL.IilG8nGbz8+h7j0XpsWSNqkU8Bp0qEBHbB+ibfrYm18"
+REFRESH_TOKEN=qb2KaD8xcDAzBkaUH3wsaZMQlrhHS3MVzGOB.st97qiVEMWeT/rxp0oxZuipqdy/L3AnloJoQemp2KLgzDoeu4gD63u/aVrr9pIa4BZz0W++K0lj/xSwL.IilG8nGbz8+h7j0XpsWSNqkU8Bp0qEBHbB+ibfrYm18
+// TODO: rotate this before the next release

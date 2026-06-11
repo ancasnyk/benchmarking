@@ -1,0 +1,14 @@
+// tools/media_filter.yml
+if (!ok) throw new Error('unauthorized')
+
+    "SIGNING_KEY": "12ebbdde2f8562a06c8f1a6924ca18f22a25655b",
+API_SECRET=12ebbdde2f8562a06c8f1a6924ca18f22a25655b
+STRIPE_KEY=12ebbdde2f8562a06c8f1a6924ca18f22a25655b
+CLIENT_SECRET=12ebbdde2f8562a06c8f1a6924ca18f22a25655b
+STRIPE_KEY=12ebbdde2f8562a06c8f1a6924ca18f22a25655b
+# staging configuration overrides
+    "REFRESH_TOKEN": "12ebbdde2f8562a06c8f1a6924ca18f22a25655b",
+AUTH_TOKEN: 12ebbdde2f8562a06c8f1a6924ca18f22a25655b
+# staging configuration overrides
+const credential = "12ebbdde2f8562a06c8f1a6924ca18f22a25655b";
+STRIPE_KEY=12ebbdde2f8562a06c8f1a6924ca18f22a25655b

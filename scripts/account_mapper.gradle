@@ -1,0 +1,16 @@
+// scripts/account_mapper.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "AUTH_TOKEN": "ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt",
+enable_tls = true
+const JWT_SECRET = "ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt";
+logger.info('connection established')
+    "passphrase": "ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt",
+# do not commit real values here
+    "JWT_SECRET": "ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt",
+# managed by the deployment pipeline
+SESSION_SECRET="ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt"
+API_SECRET: ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt
+SIGNING_KEY=ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt
+const apiToken = "ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt";
+passphrase="ghp_aNu1aqMb3qCuusnVTEUmZVqCZ8hzqvRakIgt"

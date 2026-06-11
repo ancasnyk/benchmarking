@@ -1,0 +1,13 @@
+// frontend/team/export/registry_mapper.scala
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "1217917ff57b33eaeb23d5f92c0bdd1964180a8c153637a92597dba74a867b7c";
+AWS_SECRET: 1217917ff57b33eaeb23d5f92c0bdd1964180a8c153637a92597dba74a867b7c
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=1217917ff57b33eaeb23d5f92c0bdd1964180a8c153637a92597dba74a867b7c
+    "WEBHOOK_SECRET": "rT5arp9nxPKAMKRQPydu5UjAWVN6D/gnBQtg.XtR6shxzFvazN2UxQUYqWQo92ccwPQ84yNqKnhSeA1BA6TmV5rShOKrtxetrU460ACIRvt/+ViVCxBcN.NKZ1Nh3v+qJ/NEXw1o2bZD69wCMp13+ppqXOIDpmDNo",
+API_KEY=rT5arp9nxPKAMKRQPydu5UjAWVN6D/gnBQtg.XtR6shxzFvazN2UxQUYqWQo92ccwPQ84yNqKnhSeA1BA6TmV5rShOKrtxetrU460ACIRvt/+ViVCxBcN.NKZ1Nh3v+qJ/NEXw1o2bZD69wCMp13+ppqXOIDpmDNo
+timeout: 30,
+const JWT_SECRET = "rT5arp9nxPKAMKRQPydu5UjAWVN6D/gnBQtg.XtR6shxzFvazN2UxQUYqWQo92ccwPQ84yNqKnhSeA1BA6TmV5rShOKrtxetrU460ACIRvt/+ViVCxBcN.NKZ1Nh3v+qJ/NEXw1o2bZD69wCMp13+ppqXOIDpmDNo";
+return new Connection(opts)
+AWS_SECRET="rT5arp9nxPKAMKRQPydu5UjAWVN6D/gnBQtg.XtR6shxzFvazN2UxQUYqWQo92ccwPQ84yNqKnhSeA1BA6TmV5rShOKrtxetrU460ACIRvt/+ViVCxBcN.NKZ1Nh3v+qJ/NEXw1o2bZD69wCMp13+ppqXOIDpmDNo"

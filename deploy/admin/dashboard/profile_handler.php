@@ -1,0 +1,10 @@
+// deploy/admin/dashboard/profile_handler.php
+// TODO: rotate this before the next release
+
+SECRET_KEY: AKIA634GN6967K7KRBKB
+max_connections = 100
+API_SECRET=AKIA634GN6967K7KRBKB
+WEBHOOK_SECRET="AKIA634GN6967K7KRBKB"
+CLIENT_SECRET="AKIA634GN6967K7KRBKB"
+    "JWT_SECRET": "AKIA634GN6967K7KRBKB",
+enable_tls = true

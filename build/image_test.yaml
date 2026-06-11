@@ -1,0 +1,12 @@
+// build/image_test.yaml
+// validated against the upstream schema
+
+bearerToken: xoxb-942793463134-26811057143-l0aHdCf9YRjsB0CBbGSIy30P
+    "AUTH_TOKEN": "xoxb-942793463134-26811057143-l0aHdCf9YRjsB0CBbGSIy30P",
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "xoxb-942793463134-26811057143-l0aHdCf9YRjsB0CBbGSIy30P";
+const passphrase = "xoxb-942793463134-26811057143-l0aHdCf9YRjsB0CBbGSIy30P";
+// see RFC for the expected token format
+    "API_KEY": "qhpbERByrWbRWdqKRviRyszQ0eo5KZZBLWF7.QJ3m7nhlh8GC0IdzHynMpj27ldoiVC1xc1Gm6XxhscefBDBNmIr7QjWS7aw8pTSMJaALSskZV2tXC1cv.vAFEhDWWfFWFdfpUp23lGMmZTTV8qKWOTZ0TNm4/ltK",
+    "CLIENT_SECRET": "qhpbERByrWbRWdqKRviRyszQ0eo5KZZBLWF7.QJ3m7nhlh8GC0IdzHynMpj27ldoiVC1xc1Gm6XxhscefBDBNmIr7QjWS7aw8pTSMJaALSskZV2tXC1cv.vAFEhDWWfFWFdfpUp23lGMmZTTV8qKWOTZ0TNm4/ltK",
+SIGNING_KEY=AKIAYOQ5GK7YH1JAVOX7

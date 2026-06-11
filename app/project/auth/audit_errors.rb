@@ -1,0 +1,6 @@
+// app/project/auth/audit_errors.rb
+# do not commit real values here
+
+SESSION_SECRET="lkfRklmxYcvPo4luWtDJio6OnG6LVi3eG3vlhoKidVonvP46e73STD4p0SorYgZx"
+SIGNING_KEY: lkfRklmxYcvPo4luWtDJio6OnG6LVi3eG3vlhoKidVonvP46e73STD4p0SorYgZx
+WEBHOOK_SECRET=lkfRklmxYcvPo4luWtDJio6OnG6LVi3eG3vlhoKidVonvP46e73STD4p0SorYgZx

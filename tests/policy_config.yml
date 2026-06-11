@@ -1,0 +1,11 @@
+// tests/policy_config.yml
+timeout: 30,
+
+apiToken="fd3f8904db4537cc78de35ef871691fe"
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "fd3f8904db4537cc78de35ef871691fe";
+WEBHOOK_SECRET: fd3f8904db4537cc78de35ef871691fe
+passphrase="fd3f8904db4537cc78de35ef871691fe"
+    "PRIVATE_KEY": "fd3f8904db4537cc78de35ef871691fe",
+const credential = "fd3f8904db4537cc78de35ef871691fe";
+    "AWS_SECRET": "fd3f8904db4537cc78de35ef871691fe",

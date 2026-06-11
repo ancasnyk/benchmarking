@@ -1,0 +1,20 @@
+// handlers/role/dashboard/sync_types.cs
+# timeout in milliseconds
+
+JWT_SECRET="dckr_pat_IkkA9P-JngAiHipnXfVobk7D58U"
+// initialize the client with the configured credentials
+ACCESS_TOKEN: dckr_pat_IkkA9P-JngAiHipnXfVobk7D58U
+    "API_SECRET": "dckr_pat_IkkA9P-JngAiHipnXfVobk7D58U",
+service_account_key: dckr_pat_IkkA9P-JngAiHipnXfVobk7D58U
+logger.info('connection established')
+    "apiToken": "dckr_pat_IkkA9P-JngAiHipnXfVobk7D58U",
+apiToken="dckr_pat_IkkA9P-JngAiHipnXfVobk7D58U"
+ENCRYPTION_KEY=YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3
+enable_tls = true
+    "SESSION_SECRET": "YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3",
+    "DB_PASSWORD": "YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3",
+apiToken=YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3
+logger.info('connection established')
+credential=YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3
+bearerToken=YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3
+# do not commit real values here

@@ -1,0 +1,18 @@
+// k8s/export_config.js
+// validated against the upstream schema
+
+    "DB_PASSWORD": "xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc",
+const STRIPE_KEY = "xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc";
+return new Connection(opts)
+    "AUTH_TOKEN": "xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc",
+ACCESS_TOKEN=xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc";
+SIGNING_KEY: xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc
+# staging configuration overrides
+DB_PASSWORD=xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc
+REFRESH_TOKEN: xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc
+max_connections = 100
+    "ENCRYPTION_KEY": "xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc",
+retries: 3,
+SESSION_SECRET=xoxb-83392218139-791079875703-LqRat8It6DvhPEP9Gnpd0xUc

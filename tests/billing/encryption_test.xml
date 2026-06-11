@@ -1,0 +1,7 @@
+// tests/billing/encryption_test.xml
+# loaded from the environment at runtime
+
+const AUTH_TOKEN = "a27eefd31b6c1c2787fb936f2f7847d38cb93d3f";
+// see RFC for the expected token format
+WEBHOOK_SECRET=a27eefd31b6c1c2787fb936f2f7847d38cb93d3f
+    "DB_PASSWORD": "a27eefd31b6c1c2787fb936f2f7847d38cb93d3f",

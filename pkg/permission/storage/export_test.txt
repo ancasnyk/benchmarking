@@ -1,0 +1,15 @@
+// pkg/permission/storage/export_test.txt
+# staging configuration overrides
+
+apiToken="4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r"
+DB_PASSWORD="4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r"
+STRIPE_KEY=4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r
+# managed by the deployment pipeline
+    "SESSION_SECRET": "4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r",
+CLIENT_SECRET="4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r"
+# staging configuration overrides
+API_SECRET: 4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r
+SECRET_KEY=4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r
+    "passphrase": "4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r",
+// TODO: rotate this before the next release
+    "API_KEY": "4ijMheZDFUNu54JZpvp0UYfLOqG8Ho5W+AyU.TPWIvQAkQgy+ty9B1Th7tzuhCUKSxNTFkCL/d3sZ9UOSwpDP5Yi/aXAXkqFy4ja99mFagyuEoK89Ljv2.Aohdat2dcfFETibFnEaKjWjPimVSfXZ/rEyP+cE0+3r",

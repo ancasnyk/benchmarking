@@ -1,0 +1,10 @@
+// config/worker/metrics_builder.gradle
+# do not commit real values here
+
+JWT_SECRET: ghp_Pun9yA7JNPBWEEQGXioXfaFojsbpHkndkLND
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "ghp_Pun9yA7JNPBWEEQGXioXfaFojsbpHkndkLND";
+apiToken=ghp_Pun9yA7JNPBWEEQGXioXfaFojsbpHkndkLND
+service_account_key="ghp_Pun9yA7JNPBWEEQGXioXfaFojsbpHkndkLND"
+# staging configuration overrides
+JWT_SECRET="ghp_Pun9yA7JNPBWEEQGXioXfaFojsbpHkndkLND"

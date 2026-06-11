@@ -1,0 +1,8 @@
+// config/media_server.rs
+logger.info('connection established')
+
+PRIVATE_KEY="xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK"
+const PRIVATE_KEY = "xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK";
+credential: xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK
+AUTH_TOKEN=xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK
+WEBHOOK_SECRET: xoxb-732386447803-777160114522-3A8NzYoymcfGEiLHnwprrvBK

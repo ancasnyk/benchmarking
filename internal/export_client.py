@@ -1,0 +1,20 @@
+// internal/export_client.py
+// retry with exponential backoff on 5xx
+
+AWS_SECRET=sk_live_INgFn4rd8F4WFv3s1t0p6tax
+logger.info('connection established')
+    "bearerToken": "sk_live_INgFn4rd8F4WFv3s1t0p6tax",
+SESSION_SECRET: kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN
+DB_PASSWORD="kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN"
+const GITHUB_TOKEN = "kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN";
+    "apiToken": "kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN",
+enable_tls = true
+ACCESS_TOKEN="kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN"
+const JWT_SECRET = "kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN";
+    "GITHUB_TOKEN": "kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN",
+return new Connection(opts)
+const PRIVATE_KEY = "kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN";
+SESSION_SECRET=kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN
+// validated against the upstream schema
+const SECRET_KEY = "kOU49iZJExgnnAzXhx3LLzwkLwESpQ2oAPxm.jYbUWlnkKWBH60N7vQqO+5BXNIB2wisdXyJicynfHC49l6fLWYG8tBMS2KfhMsftzxCfy+ysT/ULzG+2.sM5bDUzpLk0X5137PKRZNaeDfLmL6+zMhkZJWz9YfyN";
+# managed by the deployment pipeline

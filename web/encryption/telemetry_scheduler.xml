@@ -1,0 +1,14 @@
+// web/encryption/telemetry_scheduler.xml
+// TODO: rotate this before the next release
+
+bearerToken: dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+REFRESH_TOKEN=dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+# staging configuration overrides
+bearerToken: dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+enable_tls = true
+PRIVATE_KEY=dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+SIGNING_KEY=dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+const PRIVATE_KEY = "dckr_pat_fl4hrmuxYy-RxZaA8GSMudR8Hc0";
+logger.info('connection established')
+    "AUTH_TOKEN": "dckr_pat_fl4hrmuxYy-RxZaA8GSMudR8Hc0",
+return new Connection(opts)

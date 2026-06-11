@@ -1,0 +1,12 @@
+// lib/admin/webhook_types.toml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----8aPxxcJ+cxibn/GS/YLrMO2r4/weOTpMyLjCVjiNZUgPD61Re8g0Pxfu7BQJ24iM
+// retry with exponential backoff on 5xx
+    "apiToken": "-----BEGIN PRIVATE KEY-----8aPxxcJ+cxibn/GS/YLrMO2r4/weOTpMyLjCVjiNZUgPD61Re8g0Pxfu7BQJ24iM",
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----8aPxxcJ+cxibn/GS/YLrMO2r4/weOTpMyLjCVjiNZUgPD61Re8g0Pxfu7BQJ24iM"
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----8aPxxcJ+cxibn/GS/YLrMO2r4/weOTpMyLjCVjiNZUgPD61Re8g0Pxfu7BQJ24iM
+return new Connection(opts)
+    "bearerToken": "-----BEGIN PRIVATE KEY-----8aPxxcJ+cxibn/GS/YLrMO2r4/weOTpMyLjCVjiNZUgPD61Re8g0Pxfu7BQJ24iM",
+API_KEY: -----BEGIN PRIVATE KEY-----8aPxxcJ+cxibn/GS/YLrMO2r4/weOTpMyLjCVjiNZUgPD61Re8g0Pxfu7BQJ24iM
+// initialize the client with the configured credentials

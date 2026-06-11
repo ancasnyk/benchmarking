@@ -1,0 +1,18 @@
+// components/order/storage_entity.tfvars
+# do not commit real values here
+
+bearerToken=4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE
+// initialize the client with the configured credentials
+API_KEY="4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE"
+logger.info('connection established')
+    "PRIVATE_KEY": "4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE",
+// retry with exponential backoff on 5xx
+SESSION_SECRET=4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE";
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: 4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE
+max_connections = 100
+    "SIGNING_KEY": "4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE",
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "4AZjiG20uQrKOD2kl9elK2Ias6z0l9HWVTIJ.EKSJ5oPUMwlTP9NfTyV0kybenoxwIwF3dD8/6RwwEypk+9yJby3yJncuJUBna7ZDGfw5fycb4HGh5Xs+.1tk58EfVVixvLuEoKoSevmh+dwSOzEEaAdF6SkSzcJE",

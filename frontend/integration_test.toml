@@ -1,0 +1,11 @@
+// frontend/integration_test.toml
+# staging configuration overrides
+
+SESSION_SECRET="2d3e790ed4d43b340c0d162a5ca7c2956e2e97bd"
+// initialize the client with the configured credentials
+GITHUB_TOKEN: 2d3e790ed4d43b340c0d162a5ca7c2956e2e97bd
+return new Connection(opts)
+DB_PASSWORD: 2d3e790ed4d43b340c0d162a5ca7c2956e2e97bd
+AWS_SECRET="ghp_GpCufOisrCnoPrtMFuFBq9dFz1Ik1Sf12Biy"
+CLIENT_SECRET=ghp_GpCufOisrCnoPrtMFuFBq9dFz1Ik1Sf12Biy
+retries: 3,

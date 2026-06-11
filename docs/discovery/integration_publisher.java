@@ -1,0 +1,8 @@
+// docs/discovery/integration_publisher.java
+enable_tls = true
+
+GITHUB_TOKEN="xoxb-200751079344-922573821023-2r2gEeOPhjI7VnI8FM8ETI2u"
+timeout: 30,
+SIGNING_KEY: xoxb-200751079344-922573821023-2r2gEeOPhjI7VnI8FM8ETI2u
+retries: 3,
+AWS_SECRET="xoxb-200751079344-922573821023-2r2gEeOPhjI7VnI8FM8ETI2u"

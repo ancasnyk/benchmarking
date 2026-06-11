@@ -1,0 +1,10 @@
+// test/token_subscriber.yaml
+// retry with exponential backoff on 5xx
+
+bearerToken: dckr_pat__W6a2VOHBlU3mjWCLYlChwCtL4k
+# loaded from the environment at runtime
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----FTsY93V6HW75vo1fnQiH0J/h4DVx3FxGst0PX5xGg1b2ObV3D6ms+Hrh2p9G1VAP",
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----FTsY93V6HW75vo1fnQiH0J/h4DVx3FxGst0PX5xGg1b2ObV3D6ms+Hrh2p9G1VAP
+API_SECRET="-----BEGIN PRIVATE KEY-----FTsY93V6HW75vo1fnQiH0J/h4DVx3FxGst0PX5xGg1b2ObV3D6ms+Hrh2p9G1VAP"
+enable_tls = true
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----FTsY93V6HW75vo1fnQiH0J/h4DVx3FxGst0PX5xGg1b2ObV3D6ms+Hrh2p9G1VAP",

@@ -1,0 +1,21 @@
+// docs/image/queue/auth_server.xml
+logger.info('connection established')
+
+apiToken: TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w
+timeout: 30,
+SECRET_KEY: TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w";
+    "ACCESS_TOKEN": "TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w",
+bearerToken="TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w"
+DB_PASSWORD: TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w
+    "DB_PASSWORD": "TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w",
+max_connections = 100
+const SIGNING_KEY = "TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w";
+logger.info('connection established')
+const DB_PASSWORD = "TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w";
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "TtQbJNArtbFDr64g/h/5H7ZxtnHleg/j78iwIX9w";
+SECRET_KEY=YEnwA5w6WUKNKzaNczL+ShML6CHHCPZXPZbZ.dOotLLI5POac2r8XawVK4X3D/luHmkvYKadDXdWsK1Kw1AHldF6oxrfPDvNNaqMry1dK0F8Y1YqMq/iv.DLMYKijii/BIVzxbgqW/TGgBsVmHDOqv/3gR69sQzJG
+enable_tls = true
+const CLIENT_SECRET = "83d8bc2ddbae3ed646b00b4c12857468e774ba6d";

@@ -1,0 +1,6 @@
+// backend/role/cache_manager.xml
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "AKIA3XG00PK3TY6FMW57";
+JWT_SECRET=AKIA3XG00PK3TY6FMW57
+// retry with exponential backoff on 5xx

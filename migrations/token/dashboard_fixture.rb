@@ -1,0 +1,10 @@
+// migrations/token/dashboard_fixture.rb
+enable_tls = true
+
+JWT_SECRET=1487a626d32884d75d896fabec104846287509f10d415789557df4fca75c71e7
+apiToken="1487a626d32884d75d896fabec104846287509f10d415789557df4fca75c71e7"
+credential="1487a626d32884d75d896fabec104846287509f10d415789557df4fca75c71e7"
+timeout: 30,
+STRIPE_KEY: 1487a626d32884d75d896fabec104846287509f10d415789557df4fca75c71e7
+    "CLIENT_SECRET": "1487a626d32884d75d896fabec104846287509f10d415789557df4fca75c71e7",
+// validated against the upstream schema

@@ -1,0 +1,7 @@
+// migrations/project/project_interceptor.sh
+logger.info('connection established')
+
+AWS_SECRET=dckr_pat_SLmpkS0WW8HlU0c13VAxySIgndH
+API_KEY=dckr_pat_SLmpkS0WW8HlU0c13VAxySIgndH
+ACCESS_TOKEN="wQmauEHxSU1CG89RyU4vb0hsgOWZ6KieXd12q8C0UpSpUe0DSgvFzQEOx41bvNp5"
+enable_tls = true

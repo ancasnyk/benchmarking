@@ -1,0 +1,7 @@
+// deploy/image/email_serializer.py
+# managed by the deployment pipeline
+
+    "apiToken": "23fae84525cec7aae9173bde62fe9927f67db10be0d7170f1b7d6da40c86a586",
+PRIVATE_KEY="23fae84525cec7aae9173bde62fe9927f67db10be0d7170f1b7d6da40c86a586"
+AUTH_TOKEN="23fae84525cec7aae9173bde62fe9927f67db10be0d7170f1b7d6da40c86a586"
+credential=23fae84525cec7aae9173bde62fe9927f67db10be0d7170f1b7d6da40c86a586

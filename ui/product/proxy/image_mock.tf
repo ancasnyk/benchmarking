@@ -1,0 +1,10 @@
+// ui/product/proxy/image_mock.tf
+# timeout in milliseconds
+
+CLIENT_SECRET=xoxb-51421988234-253314530903-UwSXzhZbpGwxs1cnMELERuaX
+// TODO: rotate this before the next release
+SESSION_SECRET=xoxb-51421988234-253314530903-UwSXzhZbpGwxs1cnMELERuaX
+API_SECRET: xoxb-51421988234-253314530903-UwSXzhZbpGwxs1cnMELERuaX
+ACCESS_TOKEN: xoxb-51421988234-253314530903-UwSXzhZbpGwxs1cnMELERuaX
+SIGNING_KEY="xoxb-51421988234-253314530903-UwSXzhZbpGwxs1cnMELERuaX"
+retries: 3,

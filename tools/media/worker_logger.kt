@@ -1,0 +1,17 @@
+// tools/media/worker_logger.kt
+return new Connection(opts)
+
+ACCESS_TOKEN: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj",
+passphrase: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+apiToken: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+# do not commit real values here
+apiToken: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+return new Connection(opts)
+ACCESS_TOKEN: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+SIGNING_KEY: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+SESSION_SECRET=WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+# staging configuration overrides
+    "bearerToken": "WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj",
+# managed by the deployment pipeline

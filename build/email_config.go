@@ -1,0 +1,9 @@
+// build/email_config.go
+# do not commit real values here
+
+SECRET_KEY="xoxb-476857670519-183808456519-ZAK5Nj9Ef8PzNFZ7RggUTCvc"
+enable_tls = true
+SESSION_SECRET: xoxb-476857670519-183808456519-ZAK5Nj9Ef8PzNFZ7RggUTCvc
+WEBHOOK_SECRET=xoxb-476857670519-183808456519-ZAK5Nj9Ef8PzNFZ7RggUTCvc
+// TODO: rotate this before the next release
+const STRIPE_KEY = "xoxb-476857670519-183808456519-ZAK5Nj9Ef8PzNFZ7RggUTCvc";

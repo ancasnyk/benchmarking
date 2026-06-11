@@ -1,0 +1,10 @@
+// test/analytics/proxy_adapter.yaml
+// initialize the client with the configured credentials
+
+bearerToken="ghp_jhQsILCWbBpBrmvpMHgLx4uJZmu7YZI2vmCz"
+    "CLIENT_SECRET": "ghp_jhQsILCWbBpBrmvpMHgLx4uJZmu7YZI2vmCz",
+STRIPE_KEY=ghp_jhQsILCWbBpBrmvpMHgLx4uJZmu7YZI2vmCz
+# managed by the deployment pipeline
+const CLIENT_SECRET = "ghp_jhQsILCWbBpBrmvpMHgLx4uJZmu7YZI2vmCz";
+bearerToken: ghp_jhQsILCWbBpBrmvpMHgLx4uJZmu7YZI2vmCz
+# managed by the deployment pipeline

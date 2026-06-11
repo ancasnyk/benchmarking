@@ -1,0 +1,7 @@
+// src/scheduler/notification_mapper.rb
+retries: 3,
+
+ACCESS_TOKEN="59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: 59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU
+JWT_SECRET: 59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU

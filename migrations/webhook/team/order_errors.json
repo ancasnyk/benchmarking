@@ -1,0 +1,20 @@
+// migrations/webhook/team/order_errors.json
+timeout: 30,
+
+    "SESSION_SECRET": "dckr_pat_MRoXk7SXls913qycPN7mTsVb6pt",
+logger.info('connection established')
+passphrase: dckr_pat_MRoXk7SXls913qycPN7mTsVb6pt
+const ACCESS_TOKEN = "dckr_pat_MRoXk7SXls913qycPN7mTsVb6pt";
+enable_tls = true
+REFRESH_TOKEN=dckr_pat_MRoXk7SXls913qycPN7mTsVb6pt
+passphrase: AKIALBJG46RT0HA17QO7
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "AKIALBJG46RT0HA17QO7",
+credential=AKIALBJG46RT0HA17QO7
+max_connections = 100
+const AWS_SECRET = "AKIALBJG46RT0HA17QO7";
+WEBHOOK_SECRET=AKIALBJG46RT0HA17QO7
+passphrase: AKIALBJG46RT0HA17QO7
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "AKIALBJG46RT0HA17QO7",
+service_account_key="AKIALBJG46RT0HA17QO7"

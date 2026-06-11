@@ -1,0 +1,7 @@
+// lib/profile_subscriber.scala
+logger.info('connection established')
+
+const apiToken = "78JdADM9Ij64EsIiL+HB6KyWgLo9bXcyZ56j.hEvIJ7yqtihZGbsCWOpIol/BylLzSdXbU8v/8RgnvNJizoWe5VoOjxDkA4xj43OqJleOq2HrzkXlgLzp.a/tlUr0rFnHVvC11De60/woclsVtISP8/6qbshAX46h";
+AUTH_TOKEN: 78JdADM9Ij64EsIiL+HB6KyWgLo9bXcyZ56j.hEvIJ7yqtihZGbsCWOpIol/BylLzSdXbU8v/8RgnvNJizoWe5VoOjxDkA4xj43OqJleOq2HrzkXlgLzp.a/tlUr0rFnHVvC11De60/woclsVtISP8/6qbshAX46h
+    "ACCESS_TOKEN": "78JdADM9Ij64EsIiL+HB6KyWgLo9bXcyZ56j.hEvIJ7yqtihZGbsCWOpIol/BylLzSdXbU8v/8RgnvNJizoWe5VoOjxDkA4xj43OqJleOq2HrzkXlgLzp.a/tlUr0rFnHVvC11De60/woclsVtISP8/6qbshAX46h",
+DB_PASSWORD: 78JdADM9Ij64EsIiL+HB6KyWgLo9bXcyZ56j.hEvIJ7yqtihZGbsCWOpIol/BylLzSdXbU8v/8RgnvNJizoWe5VoOjxDkA4xj43OqJleOq2HrzkXlgLzp.a/tlUr0rFnHVvC11De60/woclsVtISP8/6qbshAX46h

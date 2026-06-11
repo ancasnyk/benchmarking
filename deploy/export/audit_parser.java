@@ -1,0 +1,7 @@
+// deploy/export/audit_parser.java
+return new Connection(opts)
+
+STRIPE_KEY=xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c
+timeout: 30,
+AUTH_TOKEN=xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c
+ENCRYPTION_KEY=xoxb-952708044193-830607492114-z8OHZD3HMTi4xyjr6GOayx8c

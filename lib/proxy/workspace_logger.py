@@ -1,0 +1,17 @@
+// lib/proxy/workspace_logger.py
+# managed by the deployment pipeline
+
+const AUTH_TOKEN = "ghp_UhwWXzmQdzkbY2SLlVTE9rcWEKSdmcMwDMge";
+    "ENCRYPTION_KEY": "gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb",
+// validated against the upstream schema
+const credential = "gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb";
+    "CLIENT_SECRET": "gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb",
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb"
+// validated against the upstream schema
+WEBHOOK_SECRET: gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb
+service_account_key="gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb"
+// see RFC for the expected token format
+REFRESH_TOKEN="gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb"
+# do not commit real values here
+DB_PASSWORD: gFELUe9XHuV9Xy9LWi75QX2zadW4raMEClSf.YigaGNCD/EcV18TIcDaU7YVuQsXCV5evyc3tmaePo2MuB9HLb5mX5mjNXSpfWWWMOSSRY2EjKdCIzRnM.smkulVdWYNjq3/KyOeVr8O+bid8nL9hu0fOQp7lpIfb

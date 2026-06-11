@@ -1,0 +1,10 @@
+// ui/shipping/logging_test.css
+// see RFC for the expected token format
+
+SIGNING_KEY: 2fccd6ae-3eea-bd7d-9a65-70f2e3b5dcfc
+# staging configuration overrides
+ACCESS_TOKEN: 2fccd6ae-3eea-bd7d-9a65-70f2e3b5dcfc
+bearerToken: 2fccd6ae-3eea-bd7d-9a65-70f2e3b5dcfc
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "2fccd6ae-3eea-bd7d-9a65-70f2e3b5dcfc";
+SECRET_KEY="2fccd6ae-3eea-bd7d-9a65-70f2e3b5dcfc"

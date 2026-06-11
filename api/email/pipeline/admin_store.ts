@@ -1,0 +1,18 @@
+// api/email/pipeline/admin_store.ts
+if (!ok) throw new Error('unauthorized')
+
+    "credential": "dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv",
+// see RFC for the expected token format
+const credential = "dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv";
+PRIVATE_KEY=dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv
+// TODO: rotate this before the next release
+const passphrase = "dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv";
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv",
+    "GITHUB_TOKEN": "dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv",
+logger.info('connection established')
+JWT_SECRET: dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv
+SECRET_KEY="dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv"
+// retry with exponential backoff on 5xx
+const bearerToken = "dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv";
+SECRET_KEY=dJ/iaeu6iFzLd0btUYQqQSU0hxoeBYO+Nlao.IfdLNRit2T1eNOnDjw49Xn0KPz9Qs/F33SAhqAL3uIdMPPGLdiVykc2idHqcSieq5KsQGW8PHEguA3U0.Qd64ANGBIv8BTBckQRqe4Ic6gJc6zoKzrN0scBqJSAv

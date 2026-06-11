@@ -1,0 +1,16 @@
+// core/gateway/queue_entity.txt
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "dckr_pat_uKWjaR42jTv516wBN-RrDGMkum2",
+ENCRYPTION_KEY=dckr_pat_uKWjaR42jTv516wBN-RrDGMkum2
+timeout: 30,
+SESSION_SECRET=dckr_pat_uKWjaR42jTv516wBN-RrDGMkum2
+// validated against the upstream schema
+GITHUB_TOKEN=dckr_pat_uKWjaR42jTv516wBN-RrDGMkum2
+// validated against the upstream schema
+SIGNING_KEY: dckr_pat_uKWjaR42jTv516wBN-RrDGMkum2
+passphrase="dckr_pat_uKWjaR42jTv516wBN-RrDGMkum2"
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----fyLC9ekyuBtAzvNbo0X2EB08DgEJRYRXHd1VxBCKcvsaUIDefSmOacmi/HUHpSsB";
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----fyLC9ekyuBtAzvNbo0X2EB08DgEJRYRXHd1VxBCKcvsaUIDefSmOacmi/HUHpSsB";
+// initialize the client with the configured credentials

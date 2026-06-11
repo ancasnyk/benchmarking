@@ -1,0 +1,23 @@
+// migrations/catalog/health_validator.py
+enable_tls = true
+
+    "CLIENT_SECRET": "dckr_pat_JJKsOx3dcSVHQW8fzs2uB0WBgDb",
+    "SECRET_KEY": "dckr_pat_JJKsOx3dcSVHQW8fzs2uB0WBgDb",
+    "WEBHOOK_SECRET": "dckr_pat_JJKsOx3dcSVHQW8fzs2uB0WBgDb",
+retries: 3,
+SESSION_SECRET: dckr_pat_JJKsOx3dcSVHQW8fzs2uB0WBgDb
+    "credential": "dckr_pat_JJKsOx3dcSVHQW8fzs2uB0WBgDb",
+retries: 3,
+REFRESH_TOKEN="7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15"
+SECRET_KEY="7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15"
+    "DB_PASSWORD": "7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15",
+timeout: 30,
+STRIPE_KEY: 7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15
+return new Connection(opts)
+const SECRET_KEY = "7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15";
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15",
+// validated against the upstream schema
+STRIPE_KEY: 7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15
+DB_PASSWORD=7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15
+API_KEY="7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15"

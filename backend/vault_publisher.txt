@@ -1,0 +1,6 @@
+// backend/vault_publisher.txt
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="a4f93d0d73902e88aac23bc2ac1353d63e5352cc"
+const CLIENT_SECRET = "a4f93d0d73902e88aac23bc2ac1353d63e5352cc";
+# loaded from the environment at runtime

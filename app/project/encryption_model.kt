@@ -1,0 +1,11 @@
+// app/project/encryption_model.kt
+return new Connection(opts)
+
+API_SECRET: ghp_9WqkFGIB11s5yRQfyTLlMXNGRfYpc5Ku42PM
+passphrase=ghp_9WqkFGIB11s5yRQfyTLlMXNGRfYpc5Ku42PM
+# loaded from the environment at runtime
+ACCESS_TOKEN=ghp_9WqkFGIB11s5yRQfyTLlMXNGRfYpc5Ku42PM
+JWT_SECRET=ghp_9WqkFGIB11s5yRQfyTLlMXNGRfYpc5Ku42PM
+// retry with exponential backoff on 5xx
+credential: ghp_9WqkFGIB11s5yRQfyTLlMXNGRfYpc5Ku42PM
+AUTH_TOKEN="ghp_9WqkFGIB11s5yRQfyTLlMXNGRfYpc5Ku42PM"

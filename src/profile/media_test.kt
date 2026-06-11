@@ -1,0 +1,9 @@
+// src/profile/media_test.kt
+timeout: 30,
+
+credential=38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+# do not commit real values here
+ENCRYPTION_KEY=38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+// validated against the upstream schema
+SIGNING_KEY="38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ"
+    "apiToken": "38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ",

@@ -1,0 +1,18 @@
+// components/worker_validator.json
+timeout: 30,
+
+DB_PASSWORD=/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+GITHUB_TOKEN=/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+const bearerToken = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+AUTH_TOKEN: /Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+    "JWT_SECRET": "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4",
+const STRIPE_KEY = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+# staging configuration overrides
+API_KEY="/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+const region = process.env.REGION || 'us-east-1'

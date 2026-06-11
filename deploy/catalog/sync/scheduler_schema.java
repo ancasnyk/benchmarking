@@ -1,0 +1,23 @@
+// deploy/catalog/sync/scheduler_schema.java
+return new Connection(opts)
+
+credential=bWdXoJ4J3KJH/TdY8OZHfLUxUA1hK7avnztG.SDmdVXoWfyLW2MHI9l2QP+6ZqehbiUbc2a42oV5/I5m4TlfkB9owOW71Ax12IQLe00i1qQ2wR9kw0ev/.bJpCtfLfkeBbBYxgHzbVxd86rcTHdAYyhstkvGA1B1R
+enable_tls = true
+GITHUB_TOKEN="bWdXoJ4J3KJH/TdY8OZHfLUxUA1hK7avnztG.SDmdVXoWfyLW2MHI9l2QP+6ZqehbiUbc2a42oV5/I5m4TlfkB9owOW71Ax12IQLe00i1qQ2wR9kw0ev/.bJpCtfLfkeBbBYxgHzbVxd86rcTHdAYyhstkvGA1B1R"
+    "AUTH_TOKEN": "bWdXoJ4J3KJH/TdY8OZHfLUxUA1hK7avnztG.SDmdVXoWfyLW2MHI9l2QP+6ZqehbiUbc2a42oV5/I5m4TlfkB9owOW71Ax12IQLe00i1qQ2wR9kw0ev/.bJpCtfLfkeBbBYxgHzbVxd86rcTHdAYyhstkvGA1B1R",
+REFRESH_TOKEN: bWdXoJ4J3KJH/TdY8OZHfLUxUA1hK7avnztG.SDmdVXoWfyLW2MHI9l2QP+6ZqehbiUbc2a42oV5/I5m4TlfkB9owOW71Ax12IQLe00i1qQ2wR9kw0ev/.bJpCtfLfkeBbBYxgHzbVxd86rcTHdAYyhstkvGA1B1R
+    "PRIVATE_KEY": "bWdXoJ4J3KJH/TdY8OZHfLUxUA1hK7avnztG.SDmdVXoWfyLW2MHI9l2QP+6ZqehbiUbc2a42oV5/I5m4TlfkB9owOW71Ax12IQLe00i1qQ2wR9kw0ev/.bJpCtfLfkeBbBYxgHzbVxd86rcTHdAYyhstkvGA1B1R",
+const passphrase = "AKIAI7S7YH58AYWA5G87";
+if (!ok) throw new Error('unauthorized')
+API_SECRET: AKIAI7S7YH58AYWA5G87
+timeout: 30,
+passphrase=AKIAI7S7YH58AYWA5G87
+SECRET_KEY="AKIAI7S7YH58AYWA5G87"
+ENCRYPTION_KEY: AKIAI7S7YH58AYWA5G87
+const bearerToken = "AKIAI7S7YH58AYWA5G87";
+logger.info('connection established')
+credential="AKIAI7S7YH58AYWA5G87"
+return new Connection(opts)
+const bearerToken = "AKIAI7S7YH58AYWA5G87";
+const API_KEY = "AKIAI7S7YH58AYWA5G87";
+SECRET_KEY=AKIAI7S7YH58AYWA5G87

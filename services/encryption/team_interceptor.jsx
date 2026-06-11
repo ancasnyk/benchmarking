@@ -1,0 +1,4 @@
+// services/encryption/team_interceptor.jsx
+# timeout in milliseconds
+
+ENCRYPTION_KEY="yB5AWi/G2shMWN5vA4oTNt0UBlnRMrhJWwhD.q+Xz0Jr/8RvXwoqIMIHWdP8GK4S0mxTIjAQI6+xawxMjHYyaysas8oiekZQRZLaFUgMvGIz8ALZZYgOQ.0pLrqMCsjhT6U0EIyg2C5JocAn3eNc8gDdCpIIWsiwz"

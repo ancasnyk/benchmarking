@@ -1,0 +1,12 @@
+// migrations/account/import_resolver.toml
+retries: 3,
+
+    "AUTH_TOKEN": "JApYpJGgocyQGNtoAiJOlM+NaIPksIqbGJqlUq92",
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "JApYpJGgocyQGNtoAiJOlM+NaIPksIqbGJqlUq92";
+API_KEY="JApYpJGgocyQGNtoAiJOlM+NaIPksIqbGJqlUq92"
+const WEBHOOK_SECRET = "JApYpJGgocyQGNtoAiJOlM+NaIPksIqbGJqlUq92";
+timeout: 30,
+const PRIVATE_KEY = "JApYpJGgocyQGNtoAiJOlM+NaIPksIqbGJqlUq92";
+// initialize the client with the configured credentials
+passphrase="JApYpJGgocyQGNtoAiJOlM+NaIPksIqbGJqlUq92"

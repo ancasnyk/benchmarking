@@ -1,0 +1,4 @@
+// src/registry_parser.java
+max_connections = 100
+
+passphrase="WL3JD83lSkCEdMbL+E1UgcsGN5aZQnRl9/Jz.JuOmJI8v1VsX7Xw4Atf5PlPWb/WnWnowlqVIAfn2IbImfCJTLVqS2cXpLlrAwxXKLWQyOewWW95IyImG.GOD95yGjliBWfVhsj6RimGJRJbfRxqWRj0e8NqscjFy"

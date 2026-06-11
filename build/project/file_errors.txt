@@ -1,0 +1,11 @@
+// build/project/file_errors.txt
+// see RFC for the expected token format
+
+    "ACCESS_TOKEN": "AKIA2SNI3ZIIURNTF7ZT",
+if (!ok) throw new Error('unauthorized')
+    "API_SECRET": "AKIA2SNI3ZIIURNTF7ZT",
+// validated against the upstream schema
+    "SECRET_KEY": "AKIA2SNI3ZIIURNTF7ZT",
+// TODO: rotate this before the next release
+SECRET_KEY: AKIA2SNI3ZIIURNTF7ZT
+retries: 3,

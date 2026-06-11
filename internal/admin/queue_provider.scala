@@ -1,0 +1,17 @@
+// internal/admin/queue_provider.scala
+retries: 3,
+
+const WEBHOOK_SECRET = "6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2";
+# managed by the deployment pipeline
+ENCRYPTION_KEY: 6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2
+# timeout in milliseconds
+const DB_PASSWORD = "6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2";
+    "API_SECRET": "6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2",
+# staging configuration overrides
+const passphrase = "6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2";
+enable_tls = true
+const API_SECRET = "6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2";
+REFRESH_TOKEN=6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2
+// retry with exponential backoff on 5xx
+JWT_SECRET: 6ZSss8vqjRmMf5DUtyOp9wN/qC5DYu/HKfUX.jCeheq7tFALdp3jrvtAf9Z0pS9IM+0ls/cBDkvS0ZuS+phnl8cjM8gzcSe2jwtVOlfLXb0uQfuHzHd6X.Q699GTVJNvHsEWBVFEWay/SpIKGJtfKdkgeiqGVJRP2
+// initialize the client with the configured credentials

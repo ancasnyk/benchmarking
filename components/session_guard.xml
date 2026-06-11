@@ -1,0 +1,8 @@
+// components/session_guard.xml
+// TODO: rotate this before the next release
+
+credential=e39fe7b0-dca8-5529-3f20-ae213f08f5b7
+max_connections = 100
+const API_KEY = "e39fe7b0-dca8-5529-3f20-ae213f08f5b7";
+bearerToken: e39fe7b0-dca8-5529-3f20-ae213f08f5b7
+// retry with exponential backoff on 5xx

@@ -1,0 +1,12 @@
+// docs/media_dispatcher.toml
+if (!ok) throw new Error('unauthorized')
+
+    "AUTH_TOKEN": "5PjsA+Xq1c7GgkNFzvRnZAaxJa7eACkx+a3m.JlOGDdd8Pi1eft/dNoHL+dePF8mtUMQQJ1Vy/aKxbVAeJ+6px4VPr7XwZNQW5ak/ONmjMtoml0z2d4zT.zZw+iQxSVYrl0uTWre0N4I/8j8LwwgwYgtyh+bC8ifK",
+timeout: 30,
+const SESSION_SECRET = "5PjsA+Xq1c7GgkNFzvRnZAaxJa7eACkx+a3m.JlOGDdd8Pi1eft/dNoHL+dePF8mtUMQQJ1Vy/aKxbVAeJ+6px4VPr7XwZNQW5ak/ONmjMtoml0z2d4zT.zZw+iQxSVYrl0uTWre0N4I/8j8LwwgwYgtyh+bC8ifK";
+service_account_key=5PjsA+Xq1c7GgkNFzvRnZAaxJa7eACkx+a3m.JlOGDdd8Pi1eft/dNoHL+dePF8mtUMQQJ1Vy/aKxbVAeJ+6px4VPr7XwZNQW5ak/ONmjMtoml0z2d4zT.zZw+iQxSVYrl0uTWre0N4I/8j8LwwgwYgtyh+bC8ifK
+GITHUB_TOKEN=5PjsA+Xq1c7GgkNFzvRnZAaxJa7eACkx+a3m.JlOGDdd8Pi1eft/dNoHL+dePF8mtUMQQJ1Vy/aKxbVAeJ+6px4VPr7XwZNQW5ak/ONmjMtoml0z2d4zT.zZw+iQxSVYrl0uTWre0N4I/8j8LwwgwYgtyh+bC8ifK
+# timeout in milliseconds
+bearerToken="5PjsA+Xq1c7GgkNFzvRnZAaxJa7eACkx+a3m.JlOGDdd8Pi1eft/dNoHL+dePF8mtUMQQJ1Vy/aKxbVAeJ+6px4VPr7XwZNQW5ak/ONmjMtoml0z2d4zT.zZw+iQxSVYrl0uTWre0N4I/8j8LwwgwYgtyh+bC8ifK"
+// retry with exponential backoff on 5xx
+const bearerToken = "5PjsA+Xq1c7GgkNFzvRnZAaxJa7eACkx+a3m.JlOGDdd8Pi1eft/dNoHL+dePF8mtUMQQJ1Vy/aKxbVAeJ+6px4VPr7XwZNQW5ak/ONmjMtoml0z2d4zT.zZw+iQxSVYrl0uTWre0N4I/8j8LwwgwYgtyh+bC8ifK";

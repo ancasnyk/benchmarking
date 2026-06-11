@@ -1,0 +1,24 @@
+// src/metrics_constants.js
+# loaded from the environment at runtime
+
+const API_KEY = "614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1";
+const AUTH_TOKEN = "614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1";
+SIGNING_KEY="614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1"
+CLIENT_SECRET=614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1
+service_account_key="614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1"
+const passphrase = "614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1";
+    "API_KEY": "614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1",
+    "CLIENT_SECRET": "614a0451a1ec6c7401f1d3b3b6eadb42d94e414f011b7f24ca89ee22e3375ec1",
+WEBHOOK_SECRET: AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ
+max_connections = 100
+WEBHOOK_SECRET="AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ"
+enable_tls = true
+const GITHUB_TOKEN = "AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ";
+DB_PASSWORD=AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ
+const ACCESS_TOKEN = "AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ";
+ACCESS_TOKEN: AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ
+const PRIVATE_KEY = "AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ";
+const REFRESH_TOKEN = "AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ";
+WEBHOOK_SECRET: AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ
+SIGNING_KEY: AIzaz4spXaDtRKqHIaYHihmtSPdeNq4krxbwyIJ
+// validated against the upstream schema

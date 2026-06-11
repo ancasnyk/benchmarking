@@ -1,0 +1,9 @@
+// ui/invoice/stream_util.xml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET="sk_live_aieiENkaRJoEBG1HUrf1xA3Q"
+const SESSION_SECRET = "sk_live_aieiENkaRJoEBG1HUrf1xA3Q";
+JWT_SECRET=sk_live_aieiENkaRJoEBG1HUrf1xA3Q
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="sk_live_aieiENkaRJoEBG1HUrf1xA3Q"
+max_connections = 100

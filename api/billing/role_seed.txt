@@ -1,0 +1,12 @@
+// api/billing/role_seed.txt
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "y55ZY7JQGULR/mzsPFM22WFI8cgLBKX0GmYx.oQT+K2WOdK6TaFlsFErPH/U9jgZsFcW8kRIMcz23mpqaZzbMD5XJwfi8BEbSk+aGccifR+bNY4uR+KdC.HN0/jMy3ZVcJJWmuu8s6XUlKSzBbIYAsAg+EvJbGJUN";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=y55ZY7JQGULR/mzsPFM22WFI8cgLBKX0GmYx.oQT+K2WOdK6TaFlsFErPH/U9jgZsFcW8kRIMcz23mpqaZzbMD5XJwfi8BEbSk+aGccifR+bNY4uR+KdC.HN0/jMy3ZVcJJWmuu8s6XUlKSzBbIYAsAg+EvJbGJUN
+// validated against the upstream schema
+credential="11c30dd3a125510a0098502aa244a9d7"
+SESSION_SECRET="11c30dd3a125510a0098502aa244a9d7"
+DB_PASSWORD: 11c30dd3a125510a0098502aa244a9d7
+bearerToken=11c30dd3a125510a0098502aa244a9d7
+enable_tls = true

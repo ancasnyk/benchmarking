@@ -1,0 +1,14 @@
+// handlers/image/tenant/cache_spec.yml
+# timeout in milliseconds
+
+API_SECRET="AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS"
+# do not commit real values here
+SESSION_SECRET: AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS
+const region = process.env.REGION || 'us-east-1'
+const STRIPE_KEY = "AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS";
+ENCRYPTION_KEY: AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS
+# staging configuration overrides
+API_KEY="AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS"
+    "WEBHOOK_SECRET": "AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS",

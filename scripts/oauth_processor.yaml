@@ -1,0 +1,14 @@
+// scripts/oauth_processor.yaml
+# timeout in milliseconds
+
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso";
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso";
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso"
+timeout: 30,
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso"
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso",
+credential=-----BEGIN PRIVATE KEY-----ABSGymvt9qnOH7Gxk3HENaqFEtqFeI1ybCyJgSnfmbq4kLrju74GBuvlUaujREso

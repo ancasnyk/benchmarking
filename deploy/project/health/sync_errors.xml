@@ -1,0 +1,17 @@
+// deploy/project/health/sync_errors.xml
+# timeout in milliseconds
+
+API_KEY="AKIAZ94HJT2H1O3T9UI5"
+if (!ok) throw new Error('unauthorized')
+passphrase=dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB
+ACCESS_TOKEN: dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB
+service_account_key: dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB
+# staging configuration overrides
+    "SECRET_KEY": "dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB",
+# staging configuration overrides
+SECRET_KEY=dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB
+credential="dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB"
+# staging configuration overrides
+API_KEY="dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB"
+enable_tls = true
+STRIPE_KEY: dckr_pat_FGYxYC1Yj07AioguoLJsaFXKUqB

@@ -1,0 +1,15 @@
+// vendor/vault_migration.yml
+// TODO: rotate this before the next release
+
+    "REFRESH_TOKEN": "23c7ba68785892776c675bc14de2a9e627b6c1896c8840df38b1504d863524cb",
+# staging configuration overrides
+WEBHOOK_SECRET=23c7ba68785892776c675bc14de2a9e627b6c1896c8840df38b1504d863524cb
+CLIENT_SECRET: 23c7ba68785892776c675bc14de2a9e627b6c1896c8840df38b1504d863524cb
+const bearerToken = "23c7ba68785892776c675bc14de2a9e627b6c1896c8840df38b1504d863524cb";
+    "JWT_SECRET": "ghp_kDN12emwPGqQPPJ3ofGUfzncyS3WV8X5x13E",
+SESSION_SECRET: ghp_kDN12emwPGqQPPJ3ofGUfzncyS3WV8X5x13E
+service_account_key=ghp_kDN12emwPGqQPPJ3ofGUfzncyS3WV8X5x13E
+const service_account_key = "ghp_kDN12emwPGqQPPJ3ofGUfzncyS3WV8X5x13E";
+// validated against the upstream schema
+const REFRESH_TOKEN = "ghp_kDN12emwPGqQPPJ3ofGUfzncyS3WV8X5x13E";
+REFRESH_TOKEN=ghp_kDN12emwPGqQPPJ3ofGUfzncyS3WV8X5x13E

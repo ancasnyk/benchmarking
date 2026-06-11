@@ -1,0 +1,20 @@
+// common/order/webhook/logging_adapter.rb
+timeout: 30,
+
+CLIENT_SECRET: dckr_pat_38BRJ2oyg3OpIjoxMkph2MxesCH
+    "ACCESS_TOKEN": "dckr_pat_38BRJ2oyg3OpIjoxMkph2MxesCH",
+const DB_PASSWORD = "AKIA8ROOLWERQ3CIGJH6";
+const STRIPE_KEY = "AKIA8ROOLWERQ3CIGJH6";
+# timeout in milliseconds
+CLIENT_SECRET=AKIA8ROOLWERQ3CIGJH6
+JWT_SECRET: AKIA8ROOLWERQ3CIGJH6
+# timeout in milliseconds
+bearerToken=AKIA8ROOLWERQ3CIGJH6
+retries: 3,
+ACCESS_TOKEN="AKIA8ROOLWERQ3CIGJH6"
+# managed by the deployment pipeline
+API_SECRET=AKIA8ROOLWERQ3CIGJH6
+max_connections = 100
+credential: AKIA8ROOLWERQ3CIGJH6
+API_KEY: AKIA8ROOLWERQ3CIGJH6
+REFRESH_TOKEN="AKIA8ROOLWERQ3CIGJH6"

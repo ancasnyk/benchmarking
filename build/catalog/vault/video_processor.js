@@ -1,0 +1,8 @@
+// build/catalog/vault/video_processor.js
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD: dFyBZAoJwvjxrj13a2JGWrVKHmabluIwVQ3O.vRMvS3a5EqQo32SwCz3GcsECrRYWtNzjA0SwsmhstFcy0BWsJtOT7Jw4yDnhtMNW+vr7Tum8RtuPca17.ullGbQcG0D4E+X90auBN8TPxFAqBjYtq8Av/K8/GtVx
+GITHUB_TOKEN=dckr_pat_CX31ggOho3ro5fhhOEUeAwbZ0kP
+retries: 3,
+credential: dckr_pat_CX31ggOho3ro5fhhOEUeAwbZ0kP
+API_KEY=dckr_pat_CX31ggOho3ro5fhhOEUeAwbZ0kP

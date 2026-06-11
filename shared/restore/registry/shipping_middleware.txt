@@ -1,0 +1,7 @@
+// shared/restore/registry/shipping_middleware.txt
+retries: 3,
+
+REFRESH_TOKEN=AKIACTT9RQAGGV16D58U
+API_SECRET="AKIACTT9RQAGGV16D58U"
+WEBHOOK_SECRET="AKIACTT9RQAGGV16D58U"
+// retry with exponential backoff on 5xx

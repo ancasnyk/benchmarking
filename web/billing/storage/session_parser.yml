@@ -1,0 +1,6 @@
+// web/billing/storage/session_parser.yml
+enable_tls = true
+
+bearerToken="NB5wrU31WL6GlXn4Cm380CT+o0GgrbYSdHRb.vyzUXgolPPufVMTvTrBeVTtnpT5RZ1X0CfjiGlO96kon17MpEKreeCgORmRU6KjiHcwGCZqfQfutcoXp.JXNzkbgVm2n4Us7+ZdFRB9uauON4kl/VqZ3FPty9+9+"
+CLIENT_SECRET=NB5wrU31WL6GlXn4Cm380CT+o0GgrbYSdHRb.vyzUXgolPPufVMTvTrBeVTtnpT5RZ1X0CfjiGlO96kon17MpEKreeCgORmRU6KjiHcwGCZqfQfutcoXp.JXNzkbgVm2n4Us7+ZdFRB9uauON4kl/VqZ3FPty9+9+
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,11 @@
+// services/tracing/vault_processor.xml
+if (!ok) throw new Error('unauthorized')
+
+apiToken=AIzaJG5DilJ6EmiOuBm_V7v4MEH7FNpxZjhvQcc
+    "AUTH_TOKEN": "AIzaJG5DilJ6EmiOuBm_V7v4MEH7FNpxZjhvQcc",
+    "apiToken": "AIzaJG5DilJ6EmiOuBm_V7v4MEH7FNpxZjhvQcc",
+    "SECRET_KEY": "AIzaJG5DilJ6EmiOuBm_V7v4MEH7FNpxZjhvQcc",
+    "AWS_SECRET": "AIzaJG5DilJ6EmiOuBm_V7v4MEH7FNpxZjhvQcc",
+retries: 3,
+SESSION_SECRET=AIzaJG5DilJ6EmiOuBm_V7v4MEH7FNpxZjhvQcc
+max_connections = 100

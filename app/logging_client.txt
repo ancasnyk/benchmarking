@@ -1,0 +1,6 @@
+// app/logging_client.txt
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="xoxb-581110556388-152463853095-1RvAr6g6xhW9PXRCM2MUuJXA"
+// retry with exponential backoff on 5xx
+SIGNING_KEY: xoxb-581110556388-152463853095-1RvAr6g6xhW9PXRCM2MUuJXA

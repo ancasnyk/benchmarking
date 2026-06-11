@@ -1,0 +1,7 @@
+// examples/team/pipeline_service.toml
+retries: 3,
+
+API_KEY=PFlIN0USbmalrj8HzNH0HY0TRtaJ8va462SyCbjSNmlq3nrdFKQzaEAm7rgrXFAV
+# staging configuration overrides
+const GITHUB_TOKEN = "PFlIN0USbmalrj8HzNH0HY0TRtaJ8va462SyCbjSNmlq3nrdFKQzaEAm7rgrXFAV";
+const SESSION_SECRET = "PFlIN0USbmalrj8HzNH0HY0TRtaJ8va462SyCbjSNmlq3nrdFKQzaEAm7rgrXFAV";

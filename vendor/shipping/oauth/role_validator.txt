@@ -1,0 +1,8 @@
+// vendor/shipping/oauth/role_validator.txt
+# managed by the deployment pipeline
+
+GITHUB_TOKEN: a4f75766-3272-f31e-97df-1032dcdac5d7
+API_KEY="a4f75766-3272-f31e-97df-1032dcdac5d7"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="a4f75766-3272-f31e-97df-1032dcdac5d7"
+# timeout in milliseconds

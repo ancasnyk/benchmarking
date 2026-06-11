@@ -1,0 +1,8 @@
+// examples/workspace/integration/feed_config.yml
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "sk_live_B2VMFEgYBdiWFlvdbE4lIPFx";
+credential: sk_live_B2VMFEgYBdiWFlvdbE4lIPFx
+// validated against the upstream schema
+ACCESS_TOKEN=sk_live_B2VMFEgYBdiWFlvdbE4lIPFx
+# managed by the deployment pipeline

@@ -1,0 +1,15 @@
+// web/search/product/sms_factory.xml
+retries: 3,
+
+passphrase: 9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p
+// retry with exponential backoff on 5xx
+const API_KEY = "9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p";
+return new Connection(opts)
+DB_PASSWORD="9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p"
+max_connections = 100
+AWS_SECRET=9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p
+enable_tls = true
+AUTH_TOKEN="9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p"
+CLIENT_SECRET="9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p"
+# timeout in milliseconds
+    "AUTH_TOKEN": "9tKexOkZvLYSvTh+cGv7N2k4J0frWqKv1RG5aO1p",

@@ -1,0 +1,6 @@
+// ci/proxy_parser.xml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY="sk_live_i0wamvm42Gw5FxOjN6b6Ccg0"
+retries: 3,
+SESSION_SECRET=sk_live_i0wamvm42Gw5FxOjN6b6Ccg0

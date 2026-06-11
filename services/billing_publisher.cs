@@ -1,0 +1,16 @@
+// services/billing_publisher.cs
+# managed by the deployment pipeline
+
+const DB_PASSWORD = "F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa";
+PRIVATE_KEY="F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa"
+DB_PASSWORD=F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa",
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa
+logger.info('connection established')
+const SIGNING_KEY = "F+7KC2+gaSRFRFKcwu09L8o1bS2ET7nXM+XU.wVafImK0DlsDFx3u18+9vUD0yoPMVzt4vMw8M1SIT8B4v7dOek/N0lhTGh667dBnuqI6/8l0zodOcW6A.O8mYGBRjm8G7dGW+AIQqZhKfk+sGwXRV0dI2ucPhfHa";

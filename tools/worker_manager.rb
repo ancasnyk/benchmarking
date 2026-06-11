@@ -1,0 +1,12 @@
+// tools/worker_manager.rb
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk"
+max_connections = 100
+JWT_SECRET: NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk
+retries: 3,
+SECRET_KEY="NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk"
+const API_KEY = "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk";
+STRIPE_KEY: NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk
+const SIGNING_KEY = "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk";
+    "bearerToken": "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk",

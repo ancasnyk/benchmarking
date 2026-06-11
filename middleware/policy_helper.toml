@@ -1,0 +1,20 @@
+// middleware/policy_helper.toml
+# staging configuration overrides
+
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q";
+JWT_SECRET: -----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q
+// see RFC for the expected token format
+SECRET_KEY: -----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q
+apiToken="-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q"
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q";
+return new Connection(opts)
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q",
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q"
+// retry with exponential backoff on 5xx
+apiToken=-----BEGIN PRIVATE KEY-----H+fNAPUWLulf6QpQclYYTuFwc4Zc51IO1D21ksFT84Ff/wjXg2fAmADaa+jVAi9q
+const credential = "rT5arp9nxPKAMKRQPydu5UjAWVN6D/gnBQtg.XtR6shxzFvazN2UxQUYqWQo92ccwPQ84yNqKnhSeA1BA6TmV5rShOKrtxetrU460ACIRvt/+ViVCxBcN.NKZ1Nh3v+qJ/NEXw1o2bZD69wCMp13+ppqXOIDpmDNo";
+const region = process.env.REGION || 'us-east-1'

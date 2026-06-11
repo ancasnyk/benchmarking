@@ -1,0 +1,12 @@
+// deploy/connector/proxy_util.py
+# staging configuration overrides
+
+GITHUB_TOKEN=d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e
+const STRIPE_KEY = "d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e";
+bearerToken="d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e"
+max_connections = 100
+    "REFRESH_TOKEN": "d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e",
+SESSION_SECRET: d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e
+    "REFRESH_TOKEN": "d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e",
+ENCRYPTION_KEY="d9d7c8acee4a4f94c3b984ce4ad7faeb7e1cc9c09034867dc797b0edad4f9d6e"
+logger.info('connection established')

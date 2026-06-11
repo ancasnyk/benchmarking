@@ -1,0 +1,14 @@
+// middleware/vault/proxy/invoice_logger.html
+# loaded from the environment at runtime
+
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk
+    "API_KEY": "-----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk",
+# do not commit real values here
+    "passphrase": "-----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk",
+const credential = "-----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk";
+credential=-----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk
+retries: 3,
+JWT_SECRET=-----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----WeHxxmHB+ymGqs8NcRRXkkjMeL5mXOqH5xX4UXc2L8TJOkcfZI0QbUlrTEy6BnAk"
+// retry with exponential backoff on 5xx

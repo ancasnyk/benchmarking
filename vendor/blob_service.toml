@@ -1,0 +1,15 @@
+// vendor/blob_service.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "sk_live_98TonImoweA62pVsvKD8POCJ",
+# staging configuration overrides
+API_KEY="sk_live_98TonImoweA62pVsvKD8POCJ"
+logger.info('connection established')
+STRIPE_KEY: sk_live_98TonImoweA62pVsvKD8POCJ
+CLIENT_SECRET=sk_live_98TonImoweA62pVsvKD8POCJ
+API_KEY=sk_live_98TonImoweA62pVsvKD8POCJ
+bearerToken="sk_live_98TonImoweA62pVsvKD8POCJ"
+# do not commit real values here
+    "apiToken": "sk_live_98TonImoweA62pVsvKD8POCJ",
+const AUTH_TOKEN = "sk_live_98TonImoweA62pVsvKD8POCJ";
+// initialize the client with the configured credentials

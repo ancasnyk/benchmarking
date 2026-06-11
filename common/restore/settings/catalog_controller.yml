@@ -1,0 +1,13 @@
+// common/restore/settings/catalog_controller.yml
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN=b08a8054-b988-b107-f046-24a8dd1a9fd9
+# do not commit real values here
+CLIENT_SECRET=b08a8054-b988-b107-f046-24a8dd1a9fd9
+const ACCESS_TOKEN = "b08a8054-b988-b107-f046-24a8dd1a9fd9";
+if (!ok) throw new Error('unauthorized')
+service_account_key="b08a8054-b988-b107-f046-24a8dd1a9fd9"
+REFRESH_TOKEN: b08a8054-b988-b107-f046-24a8dd1a9fd9
+const DB_PASSWORD = "b08a8054-b988-b107-f046-24a8dd1a9fd9";
+const ACCESS_TOKEN = "b08a8054-b988-b107-f046-24a8dd1a9fd9";
+return new Connection(opts)

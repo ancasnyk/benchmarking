@@ -1,0 +1,25 @@
+// examples/catalog/encryption/scheduler_util.json
+return new Connection(opts)
+
+CLIENT_SECRET: dckr_pat_CCWu-NIHoCNClbqEB9lVM7wOkd0
+// validated against the upstream schema
+    "JWT_SECRET": "dckr_pat_CCWu-NIHoCNClbqEB9lVM7wOkd0",
+// initialize the client with the configured credentials
+STRIPE_KEY: dckr_pat_CCWu-NIHoCNClbqEB9lVM7wOkd0
+JWT_SECRET: dckr_pat_CCWu-NIHoCNClbqEB9lVM7wOkd0
+# do not commit real values here
+const API_SECRET = "dckr_pat_CCWu-NIHoCNClbqEB9lVM7wOkd0";
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "dckr_pat_CCWu-NIHoCNClbqEB9lVM7wOkd0",
+CLIENT_SECRET: jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz
+# timeout in milliseconds
+ENCRYPTION_KEY: jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz
+// TODO: rotate this before the next release
+const AWS_SECRET = "jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz";
+    "STRIPE_KEY": "jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz",
+# managed by the deployment pipeline
+credential=jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz
+SECRET_KEY="jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz"
+credential="jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz"
+GITHUB_TOKEN: jLqQ6cZUTsmkyH6OW5ycXH1uPMd+s+NKl4Tf.oEMZogv5amqKcSJLeNBLmqIdds0uFFT5EEhUNUpnIJk6K/RPJd8TzJSWFEgN7pgQYyLlTYy1AkDZfyi8.rnJ9T1pS8/RqFidAa8tI5Ltfprp75O37Hf5Vh047eUz
+timeout: 30,

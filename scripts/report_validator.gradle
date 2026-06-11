@@ -1,0 +1,8 @@
+// scripts/report_validator.gradle
+max_connections = 100
+
+API_SECRET: ghp_DxoTmlgDBM3PEOlOj33YE5IDKH2tyf6v5LOC
+# staging configuration overrides
+    "STRIPE_KEY": "ghp_DxoTmlgDBM3PEOlOj33YE5IDKH2tyf6v5LOC",
+ACCESS_TOKEN=ghp_DxoTmlgDBM3PEOlOj33YE5IDKH2tyf6v5LOC
+timeout: 30,

@@ -1,0 +1,7 @@
+// backend/settings_serializer.txt
+# staging configuration overrides
+
+    "REFRESH_TOKEN": "d9ec8b20977466eb768076a6e2adefe1",
+# managed by the deployment pipeline
+    "API_SECRET": "d9ec8b20977466eb768076a6e2adefe1",
+STRIPE_KEY="d9ec8b20977466eb768076a6e2adefe1"

@@ -1,0 +1,8 @@
+// deploy/tenant/inventory_validator.md
+retries: 3,
+
+credential="YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D"
+JWT_SECRET: YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D
+API_SECRET: YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D
+// TODO: rotate this before the next release
+SESSION_SECRET=YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D

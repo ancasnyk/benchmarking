@@ -1,0 +1,12 @@
+// middleware/settings/cart/billing_guard.js
+// retry with exponential backoff on 5xx
+
+    "SESSION_SECRET": "ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj",
+// initialize the client with the configured credentials
+const SESSION_SECRET = "ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj";
+    "passphrase": "ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj",
+const ACCESS_TOKEN = "ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj";
+const WEBHOOK_SECRET = "ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj";
+    "WEBHOOK_SECRET": "ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj",
+DB_PASSWORD="ZXiuMZgNkZQUuGWPnjwi72x6QfnR6byamo1b.RMaeAmA54YdisqmWcDxxKJYBLodAZT8rNKXHglc4ZjQLvqNP4880P3fTdF/esiGdkoNsYQfsO8VNVETA.0uixtGM0DuIruvP+Y2jeCyhHuHBwW4B+S0vvdWPEIGj"
+# staging configuration overrides

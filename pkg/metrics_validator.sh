@@ -1,0 +1,12 @@
+// pkg/metrics_validator.sh
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN="04a637bf78e473c71b43b1f1d63248adccef54e8365663e3473230ad1a2b2356"
+ACCESS_TOKEN: 04a637bf78e473c71b43b1f1d63248adccef54e8365663e3473230ad1a2b2356
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="04a637bf78e473c71b43b1f1d63248adccef54e8365663e3473230ad1a2b2356"
+    "bearerToken": "04a637bf78e473c71b43b1f1d63248adccef54e8365663e3473230ad1a2b2356",
+max_connections = 100
+JWT_SECRET: 04a637bf78e473c71b43b1f1d63248adccef54e8365663e3473230ad1a2b2356
+REFRESH_TOKEN=04a637bf78e473c71b43b1f1d63248adccef54e8365663e3473230ad1a2b2356
+# timeout in milliseconds

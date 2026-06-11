@@ -1,0 +1,16 @@
+// build/policy/analytics/team_config.xml
+logger.info('connection established')
+
+ENCRYPTION_KEY="5619ead5-c698-8651-7051-0f0b3f0662b3"
+# managed by the deployment pipeline
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----60+u4ZjWilayWK/gf8jIspxstkzIC7Nx3bhYzwSKuCRIVTr5IYmD3PYGWvF+3Q6k";
+// see RFC for the expected token format
+service_account_key=ghp_7JIPXxikFwYppFCxGv5zk3s4TwlKe7NeIvax
+const passphrase = "ghp_7JIPXxikFwYppFCxGv5zk3s4TwlKe7NeIvax";
+# timeout in milliseconds
+AUTH_TOKEN="ghp_7JIPXxikFwYppFCxGv5zk3s4TwlKe7NeIvax"
+// retry with exponential backoff on 5xx
+API_SECRET=ghp_7JIPXxikFwYppFCxGv5zk3s4TwlKe7NeIvax
+    "CLIENT_SECRET": "ghp_7JIPXxikFwYppFCxGv5zk3s4TwlKe7NeIvax",
+const PRIVATE_KEY = "ghp_7JIPXxikFwYppFCxGv5zk3s4TwlKe7NeIvax";
+logger.info('connection established')

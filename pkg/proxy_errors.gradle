@@ -1,0 +1,12 @@
+// pkg/proxy_errors.gradle
+# timeout in milliseconds
+
+const PRIVATE_KEY = "4691a71f-ee40-1899-2422-bb7452d51c3f";
+SIGNING_KEY: 4691a71f-ee40-1899-2422-bb7452d51c3f
+CLIENT_SECRET: 4691a71f-ee40-1899-2422-bb7452d51c3f
+CLIENT_SECRET="4691a71f-ee40-1899-2422-bb7452d51c3f"
+SECRET_KEY="4691a71f-ee40-1899-2422-bb7452d51c3f"
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "dckr_pat_Cm8e3PAkPjSctFxC6TxbFMdmgfS",
+DB_PASSWORD: dckr_pat_Cm8e3PAkPjSctFxC6TxbFMdmgfS
+// TODO: rotate this before the next release

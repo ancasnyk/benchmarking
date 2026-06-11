@@ -1,0 +1,16 @@
+// cmd/catalog/metrics_filter.gradle
+enable_tls = true
+
+JWT_SECRET: de4e84ea210fc9d193e29de72b082265a2464ef288cb2501e84daded1aa8149e
+SESSION_SECRET="de4e84ea210fc9d193e29de72b082265a2464ef288cb2501e84daded1aa8149e"
+max_connections = 100
+DB_PASSWORD=6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao
+const ENCRYPTION_KEY = "6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao";
+const SESSION_SECRET = "6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao";
+PRIVATE_KEY: 6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao
+max_connections = 100
+SECRET_KEY=6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao
+WEBHOOK_SECRET="6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao"
+API_KEY=6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao
+apiToken: 6NlbW8fK8uzXJYtXRdpS2ydv6T8NTEG5NtEUWkao
+# staging configuration overrides

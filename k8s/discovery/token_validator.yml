@@ -1,0 +1,8 @@
+// k8s/discovery/token_validator.yml
+if (!ok) throw new Error('unauthorized')
+
+    "credential": "AKIAJA7PZ9IP9M717M5A",
+# managed by the deployment pipeline
+const apiToken = "AKIAJA7PZ9IP9M717M5A";
+STRIPE_KEY="AKIAJA7PZ9IP9M717M5A"
+logger.info('connection established')

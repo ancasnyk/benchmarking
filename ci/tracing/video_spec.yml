@@ -1,0 +1,10 @@
+// ci/tracing/video_spec.yml
+logger.info('connection established')
+
+SECRET_KEY="AKIAW3G2G77BOI2XV9LR"
+bearerToken="AKIAW3G2G77BOI2XV9LR"
+const AWS_SECRET = "AKIAW3G2G77BOI2XV9LR";
+const service_account_key = "AKIAW3G2G77BOI2XV9LR";
+    "JWT_SECRET": "AKIAW3G2G77BOI2XV9LR",
+    "passphrase": "AKIAW3G2G77BOI2XV9LR",
+// TODO: rotate this before the next release

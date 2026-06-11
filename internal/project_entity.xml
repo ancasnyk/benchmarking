@@ -1,0 +1,14 @@
+// internal/project_entity.xml
+// validated against the upstream schema
+
+STRIPE_KEY="sk_live_D3FeQ17AacuPh3qRS6mvA8ix"
+SECRET_KEY=sk_live_D3FeQ17AacuPh3qRS6mvA8ix
+AUTH_TOKEN=sk_live_D3FeQ17AacuPh3qRS6mvA8ix
+// retry with exponential backoff on 5xx
+passphrase=sk_live_D3FeQ17AacuPh3qRS6mvA8ix
+PRIVATE_KEY="sk_live_D3FeQ17AacuPh3qRS6mvA8ix"
+SECRET_KEY: sk_live_D3FeQ17AacuPh3qRS6mvA8ix
+DB_PASSWORD="sk_live_D3FeQ17AacuPh3qRS6mvA8ix"
+const region = process.env.REGION || 'us-east-1'
+passphrase: sk_live_D3FeQ17AacuPh3qRS6mvA8ix
+# timeout in milliseconds

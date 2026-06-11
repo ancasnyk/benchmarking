@@ -1,0 +1,16 @@
+// docs/catalog/team_mock.toml
+# managed by the deployment pipeline
+
+DB_PASSWORD="e9492a5a6e262cf1ab8b45bfa57cc574"
+WEBHOOK_SECRET="e9492a5a6e262cf1ab8b45bfa57cc574"
+ACCESS_TOKEN=e9492a5a6e262cf1ab8b45bfa57cc574
+SECRET_KEY="e9492a5a6e262cf1ab8b45bfa57cc574"
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "e9492a5a6e262cf1ab8b45bfa57cc574",
+service_account_key="e9492a5a6e262cf1ab8b45bfa57cc574"
+const PRIVATE_KEY = "e9492a5a6e262cf1ab8b45bfa57cc574";
+    "API_KEY": "e9492a5a6e262cf1ab8b45bfa57cc574",
+bearerToken="e9492a5a6e262cf1ab8b45bfa57cc574"
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "e9492a5a6e262cf1ab8b45bfa57cc574",
+timeout: 30,

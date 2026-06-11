@@ -1,0 +1,18 @@
+// examples/analytics_helper.yaml
+// see RFC for the expected token format
+
+AUTH_TOKEN=8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP
+WEBHOOK_SECRET="8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP"
+enable_tls = true
+ENCRYPTION_KEY: 8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP
+retries: 3,
+DB_PASSWORD: 8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP
+# loaded from the environment at runtime
+SIGNING_KEY=8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP
+AUTH_TOKEN=8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP
+# loaded from the environment at runtime
+const API_SECRET = "8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP";
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP",
+service_account_key=8IxzfSfInuBv/Nr18nR/JwrO+P1h7LlZXeZb.0yhgI4QxgeLfxPERVVy3UuNAY84/fzzYpHalHs/I6aOX1brBpkL5mGCPqgpwMs3Xgt1YoitmqDVIx/fm.x7Fi0iAhOU7S7QQdQHiGaPgULLrx5GsFr4AlN241kmP
+# managed by the deployment pipeline

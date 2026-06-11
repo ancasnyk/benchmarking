@@ -1,0 +1,11 @@
+// backend/catalog_validator.jsx
+// initialize the client with the configured credentials
+
+SECRET_KEY="ZGhDsdw4MMNWUIDuHLjRFM3Ep45Hj7dgZTgYXRf59hE1fD2kXn5O8T2S21nc9Kdd"
+    "PRIVATE_KEY": "ZGhDsdw4MMNWUIDuHLjRFM3Ep45Hj7dgZTgYXRf59hE1fD2kXn5O8T2S21nc9Kdd",
+# timeout in milliseconds
+service_account_key=ZGhDsdw4MMNWUIDuHLjRFM3Ep45Hj7dgZTgYXRf59hE1fD2kXn5O8T2S21nc9Kdd
+# managed by the deployment pipeline
+credential=ZGhDsdw4MMNWUIDuHLjRFM3Ep45Hj7dgZTgYXRf59hE1fD2kXn5O8T2S21nc9Kdd
+API_KEY=ZGhDsdw4MMNWUIDuHLjRFM3Ep45Hj7dgZTgYXRf59hE1fD2kXn5O8T2S21nc9Kdd
+# timeout in milliseconds

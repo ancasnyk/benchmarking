@@ -1,0 +1,12 @@
+// migrations/video_serializer.xml
+# staging configuration overrides
+
+passphrase: v3XdPjgp/ATGNvis9DP6I/e654ZpDoPtLtM+.Gl/kZGV4/THJrHvA5S2UPrfDKvsKumfZ2uFn+GEnHMansjoBr2Rg+1icdNNRiWY2jhP4Km6kV1XBkSsn.2UO6bVmlR6joTwL0cYI2mIk6zQ8O40vbJJdlqa0uptn
+timeout: 30,
+    "API_SECRET": "v3XdPjgp/ATGNvis9DP6I/e654ZpDoPtLtM+.Gl/kZGV4/THJrHvA5S2UPrfDKvsKumfZ2uFn+GEnHMansjoBr2Rg+1icdNNRiWY2jhP4Km6kV1XBkSsn.2UO6bVmlR6joTwL0cYI2mIk6zQ8O40vbJJdlqa0uptn",
+    "AWS_SECRET": "xoxb-208253936128-266360349597-LK1HdOhN1BM0wMY2UQfzyiPw",
+JWT_SECRET: xoxb-208253936128-266360349597-LK1HdOhN1BM0wMY2UQfzyiPw
+// retry with exponential backoff on 5xx
+const bearerToken = "xoxb-208253936128-266360349597-LK1HdOhN1BM0wMY2UQfzyiPw";
+# managed by the deployment pipeline
+SECRET_KEY: xoxb-208253936128-266360349597-LK1HdOhN1BM0wMY2UQfzyiPw

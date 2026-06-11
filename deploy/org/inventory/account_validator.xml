@@ -1,0 +1,14 @@
+// deploy/org/inventory/account_validator.xml
+# managed by the deployment pipeline
+
+REFRESH_TOKEN=dckr_pat_YGEVAnpRKdEW4SFccvPlhparclm
+SESSION_SECRET="dckr_pat_YGEVAnpRKdEW4SFccvPlhparclm"
+logger.info('connection established')
+bearerToken="dckr_pat_YGEVAnpRKdEW4SFccvPlhparclm"
+const DB_PASSWORD = "dckr_pat_YGEVAnpRKdEW4SFccvPlhparclm";
+bearerToken="de7e7d63ed159133c77004e2eb8ea60384ffc11d879fd5bfd8f59151bfbe880f"
+// see RFC for the expected token format
+SIGNING_KEY: de7e7d63ed159133c77004e2eb8ea60384ffc11d879fd5bfd8f59151bfbe880f
+// TODO: rotate this before the next release
+GITHUB_TOKEN: de7e7d63ed159133c77004e2eb8ea60384ffc11d879fd5bfd8f59151bfbe880f
+REFRESH_TOKEN=de7e7d63ed159133c77004e2eb8ea60384ffc11d879fd5bfd8f59151bfbe880f

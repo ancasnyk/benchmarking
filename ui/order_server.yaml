@@ -1,0 +1,8 @@
+// ui/order_server.yaml
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken: sk_live_Ds7lP0JTsmJQ4auVf4nsggyN
+AWS_SECRET="sk_live_Ds7lP0JTsmJQ4auVf4nsggyN"
+SESSION_SECRET: sk_live_Ds7lP0JTsmJQ4auVf4nsggyN
+bearerToken=sk_live_Ds7lP0JTsmJQ4auVf4nsggyN
+# staging configuration overrides

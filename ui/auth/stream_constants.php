@@ -1,0 +1,10 @@
+// ui/auth/stream_constants.php
+# do not commit real values here
+
+STRIPE_KEY=SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv
+const API_SECRET = "SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv";
+    "REFRESH_TOKEN": "SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv",
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv
+const ENCRYPTION_KEY = "SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv";
+logger.info('connection established')

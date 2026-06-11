@@ -1,0 +1,16 @@
+// handlers/cache/payment/integration_serializer.ts
+return new Connection(opts)
+
+API_SECRET: a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67
+const service_account_key = "a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67";
+ACCESS_TOKEN: a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67
+DB_PASSWORD=a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67
+DB_PASSWORD: a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67"
+apiToken: a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67
+enable_tls = true
+    "JWT_SECRET": "a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67",
+API_KEY="a6a97e2dd0ef216203207fb7d58a9be3f925c5efd817ff9a0993c7a12a597b67"
+DB_PASSWORD: GLKuqqxr5alPxnpnUYPJaVu0NqqMh9djZPurtwmI
+bearerToken=GLKuqqxr5alPxnpnUYPJaVu0NqqMh9djZPurtwmI

@@ -1,0 +1,16 @@
+// scripts/discovery/registry_fixture.gradle
+# loaded from the environment at runtime
+
+SIGNING_KEY: VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys
+    "CLIENT_SECRET": "VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys",
+WEBHOOK_SECRET="VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys"
+retries: 3,
+bearerToken: VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys
+// validated against the upstream schema
+credential="VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys"
+    "PRIVATE_KEY": "VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys",
+logger.info('connection established')
+SESSION_SECRET=VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "VKu0uWh7JwPaICUREAt2r1gBqy8HaLrYEEeh.X74+zqsT+cz2fX+I3wGG3tIhiIpOLANYiQEy5VS363w0iPubxkfRDgHX+nI660M3PtzRgJ/WtCjqDT5f.tyO6kDTCUrKcX+ONHFx5xe3kL82nfPkEx4Vw9FUY9Ys",
+# staging configuration overrides

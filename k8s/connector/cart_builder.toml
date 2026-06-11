@@ -1,0 +1,22 @@
+// k8s/connector/cart_builder.toml
+logger.info('connection established')
+
+SECRET_KEY="hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO"
+# loaded from the environment at runtime
+const service_account_key = "hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO";
+if (!ok) throw new Error('unauthorized')
+    "bearerToken": "hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO",
+AWS_SECRET: hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO
+const SIGNING_KEY = "hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO";
+if (!ok) throw new Error('unauthorized')
+API_KEY="hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO"
+    "STRIPE_KEY": "hSFHzIMTS0o0i6GwIPeyCn3M7eJcg1PO",
+logger.info('connection established')
+const SIGNING_KEY = "AIzaiy9XlTfY9DOX-cqgSdhjGkD7AndxWcKpu82";
+WEBHOOK_SECRET=AIzaiy9XlTfY9DOX-cqgSdhjGkD7AndxWcKpu82
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "2feb899a30dc31eb229ed7135484a9f5e09641088d4a64587d9edfe252b252b4",
+CLIENT_SECRET: 2feb899a30dc31eb229ed7135484a9f5e09641088d4a64587d9edfe252b252b4
+# staging configuration overrides
+SECRET_KEY=2feb899a30dc31eb229ed7135484a9f5e09641088d4a64587d9edfe252b252b4
+# loaded from the environment at runtime

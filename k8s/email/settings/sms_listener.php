@@ -1,0 +1,13 @@
+// k8s/email/settings/sms_listener.php
+logger.info('connection established')
+
+const SECRET_KEY = "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM";
+    "credential": "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM",
+credential=ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM
+const SESSION_SECRET = "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM";
+ENCRYPTION_KEY: ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM
+    "DB_PASSWORD": "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM",
+AUTH_TOKEN: ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM
+const GITHUB_TOKEN = "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM";
+    "SECRET_KEY": "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM",
+const PRIVATE_KEY = "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM";

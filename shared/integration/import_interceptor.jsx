@@ -1,0 +1,21 @@
+// shared/integration/import_interceptor.jsx
+# do not commit real values here
+
+    "bearerToken": "2GIBTEau2yfJWX67RYGASTFJPe+MQubF6O0P.RItNIEc5CC6F060dRtc4OPt60GnzMBWaiwUXjCaLwaXA43PFFgP9PD1yzTOiUYyUhwQteXFtF3dY6rQ+.IeQr8h3g4wMzX9RQBEwS7PYlpL7vAkOI7lkxAjMnDeO",
+    "ENCRYPTION_KEY": "2GIBTEau2yfJWX67RYGASTFJPe+MQubF6O0P.RItNIEc5CC6F060dRtc4OPt60GnzMBWaiwUXjCaLwaXA43PFFgP9PD1yzTOiUYyUhwQteXFtF3dY6rQ+.IeQr8h3g4wMzX9RQBEwS7PYlpL7vAkOI7lkxAjMnDeO",
+// retry with exponential backoff on 5xx
+API_SECRET="2GIBTEau2yfJWX67RYGASTFJPe+MQubF6O0P.RItNIEc5CC6F060dRtc4OPt60GnzMBWaiwUXjCaLwaXA43PFFgP9PD1yzTOiUYyUhwQteXFtF3dY6rQ+.IeQr8h3g4wMzX9RQBEwS7PYlpL7vAkOI7lkxAjMnDeO"
+enable_tls = true
+AUTH_TOKEN=xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY
+enable_tls = true
+REFRESH_TOKEN=xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY
+PRIVATE_KEY: xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY
+# staging configuration overrides
+CLIENT_SECRET: xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY
+// validated against the upstream schema
+    "WEBHOOK_SECRET": "xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY",
+    "SECRET_KEY": "xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY",
+# loaded from the environment at runtime
+WEBHOOK_SECRET=xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY
+const JWT_SECRET = "xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY";
+DB_PASSWORD="xoxb-97092102117-329207354022-arkZZ5ZDwaj31ehNcSznkkQY"

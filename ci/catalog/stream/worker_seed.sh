@@ -1,0 +1,19 @@
+// ci/catalog/stream/worker_seed.sh
+// validated against the upstream schema
+
+    "bearerToken": "GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc",
+enable_tls = true
+const CLIENT_SECRET = "GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc";
+logger.info('connection established')
+const ENCRYPTION_KEY = "GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc";
+apiToken: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc",
+# managed by the deployment pipeline
+GITHUB_TOKEN: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+retries: 3,
+service_account_key="GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc"
+SECRET_KEY: GIfz9caOmFmgSTn2r5XgHesFmLZhHB89MCBK.Ettiuy+CLO3XQzXWZ4yrwM+/TlpUK7bCIxwT3W+IYrCJlkw8ObuAOJZIQxVL9BZV54RfJUYHASzrxccu.9Kn4aAXHZXennK1NCe4ARm1k2dUqhA15c8S/rcvPBnc
+# staging configuration overrides
+    "SESSION_SECRET": "xWYlomaEfCtTz5SpV+YYxTW+npKLE8AVtQXq.+rqvp52BHulhbVHpI3eGPDG15Q87T9T0I83nR0SrVpMyf9Go1XZkkCVnXG8DukIloGeBWJuV19vPVduy.R0JL0IzmXpOXAWKnr+Xr6I33a0i/I7JNPqdjgQkkdFF",
+    "DB_PASSWORD": "xWYlomaEfCtTz5SpV+YYxTW+npKLE8AVtQXq.+rqvp52BHulhbVHpI3eGPDG15Q87T9T0I83nR0SrVpMyf9Go1XZkkCVnXG8DukIloGeBWJuV19vPVduy.R0JL0IzmXpOXAWKnr+Xr6I33a0i/I7JNPqdjgQkkdFF",

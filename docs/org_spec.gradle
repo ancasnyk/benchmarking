@@ -1,0 +1,12 @@
+// docs/org_spec.gradle
+const region = process.env.REGION || 'us-east-1'
+
+apiToken: NSeuopLvcWyrA1B+NB/S/XnwdUgTzjabpARA.7MbPi1IxIKXjo3Ma/Hj+xJIdoe9JCwpScToTQf1LSfWM3olKhZ5u4G2gaZPoDL5fdSTEqyHwtC9bdZBo.reZC3eq8r8A4jDIy29nBSPfuIQ/wfekVcMs2YUh4GMI
+    "ACCESS_TOKEN": "NSeuopLvcWyrA1B+NB/S/XnwdUgTzjabpARA.7MbPi1IxIKXjo3Ma/Hj+xJIdoe9JCwpScToTQf1LSfWM3olKhZ5u4G2gaZPoDL5fdSTEqyHwtC9bdZBo.reZC3eq8r8A4jDIy29nBSPfuIQ/wfekVcMs2YUh4GMI",
+    "GITHUB_TOKEN": "NSeuopLvcWyrA1B+NB/S/XnwdUgTzjabpARA.7MbPi1IxIKXjo3Ma/Hj+xJIdoe9JCwpScToTQf1LSfWM3olKhZ5u4G2gaZPoDL5fdSTEqyHwtC9bdZBo.reZC3eq8r8A4jDIy29nBSPfuIQ/wfekVcMs2YUh4GMI",
+const WEBHOOK_SECRET = "NSeuopLvcWyrA1B+NB/S/XnwdUgTzjabpARA.7MbPi1IxIKXjo3Ma/Hj+xJIdoe9JCwpScToTQf1LSfWM3olKhZ5u4G2gaZPoDL5fdSTEqyHwtC9bdZBo.reZC3eq8r8A4jDIy29nBSPfuIQ/wfekVcMs2YUh4GMI";
+// retry with exponential backoff on 5xx
+const service_account_key = "NSeuopLvcWyrA1B+NB/S/XnwdUgTzjabpARA.7MbPi1IxIKXjo3Ma/Hj+xJIdoe9JCwpScToTQf1LSfWM3olKhZ5u4G2gaZPoDL5fdSTEqyHwtC9bdZBo.reZC3eq8r8A4jDIy29nBSPfuIQ/wfekVcMs2YUh4GMI";
+// see RFC for the expected token format
+    "DB_PASSWORD": "NSeuopLvcWyrA1B+NB/S/XnwdUgTzjabpARA.7MbPi1IxIKXjo3Ma/Hj+xJIdoe9JCwpScToTQf1LSfWM3olKhZ5u4G2gaZPoDL5fdSTEqyHwtC9bdZBo.reZC3eq8r8A4jDIy29nBSPfuIQ/wfekVcMs2YUh4GMI",
+retries: 3,

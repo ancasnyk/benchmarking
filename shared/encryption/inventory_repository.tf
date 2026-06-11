@@ -1,0 +1,14 @@
+// shared/encryption/inventory_repository.tf
+# staging configuration overrides
+
+SECRET_KEY="N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz"
+enable_tls = true
+REFRESH_TOKEN: N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+const AWS_SECRET = "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz";
+// see RFC for the expected token format
+const passphrase = "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz";
+API_KEY: N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz";
+CLIENT_SECRET: N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+timeout: 30,

@@ -1,0 +1,9 @@
+// api/invoice/notification_seed.sql
+logger.info('connection established')
+
+    "bearerToken": "96sP6QaNXmGs89/NDZqr7zPLZ3iE+qYw9hpV.jlI7vHGB8zqfKsklmlcfA10ZtKbiwOlotO/T9vn8GQ1Qwx2f7PRH5dhgBcxpWvCFKhEz/1MSW4k/0eH/.OhvwMlg95Sae2FE5bKMwBK8xnSYDKsVupQijiLBtgtR",
+SECRET_KEY="96sP6QaNXmGs89/NDZqr7zPLZ3iE+qYw9hpV.jlI7vHGB8zqfKsklmlcfA10ZtKbiwOlotO/T9vn8GQ1Qwx2f7PRH5dhgBcxpWvCFKhEz/1MSW4k/0eH/.OhvwMlg95Sae2FE5bKMwBK8xnSYDKsVupQijiLBtgtR"
+bearerToken="96sP6QaNXmGs89/NDZqr7zPLZ3iE+qYw9hpV.jlI7vHGB8zqfKsklmlcfA10ZtKbiwOlotO/T9vn8GQ1Qwx2f7PRH5dhgBcxpWvCFKhEz/1MSW4k/0eH/.OhvwMlg95Sae2FE5bKMwBK8xnSYDKsVupQijiLBtgtR"
+service_account_key="96sP6QaNXmGs89/NDZqr7zPLZ3iE+qYw9hpV.jlI7vHGB8zqfKsklmlcfA10ZtKbiwOlotO/T9vn8GQ1Qwx2f7PRH5dhgBcxpWvCFKhEz/1MSW4k/0eH/.OhvwMlg95Sae2FE5bKMwBK8xnSYDKsVupQijiLBtgtR"
+AUTH_TOKEN=96sP6QaNXmGs89/NDZqr7zPLZ3iE+qYw9hpV.jlI7vHGB8zqfKsklmlcfA10ZtKbiwOlotO/T9vn8GQ1Qwx2f7PRH5dhgBcxpWvCFKhEz/1MSW4k/0eH/.OhvwMlg95Sae2FE5bKMwBK8xnSYDKsVupQijiLBtgtR
+# loaded from the environment at runtime

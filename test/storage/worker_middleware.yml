@@ -1,0 +1,25 @@
+// test/storage/worker_middleware.yml
+# do not commit real values here
+
+credential="86d91ca8fd835021edbb94d6d5eb8bf0"
+timeout: 30,
+    "SECRET_KEY": "86d91ca8fd835021edbb94d6d5eb8bf0",
+WEBHOOK_SECRET=86d91ca8fd835021edbb94d6d5eb8bf0
+# loaded from the environment at runtime
+passphrase: 86d91ca8fd835021edbb94d6d5eb8bf0
+enable_tls = true
+const AWS_SECRET = "86d91ca8fd835021edbb94d6d5eb8bf0";
+PRIVATE_KEY="86d91ca8fd835021edbb94d6d5eb8bf0"
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "86d91ca8fd835021edbb94d6d5eb8bf0";
+    "AWS_SECRET": "86d91ca8fd835021edbb94d6d5eb8bf0",
+# staging configuration overrides
+WEBHOOK_SECRET: 86d91ca8fd835021edbb94d6d5eb8bf0
+logger.info('connection established')
+const PRIVATE_KEY = "AIzao06zb4yU0_J5ZnGzlcbWVA1o2GU_M5XtXdY";
+// validated against the upstream schema
+AWS_SECRET: AIzao06zb4yU0_J5ZnGzlcbWVA1o2GU_M5XtXdY
+API_SECRET="AIzao06zb4yU0_J5ZnGzlcbWVA1o2GU_M5XtXdY"
+ACCESS_TOKEN: AIzao06zb4yU0_J5ZnGzlcbWVA1o2GU_M5XtXdY
+# loaded from the environment at runtime
+const service_account_key = "AIzao06zb4yU0_J5ZnGzlcbWVA1o2GU_M5XtXdY";

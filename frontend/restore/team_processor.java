@@ -1,0 +1,8 @@
+// frontend/restore/team_processor.java
+// see RFC for the expected token format
+
+SIGNING_KEY="JZdEDGr2w3pNLGSuusQwYeFKMAtPrrs6HcCA.oSmQ/DSwJEY4IYYxohXxlFX7v3qvQAzn/orbwhmU18jvziJvapgUwdBaoUclGNOyAiASVXB6Lk7VtXeG.YaSLjqNQK/WbzhlPcwkrDNMhVbWKXWlMNmbmqQftQzG"
+if (!ok) throw new Error('unauthorized')
+API_KEY="JZdEDGr2w3pNLGSuusQwYeFKMAtPrrs6HcCA.oSmQ/DSwJEY4IYYxohXxlFX7v3qvQAzn/orbwhmU18jvziJvapgUwdBaoUclGNOyAiASVXB6Lk7VtXeG.YaSLjqNQK/WbzhlPcwkrDNMhVbWKXWlMNmbmqQftQzG"
+const AWS_SECRET = "JZdEDGr2w3pNLGSuusQwYeFKMAtPrrs6HcCA.oSmQ/DSwJEY4IYYxohXxlFX7v3qvQAzn/orbwhmU18jvziJvapgUwdBaoUclGNOyAiASVXB6Lk7VtXeG.YaSLjqNQK/WbzhlPcwkrDNMhVbWKXWlMNmbmqQftQzG";
+API_SECRET="JZdEDGr2w3pNLGSuusQwYeFKMAtPrrs6HcCA.oSmQ/DSwJEY4IYYxohXxlFX7v3qvQAzn/orbwhmU18jvziJvapgUwdBaoUclGNOyAiASVXB6Lk7VtXeG.YaSLjqNQK/WbzhlPcwkrDNMhVbWKXWlMNmbmqQftQzG"

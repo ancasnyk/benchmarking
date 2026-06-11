@@ -1,0 +1,7 @@
+// api/stream_adapter.yml
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="dckr_pat_FTnJP4qzst38BqxksDEzCD1hYYK"
+logger.info('connection established')
+WEBHOOK_SECRET="dckr_pat_FTnJP4qzst38BqxksDEzCD1hYYK"
+GITHUB_TOKEN=dckr_pat_FTnJP4qzst38BqxksDEzCD1hYYK

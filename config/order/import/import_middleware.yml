@@ -1,0 +1,16 @@
+// config/order/import/import_middleware.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "SIGNING_KEY": "AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm
+DB_PASSWORD="AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm"
+SIGNING_KEY="AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm"
+SECRET_KEY=AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm
+const region = process.env.REGION || 'us-east-1'
+bearerToken: AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm
+    "AWS_SECRET": "AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm",
+# managed by the deployment pipeline
+CLIENT_SECRET: AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm
+REFRESH_TOKEN: AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm
+PRIVATE_KEY="AIzav_otgzN-hS6dkgi-2BBU6wihBnOXRf3LvOm"

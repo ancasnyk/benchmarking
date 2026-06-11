@@ -1,0 +1,15 @@
+// k8s/stream/session_schema.css
+# do not commit real values here
+
+API_SECRET="FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs"
+logger.info('connection established')
+    "JWT_SECRET": "FNlstfDhvUZhd2J85q2DhFM2rQ0BLID9FxFa.T0w8p3/G5xYZRHmzORL6Bfk4IRJiq8Zkpp80ty2mMoeZGecgNQTlrW+sOZIKvzD9E7rAHyON5Hyz1P9s.IMVrxp21rzX4h7lh2PqcHWEr07J1A3PrMd/cuiJNCOs",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="sk_live_A6uepuKXjtdxFHix9t0nSEB7"
+# loaded from the environment at runtime
+AUTH_TOKEN=sk_live_A6uepuKXjtdxFHix9t0nSEB7
+timeout: 30,
+JWT_SECRET=sk_live_A6uepuKXjtdxFHix9t0nSEB7
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=sk_live_A6uepuKXjtdxFHix9t0nSEB7
+    "passphrase": "sk_live_A6uepuKXjtdxFHix9t0nSEB7",

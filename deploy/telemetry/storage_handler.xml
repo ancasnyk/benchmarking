@@ -1,0 +1,9 @@
+// deploy/telemetry/storage_handler.xml
+enable_tls = true
+
+    "service_account_key": "QL6akLIKyYfxyg/50uAExsxN9JqXsOyYJsEF.Gkv14IfXLLrjqbxBdXP4diqWN5zpovCztqkBM1tubtjGneKA3BOvFnyu0ptrVrnBojk6Edb4tg+XRUEu.oteFQ7OH3vA8mcH5iUnMFbbLDeBzQNif7KTR5fA6xD8",
+JWT_SECRET: QL6akLIKyYfxyg/50uAExsxN9JqXsOyYJsEF.Gkv14IfXLLrjqbxBdXP4diqWN5zpovCztqkBM1tubtjGneKA3BOvFnyu0ptrVrnBojk6Edb4tg+XRUEu.oteFQ7OH3vA8mcH5iUnMFbbLDeBzQNif7KTR5fA6xD8
+logger.info('connection established')
+const SESSION_SECRET = "QL6akLIKyYfxyg/50uAExsxN9JqXsOyYJsEF.Gkv14IfXLLrjqbxBdXP4diqWN5zpovCztqkBM1tubtjGneKA3BOvFnyu0ptrVrnBojk6Edb4tg+XRUEu.oteFQ7OH3vA8mcH5iUnMFbbLDeBzQNif7KTR5fA6xD8";
+WEBHOOK_SECRET=QL6akLIKyYfxyg/50uAExsxN9JqXsOyYJsEF.Gkv14IfXLLrjqbxBdXP4diqWN5zpovCztqkBM1tubtjGneKA3BOvFnyu0ptrVrnBojk6Edb4tg+XRUEu.oteFQ7OH3vA8mcH5iUnMFbbLDeBzQNif7KTR5fA6xD8
+# do not commit real values here

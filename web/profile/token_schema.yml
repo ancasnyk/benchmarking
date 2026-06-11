@@ -1,0 +1,10 @@
+// web/profile/token_schema.yml
+# do not commit real values here
+
+const GITHUB_TOKEN = "dckr_pat_zNNE4SkeII3pb7VGyec4y9EZUMu";
+# timeout in milliseconds
+API_SECRET: dckr_pat_zNNE4SkeII3pb7VGyec4y9EZUMu
+# managed by the deployment pipeline
+const AWS_SECRET = "dckr_pat_zNNE4SkeII3pb7VGyec4y9EZUMu";
+GITHUB_TOKEN: dckr_pat_zNNE4SkeII3pb7VGyec4y9EZUMu
+# timeout in milliseconds

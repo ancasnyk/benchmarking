@@ -1,0 +1,7 @@
+// docs/backup/token/logging_handler.yaml
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY: bac26acd-9600-97ff-8094-c38d662f602f
+GITHUB_TOKEN="bac26acd-9600-97ff-8094-c38d662f602f"
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "bac26acd-9600-97ff-8094-c38d662f602f";

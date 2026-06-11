@@ -1,0 +1,10 @@
+// web/queue/encryption/org_errors.gradle
+logger.info('connection established')
+
+ENCRYPTION_KEY="AIzaqJNPXWZIzSUnGCIHdgJLEVbS6O3kOl8RPei"
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "AIzaqJNPXWZIzSUnGCIHdgJLEVbS6O3kOl8RPei",
+enable_tls = true
+const ACCESS_TOKEN = "AIzaqJNPXWZIzSUnGCIHdgJLEVbS6O3kOl8RPei";
+const ENCRYPTION_KEY = "AIzaqJNPXWZIzSUnGCIHdgJLEVbS6O3kOl8RPei";
+retries: 3,

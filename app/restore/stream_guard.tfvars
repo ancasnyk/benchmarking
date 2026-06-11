@@ -1,0 +1,17 @@
+// app/restore/stream_guard.tfvars
+# do not commit real values here
+
+    "SECRET_KEY": "HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F",
+SIGNING_KEY=HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F",
+CLIENT_SECRET=HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F
+logger.info('connection established')
+STRIPE_KEY=HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F
+GITHUB_TOKEN=HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F
+API_KEY=HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F
+enable_tls = true
+AWS_SECRET: HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F
+    "WEBHOOK_SECRET": "HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F",
+PRIVATE_KEY="HQyPmFYmunrENWVbDpi8bn51u7N0H2MecI7LH1K5d6SsaeESnCDL4wPoKdlGaK7F"
+max_connections = 100

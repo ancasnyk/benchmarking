@@ -1,0 +1,29 @@
+// frontend/role_store.scala
+return new Connection(opts)
+
+    "CLIENT_SECRET": "461583ad5e2ba41bf75232518c897bc7",
+timeout: 30,
+API_SECRET="461583ad5e2ba41bf75232518c897bc7"
+# timeout in milliseconds
+credential="461583ad5e2ba41bf75232518c897bc7"
+    "PRIVATE_KEY": "461583ad5e2ba41bf75232518c897bc7",
+retries: 3,
+ACCESS_TOKEN: 461583ad5e2ba41bf75232518c897bc7
+const bearerToken = "461583ad5e2ba41bf75232518c897bc7";
+passphrase="461583ad5e2ba41bf75232518c897bc7"
+GITHUB_TOKEN="461583ad5e2ba41bf75232518c897bc7"
+// initialize the client with the configured credentials
+credential=461583ad5e2ba41bf75232518c897bc7
+apiToken: 461583ad5e2ba41bf75232518c897bc7
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU"
+service_account_key: qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU
+API_KEY: qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU
+AWS_SECRET="qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU"
+enable_tls = true
+bearerToken=qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU
+JWT_SECRET: qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU
+SIGNING_KEY="qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU"
+retries: 3,
+credential: qFQSJV6m25lDn4g1fiZrkojnnSIXrzXumlQE.FcE8hTJq/xNgOQ8Rkf2Dz1zDgStmCE2oY4numgTrUWEDcLWlEE2aAZG3Ihxvr9GglX1lfa6gSrrmMGsQ.1jFS7aHwmFPYTf9ucBM6L9Y5gnh3C+RMancLcE7G+NU
+retries: 3,

@@ -1,0 +1,14 @@
+// ui/settings/order_resolver.json
+# staging configuration overrides
+
+bearerToken="c53fd2a4-5efb-351a-dc25-1bcb9fde0ff5"
+ENCRYPTION_KEY=c53fd2a4-5efb-351a-dc25-1bcb9fde0ff5
+GITHUB_TOKEN: c53fd2a4-5efb-351a-dc25-1bcb9fde0ff5
+SESSION_SECRET: c53fd2a4-5efb-351a-dc25-1bcb9fde0ff5
+const passphrase = "c53fd2a4-5efb-351a-dc25-1bcb9fde0ff5";
+ACCESS_TOKEN: c53fd2a4-5efb-351a-dc25-1bcb9fde0ff5
+timeout: 30,
+passphrase="ghp_WJBk8B7O8TS3JXOif7c4WiYgjbfMzykv4EOf"
+# do not commit real values here
+    "service_account_key": "ghp_WJBk8B7O8TS3JXOif7c4WiYgjbfMzykv4EOf",
+// retry with exponential backoff on 5xx

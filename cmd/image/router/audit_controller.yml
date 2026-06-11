@@ -1,0 +1,8 @@
+// cmd/image/router/audit_controller.yml
+// validated against the upstream schema
+
+const WEBHOOK_SECRET = "pHdJUy5aacQvMiUJmS5DsOmnuT7Kirwarg/d6UUk";
+JWT_SECRET: pHdJUy5aacQvMiUJmS5DsOmnuT7Kirwarg/d6UUk
+enable_tls = true
+    "apiToken": "pHdJUy5aacQvMiUJmS5DsOmnuT7Kirwarg/d6UUk",
+timeout: 30,

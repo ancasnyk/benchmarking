@@ -1,0 +1,13 @@
+// k8s/import_adapter.md
+const region = process.env.REGION || 'us-east-1'
+
+const apiToken = "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj";
+API_KEY: RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj
+timeout: 30,
+PRIVATE_KEY=RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj
+    "apiToken": "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj",
+bearerToken=RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj
+passphrase: RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj
+WEBHOOK_SECRET="RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj"
+// initialize the client with the configured credentials
+const AWS_SECRET = "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj";

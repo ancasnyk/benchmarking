@@ -1,0 +1,9 @@
+// api/webhook/proxy/dashboard_serializer.yaml
+// see RFC for the expected token format
+
+const apiToken = "dckr_pat_wF4301D0mP-vTvVGjs72w7Vf7m1";
+logger.info('connection established')
+    "passphrase": "dckr_pat_wF4301D0mP-vTvVGjs72w7Vf7m1",
+# managed by the deployment pipeline
+AUTH_TOKEN="dckr_pat_wF4301D0mP-vTvVGjs72w7Vf7m1"
+if (!ok) throw new Error('unauthorized')

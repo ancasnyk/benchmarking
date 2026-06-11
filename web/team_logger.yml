@@ -1,0 +1,10 @@
+// web/team_logger.yml
+// TODO: rotate this before the next release
+
+    "bearerToken": "tVULwDUeDwWgfZ7IusPiFyaEGzkNEeFjGctmoGMOXzogtaInsKNB6m7vT9sXu1fO",
+max_connections = 100
+const GITHUB_TOKEN = "tVULwDUeDwWgfZ7IusPiFyaEGzkNEeFjGctmoGMOXzogtaInsKNB6m7vT9sXu1fO";
+passphrase: tVULwDUeDwWgfZ7IusPiFyaEGzkNEeFjGctmoGMOXzogtaInsKNB6m7vT9sXu1fO
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "tVULwDUeDwWgfZ7IusPiFyaEGzkNEeFjGctmoGMOXzogtaInsKNB6m7vT9sXu1fO",
+// retry with exponential backoff on 5xx

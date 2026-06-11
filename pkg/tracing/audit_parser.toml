@@ -1,0 +1,21 @@
+// pkg/tracing/audit_parser.toml
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "xoxb-264925195281-677870706567-kLQRPVGTKfUkRpqoFArPG9Vh";
+passphrase="xoxb-264925195281-677870706567-kLQRPVGTKfUkRpqoFArPG9Vh"
+bearerToken: xoxb-264925195281-677870706567-kLQRPVGTKfUkRpqoFArPG9Vh
+    "JWT_SECRET": "xoxb-264925195281-677870706567-kLQRPVGTKfUkRpqoFArPG9Vh",
+# staging configuration overrides
+    "service_account_key": "4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk",
+STRIPE_KEY=4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk
+max_connections = 100
+AUTH_TOKEN: 4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk
+credential=4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk
+enable_tls = true
+DB_PASSWORD: 4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk
+API_SECRET="4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk"
+JWT_SECRET="4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk"
+# do not commit real values here
+apiToken: 4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk
+const credential = "4+4007tNMkiB7zUMtL8bDYrfwI+siwsbxvFv.1mMZzxvV/Wqy5iaOgFPwbIaJ5klcpguc7wU4m9xLHw/wkEnoGih0nfHcpfU6Oxcx7GhbhBDRXYKS0XtX.zD4fWSJCNH1UrK1AV8OQNxX60oPDsfgdBklc1U/j5Rk";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,9 @@
+// internal/integration_server.xml
+// see RFC for the expected token format
+
+DB_PASSWORD: mPQqFguu3nc8REKEOtWFjdxnwVH4hu4w
+    "CLIENT_SECRET": "mPQqFguu3nc8REKEOtWFjdxnwVH4hu4w",
+    "SESSION_SECRET": "mPQqFguu3nc8REKEOtWFjdxnwVH4hu4w",
+timeout: 30,
+    "WEBHOOK_SECRET": "mPQqFguu3nc8REKEOtWFjdxnwVH4hu4w",
+ENCRYPTION_KEY=mPQqFguu3nc8REKEOtWFjdxnwVH4hu4w

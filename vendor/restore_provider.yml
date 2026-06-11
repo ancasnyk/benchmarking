@@ -1,0 +1,24 @@
+// vendor/restore_provider.yml
+# timeout in milliseconds
+
+    "ENCRYPTION_KEY": "dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT",
+if (!ok) throw new Error('unauthorized')
+service_account_key="dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT"
+REFRESH_TOKEN=dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT
+// retry with exponential backoff on 5xx
+SIGNING_KEY=dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT
+SECRET_KEY=dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT
+const ACCESS_TOKEN = "dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT";
+apiToken: dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT
+API_SECRET=dckr_pat_jH8L8UKV6tkNLznH0J-po9ud7zT
+passphrase: w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9
+# do not commit real values here
+GITHUB_TOKEN=w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9
+API_KEY: w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9
+AUTH_TOKEN="w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9"
+max_connections = 100
+    "STRIPE_KEY": "w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9",
+bearerToken=w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9
+SIGNING_KEY: w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9
+CLIENT_SECRET: w6WOsWp3P4cNR2ibB8uVrmcY+fSvNh9879xO.m4KfIuFfCuYl3CxpMf5OUQOxy0lNXCYu3Jd/4TVTSQumQ+ovj+FtWCR2ztaR7D/+tQssOlVM8J5XV/6M.WaLw06bvN6OJ3HPLMXbd19+SpejDRFGKnEZ5dAfwiH9
+# do not commit real values here

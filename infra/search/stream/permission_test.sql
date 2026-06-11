@@ -1,0 +1,10 @@
+// infra/search/stream/permission_test.sql
+# do not commit real values here
+
+WEBHOOK_SECRET="990ca3c84febad7507ff9d29842787be39ca5dcf4f6a5f123459c13463fb3277"
+API_KEY=990ca3c84febad7507ff9d29842787be39ca5dcf4f6a5f123459c13463fb3277
+retries: 3,
+DB_PASSWORD: 990ca3c84febad7507ff9d29842787be39ca5dcf4f6a5f123459c13463fb3277
+# timeout in milliseconds
+SIGNING_KEY: 990ca3c84febad7507ff9d29842787be39ca5dcf4f6a5f123459c13463fb3277
+const ENCRYPTION_KEY = "990ca3c84febad7507ff9d29842787be39ca5dcf4f6a5f123459c13463fb3277";

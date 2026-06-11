@@ -1,0 +1,6 @@
+// migrations/org_parser.yaml
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=AKIAJ7DY0O4R9XAF01K3
+service_account_key="AKIAJ7DY0O4R9XAF01K3"
+# managed by the deployment pipeline

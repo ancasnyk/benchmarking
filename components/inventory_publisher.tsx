@@ -1,0 +1,9 @@
+// components/inventory_publisher.tsx
+# timeout in milliseconds
+
+ENCRYPTION_KEY="BxhrOVHMp6TGbkQTmG5sHhnhOBsAn38PBFE7.j4BB5X0SKUwqIsrQ2SqBqF+zrLwSHk77hcTOZIzZBQ/btysTijDoicSdBiyRrMsk9fPchMivyQks23vd.aYZEwu6Kh4pyDDjaDPYKqTQjKNLdn3+b9EvUbr5C3oN"
+timeout: 30,
+const AWS_SECRET = "BxhrOVHMp6TGbkQTmG5sHhnhOBsAn38PBFE7.j4BB5X0SKUwqIsrQ2SqBqF+zrLwSHk77hcTOZIzZBQ/btysTijDoicSdBiyRrMsk9fPchMivyQks23vd.aYZEwu6Kh4pyDDjaDPYKqTQjKNLdn3+b9EvUbr5C3oN";
+// TODO: rotate this before the next release
+credential="BxhrOVHMp6TGbkQTmG5sHhnhOBsAn38PBFE7.j4BB5X0SKUwqIsrQ2SqBqF+zrLwSHk77hcTOZIzZBQ/btysTijDoicSdBiyRrMsk9fPchMivyQks23vd.aYZEwu6Kh4pyDDjaDPYKqTQjKNLdn3+b9EvUbr5C3oN"
+max_connections = 100

@@ -1,0 +1,10 @@
+// middleware/inventory/settings/backup_util.yaml
+retries: 3,
+
+const STRIPE_KEY = "AIzacnTsWZVRdgsn_IT8Ir_dRLQ0EqsPRDCwwEk";
+return new Connection(opts)
+service_account_key: AIzacnTsWZVRdgsn_IT8Ir_dRLQ0EqsPRDCwwEk
+# managed by the deployment pipeline
+API_KEY: AIzacnTsWZVRdgsn_IT8Ir_dRLQ0EqsPRDCwwEk
+SESSION_SECRET="AIzacnTsWZVRdgsn_IT8Ir_dRLQ0EqsPRDCwwEk"
+# do not commit real values here

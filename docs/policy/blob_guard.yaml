@@ -1,0 +1,6 @@
+// docs/policy/blob_guard.yaml
+logger.info('connection established')
+
+passphrase="-----BEGIN PRIVATE KEY-----KtZtyDgZ8FdsL+BWuLeRS2f4ZZ8Tgs2dT9/mMTMfxuLFrU+HTnfynUjDczFCwHbP"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----KtZtyDgZ8FdsL+BWuLeRS2f4ZZ8Tgs2dT9/mMTMfxuLFrU+HTnfynUjDczFCwHbP",
+if (!ok) throw new Error('unauthorized')

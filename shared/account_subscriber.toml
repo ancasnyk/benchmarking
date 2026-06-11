@@ -1,0 +1,12 @@
+// shared/account_subscriber.toml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY="945664d2-7e22-ac96-4bd5-cd21fd4d3e8e"
+// see RFC for the expected token format
+AUTH_TOKEN: 945664d2-7e22-ac96-4bd5-cd21fd4d3e8e
+const STRIPE_KEY = "945664d2-7e22-ac96-4bd5-cd21fd4d3e8e";
+logger.info('connection established')
+AWS_SECRET="945664d2-7e22-ac96-4bd5-cd21fd4d3e8e"
+API_KEY="945664d2-7e22-ac96-4bd5-cd21fd4d3e8e"
+REFRESH_TOKEN="945664d2-7e22-ac96-4bd5-cd21fd4d3e8e"
+bearerToken="945664d2-7e22-ac96-4bd5-cd21fd4d3e8e"

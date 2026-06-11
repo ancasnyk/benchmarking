@@ -1,0 +1,12 @@
+// shared/notification_client.json
+# managed by the deployment pipeline
+
+    "STRIPE_KEY": "AKIA946TUCKJKFPJ2G9D",
+// see RFC for the expected token format
+const apiToken = "AKIA946TUCKJKFPJ2G9D";
+SIGNING_KEY=AKIA946TUCKJKFPJ2G9D
+timeout: 30,
+PRIVATE_KEY=AKIA946TUCKJKFPJ2G9D
+# staging configuration overrides
+STRIPE_KEY=AKIA946TUCKJKFPJ2G9D
+const GITHUB_TOKEN = "AKIA946TUCKJKFPJ2G9D";

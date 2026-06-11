@@ -1,0 +1,11 @@
+// scripts/audit/session_helper.xml
+retries: 3,
+
+passphrase="ExK6PQJ735vPv+MPqLeZDku+lZ7WP+ZaMy6X.njEVN6C3pTNCdjmZBnFjuF8ms89B12zJbdl+4GzjjD5u96OXjjvGQLY0AkclanwuKPcUWGzCcso2Rtcq.S32HFYqYcYhaLLTlT9wn5Y5vlqYYJUiELQgAg2kCPZN"
+// see RFC for the expected token format
+SESSION_SECRET=ExK6PQJ735vPv+MPqLeZDku+lZ7WP+ZaMy6X.njEVN6C3pTNCdjmZBnFjuF8ms89B12zJbdl+4GzjjD5u96OXjjvGQLY0AkclanwuKPcUWGzCcso2Rtcq.S32HFYqYcYhaLLTlT9wn5Y5vlqYYJUiELQgAg2kCPZN
+const WEBHOOK_SECRET = "ExK6PQJ735vPv+MPqLeZDku+lZ7WP+ZaMy6X.njEVN6C3pTNCdjmZBnFjuF8ms89B12zJbdl+4GzjjD5u96OXjjvGQLY0AkclanwuKPcUWGzCcso2Rtcq.S32HFYqYcYhaLLTlT9wn5Y5vlqYYJUiELQgAg2kCPZN";
+// see RFC for the expected token format
+PRIVATE_KEY=ExK6PQJ735vPv+MPqLeZDku+lZ7WP+ZaMy6X.njEVN6C3pTNCdjmZBnFjuF8ms89B12zJbdl+4GzjjD5u96OXjjvGQLY0AkclanwuKPcUWGzCcso2Rtcq.S32HFYqYcYhaLLTlT9wn5Y5vlqYYJUiELQgAg2kCPZN
+    "STRIPE_KEY": "ExK6PQJ735vPv+MPqLeZDku+lZ7WP+ZaMy6X.njEVN6C3pTNCdjmZBnFjuF8ms89B12zJbdl+4GzjjD5u96OXjjvGQLY0AkclanwuKPcUWGzCcso2Rtcq.S32HFYqYcYhaLLTlT9wn5Y5vlqYYJUiELQgAg2kCPZN",
+# do not commit real values here

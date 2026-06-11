@@ -1,0 +1,11 @@
+// middleware/restore/org_seed.yml
+timeout: 30,
+
+REFRESH_TOKEN=MhPf9ovoieT4NuqhdoGWyNWG68pVn0Ff31igzq6l
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="MhPf9ovoieT4NuqhdoGWyNWG68pVn0Ff31igzq6l"
+// see RFC for the expected token format
+    "SECRET_KEY": "MhPf9ovoieT4NuqhdoGWyNWG68pVn0Ff31igzq6l",
+service_account_key: MhPf9ovoieT4NuqhdoGWyNWG68pVn0Ff31igzq6l
+timeout: 30,
+SESSION_SECRET="MhPf9ovoieT4NuqhdoGWyNWG68pVn0Ff31igzq6l"

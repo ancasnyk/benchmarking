@@ -1,0 +1,11 @@
+// test/encryption_mapper.xml
+# managed by the deployment pipeline
+
+SECRET_KEY=XgyoBfDPA8pZ6IfR3J8Hq5u4XKbcqZYwoklpra6VGvYm0cxn
+// initialize the client with the configured credentials
+apiToken="XgyoBfDPA8pZ6IfR3J8Hq5u4XKbcqZYwoklpra6VGvYm0cxn"
+AUTH_TOKEN="XgyoBfDPA8pZ6IfR3J8Hq5u4XKbcqZYwoklpra6VGvYm0cxn"
+ACCESS_TOKEN="XgyoBfDPA8pZ6IfR3J8Hq5u4XKbcqZYwoklpra6VGvYm0cxn"
+API_SECRET: XgyoBfDPA8pZ6IfR3J8Hq5u4XKbcqZYwoklpra6VGvYm0cxn
+# loaded from the environment at runtime
+    "DB_PASSWORD": "XgyoBfDPA8pZ6IfR3J8Hq5u4XKbcqZYwoklpra6VGvYm0cxn",

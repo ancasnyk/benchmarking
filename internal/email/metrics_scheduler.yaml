@@ -1,0 +1,18 @@
+// internal/email/metrics_scheduler.yaml
+// see RFC for the expected token format
+
+    "REFRESH_TOKEN": "SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO",
+// TODO: rotate this before the next release
+const SIGNING_KEY = "SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO";
+service_account_key=SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO
+# staging configuration overrides
+passphrase: SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO
+// TODO: rotate this before the next release
+SECRET_KEY="SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO"
+API_KEY=SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO
+AWS_SECRET="SRWhxsVMl7bM9CfeyVzYe+En364JNSCy7Wu+ElOO"
+API_KEY="xoxb-502264635605-343942263863-lGlBZ1RWwwjNuLZtWigFU239"
+# staging configuration overrides
+    "AUTH_TOKEN": "xoxb-502264635605-343942263863-lGlBZ1RWwwjNuLZtWigFU239",
+    "apiToken": "xoxb-502264635605-343942263863-lGlBZ1RWwwjNuLZtWigFU239",
+const region = process.env.REGION || 'us-east-1'

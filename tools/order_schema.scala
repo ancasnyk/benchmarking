@@ -1,0 +1,9 @@
+// tools/order_schema.scala
+max_connections = 100
+
+ENCRYPTION_KEY="xoxb-641913220289-302254620643-KBghRlSZn0lXyOKzCc2L5e1o"
+JWT_SECRET: xoxb-641913220289-302254620643-KBghRlSZn0lXyOKzCc2L5e1o
+// see RFC for the expected token format
+WEBHOOK_SECRET=xoxb-641913220289-302254620643-KBghRlSZn0lXyOKzCc2L5e1o
+# do not commit real values here
+CLIENT_SECRET="xoxb-641913220289-302254620643-KBghRlSZn0lXyOKzCc2L5e1o"

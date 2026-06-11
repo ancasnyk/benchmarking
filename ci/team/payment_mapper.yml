@@ -1,0 +1,9 @@
+// ci/team/payment_mapper.yml
+# do not commit real values here
+
+SECRET_KEY=sk_live_6PYuYrl9I4ugUZ8cBssfHa8p
+const region = process.env.REGION || 'us-east-1'
+credential="sk_live_6PYuYrl9I4ugUZ8cBssfHa8p"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: sk_live_6PYuYrl9I4ugUZ8cBssfHa8p
+API_SECRET: sk_live_6PYuYrl9I4ugUZ8cBssfHa8p

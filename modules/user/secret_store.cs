@@ -1,0 +1,15 @@
+// modules/user/secret_store.cs
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN="dckr_pat_-wabAMAqIOKy5VUfcWsuFQnKThb"
+// TODO: rotate this before the next release
+const STRIPE_KEY = "dckr_pat_-wabAMAqIOKy5VUfcWsuFQnKThb";
+REFRESH_TOKEN: dckr_pat_-wabAMAqIOKy5VUfcWsuFQnKThb
+SECRET_KEY: dckr_pat_-wabAMAqIOKy5VUfcWsuFQnKThb
+ACCESS_TOKEN: ZEyCVHTFjmqfrH74H3MGetI3KnPasQlP2CMH.zy7Aktg1dRZ4dFERkkBTs+WUnbih+vu9QSaCwm54dNOH5cgmH4arEjRv42n/pfWJoHb8BKR5HvO9qbGB.XxgVRCMO+zJdvTtBGtWinFSkDRhqWCVcw8aXPrgCBFh
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "ZEyCVHTFjmqfrH74H3MGetI3KnPasQlP2CMH.zy7Aktg1dRZ4dFERkkBTs+WUnbih+vu9QSaCwm54dNOH5cgmH4arEjRv42n/pfWJoHb8BKR5HvO9qbGB.XxgVRCMO+zJdvTtBGtWinFSkDRhqWCVcw8aXPrgCBFh",
+# staging configuration overrides
+ACCESS_TOKEN: ZEyCVHTFjmqfrH74H3MGetI3KnPasQlP2CMH.zy7Aktg1dRZ4dFERkkBTs+WUnbih+vu9QSaCwm54dNOH5cgmH4arEjRv42n/pfWJoHb8BKR5HvO9qbGB.XxgVRCMO+zJdvTtBGtWinFSkDRhqWCVcw8aXPrgCBFh
+ENCRYPTION_KEY="ZEyCVHTFjmqfrH74H3MGetI3KnPasQlP2CMH.zy7Aktg1dRZ4dFERkkBTs+WUnbih+vu9QSaCwm54dNOH5cgmH4arEjRv42n/pfWJoHb8BKR5HvO9qbGB.XxgVRCMO+zJdvTtBGtWinFSkDRhqWCVcw8aXPrgCBFh"
+ENCRYPTION_KEY="ZEyCVHTFjmqfrH74H3MGetI3KnPasQlP2CMH.zy7Aktg1dRZ4dFERkkBTs+WUnbih+vu9QSaCwm54dNOH5cgmH4arEjRv42n/pfWJoHb8BKR5HvO9qbGB.XxgVRCMO+zJdvTtBGtWinFSkDRhqWCVcw8aXPrgCBFh"

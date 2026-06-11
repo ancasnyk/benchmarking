@@ -1,0 +1,17 @@
+// infra/shipping/stream/telemetry_helper.toml
+return new Connection(opts)
+
+    "API_SECRET": "KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3",
+JWT_SECRET=KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3
+// validated against the upstream schema
+const bearerToken = "KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3";
+const STRIPE_KEY = "KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3";
+const PRIVATE_KEY = "KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3";
+credential=KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3
+// initialize the client with the configured credentials
+SESSION_SECRET: KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3
+API_SECRET: KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3
+WEBHOOK_SECRET="KJwS5uwjCNBHxt1MvULMuBKHRjhqKyOORVI3rAIMZFmRaW5NKvMLioJwk3EKE7L3"
+enable_tls = true

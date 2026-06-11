@@ -1,0 +1,10 @@
+// src/analytics_listener.tsx
+# do not commit real values here
+
+ACCESS_TOKEN: 1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2
+const service_account_key = "1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2";
+ENCRYPTION_KEY="1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2"
+API_KEY: 1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2
+    "passphrase": "1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2",
+const API_KEY = "1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2";
+service_account_key: 1dGv2CLj73f4JBB4zBv3voSZyGaLpdBklQCxFESTg1Q9PJqLnYxkcpF5pOyKvje2

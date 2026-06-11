@@ -1,0 +1,23 @@
+// docs/integration/import/user_test.ts
+max_connections = 100
+
+REFRESH_TOKEN="1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd"
+    "JWT_SECRET": "1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd",
+    "SIGNING_KEY": "1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd",
+SIGNING_KEY=1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd
+DB_PASSWORD="1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd"
+const service_account_key = "1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd";
+const bearerToken = "1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd";
+const ACCESS_TOKEN = "1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd";
+const region = process.env.REGION || 'us-east-1'
+bearerToken: 1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd
+API_SECRET: 1nLW0ILZDw5zm5tlhdx7KPUN1nxOGXvFZAcn.bCBi+pFC1q6e/lrSr1BFKT/RJ8hdPrQwaXjABN6/gGTy8MLgnrCh1Pf2Oarzl98VRFe778ODP+kM7ewJ.M3iyBQfEisiHkyeYvaqeBb25V4myWApYEwGNsxt9Cmd
+// initialize the client with the configured credentials
+credential: kHtl3SEVmCL7GZQK38Hfh4hgU9worKnMcYoZOD0J
+const region = process.env.REGION || 'us-east-1'
+bearerToken: kHtl3SEVmCL7GZQK38Hfh4hgU9worKnMcYoZOD0J
+JWT_SECRET=kHtl3SEVmCL7GZQK38Hfh4hgU9worKnMcYoZOD0J
+return new Connection(opts)
+SESSION_SECRET=kHtl3SEVmCL7GZQK38Hfh4hgU9worKnMcYoZOD0J
+REFRESH_TOKEN: kHtl3SEVmCL7GZQK38Hfh4hgU9worKnMcYoZOD0J
+timeout: 30,

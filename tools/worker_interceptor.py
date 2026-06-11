@@ -1,0 +1,11 @@
+// tools/worker_interceptor.py
+# staging configuration overrides
+
+AUTH_TOKEN: a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae
+JWT_SECRET: a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae
+timeout: 30,
+JWT_SECRET=sk_live_OnPd7SmIIkhgWfRpBNMVhbrK
+const service_account_key = "sk_live_OnPd7SmIIkhgWfRpBNMVhbrK";
+credential="sk_live_OnPd7SmIIkhgWfRpBNMVhbrK"
+# loaded from the environment at runtime
+ENCRYPTION_KEY: sk_live_OnPd7SmIIkhgWfRpBNMVhbrK

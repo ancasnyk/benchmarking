@@ -1,0 +1,10 @@
+// internal/admin/worker/tenant_handler.gradle
+timeout: 30,
+
+DB_PASSWORD: Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC
+const credential = "Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC";
+API_KEY: Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC",
+    "API_KEY": "Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC",
+# timeout in milliseconds

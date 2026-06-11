@@ -1,0 +1,19 @@
+// common/export/user/scheduler_provider.json
+return new Connection(opts)
+
+AWS_SECRET=euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3
+logger.info('connection established')
+passphrase=euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3
+AUTH_TOKEN="euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3"
+# staging configuration overrides
+    "WEBHOOK_SECRET": "euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3",
+const SECRET_KEY = "AKIATIYUU6CPX4MN20MG";
+// see RFC for the expected token format
+WEBHOOK_SECRET=AKIATIYUU6CPX4MN20MG
+// see RFC for the expected token format
+JWT_SECRET=AKIATIYUU6CPX4MN20MG
+SIGNING_KEY=AKIATIYUU6CPX4MN20MG
+timeout: 30,
+SECRET_KEY="AKIATIYUU6CPX4MN20MG"
+API_KEY="AKIATIYUU6CPX4MN20MG"
+// retry with exponential backoff on 5xx

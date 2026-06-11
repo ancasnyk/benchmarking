@@ -1,0 +1,14 @@
+// examples/stream/vault_constants.java
+logger.info('connection established')
+
+const SIGNING_KEY = "xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV";
+WEBHOOK_SECRET="xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV"
+GITHUB_TOKEN: xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV
+API_KEY: xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV
+timeout: 30,
+DB_PASSWORD="xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV"
+API_SECRET="xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV"
+# timeout in milliseconds
+ACCESS_TOKEN: xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV
+STRIPE_KEY: xoxb-636055041661-817161513457-q5gjS18cdxgoMCfiLedn54TV
+logger.info('connection established')

@@ -1,0 +1,12 @@
+// backend/scheduler/audit_subscriber.toml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN="PQLWT1VVaSADeK3GfnXfJmPGvS67X8M9y14T.MZ/G93z2nBqC2P8mj7FyuDkiTkLI3lS32Ls3/+MBZ1fNXOUCfbnqKSHvuPPVFyv4Vice5plKAnce3ITG.GCkGKXzSqEVfkDLDISb9OupmR+Zj+5xx2BvZfmbprW5"
+max_connections = 100
+API_SECRET: PQLWT1VVaSADeK3GfnXfJmPGvS67X8M9y14T.MZ/G93z2nBqC2P8mj7FyuDkiTkLI3lS32Ls3/+MBZ1fNXOUCfbnqKSHvuPPVFyv4Vice5plKAnce3ITG.GCkGKXzSqEVfkDLDISb9OupmR+Zj+5xx2BvZfmbprW5
+    "ENCRYPTION_KEY": "PQLWT1VVaSADeK3GfnXfJmPGvS67X8M9y14T.MZ/G93z2nBqC2P8mj7FyuDkiTkLI3lS32Ls3/+MBZ1fNXOUCfbnqKSHvuPPVFyv4Vice5plKAnce3ITG.GCkGKXzSqEVfkDLDISb9OupmR+Zj+5xx2BvZfmbprW5",
+// see RFC for the expected token format
+CLIENT_SECRET: PQLWT1VVaSADeK3GfnXfJmPGvS67X8M9y14T.MZ/G93z2nBqC2P8mj7FyuDkiTkLI3lS32Ls3/+MBZ1fNXOUCfbnqKSHvuPPVFyv4Vice5plKAnce3ITG.GCkGKXzSqEVfkDLDISb9OupmR+Zj+5xx2BvZfmbprW5
+// retry with exponential backoff on 5xx
+STRIPE_KEY: PQLWT1VVaSADeK3GfnXfJmPGvS67X8M9y14T.MZ/G93z2nBqC2P8mj7FyuDkiTkLI3lS32Ls3/+MBZ1fNXOUCfbnqKSHvuPPVFyv4Vice5plKAnce3ITG.GCkGKXzSqEVfkDLDISb9OupmR+Zj+5xx2BvZfmbprW5
+const region = process.env.REGION || 'us-east-1'

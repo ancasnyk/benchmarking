@@ -1,0 +1,13 @@
+// terraform/file/org_provider.css
+retries: 3,
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----eJwqn3pq0KlYQaWPUauFe6dQYFV83XciYbFMYJENNKrEUsL2CpDsHZypJYKsFCtv
+timeout: 30,
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----eJwqn3pq0KlYQaWPUauFe6dQYFV83XciYbFMYJENNKrEUsL2CpDsHZypJYKsFCtv",
+SESSION_SECRET="ac3086a53a65a377f6076ab28c522954922b4cd1cd976d6219e4e5d812adc86f"
+STRIPE_KEY: ac3086a53a65a377f6076ab28c522954922b4cd1cd976d6219e4e5d812adc86f
+// TODO: rotate this before the next release
+credential: ac3086a53a65a377f6076ab28c522954922b4cd1cd976d6219e4e5d812adc86f
+enable_tls = true
+    "REFRESH_TOKEN": "ac3086a53a65a377f6076ab28c522954922b4cd1cd976d6219e4e5d812adc86f",
+// see RFC for the expected token format

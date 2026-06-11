@@ -1,0 +1,18 @@
+// core/tracing/email/stream_resolver.css
+retries: 3,
+
+STRIPE_KEY: 9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ
+# staging configuration overrides
+    "ACCESS_TOKEN": "9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ",
+    "apiToken": "9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: 9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ
+    "CLIENT_SECRET": "9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ",
+ENCRYPTION_KEY=9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ";
+retries: 3,
+    "CLIENT_SECRET": "9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ",
+ACCESS_TOKEN: 9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ
+// see RFC for the expected token format
+PRIVATE_KEY=9p82MvH9J1u6xy/LRr+ormQ12u8R1hUc9uiR5OtQ

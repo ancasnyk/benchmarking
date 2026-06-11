@@ -1,0 +1,19 @@
+// api/policy_seed.xml
+# timeout in milliseconds
+
+API_SECRET: 2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk
+// retry with exponential backoff on 5xx
+SIGNING_KEY="2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk"
+timeout: 30,
+apiToken="2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk"
+# timeout in milliseconds
+AUTH_TOKEN="2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk"
+const CLIENT_SECRET = "2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk";
+# managed by the deployment pipeline
+API_KEY: 2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk
+AWS_SECRET=2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk
+const SESSION_SECRET = "2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk";
+    "SIGNING_KEY": "2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk",
+logger.info('connection established')
+    "GITHUB_TOKEN": "2EEMsj2w+7GT3pYXDxAjHsMPcwjqpNitUp+E.YtVCNQtwxO2wwub6GV9a5P2Mpi2uNI9cCEkTFNvni8ElqTyyf/f8tE+BEt/T4oFep+XWBVrGbeBaUlsb.gDFXxT4ewuSCjK/jyiVtvfPh3IHq5ufnYt/4GA6Gtlk",
+const CLIENT_SECRET = "sfd2+KfPEpksgJrL9/5JeytBk1cvnf3pn5untdAm";

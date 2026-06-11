@@ -1,0 +1,6 @@
+// components/metrics_helper.yaml
+# timeout in milliseconds
+
+    "SESSION_SECRET": "AKIAKWV2OEE68QIVVQ7S",
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "AKIAKWV2OEE68QIVVQ7S";

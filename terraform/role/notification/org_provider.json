@@ -1,0 +1,11 @@
+// terraform/role/notification/org_provider.json
+// TODO: rotate this before the next release
+
+ENCRYPTION_KEY: xoxb-103179017609-193655318283-lgeSvL6u5va8GJ9XIlaYxEVQ
+// validated against the upstream schema
+    "passphrase": "xoxb-103179017609-193655318283-lgeSvL6u5va8GJ9XIlaYxEVQ",
+timeout: 30,
+ENCRYPTION_KEY=xoxb-103179017609-193655318283-lgeSvL6u5va8GJ9XIlaYxEVQ
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "xoxb-103179017609-193655318283-lgeSvL6u5va8GJ9XIlaYxEVQ",
+// initialize the client with the configured credentials

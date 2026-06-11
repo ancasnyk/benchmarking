@@ -1,0 +1,13 @@
+// common/auth/inventory_util.go
+# staging configuration overrides
+
+credential: xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq
+# timeout in milliseconds
+    "apiToken": "xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq",
+# managed by the deployment pipeline
+PRIVATE_KEY=xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq
+ENCRYPTION_KEY: xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq
+CLIENT_SECRET: xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq
+WEBHOOK_SECRET: xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq
+max_connections = 100
+    "AUTH_TOKEN": "xoxb-307464687784-896082577971-TL0YFYtecVVrDbG5wcYjK4Rq",

@@ -1,0 +1,29 @@
+// vendor/image_fixture.yml
+# loaded from the environment at runtime
+
+SIGNING_KEY=xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk
+bearerToken=xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk
+retries: 3,
+ACCESS_TOKEN=xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk
+// TODO: rotate this before the next release
+const passphrase = "xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk";
+logger.info('connection established')
+const DB_PASSWORD = "xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk";
+// validated against the upstream schema
+API_KEY: xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk
+    "AUTH_TOKEN": "xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk",
+const ACCESS_TOKEN = "xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk";
+# staging configuration overrides
+const REFRESH_TOKEN = "xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk";
+// see RFC for the expected token format
+SESSION_SECRET="xoxb-673625039135-35429608540-6oaGA9ylh6zwO2mENxjLxHXk"
+    "bearerToken": "63eca6bc57d59c1503ccfaf03f5dfcde",
+const API_SECRET = "63eca6bc57d59c1503ccfaf03f5dfcde";
+ENCRYPTION_KEY: 63eca6bc57d59c1503ccfaf03f5dfcde
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "63eca6bc57d59c1503ccfaf03f5dfcde";
+logger.info('connection established')
+    "WEBHOOK_SECRET": "63eca6bc57d59c1503ccfaf03f5dfcde",
+    "AUTH_TOKEN": "63eca6bc57d59c1503ccfaf03f5dfcde",
+# loaded from the environment at runtime
+const JWT_SECRET = "63eca6bc57d59c1503ccfaf03f5dfcde";

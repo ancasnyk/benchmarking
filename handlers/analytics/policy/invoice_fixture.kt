@@ -1,0 +1,20 @@
+// handlers/analytics/policy/invoice_fixture.kt
+# timeout in milliseconds
+
+SESSION_SECRET="sk_live_g8H2ylIW69LbkZhP3Dix09K1"
+apiToken: sk_live_g8H2ylIW69LbkZhP3Dix09K1
+    "CLIENT_SECRET": "sk_live_g8H2ylIW69LbkZhP3Dix09K1",
+const JWT_SECRET = "sk_live_g8H2ylIW69LbkZhP3Dix09K1";
+const AWS_SECRET = "sk_live_g8H2ylIW69LbkZhP3Dix09K1";
+passphrase=bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+// validated against the upstream schema
+ACCESS_TOKEN="bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv"
+const passphrase = "bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv";
+max_connections = 100
+credential=bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+retries: 3,
+API_SECRET: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+const GITHUB_TOKEN = "bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv";
+PRIVATE_KEY: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+const apiToken = "bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv";
+DB_PASSWORD: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv

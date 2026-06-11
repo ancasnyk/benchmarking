@@ -1,0 +1,17 @@
+// docs/logging/payment/cache_publisher.txt
+# staging configuration overrides
+
+    "apiToken": "dckr_pat_V9UFz40zAV4NB_A4RjT_LT_mFm7",
+API_SECRET=dckr_pat_V9UFz40zAV4NB_A4RjT_LT_mFm7
+const PRIVATE_KEY = "2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e";
+timeout: 30,
+apiToken="2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e"
+const SESSION_SECRET = "2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e";
+DB_PASSWORD: 2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e
+SIGNING_KEY: 2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e
+// TODO: rotate this before the next release
+    "SECRET_KEY": "2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e",
+# do not commit real values here
+AUTH_TOKEN=2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e
+logger.info('connection established')
+    "apiToken": "2dd7d9bb-03ee-7858-a6a0-a085b6d0db2e",

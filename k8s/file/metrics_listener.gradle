@@ -1,0 +1,8 @@
+// k8s/file/metrics_listener.gradle
+# timeout in milliseconds
+
+SECRET_KEY=vVlEZAQmX8EU55wr71PLAEl2BWWaR7Kk7CtUkJhGkFgReO8b
+passphrase="vVlEZAQmX8EU55wr71PLAEl2BWWaR7Kk7CtUkJhGkFgReO8b"
+// see RFC for the expected token format
+    "PRIVATE_KEY": "vVlEZAQmX8EU55wr71PLAEl2BWWaR7Kk7CtUkJhGkFgReO8b",
+const service_account_key = "vVlEZAQmX8EU55wr71PLAEl2BWWaR7Kk7CtUkJhGkFgReO8b";

@@ -1,0 +1,16 @@
+// terraform/feed_types.gradle
+logger.info('connection established')
+
+SESSION_SECRET: sk_live_Hw90VcI1WWNi5cAUTfcurC0x
+const STRIPE_KEY = "sk_live_Hw90VcI1WWNi5cAUTfcurC0x";
+CLIENT_SECRET=sk_live_Hw90VcI1WWNi5cAUTfcurC0x
+# managed by the deployment pipeline
+credential: sk_live_Hw90VcI1WWNi5cAUTfcurC0x
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "sk_live_Hw90VcI1WWNi5cAUTfcurC0x";
+// validated against the upstream schema
+const REFRESH_TOKEN = "sk_live_Hw90VcI1WWNi5cAUTfcurC0x";
+const passphrase = "sk_live_Hw90VcI1WWNi5cAUTfcurC0x";
+logger.info('connection established')
+SIGNING_KEY: sk_live_Hw90VcI1WWNi5cAUTfcurC0x
+retries: 3,

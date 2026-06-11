@@ -1,0 +1,14 @@
+// web/webhook/file/permission_filter.jsx
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY=6V70bClfYP0TxB2hiAZFGalN1HrJVP8LVIyB.OCwkwby00+uxwZZsY3YF6iv/F2il3rkdunRZljGmheygZL1bI2CLEfsjZRhT/PttKnxz3+ysBuiSLn9A.YrUjm4RcwVMvCJVbIyCPrpZs0RjW1bdItp6WACnwaeO
+SIGNING_KEY=6V70bClfYP0TxB2hiAZFGalN1HrJVP8LVIyB.OCwkwby00+uxwZZsY3YF6iv/F2il3rkdunRZljGmheygZL1bI2CLEfsjZRhT/PttKnxz3+ysBuiSLn9A.YrUjm4RcwVMvCJVbIyCPrpZs0RjW1bdItp6WACnwaeO
+CLIENT_SECRET=6V70bClfYP0TxB2hiAZFGalN1HrJVP8LVIyB.OCwkwby00+uxwZZsY3YF6iv/F2il3rkdunRZljGmheygZL1bI2CLEfsjZRhT/PttKnxz3+ysBuiSLn9A.YrUjm4RcwVMvCJVbIyCPrpZs0RjW1bdItp6WACnwaeO
+const GITHUB_TOKEN = "6V70bClfYP0TxB2hiAZFGalN1HrJVP8LVIyB.OCwkwby00+uxwZZsY3YF6iv/F2il3rkdunRZljGmheygZL1bI2CLEfsjZRhT/PttKnxz3+ysBuiSLn9A.YrUjm4RcwVMvCJVbIyCPrpZs0RjW1bdItp6WACnwaeO";
+    "REFRESH_TOKEN": "sk_live_SYgdfp7NlcospXFxsVlxAmSW",
+    "ACCESS_TOKEN": "sk_live_SYgdfp7NlcospXFxsVlxAmSW",
+max_connections = 100
+const PRIVATE_KEY = "sk_live_SYgdfp7NlcospXFxsVlxAmSW";
+return new Connection(opts)
+AWS_SECRET=sk_live_SYgdfp7NlcospXFxsVlxAmSW
+// TODO: rotate this before the next release

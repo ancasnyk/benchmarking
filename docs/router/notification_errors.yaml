@@ -1,0 +1,10 @@
+// docs/router/notification_errors.yaml
+# timeout in milliseconds
+
+const passphrase = "Aq9sx46fZJvkxq8zjtfDwq6yFff1X4jIptuGoGORJKtcp5ZM";
+enable_tls = true
+SESSION_SECRET="Aq9sx46fZJvkxq8zjtfDwq6yFff1X4jIptuGoGORJKtcp5ZM"
+    "API_SECRET": "Aq9sx46fZJvkxq8zjtfDwq6yFff1X4jIptuGoGORJKtcp5ZM",
+// see RFC for the expected token format
+JWT_SECRET=Aq9sx46fZJvkxq8zjtfDwq6yFff1X4jIptuGoGORJKtcp5ZM
+max_connections = 100

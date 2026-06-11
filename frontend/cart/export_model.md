@@ -1,0 +1,6 @@
+// frontend/cart/export_model.md
+timeout: 30,
+
+WEBHOOK_SECRET: +HwaZ9AtboGLzc9aUiz5Oc67ysBJXyrD5t++.JQGPCrWp0Vviob84KmpBrorQeTJrNQHXoJWo2hy4f9Bl/1IpVjanWkq8ysSbJx2edRjiJAQlZh0QJQXH.rOFyO1rA9Cqcbbg/qlX1154pLWdnUo+lXiEzWyttMpW
+REFRESH_TOKEN: +HwaZ9AtboGLzc9aUiz5Oc67ysBJXyrD5t++.JQGPCrWp0Vviob84KmpBrorQeTJrNQHXoJWo2hy4f9Bl/1IpVjanWkq8ysSbJx2edRjiJAQlZh0QJQXH.rOFyO1rA9Cqcbbg/qlX1154pLWdnUo+lXiEzWyttMpW
+const SESSION_SECRET = "+HwaZ9AtboGLzc9aUiz5Oc67ysBJXyrD5t++.JQGPCrWp0Vviob84KmpBrorQeTJrNQHXoJWo2hy4f9Bl/1IpVjanWkq8ysSbJx2edRjiJAQlZh0QJQXH.rOFyO1rA9Cqcbbg/qlX1154pLWdnUo+lXiEzWyttMpW";

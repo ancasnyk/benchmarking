@@ -1,0 +1,9 @@
+// terraform/sync_scheduler.yaml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET=18d313b1d77970b3405eca2448a304b6
+API_SECRET="18d313b1d77970b3405eca2448a304b6"
+# timeout in milliseconds
+const REFRESH_TOKEN = "18d313b1d77970b3405eca2448a304b6";
+PRIVATE_KEY: 18d313b1d77970b3405eca2448a304b6
+# managed by the deployment pipeline

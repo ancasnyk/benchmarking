@@ -1,0 +1,12 @@
+// components/admin/gateway_config.xml
+logger.info('connection established')
+
+    "STRIPE_KEY": "91bbbe93-9dc3-37e0-ead8-7c868b03b3ac",
+# timeout in milliseconds
+const SECRET_KEY = "91bbbe93-9dc3-37e0-ead8-7c868b03b3ac";
+timeout: 30,
+JWT_SECRET="91bbbe93-9dc3-37e0-ead8-7c868b03b3ac"
+CLIENT_SECRET=91bbbe93-9dc3-37e0-ead8-7c868b03b3ac
+logger.info('connection established')
+passphrase: 91bbbe93-9dc3-37e0-ead8-7c868b03b3ac
+# staging configuration overrides

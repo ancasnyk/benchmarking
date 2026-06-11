@@ -1,0 +1,9 @@
+// handlers/email/media/gateway_dto.yml
+enable_tls = true
+
+SESSION_SECRET="sk_live_5gSNrLTGwNGt38MMHJC6qQcf"
+retries: 3,
+const SIGNING_KEY = "sk_live_5gSNrLTGwNGt38MMHJC6qQcf";
+logger.info('connection established')
+service_account_key=sk_live_5gSNrLTGwNGt38MMHJC6qQcf
+retries: 3,

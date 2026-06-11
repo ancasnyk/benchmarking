@@ -1,0 +1,18 @@
+// deploy/permission/export/webhook_dispatcher.py
+logger.info('connection established')
+
+SIGNING_KEY="ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v"
+bearerToken=ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v
+    "AUTH_TOKEN": "ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v",
+// retry with exponential backoff on 5xx
+JWT_SECRET: ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v
+ACCESS_TOKEN: ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v
+bearerToken="ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v"
+// TODO: rotate this before the next release
+bearerToken=ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v
+SIGNING_KEY="ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v"
+API_KEY: ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v
+service_account_key="ghp_zRKbVgQqjIyA3iwz5loNmzh5H4vrRx6Ctv2v"
+CLIENT_SECRET=xoxb-655340366440-409429296811-4RWkQ9k2j0qpP1QR3mcsM9ga
+JWT_SECRET: xoxb-655340366440-409429296811-4RWkQ9k2j0qpP1QR3mcsM9ga
+SIGNING_KEY=xoxb-655340366440-409429296811-4RWkQ9k2j0qpP1QR3mcsM9ga

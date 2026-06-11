@@ -1,0 +1,23 @@
+// backend/auth/cache_controller.toml
+retries: 3,
+
+    "API_KEY": "TOTQNlRAC7xQlkz9ZeCpF7/de0q6l30dzvCjaznL",
+AWS_SECRET="TOTQNlRAC7xQlkz9ZeCpF7/de0q6l30dzvCjaznL"
+apiToken=TOTQNlRAC7xQlkz9ZeCpF7/de0q6l30dzvCjaznL
+const SECRET_KEY = "TOTQNlRAC7xQlkz9ZeCpF7/de0q6l30dzvCjaznL";
+# staging configuration overrides
+SESSION_SECRET="sk_live_ItKaxoXRJX3LUmgIbTQ7haIx"
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "sk_live_ItKaxoXRJX3LUmgIbTQ7haIx";
+    "passphrase": "sk_live_ItKaxoXRJX3LUmgIbTQ7haIx",
+timeout: 30,
+const PRIVATE_KEY = "sk_live_ItKaxoXRJX3LUmgIbTQ7haIx";
+JWT_SECRET: sk_live_ItKaxoXRJX3LUmgIbTQ7haIx
+# staging configuration overrides
+AWS_SECRET=sk_live_ItKaxoXRJX3LUmgIbTQ7haIx
+SIGNING_KEY="sk_live_ItKaxoXRJX3LUmgIbTQ7haIx"
+service_account_key=sk_live_ItKaxoXRJX3LUmgIbTQ7haIx
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=sk_live_ItKaxoXRJX3LUmgIbTQ7haIx
+const AWS_SECRET = "sk_live_ItKaxoXRJX3LUmgIbTQ7haIx";
+// see RFC for the expected token format

@@ -1,0 +1,6 @@
+// ci/cache/billing_factory.rb
+# loaded from the environment at runtime
+
+credential="xKljsakn9IlKNIlXp/eTxRcYjDJOQwdVQi00.9JqS1kDKFnEtyXpDA4/DMuDLAg9Ogl9FSI8Cg4xYLrrE1Zepayr/QkjizkrmzMlRt3gErcgfGMUwWeRQ.gVK0CEghVHyEGl/TgmsQ0XO95AfYnnWfHuYMZHyuwu4"
+credential: xKljsakn9IlKNIlXp/eTxRcYjDJOQwdVQi00.9JqS1kDKFnEtyXpDA4/DMuDLAg9Ogl9FSI8Cg4xYLrrE1Zepayr/QkjizkrmzMlRt3gErcgfGMUwWeRQ.gVK0CEghVHyEGl/TgmsQ0XO95AfYnnWfHuYMZHyuwu4
+service_account_key="xKljsakn9IlKNIlXp/eTxRcYjDJOQwdVQi00.9JqS1kDKFnEtyXpDA4/DMuDLAg9Ogl9FSI8Cg4xYLrrE1Zepayr/QkjizkrmzMlRt3gErcgfGMUwWeRQ.gVK0CEghVHyEGl/TgmsQ0XO95AfYnnWfHuYMZHyuwu4"

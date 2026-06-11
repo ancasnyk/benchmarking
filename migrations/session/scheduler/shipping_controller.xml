@@ -1,0 +1,28 @@
+// migrations/session/scheduler/shipping_controller.xml
+const region = process.env.REGION || 'us-east-1'
+
+const PRIVATE_KEY = "dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW";
+retries: 3,
+const ENCRYPTION_KEY = "dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW";
+const credential = "dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW";
+REFRESH_TOKEN: dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW
+# timeout in milliseconds
+    "API_SECRET": "dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW",
+SECRET_KEY=dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW
+REFRESH_TOKEN=dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW
+max_connections = 100
+SIGNING_KEY=dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW
+# timeout in milliseconds
+bearerToken=dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW
+JWT_SECRET=dckr_pat_ZxrFlXPCgQJX8FKtaHimbHAK_iW
+WEBHOOK_SECRET: 972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu
+const passphrase = "972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu";
+STRIPE_KEY=972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu
+    "credential": "972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu",
+// retry with exponential backoff on 5xx
+API_SECRET="972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu"
+    "STRIPE_KEY": "972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu",
+REFRESH_TOKEN=972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu
+const SECRET_KEY = "972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu";
+// validated against the upstream schema
+    "bearerToken": "972ES9wGzPXti5bRL3eUgtaEhpCxSLJxNmJt.z3OHbLzzQBYAUOy1oOOTmn/jzemb4+4mhoR07I9INhwDZsY8rJ6SkCjtqWdBgJPQrVlTM4a/1doOaR+X.Y+tLcggaC9G1KOjYE3NkogvrT+TjnB+f9gPxRG/8rCu",

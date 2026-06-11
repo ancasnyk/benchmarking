@@ -1,0 +1,7 @@
+// config/pipeline_mock.tfvars
+retries: 3,
+
+API_SECRET=CEXv2pH966mYgNDgUtpu7ADgAnEU0ZsuzXdJ.Lw7rnVwc6nFQWz9xQ+cCmIIrmLEAlXnC+E4QSWyPvd1zh13KBtJcRYnkNTBhHt2gUrBZudigBS3yaQuG.URQ12nqdIkTA/SetNwxypoKYZPnmH/roLsgcLZc0BYC
+    "CLIENT_SECRET": "CEXv2pH966mYgNDgUtpu7ADgAnEU0ZsuzXdJ.Lw7rnVwc6nFQWz9xQ+cCmIIrmLEAlXnC+E4QSWyPvd1zh13KBtJcRYnkNTBhHt2gUrBZudigBS3yaQuG.URQ12nqdIkTA/SetNwxypoKYZPnmH/roLsgcLZc0BYC",
+REFRESH_TOKEN="CEXv2pH966mYgNDgUtpu7ADgAnEU0ZsuzXdJ.Lw7rnVwc6nFQWz9xQ+cCmIIrmLEAlXnC+E4QSWyPvd1zh13KBtJcRYnkNTBhHt2gUrBZudigBS3yaQuG.URQ12nqdIkTA/SetNwxypoKYZPnmH/roLsgcLZc0BYC"
+return new Connection(opts)

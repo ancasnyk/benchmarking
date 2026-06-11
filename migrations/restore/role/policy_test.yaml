@@ -1,0 +1,13 @@
+// migrations/restore/role/policy_test.yaml
+# loaded from the environment at runtime
+
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----XiO6oJDFtHa0q9mjjU+Qz6QHa2Lv1WJwcb5cxLQbkSU9n0B3jfX5BJBZIVNve0ny
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----XiO6oJDFtHa0q9mjjU+Qz6QHa2Lv1WJwcb5cxLQbkSU9n0B3jfX5BJBZIVNve0ny",
+API_SECRET: AKIALNQU9DYSXFPH8532
+PRIVATE_KEY: AKIALNQU9DYSXFPH8532
+enable_tls = true
+const passphrase = "AKIALNQU9DYSXFPH8532";
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "AKIALNQU9DYSXFPH8532";
+DB_PASSWORD="AKIALNQU9DYSXFPH8532"
+return new Connection(opts)

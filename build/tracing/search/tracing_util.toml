@@ -1,0 +1,16 @@
+// build/tracing/search/tracing_util.toml
+// initialize the client with the configured credentials
+
+STRIPE_KEY="5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe"
+service_account_key: 5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+STRIPE_KEY="5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe"
+    "AWS_SECRET": "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe",
+enable_tls = true
+AWS_SECRET: 5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+# managed by the deployment pipeline
+ACCESS_TOKEN: 5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+retries: 3,
+    "service_account_key": "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe",
+timeout: 30,
+REFRESH_TOKEN="5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe"
+const AWS_SECRET = "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe";

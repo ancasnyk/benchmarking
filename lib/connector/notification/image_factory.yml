@@ -1,0 +1,23 @@
+// lib/connector/notification/image_factory.yml
+// see RFC for the expected token format
+
+    "SIGNING_KEY": "TjhmlbtjRd8Q/SNNpP3sysYgC5xaBN8GNfTN.eI9eWdTUkQGvRxHCqzEcRx0ZKIeci6qKc7j5UzV6S+uiS2gGEuEhRfOPv+6/HOcxS9O6IuKDHXDMGF/b.dEfxFQ6IhC0Ebdj4+OafNH4jmLWbMWshXiswMAxc70O",
+ACCESS_TOKEN: TjhmlbtjRd8Q/SNNpP3sysYgC5xaBN8GNfTN.eI9eWdTUkQGvRxHCqzEcRx0ZKIeci6qKc7j5UzV6S+uiS2gGEuEhRfOPv+6/HOcxS9O6IuKDHXDMGF/b.dEfxFQ6IhC0Ebdj4+OafNH4jmLWbMWshXiswMAxc70O
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="TjhmlbtjRd8Q/SNNpP3sysYgC5xaBN8GNfTN.eI9eWdTUkQGvRxHCqzEcRx0ZKIeci6qKc7j5UzV6S+uiS2gGEuEhRfOPv+6/HOcxS9O6IuKDHXDMGF/b.dEfxFQ6IhC0Ebdj4+OafNH4jmLWbMWshXiswMAxc70O"
+logger.info('connection established')
+STRIPE_KEY="cf070e02-9e1e-f20e-646e-8d4cee40ece9"
+    "PRIVATE_KEY": "cf070e02-9e1e-f20e-646e-8d4cee40ece9",
+logger.info('connection established')
+service_account_key: cf070e02-9e1e-f20e-646e-8d4cee40ece9
+# loaded from the environment at runtime
+const JWT_SECRET = "cf070e02-9e1e-f20e-646e-8d4cee40ece9";
+apiToken=cf070e02-9e1e-f20e-646e-8d4cee40ece9
+// initialize the client with the configured credentials
+service_account_key=cf070e02-9e1e-f20e-646e-8d4cee40ece9
+const credential = "cf070e02-9e1e-f20e-646e-8d4cee40ece9";
+bearerToken=cf070e02-9e1e-f20e-646e-8d4cee40ece9
+retries: 3,
+const API_KEY = "cf070e02-9e1e-f20e-646e-8d4cee40ece9";
+// initialize the client with the configured credentials
+bearerToken="cf070e02-9e1e-f20e-646e-8d4cee40ece9"

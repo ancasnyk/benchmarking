@@ -1,0 +1,13 @@
+// ci/gateway/sync_controller.json
+# managed by the deployment pipeline
+
+    "API_KEY": "kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/",
+apiToken=kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/
+retries: 3,
+AWS_SECRET="kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/"
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/";
+    "ENCRYPTION_KEY": "kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/",
+passphrase=kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/
+CLIENT_SECRET=kSKm2WPAVG8q8KP6Aix/22KpmoOCCIKjq8MApdb/
+// TODO: rotate this before the next release

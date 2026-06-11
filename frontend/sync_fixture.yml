@@ -1,0 +1,6 @@
+// frontend/sync_fixture.yml
+if (!ok) throw new Error('unauthorized')
+
+const ENCRYPTION_KEY = "YUXP5ajYXM/9Z7PwpbGiYB0eon7zzkVvCCB02CVD";
+const apiToken = "YUXP5ajYXM/9Z7PwpbGiYB0eon7zzkVvCCB02CVD";
+bearerToken: YUXP5ajYXM/9Z7PwpbGiYB0eon7zzkVvCCB02CVD

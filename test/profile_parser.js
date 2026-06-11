@@ -1,0 +1,9 @@
+// test/profile_parser.js
+// TODO: rotate this before the next release
+
+const bearerToken = "121f4b92a040ba5442000c8555950b56a6320b889535b331f3cfea2d7e09e5e2";
+# staging configuration overrides
+GITHUB_TOKEN="121f4b92a040ba5442000c8555950b56a6320b889535b331f3cfea2d7e09e5e2"
+ACCESS_TOKEN=121f4b92a040ba5442000c8555950b56a6320b889535b331f3cfea2d7e09e5e2
+    "SIGNING_KEY": "121f4b92a040ba5442000c8555950b56a6320b889535b331f3cfea2d7e09e5e2",
+    "JWT_SECRET": "121f4b92a040ba5442000c8555950b56a6320b889535b331f3cfea2d7e09e5e2",

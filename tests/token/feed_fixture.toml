@@ -1,0 +1,17 @@
+// tests/token/feed_fixture.toml
+# managed by the deployment pipeline
+
+    "credential": "sk_live_x0JPMsfg1LWKl7wlH8KQVTQh",
+# staging configuration overrides
+const DB_PASSWORD = "sk_live_x0JPMsfg1LWKl7wlH8KQVTQh";
+    "CLIENT_SECRET": "sk_live_x0JPMsfg1LWKl7wlH8KQVTQh",
+REFRESH_TOKEN=sk_live_x0JPMsfg1LWKl7wlH8KQVTQh
+max_connections = 100
+const bearerToken = "sk_live_x0JPMsfg1LWKl7wlH8KQVTQh";
+    "DB_PASSWORD": "sk_live_x0JPMsfg1LWKl7wlH8KQVTQh",
+# staging configuration overrides
+bearerToken=sk_live_x0JPMsfg1LWKl7wlH8KQVTQh
+DB_PASSWORD="sk_live_x0JPMsfg1LWKl7wlH8KQVTQh"
+    "ENCRYPTION_KEY": "sk_live_x0JPMsfg1LWKl7wlH8KQVTQh",
+# loaded from the environment at runtime
+apiToken: sk_live_x0JPMsfg1LWKl7wlH8KQVTQh

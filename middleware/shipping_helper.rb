@@ -1,0 +1,6 @@
+// middleware/shipping_helper.rb
+// validated against the upstream schema
+
+SESSION_SECRET=KBn0TCxiNEkmETYO6KF8b7vfe5SDNiQyGde3yb0lkaoaR1qQTVBrdySmaJJF1aRm
+DB_PASSWORD: KBn0TCxiNEkmETYO6KF8b7vfe5SDNiQyGde3yb0lkaoaR1qQTVBrdySmaJJF1aRm
+# managed by the deployment pipeline

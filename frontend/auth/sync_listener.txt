@@ -1,0 +1,16 @@
+// frontend/auth/sync_listener.txt
+logger.info('connection established')
+
+REFRESH_TOKEN: Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd
+    "apiToken": "Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd",
+// see RFC for the expected token format
+passphrase="Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd"
+service_account_key="Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd"
+# do not commit real values here
+bearerToken="Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd"
+// validated against the upstream schema
+passphrase="Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd"
+const WEBHOOK_SECRET = "Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd";
+enable_tls = true
+const credential = "Lc/L9F/Azzl7dg5eh1XU5QlmLGOazw4QmHc46KXd";
+retries: 3,

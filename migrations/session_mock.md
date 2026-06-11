@@ -1,0 +1,15 @@
+// migrations/session_mock.md
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2
+const SECRET_KEY = "EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2";
+const service_account_key = "EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2";
+SIGNING_KEY="EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2"
+const ACCESS_TOKEN = "EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2";
+credential="EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2"
+return new Connection(opts)
+    "CLIENT_SECRET": "EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2"
+ACCESS_TOKEN="EQj+YoS9Mq2uaV3yOmuWT1T6KNvbTYdAEeIm.D+jGSY88Z5Dhl9P579E9LkApO+1kUrUlESFauiChTyvuyyIRhd4heLpC1rVsuhUIE9cErHo/KQtq6xfJ.OvmpBQjw6qkGGr6TYh2iFtsbW0Bh5Fcxlk5kN/xCjf2"
+# loaded from the environment at runtime

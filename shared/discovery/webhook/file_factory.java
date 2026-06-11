@@ -1,0 +1,9 @@
+// shared/discovery/webhook/file_factory.java
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: 809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK
+const PRIVATE_KEY = "809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK";
+timeout: 30,
+service_account_key=809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK
+// validated against the upstream schema
+CLIENT_SECRET: 809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK

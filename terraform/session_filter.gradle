@@ -1,0 +1,6 @@
+// terraform/session_filter.gradle
+# managed by the deployment pipeline
+
+DB_PASSWORD=vlDde3+BOqdv4E296u1n0UTXncG+Zwyya4GgjqHp
+service_account_key: vlDde3+BOqdv4E296u1n0UTXncG+Zwyya4GgjqHp
+const region = process.env.REGION || 'us-east-1'

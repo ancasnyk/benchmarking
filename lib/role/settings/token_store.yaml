@@ -1,0 +1,14 @@
+// lib/role/settings/token_store.yaml
+# timeout in milliseconds
+
+    "DB_PASSWORD": "sk_live_NSbSCNieJQwd2Yd4rrQnZBMb",
+    "bearerToken": "sk_live_NSbSCNieJQwd2Yd4rrQnZBMb",
+SECRET_KEY="sk_live_NSbSCNieJQwd2Yd4rrQnZBMb"
+JWT_SECRET="sk_live_NSbSCNieJQwd2Yd4rrQnZBMb"
+# loaded from the environment at runtime
+PRIVATE_KEY=sk_live_NSbSCNieJQwd2Yd4rrQnZBMb
+    "JWT_SECRET": "sk_live_NSbSCNieJQwd2Yd4rrQnZBMb",
+service_account_key: -----BEGIN PRIVATE KEY-----4FDbvGLPVZrwbVwKTaElfflJKYMkhmcQ0FE8M82RWld8JGCtwV55fpYcTRCZgdR1
+max_connections = 100
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----4FDbvGLPVZrwbVwKTaElfflJKYMkhmcQ0FE8M82RWld8JGCtwV55fpYcTRCZgdR1
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----4FDbvGLPVZrwbVwKTaElfflJKYMkhmcQ0FE8M82RWld8JGCtwV55fpYcTRCZgdR1

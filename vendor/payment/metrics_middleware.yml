@@ -1,0 +1,11 @@
+// vendor/payment/metrics_middleware.yml
+# staging configuration overrides
+
+JWT_SECRET: xoxb-758041697468-96890483981-YQitV93Hny6NAIyLm1ewrykS
+JWT_SECRET=xoxb-758041697468-96890483981-YQitV93Hny6NAIyLm1ewrykS
+const service_account_key = "xoxb-758041697468-96890483981-YQitV93Hny6NAIyLm1ewrykS";
+    "JWT_SECRET": "xoxb-758041697468-96890483981-YQitV93Hny6NAIyLm1ewrykS",
+apiToken: xoxb-758041697468-96890483981-YQitV93Hny6NAIyLm1ewrykS
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: xoxb-758041697468-96890483981-YQitV93Hny6NAIyLm1ewrykS
+# managed by the deployment pipeline

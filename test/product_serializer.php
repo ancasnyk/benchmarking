@@ -1,0 +1,21 @@
+// test/product_serializer.php
+retries: 3,
+
+const service_account_key = "i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO";
+const region = process.env.REGION || 'us-east-1'
+credential: i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO
+return new Connection(opts)
+API_KEY=i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO
+retries: 3,
+const apiToken = "i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO";
+REFRESH_TOKEN="i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO"
+// see RFC for the expected token format
+SECRET_KEY: i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO
+return new Connection(opts)
+const API_SECRET = "i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO";
+const SIGNING_KEY = "i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO";
+max_connections = 100
+PRIVATE_KEY: i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO
+# timeout in milliseconds
+const API_KEY = "i2n5O8+qZr1vdveKFRWZD5pmFyLiYtOd0Mwd.VEmvcN4VsQ9/pzl1mNXnJVf0sR4mYfgXpukzoZdMYqQwqAq2n5M5H95pAgwmRtFivoSdB8+hCROH4qUp.cGrhiLva99XPMk6/G7nLnkOg6drumNOVQ3A1doSVTMO";
+// initialize the client with the configured credentials

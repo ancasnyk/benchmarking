@@ -1,0 +1,18 @@
+// tools/org_dispatcher.yml
+# staging configuration overrides
+
+GITHUB_TOKEN=L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28
+max_connections = 100
+    "STRIPE_KEY": "L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28",
+# loaded from the environment at runtime
+    "DB_PASSWORD": "L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28",
+// see RFC for the expected token format
+API_KEY=L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28
+retries: 3,
+const AWS_SECRET = "L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28";
+ACCESS_TOKEN="L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28"
+credential: L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28
+const passphrase = "L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28";
+STRIPE_KEY=L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28
+# timeout in milliseconds
+STRIPE_KEY: L3RWxtChPv69+ei62DtfeLKGQk/Qq/LNT/Us.HeFTqqfKPYAVqWee9JQlY85y0GiDP0KbN/x7WZcLYp8zj/PrfQj/qSfl7a5lpwUVkTgFbHIIPK+ysHvC.B+hXOq7cM8DMulWF4kj1xoo55Y5te6Tjk0BaHf2bR28

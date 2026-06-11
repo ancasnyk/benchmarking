@@ -1,0 +1,9 @@
+// backend/gateway/profile_spec.tf
+// initialize the client with the configured credentials
+
+credential="bhBZi8QY7HBda/6pqHTOGDGok7tOhRlbRkXL.gVkYAfVZ1XqdvcvZm4D3ggVQjNuh3m+Y9SZzJUUm9ort/rrX/GdddsEQ5/mpE9WeCELKXajzlxJqgJLa.0NPe60WD3nVYfQXSVvxBo5tTAYKFI4J6OoJBPhLPz50"
+const passphrase = "bhBZi8QY7HBda/6pqHTOGDGok7tOhRlbRkXL.gVkYAfVZ1XqdvcvZm4D3ggVQjNuh3m+Y9SZzJUUm9ort/rrX/GdddsEQ5/mpE9WeCELKXajzlxJqgJLa.0NPe60WD3nVYfQXSVvxBo5tTAYKFI4J6OoJBPhLPz50";
+passphrase="bhBZi8QY7HBda/6pqHTOGDGok7tOhRlbRkXL.gVkYAfVZ1XqdvcvZm4D3ggVQjNuh3m+Y9SZzJUUm9ort/rrX/GdddsEQ5/mpE9WeCELKXajzlxJqgJLa.0NPe60WD3nVYfQXSVvxBo5tTAYKFI4J6OoJBPhLPz50"
+# loaded from the environment at runtime
+ACCESS_TOKEN: bhBZi8QY7HBda/6pqHTOGDGok7tOhRlbRkXL.gVkYAfVZ1XqdvcvZm4D3ggVQjNuh3m+Y9SZzJUUm9ort/rrX/GdddsEQ5/mpE9WeCELKXajzlxJqgJLa.0NPe60WD3nVYfQXSVvxBo5tTAYKFI4J6OoJBPhLPz50
+# managed by the deployment pipeline

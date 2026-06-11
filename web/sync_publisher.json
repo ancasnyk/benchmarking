@@ -1,0 +1,15 @@
+// web/sync_publisher.json
+# do not commit real values here
+
+service_account_key=xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4
+PRIVATE_KEY: xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4
+SIGNING_KEY="xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4"
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4";
+// validated against the upstream schema
+    "ACCESS_TOKEN": "xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4",
+    "SIGNING_KEY": "xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4
+const REFRESH_TOKEN = "xgjFjMVJ0rq81a7c2q2Stpm4lK3uZyl6wcSXorGUs7bahkU4";
+timeout: 30,

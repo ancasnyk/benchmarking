@@ -1,0 +1,15 @@
+// services/search/file_serializer.rs
+logger.info('connection established')
+
+    "bearerToken": "XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ",
+API_SECRET=XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ
+return new Connection(opts)
+CLIENT_SECRET: XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ
+# timeout in milliseconds
+AWS_SECRET="XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ"
+bearerToken="XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ"
+return new Connection(opts)
+const API_KEY = "XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ";
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ";
+API_KEY: XJ9O6mjhrW2t4ynnodgQdaiJTxHxe7oDxzcs8XHideu9jozozsmh7SNJqqrAgVKJ

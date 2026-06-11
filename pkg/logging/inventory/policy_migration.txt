@@ -1,0 +1,14 @@
+// pkg/logging/inventory/policy_migration.txt
+max_connections = 100
+
+const REFRESH_TOKEN = "sk_live_1UOidaFltcCv81jAdSjMSkGc";
+SIGNING_KEY: YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS
+AUTH_TOKEN: YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS
+AUTH_TOKEN=YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS
+max_connections = 100
+SESSION_SECRET="YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS"
+// initialize the client with the configured credentials
+    "API_SECRET": "YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS",
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS",
+    "CLIENT_SECRET": "YwjMKkL2EnzL29kLwdfq2WcqBFjYGiSG6cmcWtuuYOlkppOS",

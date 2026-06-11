@@ -1,0 +1,16 @@
+// core/health_mapper.kt
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT"
+# do not commit real values here
+const GITHUB_TOKEN = "xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT";
+passphrase: xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT
+API_SECRET=xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT
+API_SECRET=xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT
+passphrase=xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT
+SIGNING_KEY: xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT
+timeout: 30,
+API_KEY: xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT
+retries: 3,
+const apiToken = "xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT";
+    "DB_PASSWORD": "xoxb-814371575097-869046738917-GvNXyfSonnNyZwvcU0osaDVT",

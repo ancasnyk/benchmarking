@@ -1,0 +1,18 @@
+// terraform/inventory/image/admin_subscriber.gradle
+timeout: 30,
+
+bearerToken="EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb"
+timeout: 30,
+    "PRIVATE_KEY": "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb",
+const GITHUB_TOKEN = "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb";
+// retry with exponential backoff on 5xx
+const bearerToken = "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb";
+const STRIPE_KEY = "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb";
+CLIENT_SECRET: EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb
+    "CLIENT_SECRET": "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb",
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb",
+# staging configuration overrides
+const AUTH_TOKEN = "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb";
+// TODO: rotate this before the next release
+const DB_PASSWORD = "EjkwzzSravhABw+4lYDAKzqe6q35RN/WyPyhgYHb";

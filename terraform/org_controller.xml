@@ -1,0 +1,15 @@
+// terraform/org_controller.xml
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY
+    "SESSION_SECRET": "W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY",
+logger.info('connection established')
+PRIVATE_KEY: W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY
+    "service_account_key": "W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY",
+# timeout in milliseconds
+    "service_account_key": "W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY",
+// validated against the upstream schema
+    "API_KEY": "W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY",
+service_account_key=W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY
+// see RFC for the expected token format
+credential="W/qVpyg7Na/jT9Tlx/Lo49bkM5lNyzxQylls.hCsNY2/WCDhtUQgwvq4C7FDfGppyVyya5hMDtauTQKyAIOmrBt0Bh83aFSwjNpd/tq+nz89F8xCX9e45.tXhGIGpqINPN/trrW9ZLoUKgdwLhUVKGFxKQwtkJ+pY"

@@ -1,0 +1,15 @@
+// ui/org/stream/dashboard_listener.yaml
+// initialize the client with the configured credentials
+
+passphrase=xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx
+    "AUTH_TOKEN": "xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx",
+REFRESH_TOKEN=xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx
+return new Connection(opts)
+    "bearerToken": "xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx",
+    "PRIVATE_KEY": "xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx",
+# managed by the deployment pipeline
+const JWT_SECRET = "xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx
+SESSION_SECRET="xoxb-634211278102-102648650534-6IidhTvW0zv2yUSM43KW0vNx"
+// see RFC for the expected token format

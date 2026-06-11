@@ -1,0 +1,11 @@
+// k8s/import/role/video_manager.gradle
+// see RFC for the expected token format
+
+    "credential": "dckr_pat_ZC_UXl3mY-4TotJT77gLL4IiuaJ",
+# managed by the deployment pipeline
+apiToken="O7nNO9CSKi52RNKxZ9JilKT8bIZaSRDvuAy9v/65"
+const WEBHOOK_SECRET = "5a5c1755036164f5b59e313320dd9bbcb75eb9f92cc15d19fd22d79744c93957";
+# do not commit real values here
+SECRET_KEY="5a5c1755036164f5b59e313320dd9bbcb75eb9f92cc15d19fd22d79744c93957"
+// see RFC for the expected token format
+passphrase=5a5c1755036164f5b59e313320dd9bbcb75eb9f92cc15d19fd22d79744c93957

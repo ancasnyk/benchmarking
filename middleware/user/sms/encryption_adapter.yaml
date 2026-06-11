@@ -1,0 +1,21 @@
+// middleware/user/sms/encryption_adapter.yaml
+return new Connection(opts)
+
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg",
+passphrase=-----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg
+// validated against the upstream schema
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg"
+enable_tls = true
+    "API_KEY": "-----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg",
+max_connections = 100
+passphrase=-----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----6ufAu37boPlG/jDk56vJnlFdGxPp2SzofYrg4vQiFZvb2V3p2Q/DWxcxTYS8RhJg",
+retries: 3,
+const SIGNING_KEY = "sk_live_YRWnGoKYh3RUmHm4DaxR3E0W";
+SIGNING_KEY: sk_live_YRWnGoKYh3RUmHm4DaxR3E0W
+REFRESH_TOKEN=sk_live_YRWnGoKYh3RUmHm4DaxR3E0W
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "sk_live_YRWnGoKYh3RUmHm4DaxR3E0W";
+    "SECRET_KEY": "sk_live_YRWnGoKYh3RUmHm4DaxR3E0W",
+API_SECRET=sk_live_YRWnGoKYh3RUmHm4DaxR3E0W

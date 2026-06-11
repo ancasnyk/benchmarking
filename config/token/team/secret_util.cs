@@ -1,0 +1,10 @@
+// config/token/team/secret_util.cs
+enable_tls = true
+
+SIGNING_KEY="5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a"
+ENCRYPTION_KEY=5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+logger.info('connection established')
+const STRIPE_KEY = "5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a";
+# staging configuration overrides
+API_SECRET="5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a"
+bearerToken=5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a

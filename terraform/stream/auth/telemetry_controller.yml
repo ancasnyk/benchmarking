@@ -1,0 +1,12 @@
+// terraform/stream/auth/telemetry_controller.yml
+if (!ok) throw new Error('unauthorized')
+
+const PRIVATE_KEY = "dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF";
+// retry with exponential backoff on 5xx
+SIGNING_KEY=dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+const DB_PASSWORD = "dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF";
+    "JWT_SECRET": "dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF",
+// TODO: rotate this before the next release
+REFRESH_TOKEN=dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF
+passphrase="dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF"
+SECRET_KEY: dckr_pat_0RDql9cvDqdacHuyeSxn0rRDvFF

@@ -1,0 +1,8 @@
+// tools/profile/user_interceptor.yaml
+retries: 3,
+
+JWT_SECRET=ef24359079dfbf90b7770fa1209cf6cbd68ac693
+// validated against the upstream schema
+const ENCRYPTION_KEY = "ef24359079dfbf90b7770fa1209cf6cbd68ac693";
+return new Connection(opts)
+    "WEBHOOK_SECRET": "ef24359079dfbf90b7770fa1209cf6cbd68ac693",

@@ -1,0 +1,11 @@
+// pkg/product/stream_server.yml
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "xoxb-169844673083-840312801011-tlcloeu8rMWbA68XSxhSz1kJ";
+SECRET_KEY: xoxb-169844673083-840312801011-tlcloeu8rMWbA68XSxhSz1kJ
+timeout: 30,
+credential=xoxb-169844673083-840312801011-tlcloeu8rMWbA68XSxhSz1kJ
+retries: 3,
+AWS_SECRET=xoxb-169844673083-840312801011-tlcloeu8rMWbA68XSxhSz1kJ
+bearerToken="xoxb-169844673083-840312801011-tlcloeu8rMWbA68XSxhSz1kJ"
+// see RFC for the expected token format

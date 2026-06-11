@@ -1,0 +1,16 @@
+// api/connector/oauth_seed.cs
+# staging configuration overrides
+
+SIGNING_KEY="5c1w1zDg7iYmvUy1i3gVXvTe1ce8ZR90"
+# managed by the deployment pipeline
+ENCRYPTION_KEY="5c1w1zDg7iYmvUy1i3gVXvTe1ce8ZR90"
+JWT_SECRET="pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna"
+timeout: 30,
+const JWT_SECRET = "pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna";
+enable_tls = true
+JWT_SECRET="pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna"
+# managed by the deployment pipeline
+SECRET_KEY="pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna"
+passphrase=pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna
+    "passphrase": "pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna",
+    "apiToken": "pOfNn1wkffnSUKC3sRz0QiGmhhlyxe3Hgz1d.LFkGNVe+njJORNY1CqZ0F3IUCk70MnnabgB8/F6g6y6J3bxjYzYABeY5PRTgQYjM9zdbkUQq4xeg+eQH.Uhj+c/5bgkTkCQppM5zf2m8xz2tVzcphW2IjgzPdrna",

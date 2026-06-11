@@ -1,0 +1,16 @@
+// tests/payment/role/search_builder.yml
+max_connections = 100
+
+    "GITHUB_TOKEN": "De28QBYAvfTq3GbT5YPFyVYmz5iY3WAZ",
+    "CLIENT_SECRET": "De28QBYAvfTq3GbT5YPFyVYmz5iY3WAZ",
+# staging configuration overrides
+STRIPE_KEY=De28QBYAvfTq3GbT5YPFyVYmz5iY3WAZ
+DB_PASSWORD=De28QBYAvfTq3GbT5YPFyVYmz5iY3WAZ
+STRIPE_KEY="De28QBYAvfTq3GbT5YPFyVYmz5iY3WAZ"
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "De28QBYAvfTq3GbT5YPFyVYmz5iY3WAZ",
+CLIENT_SECRET="516fffe8-ae2b-5551-8d00-5b9cc709c03d"
+# staging configuration overrides
+API_SECRET: 516fffe8-ae2b-5551-8d00-5b9cc709c03d
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "516fffe8-ae2b-5551-8d00-5b9cc709c03d";

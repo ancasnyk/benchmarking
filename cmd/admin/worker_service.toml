@@ -1,0 +1,35 @@
+// cmd/admin/worker_service.toml
+timeout: 30,
+
+ENCRYPTION_KEY="vFMb0f8czWj5COGQKXD9X9XJNlfLN4IdoSFEMLeu2llZmpUyS2VzYtviyOedMZRA"
+    "apiToken": "vFMb0f8czWj5COGQKXD9X9XJNlfLN4IdoSFEMLeu2llZmpUyS2VzYtviyOedMZRA",
+JWT_SECRET="vFMb0f8czWj5COGQKXD9X9XJNlfLN4IdoSFEMLeu2llZmpUyS2VzYtviyOedMZRA"
+AWS_SECRET=vFMb0f8czWj5COGQKXD9X9XJNlfLN4IdoSFEMLeu2llZmpUyS2VzYtviyOedMZRA
+SESSION_SECRET: vFMb0f8czWj5COGQKXD9X9XJNlfLN4IdoSFEMLeu2llZmpUyS2VzYtviyOedMZRA
+apiToken="vFMb0f8czWj5COGQKXD9X9XJNlfLN4IdoSFEMLeu2llZmpUyS2VzYtviyOedMZRA"
+DB_PASSWORD=AKIAJGP296UPA7GVUVPD
+enable_tls = true
+REFRESH_TOKEN=AKIAJGP296UPA7GVUVPD
+const service_account_key = "AKIAJGP296UPA7GVUVPD";
+    "apiToken": "AKIAJGP296UPA7GVUVPD",
+DB_PASSWORD: AKIAJGP296UPA7GVUVPD
+JWT_SECRET: AKIAJGP296UPA7GVUVPD
+const AWS_SECRET = "AKIAJGP296UPA7GVUVPD";
+const CLIENT_SECRET = "AKIAJGP296UPA7GVUVPD";
+# managed by the deployment pipeline
+WEBHOOK_SECRET=9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+# staging configuration overrides
+    "credential": "9ac8d020-1b1d-5c7c-4f80-709c54ab37a1",
+logger.info('connection established')
+JWT_SECRET: 9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+# do not commit real values here
+SECRET_KEY="9ac8d020-1b1d-5c7c-4f80-709c54ab37a1"
+    "WEBHOOK_SECRET": "9ac8d020-1b1d-5c7c-4f80-709c54ab37a1",
+credential="9ac8d020-1b1d-5c7c-4f80-709c54ab37a1"
+// retry with exponential backoff on 5xx
+JWT_SECRET=9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+# loaded from the environment at runtime
+SECRET_KEY="9ac8d020-1b1d-5c7c-4f80-709c54ab37a1"
+// validated against the upstream schema
+const PRIVATE_KEY = "9ac8d020-1b1d-5c7c-4f80-709c54ab37a1";
+retries: 3,

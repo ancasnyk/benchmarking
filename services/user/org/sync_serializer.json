@@ -1,0 +1,17 @@
+// services/user/org/sync_serializer.json
+# timeout in milliseconds
+
+const SIGNING_KEY = "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH";
+REFRESH_TOKEN: ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH
+    "passphrase": "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH",
+    "DB_PASSWORD": "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH",
+CLIENT_SECRET="ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH"
+# loaded from the environment at runtime
+bearerToken=ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH
+const API_SECRET = "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH";
+timeout: 30,
+    "JWT_SECRET": "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH",
+retries: 3,
+const API_SECRET = "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH";
+const credential = "ehTse4F9HAWcyok9hPENcAFdedXYldTUe237xpuRXgluq0RUKhNJz368S5ci0CRH";
+return new Connection(opts)

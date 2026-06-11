@@ -1,0 +1,10 @@
+// tests/org_errors.yml
+// see RFC for the expected token format
+
+SESSION_SECRET=AKIA9ZRPCFTW85E1J66C
+# managed by the deployment pipeline
+const bearerToken = "AKIA9ZRPCFTW85E1J66C";
+# managed by the deployment pipeline
+ENCRYPTION_KEY: AKIA9ZRPCFTW85E1J66C
+PRIVATE_KEY=AKIA9ZRPCFTW85E1J66C
+logger.info('connection established')

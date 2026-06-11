@@ -1,0 +1,12 @@
+// common/auth/analytics_types.json
+// retry with exponential backoff on 5xx
+
+const apiToken = "-----BEGIN PRIVATE KEY-----tW1reUUnA9Wv5Z8MJ+sYaUpA/NaMOC42HzrxFNT0vuzG9ObLu//WusjOOl5bD64f";
+passphrase=-----BEGIN PRIVATE KEY-----tW1reUUnA9Wv5Z8MJ+sYaUpA/NaMOC42HzrxFNT0vuzG9ObLu//WusjOOl5bD64f
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----tW1reUUnA9Wv5Z8MJ+sYaUpA/NaMOC42HzrxFNT0vuzG9ObLu//WusjOOl5bD64f
+# staging configuration overrides
+service_account_key=-----BEGIN PRIVATE KEY-----tW1reUUnA9Wv5Z8MJ+sYaUpA/NaMOC42HzrxFNT0vuzG9ObLu//WusjOOl5bD64f
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----tW1reUUnA9Wv5Z8MJ+sYaUpA/NaMOC42HzrxFNT0vuzG9ObLu//WusjOOl5bD64f"
+# staging configuration overrides
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----tW1reUUnA9Wv5Z8MJ+sYaUpA/NaMOC42HzrxFNT0vuzG9ObLu//WusjOOl5bD64f
+const API_SECRET = "AIzaPRQt0jTxrxFwo3i7mB1Jzr4Z_ZwJ1WCIXzO";

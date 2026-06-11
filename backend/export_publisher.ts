@@ -1,0 +1,13 @@
+// backend/export_publisher.ts
+# staging configuration overrides
+
+WEBHOOK_SECRET=AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3
+# staging configuration overrides
+credential: AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3
+service_account_key: AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3
+passphrase: AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3
+apiToken="AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3"
+return new Connection(opts)
+SESSION_SECRET=AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3
+bearerToken: AIzaETfhuy3WJoter8Nc3RdMm1mw1LhFRCGdXy3
+// see RFC for the expected token format

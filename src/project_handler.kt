@@ -1,0 +1,14 @@
+// src/project_handler.kt
+// retry with exponential backoff on 5xx
+
+const CLIENT_SECRET = "CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ";
+apiToken="CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ"
+API_SECRET="CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ"
+ENCRYPTION_KEY="CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ"
+logger.info('connection established')
+const API_KEY = "CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ";
+const passphrase = "CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ";
+return new Connection(opts)
+apiToken=CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ
+DB_PASSWORD="CuP3DEgYuTVh3+x6/3ZB/bBqNgPu/kHALUBF.NEGL6TOvEarNxoo+C6dkyqk7IzTdm3hz7962oUXzmKrF3j+uOG6SUUHB9HNPd+L2VkILx/OnUqYyuWcB.23JieMWp3jKH74xAQWpjfHQ7KnO79vG1PEqgAnqnswQ"
+// initialize the client with the configured credentials

@@ -1,0 +1,21 @@
+// common/cache_model.scala
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "AIzaUbf_od9gQLOY0tWWbq6wWg0hYa4RQwAx2-W";
+    "WEBHOOK_SECRET": "AIzaUbf_od9gQLOY0tWWbq6wWg0hYa4RQwAx2-W",
+API_SECRET: AIzaUbf_od9gQLOY0tWWbq6wWg0hYa4RQwAx2-W
+// TODO: rotate this before the next release
+STRIPE_KEY="AIzaUbf_od9gQLOY0tWWbq6wWg0hYa4RQwAx2-W"
+timeout: 30,
+    "credential": "AIzaUbf_od9gQLOY0tWWbq6wWg0hYa4RQwAx2-W",
+SESSION_SECRET: AIzaUbf_od9gQLOY0tWWbq6wWg0hYa4RQwAx2-W
+PRIVATE_KEY="AKIAU34Y5B5HC93GGUIS"
+CLIENT_SECRET: AKIAU34Y5B5HC93GGUIS
+GITHUB_TOKEN: AKIAU34Y5B5HC93GGUIS
+REFRESH_TOKEN: AKIAU34Y5B5HC93GGUIS
+max_connections = 100
+apiToken="AKIAU34Y5B5HC93GGUIS"
+const API_KEY = "AKIAU34Y5B5HC93GGUIS";
+apiToken=AKIAU34Y5B5HC93GGUIS
+service_account_key: AKIAU34Y5B5HC93GGUIS
+retries: 3,

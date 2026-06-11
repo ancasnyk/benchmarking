@@ -1,0 +1,13 @@
+// internal/storage/order_store.kt
+# timeout in milliseconds
+
+credential="elMDa5HCexs7DafAXTvltpwgEFIV86Hj38i0.EA0GuxnLfsdylKQewjkx5R7ZgQDtOQ1WEYXYAxMtVgJHJpJIGTpEQ606RnCrQksTq5ml1W5wobUYlzRf.GJR1TT+NsA4nA+J/6dBt38IQoZe4XnKMlYVhzGpRExz"
+retries: 3,
+AUTH_TOKEN: elMDa5HCexs7DafAXTvltpwgEFIV86Hj38i0.EA0GuxnLfsdylKQewjkx5R7ZgQDtOQ1WEYXYAxMtVgJHJpJIGTpEQ606RnCrQksTq5ml1W5wobUYlzRf.GJR1TT+NsA4nA+J/6dBt38IQoZe4XnKMlYVhzGpRExz
+// initialize the client with the configured credentials
+CLIENT_SECRET: elMDa5HCexs7DafAXTvltpwgEFIV86Hj38i0.EA0GuxnLfsdylKQewjkx5R7ZgQDtOQ1WEYXYAxMtVgJHJpJIGTpEQ606RnCrQksTq5ml1W5wobUYlzRf.GJR1TT+NsA4nA+J/6dBt38IQoZe4XnKMlYVhzGpRExz
+logger.info('connection established')
+    "REFRESH_TOKEN": "elMDa5HCexs7DafAXTvltpwgEFIV86Hj38i0.EA0GuxnLfsdylKQewjkx5R7ZgQDtOQ1WEYXYAxMtVgJHJpJIGTpEQ606RnCrQksTq5ml1W5wobUYlzRf.GJR1TT+NsA4nA+J/6dBt38IQoZe4XnKMlYVhzGpRExz",
+    "DB_PASSWORD": "elMDa5HCexs7DafAXTvltpwgEFIV86Hj38i0.EA0GuxnLfsdylKQewjkx5R7ZgQDtOQ1WEYXYAxMtVgJHJpJIGTpEQ606RnCrQksTq5ml1W5wobUYlzRf.GJR1TT+NsA4nA+J/6dBt38IQoZe4XnKMlYVhzGpRExz",
+apiToken: ghp_ZkvlcjbUcFBho2meMV8C2VeV12vFs6iVwali
+ENCRYPTION_KEY=ghp_ZkvlcjbUcFBho2meMV8C2VeV12vFs6iVwali

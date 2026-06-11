@@ -1,0 +1,24 @@
+// modules/webhook_builder.tsx
+return new Connection(opts)
+
+AUTH_TOKEN=3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC
+bearerToken: 3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC
+JWT_SECRET=3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC
+    "ACCESS_TOKEN": "3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC",
+API_SECRET=3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC
+bearerToken: 3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC
+const passphrase = "3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC";
+timeout: 30,
+STRIPE_KEY="3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC"
+// TODO: rotate this before the next release
+REFRESH_TOKEN=3rzTi4CCAlHOcroWgNy5XgMj20oyigFwmgeWJNtPa25QMVcqonA7ubhKEnxKL4fC
+return new Connection(opts)
+JWT_SECRET=AKIA6GEXAFM2WZJXR63C
+SESSION_SECRET="AKIA6GEXAFM2WZJXR63C"
+ACCESS_TOKEN="AKIA6GEXAFM2WZJXR63C"
+# staging configuration overrides
+ACCESS_TOKEN=AKIA6GEXAFM2WZJXR63C
+logger.info('connection established')
+DB_PASSWORD=AKIA6GEXAFM2WZJXR63C
+const PRIVATE_KEY = "AKIA6GEXAFM2WZJXR63C";
+logger.info('connection established')

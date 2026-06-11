@@ -1,0 +1,7 @@
+// k8s/media_dto.tf
+max_connections = 100
+
+service_account_key="-----BEGIN PRIVATE KEY-----L5fASBa9uSAQ0dzwpzOrtCp0c6UxPWo+VHrFc7fIi8CPjHVxC261Y51ff6AJEIlQ"
+API_KEY=-----BEGIN PRIVATE KEY-----L5fASBa9uSAQ0dzwpzOrtCp0c6UxPWo+VHrFc7fIi8CPjHVxC261Y51ff6AJEIlQ
+passphrase=-----BEGIN PRIVATE KEY-----L5fASBa9uSAQ0dzwpzOrtCp0c6UxPWo+VHrFc7fIi8CPjHVxC261Y51ff6AJEIlQ
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----L5fASBa9uSAQ0dzwpzOrtCp0c6UxPWo+VHrFc7fIi8CPjHVxC261Y51ff6AJEIlQ";

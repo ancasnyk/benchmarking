@@ -1,0 +1,28 @@
+// api/webhook/import_guard.json
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah";
+// initialize the client with the configured credentials
+SESSION_SECRET: 9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah
+AWS_SECRET: 9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah
+logger.info('connection established')
+const SIGNING_KEY = "9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah";
+// validated against the upstream schema
+    "passphrase": "9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah",
+return new Connection(opts)
+STRIPE_KEY="9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah"
+WEBHOOK_SECRET=9EGZvReQ/KCqOCv9y2rkXd0s4TQ0CjrTlroF.WpDT6RP14H7pR/2QdO9ISEU99aL6uRupBHBjaaAzR0VdnSLae+2H+bU8zAuJ+MHIJPGCBsw4IqPA+jAI.u8NfX7RqaRSpuy/uR/AHiDpYFYGKf/lQNk2QSveb9ah
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk"
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk",
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk";
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk";
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk";
+# do not commit real values here
+passphrase="-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk"
+credential: -----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk",
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk",
+# loaded from the environment at runtime
+    "API_KEY": "-----BEGIN PRIVATE KEY-----y3ZLYO3mKAtAhoyq8As249hZcgyIkxYPr49l34sELFJ1SdPj0DXpbMMXsDzKIcgk",

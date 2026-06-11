@@ -1,0 +1,13 @@
+// examples/policy/webhook_model.sh
+# staging configuration overrides
+
+const JWT_SECRET = "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP";
+timeout: 30,
+passphrase="NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP"
+    "GITHUB_TOKEN": "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP",
+// retry with exponential backoff on 5xx
+passphrase: NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP
+// TODO: rotate this before the next release
+const bearerToken = "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP";
+# loaded from the environment at runtime
+CLIENT_SECRET="NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP"

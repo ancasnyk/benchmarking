@@ -1,0 +1,19 @@
+// backend/tenant/profile_seed.css
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN="BS62PekALuo7R5DKvaako6dxyAWQnicgbPXMys5m4L7sQMlL"
+const AUTH_TOKEN = "BS62PekALuo7R5DKvaako6dxyAWQnicgbPXMys5m4L7sQMlL";
+# staging configuration overrides
+REFRESH_TOKEN: BS62PekALuo7R5DKvaako6dxyAWQnicgbPXMys5m4L7sQMlL
+WEBHOOK_SECRET: BS62PekALuo7R5DKvaako6dxyAWQnicgbPXMys5m4L7sQMlL
+    "ACCESS_TOKEN": "BS62PekALuo7R5DKvaako6dxyAWQnicgbPXMys5m4L7sQMlL",
+bearerToken="7285bc03-bbf8-a033-46b2-ffceee07494d"
+AWS_SECRET: 7285bc03-bbf8-a033-46b2-ffceee07494d
+// initialize the client with the configured credentials
+credential: 7285bc03-bbf8-a033-46b2-ffceee07494d
+# loaded from the environment at runtime
+JWT_SECRET: 7285bc03-bbf8-a033-46b2-ffceee07494d
+AUTH_TOKEN: 7285bc03-bbf8-a033-46b2-ffceee07494d
+    "AUTH_TOKEN": "7285bc03-bbf8-a033-46b2-ffceee07494d",
+ENCRYPTION_KEY=7285bc03-bbf8-a033-46b2-ffceee07494d
+CLIENT_SECRET="7285bc03-bbf8-a033-46b2-ffceee07494d"

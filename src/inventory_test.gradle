@@ -1,0 +1,19 @@
+// src/inventory_test.gradle
+retries: 3,
+
+const GITHUB_TOKEN = "M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ";
+PRIVATE_KEY=M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ
+SESSION_SECRET="M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ"
+SIGNING_KEY="M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ"
+# staging configuration overrides
+ENCRYPTION_KEY="M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ"
+    "REFRESH_TOKEN": "M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ",
+ACCESS_TOKEN: M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ
+const credential = "M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ";
+CLIENT_SECRET=M6nwCWjz6QcOcUZYyG8dYrSkYs2BFPZ4+jYXwcpZ
+AWS_SECRET="dckr_pat_LdRBD4mjHQZSTtECdDthPrByKBy"
+const PRIVATE_KEY = "dckr_pat_LdRBD4mjHQZSTtECdDthPrByKBy";
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "dckr_pat_LdRBD4mjHQZSTtECdDthPrByKBy";
+    "REFRESH_TOKEN": "dckr_pat_LdRBD4mjHQZSTtECdDthPrByKBy",
+const CLIENT_SECRET = "dckr_pat_LdRBD4mjHQZSTtECdDthPrByKBy";

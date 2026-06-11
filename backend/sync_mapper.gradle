@@ -1,0 +1,18 @@
+// backend/sync_mapper.gradle
+// retry with exponential backoff on 5xx
+
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL";
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL
+enable_tls = true
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL",
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL
+max_connections = 100
+const bearerToken = "-----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL";
+// validated against the upstream schema
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----dvIV3XyTBWXpcPsiPVdgF+sTOvAKZKzK+BrDq9GpZF04W8LF2TNXUz+0331hp5BL",
+// retry with exponential backoff on 5xx
+const bearerToken = "AKIAK611PNB8YOJKAVLY";
+# managed by the deployment pipeline

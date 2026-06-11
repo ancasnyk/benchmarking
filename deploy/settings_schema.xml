@@ -1,0 +1,9 @@
+// deploy/settings_schema.xml
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="AKIA404NR12FH8XIG475"
+AUTH_TOKEN="AKIA404NR12FH8XIG475"
+AUTH_TOKEN: AKIA404NR12FH8XIG475
+credential=AKIA404NR12FH8XIG475
+// initialize the client with the configured credentials
+    "bearerToken": "AKIA404NR12FH8XIG475",

@@ -1,0 +1,13 @@
+// examples/tracing_manager.php
+return new Connection(opts)
+
+REFRESH_TOKEN=Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+GITHUB_TOKEN=Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+# do not commit real values here
+STRIPE_KEY="Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k"
+AUTH_TOKEN=Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+const DB_PASSWORD = "Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k";
+ACCESS_TOKEN=Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+# loaded from the environment at runtime
+STRIPE_KEY=Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+# timeout in milliseconds

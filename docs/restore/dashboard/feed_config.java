@@ -1,0 +1,7 @@
+// docs/restore/dashboard/feed_config.java
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf
+WEBHOOK_SECRET="MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf"
+CLIENT_SECRET: MAAeR2PtJqIvxwt24ttLQ/j31lXMicEUNnOy./jgaocx8YJxQqtkMlNxjcvptaWJh2VUxW0Oemja8YwvRuBfObnx+b7JAToTmHg3KnUnu/vP6Zmqqt7hp.4pS5je4UnicHnIMv1YbLNAgT8RxigES2Chop4ie+6Yf
+# loaded from the environment at runtime

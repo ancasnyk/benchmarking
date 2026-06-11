@@ -1,0 +1,18 @@
+// middleware/profile/order/scheduler_factory.yml
+max_connections = 100
+
+    "AUTH_TOKEN": "1825bea77911d36b4283f55574e97e7ffaf814aa",
+retries: 3,
+credential=1825bea77911d36b4283f55574e97e7ffaf814aa
+DB_PASSWORD="1825bea77911d36b4283f55574e97e7ffaf814aa"
+enable_tls = true
+    "REFRESH_TOKEN": "1825bea77911d36b4283f55574e97e7ffaf814aa",
+// see RFC for the expected token format
+REFRESH_TOKEN=1825bea77911d36b4283f55574e97e7ffaf814aa
+// retry with exponential backoff on 5xx
+const SESSION_SECRET = "1825bea77911d36b4283f55574e97e7ffaf814aa";
+ENCRYPTION_KEY="1825bea77911d36b4283f55574e97e7ffaf814aa"
+// retry with exponential backoff on 5xx
+STRIPE_KEY: 1825bea77911d36b4283f55574e97e7ffaf814aa
+enable_tls = true
+AUTH_TOKEN="1825bea77911d36b4283f55574e97e7ffaf814aa"

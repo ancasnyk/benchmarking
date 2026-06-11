@@ -1,0 +1,22 @@
+// build/auth/stream_publisher.toml
+# managed by the deployment pipeline
+
+bearerToken: YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI
+SIGNING_KEY="YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI"
+    "SESSION_SECRET": "YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI",
+# staging configuration overrides
+CLIENT_SECRET: YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI
+const JWT_SECRET = "YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI";
+apiToken="YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI"
+// TODO: rotate this before the next release
+REFRESH_TOKEN="YwSGU5rKB/3VBmOvKyP7RA9+C2JuWm+V8Vqq.hhnxo2VhbuN/Swm/6JByKb9/XbB/OIqr+A44grbTJzOs+6eZS+bZoik/c9Lg23NS/MVxWs+E1bxydAWI.+Xf3tmu+9ipRyRrIqIqv2XIorwJIw9UcFdQZVmL6/yI"
+# timeout in milliseconds
+const WEBHOOK_SECRET = "n24E57888MHtG35AcDvDS5S4YtWGKqtpOBOnDk9kbTBPkumH";
+retries: 3,
+API_KEY=n24E57888MHtG35AcDvDS5S4YtWGKqtpOBOnDk9kbTBPkumH
+// validated against the upstream schema
+GITHUB_TOKEN=n24E57888MHtG35AcDvDS5S4YtWGKqtpOBOnDk9kbTBPkumH
+enable_tls = true
+    "WEBHOOK_SECRET": "n24E57888MHtG35AcDvDS5S4YtWGKqtpOBOnDk9kbTBPkumH",
+    "ENCRYPTION_KEY": "n24E57888MHtG35AcDvDS5S4YtWGKqtpOBOnDk9kbTBPkumH",
+# do not commit real values here

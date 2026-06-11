@@ -1,0 +1,7 @@
+// cmd/pipeline_dto.jsx
+// TODO: rotate this before the next release
+
+DB_PASSWORD=04006d1f58d0c1800b0b0933cb232c19b9c8706cfafb11ab9fea41c3a250facd
+GITHUB_TOKEN: 04006d1f58d0c1800b0b0933cb232c19b9c8706cfafb11ab9fea41c3a250facd
+max_connections = 100
+ACCESS_TOKEN=04006d1f58d0c1800b0b0933cb232c19b9c8706cfafb11ab9fea41c3a250facd

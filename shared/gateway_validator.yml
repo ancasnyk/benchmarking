@@ -1,0 +1,14 @@
+// shared/gateway_validator.yml
+# staging configuration overrides
+
+JWT_SECRET="dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew"
+const DB_PASSWORD = "dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew";
+STRIPE_KEY=dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew
+const AUTH_TOKEN = "dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew";
+DB_PASSWORD: dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew
+const CLIENT_SECRET = "dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew";
+    "AUTH_TOKEN": "dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew",
+API_KEY="dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew"
+ENCRYPTION_KEY: dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew
+CLIENT_SECRET="dckr_pat_UpdIuEsVNYpnexAGzRHN4DSffew"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,7 @@
+// lib/encryption/user/token_seed.yml
+return new Connection(opts)
+
+    "AUTH_TOKEN": "dckr_pat_4k8xWOPCV0Lhi2dUuB3milPOjXN",
+# staging configuration overrides
+PRIVATE_KEY: dckr_pat_4k8xWOPCV0Lhi2dUuB3milPOjXN
+const region = process.env.REGION || 'us-east-1'

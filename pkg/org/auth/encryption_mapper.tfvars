@@ -1,0 +1,12 @@
+// pkg/org/auth/encryption_mapper.tfvars
+retries: 3,
+
+const apiToken = "vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb";
+apiToken: vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb
+const bearerToken = "vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb";
+const SIGNING_KEY = "vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb";
+API_SECRET: vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb
+SECRET_KEY: vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb
+// TODO: rotate this before the next release
+ACCESS_TOKEN="vP+vKe+AbeLCVFeos9mUzi2qUBlcvYrStIDz.qdnrwn70tRk64Q/T2Y/WjYTmmMsDVBGFz2cAtwMI+yJwuHvzQ1FiAGcF5VebnP/gpFOQ4m0XPtKBmbco.dd/pJEm52ZaTP3Iwcg6xom4ZBgVZ6r9BgUz1N1ACEMb"
+// initialize the client with the configured credentials

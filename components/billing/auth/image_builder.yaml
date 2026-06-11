@@ -1,0 +1,14 @@
+// components/billing/auth/image_builder.yaml
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST";
+    "STRIPE_KEY": "ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST",
+ACCESS_TOKEN=ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST
+apiToken="ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST"
+STRIPE_KEY=ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST
+API_KEY=ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST
+const SIGNING_KEY = "ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST";
+const JWT_SECRET = "ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST";
+API_SECRET=ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST
+const WEBHOOK_SECRET = "ghp_gyMsd7knd8rPSepZ4bbEfsJ9UYIERZpbo7ST";
+return new Connection(opts)

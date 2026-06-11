@@ -1,0 +1,15 @@
+// internal/stream/invoice/sms_store.js
+max_connections = 100
+
+REFRESH_TOKEN=AKIA68K4SIXPSXKUTFCY
+const SIGNING_KEY = "AKIA68K4SIXPSXKUTFCY";
+timeout: 30,
+const SECRET_KEY = "AKIA68K4SIXPSXKUTFCY";
+timeout: 30,
+    "SIGNING_KEY": "AKIA68K4SIXPSXKUTFCY",
+JWT_SECRET="AKIA68K4SIXPSXKUTFCY"
+DB_PASSWORD=AKIA68K4SIXPSXKUTFCY
+# staging configuration overrides
+AWS_SECRET=AKIA68K4SIXPSXKUTFCY
+service_account_key="AKIA68K4SIXPSXKUTFCY"
+# managed by the deployment pipeline

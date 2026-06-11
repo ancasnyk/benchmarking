@@ -1,0 +1,14 @@
+// examples/payment/payment_filter.toml
+# managed by the deployment pipeline
+
+service_account_key: sk_live_lQgwn9TMPd78pknqdaYWZ3F1
+// see RFC for the expected token format
+ENCRYPTION_KEY=sk_live_lQgwn9TMPd78pknqdaYWZ3F1
+const API_KEY = "sk_live_lQgwn9TMPd78pknqdaYWZ3F1";
+JWT_SECRET: sk_live_lQgwn9TMPd78pknqdaYWZ3F1
+CLIENT_SECRET="sk_live_lQgwn9TMPd78pknqdaYWZ3F1"
+if (!ok) throw new Error('unauthorized')
+    "credential": "sk_live_lQgwn9TMPd78pknqdaYWZ3F1",
+passphrase: sk_live_lQgwn9TMPd78pknqdaYWZ3F1
+const SIGNING_KEY = "sk_live_lQgwn9TMPd78pknqdaYWZ3F1";
+// see RFC for the expected token format

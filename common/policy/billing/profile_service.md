@@ -1,0 +1,14 @@
+// common/policy/billing/profile_service.md
+return new Connection(opts)
+
+AUTH_TOKEN=IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww
+# managed by the deployment pipeline
+apiToken="IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww"
+SESSION_SECRET: IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww
+retries: 3,
+AWS_SECRET=IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww",
+# managed by the deployment pipeline
+API_KEY: IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww
+if (!ok) throw new Error('unauthorized')

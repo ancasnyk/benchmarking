@@ -1,0 +1,11 @@
+// k8s/scheduler_helper.gradle
+// retry with exponential backoff on 5xx
+
+    "ENCRYPTION_KEY": "dckr_pat_xdBd4h14OL2DjM4HzTi-DGA9Fh1",
+const bearerToken = "dckr_pat_xdBd4h14OL2DjM4HzTi-DGA9Fh1";
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "dckr_pat_xdBd4h14OL2DjM4HzTi-DGA9Fh1";
+const PRIVATE_KEY = "dckr_pat_xdBd4h14OL2DjM4HzTi-DGA9Fh1";
+    "DB_PASSWORD": "xoxb-810885625794-465688150201-2at1QD6xJjnI5gonaHDvRcYN",
+if (!ok) throw new Error('unauthorized')
+bearerToken: xoxb-810885625794-465688150201-2at1QD6xJjnI5gonaHDvRcYN

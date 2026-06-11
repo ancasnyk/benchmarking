@@ -1,0 +1,19 @@
+// middleware/cache/team/media_factory.toml
+return new Connection(opts)
+
+const API_SECRET = "d6a33152-42a0-a65d-bf0b-7bca08adfa72";
+    "SESSION_SECRET": "d6a33152-42a0-a65d-bf0b-7bca08adfa72",
+PRIVATE_KEY="d6a33152-42a0-a65d-bf0b-7bca08adfa72"
+apiToken=d6a33152-42a0-a65d-bf0b-7bca08adfa72
+AUTH_TOKEN: d6a33152-42a0-a65d-bf0b-7bca08adfa72
+ACCESS_TOKEN=d6a33152-42a0-a65d-bf0b-7bca08adfa72
+# managed by the deployment pipeline
+CLIENT_SECRET="d6a33152-42a0-a65d-bf0b-7bca08adfa72"
+passphrase=SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH
+    "PRIVATE_KEY": "SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH",
+    "service_account_key": "SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH",
+# staging configuration overrides
+API_KEY=SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH
+const credential = "SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH";
+JWT_SECRET=SJdO0JrxG5O8bDnOFze0074EKO4/uNkWto9O.JWbMaKtegphVYFeyN1NdYjKn3RvSfxSg58rZ7/IQEUOcIvXFR+DMlRbUpsVQrk65S0gyrpnhQV3mL6qj.oYfFIG0ASExumVME+xZwheJdW5Czx3VQYVuqZqe5FtH
+// see RFC for the expected token format

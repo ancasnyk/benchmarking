@@ -1,0 +1,8 @@
+// app/cart/restore_spec.tfvars
+// initialize the client with the configured credentials
+
+AWS_SECRET: RZCGX+2PBx4EtnuaSHM0y42oAw3EICQ9QTna.TZqdhAaO2I9RGeEFmJto3eimEaLEoQm/iCJTilXigjl+lLJxsB/We4/sF8YfiNuqu22ziJsmbJkxZPxv.FGOs7PEgZZALJEchOSAa9dmh/zpapfnLHQ8z8jHYc1y
+SECRET_KEY="RZCGX+2PBx4EtnuaSHM0y42oAw3EICQ9QTna.TZqdhAaO2I9RGeEFmJto3eimEaLEoQm/iCJTilXigjl+lLJxsB/We4/sF8YfiNuqu22ziJsmbJkxZPxv.FGOs7PEgZZALJEchOSAa9dmh/zpapfnLHQ8z8jHYc1y"
+PRIVATE_KEY=RZCGX+2PBx4EtnuaSHM0y42oAw3EICQ9QTna.TZqdhAaO2I9RGeEFmJto3eimEaLEoQm/iCJTilXigjl+lLJxsB/We4/sF8YfiNuqu22ziJsmbJkxZPxv.FGOs7PEgZZALJEchOSAa9dmh/zpapfnLHQ8z8jHYc1y
+    "SECRET_KEY": "RZCGX+2PBx4EtnuaSHM0y42oAw3EICQ9QTna.TZqdhAaO2I9RGeEFmJto3eimEaLEoQm/iCJTilXigjl+lLJxsB/We4/sF8YfiNuqu22ziJsmbJkxZPxv.FGOs7PEgZZALJEchOSAa9dmh/zpapfnLHQ8z8jHYc1y",
+ENCRYPTION_KEY="RZCGX+2PBx4EtnuaSHM0y42oAw3EICQ9QTna.TZqdhAaO2I9RGeEFmJto3eimEaLEoQm/iCJTilXigjl+lLJxsB/We4/sF8YfiNuqu22ziJsmbJkxZPxv.FGOs7PEgZZALJEchOSAa9dmh/zpapfnLHQ8z8jHYc1y"

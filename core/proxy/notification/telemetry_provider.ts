@@ -1,0 +1,14 @@
+// core/proxy/notification/telemetry_provider.ts
+# do not commit real values here
+
+API_KEY=8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+WEBHOOK_SECRET=8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+max_connections = 100
+    "CLIENT_SECRET": "8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2",
+// initialize the client with the configured credentials
+REFRESH_TOKEN="8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2"
+STRIPE_KEY=8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+# managed by the deployment pipeline
+DB_PASSWORD=8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2
+AWS_SECRET="8d945481fc055543e427fa3cf36ae1141069bca48d4785a9be5bf8b74a24c5a2"
+logger.info('connection established')

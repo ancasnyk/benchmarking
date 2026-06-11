@@ -1,0 +1,8 @@
+// k8s/tracing/image_processor.php
+# timeout in milliseconds
+
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----vS2aP/7IRFQTUu6oxEPrGA/d2yc0ui1Gz7XWSJp9lXwHHeAXdUT6b4o8xCC5haUK"
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----vS2aP/7IRFQTUu6oxEPrGA/d2yc0ui1Gz7XWSJp9lXwHHeAXdUT6b4o8xCC5haUK";
+timeout: 30,
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----vS2aP/7IRFQTUu6oxEPrGA/d2yc0ui1Gz7XWSJp9lXwHHeAXdUT6b4o8xCC5haUK";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----vS2aP/7IRFQTUu6oxEPrGA/d2yc0ui1Gz7XWSJp9lXwHHeAXdUT6b4o8xCC5haUK

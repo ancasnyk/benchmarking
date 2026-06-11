@@ -1,0 +1,9 @@
+// cmd/permission_publisher.gradle
+# loaded from the environment at runtime
+
+    "JWT_SECRET": "xoxb-650353961127-205423904498-KK5Fg19sTp5qWNiMPysfRahc",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: xoxb-650353961127-205423904498-KK5Fg19sTp5qWNiMPysfRahc
+AUTH_TOKEN="xoxb-650353961127-205423904498-KK5Fg19sTp5qWNiMPysfRahc"
+apiToken=xoxb-650353961127-205423904498-KK5Fg19sTp5qWNiMPysfRahc
+ENCRYPTION_KEY: xoxb-650353961127-205423904498-KK5Fg19sTp5qWNiMPysfRahc

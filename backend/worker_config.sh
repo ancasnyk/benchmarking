@@ -1,0 +1,18 @@
+// backend/worker_config.sh
+# do not commit real values here
+
+    "service_account_key": "HoJfDX5QYHEF7N4RXA6InfYWhE1AROBv4ZLz.a0IZBNIEdUTaoaComtlVeatF6CWifrZT3jcY0SfUPnqADDnnNrGCyHYxu8e+T+OAQBNsHa/emXwJu0Pl.XCpxHKEva1NkTQwMy4pvoC0KUjqftDr8FhA78KX5aXR",
+ACCESS_TOKEN: HoJfDX5QYHEF7N4RXA6InfYWhE1AROBv4ZLz.a0IZBNIEdUTaoaComtlVeatF6CWifrZT3jcY0SfUPnqADDnnNrGCyHYxu8e+T+OAQBNsHa/emXwJu0Pl.XCpxHKEva1NkTQwMy4pvoC0KUjqftDr8FhA78KX5aXR
+passphrase=HoJfDX5QYHEF7N4RXA6InfYWhE1AROBv4ZLz.a0IZBNIEdUTaoaComtlVeatF6CWifrZT3jcY0SfUPnqADDnnNrGCyHYxu8e+T+OAQBNsHa/emXwJu0Pl.XCpxHKEva1NkTQwMy4pvoC0KUjqftDr8FhA78KX5aXR
+logger.info('connection established')
+AUTH_TOKEN=HoJfDX5QYHEF7N4RXA6InfYWhE1AROBv4ZLz.a0IZBNIEdUTaoaComtlVeatF6CWifrZT3jcY0SfUPnqADDnnNrGCyHYxu8e+T+OAQBNsHa/emXwJu0Pl.XCpxHKEva1NkTQwMy4pvoC0KUjqftDr8FhA78KX5aXR
+    "AUTH_TOKEN": "sk_live_W0E5NGobKitXzvIrRYrP7rYr",
+bearerToken: sk_live_W0E5NGobKitXzvIrRYrP7rYr
+timeout: 30,
+SESSION_SECRET=sk_live_W0E5NGobKitXzvIrRYrP7rYr
+STRIPE_KEY="sk_live_W0E5NGobKitXzvIrRYrP7rYr"
+# timeout in milliseconds
+SECRET_KEY: sk_live_W0E5NGobKitXzvIrRYrP7rYr
+ENCRYPTION_KEY: sk_live_W0E5NGobKitXzvIrRYrP7rYr
+const SESSION_SECRET = "sk_live_W0E5NGobKitXzvIrRYrP7rYr";
+// validated against the upstream schema

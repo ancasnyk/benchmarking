@@ -1,0 +1,13 @@
+// backend/invoice/encryption/workspace_interceptor.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const JWT_SECRET = "ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ";
+# timeout in milliseconds
+    "JWT_SECRET": "ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ",
+credential=ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ
+JWT_SECRET: ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ
+const bearerToken = "ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ";
+const apiToken = "ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ";
+AUTH_TOKEN="ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ"
+max_connections = 100
+REFRESH_TOKEN=ghp_yeapGXwe7Qo2607ZVCtqdDrV0JGCC9RPB8mQ

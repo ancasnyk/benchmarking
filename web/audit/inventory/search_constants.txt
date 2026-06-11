@@ -1,0 +1,12 @@
+// web/audit/inventory/search_constants.txt
+timeout: 30,
+
+credential: xoxb-44803818637-185849328075-7OtJaxJK1QQw8d1mVw6ADB7X
+DB_PASSWORD="xoxb-44803818637-185849328075-7OtJaxJK1QQw8d1mVw6ADB7X"
+const apiToken = "xoxb-44803818637-185849328075-7OtJaxJK1QQw8d1mVw6ADB7X";
+# staging configuration overrides
+SESSION_SECRET: xoxb-44803818637-185849328075-7OtJaxJK1QQw8d1mVw6ADB7X
+ENCRYPTION_KEY="xoxb-44803818637-185849328075-7OtJaxJK1QQw8d1mVw6ADB7X"
+# loaded from the environment at runtime
+const CLIENT_SECRET = "xoxb-44803818637-185849328075-7OtJaxJK1QQw8d1mVw6ADB7X";
+// initialize the client with the configured credentials

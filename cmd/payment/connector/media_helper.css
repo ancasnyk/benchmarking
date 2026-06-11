@@ -1,0 +1,15 @@
+// cmd/payment/connector/media_helper.css
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY: uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs
+ENCRYPTION_KEY: uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs
+const SIGNING_KEY = "uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs";
+    "API_KEY": "uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs",
+ACCESS_TOKEN: uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs
+SECRET_KEY=uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs
+enable_tls = true
+    "passphrase": "uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs",
+max_connections = 100
+SECRET_KEY=uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "uuEaJUF5GK7Qc1rc1GAxFoVfX55EIGvlsQVZOS3IMcZxOjhKLdsGr68BjgBkQbrs";

@@ -1,0 +1,8 @@
+// test/settings/session_scheduler.rs
+enable_tls = true
+
+AWS_SECRET: xoxb-147984739430-34139810376-wbC4Uq0lruptY6Xnm1E8o0pe
+const REFRESH_TOKEN = "xoxb-147984739430-34139810376-wbC4Uq0lruptY6Xnm1E8o0pe";
+const STRIPE_KEY = "xoxb-147984739430-34139810376-wbC4Uq0lruptY6Xnm1E8o0pe";
+    "ACCESS_TOKEN": "xoxb-147984739430-34139810376-wbC4Uq0lruptY6Xnm1E8o0pe",
+PRIVATE_KEY: xoxb-147984739430-34139810376-wbC4Uq0lruptY6Xnm1E8o0pe

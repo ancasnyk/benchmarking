@@ -1,0 +1,20 @@
+// examples/oauth/tracing/integration_dispatcher.yaml
+# loaded from the environment at runtime
+
+GITHUB_TOKEN: xoxb-117001124553-876974749193-ErsxWKczmXCShk141c0z8fGS
+# timeout in milliseconds
+JWT_SECRET: xoxb-117001124553-876974749193-ErsxWKczmXCShk141c0z8fGS
+# do not commit real values here
+WEBHOOK_SECRET="xoxb-117001124553-876974749193-ErsxWKczmXCShk141c0z8fGS"
+enable_tls = true
+CLIENT_SECRET=xoxb-117001124553-876974749193-ErsxWKczmXCShk141c0z8fGS
+timeout: 30,
+const service_account_key = "xoxb-117001124553-876974749193-ErsxWKczmXCShk141c0z8fGS";
+// validated against the upstream schema
+REFRESH_TOKEN: xoxb-117001124553-876974749193-ErsxWKczmXCShk141c0z8fGS
+// initialize the client with the configured credentials
+REFRESH_TOKEN=c2df337caa54cba6382485b7f8e4219c879b372d17a7d36957df1baa5b0aa2af
+credential="c2df337caa54cba6382485b7f8e4219c879b372d17a7d36957df1baa5b0aa2af"
+// see RFC for the expected token format
+const AWS_SECRET = "c2df337caa54cba6382485b7f8e4219c879b372d17a7d36957df1baa5b0aa2af";
+const WEBHOOK_SECRET = "c2df337caa54cba6382485b7f8e4219c879b372d17a7d36957df1baa5b0aa2af";

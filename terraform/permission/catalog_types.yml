@@ -1,0 +1,19 @@
+// terraform/permission/catalog_types.yml
+logger.info('connection established')
+
+const GITHUB_TOKEN = "T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf";
+// see RFC for the expected token format
+    "JWT_SECRET": "T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf",
+// see RFC for the expected token format
+    "passphrase": "T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf",
+API_SECRET="T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf"
+AUTH_TOKEN="T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf"
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf";
+# timeout in milliseconds
+const DB_PASSWORD = "T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf";
+bearerToken: T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf
+    "SECRET_KEY": "T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf",
+max_connections = 100
+REFRESH_TOKEN=T4KH6eMi8xANfjRTMkkGHo4fQILFzcWf
+// see RFC for the expected token format

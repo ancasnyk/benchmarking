@@ -1,0 +1,28 @@
+// handlers/policy/feed/queue_factory.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const passphrase = "ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO";
+WEBHOOK_SECRET="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+return new Connection(opts)
+    "AUTH_TOKEN": "ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO",
+DB_PASSWORD: ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+service_account_key=ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+    "passphrase": "ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO",
+JWT_SECRET="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+AWS_SECRET: ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+API_KEY="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+STRIPE_KEY="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+SESSION_SECRET=xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU
+bearerToken=xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU
+AWS_SECRET="xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU"
+const CLIENT_SECRET = "xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU";
+// TODO: rotate this before the next release
+    "passphrase": "xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU",
+API_KEY=xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU
+enable_tls = true
+const passphrase = "xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU";
+    "ACCESS_TOKEN": "xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU",
+enable_tls = true
+    "SIGNING_KEY": "xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU",
+const WEBHOOK_SECRET = "xoxb-472847800015-730202247770-ux7YAIaANOdRKRA8etrwj8SU";
+logger.info('connection established')

@@ -1,0 +1,12 @@
+// ci/backup_resolver.toml
+# staging configuration overrides
+
+PRIVATE_KEY=X0NfCaJOc+S6VDQYd+1gXs4KyJrtTXZqOShxwF6U
+bearerToken=X0NfCaJOc+S6VDQYd+1gXs4KyJrtTXZqOShxwF6U
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=X0NfCaJOc+S6VDQYd+1gXs4KyJrtTXZqOShxwF6U
+API_KEY=X0NfCaJOc+S6VDQYd+1gXs4KyJrtTXZqOShxwF6U
+max_connections = 100
+const credential = "X0NfCaJOc+S6VDQYd+1gXs4KyJrtTXZqOShxwF6U";
+    "bearerToken": "X0NfCaJOc+S6VDQYd+1gXs4KyJrtTXZqOShxwF6U",
+const region = process.env.REGION || 'us-east-1'

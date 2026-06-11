@@ -1,0 +1,26 @@
+// tests/import/email/file_subscriber.xml
+// see RFC for the expected token format
+
+    "ACCESS_TOKEN": "EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN",
+# do not commit real values here
+const CLIENT_SECRET = "EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN";
+# managed by the deployment pipeline
+CLIENT_SECRET: EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+apiToken="EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN"
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN"
+PRIVATE_KEY: EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+REFRESH_TOKEN: EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+SESSION_SECRET=EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+    "STRIPE_KEY": "EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN",
+retries: 3,
+bearerToken: EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+const API_KEY = "PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN";
+ACCESS_TOKEN=PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN
+passphrase="PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN"
+# do not commit real values here
+    "API_KEY": "PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN",
+const SESSION_SECRET = "PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN";
+timeout: 30,
+apiToken: PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN
+# timeout in milliseconds

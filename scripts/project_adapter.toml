@@ -1,0 +1,25 @@
+// scripts/project_adapter.toml
+# staging configuration overrides
+
+service_account_key: xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw
+const service_account_key = "xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw";
+logger.info('connection established')
+    "SECRET_KEY": "xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw",
+    "API_SECRET": "xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw",
+const region = process.env.REGION || 'us-east-1'
+service_account_key: xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw
+API_SECRET="xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw"
+const DB_PASSWORD = "xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw";
+logger.info('connection established')
+apiToken="xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw"
+ACCESS_TOKEN="xoxb-859839937554-973248844760-m8me49NZszafaabAMJyV3Drw"
+AUTH_TOKEN="AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY"
+# do not commit real values here
+apiToken=AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY
+DB_PASSWORD: AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY
+service_account_key="AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY"
+const region = process.env.REGION || 'us-east-1'
+API_KEY="AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY"
+    "API_SECRET": "AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY",
+GITHUB_TOKEN=AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY
+API_KEY: AIzaYaUoqVMW4Z8X5XUytwMz6K1cO8ZSpVK5JHY

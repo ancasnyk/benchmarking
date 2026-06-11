@@ -1,0 +1,19 @@
+// ci/email_factory.json
+retries: 3,
+
+    "REFRESH_TOKEN": "dckr_pat_GOQPXMGsVsvVLkof4roQuubnuCA",
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=dckr_pat_GOQPXMGsVsvVLkof4roQuubnuCA
+credential=dckr_pat_GOQPXMGsVsvVLkof4roQuubnuCA
+const WEBHOOK_SECRET = "dckr_pat_GOQPXMGsVsvVLkof4roQuubnuCA";
+# do not commit real values here
+SIGNING_KEY=xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR
+SIGNING_KEY="xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR"
+const CLIENT_SECRET = "xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR";
+ENCRYPTION_KEY: xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR
+// validated against the upstream schema
+GITHUB_TOKEN="xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR"
+API_SECRET=xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR
+bearerToken=xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR
+# staging configuration overrides
+SIGNING_KEY=xoxb-180804824310-990358018912-YITJezp3vtQtNSLDNqbjgCMR

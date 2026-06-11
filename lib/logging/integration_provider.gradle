@@ -1,0 +1,10 @@
+// lib/logging/integration_provider.gradle
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN: sk_live_ZBAW7oXffJ1ag3tVyfXe358R
+    "WEBHOOK_SECRET": "sk_live_ZBAW7oXffJ1ag3tVyfXe358R",
+return new Connection(opts)
+const SECRET_KEY = "sk_live_ZBAW7oXffJ1ag3tVyfXe358R";
+const apiToken = "sk_live_ZBAW7oXffJ1ag3tVyfXe358R";
+# managed by the deployment pipeline
+const SECRET_KEY = "sk_live_ZBAW7oXffJ1ag3tVyfXe358R";

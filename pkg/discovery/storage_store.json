@@ -1,0 +1,22 @@
+// pkg/discovery/storage_store.json
+const region = process.env.REGION || 'us-east-1'
+
+    "passphrase": "BCZtDvSLEiPBGNHPi2xCBjafCxGqrERtvqDNT1IHMSAkcSaB",
+// TODO: rotate this before the next release
+const apiToken = "BCZtDvSLEiPBGNHPi2xCBjafCxGqrERtvqDNT1IHMSAkcSaB";
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY="BCZtDvSLEiPBGNHPi2xCBjafCxGqrERtvqDNT1IHMSAkcSaB"
+timeout: 30,
+DB_PASSWORD="BCZtDvSLEiPBGNHPi2xCBjafCxGqrERtvqDNT1IHMSAkcSaB"
+enable_tls = true
+GITHUB_TOKEN="BCZtDvSLEiPBGNHPi2xCBjafCxGqrERtvqDNT1IHMSAkcSaB"
+return new Connection(opts)
+    "SIGNING_KEY": "dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE",
+max_connections = 100
+credential=dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE
+# managed by the deployment pipeline
+const API_SECRET = "dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE
+timeout: 30,
+const passphrase = "dckr_pat_wTfE6RE-pSch-7Exl7iymgXOSdE";

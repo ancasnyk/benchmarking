@@ -1,0 +1,13 @@
+// web/oauth_parser.rb
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET=RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN
+passphrase="RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN"
+# timeout in milliseconds
+API_KEY="RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN"
+AWS_SECRET=RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN
+const ACCESS_TOKEN = "RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN";
+# managed by the deployment pipeline
+const bearerToken = "RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN";
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "RCzPKIMYgsAKNXBjBBrGL7h9yrTGVY/eJaJf.hQMn8cMrfN6zYvCsJUBEEnMjwwyH7t6+4PHoIwXKD1B7K+CKUs8+ZXakhNme35EznBU1w6qcsWmoU/yS.jh41qUQmDdySxkKb4TO2ARFuzSbpek4jV4iBHrbZrsN",

@@ -1,0 +1,11 @@
+// services/router/storage_fixture.toml
+timeout: 30,
+
+const SECRET_KEY = "xoxb-803854624157-536967389374-C65WEt30YaSlaX7kZXfxRmJx";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="xoxb-803854624157-536967389374-C65WEt30YaSlaX7kZXfxRmJx"
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "xoxb-803854624157-536967389374-C65WEt30YaSlaX7kZXfxRmJx",
+# do not commit real values here
+ACCESS_TOKEN=xoxb-803854624157-536967389374-C65WEt30YaSlaX7kZXfxRmJx
+retries: 3,

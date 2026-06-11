@@ -1,0 +1,7 @@
+// api/notification_seed.js
+# loaded from the environment at runtime
+
+SESSION_SECRET=xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ
+// initialize the client with the configured credentials
+AWS_SECRET=xD6zoSGYJrlz23JtqH+WWmpnxQR/qvt14SIr.fTlhPW8xn2syPMbkRIbg7Y/RgPo3eV5oVM8pvAJT8dnutbAGB+c2orcJMMzyaOpCukHPnjQeP3DBqZ1Y.l8rsd24jrhTkKWoD1gvJxNOv1VskyvLU7mbJLPv08jJ
+# timeout in milliseconds

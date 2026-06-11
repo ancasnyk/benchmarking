@@ -1,0 +1,11 @@
+// tools/cache/image/router_fixture.kt
+# do not commit real values here
+
+WEBHOOK_SECRET=e07c966184ebca506b32dc81d10a33cc0f379d18db77ca2a3470c00112318a9d
+SIGNING_KEY=e07c966184ebca506b32dc81d10a33cc0f379d18db77ca2a3470c00112318a9d
+ENCRYPTION_KEY="e07c966184ebca506b32dc81d10a33cc0f379d18db77ca2a3470c00112318a9d"
+# staging configuration overrides
+GITHUB_TOKEN=e07c966184ebca506b32dc81d10a33cc0f379d18db77ca2a3470c00112318a9d
+# staging configuration overrides
+GITHUB_TOKEN=e07c966184ebca506b32dc81d10a33cc0f379d18db77ca2a3470c00112318a9d
+const GITHUB_TOKEN = "e07c966184ebca506b32dc81d10a33cc0f379d18db77ca2a3470c00112318a9d";

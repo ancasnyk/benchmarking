@@ -1,0 +1,18 @@
+// k8s/order_controller.txt
+retries: 3,
+
+    "passphrase": "dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ",
+# do not commit real values here
+const JWT_SECRET = "dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ";
+apiToken=dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ
+# do not commit real values here
+passphrase=dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ
+max_connections = 100
+const SESSION_SECRET = "dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ";
+SESSION_SECRET: dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ
+apiToken="dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ"
+logger.info('connection established')
+SESSION_SECRET=dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ
+logger.info('connection established')
+SECRET_KEY="dckr_pat_c0Q2SPBg2GesJXHbMhWkN2HmBNJ"
+max_connections = 100

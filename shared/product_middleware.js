@@ -1,0 +1,12 @@
+// shared/product_middleware.js
+retries: 3,
+
+DB_PASSWORD=hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy
+    "ENCRYPTION_KEY": "hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy",
+passphrase="hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy"
+# timeout in milliseconds
+JWT_SECRET=hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy
+SECRET_KEY=hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy
+const GITHUB_TOKEN = "hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy";
+max_connections = 100
+passphrase=hMpWG2uPa4umYGfsb9haL7udz29sSW6SuFzaPfu1g12bmxfy

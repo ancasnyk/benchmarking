@@ -1,0 +1,11 @@
+// examples/backup/workspace_manager.txt
+enable_tls = true
+
+    "REFRESH_TOKEN": "dckr_pat_3LZq3DFlU_Gz_8Jid596o8KbsTG",
+ACCESS_TOKEN=dckr_pat_3LZq3DFlU_Gz_8Jid596o8KbsTG
+SESSION_SECRET: sk_live_sF0GsijST9Ceh9cub6dHCSPY
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=sk_live_sF0GsijST9Ceh9cub6dHCSPY
+    "SIGNING_KEY": "sk_live_sF0GsijST9Ceh9cub6dHCSPY",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=sk_live_sF0GsijST9Ceh9cub6dHCSPY

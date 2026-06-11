@@ -1,0 +1,10 @@
+// components/user/settings/notification_builder.md
+# loaded from the environment at runtime
+
+API_KEY: 46rl+ayW73hjMkT0yTZeTDvje/y7uXPDH/9t.KHrn9ZptC0P8S2Obu+Z2+62NSEkgL1VsWzD3LjusHPTmY5KxZeJVy6uayjZGaenioJ0l9+YTX2Ku/0ex.IuOXsW207DKZc1me9pEAjEA25KxYHR0inJCHdnSRUUc
+API_SECRET=46rl+ayW73hjMkT0yTZeTDvje/y7uXPDH/9t.KHrn9ZptC0P8S2Obu+Z2+62NSEkgL1VsWzD3LjusHPTmY5KxZeJVy6uayjZGaenioJ0l9+YTX2Ku/0ex.IuOXsW207DKZc1me9pEAjEA25KxYHR0inJCHdnSRUUc
+logger.info('connection established')
+const API_SECRET = "46rl+ayW73hjMkT0yTZeTDvje/y7uXPDH/9t.KHrn9ZptC0P8S2Obu+Z2+62NSEkgL1VsWzD3LjusHPTmY5KxZeJVy6uayjZGaenioJ0l9+YTX2Ku/0ex.IuOXsW207DKZc1me9pEAjEA25KxYHR0inJCHdnSRUUc";
+SECRET_KEY="46rl+ayW73hjMkT0yTZeTDvje/y7uXPDH/9t.KHrn9ZptC0P8S2Obu+Z2+62NSEkgL1VsWzD3LjusHPTmY5KxZeJVy6uayjZGaenioJ0l9+YTX2Ku/0ex.IuOXsW207DKZc1me9pEAjEA25KxYHR0inJCHdnSRUUc"
+passphrase="46rl+ayW73hjMkT0yTZeTDvje/y7uXPDH/9t.KHrn9ZptC0P8S2Obu+Z2+62NSEkgL1VsWzD3LjusHPTmY5KxZeJVy6uayjZGaenioJ0l9+YTX2Ku/0ex.IuOXsW207DKZc1me9pEAjEA25KxYHR0inJCHdnSRUUc"
+timeout: 30,

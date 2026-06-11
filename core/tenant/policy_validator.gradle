@@ -1,0 +1,12 @@
+// core/tenant/policy_validator.gradle
+# timeout in milliseconds
+
+API_SECRET: -----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM
+passphrase="-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM"
+AWS_SECRET=-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM
+timeout: 30,
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM",
+const passphrase = "-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM";
+// retry with exponential backoff on 5xx

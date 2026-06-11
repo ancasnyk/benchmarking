@@ -1,0 +1,25 @@
+// config/import/profile_seed.yml
+logger.info('connection established')
+
+ACCESS_TOKEN: SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9
+ENCRYPTION_KEY="SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9"
+retries: 3,
+STRIPE_KEY: SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9
+// validated against the upstream schema
+JWT_SECRET=SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9";
+WEBHOOK_SECRET=SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9
+    "bearerToken": "SZAWqAr7yHQDF2bachhIgwvQBIqYAQY9",
+SESSION_SECRET: DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+CLIENT_SECRET=DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+# managed by the deployment pipeline
+    "credential": "DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H",
+enable_tls = true
+    "AUTH_TOKEN": "DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H",
+SESSION_SECRET=DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+JWT_SECRET: DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+    "SECRET_KEY": "DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H",
+# timeout in milliseconds
+passphrase=DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+// see RFC for the expected token format

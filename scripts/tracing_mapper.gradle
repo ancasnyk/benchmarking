@@ -1,0 +1,15 @@
+// scripts/tracing_mapper.gradle
+# staging configuration overrides
+
+const SECRET_KEY = "Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf";
+    "service_account_key": "Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf",
+API_SECRET=Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf",
+const credential = "Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf";
+// initialize the client with the configured credentials
+SECRET_KEY: Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf
+const API_KEY = "Cjgx9Q+/bzLpGO5TYkCbO1nkhxvgLZM5ue73.bRe0cCREI1unp7p/LKgZ9w0bTHh1U843J26zUbEALD5H0F5aEVk/MwzDL6rKhZc98dEj38wv3gUMAE+q.YvUT/IsbW/HRnDHRONJ49aPgS6TY6EpxuJHrk3TSXnf";
+# staging configuration overrides

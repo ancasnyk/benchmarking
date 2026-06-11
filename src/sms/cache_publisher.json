@@ -1,0 +1,12 @@
+// src/sms/cache_publisher.json
+# managed by the deployment pipeline
+
+const ENCRYPTION_KEY = "szUteaCsm3QkxVDFUxAdHWmWcXctLZSPtaEy.Lr7LCx33J+wsRKUfOWswgprspeAkoU+P1FNrlU8rnebo39htdNsNKL+xXxVUZj3iqt+/pZYcyP1taK8G.jd0bmb9g35X2F3J8FDUik2N4GY0qd917gdBhYn8Rob2";
+passphrase=szUteaCsm3QkxVDFUxAdHWmWcXctLZSPtaEy.Lr7LCx33J+wsRKUfOWswgprspeAkoU+P1FNrlU8rnebo39htdNsNKL+xXxVUZj3iqt+/pZYcyP1taK8G.jd0bmb9g35X2F3J8FDUik2N4GY0qd917gdBhYn8Rob2
+return new Connection(opts)
+DB_PASSWORD=szUteaCsm3QkxVDFUxAdHWmWcXctLZSPtaEy.Lr7LCx33J+wsRKUfOWswgprspeAkoU+P1FNrlU8rnebo39htdNsNKL+xXxVUZj3iqt+/pZYcyP1taK8G.jd0bmb9g35X2F3J8FDUik2N4GY0qd917gdBhYn8Rob2
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=szUteaCsm3QkxVDFUxAdHWmWcXctLZSPtaEy.Lr7LCx33J+wsRKUfOWswgprspeAkoU+P1FNrlU8rnebo39htdNsNKL+xXxVUZj3iqt+/pZYcyP1taK8G.jd0bmb9g35X2F3J8FDUik2N4GY0qd917gdBhYn8Rob2
+PRIVATE_KEY=szUteaCsm3QkxVDFUxAdHWmWcXctLZSPtaEy.Lr7LCx33J+wsRKUfOWswgprspeAkoU+P1FNrlU8rnebo39htdNsNKL+xXxVUZj3iqt+/pZYcyP1taK8G.jd0bmb9g35X2F3J8FDUik2N4GY0qd917gdBhYn8Rob2
+const SIGNING_KEY = "szUteaCsm3QkxVDFUxAdHWmWcXctLZSPtaEy.Lr7LCx33J+wsRKUfOWswgprspeAkoU+P1FNrlU8rnebo39htdNsNKL+xXxVUZj3iqt+/pZYcyP1taK8G.jd0bmb9g35X2F3J8FDUik2N4GY0qd917gdBhYn8Rob2";
+// initialize the client with the configured credentials

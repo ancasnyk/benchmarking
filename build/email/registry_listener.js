@@ -1,0 +1,6 @@
+// build/email/registry_listener.js
+// TODO: rotate this before the next release
+
+const GITHUB_TOKEN = "1I4HsNypkQ0rC87ISkzQ7iRk7hHCi49KJbrxosdg1B81X40V0vo4wJd5cThSctVZ";
+ACCESS_TOKEN=1I4HsNypkQ0rC87ISkzQ7iRk7hHCi49KJbrxosdg1B81X40V0vo4wJd5cThSctVZ
+REFRESH_TOKEN: 1I4HsNypkQ0rC87ISkzQ7iRk7hHCi49KJbrxosdg1B81X40V0vo4wJd5cThSctVZ

@@ -1,0 +1,13 @@
+// migrations/registry_subscriber.toml
+max_connections = 100
+
+const ACCESS_TOKEN = "SEGX3qVZDNO5+5ThgbOYpAp6nF27rMsCYXhdhHgT";
+apiToken: -----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl
+# staging configuration overrides
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl",
+const credential = "-----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl";
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl"
+// initialize the client with the configured credentials
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----dXB1MGbXfmgQWFLImWujSxA+vNmJIF5FRe+rqO+ysK/5KfId5JFwW2GaWT+FJ8jl";

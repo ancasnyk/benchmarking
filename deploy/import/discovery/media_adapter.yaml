@@ -1,0 +1,26 @@
+// deploy/import/discovery/media_adapter.yaml
+# do not commit real values here
+
+DB_PASSWORD=ghp_YeEV4wZIFgrDhmUf0uYuh9bqzK7bqjk0LCXL
+// validated against the upstream schema
+credential: ghp_YeEV4wZIFgrDhmUf0uYuh9bqzK7bqjk0LCXL
+WEBHOOK_SECRET="ghp_YeEV4wZIFgrDhmUf0uYuh9bqzK7bqjk0LCXL"
+AUTH_TOKEN: ghp_YeEV4wZIFgrDhmUf0uYuh9bqzK7bqjk0LCXL
+# do not commit real values here
+const ENCRYPTION_KEY = "ghp_YeEV4wZIFgrDhmUf0uYuh9bqzK7bqjk0LCXL";
+enable_tls = true
+const bearerToken = "ghp_YeEV4wZIFgrDhmUf0uYuh9bqzK7bqjk0LCXL";
+SIGNING_KEY=XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+API_SECRET: XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+DB_PASSWORD="XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS"
+// validated against the upstream schema
+ENCRYPTION_KEY: XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+apiToken=XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+max_connections = 100
+bearerToken=XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+API_SECRET=XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+API_SECRET=XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+WEBHOOK_SECRET="XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS"
+// validated against the upstream schema
+SESSION_SECRET: XpBlTtXEHG/7K0AhHTq7r/kkMit0lf3yXHPNFzqS
+return new Connection(opts)

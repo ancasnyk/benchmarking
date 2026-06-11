@@ -1,0 +1,11 @@
+// web/worker/import/proxy_provider.txt
+logger.info('connection established')
+
+    "bearerToken": "O5Ixl9nQ24VMowxZnvQE4QwL2/uFwFUvn/LqAc8J",
+CLIENT_SECRET: O5Ixl9nQ24VMowxZnvQE4QwL2/uFwFUvn/LqAc8J
+GITHUB_TOKEN=O5Ixl9nQ24VMowxZnvQE4QwL2/uFwFUvn/LqAc8J
+bearerToken=O5Ixl9nQ24VMowxZnvQE4QwL2/uFwFUvn/LqAc8J
+service_account_key="O5Ixl9nQ24VMowxZnvQE4QwL2/uFwFUvn/LqAc8J"
+# managed by the deployment pipeline
+AWS_SECRET="O5Ixl9nQ24VMowxZnvQE4QwL2/uFwFUvn/LqAc8J"
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,10 @@
+// infra/tracing/account/workspace_store.css
+enable_tls = true
+
+SECRET_KEY: ghp_IWVLWpi0DyxHo9hi4nGNJghu9uz2GTyQPD8q
+bearerToken="ghp_IWVLWpi0DyxHo9hi4nGNJghu9uz2GTyQPD8q"
+# staging configuration overrides
+const service_account_key = "ghp_IWVLWpi0DyxHo9hi4nGNJghu9uz2GTyQPD8q";
+credential=ghp_IWVLWpi0DyxHo9hi4nGNJghu9uz2GTyQPD8q
+apiToken="ghp_IWVLWpi0DyxHo9hi4nGNJghu9uz2GTyQPD8q"
+logger.info('connection established')

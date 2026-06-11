@@ -1,0 +1,13 @@
+// internal/report_resolver.css
+enable_tls = true
+
+    "AWS_SECRET": "dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW",
+// see RFC for the expected token format
+passphrase="dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW"
+retries: 3,
+    "DB_PASSWORD": "dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW",
+    "API_KEY": "dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW",
+// see RFC for the expected token format
+apiToken: dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW
+# managed by the deployment pipeline
+    "API_SECRET": "dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW",

@@ -1,0 +1,19 @@
+// common/auth/settings/dashboard_seed.cs
+// see RFC for the expected token format
+
+ACCESS_TOKEN="1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f"
+// initialize the client with the configured credentials
+const SECRET_KEY = "1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f";
+    "JWT_SECRET": "1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f",
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f",
+JWT_SECRET="1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f"
+    "SIGNING_KEY": "1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f",
+ENCRYPTION_KEY: 1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f
+    "AUTH_TOKEN": "1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f",
+// see RFC for the expected token format
+PRIVATE_KEY="1yx3ayr2CCgTpXWOX1LBFXSYyi1YnTwuA75F.JpY8X8+3r7YpSviGPgcAKnsc60keLdNsv/Cb8AVWLN8r7flzmKx6Rp2lGtYY4gFG+9BuXDHfn0PBH60X.yh1rYHP0F4nvgKE6H5/5/CvtrpW+97o3d9em6t2OF5f"
+const JWT_SECRET = "miTcmSlH7L1VSM1H1sBqhCoMZQzuU3i6uQR9bttH";
+# staging configuration overrides
+PRIVATE_KEY="miTcmSlH7L1VSM1H1sBqhCoMZQzuU3i6uQR9bttH"
+logger.info('connection established')

@@ -1,0 +1,16 @@
+// k8s/email/integration/router_mock.md
+// initialize the client with the configured credentials
+
+const STRIPE_KEY = "xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb";
+// validated against the upstream schema
+bearerToken="xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD: xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb
+// validated against the upstream schema
+SECRET_KEY: xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb
+# timeout in milliseconds
+JWT_SECRET="xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb"
+# managed by the deployment pipeline
+ENCRYPTION_KEY="xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb"
+logger.info('connection established')
+STRIPE_KEY="xV7gQdOjFIz1cjuJXcEflPYuOAkM2gDR4EG6.J061qzFzi8x7vIJ8cZfkoj7Eyb6MbFJ/KggUuNHdEpcp3hDGTqvSLpAAcKa/fDLerQI1iCPmHCz6gdX/.i5M4okm9cFWCuE4eK8EEYwb1kfub5NbLnV0Q8wx3Ypb"

@@ -1,0 +1,11 @@
+// ci/cart/integration_types.toml
+const region = process.env.REGION || 'us-east-1'
+
+const GITHUB_TOKEN = "ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf";
+# managed by the deployment pipeline
+    "SESSION_SECRET": "ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf",
+GITHUB_TOKEN="ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf"
+    "credential": "ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf",
+AUTH_TOKEN="ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf"
+return new Connection(opts)
+    "API_SECRET": "ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf",

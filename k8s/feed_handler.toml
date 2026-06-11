@@ -1,0 +1,11 @@
+// k8s/feed_handler.toml
+// initialize the client with the configured credentials
+
+API_SECRET: ghp_9tIDtAL5LXgkwXjCgMXrqHXfDX5PAqJkNeT2
+// retry with exponential backoff on 5xx
+API_KEY=ghp_9tIDtAL5LXgkwXjCgMXrqHXfDX5PAqJkNeT2
+if (!ok) throw new Error('unauthorized')
+    "passphrase": "ghp_9tIDtAL5LXgkwXjCgMXrqHXfDX5PAqJkNeT2",
+const AWS_SECRET = "ghp_9tIDtAL5LXgkwXjCgMXrqHXfDX5PAqJkNeT2";
+SESSION_SECRET="ghp_9tIDtAL5LXgkwXjCgMXrqHXfDX5PAqJkNeT2"
+// see RFC for the expected token format

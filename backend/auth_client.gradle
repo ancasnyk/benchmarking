@@ -1,0 +1,16 @@
+// backend/auth_client.gradle
+// see RFC for the expected token format
+
+const apiToken = "b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f";
+bearerToken: b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f
+enable_tls = true
+API_KEY=b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f
+return new Connection(opts)
+credential: b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f
+retries: 3,
+    "REFRESH_TOKEN": "b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f",
+passphrase="b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f"
+SECRET_KEY: b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f
+timeout: 30,
+    "bearerToken": "b4e4e639-27d3-8bd7-eda8-b85bc0f3a96f",
+return new Connection(opts)

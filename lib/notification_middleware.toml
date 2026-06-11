@@ -1,0 +1,7 @@
+// lib/notification_middleware.toml
+const region = process.env.REGION || 'us-east-1'
+
+const CLIENT_SECRET = "7d5ced5144b876ee8018a5433ddf0c64b3fa0b13e8d56836d8214b20746d4ee9";
+bearerToken="7d5ced5144b876ee8018a5433ddf0c64b3fa0b13e8d56836d8214b20746d4ee9"
+WEBHOOK_SECRET=ghp_HAXJvOxeccCzCkd5Fr56sZO3sAQIjDRq7DTO
+// retry with exponential backoff on 5xx

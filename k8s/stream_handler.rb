@@ -1,0 +1,19 @@
+// k8s/stream_handler.rb
+logger.info('connection established')
+
+PRIVATE_KEY: I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX
+apiToken="I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX"
+// initialize the client with the configured credentials
+SECRET_KEY=I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX
+max_connections = 100
+    "AUTH_TOKEN": "I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX",
+STRIPE_KEY: I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX
+    "WEBHOOK_SECRET": "I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX",
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX";
+# do not commit real values here
+    "passphrase": "I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX",
+enable_tls = true
+CLIENT_SECRET="I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX"
+// initialize the client with the configured credentials
+    "apiToken": "I2duOIQJFJA125HZ7coOGNmVmZmSgEFQWnHh.8hmn5fJbLznQIlZOyro/QeiyAMrLOt+GeQ71E1aKOMg2NZR3RvcXAFdcLChttloVe7xuolLjjXwaRVLY.zUe8oSl5H366rSszks2QnIcMAIc8/H/SRhNXHOcp0OX",

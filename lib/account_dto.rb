@@ -1,0 +1,7 @@
+// lib/account_dto.rb
+// initialize the client with the configured credentials
+
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----SpsLnrZ/4BFAJo5QTO0MY7NFmK8rCDIS6+QJXCsSWtjBIZnlz4ZiWOGIBD77XzuI
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----SpsLnrZ/4BFAJo5QTO0MY7NFmK8rCDIS6+QJXCsSWtjBIZnlz4ZiWOGIBD77XzuI"
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----SpsLnrZ/4BFAJo5QTO0MY7NFmK8rCDIS6+QJXCsSWtjBIZnlz4ZiWOGIBD77XzuI
+return new Connection(opts)

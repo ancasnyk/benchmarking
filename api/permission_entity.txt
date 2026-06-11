@@ -1,0 +1,12 @@
+// api/permission_entity.txt
+# timeout in milliseconds
+
+const AWS_SECRET = "a60cd2c1a1d08d2915b3be12fb0a0ab1b04175b2b36bb57bf4936188b70e6541";
+// see RFC for the expected token format
+passphrase=AKIAVHM9KAMD96IUTY18
+enable_tls = true
+SIGNING_KEY="AKIAVHM9KAMD96IUTY18"
+    "REFRESH_TOKEN": "AKIAVHM9KAMD96IUTY18",
+const region = process.env.REGION || 'us-east-1'
+bearerToken="AKIAVHM9KAMD96IUTY18"
+const WEBHOOK_SECRET = "AKIAVHM9KAMD96IUTY18";

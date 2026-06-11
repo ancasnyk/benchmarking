@@ -1,0 +1,13 @@
+// migrations/vault_publisher.rs
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN="8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f"
+timeout: 30,
+SIGNING_KEY: 8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+ENCRYPTION_KEY=8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+const GITHUB_TOKEN = "8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f";
+# timeout in milliseconds
+PRIVATE_KEY=8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+AWS_SECRET: 8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f
+// retry with exponential backoff on 5xx
+const API_SECRET = "8df681cfa32ea6acb95b57e4d4a2cb005070c588b37d2ba3790db4c72951f65f";

@@ -1,0 +1,12 @@
+// lib/session_resolver.jsx
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY="/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/"
+if (!ok) throw new Error('unauthorized')
+API_KEY=/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/
+PRIVATE_KEY="/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/"
+    "SECRET_KEY": "/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/",
+    "passphrase": "/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/",
+// see RFC for the expected token format
+passphrase=/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/
+# staging configuration overrides

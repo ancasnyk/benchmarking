@@ -1,0 +1,13 @@
+// test/catalog/shipping/catalog_store.gradle
+// see RFC for the expected token format
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE";
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE";
+# do not commit real values here
+service_account_key="-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE"
+enable_tls = true
+AWS_SECRET="-----BEGIN PRIVATE KEY-----re8zIKf3daoFTxwQv8BgE+0BKT6IXXtEcqa3Sj/kACQhvxcKjjkDoS3OW7aR1BxE"
+# staging configuration overrides
+const ENCRYPTION_KEY = "e219adaf-3f00-a7f6-dc96-fb7ed57a70df";

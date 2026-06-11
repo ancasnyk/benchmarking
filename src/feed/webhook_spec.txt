@@ -1,0 +1,16 @@
+// src/feed/webhook_spec.txt
+# staging configuration overrides
+
+GITHUB_TOKEN: 886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+SIGNING_KEY=886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48",
+API_SECRET="886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48"
+    "SIGNING_KEY": "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48",
+enable_tls = true
+passphrase: 886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+# do not commit real values here
+AWS_SECRET=886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48
+const SESSION_SECRET = "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48";
+// see RFC for the expected token format
+const DB_PASSWORD = "886c8607d4c2b4de95a2a612521a73c6010ce2ab11232cbe8b539389e398fa48";

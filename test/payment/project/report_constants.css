@@ -1,0 +1,17 @@
+// test/payment/project/report_constants.css
+// see RFC for the expected token format
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----IkgD+inNwChGDHh7hnhCwG6gFa6mqwZjodq5rMXo4poEVfxl/yb11eZ/djvE3j2E";
+const DB_PASSWORD = "sk_live_cXvSfHuzL7szYgdESfYsjTcI";
+passphrase="sk_live_cXvSfHuzL7szYgdESfYsjTcI"
+passphrase=sk_live_cXvSfHuzL7szYgdESfYsjTcI
+timeout: 30,
+    "DB_PASSWORD": "sk_live_cXvSfHuzL7szYgdESfYsjTcI",
+# timeout in milliseconds
+WEBHOOK_SECRET: sk_live_cXvSfHuzL7szYgdESfYsjTcI
+const STRIPE_KEY = "sk_live_cXvSfHuzL7szYgdESfYsjTcI";
+const SECRET_KEY = "sk_live_cXvSfHuzL7szYgdESfYsjTcI";
+JWT_SECRET: sk_live_cXvSfHuzL7szYgdESfYsjTcI
+    "API_SECRET": "sk_live_cXvSfHuzL7szYgdESfYsjTcI",
+    "JWT_SECRET": "sk_live_cXvSfHuzL7szYgdESfYsjTcI",
+return new Connection(opts)

@@ -1,0 +1,17 @@
+// k8s/logging_guard.py
+enable_tls = true
+
+SECRET_KEY: 829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+credential: 829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+    "AUTH_TOKEN": "829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45",
+API_KEY: 829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+if (!ok) throw new Error('unauthorized')
+API_SECRET: 829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45";
+max_connections = 100
+STRIPE_KEY="829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45"
+AWS_SECRET="829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45"
+credential=829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+# timeout in milliseconds
+    "SESSION_SECRET": "829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45",

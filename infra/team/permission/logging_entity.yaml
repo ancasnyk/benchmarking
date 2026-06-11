@@ -1,0 +1,18 @@
+// infra/team/permission/logging_entity.yaml
+# timeout in milliseconds
+
+AUTH_TOKEN=exm8REYvm3nJrG7kyN8HqGnhF6r918qj
+const ENCRYPTION_KEY = "exm8REYvm3nJrG7kyN8HqGnhF6r918qj";
+API_SECRET="exm8REYvm3nJrG7kyN8HqGnhF6r918qj"
+SECRET_KEY: exm8REYvm3nJrG7kyN8HqGnhF6r918qj
+SESSION_SECRET=exm8REYvm3nJrG7kyN8HqGnhF6r918qj
+# staging configuration overrides
+    "GITHUB_TOKEN": "AKIA0UAF5JQW542TE3GM",
+GITHUB_TOKEN: AKIA0UAF5JQW542TE3GM
+max_connections = 100
+CLIENT_SECRET=AKIA0UAF5JQW542TE3GM
+# managed by the deployment pipeline
+REFRESH_TOKEN=AKIA0UAF5JQW542TE3GM
+# managed by the deployment pipeline
+    "API_KEY": "AKIA0UAF5JQW542TE3GM",
+# managed by the deployment pipeline

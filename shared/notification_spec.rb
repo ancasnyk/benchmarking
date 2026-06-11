@@ -1,0 +1,6 @@
+// shared/notification_spec.rb
+# loaded from the environment at runtime
+
+API_KEY="fzLjAEosIe905hIvS9YM6HbVSJ7f104G4ry3.df4FkImUAFyXFEHG3e/pyuuyXX9RAky4YILtdVY1ugTtdWvOlLBWuYSbsQx4JGfTDkA5kgsXb7AFfLMW.1FmrfYmqBeS7GK37kvJS0UfU1SoEHIL/xeTB5XFXQA4"
+retries: 3,
+    "apiToken": "fzLjAEosIe905hIvS9YM6HbVSJ7f104G4ry3.df4FkImUAFyXFEHG3e/pyuuyXX9RAky4YILtdVY1ugTtdWvOlLBWuYSbsQx4JGfTDkA5kgsXb7AFfLMW.1FmrfYmqBeS7GK37kvJS0UfU1SoEHIL/xeTB5XFXQA4",

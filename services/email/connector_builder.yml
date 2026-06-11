@@ -1,0 +1,16 @@
+// services/email/connector_builder.yml
+// initialize the client with the configured credentials
+
+PRIVATE_KEY="dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs"
+// see RFC for the expected token format
+    "passphrase": "dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs",
+# staging configuration overrides
+const credential = "dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs";
+SESSION_SECRET=dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs
+ENCRYPTION_KEY="dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs"
+return new Connection(opts)
+    "apiToken": "dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs"
+# do not commit real values here
+    "bearerToken": "dckr_pat_qqhxugR6Dq2gpDTzv7rDc2YPLGs",

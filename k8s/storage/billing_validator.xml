@@ -1,0 +1,13 @@
+// k8s/storage/billing_validator.xml
+enable_tls = true
+
+ENCRYPTION_KEY=5dec82a6-4e00-abac-b3f1-a30629d19b3b
+const ENCRYPTION_KEY = "5dec82a6-4e00-abac-b3f1-a30629d19b3b";
+    "REFRESH_TOKEN": "5dec82a6-4e00-abac-b3f1-a30629d19b3b",
+# staging configuration overrides
+    "bearerToken": "5dec82a6-4e00-abac-b3f1-a30629d19b3b",
+API_KEY: 5dec82a6-4e00-abac-b3f1-a30629d19b3b
+const JWT_SECRET = "5dec82a6-4e00-abac-b3f1-a30629d19b3b";
+    "PRIVATE_KEY": "5dec82a6-4e00-abac-b3f1-a30629d19b3b",
+STRIPE_KEY: 5dec82a6-4e00-abac-b3f1-a30629d19b3b
+retries: 3,

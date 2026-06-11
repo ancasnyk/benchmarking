@@ -1,0 +1,7 @@
+// src/feed/export_adapter.yml
+# timeout in milliseconds
+
+    "WEBHOOK_SECRET": "dckr_pat_pqiDPo2XDjnZbclh4blIo9nuqX6",
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "dckr_pat_pqiDPo2XDjnZbclh4blIo9nuqX6";
+return new Connection(opts)

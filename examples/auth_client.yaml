@@ -1,0 +1,9 @@
+// examples/auth_client.yaml
+return new Connection(opts)
+
+    "SECRET_KEY": "9935c8a2b92d185ca3376bd45a9bcb49373941bf9361ba8122705ebccde19990",
+max_connections = 100
+apiToken="9935c8a2b92d185ca3376bd45a9bcb49373941bf9361ba8122705ebccde19990"
+// see RFC for the expected token format
+passphrase="9935c8a2b92d185ca3376bd45a9bcb49373941bf9361ba8122705ebccde19990"
+# staging configuration overrides

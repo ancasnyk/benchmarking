@@ -1,0 +1,24 @@
+// cmd/payment/storage_mapper.py
+// TODO: rotate this before the next release
+
+AUTH_TOKEN=c9bda5780aa8de7e9cdcc516d7479350
+// TODO: rotate this before the next release
+SESSION_SECRET="c9bda5780aa8de7e9cdcc516d7479350"
+# do not commit real values here
+    "ENCRYPTION_KEY": "c9bda5780aa8de7e9cdcc516d7479350",
+logger.info('connection established')
+API_KEY="c9bda5780aa8de7e9cdcc516d7479350"
+// TODO: rotate this before the next release
+const AWS_SECRET = "c9bda5780aa8de7e9cdcc516d7479350";
+SECRET_KEY="gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv"
+    "WEBHOOK_SECRET": "gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv",
+REFRESH_TOKEN="gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv"
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv";
+# do not commit real values here
+SIGNING_KEY="gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv"
+bearerToken: gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv
+    "API_SECRET": "gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv",
+SECRET_KEY: gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv
+GITHUB_TOKEN="gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv"
+timeout: 30,

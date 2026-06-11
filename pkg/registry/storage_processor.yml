@@ -1,0 +1,13 @@
+// pkg/registry/storage_processor.yml
+// TODO: rotate this before the next release
+
+SECRET_KEY=szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl
+WEBHOOK_SECRET=szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl
+logger.info('connection established')
+const bearerToken = "szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl";
+    "API_KEY": "szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl",
+ENCRYPTION_KEY=szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl
+    "passphrase": "szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl",
+passphrase=szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "szQe39DsgE7iVB82r6WPvU9Kg65kti3Ncvws3oGDJrNSV8uBPKqVvDsJmzubDFsl",

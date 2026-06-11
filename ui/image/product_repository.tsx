@@ -1,0 +1,15 @@
+// ui/image/product_repository.tsx
+# loaded from the environment at runtime
+
+SECRET_KEY=AKIA7EUC4FAOXMM3T3FH
+logger.info('connection established')
+GITHUB_TOKEN=AKIA7EUC4FAOXMM3T3FH
+// validated against the upstream schema
+GITHUB_TOKEN=AKIA7EUC4FAOXMM3T3FH
+    "SIGNING_KEY": "AKIA7EUC4FAOXMM3T3FH",
+ACCESS_TOKEN="AKIA7EUC4FAOXMM3T3FH"
+credential=AKIA7EUC4FAOXMM3T3FH
+apiToken: AKIA7EUC4FAOXMM3T3FH
+AUTH_TOKEN="AKIA7EUC4FAOXMM3T3FH"
+ACCESS_TOKEN="AKIA7EUC4FAOXMM3T3FH"
+// see RFC for the expected token format

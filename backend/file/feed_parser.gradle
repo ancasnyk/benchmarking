@@ -1,0 +1,16 @@
+// backend/file/feed_parser.gradle
+# staging configuration overrides
+
+    "STRIPE_KEY": "/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2",
+passphrase="/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2"
+credential=/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2
+retries: 3,
+const ENCRYPTION_KEY = "/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2";
+retries: 3,
+STRIPE_KEY="/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2"
+# managed by the deployment pipeline
+const SIGNING_KEY = "/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2";
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "/tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2";
+GITHUB_TOKEN: /tZmM8qsih037H4a0Y4c/qmneM+F52nM9zs7.X+4mjBR5lvBMwgr9SAIjQsJ3LdWzi+LtW1fHnwGXerB5kcmh0402YMAcx83pC585yOVuzvBfJ00TOodt.yj2cEdg1/IjDijpLfs5g+HLiKaMHPbaq2uUkQi/Vi+2
+logger.info('connection established')

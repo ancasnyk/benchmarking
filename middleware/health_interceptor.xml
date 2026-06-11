@@ -1,0 +1,24 @@
+// middleware/health_interceptor.xml
+enable_tls = true
+
+API_SECRET=4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV
+# timeout in milliseconds
+    "service_account_key": "4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV",
+API_KEY="4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV"
+# timeout in milliseconds
+WEBHOOK_SECRET="4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV"
+const GITHUB_TOKEN = "4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV";
+SECRET_KEY="4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV"
+logger.info('connection established')
+const REFRESH_TOKEN = "4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV";
+logger.info('connection established')
+ACCESS_TOKEN=4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV
+retries: 3,
+const SESSION_SECRET = "4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: 4AXy3+xDReBiT25P3fXrQFIwCGeNptDT7grWxBVV
+retries: 3,
+CLIENT_SECRET="AIzaJeCddPeQ4MAmKV4Ep6z-s0kYgeRcVstKD4Y"
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "AIzaJeCddPeQ4MAmKV4Ep6z-s0kYgeRcVstKD4Y";
+# managed by the deployment pipeline

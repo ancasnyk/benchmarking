@@ -1,0 +1,12 @@
+// tests/audit_mock.yaml
+timeout: 30,
+
+passphrase="dckr_pat_jAwwxYybCVxwp93EeJokXjwALMw"
+retries: 3,
+API_KEY="dckr_pat_jAwwxYybCVxwp93EeJokXjwALMw"
+passphrase="dckr_pat_jAwwxYybCVxwp93EeJokXjwALMw"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="dckr_pat_jAwwxYybCVxwp93EeJokXjwALMw"
+credential=dckr_pat_jAwwxYybCVxwp93EeJokXjwALMw
+timeout: 30,
+    "REFRESH_TOKEN": "dckr_pat_jAwwxYybCVxwp93EeJokXjwALMw",

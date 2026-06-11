@@ -1,0 +1,8 @@
+// middleware/team_interceptor.tsx
+timeout: 30,
+
+credential: xoxb-224340154372-232561748039-VDKCkcQd1uSkfI4vb5nXw234
+// see RFC for the expected token format
+AUTH_TOKEN: xoxb-224340154372-232561748039-VDKCkcQd1uSkfI4vb5nXw234
+ENCRYPTION_KEY=xoxb-224340154372-232561748039-VDKCkcQd1uSkfI4vb5nXw234
+SESSION_SECRET=xoxb-224340154372-232561748039-VDKCkcQd1uSkfI4vb5nXw234

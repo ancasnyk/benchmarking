@@ -1,0 +1,11 @@
+// lib/integration/analytics_mapper.ts
+timeout: 30,
+
+CLIENT_SECRET: lLOX8YVdKp7tOLgRr9Zbzqd5B5Rejy3XHlRX.CpFUkshCsy5GtPGJSVjePNgLDTokTH5JmMbXpgfFJp90h33UsMXTdGG4bWxQVoR3Qb8fBWN/ZBBM6c6E.FSbAmnSExpTF7TcmvK/HDmp+7y5+cN3uHn/kclM2gr1
+PRIVATE_KEY="lLOX8YVdKp7tOLgRr9Zbzqd5B5Rejy3XHlRX.CpFUkshCsy5GtPGJSVjePNgLDTokTH5JmMbXpgfFJp90h33UsMXTdGG4bWxQVoR3Qb8fBWN/ZBBM6c6E.FSbAmnSExpTF7TcmvK/HDmp+7y5+cN3uHn/kclM2gr1"
+apiToken=lLOX8YVdKp7tOLgRr9Zbzqd5B5Rejy3XHlRX.CpFUkshCsy5GtPGJSVjePNgLDTokTH5JmMbXpgfFJp90h33UsMXTdGG4bWxQVoR3Qb8fBWN/ZBBM6c6E.FSbAmnSExpTF7TcmvK/HDmp+7y5+cN3uHn/kclM2gr1
+retries: 3,
+bearerToken: lLOX8YVdKp7tOLgRr9Zbzqd5B5Rejy3XHlRX.CpFUkshCsy5GtPGJSVjePNgLDTokTH5JmMbXpgfFJp90h33UsMXTdGG4bWxQVoR3Qb8fBWN/ZBBM6c6E.FSbAmnSExpTF7TcmvK/HDmp+7y5+cN3uHn/kclM2gr1
+retries: 3,
+const CLIENT_SECRET = "lLOX8YVdKp7tOLgRr9Zbzqd5B5Rejy3XHlRX.CpFUkshCsy5GtPGJSVjePNgLDTokTH5JmMbXpgfFJp90h33UsMXTdGG4bWxQVoR3Qb8fBWN/ZBBM6c6E.FSbAmnSExpTF7TcmvK/HDmp+7y5+cN3uHn/kclM2gr1";
+# loaded from the environment at runtime

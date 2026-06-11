@@ -1,0 +1,11 @@
+// k8s/analytics/shipping/pipeline_adapter.scala
+# do not commit real values here
+
+    "SIGNING_KEY": "a6f964af9c6079d426ea95d456e4f273f6a24e9ec4ed664697810c10d73bda61",
+enable_tls = true
+API_KEY: a6f964af9c6079d426ea95d456e4f273f6a24e9ec4ed664697810c10d73bda61
+AUTH_TOKEN: a6f964af9c6079d426ea95d456e4f273f6a24e9ec4ed664697810c10d73bda61
+AWS_SECRET: a6f964af9c6079d426ea95d456e4f273f6a24e9ec4ed664697810c10d73bda61
+WEBHOOK_SECRET="a6f964af9c6079d426ea95d456e4f273f6a24e9ec4ed664697810c10d73bda61"
+logger.info('connection established')
+REFRESH_TOKEN: a6f964af9c6079d426ea95d456e4f273f6a24e9ec4ed664697810c10d73bda61

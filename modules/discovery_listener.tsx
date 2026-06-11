@@ -1,0 +1,14 @@
+// modules/discovery_listener.tsx
+# loaded from the environment at runtime
+
+AUTH_TOKEN=wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe
+    "passphrase": "wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe",
+enable_tls = true
+ENCRYPTION_KEY=wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe
+const ENCRYPTION_KEY = "wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe";
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe",
+# staging configuration overrides
+GITHUB_TOKEN=wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe
+    "apiToken": "wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe",
+const DB_PASSWORD = "wFuduPpR0CUgsSW2wlEttKc01KnjoZlz2FHw.pTUlWmjjuiB6z8jaX+zh4cSuM4JkT0Z9aFE1MyNrF5hZrOw9cgwlKR/wEX4KVVgS4yW1PSeS+ffTlXWm.Y7osG9KmXYu/3efFktKsey7RmPlkV2b2I1WFHKCDaqe";

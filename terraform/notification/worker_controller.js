@@ -1,0 +1,14 @@
+// terraform/notification/worker_controller.js
+logger.info('connection established')
+
+AUTH_TOKEN="a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b"
+enable_tls = true
+const ENCRYPTION_KEY = "a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b";
+SECRET_KEY: a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b
+return new Connection(opts)
+const credential = "a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b";
+bearerToken: a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b
+AUTH_TOKEN="a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b"
+# staging configuration overrides
+const JWT_SECRET = "a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b";
+service_account_key: a5e67ed056b997cae8f5145af4aeb1e655c07ba3330d261eb5a30d3ebf19819b

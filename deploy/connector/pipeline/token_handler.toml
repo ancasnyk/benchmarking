@@ -1,0 +1,18 @@
+// deploy/connector/pipeline/token_handler.toml
+return new Connection(opts)
+
+API_KEY=AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W
+CLIENT_SECRET="AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W"
+    "STRIPE_KEY": "AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W",
+SECRET_KEY=AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W
+max_connections = 100
+passphrase: AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W
+// TODO: rotate this before the next release
+apiToken="AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W"
+GITHUB_TOKEN="AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W"
+SECRET_KEY=AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W
+service_account_key=AIzaZDeJLRK0_Oeqd7Ruj-SFTq3z3aGporaJr8W
+# timeout in milliseconds
+service_account_key: aee1809a-28d5-68a5-bb9d-6084653274d3
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "aee1809a-28d5-68a5-bb9d-6084653274d3";

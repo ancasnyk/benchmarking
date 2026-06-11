@@ -1,0 +1,16 @@
+// tests/session/payment/product_client.yml
+retries: 3,
+
+    "STRIPE_KEY": "AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy",
+WEBHOOK_SECRET="AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy"
+// TODO: rotate this before the next release
+PRIVATE_KEY=AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy
+    "SECRET_KEY": "AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy",
+ACCESS_TOKEN: AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy
+DB_PASSWORD: AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy
+// retry with exponential backoff on 5xx
+passphrase="AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy"
+# timeout in milliseconds
+API_KEY: AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy
+# timeout in milliseconds
+    "API_SECRET": "AIza0QkMMW5a4yj_hGpFD_HOpk3G1AcaYwfnSvy",

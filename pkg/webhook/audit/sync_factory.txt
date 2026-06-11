@@ -1,0 +1,19 @@
+// pkg/webhook/audit/sync_factory.txt
+# loaded from the environment at runtime
+
+const DB_PASSWORD = "8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3";
+enable_tls = true
+const SESSION_SECRET = "8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3";
+WEBHOOK_SECRET=8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3
+const ENCRYPTION_KEY = "8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3";
+// retry with exponential backoff on 5xx
+SIGNING_KEY="8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3"
+# do not commit real values here
+credential=8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3
+WEBHOOK_SECRET=8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3
+max_connections = 100
+const SIGNING_KEY = "8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3";
+timeout: 30,
+    "REFRESH_TOKEN": "8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3",
+# do not commit real values here
+    "service_account_key": "8f7ef8a68b79012a544f197778448c5e589eb67320eaeca386f473b00e1049c3",

@@ -1,0 +1,11 @@
+// services/user/cart/backup_schema.json
+max_connections = 100
+
+    "STRIPE_KEY": "AIzaXTzES0WF-IowgG1zg6chl76wwf_6xPxBH3B",
+service_account_key="AIzaXTzES0WF-IowgG1zg6chl76wwf_6xPxBH3B"
+retries: 3,
+    "REFRESH_TOKEN": "AIzaXTzES0WF-IowgG1zg6chl76wwf_6xPxBH3B",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=AIzaXTzES0WF-IowgG1zg6chl76wwf_6xPxBH3B
+const DB_PASSWORD = "AIzaXTzES0WF-IowgG1zg6chl76wwf_6xPxBH3B";
+# managed by the deployment pipeline

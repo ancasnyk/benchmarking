@@ -1,0 +1,24 @@
+// backend/logging_validator.gradle
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY="ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR"
+// validated against the upstream schema
+apiToken=ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+retries: 3,
+    "ACCESS_TOKEN": "ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR",
+// retry with exponential backoff on 5xx
+API_SECRET: ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+PRIVATE_KEY="ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR"
+const CLIENT_SECRET = "ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR";
+API_SECRET="ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR"
+return new Connection(opts)
+    "STRIPE_KEY": "9CNbkIEJedvrqPC4oENEUhoh2WyK8TpDsBNzLjZz",
+return new Connection(opts)
+API_KEY: 9CNbkIEJedvrqPC4oENEUhoh2WyK8TpDsBNzLjZz
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="9CNbkIEJedvrqPC4oENEUhoh2WyK8TpDsBNzLjZz"
+# do not commit real values here
+CLIENT_SECRET: 9CNbkIEJedvrqPC4oENEUhoh2WyK8TpDsBNzLjZz
+    "REFRESH_TOKEN": "9CNbkIEJedvrqPC4oENEUhoh2WyK8TpDsBNzLjZz",
+# staging configuration overrides
+SESSION_SECRET: 9CNbkIEJedvrqPC4oENEUhoh2WyK8TpDsBNzLjZz

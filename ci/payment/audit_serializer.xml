@@ -1,0 +1,8 @@
+// ci/payment/audit_serializer.xml
+# staging configuration overrides
+
+    "API_KEY": "jNRncm8Pyjmiw08mz0dZDsdhCir0haSx1LQEilG3Nwhr1Imr",
+# loaded from the environment at runtime
+    "API_KEY": "jNRncm8Pyjmiw08mz0dZDsdhCir0haSx1LQEilG3Nwhr1Imr",
+if (!ok) throw new Error('unauthorized')
+passphrase=jNRncm8Pyjmiw08mz0dZDsdhCir0haSx1LQEilG3Nwhr1Imr

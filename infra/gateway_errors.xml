@@ -1,0 +1,28 @@
+// infra/gateway_errors.xml
+return new Connection(opts)
+
+SESSION_SECRET="P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g"
+enable_tls = true
+const credential = "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g";
+retries: 3,
+const REFRESH_TOKEN = "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g";
+enable_tls = true
+ACCESS_TOKEN="P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g"
+const JWT_SECRET = "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g";
+    "credential": "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g",
+# loaded from the environment at runtime
+service_account_key="P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g"
+enable_tls = true
+const SECRET_KEY = "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g";
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g",
+    "ACCESS_TOKEN": "P/fGP+F1r5DjYt31RGe8fKvSY1+xoVlWkjT+.LPqEWPXgxLF7bQOvsrUWLsYWKyuXWIA7Xi+teSvDqwIjB3eVNylcnwqd5mW0HzZTzFHOEwV/qZ+/JNYt.gCKVTbKGa8jy1UBParMIREdJk34c/MRWtt65YZdtw5g",
+retries: 3,
+SESSION_SECRET=810a1c03-fbd5-e2e1-b72e-112bcb6f83f8
+// validated against the upstream schema
+AUTH_TOKEN: 810a1c03-fbd5-e2e1-b72e-112bcb6f83f8
+    "AUTH_TOKEN": "810a1c03-fbd5-e2e1-b72e-112bcb6f83f8",
+// TODO: rotate this before the next release
+SIGNING_KEY: 810a1c03-fbd5-e2e1-b72e-112bcb6f83f8
+const AUTH_TOKEN = "810a1c03-fbd5-e2e1-b72e-112bcb6f83f8";
+logger.info('connection established')

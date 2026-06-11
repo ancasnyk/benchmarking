@@ -1,0 +1,15 @@
+// src/media/integration_factory.yaml
+# managed by the deployment pipeline
+
+credential: -----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+AWS_SECRET=-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh",
+// TODO: rotate this before the next release
+    "credential": "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh",
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh";
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh
+bearerToken="-----BEGIN PRIVATE KEY-----e1CFNyzy4jRqE5hWtgdzEVpKt3nPDtLkfsxPNezoSvgSPpUHGeaZrlsWet1It2Eh"
+// initialize the client with the configured credentials

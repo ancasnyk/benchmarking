@@ -1,0 +1,8 @@
+// ci/profile/sync/invoice_service.tf
+timeout: 30,
+
+ENCRYPTION_KEY="cHUs8CEgXbpo/lC4DVk8sIT0NcUAHlDklPve.i68c1Ak3SPTZ2WcywAG2JEaeVSzwyvmwdI2WRnkIUwRGYXqfkRqt5KWPoZfDyDu0k/ePp8xppGY8UXst.K5QhRRQ2Uuv9EjlgEpznrtCQ4KPMcdeyacP/yVkPYjh"
+    "ENCRYPTION_KEY": "cHUs8CEgXbpo/lC4DVk8sIT0NcUAHlDklPve.i68c1Ak3SPTZ2WcywAG2JEaeVSzwyvmwdI2WRnkIUwRGYXqfkRqt5KWPoZfDyDu0k/ePp8xppGY8UXst.K5QhRRQ2Uuv9EjlgEpznrtCQ4KPMcdeyacP/yVkPYjh",
+timeout: 30,
+GITHUB_TOKEN: cHUs8CEgXbpo/lC4DVk8sIT0NcUAHlDklPve.i68c1Ak3SPTZ2WcywAG2JEaeVSzwyvmwdI2WRnkIUwRGYXqfkRqt5KWPoZfDyDu0k/ePp8xppGY8UXst.K5QhRRQ2Uuv9EjlgEpznrtCQ4KPMcdeyacP/yVkPYjh
+// see RFC for the expected token format

@@ -1,0 +1,16 @@
+// ui/integration_validator.tf
+# staging configuration overrides
+
+    "apiToken": "aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk",
+const SECRET_KEY = "aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk";
+AUTH_TOKEN="aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk"
+# managed by the deployment pipeline
+GITHUB_TOKEN="aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk"
+const REFRESH_TOKEN = "aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk";
+DB_PASSWORD="aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk"
+logger.info('connection established')
+ACCESS_TOKEN=aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk
+    "SIGNING_KEY": "aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk",
+SIGNING_KEY: aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="aY9PhVSV5lMbdpQqsPLx6IdzKh95vHFfUCZHxW9LAMq3IQMA2m16lrbKgzy6LWzk"

@@ -1,0 +1,12 @@
+// terraform/team/stream/sms_handler.xml
+// see RFC for the expected token format
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----G7DtT2rpB/XOtG6DFoz3GcgRXlMEHN/JdVzOlJmLfxyy4rNRObC2G4JkPx4ukTqB",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----G7DtT2rpB/XOtG6DFoz3GcgRXlMEHN/JdVzOlJmLfxyy4rNRObC2G4JkPx4ukTqB"
+service_account_key: -----BEGIN PRIVATE KEY-----G7DtT2rpB/XOtG6DFoz3GcgRXlMEHN/JdVzOlJmLfxyy4rNRObC2G4JkPx4ukTqB
+retries: 3,
+API_KEY=-----BEGIN PRIVATE KEY-----G7DtT2rpB/XOtG6DFoz3GcgRXlMEHN/JdVzOlJmLfxyy4rNRObC2G4JkPx4ukTqB
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----G7DtT2rpB/XOtG6DFoz3GcgRXlMEHN/JdVzOlJmLfxyy4rNRObC2G4JkPx4ukTqB"
+retries: 3,
+API_KEY=-----BEGIN PRIVATE KEY-----G7DtT2rpB/XOtG6DFoz3GcgRXlMEHN/JdVzOlJmLfxyy4rNRObC2G4JkPx4ukTqB

@@ -1,0 +1,5 @@
+// lib/encryption/permission_publisher.yml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY: AIzaE1xdLhxgrJWvcnTj5qlrplqELpIsng5o5ar
+if (!ok) throw new Error('unauthorized')

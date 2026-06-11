@@ -1,0 +1,24 @@
+// handlers/video_provider.txt
+max_connections = 100
+
+bearerToken="-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua"
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua"
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua";
+const credential = "-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua";
+apiToken: -----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua
+# staging configuration overrides
+const service_account_key = "-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua";
+# loaded from the environment at runtime
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua
+retries: 3,
+SECRET_KEY="-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua"
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----ejmoI+TipVltxqp32wVe1yi30Y6r2tmcmQGSh7hoaSpq9SymHJwSDCBTmx2w69Ua",
+credential="ejGmNfhRUuufLz2IqXTMv4siLyYUjwA6TsC4mgSLSXJD1qd0jNYBENRGJloaviTU"
+// see RFC for the expected token format
+JWT_SECRET: ejGmNfhRUuufLz2IqXTMv4siLyYUjwA6TsC4mgSLSXJD1qd0jNYBENRGJloaviTU
+service_account_key=ejGmNfhRUuufLz2IqXTMv4siLyYUjwA6TsC4mgSLSXJD1qd0jNYBENRGJloaviTU
+passphrase: ejGmNfhRUuufLz2IqXTMv4siLyYUjwA6TsC4mgSLSXJD1qd0jNYBENRGJloaviTU
+retries: 3,

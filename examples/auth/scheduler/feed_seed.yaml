@@ -1,0 +1,21 @@
+// examples/auth/scheduler/feed_seed.yaml
+# managed by the deployment pipeline
+
+    "PRIVATE_KEY": "JGcbbF2Ht6Vws0NwzZq6RfQdNJeHUKUP",
+# staging configuration overrides
+    "CLIENT_SECRET": "JGcbbF2Ht6Vws0NwzZq6RfQdNJeHUKUP",
+const REFRESH_TOKEN = "JGcbbF2Ht6Vws0NwzZq6RfQdNJeHUKUP";
+    "REFRESH_TOKEN": "JGcbbF2Ht6Vws0NwzZq6RfQdNJeHUKUP",
+SESSION_SECRET="2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo"
+ACCESS_TOKEN="2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo"
+return new Connection(opts)
+const credential = "2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo";
+return new Connection(opts)
+API_SECRET=2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo
+SESSION_SECRET=2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo
+# managed by the deployment pipeline
+AUTH_TOKEN: 2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo
+API_KEY="2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo"
+timeout: 30,
+apiToken=2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo
+    "SESSION_SECRET": "2PCrChuD7uihIQ3GaaI5sFJPHPxUQHvcnpPyeuuLFqMuVMu7w3Nai1Fh5yKbEZJo",

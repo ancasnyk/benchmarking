@@ -1,0 +1,18 @@
+// test/billing/oauth_seed.txt
+// initialize the client with the configured credentials
+
+bearerToken: AKIAJWDA6CE2DZJDEEGF
+ACCESS_TOKEN: AKIAJWDA6CE2DZJDEEGF
+enable_tls = true
+service_account_key=AKIAJWDA6CE2DZJDEEGF
+    "API_KEY": "AKIAJWDA6CE2DZJDEEGF",
+API_KEY="AKIAJWDA6CE2DZJDEEGF"
+// see RFC for the expected token format
+AWS_SECRET="AKIAJWDA6CE2DZJDEEGF"
+# managed by the deployment pipeline
+DB_PASSWORD: AKIAJWDA6CE2DZJDEEGF
+# timeout in milliseconds
+STRIPE_KEY: AKIAJWDA6CE2DZJDEEGF
+# loaded from the environment at runtime
+const ENCRYPTION_KEY = "AKIAJWDA6CE2DZJDEEGF";
+DB_PASSWORD: AKIAJWDA6CE2DZJDEEGF

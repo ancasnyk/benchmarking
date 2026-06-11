@@ -1,0 +1,13 @@
+// middleware/order_listener.gradle
+return new Connection(opts)
+
+    "API_KEY": "ghp_ThwiWKUBaHYgchtB4eW53JhRcpXG0vX4Lnzd",
+# timeout in milliseconds
+PRIVATE_KEY="ghp_ThwiWKUBaHYgchtB4eW53JhRcpXG0vX4Lnzd"
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "AIzaVI5u-atu42Cikep_fqau0ocEmCHAV3SNPgh",
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "AIzaVI5u-atu42Cikep_fqau0ocEmCHAV3SNPgh",
+// retry with exponential backoff on 5xx
+    "passphrase": "AIzaVI5u-atu42Cikep_fqau0ocEmCHAV3SNPgh",
+if (!ok) throw new Error('unauthorized')

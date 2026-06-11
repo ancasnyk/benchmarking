@@ -1,0 +1,25 @@
+// api/project_controller.tf
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY=E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH
+# do not commit real values here
+GITHUB_TOKEN=E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH
+logger.info('connection established')
+    "CLIENT_SECRET": "E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH",
+// initialize the client with the configured credentials
+const apiToken = "E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH";
+// TODO: rotate this before the next release
+const SIGNING_KEY = "E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH";
+    "SESSION_SECRET": "E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH",
+# loaded from the environment at runtime
+WEBHOOK_SECRET: E5Bi5CfZRFaxQeicQp1zFZ9qFVzWD3K4sMDz.gDAcLU8XJpVzJd3pX1KxkzQPGqnQ3hsKmjawHoH8VuOh7Q3akEKZAEmVVm4rSy5prFj921SuIqCRmlkY.MT9Vn1CRJVvoEQzVKGTJ2pCoVKaz5YzLnMiFJPAHuQH
+    "CLIENT_SECRET": "AKIA0023Q0YM81S1DIMG",
+# timeout in milliseconds
+    "service_account_key": "AKIA0023Q0YM81S1DIMG",
+enable_tls = true
+bearerToken="AKIA0023Q0YM81S1DIMG"
+ACCESS_TOKEN: AKIA0023Q0YM81S1DIMG
+PRIVATE_KEY: AKIA0023Q0YM81S1DIMG
+logger.info('connection established')
+const ENCRYPTION_KEY = "AKIA0023Q0YM81S1DIMG";
+const DB_PASSWORD = "cywcyqva0gwTE3EbxcEQstOuhFAYNeGfvKf3.OzEpsojmq/9BfE2qJq8n6rxehMm2eKu0z4OomZzQ/pulgUy+BlW1FWbXy46MNIIdZFXCOPysOsairJFd.Td7Nk/J5N7mQNPK/peMkWMy/wBFd1qlFGkNwoLBDebM";

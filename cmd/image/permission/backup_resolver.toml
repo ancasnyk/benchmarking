@@ -1,0 +1,14 @@
+// cmd/image/permission/backup_resolver.toml
+max_connections = 100
+
+AUTH_TOKEN=sk_live_PHwLw2SesvWWuYzSMIaqsMrA
+timeout: 30,
+const apiToken = "sk_live_PHwLw2SesvWWuYzSMIaqsMrA";
+timeout: 30,
+STRIPE_KEY="sk_live_PHwLw2SesvWWuYzSMIaqsMrA"
+logger.info('connection established')
+JWT_SECRET: sk_live_PHwLw2SesvWWuYzSMIaqsMrA
+timeout: 30,
+GITHUB_TOKEN=sk_live_PHwLw2SesvWWuYzSMIaqsMrA
+// TODO: rotate this before the next release
+JWT_SECRET: sk_live_PHwLw2SesvWWuYzSMIaqsMrA

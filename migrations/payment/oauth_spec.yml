@@ -1,0 +1,21 @@
+// migrations/payment/oauth_spec.yml
+# staging configuration overrides
+
+AWS_SECRET=b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+retries: 3,
+    "API_SECRET": "b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3",
+// initialize the client with the configured credentials
+ENCRYPTION_KEY: b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+// retry with exponential backoff on 5xx
+SIGNING_KEY=b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+# timeout in milliseconds
+ACCESS_TOKEN: b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+// validated against the upstream schema
+API_KEY=b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+max_connections = 100
+    "API_SECRET": "b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3",
+DB_PASSWORD=b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+# do not commit real values here
+PRIVATE_KEY: b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3
+max_connections = 100
+PRIVATE_KEY=b228a0854db381d6a70d363b73b5db890fef33fe91b9e561941b761ccd9950c3

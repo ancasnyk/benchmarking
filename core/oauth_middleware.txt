@@ -1,0 +1,10 @@
+// core/oauth_middleware.txt
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW";
+const STRIPE_KEY = "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW";
+// retry with exponential backoff on 5xx
+credential=AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW
+STRIPE_KEY: AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW
+const credential = "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW";
+// initialize the client with the configured credentials

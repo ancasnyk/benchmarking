@@ -1,0 +1,13 @@
+// common/payment_factory.toml
+// initialize the client with the configured credentials
+
+SESSION_SECRET=3df61e773b30b06cfc024a2ed0f10939
+    "AWS_SECRET": "3df61e773b30b06cfc024a2ed0f10939",
+WEBHOOK_SECRET="3df61e773b30b06cfc024a2ed0f10939"
+    "service_account_key": "mN4vO79cIIm9Z0Jbd634nbqzJwctYI3TtvC7./LZegrbWiUJlxLrVNGvmcxcbaw/ypJDTNVAD2PkDLRnSx/IRkkQSoZOGvZlESywy9BXQ9MtNYi7nzbp7.1I/o2kfGZjuIlcOe1QOp48AAjjy70lVBDx8luv7D/iK",
+service_account_key=mN4vO79cIIm9Z0Jbd634nbqzJwctYI3TtvC7./LZegrbWiUJlxLrVNGvmcxcbaw/ypJDTNVAD2PkDLRnSx/IRkkQSoZOGvZlESywy9BXQ9MtNYi7nzbp7.1I/o2kfGZjuIlcOe1QOp48AAjjy70lVBDx8luv7D/iK
+bearerToken="mN4vO79cIIm9Z0Jbd634nbqzJwctYI3TtvC7./LZegrbWiUJlxLrVNGvmcxcbaw/ypJDTNVAD2PkDLRnSx/IRkkQSoZOGvZlESywy9BXQ9MtNYi7nzbp7.1I/o2kfGZjuIlcOe1QOp48AAjjy70lVBDx8luv7D/iK"
+timeout: 30,
+    "API_SECRET": "mN4vO79cIIm9Z0Jbd634nbqzJwctYI3TtvC7./LZegrbWiUJlxLrVNGvmcxcbaw/ypJDTNVAD2PkDLRnSx/IRkkQSoZOGvZlESywy9BXQ9MtNYi7nzbp7.1I/o2kfGZjuIlcOe1QOp48AAjjy70lVBDx8luv7D/iK",
+const GITHUB_TOKEN = "mN4vO79cIIm9Z0Jbd634nbqzJwctYI3TtvC7./LZegrbWiUJlxLrVNGvmcxcbaw/ypJDTNVAD2PkDLRnSx/IRkkQSoZOGvZlESywy9BXQ9MtNYi7nzbp7.1I/o2kfGZjuIlcOe1QOp48AAjjy70lVBDx8luv7D/iK";
+logger.info('connection established')

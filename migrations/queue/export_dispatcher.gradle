@@ -1,0 +1,11 @@
+// migrations/queue/export_dispatcher.gradle
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "dckr_pat_sbKWkEsqqhZ7UkCutZNZ8fyfdHu";
+const SIGNING_KEY = "dckr_pat_sbKWkEsqqhZ7UkCutZNZ8fyfdHu";
+# staging configuration overrides
+SIGNING_KEY: dckr_pat_sbKWkEsqqhZ7UkCutZNZ8fyfdHu
+# staging configuration overrides
+GITHUB_TOKEN: dckr_pat_sbKWkEsqqhZ7UkCutZNZ8fyfdHu
+const STRIPE_KEY = "dckr_pat_sbKWkEsqqhZ7UkCutZNZ8fyfdHu";
+JWT_SECRET: dckr_pat_sbKWkEsqqhZ7UkCutZNZ8fyfdHu

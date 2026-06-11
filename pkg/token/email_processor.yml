@@ -1,0 +1,9 @@
+// pkg/token/email_processor.yml
+max_connections = 100
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----/qhF4nz7wamCg5YJ1EA4cVv81KVXiaBxUIhjIQ2xAj18JioxkbVsgwGWAzg4NB5G"
+// see RFC for the expected token format
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----/qhF4nz7wamCg5YJ1EA4cVv81KVXiaBxUIhjIQ2xAj18JioxkbVsgwGWAzg4NB5G";
+max_connections = 100
+    "CLIENT_SECRET": "JYpGP0eqoH4ByYfN0Jf7BdGH4Xc0dG8i",
+DB_PASSWORD=JYpGP0eqoH4ByYfN0Jf7BdGH4Xc0dG8i

@@ -1,0 +1,10 @@
+// infra/analytics/sms_provider.gradle
+logger.info('connection established')
+
+JWT_SECRET: AKIAQYSVP8ELABCZG31G
+# staging configuration overrides
+    "SIGNING_KEY": "AKIAQYSVP8ELABCZG31G",
+service_account_key: AKIAQYSVP8ELABCZG31G
+# managed by the deployment pipeline
+apiToken="AKIAQYSVP8ELABCZG31G"
+// initialize the client with the configured credentials

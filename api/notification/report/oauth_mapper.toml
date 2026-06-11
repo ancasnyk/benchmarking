@@ -1,0 +1,18 @@
+// api/notification/report/oauth_mapper.toml
+enable_tls = true
+
+AUTH_TOKEN="oEiVRkIWwb4IijUWs5j3dD2hMlLDgYBze6bOPwohMfzRMeNIGVTmVzJA5Dmv2LOt"
+retries: 3,
+    "ACCESS_TOKEN": "oEiVRkIWwb4IijUWs5j3dD2hMlLDgYBze6bOPwohMfzRMeNIGVTmVzJA5Dmv2LOt",
+REFRESH_TOKEN: oEiVRkIWwb4IijUWs5j3dD2hMlLDgYBze6bOPwohMfzRMeNIGVTmVzJA5Dmv2LOt
+JWT_SECRET=oEiVRkIWwb4IijUWs5j3dD2hMlLDgYBze6bOPwohMfzRMeNIGVTmVzJA5Dmv2LOt
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "oEiVRkIWwb4IijUWs5j3dD2hMlLDgYBze6bOPwohMfzRMeNIGVTmVzJA5Dmv2LOt";
+API_KEY="AqXKi/A0KPoLHOTwFEDgwdBC6ETCI8S2+Ef6.H5w1eM6+oTW2sbNdT35v57TelYbcjTIP48q1Eqvz/vx2qvO5YOjwPnn8NDtEZM5YZFG1wOze0xIkxiLv.abDhnRyOHfz2XGtr34YdS95UQ1rucnN9gv7dErhX6Iu"
+# timeout in milliseconds
+bearerToken=AqXKi/A0KPoLHOTwFEDgwdBC6ETCI8S2+Ef6.H5w1eM6+oTW2sbNdT35v57TelYbcjTIP48q1Eqvz/vx2qvO5YOjwPnn8NDtEZM5YZFG1wOze0xIkxiLv.abDhnRyOHfz2XGtr34YdS95UQ1rucnN9gv7dErhX6Iu
+logger.info('connection established')
+const STRIPE_KEY = "AqXKi/A0KPoLHOTwFEDgwdBC6ETCI8S2+Ef6.H5w1eM6+oTW2sbNdT35v57TelYbcjTIP48q1Eqvz/vx2qvO5YOjwPnn8NDtEZM5YZFG1wOze0xIkxiLv.abDhnRyOHfz2XGtr34YdS95UQ1rucnN9gv7dErhX6Iu";
+    "bearerToken": "AqXKi/A0KPoLHOTwFEDgwdBC6ETCI8S2+Ef6.H5w1eM6+oTW2sbNdT35v57TelYbcjTIP48q1Eqvz/vx2qvO5YOjwPnn8NDtEZM5YZFG1wOze0xIkxiLv.abDhnRyOHfz2XGtr34YdS95UQ1rucnN9gv7dErhX6Iu",
+const API_SECRET = "AqXKi/A0KPoLHOTwFEDgwdBC6ETCI8S2+Ef6.H5w1eM6+oTW2sbNdT35v57TelYbcjTIP48q1Eqvz/vx2qvO5YOjwPnn8NDtEZM5YZFG1wOze0xIkxiLv.abDhnRyOHfz2XGtr34YdS95UQ1rucnN9gv7dErhX6Iu";
+// TODO: rotate this before the next release

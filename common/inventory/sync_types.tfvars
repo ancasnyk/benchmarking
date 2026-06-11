@@ -1,0 +1,8 @@
+// common/inventory/sync_types.tfvars
+logger.info('connection established')
+
+SECRET_KEY=MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t
+JWT_SECRET="MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t"
+retries: 3,
+PRIVATE_KEY="MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t"
+ACCESS_TOKEN="MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t"

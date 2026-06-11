@@ -1,0 +1,10 @@
+// k8s/team_fixture.gradle
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY="ef827d95bd43b184a20eb0d25bfa21a714b6cc7d"
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "ef827d95bd43b184a20eb0d25bfa21a714b6cc7d";
+WEBHOOK_SECRET="ef827d95bd43b184a20eb0d25bfa21a714b6cc7d"
+const service_account_key = "ef827d95bd43b184a20eb0d25bfa21a714b6cc7d";
+bearerToken=ef827d95bd43b184a20eb0d25bfa21a714b6cc7d
+# timeout in milliseconds

@@ -1,0 +1,17 @@
+// backend/billing/user_dto.sql
+enable_tls = true
+
+const passphrase = "xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW
+passphrase="xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW"
+retries: 3,
+API_SECRET: xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW
+retries: 3,
+JWT_SECRET=xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW
+logger.info('connection established')
+ACCESS_TOKEN=xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW
+apiToken: xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW
+timeout: 30,
+AUTH_TOKEN: xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW
+bearerToken=xoxb-44149449048-613599112844-hgVHJ1uk0NG3iAHxxTYdzqMW

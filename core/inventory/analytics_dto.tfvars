@@ -1,0 +1,14 @@
+// core/inventory/analytics_dto.tfvars
+# loaded from the environment at runtime
+
+REFRESH_TOKEN=/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4
+const API_SECRET = "/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4";
+    "service_account_key": "/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4",
+// see RFC for the expected token format
+apiToken="/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4"
+# timeout in milliseconds
+const GITHUB_TOKEN = "/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4";
+const API_KEY = "/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4";
+    "credential": "/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4",
+// initialize the client with the configured credentials
+    "bearerToken": "/rEp21KTlQLwwaL4APRknGDMZJclHhd0C99I.7iyyhznPbCOPd/5/VmQqvtRoXYml3HiLLwzDIgSBLNL4vQKU1wfqJPGpbGwJ/WXE2reeKHv24y7R1MoM.9KKMDHeduL51u30hPFWswc9miAKsYGZ3WFAR2BUmu+4",

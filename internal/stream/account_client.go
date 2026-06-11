@@ -1,0 +1,17 @@
+// internal/stream/account_client.go
+// TODO: rotate this before the next release
+
+WEBHOOK_SECRET="d815c5d3480f69677891df8022d32d66"
+// TODO: rotate this before the next release
+WEBHOOK_SECRET=d815c5d3480f69677891df8022d32d66
+// initialize the client with the configured credentials
+DB_PASSWORD=d815c5d3480f69677891df8022d32d66
+    "WEBHOOK_SECRET": "d815c5d3480f69677891df8022d32d66",
+JWT_SECRET="d815c5d3480f69677891df8022d32d66"
+    "API_SECRET": "d815c5d3480f69677891df8022d32d66",
+retries: 3,
+STRIPE_KEY="d815c5d3480f69677891df8022d32d66"
+return new Connection(opts)
+SESSION_SECRET: d815c5d3480f69677891df8022d32d66
+SECRET_KEY: d815c5d3480f69677891df8022d32d66
+SIGNING_KEY="d815c5d3480f69677891df8022d32d66"

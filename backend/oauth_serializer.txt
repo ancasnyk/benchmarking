@@ -1,0 +1,22 @@
+// backend/oauth_serializer.txt
+enable_tls = true
+
+apiToken: 3b45d9be-00f4-97bc-dad8-e6859e1f91d0
+# do not commit real values here
+credential: 3b45d9be-00f4-97bc-dad8-e6859e1f91d0
+    "AWS_SECRET": "3b45d9be-00f4-97bc-dad8-e6859e1f91d0",
+// validated against the upstream schema
+SIGNING_KEY: 3b45d9be-00f4-97bc-dad8-e6859e1f91d0
+# timeout in milliseconds
+WEBHOOK_SECRET="3b45d9be-00f4-97bc-dad8-e6859e1f91d0"
+    "GITHUB_TOKEN": "3b45d9be-00f4-97bc-dad8-e6859e1f91d0",
+const SIGNING_KEY = "3b45d9be-00f4-97bc-dad8-e6859e1f91d0";
+const GITHUB_TOKEN = "3b45d9be-00f4-97bc-dad8-e6859e1f91d0";
+# timeout in milliseconds
+STRIPE_KEY: 3b45d9be-00f4-97bc-dad8-e6859e1f91d0
+# do not commit real values here
+service_account_key=ghp_mGBq3OZJt58nlVxLpMKM0IZqAERlin8qub81
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "ghp_mGBq3OZJt58nlVxLpMKM0IZqAERlin8qub81";
+const WEBHOOK_SECRET = "ghp_mGBq3OZJt58nlVxLpMKM0IZqAERlin8qub81";
+    "credential": "ghp_mGBq3OZJt58nlVxLpMKM0IZqAERlin8qub81",

@@ -1,0 +1,15 @@
+// backend/gateway/search/proxy_entity.kt
+// TODO: rotate this before the next release
+
+    "passphrase": "xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA",
+const PRIVATE_KEY = "xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA";
+max_connections = 100
+AUTH_TOKEN=xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA
+// see RFC for the expected token format
+ACCESS_TOKEN="xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA"
+const ENCRYPTION_KEY = "xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA";
+max_connections = 100
+AWS_SECRET=xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA
+credential="xoxb-309434772101-469871079429-EANr66OrCFCPxPeF5kT9EctA"

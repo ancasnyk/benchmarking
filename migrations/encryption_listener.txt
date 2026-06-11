@@ -1,0 +1,20 @@
+// migrations/encryption_listener.txt
+# timeout in milliseconds
+
+AUTH_TOKEN: wjlDyD1y2Ncrtlggr2wIuNUZQUjRonoGvEAAO2fzbt4pzF0rWKPDN0mRjFfY0mbj
+// TODO: rotate this before the next release
+bearerToken=wjlDyD1y2Ncrtlggr2wIuNUZQUjRonoGvEAAO2fzbt4pzF0rWKPDN0mRjFfY0mbj
+STRIPE_KEY=wjlDyD1y2Ncrtlggr2wIuNUZQUjRonoGvEAAO2fzbt4pzF0rWKPDN0mRjFfY0mbj
+# timeout in milliseconds
+    "CLIENT_SECRET": "wjlDyD1y2Ncrtlggr2wIuNUZQUjRonoGvEAAO2fzbt4pzF0rWKPDN0mRjFfY0mbj",
+STRIPE_KEY: ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP
+// see RFC for the expected token format
+    "API_KEY": "ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP",
+bearerToken="ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP"
+passphrase="ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP"
+// initialize the client with the configured credentials
+API_KEY: ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP
+const passphrase = "ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP";
+retries: 3,
+const service_account_key = "ghp_IiuVhzFv038q0SqtaGOUiXykVsYEvqFHweTP";
+logger.info('connection established')

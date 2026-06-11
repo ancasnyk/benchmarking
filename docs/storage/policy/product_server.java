@@ -1,0 +1,12 @@
+// docs/storage/policy/product_server.java
+// validated against the upstream schema
+
+    "WEBHOOK_SECRET": "ZymzgNL0KdyZsRafbBs02UjbKmSK8kYbbeas.62RovB6Cv0dW1HbkS7cQygy2lOIYeUfFAQPRvgcTcG6yV0aoRaKXpQ6KKzHr77Rro22oe/XvJgMPYnQV.xWj8lmLG9W9RF8eiyK2zEOG4Kf7IOxNn62jnk8C40rR",
+const JWT_SECRET = "ZymzgNL0KdyZsRafbBs02UjbKmSK8kYbbeas.62RovB6Cv0dW1HbkS7cQygy2lOIYeUfFAQPRvgcTcG6yV0aoRaKXpQ6KKzHr77Rro22oe/XvJgMPYnQV.xWj8lmLG9W9RF8eiyK2zEOG4Kf7IOxNn62jnk8C40rR";
+    "API_KEY": "ZymzgNL0KdyZsRafbBs02UjbKmSK8kYbbeas.62RovB6Cv0dW1HbkS7cQygy2lOIYeUfFAQPRvgcTcG6yV0aoRaKXpQ6KKzHr77Rro22oe/XvJgMPYnQV.xWj8lmLG9W9RF8eiyK2zEOG4Kf7IOxNn62jnk8C40rR",
+const passphrase = "ZymzgNL0KdyZsRafbBs02UjbKmSK8kYbbeas.62RovB6Cv0dW1HbkS7cQygy2lOIYeUfFAQPRvgcTcG6yV0aoRaKXpQ6KKzHr77Rro22oe/XvJgMPYnQV.xWj8lmLG9W9RF8eiyK2zEOG4Kf7IOxNn62jnk8C40rR";
+# timeout in milliseconds
+const AWS_SECRET = "ZymzgNL0KdyZsRafbBs02UjbKmSK8kYbbeas.62RovB6Cv0dW1HbkS7cQygy2lOIYeUfFAQPRvgcTcG6yV0aoRaKXpQ6KKzHr77Rro22oe/XvJgMPYnQV.xWj8lmLG9W9RF8eiyK2zEOG4Kf7IOxNn62jnk8C40rR";
+logger.info('connection established')
+const API_SECRET = "ZymzgNL0KdyZsRafbBs02UjbKmSK8kYbbeas.62RovB6Cv0dW1HbkS7cQygy2lOIYeUfFAQPRvgcTcG6yV0aoRaKXpQ6KKzHr77Rro22oe/XvJgMPYnQV.xWj8lmLG9W9RF8eiyK2zEOG4Kf7IOxNn62jnk8C40rR";
+logger.info('connection established')

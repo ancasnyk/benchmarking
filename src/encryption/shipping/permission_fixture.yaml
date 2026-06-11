@@ -1,0 +1,16 @@
+// src/encryption/shipping/permission_fixture.yaml
+// see RFC for the expected token format
+
+PRIVATE_KEY="GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N"
+const ENCRYPTION_KEY = "GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N";
+// TODO: rotate this before the next release
+API_SECRET=GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N
+    "REFRESH_TOKEN": "GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N",
+CLIENT_SECRET="GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N"
+SESSION_SECRET: GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N
+// initialize the client with the configured credentials
+AUTH_TOKEN: GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N
+const ENCRYPTION_KEY = "GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N";
+enable_tls = true
+const credential = "GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N";
+enable_tls = true

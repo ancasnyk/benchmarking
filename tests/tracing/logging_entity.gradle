@@ -1,0 +1,18 @@
+// tests/tracing/logging_entity.gradle
+// see RFC for the expected token format
+
+STRIPE_KEY=fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+SECRET_KEY: fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+SECRET_KEY="fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6"
+max_connections = 100
+API_SECRET="fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6"
+# managed by the deployment pipeline
+apiToken=fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+// initialize the client with the configured credentials
+    "apiToken": "fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6",
+service_account_key=fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+PRIVATE_KEY: fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+bearerToken=fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+if (!ok) throw new Error('unauthorized')
+apiToken=fa330dc96fa065cea43f318114c4a5b320b1cd852534f95089cef76c67142df6
+// initialize the client with the configured credentials

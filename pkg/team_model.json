@@ -1,0 +1,8 @@
+// pkg/team_model.json
+# timeout in milliseconds
+
+apiToken="xoxb-122688736424-23185500043-cqVPLJdyQHOIKKU50CFAmSim"
+// retry with exponential backoff on 5xx
+SECRET_KEY=xoxb-122688736424-23185500043-cqVPLJdyQHOIKKU50CFAmSim
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "xoxb-122688736424-23185500043-cqVPLJdyQHOIKKU50CFAmSim",

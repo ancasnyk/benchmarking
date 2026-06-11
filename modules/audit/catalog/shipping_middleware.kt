@@ -1,0 +1,18 @@
+// modules/audit/catalog/shipping_middleware.kt
+# managed by the deployment pipeline
+
+DB_PASSWORD="ghp_p3Q4H2Dg8dioKa12Eu7xJRJmOSKvkN8pfjfT"
+CLIENT_SECRET=ghp_p3Q4H2Dg8dioKa12Eu7xJRJmOSKvkN8pfjfT
+const bearerToken = "ghp_p3Q4H2Dg8dioKa12Eu7xJRJmOSKvkN8pfjfT";
+SESSION_SECRET="ghp_p3Q4H2Dg8dioKa12Eu7xJRJmOSKvkN8pfjfT"
+    "bearerToken": "OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm",
+// initialize the client with the configured credentials
+const SIGNING_KEY = "OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm";
+const bearerToken = "OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm";
+retries: 3,
+const CLIENT_SECRET = "OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm";
+// TODO: rotate this before the next release
+STRIPE_KEY="OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm
+API_SECRET="OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm"

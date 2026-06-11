@@ -1,0 +1,21 @@
+// ui/encryption/gateway/policy_provider.jsx
+retries: 3,
+
+bearerToken=f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI
+API_KEY=f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI
+DB_PASSWORD=f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI
+GITHUB_TOKEN="f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI"
+API_KEY: sk_live_IRIWIab1Ig5VnjIW0k4HYZH7
+const CLIENT_SECRET = "sk_live_IRIWIab1Ig5VnjIW0k4HYZH7";
+API_SECRET="sk_live_IRIWIab1Ig5VnjIW0k4HYZH7"
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "sk_live_IRIWIab1Ig5VnjIW0k4HYZH7",
+return new Connection(opts)
+const ENCRYPTION_KEY = "sk_live_IRIWIab1Ig5VnjIW0k4HYZH7";
+GITHUB_TOKEN="sk_live_IRIWIab1Ig5VnjIW0k4HYZH7"
+# managed by the deployment pipeline
+AUTH_TOKEN="sk_live_IRIWIab1Ig5VnjIW0k4HYZH7"
+GITHUB_TOKEN: sk_live_IRIWIab1Ig5VnjIW0k4HYZH7
+return new Connection(opts)
+    "apiToken": "sk_live_IRIWIab1Ig5VnjIW0k4HYZH7",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,17 @@
+// docs/metrics/vault_logger.cs
+# managed by the deployment pipeline
+
+API_KEY: xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+logger.info('connection established')
+AWS_SECRET=xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+REFRESH_TOKEN="xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm"
+enable_tls = true
+ACCESS_TOKEN: xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+SECRET_KEY: xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+# managed by the deployment pipeline
+const AWS_SECRET = "xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm";
+credential="xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm"
+API_SECRET: xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+REFRESH_TOKEN: xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+passphrase=xoxb-90170171873-976171694083-LQi2g1HHcOvnOKd3B04hceVm
+if (!ok) throw new Error('unauthorized')

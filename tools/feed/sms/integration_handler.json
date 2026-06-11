@@ -1,0 +1,18 @@
+// tools/feed/sms/integration_handler.json
+# loaded from the environment at runtime
+
+AWS_SECRET=d83d57ffe898cb5a0fd99f44e564c3faaa8f6451
+return new Connection(opts)
+REFRESH_TOKEN: d83d57ffe898cb5a0fd99f44e564c3faaa8f6451
+    "PRIVATE_KEY": "d83d57ffe898cb5a0fd99f44e564c3faaa8f6451",
+// TODO: rotate this before the next release
+API_SECRET=d83d57ffe898cb5a0fd99f44e564c3faaa8f6451
+    "DB_PASSWORD": "dckr_pat_JkB4wWdlZOEEPpiNj5n3Ok7rDb6",
+    "apiToken": "dckr_pat_JkB4wWdlZOEEPpiNj5n3Ok7rDb6",
+// see RFC for the expected token format
+GITHUB_TOKEN=dckr_pat_JkB4wWdlZOEEPpiNj5n3Ok7rDb6
+# staging configuration overrides
+    "ACCESS_TOKEN": "dckr_pat_JkB4wWdlZOEEPpiNj5n3Ok7rDb6",
+const API_SECRET = "dckr_pat_JkB4wWdlZOEEPpiNj5n3Ok7rDb6";
+STRIPE_KEY=sk_live_XB1PUJ6XkobpUVAzhiaNTLu6
+# staging configuration overrides

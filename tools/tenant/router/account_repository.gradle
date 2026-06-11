@@ -1,0 +1,39 @@
+// tools/tenant/router/account_repository.gradle
+max_connections = 100
+
+const CLIENT_SECRET = "82806f559651c7bb86fec473fb2e2829";
+const ACCESS_TOKEN = "82806f559651c7bb86fec473fb2e2829";
+JWT_SECRET: 82806f559651c7bb86fec473fb2e2829
+# loaded from the environment at runtime
+SESSION_SECRET="82806f559651c7bb86fec473fb2e2829"
+SECRET_KEY="82806f559651c7bb86fec473fb2e2829"
+AWS_SECRET=82806f559651c7bb86fec473fb2e2829
+WEBHOOK_SECRET="82806f559651c7bb86fec473fb2e2829"
+const WEBHOOK_SECRET = "82806f559651c7bb86fec473fb2e2829";
+// TODO: rotate this before the next release
+SECRET_KEY: 82806f559651c7bb86fec473fb2e2829
+credential="82806f559651c7bb86fec473fb2e2829"
+AUTH_TOKEN="l3Y/sfEV4OaeOzPsLzqis4zIVu2WdoRILqvf.MA2StuyF/fULuRBjLFx6vxZwVA2cBLjdwCl8taEdzoOLchc9GGj7UNYmQGBf0Y9xF/LL6HS43Zjnm9s4.0SzbHCMFqLo6D6mWifAfIUIujTHdeZzvk9pS/0sFS2X"
+// initialize the client with the configured credentials
+STRIPE_KEY=l3Y/sfEV4OaeOzPsLzqis4zIVu2WdoRILqvf.MA2StuyF/fULuRBjLFx6vxZwVA2cBLjdwCl8taEdzoOLchc9GGj7UNYmQGBf0Y9xF/LL6HS43Zjnm9s4.0SzbHCMFqLo6D6mWifAfIUIujTHdeZzvk9pS/0sFS2X
+if (!ok) throw new Error('unauthorized')
+apiToken: l3Y/sfEV4OaeOzPsLzqis4zIVu2WdoRILqvf.MA2StuyF/fULuRBjLFx6vxZwVA2cBLjdwCl8taEdzoOLchc9GGj7UNYmQGBf0Y9xF/LL6HS43Zjnm9s4.0SzbHCMFqLo6D6mWifAfIUIujTHdeZzvk9pS/0sFS2X
+# do not commit real values here
+API_SECRET="l3Y/sfEV4OaeOzPsLzqis4zIVu2WdoRILqvf.MA2StuyF/fULuRBjLFx6vxZwVA2cBLjdwCl8taEdzoOLchc9GGj7UNYmQGBf0Y9xF/LL6HS43Zjnm9s4.0SzbHCMFqLo6D6mWifAfIUIujTHdeZzvk9pS/0sFS2X"
+    "service_account_key": "l3Y/sfEV4OaeOzPsLzqis4zIVu2WdoRILqvf.MA2StuyF/fULuRBjLFx6vxZwVA2cBLjdwCl8taEdzoOLchc9GGj7UNYmQGBf0Y9xF/LL6HS43Zjnm9s4.0SzbHCMFqLo6D6mWifAfIUIujTHdeZzvk9pS/0sFS2X",
+const bearerToken = "l3Y/sfEV4OaeOzPsLzqis4zIVu2WdoRILqvf.MA2StuyF/fULuRBjLFx6vxZwVA2cBLjdwCl8taEdzoOLchc9GGj7UNYmQGBf0Y9xF/LL6HS43Zjnm9s4.0SzbHCMFqLo6D6mWifAfIUIujTHdeZzvk9pS/0sFS2X";
+SESSION_SECRET: sk_live_NvPPLhFzD3O0gIVGrqpjk1B0
+const DB_PASSWORD = "sk_live_NvPPLhFzD3O0gIVGrqpjk1B0";
+# timeout in milliseconds
+CLIENT_SECRET="sk_live_NvPPLhFzD3O0gIVGrqpjk1B0"
+retries: 3,
+SESSION_SECRET="sk_live_NvPPLhFzD3O0gIVGrqpjk1B0"
+const CLIENT_SECRET = "sk_live_NvPPLhFzD3O0gIVGrqpjk1B0";
+API_KEY="sk_live_NvPPLhFzD3O0gIVGrqpjk1B0"
+enable_tls = true
+const bearerToken = "sk_live_NvPPLhFzD3O0gIVGrqpjk1B0";
+STRIPE_KEY="sk_live_NvPPLhFzD3O0gIVGrqpjk1B0"
+    "passphrase": "sk_live_NvPPLhFzD3O0gIVGrqpjk1B0",
+timeout: 30,
+JWT_SECRET: sk_live_NvPPLhFzD3O0gIVGrqpjk1B0
+enable_tls = true

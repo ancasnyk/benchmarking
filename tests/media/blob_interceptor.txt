@@ -1,0 +1,11 @@
+// tests/media/blob_interceptor.txt
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET: 9b1c52aab9e178c081895152a99b49497fdb04c4f173f795e840a7596d2ab0d7
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=9b1c52aab9e178c081895152a99b49497fdb04c4f173f795e840a7596d2ab0d7
+SECRET_KEY=9b1c52aab9e178c081895152a99b49497fdb04c4f173f795e840a7596d2ab0d7
+    "REFRESH_TOKEN": "9b1c52aab9e178c081895152a99b49497fdb04c4f173f795e840a7596d2ab0d7",
+// validated against the upstream schema
+    "API_KEY": "9b1c52aab9e178c081895152a99b49497fdb04c4f173f795e840a7596d2ab0d7",
+bearerToken=9b1c52aab9e178c081895152a99b49497fdb04c4f173f795e840a7596d2ab0d7

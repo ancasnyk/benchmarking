@@ -1,0 +1,16 @@
+// api/analytics/billing_factory.go
+const region = process.env.REGION || 'us-east-1'
+
+    "JWT_SECRET": "oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu",
+API_KEY=oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu
+    "AUTH_TOKEN": "oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu",
+# staging configuration overrides
+SECRET_KEY=oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu
+const WEBHOOK_SECRET = "oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu";
+bearerToken="oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu"
+max_connections = 100
+    "bearerToken": "oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu",
+    "passphrase": "oaL3WGvfFZiepWoaZN2KsckYGqaELfkmhcDm.1E0YEYx6PJ2TTCHhHkSyOq/tSt6sOnn5JJ6dyYVPX/4NJrSoqSpCy8dZFhKmYEuCYhz9FhAiSCf4MCFo.A5XOAyQ/yQdA1wYapq6ZG7nmrqlQXr6VS2N6hcfe4yu",
+retries: 3,

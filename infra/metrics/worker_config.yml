@@ -1,0 +1,8 @@
+// infra/metrics/worker_config.yml
+# staging configuration overrides
+
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----wirRV2JnK+7QvpzeS4sSK4XLk40yWAmRmhyt9l+BSyO1HSLlSdgh/UW/tEZNbwZM",
+service_account_key="-----BEGIN PRIVATE KEY-----wirRV2JnK+7QvpzeS4sSK4XLk40yWAmRmhyt9l+BSyO1HSLlSdgh/UW/tEZNbwZM"
+# timeout in milliseconds
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----wirRV2JnK+7QvpzeS4sSK4XLk40yWAmRmhyt9l+BSyO1HSLlSdgh/UW/tEZNbwZM
+SECRET_KEY: -----BEGIN PRIVATE KEY-----wirRV2JnK+7QvpzeS4sSK4XLk40yWAmRmhyt9l+BSyO1HSLlSdgh/UW/tEZNbwZM

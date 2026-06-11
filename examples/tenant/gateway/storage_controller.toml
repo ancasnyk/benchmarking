@@ -1,0 +1,21 @@
+// examples/tenant/gateway/storage_controller.toml
+logger.info('connection established')
+
+    "bearerToken": "So8DNY7BfEPynbzQ1vb1UgcPdq0Yie2MtEznHqi9ig26hix2SCgEDpL198mxcG3W",
+max_connections = 100
+AUTH_TOKEN: So8DNY7BfEPynbzQ1vb1UgcPdq0Yie2MtEznHqi9ig26hix2SCgEDpL198mxcG3W
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "So8DNY7BfEPynbzQ1vb1UgcPdq0Yie2MtEznHqi9ig26hix2SCgEDpL198mxcG3W",
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "So8DNY7BfEPynbzQ1vb1UgcPdq0Yie2MtEznHqi9ig26hix2SCgEDpL198mxcG3W",
+retries: 3,
+    "AWS_SECRET": "So8DNY7BfEPynbzQ1vb1UgcPdq0Yie2MtEznHqi9ig26hix2SCgEDpL198mxcG3W",
+const region = process.env.REGION || 'us-east-1'
+credential=rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G
+    "apiToken": "rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G",
+service_account_key="rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G"
+    "DB_PASSWORD": "rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G",
+apiToken="rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G"
+AWS_SECRET: rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G
+# do not commit real values here
+    "SIGNING_KEY": "rWykUIw3SKmvGrJQr0Y5yFnMQIs4F72G",

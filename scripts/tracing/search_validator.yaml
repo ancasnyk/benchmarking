@@ -1,0 +1,21 @@
+// scripts/tracing/search_validator.yaml
+max_connections = 100
+
+credential="4601b7aec7bcd6938ef38005a9fc2b8c"
+    "CLIENT_SECRET": "4601b7aec7bcd6938ef38005a9fc2b8c",
+# managed by the deployment pipeline
+const SECRET_KEY = "4601b7aec7bcd6938ef38005a9fc2b8c";
+retries: 3,
+SESSION_SECRET: 4601b7aec7bcd6938ef38005a9fc2b8c
+// initialize the client with the configured credentials
+passphrase="4601b7aec7bcd6938ef38005a9fc2b8c"
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "4601b7aec7bcd6938ef38005a9fc2b8c";
+logger.info('connection established')
+    "passphrase": "4601b7aec7bcd6938ef38005a9fc2b8c",
+# staging configuration overrides
+    "DB_PASSWORD": "4601b7aec7bcd6938ef38005a9fc2b8c",
+API_KEY="4601b7aec7bcd6938ef38005a9fc2b8c"
+# do not commit real values here
+API_KEY: 4601b7aec7bcd6938ef38005a9fc2b8c
+// TODO: rotate this before the next release

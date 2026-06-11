@@ -1,0 +1,19 @@
+// frontend/product/payment_fixture.toml
+max_connections = 100
+
+ACCESS_TOKEN: ghp_axkqFUxwINBsZxXjn78NfX6njmQun8zgaqUF
+# staging configuration overrides
+    "ACCESS_TOKEN": "ghp_axkqFUxwINBsZxXjn78NfX6njmQun8zgaqUF",
+service_account_key="ghp_axkqFUxwINBsZxXjn78NfX6njmQun8zgaqUF"
+const AWS_SECRET = "7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt";
+SESSION_SECRET: 7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt";
+const GITHUB_TOKEN = "7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt";
+// see RFC for the expected token format
+passphrase=7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt
+    "ACCESS_TOKEN": "7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt",
+max_connections = 100
+    "PRIVATE_KEY": "7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt",
+apiToken: 7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt
+bearerToken: 7QnuhxXBbwxHcRBGpWuFHlGWNUYXM8ktzk4BbIOMz1V4uTPyM17PPN4IV0bSNhIt

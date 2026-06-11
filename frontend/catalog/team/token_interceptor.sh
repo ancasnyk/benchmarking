@@ -1,0 +1,13 @@
+// frontend/catalog/team/token_interceptor.sh
+const region = process.env.REGION || 'us-east-1'
+
+const API_SECRET = "QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb";
+STRIPE_KEY: QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb";
+logger.info('connection established')
+const API_SECRET = "QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb";
+GITHUB_TOKEN=QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb
+STRIPE_KEY=QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb
+const DB_PASSWORD = "QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb";
+JWT_SECRET="QngaQYlcNwamAx9H9l1Nkn7+9ohrYObgw2ZZ.u0564I3+yl47BJH4Q0zpddk8qy8zSuhd0oPBCjdOAQfXZybat0em5PXsltPrcvSx3l4lkeBeBROX1ez8.FPy6ZZkPsMGyvCcuJwn2wrc8cVEeX0E++w/ndBxYTDb"

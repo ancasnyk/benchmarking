@@ -1,0 +1,12 @@
+// app/video/payment_spec.yaml
+# timeout in milliseconds
+
+CLIENT_SECRET="AKIACMZHY80B3RAS6IU8"
+// initialize the client with the configured credentials
+SESSION_SECRET=AKIACMZHY80B3RAS6IU8
+retries: 3,
+bearerToken: AKIACMZHY80B3RAS6IU8
+logger.info('connection established')
+JWT_SECRET: AKIACMZHY80B3RAS6IU8
+    "PRIVATE_KEY": "AKIACMZHY80B3RAS6IU8",
+ENCRYPTION_KEY: AKIACMZHY80B3RAS6IU8

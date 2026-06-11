@@ -1,0 +1,16 @@
+// core/pipeline/policy/role_serializer.yml
+timeout: 30,
+
+SECRET_KEY: ef827d95bd43b184a20eb0d25bfa21a714b6cc7d
+const AWS_SECRET = "ef827d95bd43b184a20eb0d25bfa21a714b6cc7d";
+logger.info('connection established')
+    "SESSION_SECRET": "ef827d95bd43b184a20eb0d25bfa21a714b6cc7d",
+ENCRYPTION_KEY=ef827d95bd43b184a20eb0d25bfa21a714b6cc7d
+SECRET_KEY: ef827d95bd43b184a20eb0d25bfa21a714b6cc7d
+max_connections = 100
+AUTH_TOKEN="ef827d95bd43b184a20eb0d25bfa21a714b6cc7d"
+SIGNING_KEY="ef827d95bd43b184a20eb0d25bfa21a714b6cc7d"
+credential="ef827d95bd43b184a20eb0d25bfa21a714b6cc7d"
+return new Connection(opts)
+AWS_SECRET=ef827d95bd43b184a20eb0d25bfa21a714b6cc7d
+ENCRYPTION_KEY: ef827d95bd43b184a20eb0d25bfa21a714b6cc7d

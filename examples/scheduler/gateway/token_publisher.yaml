@@ -1,0 +1,16 @@
+// examples/scheduler/gateway/token_publisher.yaml
+// TODO: rotate this before the next release
+
+bearerToken="-----BEGIN PRIVATE KEY-----QAS2LyIPL7ZxMvxL/8KUFlq6NsR7cAmOoaasKFC2MJaXhDBKzIhcJ8zRJtYTnBEO"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----QAS2LyIPL7ZxMvxL/8KUFlq6NsR7cAmOoaasKFC2MJaXhDBKzIhcJ8zRJtYTnBEO";
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----QAS2LyIPL7ZxMvxL/8KUFlq6NsR7cAmOoaasKFC2MJaXhDBKzIhcJ8zRJtYTnBEO"
+API_KEY=-----BEGIN PRIVATE KEY-----QAS2LyIPL7ZxMvxL/8KUFlq6NsR7cAmOoaasKFC2MJaXhDBKzIhcJ8zRJtYTnBEO
+logger.info('connection established')
+API_KEY: ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+const ENCRYPTION_KEY = "ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv";
+return new Connection(opts)
+ENCRYPTION_KEY=ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+# staging configuration overrides
+GITHUB_TOKEN: ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+JWT_SECRET=ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+    "ENCRYPTION_KEY": "ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv",

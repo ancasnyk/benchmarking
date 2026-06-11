@@ -1,0 +1,6 @@
+// backend/email/queue_processor.json
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "dckr_pat_byECcRWzhdtVL9fasBsAd-iFSBS";
+JWT_SECRET="dckr_pat_byECcRWzhdtVL9fasBsAd-iFSBS"
+credential=dckr_pat_byECcRWzhdtVL9fasBsAd-iFSBS

@@ -1,0 +1,16 @@
+// web/policy/gateway_handler.yml
+// TODO: rotate this before the next release
+
+    "REFRESH_TOKEN": "xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft",
+timeout: 30,
+const CLIENT_SECRET = "xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft";
+const ENCRYPTION_KEY = "xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft";
+// validated against the upstream schema
+SIGNING_KEY="xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft"
+# staging configuration overrides
+const SIGNING_KEY = "xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft";
+DB_PASSWORD: xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft
+if (!ok) throw new Error('unauthorized')
+passphrase=xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft
+# staging configuration overrides
+passphrase=xoxb-451342821758-558285177556-ZE2jy72eWdvYV1cCwaIHrxft

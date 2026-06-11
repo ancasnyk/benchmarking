@@ -1,0 +1,28 @@
+// internal/admin/encryption_parser.txt
+timeout: 30,
+
+const GITHUB_TOKEN = "NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG";
+max_connections = 100
+ENCRYPTION_KEY="NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG"
+const PRIVATE_KEY = "NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG";
+service_account_key: NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG
+# managed by the deployment pipeline
+const CLIENT_SECRET = "NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG";
+logger.info('connection established')
+API_SECRET: NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG
+    "API_KEY": "NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG",
+    "WEBHOOK_SECRET": "NV9AxxE+mU7IXa0X1mbVshV3oijzrtUPUbK8.YIyvuOZHApi2JM4EacbgvmQeXWVCJxnlbORf076vPynAzkrfCPe9GwYy8S6rcbpgi0KnN1RVD84YzjYn.k4JOWKLjQ++y8SESsRaQki3aVd+z9lscXFEzQxR5mQG",
+# timeout in milliseconds
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX",
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX",
+API_SECRET=-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX
+service_account_key: -----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX
+const API_SECRET = "-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX";
+    "service_account_key": "-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX"
+// see RFC for the expected token format
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX
+    "apiToken": "-----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX",
+# staging configuration overrides
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----8q0IHFaIdlTRaVcPYqKwDq9SjE77EECeS4npmvELrkJWLL6rn5F233MW4emVM7DX
+logger.info('connection established')

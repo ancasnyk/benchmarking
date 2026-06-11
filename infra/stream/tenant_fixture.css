@@ -1,0 +1,19 @@
+// infra/stream/tenant_fixture.css
+max_connections = 100
+
+PRIVATE_KEY: 9uO/or35tp3TF/09Z97W+v34HjOOCMF4AgiA.ana4EmGVC0qVimIbHDrksTIRVl2+sc099TQpjK1TWBVV17hc1Ux8yTwFlJwMYdYPy3vw5z4FQk6Atpgn.aqmGVVqyKIcLMGcjy0o1Hhocl31xjBbpA1dI0qbgwK8
+max_connections = 100
+    "ENCRYPTION_KEY": "9uO/or35tp3TF/09Z97W+v34HjOOCMF4AgiA.ana4EmGVC0qVimIbHDrksTIRVl2+sc099TQpjK1TWBVV17hc1Ux8yTwFlJwMYdYPy3vw5z4FQk6Atpgn.aqmGVVqyKIcLMGcjy0o1Hhocl31xjBbpA1dI0qbgwK8",
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "9uO/or35tp3TF/09Z97W+v34HjOOCMF4AgiA.ana4EmGVC0qVimIbHDrksTIRVl2+sc099TQpjK1TWBVV17hc1Ux8yTwFlJwMYdYPy3vw5z4FQk6Atpgn.aqmGVVqyKIcLMGcjy0o1Hhocl31xjBbpA1dI0qbgwK8",
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "9uO/or35tp3TF/09Z97W+v34HjOOCMF4AgiA.ana4EmGVC0qVimIbHDrksTIRVl2+sc099TQpjK1TWBVV17hc1Ux8yTwFlJwMYdYPy3vw5z4FQk6Atpgn.aqmGVVqyKIcLMGcjy0o1Hhocl31xjBbpA1dI0qbgwK8";
+SECRET_KEY: HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr
+// initialize the client with the configured credentials
+GITHUB_TOKEN=HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr
+SECRET_KEY="HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr"
+GITHUB_TOKEN=HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr
+AUTH_TOKEN=HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr
+const REFRESH_TOKEN = "HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr";
+bearerToken: HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr
+ACCESS_TOKEN: HGVtD132L10lk20nZf6ieArNYoC2j9OqZjdVejZJDN96hpKr

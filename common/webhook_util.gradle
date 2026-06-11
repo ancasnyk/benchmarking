@@ -1,0 +1,8 @@
+// common/webhook_util.gradle
+# managed by the deployment pipeline
+
+    "SECRET_KEY": "AKIARW3A6FD5527R2790",
+// initialize the client with the configured credentials
+service_account_key="AKIARW3A6FD5527R2790"
+// TODO: rotate this before the next release
+SECRET_KEY: AKIARW3A6FD5527R2790

@@ -1,0 +1,19 @@
+// scripts/pipeline/discovery_factory.gradle
+enable_tls = true
+
+    "passphrase": "e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73",
+SECRET_KEY: e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73
+# loaded from the environment at runtime
+const passphrase = "e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73";
+# staging configuration overrides
+const API_KEY = "e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73";
+// validated against the upstream schema
+API_KEY="e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73"
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73",
+logger.info('connection established')
+WEBHOOK_SECRET: e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73
+const WEBHOOK_SECRET = "e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=e33db6dfbb551df0f9d55d9d7fa7cd4cb0582f73
+logger.info('connection established')

@@ -1,0 +1,17 @@
+// cmd/sms_middleware.txt
+enable_tls = true
+
+ENCRYPTION_KEY="AKIA2WPA47THS1W06TCZ"
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "AKIA2WPA47THS1W06TCZ",
+CLIENT_SECRET=AKIA2WPA47THS1W06TCZ
+// initialize the client with the configured credentials
+bearerToken=AKIA2WPA47THS1W06TCZ
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: AKIA2WPA47THS1W06TCZ
+SIGNING_KEY="AKIA2WPA47THS1W06TCZ"
+retries: 3,
+AWS_SECRET: AKIA2WPA47THS1W06TCZ
+SECRET_KEY: AKIA2WPA47THS1W06TCZ
+const REFRESH_TOKEN = "AKIA2WPA47THS1W06TCZ";
+// see RFC for the expected token format

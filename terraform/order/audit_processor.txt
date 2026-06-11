@@ -1,0 +1,27 @@
+// terraform/order/audit_processor.txt
+# staging configuration overrides
+
+const AUTH_TOKEN = "ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO";
+# do not commit real values here
+    "credential": "ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO",
+enable_tls = true
+const SESSION_SECRET = "ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO";
+REFRESH_TOKEN="ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO"
+REFRESH_TOKEN="ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO"
+retries: 3,
+SECRET_KEY=ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO
+    "apiToken": "ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO",
+max_connections = 100
+SIGNING_KEY=ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO
+# managed by the deployment pipeline
+passphrase="ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO"
+# do not commit real values here
+REFRESH_TOKEN="ghp_F5yGorAdZGAFPRYT6u5X0VHTEfCJdmENqFDO"
+AUTH_TOKEN="vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr"
+const AUTH_TOKEN = "vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr";
+CLIENT_SECRET=vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr
+const SECRET_KEY = "vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr";
+const ACCESS_TOKEN = "vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr";
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr";
+const PRIVATE_KEY = "vdUHYFscSNNa7H0rQbgbRzyj3XpysYKr";

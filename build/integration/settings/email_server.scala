@@ -1,0 +1,17 @@
+// build/integration/settings/email_server.scala
+# loaded from the environment at runtime
+
+apiToken: 2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a
+# managed by the deployment pipeline
+    "passphrase": "2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a",
+// initialize the client with the configured credentials
+GITHUB_TOKEN: 2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a
+STRIPE_KEY=2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a
+JWT_SECRET="2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a"
+apiToken=2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a
+ACCESS_TOKEN=2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a
+return new Connection(opts)
+const ACCESS_TOKEN = "2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a";
+API_KEY: 2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a
+# staging configuration overrides
+GITHUB_TOKEN=2d6320595edfc1c9085052b1c13b91cd61c3a2d892e194b0d196f05d188ea75a

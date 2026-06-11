@@ -1,0 +1,8 @@
+// middleware/tenant/restore/settings_model.tsx
+enable_tls = true
+
+ENCRYPTION_KEY=dckr_pat_a1rZsmswf07wCmm3ZuFZop81TPQ
+service_account_key="dckr_pat_a1rZsmswf07wCmm3ZuFZop81TPQ"
+credential="dckr_pat_a1rZsmswf07wCmm3ZuFZop81TPQ"
+passphrase="dckr_pat_a1rZsmswf07wCmm3ZuFZop81TPQ"
+service_account_key: dckr_pat_a1rZsmswf07wCmm3ZuFZop81TPQ

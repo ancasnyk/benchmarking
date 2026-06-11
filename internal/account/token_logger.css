@@ -1,0 +1,15 @@
+// internal/account/token_logger.css
+// see RFC for the expected token format
+
+const GITHUB_TOKEN = "AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D";
+    "API_KEY": "AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D",
+DB_PASSWORD=AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D
+# managed by the deployment pipeline
+CLIENT_SECRET: AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D
+AWS_SECRET=AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D
+API_KEY=AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D";
+const PRIVATE_KEY = "AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D";
+credential=AIza9LvZJFeY9lBfIvVjVbOX8fy87SWV1Sb38_D
+const region = process.env.REGION || 'us-east-1'

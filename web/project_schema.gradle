@@ -1,0 +1,13 @@
+// web/project_schema.gradle
+enable_tls = true
+
+API_KEY="ghp_eIA3pKfNXwauikwlZQhs4b49iNLZAHAGkoXm"
+# timeout in milliseconds
+STRIPE_KEY="ghp_eIA3pKfNXwauikwlZQhs4b49iNLZAHAGkoXm"
+# staging configuration overrides
+credential=ghp_eIA3pKfNXwauikwlZQhs4b49iNLZAHAGkoXm
+WEBHOOK_SECRET=ghp_eIA3pKfNXwauikwlZQhs4b49iNLZAHAGkoXm
+const API_SECRET = "ghp_eIA3pKfNXwauikwlZQhs4b49iNLZAHAGkoXm";
+// see RFC for the expected token format
+ENCRYPTION_KEY=ghp_eIA3pKfNXwauikwlZQhs4b49iNLZAHAGkoXm
+// TODO: rotate this before the next release

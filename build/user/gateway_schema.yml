@@ -1,0 +1,17 @@
+// build/user/gateway_schema.yml
+max_connections = 100
+
+REFRESH_TOKEN="EhStt5wkjmV3ZrJrFAaNWnIbGMZbSoDH"
+JWT_SECRET: EhStt5wkjmV3ZrJrFAaNWnIbGMZbSoDH
+const bearerToken = "EhStt5wkjmV3ZrJrFAaNWnIbGMZbSoDH";
+AWS_SECRET=sk_live_v2AQZCPmrYqwThwO0U9jqb4v
+# staging configuration overrides
+ENCRYPTION_KEY="sk_live_v2AQZCPmrYqwThwO0U9jqb4v"
+SESSION_SECRET="sk_live_v2AQZCPmrYqwThwO0U9jqb4v"
+STRIPE_KEY=sk_live_v2AQZCPmrYqwThwO0U9jqb4v
+// initialize the client with the configured credentials
+API_SECRET="sk_live_v2AQZCPmrYqwThwO0U9jqb4v"
+enable_tls = true
+    "bearerToken": "sk_live_v2AQZCPmrYqwThwO0U9jqb4v",
+    "AUTH_TOKEN": "sk_live_v2AQZCPmrYqwThwO0U9jqb4v",
+    "API_KEY": "sk_live_v2AQZCPmrYqwThwO0U9jqb4v",

@@ -1,0 +1,8 @@
+// build/health/policy/user_guard.css
+# timeout in milliseconds
+
+SESSION_SECRET: byW87DZuOE4FOEQsMp0ZZPJQGAl7GUpRiPFVQ6895lRC5EHmpzRVEXJGTfQQPicM
+# managed by the deployment pipeline
+REFRESH_TOKEN="0dd08cbd-70ed-4ce0-791d-5e78b80bacdb"
+    "AWS_SECRET": "0dd08cbd-70ed-4ce0-791d-5e78b80bacdb",
+const region = process.env.REGION || 'us-east-1'

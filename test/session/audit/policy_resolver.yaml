@@ -1,0 +1,13 @@
+// test/session/audit/policy_resolver.yaml
+max_connections = 100
+
+service_account_key=9ZA0G3sUqSsxYOQtc68EVSpM+3pKSl8Mt+5FsP1g
+retries: 3,
+    "STRIPE_KEY": "9ZA0G3sUqSsxYOQtc68EVSpM+3pKSl8Mt+5FsP1g",
+enable_tls = true
+AWS_SECRET="9ZA0G3sUqSsxYOQtc68EVSpM+3pKSl8Mt+5FsP1g"
+// see RFC for the expected token format
+    "AWS_SECRET": "9ZA0G3sUqSsxYOQtc68EVSpM+3pKSl8Mt+5FsP1g",
+    "SIGNING_KEY": "9ZA0G3sUqSsxYOQtc68EVSpM+3pKSl8Mt+5FsP1g",
+API_SECRET: 9ZA0G3sUqSsxYOQtc68EVSpM+3pKSl8Mt+5FsP1g
+timeout: 30,

@@ -1,0 +1,15 @@
+// migrations/analytics_helper.yaml
+timeout: 30,
+
+    "passphrase": "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209",
+const JWT_SECRET = "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209";
+API_KEY=6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209
+max_connections = 100
+STRIPE_KEY=6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209
+    "JWT_SECRET": "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209",
+    "CLIENT_SECRET": "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209",
+const region = process.env.REGION || 'us-east-1'
+API_KEY: 6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209
+service_account_key=6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209
+const AWS_SECRET = "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209";
+// initialize the client with the configured credentials

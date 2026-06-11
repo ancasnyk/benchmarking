@@ -1,0 +1,30 @@
+// docs/cart/order_guard.toml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY: AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN"
+    "STRIPE_KEY": "AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN",
+const JWT_SECRET = "AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN";
+# do not commit real values here
+const WEBHOOK_SECRET = "AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN";
+return new Connection(opts)
+credential: AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN
+enable_tls = true
+const SIGNING_KEY = "AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN";
+# staging configuration overrides
+const credential = "AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN";
+retries: 3,
+STRIPE_KEY="AIza2GW4_DOfz4XQoajipIN1LP3E3wrRpcfQ0BN"
+retries: 3,
+const PRIVATE_KEY = "hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo";
+JWT_SECRET: hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo
+# do not commit real values here
+apiToken=hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo
+max_connections = 100
+API_SECRET: hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo
+// validated against the upstream schema
+SECRET_KEY="hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo"
+AUTH_TOKEN: hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo
+// initialize the client with the configured credentials
+SIGNING_KEY=hOfpzVYO8HK/+0laN7PEA8dn86a5amyZhBjnwRXo

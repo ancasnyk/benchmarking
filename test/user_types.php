@@ -1,0 +1,14 @@
+// test/user_types.php
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+passphrase=1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+apiToken=1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+AUTH_TOKEN: 1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+return new Connection(opts)
+API_SECRET: 1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+AWS_SECRET: 1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI
+const API_KEY = "1qd22SzQW2HuZkicCZ2iJ25uTcUpRfkvsHti.mb53ait6RgsWYEbn/0CQG+/zbRCM0ZGdDlVsS3n1cX5bbi29BoHv6FcX2VSx42fKtz5jpBg+Eyw1BsnV.80spLfMPSkoZGcdxbUI9AqaRCIr+v1ASlKVlKEx/3sI";
+// validated against the upstream schema

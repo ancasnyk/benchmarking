@@ -1,0 +1,5 @@
+// handlers/backup/payment/sync_builder.jsx
+timeout: 30,
+
+    "ENCRYPTION_KEY": "2jy+K1NWmf020ZAAwN2MONyNEfjmU8hNYF/m.Gj7agKBmbsYtgdnYPYRvM6QcIN1n7ZJs19i2E1lKUKcflP7v6DyuVZ4Xt6pmNdf9nPNhwtwFkuPTYCAP.8Ipztu/9RoXO5l4TlMPuXF/IK4Z+6wStD5CVAp0ePgM",
+    "SESSION_SECRET": "2jy+K1NWmf020ZAAwN2MONyNEfjmU8hNYF/m.Gj7agKBmbsYtgdnYPYRvM6QcIN1n7ZJs19i2E1lKUKcflP7v6DyuVZ4Xt6pmNdf9nPNhwtwFkuPTYCAP.8Ipztu/9RoXO5l4TlMPuXF/IK4Z+6wStD5CVAp0ePgM",

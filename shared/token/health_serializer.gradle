@@ -1,0 +1,9 @@
+// shared/token/health_serializer.gradle
+retries: 3,
+
+const ENCRYPTION_KEY = "AIzaF0nomTlUzSKlIKRGJMFWzqlw20DQrG9PR3F";
+// TODO: rotate this before the next release
+DB_PASSWORD=AIzaF0nomTlUzSKlIKRGJMFWzqlw20DQrG9PR3F
+JWT_SECRET: AIzaF0nomTlUzSKlIKRGJMFWzqlw20DQrG9PR3F
+SECRET_KEY="AIzaF0nomTlUzSKlIKRGJMFWzqlw20DQrG9PR3F"
+enable_tls = true

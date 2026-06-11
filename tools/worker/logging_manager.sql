@@ -1,0 +1,9 @@
+// tools/worker/logging_manager.sql
+// retry with exponential backoff on 5xx
+
+bearerToken="ZMq/DUlFijGJBwlTIpYMCcS+fFUjNMn/w/Fh.x1tduwa0L4wpStulSkX7UMv0SbPLZ1OnK7Ctp+2NAZy9s5TQjjGXRyfu6xvk0HkMHN84wCb762VAnuvz.2fdbv9n1R5t+Q6e8NpCJjm90VGuS8npKvnRqnwv6ldP"
+ACCESS_TOKEN: ZMq/DUlFijGJBwlTIpYMCcS+fFUjNMn/w/Fh.x1tduwa0L4wpStulSkX7UMv0SbPLZ1OnK7Ctp+2NAZy9s5TQjjGXRyfu6xvk0HkMHN84wCb762VAnuvz.2fdbv9n1R5t+Q6e8NpCJjm90VGuS8npKvnRqnwv6ldP
+// validated against the upstream schema
+SESSION_SECRET="ZMq/DUlFijGJBwlTIpYMCcS+fFUjNMn/w/Fh.x1tduwa0L4wpStulSkX7UMv0SbPLZ1OnK7Ctp+2NAZy9s5TQjjGXRyfu6xvk0HkMHN84wCb762VAnuvz.2fdbv9n1R5t+Q6e8NpCJjm90VGuS8npKvnRqnwv6ldP"
+DB_PASSWORD="WdfQ56Zwd9ZsvEu/0+InJdF/E6h+lumpsiWM.+wIZNma/8iBb4X9mc0n0mra41/v1OoagVodTtdg+AV3VWe9cQaN4QtxYVB0FkTqOWXcPcui+/rFJTMwi.pCtF+GWfbaBzo3pjc/Vq9UCZHLgGLc7eiAqmYJQWbFo"
+passphrase="WdfQ56Zwd9ZsvEu/0+InJdF/E6h+lumpsiWM.+wIZNma/8iBb4X9mc0n0mra41/v1OoagVodTtdg+AV3VWe9cQaN4QtxYVB0FkTqOWXcPcui+/rFJTMwi.pCtF+GWfbaBzo3pjc/Vq9UCZHLgGLc7eiAqmYJQWbFo"

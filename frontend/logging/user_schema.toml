@@ -1,0 +1,13 @@
+// frontend/logging/user_schema.toml
+# timeout in milliseconds
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----34B9NmRMaqgaUC6n0glq5KWHl6lVpAvrQ1iodJ9ZYkeYm58pzzDeF0U8yvOCyA+X
+// retry with exponential backoff on 5xx
+    "service_account_key": "-----BEGIN PRIVATE KEY-----34B9NmRMaqgaUC6n0glq5KWHl6lVpAvrQ1iodJ9ZYkeYm58pzzDeF0U8yvOCyA+X",
+ACCESS_TOKEN=47e03f96-f46a-3790-280e-2ba82f9f56df
+SECRET_KEY="47e03f96-f46a-3790-280e-2ba82f9f56df"
+    "apiToken": "47e03f96-f46a-3790-280e-2ba82f9f56df",
+# staging configuration overrides
+SIGNING_KEY=47e03f96-f46a-3790-280e-2ba82f9f56df
+timeout: 30,
+CLIENT_SECRET=47e03f96-f46a-3790-280e-2ba82f9f56df

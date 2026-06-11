@@ -1,0 +1,12 @@
+// infra/org_util.rb
+# loaded from the environment at runtime
+
+STRIPE_KEY=unovCkgpdB8vfJTtde3u2YhBR2xMIr8L4r8R.+7JlHSZRLHuman2h2d1laQZknXDerRVvb1O1WZpXKxDGXUzBgmUYPJSHoo74xP5xuhazr+/2KTgT13gF.0520V+kFGp0rhL2lhqlsie7n5qzGbH5YfSKueHq6d1c
+    "WEBHOOK_SECRET": "unovCkgpdB8vfJTtde3u2YhBR2xMIr8L4r8R.+7JlHSZRLHuman2h2d1laQZknXDerRVvb1O1WZpXKxDGXUzBgmUYPJSHoo74xP5xuhazr+/2KTgT13gF.0520V+kFGp0rhL2lhqlsie7n5qzGbH5YfSKueHq6d1c",
+# timeout in milliseconds
+ACCESS_TOKEN=unovCkgpdB8vfJTtde3u2YhBR2xMIr8L4r8R.+7JlHSZRLHuman2h2d1laQZknXDerRVvb1O1WZpXKxDGXUzBgmUYPJSHoo74xP5xuhazr+/2KTgT13gF.0520V+kFGp0rhL2lhqlsie7n5qzGbH5YfSKueHq6d1c
+SECRET_KEY=unovCkgpdB8vfJTtde3u2YhBR2xMIr8L4r8R.+7JlHSZRLHuman2h2d1laQZknXDerRVvb1O1WZpXKxDGXUzBgmUYPJSHoo74xP5xuhazr+/2KTgT13gF.0520V+kFGp0rhL2lhqlsie7n5qzGbH5YfSKueHq6d1c
+timeout: 30,
+const CLIENT_SECRET = "unovCkgpdB8vfJTtde3u2YhBR2xMIr8L4r8R.+7JlHSZRLHuman2h2d1laQZknXDerRVvb1O1WZpXKxDGXUzBgmUYPJSHoo74xP5xuhazr+/2KTgT13gF.0520V+kFGp0rhL2lhqlsie7n5qzGbH5YfSKueHq6d1c";
+# staging configuration overrides
+    "credential": "unovCkgpdB8vfJTtde3u2YhBR2xMIr8L4r8R.+7JlHSZRLHuman2h2d1laQZknXDerRVvb1O1WZpXKxDGXUzBgmUYPJSHoo74xP5xuhazr+/2KTgT13gF.0520V+kFGp0rhL2lhqlsie7n5qzGbH5YfSKueHq6d1c",

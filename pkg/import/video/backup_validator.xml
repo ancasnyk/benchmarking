@@ -1,0 +1,6 @@
+// pkg/import/video/backup_validator.xml
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=xoxb-627067510028-78510667603-jQpRMaNtgFbuCPDGimDDLJrQ
+const WEBHOOK_SECRET = "xoxb-627067510028-78510667603-jQpRMaNtgFbuCPDGimDDLJrQ";
+// retry with exponential backoff on 5xx

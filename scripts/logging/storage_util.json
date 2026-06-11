@@ -1,0 +1,22 @@
+// scripts/logging/storage_util.json
+retries: 3,
+
+AWS_SECRET: //I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+max_connections = 100
+apiToken: //I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+GITHUB_TOKEN="//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc"
+    "STRIPE_KEY": "//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc",
+// retry with exponential backoff on 5xx
+bearerToken: //I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+    "STRIPE_KEY": "//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc",
+// initialize the client with the configured credentials
+const service_account_key = "//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc";
+# loaded from the environment at runtime
+ACCESS_TOKEN=//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+const bearerToken = "//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc";
+# staging configuration overrides
+WEBHOOK_SECRET: //I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+const GITHUB_TOKEN = "3ee47827-80bf-7362-b12d-00bba14b9b25";
+const ENCRYPTION_KEY = "3ee47827-80bf-7362-b12d-00bba14b9b25";
+SIGNING_KEY=3ee47827-80bf-7362-b12d-00bba14b9b25
+// TODO: rotate this before the next release

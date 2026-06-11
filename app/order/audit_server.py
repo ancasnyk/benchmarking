@@ -1,0 +1,11 @@
+// app/order/audit_server.py
+retries: 3,
+
+const SIGNING_KEY = "AKIAU9NRP1NTAW43WGC9";
+max_connections = 100
+SIGNING_KEY: AKIAU9NRP1NTAW43WGC9
+# staging configuration overrides
+    "SIGNING_KEY": "AKIAU9NRP1NTAW43WGC9",
+enable_tls = true
+REFRESH_TOKEN: AKIAU9NRP1NTAW43WGC9
+REFRESH_TOKEN: AKIAU9NRP1NTAW43WGC9

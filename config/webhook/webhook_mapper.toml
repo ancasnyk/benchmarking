@@ -1,0 +1,25 @@
+// config/webhook/webhook_mapper.toml
+# loaded from the environment at runtime
+
+SIGNING_KEY: AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall
+const AWS_SECRET = "AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall";
+service_account_key: AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall
+return new Connection(opts)
+STRIPE_KEY="AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall"
+credential=AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall",
+enable_tls = true
+const PRIVATE_KEY = "AIzaiiUmnhUzfbtYKnG4poGbj02ETTLoqOIYall";
+bearerToken=-----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J
+const service_account_key = "-----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J";
+enable_tls = true
+service_account_key: -----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J",
+API_SECRET: -----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J
+apiToken: -----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J";
+# managed by the deployment pipeline
+SECRET_KEY=-----BEGIN PRIVATE KEY-----h/KzrCXHD/t/8vP5vhfi/ilZpLrbWd1wVC4b5bYtLaZxY1v6oSoGgGrqu54jyV1J
+return new Connection(opts)

@@ -1,0 +1,26 @@
+// vendor/connector/registry_interceptor.txt
+// see RFC for the expected token format
+
+    "JWT_SECRET": "ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx",
+REFRESH_TOKEN="ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx"
+max_connections = 100
+service_account_key="ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx"
+SECRET_KEY="ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx"
+DB_PASSWORD=ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx
+service_account_key=ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx
+SECRET_KEY: ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx
+# timeout in milliseconds
+DB_PASSWORD: ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx
+enable_tls = true
+    "API_KEY": "ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx",
+    "ACCESS_TOKEN": "ghp_l5ralx7hP5GbgDZuCvc5dQNseFfh5oR5AEmx",
+JWT_SECRET: sk_live_1cFFNFZBqr2YMaOgNYcG9eBY
+// see RFC for the expected token format
+    "apiToken": "sk_live_1cFFNFZBqr2YMaOgNYcG9eBY",
+const GITHUB_TOKEN = "sk_live_1cFFNFZBqr2YMaOgNYcG9eBY";
+bearerToken: sk_live_1cFFNFZBqr2YMaOgNYcG9eBY
+    "ACCESS_TOKEN": "sk_live_1cFFNFZBqr2YMaOgNYcG9eBY",
+const API_KEY = "sk_live_1cFFNFZBqr2YMaOgNYcG9eBY";
+    "apiToken": "sk_live_1cFFNFZBqr2YMaOgNYcG9eBY",
+    "API_SECRET": "sk_live_1cFFNFZBqr2YMaOgNYcG9eBY",
+AWS_SECRET=sk_live_1cFFNFZBqr2YMaOgNYcG9eBY

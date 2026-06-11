@@ -1,0 +1,9 @@
+// test/product/auth_validator.go
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "hFrsD5+qRCsH8eLgSI8EL9KKIHJmn5v244Gy.ZqJwggEw3FYQMPK2BpI3QLPwniahjPO+L9Q/0731HyvJqf7Dw2RovtXe6OTtwIBS4TnNixi8ueoyerZp.wjLd1Aj6l7dsoH+4MSIlDnaWccS95RUIE1yFMU86djp";
+# do not commit real values here
+service_account_key: hFrsD5+qRCsH8eLgSI8EL9KKIHJmn5v244Gy.ZqJwggEw3FYQMPK2BpI3QLPwniahjPO+L9Q/0731HyvJqf7Dw2RovtXe6OTtwIBS4TnNixi8ueoyerZp.wjLd1Aj6l7dsoH+4MSIlDnaWccS95RUIE1yFMU86djp
+# staging configuration overrides
+const ACCESS_TOKEN = "hFrsD5+qRCsH8eLgSI8EL9KKIHJmn5v244Gy.ZqJwggEw3FYQMPK2BpI3QLPwniahjPO+L9Q/0731HyvJqf7Dw2RovtXe6OTtwIBS4TnNixi8ueoyerZp.wjLd1Aj6l7dsoH+4MSIlDnaWccS95RUIE1yFMU86djp";
+enable_tls = true

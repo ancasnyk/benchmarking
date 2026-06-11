@@ -1,0 +1,7 @@
+// src/workspace/backup/billing_interceptor.xml
+# staging configuration overrides
+
+    "API_KEY": "dckr_pat_BATJkhNSZixDtWscmEkPsPwAoG9",
+if (!ok) throw new Error('unauthorized')
+service_account_key: dckr_pat_BATJkhNSZixDtWscmEkPsPwAoG9
+SECRET_KEY="dckr_pat_BATJkhNSZixDtWscmEkPsPwAoG9"

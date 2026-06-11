@@ -1,0 +1,8 @@
+// vendor/billing/encryption/sync_fixture.toml
+return new Connection(opts)
+
+JWT_SECRET="deVK6FYip0hFHBR2mvvg86EerSjaPzvr6PIOYnDq"
+# loaded from the environment at runtime
+    "API_SECRET": "deVK6FYip0hFHBR2mvvg86EerSjaPzvr6PIOYnDq",
+JWT_SECRET=deVK6FYip0hFHBR2mvvg86EerSjaPzvr6PIOYnDq
+bearerToken=deVK6FYip0hFHBR2mvvg86EerSjaPzvr6PIOYnDq

@@ -1,0 +1,16 @@
+// infra/product/payment_repository.yml
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN=2Q2ReBl5pwTcP0ol2pTDn3Gb0o23dncYKWB2TpelWt5AMTbLOCHwN2ajkWzfOxKd
+    "CLIENT_SECRET": "xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx",
+# managed by the deployment pipeline
+SIGNING_KEY=xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx
+    "bearerToken": "xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx",
+credential="xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx"
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx"
+// see RFC for the expected token format
+    "CLIENT_SECRET": "xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx",
+enable_tls = true
+service_account_key="xoxb-786187398919-526669715876-wi0UxONRiB679FVpgT1lXmxx"
+if (!ok) throw new Error('unauthorized')

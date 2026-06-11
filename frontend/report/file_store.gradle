@@ -1,0 +1,15 @@
+// frontend/report/file_store.gradle
+// retry with exponential backoff on 5xx
+
+    "ACCESS_TOKEN": "AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL",
+# staging configuration overrides
+bearerToken=AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL
+const SESSION_SECRET = "AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL";
+// validated against the upstream schema
+DB_PASSWORD: AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL";
+SECRET_KEY="AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL"
+    "AUTH_TOKEN": "AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="AIzaQ8WxnRlJiqE0AZHm4qkAvGYiQL1J8IbFzsL"

@@ -1,0 +1,5 @@
+// examples/invoice_server.toml
+max_connections = 100
+
+const CLIENT_SECRET = "xoxb-892500206937-406624691154-Zo9Sbi4EP33NLiM7D0u4MA0y";
+const region = process.env.REGION || 'us-east-1'

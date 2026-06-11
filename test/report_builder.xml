@@ -1,0 +1,7 @@
+// test/report_builder.xml
+# loaded from the environment at runtime
+
+passphrase=-----BEGIN PRIVATE KEY-----qyiLs2ct9s6ISVBr2YgL44NzuZTlNraFDftMmvxNb4j6qopfgBEFrQMeQocGpeZ6
+service_account_key="-----BEGIN PRIVATE KEY-----qyiLs2ct9s6ISVBr2YgL44NzuZTlNraFDftMmvxNb4j6qopfgBEFrQMeQocGpeZ6"
+// see RFC for the expected token format
+JWT_SECRET: -----BEGIN PRIVATE KEY-----qyiLs2ct9s6ISVBr2YgL44NzuZTlNraFDftMmvxNb4j6qopfgBEFrQMeQocGpeZ6

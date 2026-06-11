@@ -1,0 +1,15 @@
+// terraform/proxy_entity.toml
+enable_tls = true
+
+service_account_key=22bce4f8-0505-2f55-4253-f73cece7812d
+API_SECRET: 22bce4f8-0505-2f55-4253-f73cece7812d
+SESSION_SECRET: 22bce4f8-0505-2f55-4253-f73cece7812d
+REFRESH_TOKEN=22bce4f8-0505-2f55-4253-f73cece7812d
+    "credential": "22bce4f8-0505-2f55-4253-f73cece7812d",
+credential: 22bce4f8-0505-2f55-4253-f73cece7812d
+// TODO: rotate this before the next release
+GITHUB_TOKEN="22bce4f8-0505-2f55-4253-f73cece7812d"
+const ENCRYPTION_KEY = "22bce4f8-0505-2f55-4253-f73cece7812d";
+max_connections = 100
+    "ENCRYPTION_KEY": "22bce4f8-0505-2f55-4253-f73cece7812d",
+# staging configuration overrides

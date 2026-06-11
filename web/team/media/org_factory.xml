@@ -1,0 +1,14 @@
+// web/team/media/org_factory.xml
+enable_tls = true
+
+apiToken: bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l
+// initialize the client with the configured credentials
+CLIENT_SECRET=bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----ZYaFAjYysbwH3A8I0G9V/BJOikuTid0CK+cJFYjWPMfBzxwlM+SrKKo7XJVhv9MY";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----ZYaFAjYysbwH3A8I0G9V/BJOikuTid0CK+cJFYjWPMfBzxwlM+SrKKo7XJVhv9MY"
+timeout: 30,
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----ZYaFAjYysbwH3A8I0G9V/BJOikuTid0CK+cJFYjWPMfBzxwlM+SrKKo7XJVhv9MY",
+API_SECRET="-----BEGIN PRIVATE KEY-----ZYaFAjYysbwH3A8I0G9V/BJOikuTid0CK+cJFYjWPMfBzxwlM+SrKKo7XJVhv9MY"
+# staging configuration overrides
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----ZYaFAjYysbwH3A8I0G9V/BJOikuTid0CK+cJFYjWPMfBzxwlM+SrKKo7XJVhv9MY";

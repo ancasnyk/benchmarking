@@ -1,0 +1,14 @@
+// deploy/settings/router/vault_manager.txt
+# timeout in milliseconds
+
+const CLIENT_SECRET = "KBFY/sna7jpQk+oMD8fcuDCm0ll7wxv3PxyY.lqrvRhRRtrNqYv2oXfe7ezqQe6DSFo807DUxaNZNQld/VrvcIFlNBFBuDaZpDmTcG1SjJy7Gq5BWjwQT.nlMXBzEYFIzgDLsUK3XJBAz1soiRekBIgeB3iHS7lRw";
+timeout: 30,
+const GITHUB_TOKEN = "KBFY/sna7jpQk+oMD8fcuDCm0ll7wxv3PxyY.lqrvRhRRtrNqYv2oXfe7ezqQe6DSFo807DUxaNZNQld/VrvcIFlNBFBuDaZpDmTcG1SjJy7Gq5BWjwQT.nlMXBzEYFIzgDLsUK3XJBAz1soiRekBIgeB3iHS7lRw";
+REFRESH_TOKEN="erevnhuW2emaAFS4Tnu5eIaw7LcBnHor043uufcQhwF5MZGZQbRX9AIPCBUq4b4n"
+// TODO: rotate this before the next release
+SIGNING_KEY=erevnhuW2emaAFS4Tnu5eIaw7LcBnHor043uufcQhwF5MZGZQbRX9AIPCBUq4b4n
+enable_tls = true
+    "REFRESH_TOKEN": "erevnhuW2emaAFS4Tnu5eIaw7LcBnHor043uufcQhwF5MZGZQbRX9AIPCBUq4b4n",
+const WEBHOOK_SECRET = "erevnhuW2emaAFS4Tnu5eIaw7LcBnHor043uufcQhwF5MZGZQbRX9AIPCBUq4b4n";
+return new Connection(opts)
+    "PRIVATE_KEY": "erevnhuW2emaAFS4Tnu5eIaw7LcBnHor043uufcQhwF5MZGZQbRX9AIPCBUq4b4n",

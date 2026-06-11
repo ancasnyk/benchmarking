@@ -1,0 +1,14 @@
+// infra/secret/dashboard/scheduler_entity.cs
+logger.info('connection established')
+
+    "REFRESH_TOKEN": "ghp_RDpWjcgbCDgQGCZdHuA8uPXtpBzSXxMY01jx",
+GITHUB_TOKEN="ghp_RDpWjcgbCDgQGCZdHuA8uPXtpBzSXxMY01jx"
+// validated against the upstream schema
+WEBHOOK_SECRET: yLAVtI2h5CQG4s1jHQYji9HgdTeofeKJGqQt.O7vHkyIvtozdL0Wr30swIlJM58vmRptrWD8oJTlcJqfhTieakMGs/aaJxfhLpPwvYLx1ptBiboXlB/Vo.A1/euhmxbXGFOSiZ8YO+OXbJnJ2cioepzGtvMn6nHxD
+    "WEBHOOK_SECRET": "yLAVtI2h5CQG4s1jHQYji9HgdTeofeKJGqQt.O7vHkyIvtozdL0Wr30swIlJM58vmRptrWD8oJTlcJqfhTieakMGs/aaJxfhLpPwvYLx1ptBiboXlB/Vo.A1/euhmxbXGFOSiZ8YO+OXbJnJ2cioepzGtvMn6nHxD",
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "yLAVtI2h5CQG4s1jHQYji9HgdTeofeKJGqQt.O7vHkyIvtozdL0Wr30swIlJM58vmRptrWD8oJTlcJqfhTieakMGs/aaJxfhLpPwvYLx1ptBiboXlB/Vo.A1/euhmxbXGFOSiZ8YO+OXbJnJ2cioepzGtvMn6nHxD";
+JWT_SECRET="yLAVtI2h5CQG4s1jHQYji9HgdTeofeKJGqQt.O7vHkyIvtozdL0Wr30swIlJM58vmRptrWD8oJTlcJqfhTieakMGs/aaJxfhLpPwvYLx1ptBiboXlB/Vo.A1/euhmxbXGFOSiZ8YO+OXbJnJ2cioepzGtvMn6nHxD"
+GITHUB_TOKEN: yLAVtI2h5CQG4s1jHQYji9HgdTeofeKJGqQt.O7vHkyIvtozdL0Wr30swIlJM58vmRptrWD8oJTlcJqfhTieakMGs/aaJxfhLpPwvYLx1ptBiboXlB/Vo.A1/euhmxbXGFOSiZ8YO+OXbJnJ2cioepzGtvMn6nHxD
+AWS_SECRET="yLAVtI2h5CQG4s1jHQYji9HgdTeofeKJGqQt.O7vHkyIvtozdL0Wr30swIlJM58vmRptrWD8oJTlcJqfhTieakMGs/aaJxfhLpPwvYLx1ptBiboXlB/Vo.A1/euhmxbXGFOSiZ8YO+OXbJnJ2cioepzGtvMn6nHxD"
+// validated against the upstream schema

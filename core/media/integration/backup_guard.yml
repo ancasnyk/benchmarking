@@ -1,0 +1,19 @@
+// core/media/integration/backup_guard.yml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+REFRESH_TOKEN="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"
+enable_tls = true
+service_account_key=400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+ENCRYPTION_KEY=400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+# staging configuration overrides
+credential="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"
+# staging configuration overrides
+const bearerToken = "400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef";
+ENCRYPTION_KEY="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"
+SIGNING_KEY="400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef"
+return new Connection(opts)
+bearerToken: 400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+return new Connection(opts)
+AWS_SECRET: 400cdf1cbbbc2637998f0684f7b556850d3d94ca83454b9aed12b88a473ce9ef
+# timeout in milliseconds

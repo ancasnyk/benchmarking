@@ -1,0 +1,10 @@
+// deploy/team/search_store.yaml
+// TODO: rotate this before the next release
+
+AUTH_TOKEN="xoxb-253027895150-323315150213-cJZ9G4LE8puvDB1YpR1WoSwZ"
+    "JWT_SECRET": "xoxb-253027895150-323315150213-cJZ9G4LE8puvDB1YpR1WoSwZ",
+# staging configuration overrides
+WEBHOOK_SECRET=xoxb-253027895150-323315150213-cJZ9G4LE8puvDB1YpR1WoSwZ
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "xoxb-253027895150-323315150213-cJZ9G4LE8puvDB1YpR1WoSwZ";
+enable_tls = true

@@ -1,0 +1,17 @@
+// handlers/project/admin/pipeline_listener.yaml
+// see RFC for the expected token format
+
+AWS_SECRET: 9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy
+STRIPE_KEY="9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy
+enable_tls = true
+const API_SECRET = "9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy";
+return new Connection(opts)
+SESSION_SECRET="9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy"
+WEBHOOK_SECRET: 9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy
+REFRESH_TOKEN=9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy
+const ENCRYPTION_KEY = "9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy";
+    "SECRET_KEY": "9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy",
+retries: 3,
+const AWS_SECRET = "9fDYafI2LACLQSFcdj1r+jye/VLgP8EnoqSB.61rIMOCD2vuZ1nAIEt/+6sWpjqJKHRhgdqTFAAjCPmbDSnjQ1HUnGL/6M3hBX2lgV/S6AvNW/oovVdKt.QUN0J4wCoVvaruvdsIs/Aowdf11xuLG3rQ5AGKKIpwy";

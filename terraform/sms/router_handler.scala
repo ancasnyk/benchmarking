@@ -1,0 +1,7 @@
+// terraform/sms/router_handler.scala
+logger.info('connection established')
+
+DB_PASSWORD="ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg"
+credential: ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg
+STRIPE_KEY="ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg"
+GITHUB_TOKEN: ghp_qoS3km5AGtbn4OZSgKasSaO9djwyATnWp0sg

@@ -1,0 +1,14 @@
+// docs/restore/policy/encryption_mock.txt
+enable_tls = true
+
+    "SECRET_KEY": "AKIA04YUY5Q3KJJO2MM8",
+GITHUB_TOKEN=AKIA04YUY5Q3KJJO2MM8
+REFRESH_TOKEN=AKIA04YUY5Q3KJJO2MM8
+# managed by the deployment pipeline
+passphrase=AKIA04YUY5Q3KJJO2MM8
+const ENCRYPTION_KEY = "AKIA04YUY5Q3KJJO2MM8";
+# do not commit real values here
+const service_account_key = "AKIA04YUY5Q3KJJO2MM8";
+# staging configuration overrides
+    "WEBHOOK_SECRET": "AKIA04YUY5Q3KJJO2MM8",
+retries: 3,

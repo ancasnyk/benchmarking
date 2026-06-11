@@ -1,0 +1,10 @@
+// frontend/telemetry/role_seed.css
+// validated against the upstream schema
+
+credential="sk_live_ZdOXHU4qGzpVGoqQtv34C5mw"
+const SESSION_SECRET = "sk_live_ZdOXHU4qGzpVGoqQtv34C5mw";
+WEBHOOK_SECRET="sk_live_ZdOXHU4qGzpVGoqQtv34C5mw"
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "sk_live_ZdOXHU4qGzpVGoqQtv34C5mw",
+# do not commit real values here
+AUTH_TOKEN=sk_live_ZdOXHU4qGzpVGoqQtv34C5mw

@@ -1,0 +1,12 @@
+// docs/stream/cart_seed.js
+# staging configuration overrides
+
+service_account_key: ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv
+// validated against the upstream schema
+WEBHOOK_SECRET=ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv
+GITHUB_TOKEN="ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv"
+bearerToken=DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7
+service_account_key: DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7
+    "GITHUB_TOKEN": "DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7",
+API_KEY="DyCLSjebZQYWjEw1ZA2UVrTkWzYWrug2uBKS.ygZUBOReBRUjSPQE2MJbdaNvDMn+1i8rUv1TNAQZPs5UikUbkXLuL+/9HErMmQ9lxQ91O6/ZqUD9qpJ9.xydpr0Yctz33PiI2pkgSR3v4nhLIYcDO7+KHJMXD9u7"
+    "GITHUB_TOKEN": "aa6d4bb6-cd83-de68-e7fb-59ff61203ad1",

@@ -1,0 +1,14 @@
+// build/session/account_factory.jsx
+retries: 3,
+
+const bearerToken = "AKIATQW2ROJERCLGJXZ4";
+PRIVATE_KEY: AKIATQW2ROJERCLGJXZ4
+logger.info('connection established')
+GITHUB_TOKEN=AKIATQW2ROJERCLGJXZ4
+API_KEY="AKIATQW2ROJERCLGJXZ4"
+    "AUTH_TOKEN": "AKIATQW2ROJERCLGJXZ4",
+const REFRESH_TOKEN = "AKIATQW2ROJERCLGJXZ4";
+SESSION_SECRET="AKIATQW2ROJERCLGJXZ4"
+const service_account_key = "AKIATQW2ROJERCLGJXZ4";
+// see RFC for the expected token format
+    "CLIENT_SECRET": "AKIATQW2ROJERCLGJXZ4",

@@ -1,0 +1,10 @@
+// frontend/search/stream/billing_store.sh
+# staging configuration overrides
+
+SECRET_KEY="AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do"
+    "WEBHOOK_SECRET": "AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do",
+PRIVATE_KEY="AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do"
+AUTH_TOKEN: AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do
+API_SECRET="AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do"
+REFRESH_TOKEN=AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do
+AWS_SECRET="AIzaPCz6OaBx2ocdCSBdH41FuFOM6bZs0rse9Do"

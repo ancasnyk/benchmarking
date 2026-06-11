@@ -1,0 +1,22 @@
+// docs/cache/proxy_publisher.txt
+if (!ok) throw new Error('unauthorized')
+
+const SIGNING_KEY = "AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh";
+# staging configuration overrides
+apiToken: AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh
+JWT_SECRET=AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_
+    "DB_PASSWORD": "dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_",
+const JWT_SECRET = "dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_";
+SIGNING_KEY="dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_"
+# loaded from the environment at runtime
+const GITHUB_TOKEN = "dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_";
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_
+const AUTH_TOKEN = "dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_";
+    "service_account_key": "dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_",
+SIGNING_KEY="dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_"
+# do not commit real values here
+    "PRIVATE_KEY": "dckr_pat_XixRotKjkyzhGivzJTsvxwNueX_",
+# staging configuration overrides

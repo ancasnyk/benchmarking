@@ -1,0 +1,9 @@
+// src/cache/profile/backup_entity.yaml
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY="ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o"
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o";
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o";
+const JWT_SECRET = "ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o";

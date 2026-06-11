@@ -1,0 +1,34 @@
+// test/notification/role/invoice_seed.yaml
+# timeout in milliseconds
+
+    "AWS_SECRET": "eeyKTeKWMMIwhLowjVRankR1ACjU2qhK",
+JWT_SECRET=eeyKTeKWMMIwhLowjVRankR1ACjU2qhK
+// initialize the client with the configured credentials
+DB_PASSWORD: eeyKTeKWMMIwhLowjVRankR1ACjU2qhK
+AWS_SECRET="eeyKTeKWMMIwhLowjVRankR1ACjU2qhK"
+    "API_SECRET": "eeyKTeKWMMIwhLowjVRankR1ACjU2qhK",
+REFRESH_TOKEN: eeyKTeKWMMIwhLowjVRankR1ACjU2qhK
+# do not commit real values here
+    "API_SECRET": "eeyKTeKWMMIwhLowjVRankR1ACjU2qhK",
+JWT_SECRET="eeyKTeKWMMIwhLowjVRankR1ACjU2qhK"
+const passphrase = "eeyKTeKWMMIwhLowjVRankR1ACjU2qhK";
+# loaded from the environment at runtime
+SIGNING_KEY=fEMqWq29M6SDfAeoAZOJau7ulr7gGf22nRIArqx4VasvMMTJ
+PRIVATE_KEY=AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP
+    "JWT_SECRET": "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP",
+# do not commit real values here
+AWS_SECRET=AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP
+max_connections = 100
+const WEBHOOK_SECRET = "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP";
+    "ACCESS_TOKEN": "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP",
+logger.info('connection established')
+const credential = "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP";
+    "ACCESS_TOKEN": "sk_live_snMUM3aSNGsqLElZntL8ObTr",
+SIGNING_KEY=sk_live_snMUM3aSNGsqLElZntL8ObTr
+timeout: 30,
+apiToken: sk_live_snMUM3aSNGsqLElZntL8ObTr
+const API_KEY = "sk_live_snMUM3aSNGsqLElZntL8ObTr";
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="sk_live_snMUM3aSNGsqLElZntL8ObTr"

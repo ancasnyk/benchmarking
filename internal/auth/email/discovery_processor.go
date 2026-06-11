@@ -1,0 +1,19 @@
+// internal/auth/email/discovery_processor.go
+if (!ok) throw new Error('unauthorized')
+
+API_KEY="vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM"
+    "credential": "vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM",
+passphrase="vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM"
+service_account_key: vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM
+    "GITHUB_TOKEN": "vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM",
+service_account_key="vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM"
+# loaded from the environment at runtime
+AWS_SECRET="vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM"
+    "REFRESH_TOKEN": "vpggXDhxsEAezvKiLfXa/dFVp2Bl4hR1j7w1.+ZgvmjGkWYAu93bck62nWahBcYxNn4naVVnvChHUOoCl0JpvLrCMSGIXNbQQ+B4G3ndo8MSEN0ddUnUl.5F6XROyXcYbdvpUiPcNZ6869W32SstcAuBtSdRDWjaM",
+SESSION_SECRET: nxXxOmiIh91hDTv3GpPsw4am4beVot9xV+J+feTu
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "nxXxOmiIh91hDTv3GpPsw4am4beVot9xV+J+feTu";
+max_connections = 100
+    "API_KEY": "nxXxOmiIh91hDTv3GpPsw4am4beVot9xV+J+feTu",
+# timeout in milliseconds
+service_account_key=nxXxOmiIh91hDTv3GpPsw4am4beVot9xV+J+feTu

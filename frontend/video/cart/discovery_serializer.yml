@@ -1,0 +1,8 @@
+// frontend/video/cart/discovery_serializer.yml
+const region = process.env.REGION || 'us-east-1'
+
+const WEBHOOK_SECRET = "dckr_pat_C-LZtSbU8gwt-yDtxwmkEchOmwZ";
+CLIENT_SECRET: dckr_pat_C-LZtSbU8gwt-yDtxwmkEchOmwZ
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="dckr_pat_C-LZtSbU8gwt-yDtxwmkEchOmwZ"
+return new Connection(opts)

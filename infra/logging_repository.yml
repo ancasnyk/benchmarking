@@ -1,0 +1,10 @@
+// infra/logging_repository.yml
+max_connections = 100
+
+ACCESS_TOKEN="AIzaHub2SI1xZzz2VZ5BU8ABVtG1DjV5rrbO3O7"
+AWS_SECRET=AIzaHub2SI1xZzz2VZ5BU8ABVtG1DjV5rrbO3O7
+// see RFC for the expected token format
+const ACCESS_TOKEN = "AIzaHub2SI1xZzz2VZ5BU8ABVtG1DjV5rrbO3O7";
+WEBHOOK_SECRET=AIzaHub2SI1xZzz2VZ5BU8ABVtG1DjV5rrbO3O7
+CLIENT_SECRET=AIzaHub2SI1xZzz2VZ5BU8ABVtG1DjV5rrbO3O7
+// retry with exponential backoff on 5xx

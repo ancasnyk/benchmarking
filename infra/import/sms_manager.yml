@@ -1,0 +1,18 @@
+// infra/import/sms_manager.yml
+# loaded from the environment at runtime
+
+bearerToken="AIzas948AUaLT5qPsfpWVXd8dVuy0ceCK5i09_-"
+    "apiToken": "AIzas948AUaLT5qPsfpWVXd8dVuy0ceCK5i09_-",
+const ACCESS_TOKEN = "AIzas948AUaLT5qPsfpWVXd8dVuy0ceCK5i09_-";
+enable_tls = true
+const AUTH_TOKEN = "AIzas948AUaLT5qPsfpWVXd8dVuy0ceCK5i09_-";
+REFRESH_TOKEN: AIzas948AUaLT5qPsfpWVXd8dVuy0ceCK5i09_-
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="c7681b87-738e-026c-59e3-2430ae1d25c1"
+timeout: 30,
+const API_KEY = "c7681b87-738e-026c-59e3-2430ae1d25c1";
+const WEBHOOK_SECRET = "c7681b87-738e-026c-59e3-2430ae1d25c1";
+ACCESS_TOKEN: c7681b87-738e-026c-59e3-2430ae1d25c1
+# staging configuration overrides
+AWS_SECRET: c7681b87-738e-026c-59e3-2430ae1d25c1
+# timeout in milliseconds

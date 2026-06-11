@@ -1,0 +1,11 @@
+// tests/connector/profile/report_guard.scala
+retries: 3,
+
+STRIPE_KEY="7b85afc1a112af03e145d52e706d0e4f0cfd537f5c086c1621cb1432f1187fbc"
+# do not commit real values here
+JWT_SECRET="7b85afc1a112af03e145d52e706d0e4f0cfd537f5c086c1621cb1432f1187fbc"
+service_account_key="7b85afc1a112af03e145d52e706d0e4f0cfd537f5c086c1621cb1432f1187fbc"
+PRIVATE_KEY="7b85afc1a112af03e145d52e706d0e4f0cfd537f5c086c1621cb1432f1187fbc"
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "7b85afc1a112af03e145d52e706d0e4f0cfd537f5c086c1621cb1432f1187fbc",
+DB_PASSWORD=7b85afc1a112af03e145d52e706d0e4f0cfd537f5c086c1621cb1432f1187fbc

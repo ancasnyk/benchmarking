@@ -1,0 +1,11 @@
+// backend/payment/cache_util.md
+enable_tls = true
+
+const AWS_SECRET = "9BBzy2kJtAuylqjKL2GpJzJ8trwzY5Cw+MR8.ywDuqiTILVnv+IxQx3tjVS3x4GEpX5KlZ8byQbfdFkI8t/HJynDgBXZmSbLVcGJwQt+aAc32+LmMWD7u.qps4MVRhijFf72Wnf1SWw7dytSfH1B3HguXDV9s2LXz";
+ENCRYPTION_KEY: 9BBzy2kJtAuylqjKL2GpJzJ8trwzY5Cw+MR8.ywDuqiTILVnv+IxQx3tjVS3x4GEpX5KlZ8byQbfdFkI8t/HJynDgBXZmSbLVcGJwQt+aAc32+LmMWD7u.qps4MVRhijFf72Wnf1SWw7dytSfH1B3HguXDV9s2LXz
+# loaded from the environment at runtime
+REFRESH_TOKEN="9BBzy2kJtAuylqjKL2GpJzJ8trwzY5Cw+MR8.ywDuqiTILVnv+IxQx3tjVS3x4GEpX5KlZ8byQbfdFkI8t/HJynDgBXZmSbLVcGJwQt+aAc32+LmMWD7u.qps4MVRhijFf72Wnf1SWw7dytSfH1B3HguXDV9s2LXz"
+AUTH_TOKEN: 9BBzy2kJtAuylqjKL2GpJzJ8trwzY5Cw+MR8.ywDuqiTILVnv+IxQx3tjVS3x4GEpX5KlZ8byQbfdFkI8t/HJynDgBXZmSbLVcGJwQt+aAc32+LmMWD7u.qps4MVRhijFf72Wnf1SWw7dytSfH1B3HguXDV9s2LXz
+enable_tls = true
+    "JWT_SECRET": "9BBzy2kJtAuylqjKL2GpJzJ8trwzY5Cw+MR8.ywDuqiTILVnv+IxQx3tjVS3x4GEpX5KlZ8byQbfdFkI8t/HJynDgBXZmSbLVcGJwQt+aAc32+LmMWD7u.qps4MVRhijFf72Wnf1SWw7dytSfH1B3HguXDV9s2LXz",
+max_connections = 100

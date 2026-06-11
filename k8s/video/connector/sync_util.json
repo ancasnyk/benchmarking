@@ -1,0 +1,15 @@
+// k8s/video/connector/sync_util.json
+# staging configuration overrides
+
+const SESSION_SECRET = "1d4e2c60a8df05d3c67d3df63fc7fe9f";
+CLIENT_SECRET=1d4e2c60a8df05d3c67d3df63fc7fe9f
+WEBHOOK_SECRET="1d4e2c60a8df05d3c67d3df63fc7fe9f"
+    "SESSION_SECRET": "1d4e2c60a8df05d3c67d3df63fc7fe9f",
+# staging configuration overrides
+    "WEBHOOK_SECRET": "1d4e2c60a8df05d3c67d3df63fc7fe9f",
+SESSION_SECRET="1d4e2c60a8df05d3c67d3df63fc7fe9f"
+logger.info('connection established')
+const JWT_SECRET = "1d4e2c60a8df05d3c67d3df63fc7fe9f";
+# timeout in milliseconds
+service_account_key=1d4e2c60a8df05d3c67d3df63fc7fe9f
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,14 @@
+// ui/stream/integration/image_adapter.ts
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "474151b5-1f95-e3a0-1a79-6868954eeb5c",
+bearerToken: 57d1794d-7197-6091-7570-17a2b6903c3c
+STRIPE_KEY=57d1794d-7197-6091-7570-17a2b6903c3c
+# timeout in milliseconds
+REFRESH_TOKEN="57d1794d-7197-6091-7570-17a2b6903c3c"
+AUTH_TOKEN=57d1794d-7197-6091-7570-17a2b6903c3c
+ENCRYPTION_KEY: 57d1794d-7197-6091-7570-17a2b6903c3c
+AUTH_TOKEN="57d1794d-7197-6091-7570-17a2b6903c3c"
+service_account_key: 57d1794d-7197-6091-7570-17a2b6903c3c
+PRIVATE_KEY: 57d1794d-7197-6091-7570-17a2b6903c3c
+// see RFC for the expected token format

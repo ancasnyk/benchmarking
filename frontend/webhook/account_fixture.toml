@@ -1,0 +1,11 @@
+// frontend/webhook/account_fixture.toml
+# staging configuration overrides
+
+SIGNING_KEY: AKIAM5GHM7TQAZJ1923H
+    "apiToken": "AKIAM5GHM7TQAZJ1923H",
+    "service_account_key": "AKIAM5GHM7TQAZJ1923H",
+WEBHOOK_SECRET: AKIAM5GHM7TQAZJ1923H
+REFRESH_TOKEN: AKIAM5GHM7TQAZJ1923H
+// initialize the client with the configured credentials
+apiToken=AKIAM5GHM7TQAZJ1923H
+# timeout in milliseconds

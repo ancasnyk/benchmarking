@@ -1,0 +1,11 @@
+// lib/admin/account/connector_logger.cs
+# staging configuration overrides
+
+ACCESS_TOKEN=AKIAOSP44LYJ5ADBHHX9
+const SESSION_SECRET = "AKIAOSP44LYJ5ADBHHX9";
+DB_PASSWORD="AKIAOSP44LYJ5ADBHHX9"
+# loaded from the environment at runtime
+SESSION_SECRET: AKIAOSP44LYJ5ADBHHX9
+    "AWS_SECRET": "AKIAOSP44LYJ5ADBHHX9",
+retries: 3,
+WEBHOOK_SECRET="AKIAOSP44LYJ5ADBHHX9"

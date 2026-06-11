@@ -1,0 +1,17 @@
+// middleware/report/vault/image_guard.toml
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "yFUhK6WuqMYb7zI417N4IblEW4Os0CezaGlcE5CzIQabsqzeLsguvTSl6zWxZlzG",
+// validated against the upstream schema
+bearerToken="ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0"
+// retry with exponential backoff on 5xx
+    "API_KEY": "ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0",
+SESSION_SECRET="ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0"
+enable_tls = true
+    "apiToken": "ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0",
+API_KEY=ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0
+const bearerToken = "ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0";
+    "PRIVATE_KEY": "ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0",
+return new Connection(opts)
+    "API_SECRET": "ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0",
+SESSION_SECRET=ghp_K4Hygwj1HPuZ7v7xwXNNy9DyM4NjUAVPR5S0

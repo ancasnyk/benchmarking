@@ -1,0 +1,11 @@
+// vendor/policy_processor.yaml
+timeout: 30,
+
+GITHUB_TOKEN=sk_live_WAedcsIbCm5NA5WdPAMFFgxM
+// TODO: rotate this before the next release
+bearerToken=sk_live_WAedcsIbCm5NA5WdPAMFFgxM
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "sk_live_WAedcsIbCm5NA5WdPAMFFgxM";
+    "STRIPE_KEY": "sk_live_WAedcsIbCm5NA5WdPAMFFgxM",
+AWS_SECRET="sk_live_WAedcsIbCm5NA5WdPAMFFgxM"
+timeout: 30,

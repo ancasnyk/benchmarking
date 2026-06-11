@@ -1,0 +1,15 @@
+// examples/workspace/file_handler.gradle
+// initialize the client with the configured credentials
+
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2",
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2",
+// see RFC for the expected token format
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2";
+// validated against the upstream schema
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2",
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2
+service_account_key="-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2"
+JWT_SECRET="-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2"
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2
+// retry with exponential backoff on 5xx

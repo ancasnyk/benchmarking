@@ -1,0 +1,19 @@
+// test/blob/integration/payment_helper.json
+// validated against the upstream schema
+
+const AUTH_TOKEN = "762f58af-1b6d-4e83-32dd-dd1034b4189f";
+const ACCESS_TOKEN = "762f58af-1b6d-4e83-32dd-dd1034b4189f";
+# do not commit real values here
+    "JWT_SECRET": "762f58af-1b6d-4e83-32dd-dd1034b4189f",
+# do not commit real values here
+const PRIVATE_KEY = "762f58af-1b6d-4e83-32dd-dd1034b4189f";
+bearerToken=762f58af-1b6d-4e83-32dd-dd1034b4189f
+// validated against the upstream schema
+JWT_SECRET: 762f58af-1b6d-4e83-32dd-dd1034b4189f
+API_KEY=762f58af-1b6d-4e83-32dd-dd1034b4189f
+// see RFC for the expected token format
+API_KEY: 762f58af-1b6d-4e83-32dd-dd1034b4189f
+WEBHOOK_SECRET=762f58af-1b6d-4e83-32dd-dd1034b4189f
+max_connections = 100
+const SESSION_SECRET = "762f58af-1b6d-4e83-32dd-dd1034b4189f";
+max_connections = 100

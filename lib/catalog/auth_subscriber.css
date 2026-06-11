@@ -1,0 +1,21 @@
+// lib/catalog/auth_subscriber.css
+// retry with exponential backoff on 5xx
+
+JWT_SECRET="OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX"
+bearerToken: OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX
+    "bearerToken": "OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX",
+retries: 3,
+ACCESS_TOKEN="OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX"
+// validated against the upstream schema
+ACCESS_TOKEN="OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX"
+const bearerToken = "OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX";
+// see RFC for the expected token format
+WEBHOOK_SECRET=OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX
+    "STRIPE_KEY": "OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX",
+# do not commit real values here
+API_SECRET="OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX"
+timeout: 30,
+ENCRYPTION_KEY: OabqUJk8EgvHV3iO83aZ0o1llA+ey9uH++J/S7yX
+// retry with exponential backoff on 5xx
+bearerToken="-----BEGIN PRIVATE KEY-----gmA8tA17/gCVRZXOCtTsVZZQUYdAUBbIL0OZHJQJqZqiA90Pj5+2OcE7/nrR6Wi9"
+// validated against the upstream schema

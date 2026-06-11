@@ -1,0 +1,14 @@
+// migrations/integration/storage/policy_subscriber.yaml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET=LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/
+SECRET_KEY: LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/
+retries: 3,
+STRIPE_KEY: LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/
+service_account_key="LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/"
+REFRESH_TOKEN=LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/
+enable_tls = true
+PRIVATE_KEY: LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/
+AWS_SECRET=LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/
+SIGNING_KEY="LA5oESaBF3z5wYkKhpH80nqrRi39V2RDs25N.iv+Mkt5kbPMNYsaEgjtIHFWDHyceDPweefKb/Z2uu1Go84+bYKb0DsthQnY3K/T9/pm6cZ7RpAJPax/X.xCGQF+h7mEMS2LQmGQwB5JJsxLt3XfJcz46QiZfvko/"
+// TODO: rotate this before the next release

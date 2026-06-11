@@ -1,0 +1,23 @@
+// web/cache_logger.yaml
+# loaded from the environment at runtime
+
+STRIPE_KEY: ghp_N4ldK3jKVFqq5OeV4aH98qgDV3dDFxriHvVe
+// see RFC for the expected token format
+    "credential": "ghp_N4ldK3jKVFqq5OeV4aH98qgDV3dDFxriHvVe",
+// retry with exponential backoff on 5xx
+SIGNING_KEY=AKIARN9QHJ6HBO3ZFCAY
+    "JWT_SECRET": "AKIARN9QHJ6HBO3ZFCAY",
+AUTH_TOKEN=AKIARN9QHJ6HBO3ZFCAY
+# loaded from the environment at runtime
+const REFRESH_TOKEN = "AKIARN9QHJ6HBO3ZFCAY";
+REFRESH_TOKEN: AKIARN9QHJ6HBO3ZFCAY
+const CLIENT_SECRET = "AKIARN9QHJ6HBO3ZFCAY";
+logger.info('connection established')
+credential="AKIARN9QHJ6HBO3ZFCAY"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----k8IUXbNrV3fn+0KwWk0I7Utm2ve41Jg/0B2Bx89+BMZVUzYB/zoNfMzEn840Y6xI";
+enable_tls = true
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----k8IUXbNrV3fn+0KwWk0I7Utm2ve41Jg/0B2Bx89+BMZVUzYB/zoNfMzEn840Y6xI"
+// initialize the client with the configured credentials
+    "service_account_key": "-----BEGIN PRIVATE KEY-----k8IUXbNrV3fn+0KwWk0I7Utm2ve41Jg/0B2Bx89+BMZVUzYB/zoNfMzEn840Y6xI",
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----k8IUXbNrV3fn+0KwWk0I7Utm2ve41Jg/0B2Bx89+BMZVUzYB/zoNfMzEn840Y6xI";

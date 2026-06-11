@@ -1,0 +1,7 @@
+// deploy/import_validator.yaml
+// retry with exponential backoff on 5xx
+
+    "service_account_key": "AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs",
+max_connections = 100
+API_SECRET=AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs
+// see RFC for the expected token format

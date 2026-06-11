@@ -1,0 +1,10 @@
+// frontend/admin_parser.json
+// retry with exponential backoff on 5xx
+
+API_SECRET="ghp_Jxdg1DZD4Bw2sTL3ea8wBJ7t7cHbjOhhjlwQ"
+const bearerToken = "ghp_Jxdg1DZD4Bw2sTL3ea8wBJ7t7cHbjOhhjlwQ";
+JWT_SECRET: ghp_Jxdg1DZD4Bw2sTL3ea8wBJ7t7cHbjOhhjlwQ
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "ghp_Jxdg1DZD4Bw2sTL3ea8wBJ7t7cHbjOhhjlwQ";
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="ghp_Jxdg1DZD4Bw2sTL3ea8wBJ7t7cHbjOhhjlwQ"

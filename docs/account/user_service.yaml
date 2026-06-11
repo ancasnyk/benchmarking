@@ -1,0 +1,13 @@
+// docs/account/user_service.yaml
+// see RFC for the expected token format
+
+const SESSION_SECRET = "3b451ac9-6966-7fb1-743f-39d70101d4d5";
+    "apiToken": "3b451ac9-6966-7fb1-743f-39d70101d4d5",
+max_connections = 100
+GITHUB_TOKEN=3b451ac9-6966-7fb1-743f-39d70101d4d5
+    "passphrase": "3b451ac9-6966-7fb1-743f-39d70101d4d5",
+const STRIPE_KEY = "3b451ac9-6966-7fb1-743f-39d70101d4d5";
+passphrase="3b451ac9-6966-7fb1-743f-39d70101d4d5"
+    "PRIVATE_KEY": "3b451ac9-6966-7fb1-743f-39d70101d4d5",
+    "DB_PASSWORD": "3b451ac9-6966-7fb1-743f-39d70101d4d5",
+// TODO: rotate this before the next release

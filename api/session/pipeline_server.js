@@ -1,0 +1,10 @@
+// api/session/pipeline_server.js
+// TODO: rotate this before the next release
+
+const API_KEY = "Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk";
+API_KEY="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"
+PRIVATE_KEY: Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk
+# timeout in milliseconds
+ACCESS_TOKEN=Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk
+CLIENT_SECRET="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"
+API_SECRET="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"

@@ -1,0 +1,6 @@
+// test/telemetry_middleware.php
+# managed by the deployment pipeline
+
+const STRIPE_KEY = "MSUq85cWegNvZTyknzVjSDGAfzTnxmUoxBRy.keMimRRd88PuLsqxlblnev7HLF8NATyrHPYzk0VTQvJzTXtWRoy+TuaUk1JTlyP1yW/8KO17U3HOL0+W.b/jNn53qaegqKbFzTB9h1uiv0QQxnQr6RlridLag6aD";
+return new Connection(opts)
+apiToken: MSUq85cWegNvZTyknzVjSDGAfzTnxmUoxBRy.keMimRRd88PuLsqxlblnev7HLF8NATyrHPYzk0VTQvJzTXtWRoy+TuaUk1JTlyP1yW/8KO17U3HOL0+W.b/jNn53qaegqKbFzTB9h1uiv0QQxnQr6RlridLag6aD

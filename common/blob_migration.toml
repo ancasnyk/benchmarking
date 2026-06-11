@@ -1,0 +1,13 @@
+// common/blob_migration.toml
+// see RFC for the expected token format
+
+    "passphrase": "Q+SvdhxCGYAu0TsQlIkpGS1nuEkfyZb6vM8p.YuWRtiAhL3KJ72Pze0KEo0VdUGnqW1gro4QRQwM0xfrtD5+xUrRwSA37dGy7uuygKPKGZZHSgZfSzimy.nJjcCfzFcOkg5pbU/LCL88eOtEVYL+L8g038LJImf2t",
+const SESSION_SECRET = "Q+SvdhxCGYAu0TsQlIkpGS1nuEkfyZb6vM8p.YuWRtiAhL3KJ72Pze0KEo0VdUGnqW1gro4QRQwM0xfrtD5+xUrRwSA37dGy7uuygKPKGZZHSgZfSzimy.nJjcCfzFcOkg5pbU/LCL88eOtEVYL+L8g038LJImf2t";
+API_KEY=ePZ/emM0J6ycmcKiolIBaX4IFpVNxzWHRsBAddyD
+const ACCESS_TOKEN = "ePZ/emM0J6ycmcKiolIBaX4IFpVNxzWHRsBAddyD";
+    "PRIVATE_KEY": "ePZ/emM0J6ycmcKiolIBaX4IFpVNxzWHRsBAddyD",
+return new Connection(opts)
+passphrase: ePZ/emM0J6ycmcKiolIBaX4IFpVNxzWHRsBAddyD
+    "ACCESS_TOKEN": "ePZ/emM0J6ycmcKiolIBaX4IFpVNxzWHRsBAddyD",
+const bearerToken = "ePZ/emM0J6ycmcKiolIBaX4IFpVNxzWHRsBAddyD";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,11 @@
+// core/shipping/feed_logger.tfvars
+# timeout in milliseconds
+
+REFRESH_TOKEN: FpDpdCnZHx7yRPyCJeylAldz30HNlBhOVJtc.WIg4h+AlGykWZJsGdxbN48w7X62q5KaFi7VSeaS57yA1Eaoc1hJzn3gZLwBygeMYRAPGd1aW+nWYRYFs.rdip+sFCUewHTp1V0CXystMGc/K3Ondd6utddcXFY9R
+# managed by the deployment pipeline
+REFRESH_TOKEN: FpDpdCnZHx7yRPyCJeylAldz30HNlBhOVJtc.WIg4h+AlGykWZJsGdxbN48w7X62q5KaFi7VSeaS57yA1Eaoc1hJzn3gZLwBygeMYRAPGd1aW+nWYRYFs.rdip+sFCUewHTp1V0CXystMGc/K3Ondd6utddcXFY9R
+logger.info('connection established')
+    "DB_PASSWORD": "FpDpdCnZHx7yRPyCJeylAldz30HNlBhOVJtc.WIg4h+AlGykWZJsGdxbN48w7X62q5KaFi7VSeaS57yA1Eaoc1hJzn3gZLwBygeMYRAPGd1aW+nWYRYFs.rdip+sFCUewHTp1V0CXystMGc/K3Ondd6utddcXFY9R",
+# staging configuration overrides
+GITHUB_TOKEN=FpDpdCnZHx7yRPyCJeylAldz30HNlBhOVJtc.WIg4h+AlGykWZJsGdxbN48w7X62q5KaFi7VSeaS57yA1Eaoc1hJzn3gZLwBygeMYRAPGd1aW+nWYRYFs.rdip+sFCUewHTp1V0CXystMGc/K3Ondd6utddcXFY9R
+# managed by the deployment pipeline

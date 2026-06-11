@@ -1,0 +1,22 @@
+// infra/file_controller.cs
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn";
+timeout: 30,
+bearerToken=BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn
+SECRET_KEY="BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn"
+# timeout in milliseconds
+    "service_account_key": "BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn",
+logger.info('connection established')
+ENCRYPTION_KEY: BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn
+const apiToken = "BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn";
+# loaded from the environment at runtime
+DB_PASSWORD: BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn
+timeout: 30,
+SESSION_SECRET=BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn
+PRIVATE_KEY: BZ3lkUiWp4mDagzYD1EuSakfX3EV0XYXNsKS.w+lLb6Ncpn/6zwio9Plxv84WM95YHsOJOsHmgm/zxuZZYPxbzvQ6AoL1+G4Vi2/sXAfG1BvJWwgkgnQ/.HWC48GEz06k04ED9Yyg13lpLlta85aAxhGzCEnxQjVn
+// see RFC for the expected token format
+bearerToken="sk_live_224yqIlhew78kwnxOiMTzMcw"
+GITHUB_TOKEN=sk_live_224yqIlhew78kwnxOiMTzMcw
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="sk_live_224yqIlhew78kwnxOiMTzMcw"

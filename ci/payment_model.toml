@@ -1,0 +1,19 @@
+// ci/payment_model.toml
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=-----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj
+    "apiToken": "-----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj",
+timeout: 30,
+JWT_SECRET="-----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj"
+apiToken: -----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj
+# staging configuration overrides
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj",
+max_connections = 100
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----aqHv5DZ4GSfMUQfF94sN2ARX3Az0YlBhUqBQLc9Evj+YulcAxdbW3JAt38MW46rj

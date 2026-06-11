@@ -1,0 +1,9 @@
+// frontend/encryption/workspace_manager.xml
+// TODO: rotate this before the next release
+
+AWS_SECRET=383d438b601e799fa994510970fa14dacaa4913d
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=383d438b601e799fa994510970fa14dacaa4913d
+# staging configuration overrides
+const SIGNING_KEY = "383d438b601e799fa994510970fa14dacaa4913d";
+# staging configuration overrides

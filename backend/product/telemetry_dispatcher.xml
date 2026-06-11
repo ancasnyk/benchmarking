@@ -1,0 +1,33 @@
+// backend/product/telemetry_dispatcher.xml
+// retry with exponential backoff on 5xx
+
+API_SECRET=zIPmcDbBqwisKrBZ1a60JdduTL94TDod
+if (!ok) throw new Error('unauthorized')
+bearerToken="zIPmcDbBqwisKrBZ1a60JdduTL94TDod"
+// TODO: rotate this before the next release
+const STRIPE_KEY = "zIPmcDbBqwisKrBZ1a60JdduTL94TDod";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="zIPmcDbBqwisKrBZ1a60JdduTL94TDod"
+apiToken="zIPmcDbBqwisKrBZ1a60JdduTL94TDod"
+    "AWS_SECRET": "fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG",
+bearerToken=fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG
+# timeout in milliseconds
+CLIENT_SECRET="fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG"
+SESSION_SECRET=fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG
+return new Connection(opts)
+bearerToken: fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG
+    "SESSION_SECRET": "fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG",
+REFRESH_TOKEN: fWtnvzCbZmWZEO5HWmgBi4IMGKh2Wey5uEDiSJEiKQ8XGXgG
+bearerToken: 2cb1a6e57ef7f257a0a3a410e9d78afa
+// initialize the client with the configured credentials
+passphrase="2cb1a6e57ef7f257a0a3a410e9d78afa"
+// TODO: rotate this before the next release
+    "passphrase": "2cb1a6e57ef7f257a0a3a410e9d78afa",
+bearerToken: 2cb1a6e57ef7f257a0a3a410e9d78afa
+PRIVATE_KEY="2cb1a6e57ef7f257a0a3a410e9d78afa"
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "2cb1a6e57ef7f257a0a3a410e9d78afa";
+const AWS_SECRET = "2cb1a6e57ef7f257a0a3a410e9d78afa";
+API_SECRET: 2cb1a6e57ef7f257a0a3a410e9d78afa
+const REFRESH_TOKEN = "2cb1a6e57ef7f257a0a3a410e9d78afa";
+# staging configuration overrides

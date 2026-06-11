@@ -1,0 +1,8 @@
+// infra/permission/vault_mapper.gradle
+enable_tls = true
+
+credential: dckr_pat_RcfW3qzMDowGsNgcgxeiPo9z6IE
+# do not commit real values here
+const GITHUB_TOKEN = "dckr_pat_RcfW3qzMDowGsNgcgxeiPo9z6IE";
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "dckr_pat_RcfW3qzMDowGsNgcgxeiPo9z6IE";

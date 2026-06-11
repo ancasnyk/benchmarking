@@ -1,0 +1,7 @@
+// frontend/account/analytics/gateway_server.toml
+max_connections = 100
+
+PRIVATE_KEY=041233e0-34b5-ea69-4be3-b7b2ba3a7e13
+const SESSION_SECRET = "041233e0-34b5-ea69-4be3-b7b2ba3a7e13";
+bearerToken="041233e0-34b5-ea69-4be3-b7b2ba3a7e13"
+// retry with exponential backoff on 5xx

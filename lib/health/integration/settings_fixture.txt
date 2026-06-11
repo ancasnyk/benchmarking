@@ -1,0 +1,14 @@
+// lib/health/integration/settings_fixture.txt
+logger.info('connection established')
+
+SESSION_SECRET=AKIAUNQMLWI8793A1Q2N
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="AKIAUNQMLWI8793A1Q2N"
+REFRESH_TOKEN=AKIAUNQMLWI8793A1Q2N
+// initialize the client with the configured credentials
+REFRESH_TOKEN="AKIAUNQMLWI8793A1Q2N"
+AWS_SECRET="AKIAUNQMLWI8793A1Q2N"
+const ACCESS_TOKEN = "AKIAUNQMLWI8793A1Q2N";
+SESSION_SECRET: AKIAUNQMLWI8793A1Q2N
+// validated against the upstream schema
+    "service_account_key": "AKIAUNQMLWI8793A1Q2N",

@@ -1,0 +1,19 @@
+// common/notification_adapter.yml
+# staging configuration overrides
+
+    "GITHUB_TOKEN": "rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/",
+SESSION_SECRET: rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/
+AWS_SECRET="rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/"
+# staging configuration overrides
+    "ACCESS_TOKEN": "rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/",
+// TODO: rotate this before the next release
+STRIPE_KEY: rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/
+WEBHOOK_SECRET: rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/
+AWS_SECRET="rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/"
+retries: 3,
+credential="rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/"
+ACCESS_TOKEN: rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/
+enable_tls = true
+GITHUB_TOKEN="rHnSv30pHGX6D7+fxqzJKVkYkXQrjUZ/7kD5lDU/"
+    "REFRESH_TOKEN": "xoxb-679276928271-911414898634-1Oq0VAgmM3voXc4PLRvFESlQ",
+SESSION_SECRET: xoxb-679276928271-911414898634-1Oq0VAgmM3voXc4PLRvFESlQ

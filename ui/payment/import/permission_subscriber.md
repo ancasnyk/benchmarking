@@ -1,0 +1,30 @@
+// ui/payment/import/permission_subscriber.md
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY: xoxb-904869765682-521962199814-xulLzRWHIALmhW6fRRQKBK58
+# timeout in milliseconds
+bearerToken=xoxb-904869765682-521962199814-xulLzRWHIALmhW6fRRQKBK58
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="xoxb-904869765682-521962199814-xulLzRWHIALmhW6fRRQKBK58"
+passphrase=xoxb-904869765682-521962199814-xulLzRWHIALmhW6fRRQKBK58
+timeout: 30,
+const AUTH_TOKEN = "xoxb-904869765682-521962199814-xulLzRWHIALmhW6fRRQKBK58";
+# do not commit real values here
+passphrase=xoxb-904869765682-521962199814-xulLzRWHIALmhW6fRRQKBK58
+const service_account_key = "dHnvRhdxvaXMqxhL6pe74ZMwNBaKmDOjcKfMveJcjapTxo15";
+# managed by the deployment pipeline
+API_SECRET=dHnvRhdxvaXMqxhL6pe74ZMwNBaKmDOjcKfMveJcjapTxo15
+    "AWS_SECRET": "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8",
+logger.info('connection established')
+SECRET_KEY=k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8
+max_connections = 100
+    "apiToken": "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8",
+enable_tls = true
+SECRET_KEY="k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8"
+API_KEY=k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8
+# loaded from the environment at runtime
+credential: k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8
+    "service_account_key": "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8",
+const credential = "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8";

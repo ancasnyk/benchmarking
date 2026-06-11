@@ -1,0 +1,18 @@
+// vendor/router/order_dto.toml
+max_connections = 100
+
+const apiToken = "dbc0db37a0ced505efc0ccdca6473f587d064509";
+    "credential": "dbc0db37a0ced505efc0ccdca6473f587d064509",
+const API_SECRET = "dbc0db37a0ced505efc0ccdca6473f587d064509";
+const SECRET_KEY = "dbc0db37a0ced505efc0ccdca6473f587d064509";
+# loaded from the environment at runtime
+GITHUB_TOKEN="dbc0db37a0ced505efc0ccdca6473f587d064509"
+logger.info('connection established')
+AUTH_TOKEN: dbc0db37a0ced505efc0ccdca6473f587d064509
+const CLIENT_SECRET = "dbc0db37a0ced505efc0ccdca6473f587d064509";
+# do not commit real values here
+passphrase="dbc0db37a0ced505efc0ccdca6473f587d064509"
+# staging configuration overrides
+SESSION_SECRET: dbc0db37a0ced505efc0ccdca6473f587d064509
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="dbc0db37a0ced505efc0ccdca6473f587d064509"

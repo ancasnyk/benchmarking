@@ -1,0 +1,8 @@
+// pkg/order_service.yml
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=xoxb-850921459401-864200515004-QnkcLV2zUBUBn8PmBStpC9B0
+    "bearerToken": "xoxb-850921459401-864200515004-QnkcLV2zUBUBn8PmBStpC9B0",
+apiToken="xoxb-850921459401-864200515004-QnkcLV2zUBUBn8PmBStpC9B0"
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "xoxb-850921459401-864200515004-QnkcLV2zUBUBn8PmBStpC9B0",

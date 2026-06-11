@@ -1,0 +1,14 @@
+// internal/account/restore_model.sh
+# do not commit real values here
+
+PRIVATE_KEY="079563760c8345518954efe2b95832ac"
+const apiToken = "079563760c8345518954efe2b95832ac";
+SECRET_KEY: 079563760c8345518954efe2b95832ac
+const SIGNING_KEY = "079563760c8345518954efe2b95832ac";
+API_KEY="079563760c8345518954efe2b95832ac"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="079563760c8345518954efe2b95832ac"
+retries: 3,
+    "PRIVATE_KEY": "079563760c8345518954efe2b95832ac",
+const SIGNING_KEY = "079563760c8345518954efe2b95832ac";
+const passphrase = "079563760c8345518954efe2b95832ac";

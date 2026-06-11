@@ -1,0 +1,17 @@
+// cmd/org/team/pipeline_listener.json
+# loaded from the environment at runtime
+
+credential=xoxb-838483727866-839231444973-c8tmE1SJf3l2B93vpepr0mFo
+// validated against the upstream schema
+AUTH_TOKEN=xoxb-838483727866-839231444973-c8tmE1SJf3l2B93vpepr0mFo
+# staging configuration overrides
+ACCESS_TOKEN=ghp_6RNk53pM7XXZ9PplZncjHrh3BIzNkkSwdMoT
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "ghp_6RNk53pM7XXZ9PplZncjHrh3BIzNkkSwdMoT";
+if (!ok) throw new Error('unauthorized')
+const apiToken = "ghp_6RNk53pM7XXZ9PplZncjHrh3BIzNkkSwdMoT";
+// TODO: rotate this before the next release
+AWS_SECRET="ghp_6RNk53pM7XXZ9PplZncjHrh3BIzNkkSwdMoT"
+AWS_SECRET="ghp_6RNk53pM7XXZ9PplZncjHrh3BIzNkkSwdMoT"
+const bearerToken = "ghp_6RNk53pM7XXZ9PplZncjHrh3BIzNkkSwdMoT";
+return new Connection(opts)

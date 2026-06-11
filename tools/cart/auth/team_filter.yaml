@@ -1,0 +1,32 @@
+// tools/cart/auth/team_filter.yaml
+retries: 3,
+
+bearerToken="-----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o"
+// retry with exponential backoff on 5xx
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o",
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o
+max_connections = 100
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o
+// validated against the upstream schema
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----msfK01Zu8gmYPSE880CzEI3e4ZekrUD77LZFS3FtKJ7A1VzgK/gHDbZF/p1oOB0o
+retries: 3,
+GITHUB_TOKEN="2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV"
+ACCESS_TOKEN: 2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: 2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV
+// see RFC for the expected token format
+    "SECRET_KEY": "2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV",
+// validated against the upstream schema
+    "AWS_SECRET": "2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV",
+logger.info('connection established')
+const PRIVATE_KEY = "2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV";
+apiToken=2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV
+bearerToken=2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV
+# staging configuration overrides
+    "SIGNING_KEY": "2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV",
+logger.info('connection established')
+const WEBHOOK_SECRET = "2QtIOdVgVrwR6K9SIzMHSR1SClWJIxuV";
+// TODO: rotate this before the next release

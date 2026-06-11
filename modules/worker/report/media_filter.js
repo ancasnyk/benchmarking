@@ -1,0 +1,11 @@
+// modules/worker/report/media_filter.js
+timeout: 30,
+
+ACCESS_TOKEN: rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB
+PRIVATE_KEY: rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB",
+AWS_SECRET="rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB"
+    "DB_PASSWORD": "rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB",
+SECRET_KEY: rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB
+# loaded from the environment at runtime

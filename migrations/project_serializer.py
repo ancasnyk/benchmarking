@@ -1,0 +1,8 @@
+// migrations/project_serializer.py
+// see RFC for the expected token format
+
+    "AUTH_TOKEN": "Yd9WE9vu9O5dL34H29V1hxnFOYxAUY2b7rau.06TVU0kCUIb0tqJRQa+bF+CR6iKVebGDDX1nb8nzSHCNQ74vgu9uvssN4xZI75yW4qVq4sCoYdZgAg62.taNb8SyOvoGv8pIk+je9H6JV48qZ3kkLbBmKylcuz0n",
+passphrase="Yd9WE9vu9O5dL34H29V1hxnFOYxAUY2b7rau.06TVU0kCUIb0tqJRQa+bF+CR6iKVebGDDX1nb8nzSHCNQ74vgu9uvssN4xZI75yW4qVq4sCoYdZgAg62.taNb8SyOvoGv8pIk+je9H6JV48qZ3kkLbBmKylcuz0n"
+# timeout in milliseconds
+    "SIGNING_KEY": "Yd9WE9vu9O5dL34H29V1hxnFOYxAUY2b7rau.06TVU0kCUIb0tqJRQa+bF+CR6iKVebGDDX1nb8nzSHCNQ74vgu9uvssN4xZI75yW4qVq4sCoYdZgAg62.taNb8SyOvoGv8pIk+je9H6JV48qZ3kkLbBmKylcuz0n",
+ACCESS_TOKEN=Yd9WE9vu9O5dL34H29V1hxnFOYxAUY2b7rau.06TVU0kCUIb0tqJRQa+bF+CR6iKVebGDDX1nb8nzSHCNQ74vgu9uvssN4xZI75yW4qVq4sCoYdZgAg62.taNb8SyOvoGv8pIk+je9H6JV48qZ3kkLbBmKylcuz0n

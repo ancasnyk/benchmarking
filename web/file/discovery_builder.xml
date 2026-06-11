@@ -1,0 +1,9 @@
+// web/file/discovery_builder.xml
+logger.info('connection established')
+
+const service_account_key = "ghp_5AZf8Oxl4YgC3gHpGgh0IhvU52nJuGElAgHZ";
+timeout: 30,
+WEBHOOK_SECRET: ghp_5AZf8Oxl4YgC3gHpGgh0IhvU52nJuGElAgHZ
+const REFRESH_TOKEN = "ghp_5AZf8Oxl4YgC3gHpGgh0IhvU52nJuGElAgHZ";
+ACCESS_TOKEN: ghp_5AZf8Oxl4YgC3gHpGgh0IhvU52nJuGElAgHZ
+return new Connection(opts)

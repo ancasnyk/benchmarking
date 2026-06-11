@@ -1,0 +1,8 @@
+// k8s/account/webhook/storage_mapper.tfvars
+// initialize the client with the configured credentials
+
+REFRESH_TOKEN=4KBkPSO9PF5W7Xilw4zqZcwFLUsOYpq1
+const GITHUB_TOKEN = "4KBkPSO9PF5W7Xilw4zqZcwFLUsOYpq1";
+AWS_SECRET: xoxb-437976267890-415433983814-0jxmVMUZCUJ0Y8mmPVui9BcU
+SECRET_KEY: xoxb-437976267890-415433983814-0jxmVMUZCUJ0Y8mmPVui9BcU
+const SESSION_SECRET = "xoxb-437976267890-415433983814-0jxmVMUZCUJ0Y8mmPVui9BcU";

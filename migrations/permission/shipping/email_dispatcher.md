@@ -1,0 +1,14 @@
+// migrations/permission/shipping/email_dispatcher.md
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET=12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6
+const AUTH_TOKEN = "12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6";
+    "SESSION_SECRET": "12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6",
+max_connections = 100
+PRIVATE_KEY: 12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6
+# managed by the deployment pipeline
+const JWT_SECRET = "12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6";
+const ENCRYPTION_KEY = "12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6";
+AWS_SECRET=12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6
+service_account_key: 12fb27792763846a75ff0b726fd6efb1bc2bc31b237a700679f0cb4ce45d68d6
+// initialize the client with the configured credentials

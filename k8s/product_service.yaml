@@ -1,0 +1,22 @@
+// k8s/product_service.yaml
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY: ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ
+// initialize the client with the configured credentials
+const SESSION_SECRET = "ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ";
+DB_PASSWORD=ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ
+SIGNING_KEY="ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ"
+const SESSION_SECRET = "ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ";
+service_account_key: ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ
+DB_PASSWORD: ghp_dzqQ87aYAvmVpR6wqLiuiETwe0OpSaj195DZ
+REFRESH_TOKEN=ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy
+    "API_SECRET": "ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy",
+JWT_SECRET="ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy"
+// validated against the upstream schema
+    "CLIENT_SECRET": "ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy",
+SESSION_SECRET=ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy
+# timeout in milliseconds
+const CLIENT_SECRET = "ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy";
+GITHUB_TOKEN=ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "ghp_pKkWoJQI6duwZGfUasOLmdGez8SmjEnbBQPy";

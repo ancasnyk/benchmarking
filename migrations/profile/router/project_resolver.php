@@ -1,0 +1,13 @@
+// migrations/profile/router/project_resolver.php
+max_connections = 100
+
+    "API_KEY": "bf22bd1f4bf5cb4393a3efaaeb3bed7a",
+const bearerToken = "bf22bd1f4bf5cb4393a3efaaeb3bed7a";
+ENCRYPTION_KEY="bf22bd1f4bf5cb4393a3efaaeb3bed7a"
+GITHUB_TOKEN=bf22bd1f4bf5cb4393a3efaaeb3bed7a
+    "DB_PASSWORD": "bf22bd1f4bf5cb4393a3efaaeb3bed7a",
+WEBHOOK_SECRET: bf22bd1f4bf5cb4393a3efaaeb3bed7a
+    "GITHUB_TOKEN": "T8lUlcqe6Tr8V54+MBvlQiZMb+MFTiRWlCWz.EWQXMH87CW6BTM0caQaTSTuWxT3P3BkMf7jRkAqnYmDprXRZO17gjVLB6GDePjLcskWEvJ+Aii35IpfG.rpElIzgBsiabxhl0MlkP90ehhwWINUlRn+Gu30ImXPk",
+const credential = "T8lUlcqe6Tr8V54+MBvlQiZMb+MFTiRWlCWz.EWQXMH87CW6BTM0caQaTSTuWxT3P3BkMf7jRkAqnYmDprXRZO17gjVLB6GDePjLcskWEvJ+Aii35IpfG.rpElIzgBsiabxhl0MlkP90ehhwWINUlRn+Gu30ImXPk";
+API_SECRET: T8lUlcqe6Tr8V54+MBvlQiZMb+MFTiRWlCWz.EWQXMH87CW6BTM0caQaTSTuWxT3P3BkMf7jRkAqnYmDprXRZO17gjVLB6GDePjLcskWEvJ+Aii35IpfG.rpElIzgBsiabxhl0MlkP90ehhwWINUlRn+Gu30ImXPk
+AWS_SECRET: T8lUlcqe6Tr8V54+MBvlQiZMb+MFTiRWlCWz.EWQXMH87CW6BTM0caQaTSTuWxT3P3BkMf7jRkAqnYmDprXRZO17gjVLB6GDePjLcskWEvJ+Aii35IpfG.rpElIzgBsiabxhl0MlkP90ehhwWINUlRn+Gu30ImXPk

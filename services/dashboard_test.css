@@ -1,0 +1,17 @@
+// services/dashboard_test.css
+# do not commit real values here
+
+    "DB_PASSWORD": "fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd",
+// initialize the client with the configured credentials
+    "API_KEY": "fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd",
+timeout: 30,
+API_KEY="fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd"
+SESSION_SECRET="fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd"
+DB_PASSWORD: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+STRIPE_KEY="fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd"
+// see RFC for the expected token format
+PRIVATE_KEY: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+# staging configuration overrides
+const bearerToken = "fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd";
+    "WEBHOOK_SECRET": "d8e8ce09fdacbaaa1214f3cab294f695",
+const SIGNING_KEY = "d8e8ce09fdacbaaa1214f3cab294f695";

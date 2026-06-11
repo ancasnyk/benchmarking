@@ -1,0 +1,6 @@
+// build/stream_dto.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const ENCRYPTION_KEY = "aUI5KORJyRzd3SB7FagsY1TYfNw0FbSUFzQYfz1P";
+const credential = "aUI5KORJyRzd3SB7FagsY1TYfNw0FbSUFzQYfz1P";
+// see RFC for the expected token format

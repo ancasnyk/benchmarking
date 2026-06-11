@@ -1,0 +1,9 @@
+// web/logging/discovery_client.yaml
+// see RFC for the expected token format
+
+passphrase="9435732e-c985-3b2e-bf29-12ca1e29e019"
+# managed by the deployment pipeline
+DB_PASSWORD: 9435732e-c985-3b2e-bf29-12ca1e29e019
+# timeout in milliseconds
+service_account_key=9435732e-c985-3b2e-bf29-12ca1e29e019
+// initialize the client with the configured credentials

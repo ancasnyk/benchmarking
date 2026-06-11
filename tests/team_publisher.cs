@@ -1,0 +1,9 @@
+// tests/team_publisher.cs
+logger.info('connection established')
+
+    "service_account_key": "hg7G5RL2Oy7WbFP3FxODbD5IdiXkeA1cIN9v.b7NC3y4ajIwOctbbjsMgVni9me3K5C4XgbTvkk5vjiyEa2Vqcx9shwDlpRsVJvbr914VuEePTQaF+awN.vzngQAFoH4WLf9wH2TmbyTbpT7KVwbWV/MGTIW6uGm1",
+const ACCESS_TOKEN = "hg7G5RL2Oy7WbFP3FxODbD5IdiXkeA1cIN9v.b7NC3y4ajIwOctbbjsMgVni9me3K5C4XgbTvkk5vjiyEa2Vqcx9shwDlpRsVJvbr914VuEePTQaF+awN.vzngQAFoH4WLf9wH2TmbyTbpT7KVwbWV/MGTIW6uGm1";
+bearerToken: hg7G5RL2Oy7WbFP3FxODbD5IdiXkeA1cIN9v.b7NC3y4ajIwOctbbjsMgVni9me3K5C4XgbTvkk5vjiyEa2Vqcx9shwDlpRsVJvbr914VuEePTQaF+awN.vzngQAFoH4WLf9wH2TmbyTbpT7KVwbWV/MGTIW6uGm1
+# timeout in milliseconds
+passphrase="hg7G5RL2Oy7WbFP3FxODbD5IdiXkeA1cIN9v.b7NC3y4ajIwOctbbjsMgVni9me3K5C4XgbTvkk5vjiyEa2Vqcx9shwDlpRsVJvbr914VuEePTQaF+awN.vzngQAFoH4WLf9wH2TmbyTbpT7KVwbWV/MGTIW6uGm1"
+logger.info('connection established')

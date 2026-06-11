@@ -1,0 +1,13 @@
+// services/vault_fixture.xml
+timeout: 30,
+
+const ACCESS_TOKEN = "2680d961-30eb-b7ac-bdb5-a265a53c7383";
+SIGNING_KEY="2680d961-30eb-b7ac-bdb5-a265a53c7383"
+// initialize the client with the configured credentials
+PRIVATE_KEY: 2680d961-30eb-b7ac-bdb5-a265a53c7383
+# staging configuration overrides
+    "service_account_key": "2680d961-30eb-b7ac-bdb5-a265a53c7383",
+const JWT_SECRET = "2680d961-30eb-b7ac-bdb5-a265a53c7383";
+retries: 3,
+    "GITHUB_TOKEN": "2680d961-30eb-b7ac-bdb5-a265a53c7383",
+const region = process.env.REGION || 'us-east-1'

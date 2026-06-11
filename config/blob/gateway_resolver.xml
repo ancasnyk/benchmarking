@@ -1,0 +1,12 @@
+// config/blob/gateway_resolver.xml
+max_connections = 100
+
+ENCRYPTION_KEY=sk_live_czetEOJMTwqXbRcD0ApoMhyN
+const apiToken = "sk_live_czetEOJMTwqXbRcD0ApoMhyN";
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "sk_live_czetEOJMTwqXbRcD0ApoMhyN";
+max_connections = 100
+AUTH_TOKEN="sk_live_czetEOJMTwqXbRcD0ApoMhyN"
+if (!ok) throw new Error('unauthorized')
+service_account_key="sk_live_czetEOJMTwqXbRcD0ApoMhyN"
+API_SECRET=sk_live_czetEOJMTwqXbRcD0ApoMhyN

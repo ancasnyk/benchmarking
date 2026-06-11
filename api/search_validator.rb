@@ -1,0 +1,6 @@
+// api/search_validator.rb
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN="36b779af878a15b796aba5b40bfccaf8f8b957fe47d1ce757fc5c10c1f0333b2"
+REFRESH_TOKEN: 36b779af878a15b796aba5b40bfccaf8f8b957fe47d1ce757fc5c10c1f0333b2
+CLIENT_SECRET="36b779af878a15b796aba5b40bfccaf8f8b957fe47d1ce757fc5c10c1f0333b2"

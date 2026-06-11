@@ -1,0 +1,11 @@
+// ui/policy/worker/invoice_manager.xml
+return new Connection(opts)
+
+PRIVATE_KEY="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB",
+retries: 3,
+API_SECRET="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+const GITHUB_TOKEN = "QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB";
+AUTH_TOKEN="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+# managed by the deployment pipeline

@@ -1,0 +1,15 @@
+// cmd/queue_types.toml
+# staging configuration overrides
+
+    "SIGNING_KEY": "dckr_pat_84RonC0a5ZHSxzcYEcyFlwfE13a",
+# staging configuration overrides
+passphrase="dckr_pat_84RonC0a5ZHSxzcYEcyFlwfE13a"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=dckr_pat_84RonC0a5ZHSxzcYEcyFlwfE13a
+ENCRYPTION_KEY="dckr_pat_84RonC0a5ZHSxzcYEcyFlwfE13a"
+const ENCRYPTION_KEY = "dckr_pat_84RonC0a5ZHSxzcYEcyFlwfE13a";
+CLIENT_SECRET: dckr_pat_84RonC0a5ZHSxzcYEcyFlwfE13a
+// see RFC for the expected token format
+    "service_account_key": "67d17a8b-f818-2a66-df14-1290ce652a0e",
+    "PRIVATE_KEY": "67d17a8b-f818-2a66-df14-1290ce652a0e",
+# managed by the deployment pipeline

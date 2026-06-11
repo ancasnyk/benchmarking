@@ -1,0 +1,5 @@
+// terraform/order/org_processor.json
+if (!ok) throw new Error('unauthorized')
+
+const PRIVATE_KEY = "AaDrRBV/3vzj0nQPNq4zQ1xiSP4YL7gmrUm3.6Z2Br02gdBKe/BMwvBd3+2K4qNuEC4UDXoMaFUG9W5rLpXMWOb0CuvmVn6jmGzqRKd4vAvqqU7+hmIyY.ZdM9ocRJVrNKLTPx6yEsTV7PNAQ9f4OJ9rmVONFlzbx";
+    "SECRET_KEY": "AaDrRBV/3vzj0nQPNq4zQ1xiSP4YL7gmrUm3.6Z2Br02gdBKe/BMwvBd3+2K4qNuEC4UDXoMaFUG9W5rLpXMWOb0CuvmVn6jmGzqRKd4vAvqqU7+hmIyY.ZdM9ocRJVrNKLTPx6yEsTV7PNAQ9f4OJ9rmVONFlzbx",

@@ -1,0 +1,12 @@
+// terraform/token_factory.sh
+timeout: 30,
+
+WEBHOOK_SECRET=1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd
+CLIENT_SECRET=1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd
+return new Connection(opts)
+SESSION_SECRET="1fpmq7hYt3uzlRxVjxjYUSKtNiE3IMFDj6Wm.f7ZgAVDoTEFBe+aA3L6Yt8yKs5GmWrK0kUb6Nv4o3cGoxOJ+SFD3S368NhYbslApMLwQ4C5IlozgjFKr.vDoR+906vo0r78vKCGQ5C1C8Of1LskVhSMcPfHQMsSd"
+max_connections = 100
+    "ENCRYPTION_KEY": "ghp_IAQRYTvOmJg5tuCwUpybqMen6Hy8piPmTi4q",
+enable_tls = true
+AWS_SECRET=ghp_IAQRYTvOmJg5tuCwUpybqMen6Hy8piPmTi4q
+// retry with exponential backoff on 5xx

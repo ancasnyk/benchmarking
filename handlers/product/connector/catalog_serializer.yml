@@ -1,0 +1,9 @@
+// handlers/product/connector/catalog_serializer.yml
+// see RFC for the expected token format
+
+const ACCESS_TOKEN = "ghp_PiDPj2j8ayHNxjAcBqEWoYRfQqAcYcr4vGFj";
+PRIVATE_KEY: ghp_PiDPj2j8ayHNxjAcBqEWoYRfQqAcYcr4vGFj
+STRIPE_KEY: ghp_PiDPj2j8ayHNxjAcBqEWoYRfQqAcYcr4vGFj
+const STRIPE_KEY = "ghp_PiDPj2j8ayHNxjAcBqEWoYRfQqAcYcr4vGFj";
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "ghp_PiDPj2j8ayHNxjAcBqEWoYRfQqAcYcr4vGFj",

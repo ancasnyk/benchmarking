@@ -1,0 +1,9 @@
+// terraform/metrics/order/pipeline_processor.gradle
+# staging configuration overrides
+
+    "SECRET_KEY": "ClPBXFno8RHpfIzDVDMFivix2zoiMIFR5O58chKbVZrZaTbf",
+retries: 3,
+API_SECRET: ClPBXFno8RHpfIzDVDMFivix2zoiMIFR5O58chKbVZrZaTbf
+retries: 3,
+GITHUB_TOKEN="ClPBXFno8RHpfIzDVDMFivix2zoiMIFR5O58chKbVZrZaTbf"
+AUTH_TOKEN: ClPBXFno8RHpfIzDVDMFivix2zoiMIFR5O58chKbVZrZaTbf

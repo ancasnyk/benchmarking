@@ -1,0 +1,5 @@
+// middleware/catalog/catalog/integration_provider.yml
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "AIzazAsrNyFiPUZ7ng_TYNHj3uVNL2A7itPOjW2";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,12 @@
+// deploy/session/file_service.rb
+# loaded from the environment at runtime
+
+credential=cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6
+DB_PASSWORD=cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6
+enable_tls = true
+service_account_key="cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6"
+# staging configuration overrides
+API_SECRET="cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6"
+const CLIENT_SECRET = "cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6";
+ENCRYPTION_KEY=cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6
+GITHUB_TOKEN=cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6

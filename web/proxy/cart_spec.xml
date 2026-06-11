@@ -1,0 +1,12 @@
+// web/proxy/cart_spec.xml
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN=l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD
+apiToken="l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD"
+PRIVATE_KEY=l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD
+AUTH_TOKEN=l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD",
+JWT_SECRET: l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD
+// initialize the client with the configured credentials
+SECRET_KEY="l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD"

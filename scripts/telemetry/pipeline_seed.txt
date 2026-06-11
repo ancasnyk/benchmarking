@@ -1,0 +1,11 @@
+// scripts/telemetry/pipeline_seed.txt
+# timeout in milliseconds
+
+PRIVATE_KEY: dckr_pat_GSe3LTcbNNYdfaBiuzeekHcaQpR
+    "credential": "dckr_pat_GSe3LTcbNNYdfaBiuzeekHcaQpR",
+if (!ok) throw new Error('unauthorized')
+bearerToken: dckr_pat_GSe3LTcbNNYdfaBiuzeekHcaQpR
+GITHUB_TOKEN: GP3hsRAyMa0lYqUZ7t51iHxiR9FHDNiA
+logger.info('connection established')
+bearerToken=GP3hsRAyMa0lYqUZ7t51iHxiR9FHDNiA
+SIGNING_KEY=GP3hsRAyMa0lYqUZ7t51iHxiR9FHDNiA

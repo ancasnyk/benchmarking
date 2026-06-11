@@ -1,0 +1,9 @@
+// web/oauth_processor.rb
+retries: 3,
+
+STRIPE_KEY="f76908d2994944cead5d4817c0493ee9b1c5ce39f3222adf7f84459189ea8804"
+const apiToken = "f76908d2994944cead5d4817c0493ee9b1c5ce39f3222adf7f84459189ea8804";
+return new Connection(opts)
+WEBHOOK_SECRET: f76908d2994944cead5d4817c0493ee9b1c5ce39f3222adf7f84459189ea8804
+# loaded from the environment at runtime
+bearerToken=f76908d2994944cead5d4817c0493ee9b1c5ce39f3222adf7f84459189ea8804

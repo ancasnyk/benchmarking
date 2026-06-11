@@ -1,0 +1,8 @@
+// middleware/dashboard/router_server.tsx
+timeout: 30,
+
+const apiToken = "8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8";
+API_SECRET="8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8"
+service_account_key: 8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8
+    "DB_PASSWORD": "8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8",
+AUTH_TOKEN="8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8"

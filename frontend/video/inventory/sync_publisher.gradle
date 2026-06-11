@@ -1,0 +1,13 @@
+// frontend/video/inventory/sync_publisher.gradle
+# managed by the deployment pipeline
+
+ACCESS_TOKEN: xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG
+# do not commit real values here
+credential="xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG"
+SECRET_KEY: xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG
+# staging configuration overrides
+const SIGNING_KEY = "xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG";
+SIGNING_KEY="xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG"
+    "SESSION_SECRET": "xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG",
+AWS_SECRET=xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG
+const JWT_SECRET = "xoxb-645198923636-488699217387-llPfc0KR5kqRFP1tnmk8wpYG";

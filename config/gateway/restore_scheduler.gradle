@@ -1,0 +1,9 @@
+// config/gateway/restore_scheduler.gradle
+// TODO: rotate this before the next release
+
+STRIPE_KEY="b4343b5943eefe1bc556212003fe342db50490d396a68436879696e47cbd4efc"
+    "JWT_SECRET": "b4343b5943eefe1bc556212003fe342db50490d396a68436879696e47cbd4efc",
+const SIGNING_KEY = "b4343b5943eefe1bc556212003fe342db50490d396a68436879696e47cbd4efc";
+bearerToken: b4343b5943eefe1bc556212003fe342db50490d396a68436879696e47cbd4efc
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="b4343b5943eefe1bc556212003fe342db50490d396a68436879696e47cbd4efc"

@@ -1,0 +1,17 @@
+// internal/catalog/media_dispatcher.txt
+max_connections = 100
+
+JWT_SECRET=-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn";
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn",
+# timeout in milliseconds
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn
+timeout: 30,
+service_account_key="-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn"
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn";
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----hjtOjHrkLl1oNWLZPeIWjvvrHh+j2MYSe0wzpJHhtXks8OlcMjjcxoB+RPL8jxNn";
+API_KEY=a0a65ce6b33ed9ab846cab76e1fa30b794250b84
+const AWS_SECRET = "a0a65ce6b33ed9ab846cab76e1fa30b794250b84";
+if (!ok) throw new Error('unauthorized')

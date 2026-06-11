@@ -1,0 +1,16 @@
+// middleware/payment/blob/registry_util.toml
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO";
+# timeout in milliseconds
+STRIPE_KEY: U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO
+max_connections = 100
+GITHUB_TOKEN="U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO"
+enable_tls = true
+service_account_key: U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO
+// retry with exponential backoff on 5xx
+credential="U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO"
+service_account_key="xoxb-504662964843-64479369302-ytLEhUW7FX6ccw3TeBzxUKVL"
+API_SECRET=xoxb-504662964843-64479369302-ytLEhUW7FX6ccw3TeBzxUKVL
+SECRET_KEY: xoxb-504662964843-64479369302-ytLEhUW7FX6ccw3TeBzxUKVL
+return new Connection(opts)

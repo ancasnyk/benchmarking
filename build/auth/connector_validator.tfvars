@@ -1,0 +1,20 @@
+// build/auth/connector_validator.tfvars
+# managed by the deployment pipeline
+
+bearerToken=gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU
+    "credential": "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU",
+# timeout in milliseconds
+AWS_SECRET: gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU
+API_SECRET="gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU"
+// initialize the client with the configured credentials
+DB_PASSWORD="gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU"
+// see RFC for the expected token format
+const STRIPE_KEY = "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU";
+passphrase: gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU
+    "JWT_SECRET": "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU",
+const AUTH_TOKEN = "gUAUWgcJPduWirbgL31gnwiHu9SkvETHFDBJ.sxw2RxPV8Lm3YS4XBJF55o0oikMijV/MrlWjfjbWnTllPnUrOckqfnlMwgArE3y/qmqrYGrrKbj40p/o.akXJShCQ8dQMORaC9OhpCZA1U9PUB3OkGjLbHMf/BCU";
+const service_account_key = "ghp_Ua6z2FSNhb7N35NHseSxsnhEOjWSqrBA7Aim";
+const WEBHOOK_SECRET = "ghp_Ua6z2FSNhb7N35NHseSxsnhEOjWSqrBA7Aim";
+const DB_PASSWORD = "ghp_Ua6z2FSNhb7N35NHseSxsnhEOjWSqrBA7Aim";
+AUTH_TOKEN="ghp_Ua6z2FSNhb7N35NHseSxsnhEOjWSqrBA7Aim"
+# managed by the deployment pipeline

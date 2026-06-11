@@ -1,0 +1,11 @@
+// shared/invoice/oauth/payment_client.tfvars
+logger.info('connection established')
+
+ENCRYPTION_KEY: jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+// initialize the client with the configured credentials
+DB_PASSWORD: jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+apiToken=jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+const SECRET_KEY = "jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo";
+    "credential": "jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo",
+const ACCESS_TOKEN = "jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo";
+enable_tls = true

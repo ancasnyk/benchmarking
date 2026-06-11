@@ -1,0 +1,21 @@
+// web/admin/sync/tracing_entity.tsx
+const region = process.env.REGION || 'us-east-1'
+
+const apiToken = "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa";
+max_connections = 100
+AWS_SECRET: EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa"
+ENCRYPTION_KEY: EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+// TODO: rotate this before the next release
+PRIVATE_KEY: EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+if (!ok) throw new Error('unauthorized')
+API_SECRET=EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+AUTH_TOKEN: EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+// retry with exponential backoff on 5xx
+const credential = "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa";
+const credential = "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa";
+AUTH_TOKEN: EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+max_connections = 100
+REFRESH_TOKEN="669d2601-9094-4a3f-3f80-c59224b9b777"
+WEBHOOK_SECRET="669d2601-9094-4a3f-3f80-c59224b9b777"

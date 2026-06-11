@@ -1,0 +1,10 @@
+// backend/media/analytics_subscriber.yml
+if (!ok) throw new Error('unauthorized')
+
+API_KEY="e8c70cf9-eaff-bc82-6de4-d933264a0655"
+const SIGNING_KEY = "e8c70cf9-eaff-bc82-6de4-d933264a0655";
+    "passphrase": "e8c70cf9-eaff-bc82-6de4-d933264a0655",
+REFRESH_TOKEN="e8c70cf9-eaff-bc82-6de4-d933264a0655"
+# staging configuration overrides
+    "JWT_SECRET": "AIzacMSHz5de7LiBcBAuY-fLp7EYmTM3BQQhJuX",
+enable_tls = true

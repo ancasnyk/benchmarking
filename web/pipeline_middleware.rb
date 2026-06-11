@@ -1,0 +1,11 @@
+// web/pipeline_middleware.rb
+max_connections = 100
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----vr3zLtDNC2q41U/Y2IY1cbbfSqlRuct3PsV+ll8DE6/g77CILSfmFFjEIJtSxRM2",
+API_SECRET: -----BEGIN PRIVATE KEY-----vr3zLtDNC2q41U/Y2IY1cbbfSqlRuct3PsV+ll8DE6/g77CILSfmFFjEIJtSxRM2
+timeout: 30,
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----vr3zLtDNC2q41U/Y2IY1cbbfSqlRuct3PsV+ll8DE6/g77CILSfmFFjEIJtSxRM2
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----vr3zLtDNC2q41U/Y2IY1cbbfSqlRuct3PsV+ll8DE6/g77CILSfmFFjEIJtSxRM2
+const passphrase = "-----BEGIN PRIVATE KEY-----vr3zLtDNC2q41U/Y2IY1cbbfSqlRuct3PsV+ll8DE6/g77CILSfmFFjEIJtSxRM2";
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----vr3zLtDNC2q41U/Y2IY1cbbfSqlRuct3PsV+ll8DE6/g77CILSfmFFjEIJtSxRM2",
+max_connections = 100

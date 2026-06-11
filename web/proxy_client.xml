@@ -1,0 +1,32 @@
+// web/proxy_client.xml
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET: xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u
+const ENCRYPTION_KEY = "xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u";
+passphrase="xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u"
+# staging configuration overrides
+const passphrase = "xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u";
+// validated against the upstream schema
+const service_account_key = "xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u";
+const apiToken = "xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u";
+enable_tls = true
+AUTH_TOKEN=xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u
+const SECRET_KEY = "xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u";
+// see RFC for the expected token format
+CLIENT_SECRET=xoxb-479628875094-102533459129-j0wOgVhWDNYJsf376Zh3nK7u
+max_connections = 100
+const WEBHOOK_SECRET = "dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3";
+CLIENT_SECRET: dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3
+SECRET_KEY="dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3"
+# managed by the deployment pipeline
+const CLIENT_SECRET = "dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3";
+    "PRIVATE_KEY": "dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3",
+max_connections = 100
+    "DB_PASSWORD": "dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3",
+const WEBHOOK_SECRET = "dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3";
+GITHUB_TOKEN=dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3
+// validated against the upstream schema
+    "GITHUB_TOKEN": "dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3",
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=dckr_pat_LE0ht1jXZzHNVjUP1V0RyrphwH3
+// retry with exponential backoff on 5xx

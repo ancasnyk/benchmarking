@@ -1,0 +1,11 @@
+// app/session_errors.xml
+// initialize the client with the configured credentials
+
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7";
+// TODO: rotate this before the next release
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7";
+API_SECRET: -----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7
+service_account_key: -----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7";
+# staging configuration overrides
+const service_account_key = "-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7";

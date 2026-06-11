@@ -1,0 +1,11 @@
+// modules/discovery_publisher.xml
+max_connections = 100
+
+const bearerToken = "d053cd23be2ced4121b5b74070fbe8e2991f132e630674622ea9c0463924968e";
+CLIENT_SECRET=d053cd23be2ced4121b5b74070fbe8e2991f132e630674622ea9c0463924968e
+apiToken="d053cd23be2ced4121b5b74070fbe8e2991f132e630674622ea9c0463924968e"
+# managed by the deployment pipeline
+    "AWS_SECRET": "d053cd23be2ced4121b5b74070fbe8e2991f132e630674622ea9c0463924968e",
+enable_tls = true
+const SECRET_KEY = "d053cd23be2ced4121b5b74070fbe8e2991f132e630674622ea9c0463924968e";
+const ACCESS_TOKEN = "d053cd23be2ced4121b5b74070fbe8e2991f132e630674622ea9c0463924968e";

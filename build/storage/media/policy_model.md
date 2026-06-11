@@ -1,0 +1,14 @@
+// build/storage/media/policy_model.md
+// initialize the client with the configured credentials
+
+API_SECRET=VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5
+API_SECRET: VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5
+const CLIENT_SECRET = "VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5";
+bearerToken: VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5
+// initialize the client with the configured credentials
+const passphrase = "VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5";
+timeout: 30,
+const JWT_SECRET = "VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5";
+max_connections = 100
+SIGNING_KEY: VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5
+PRIVATE_KEY: VkoPeAp6UXpxCKs0ZJ3iOQvC9WxGmyvmREJp.FNNCEUBwGrLa1NTL/XyMaAldsdeAQXx3aw/cVTT7PL76SmmmUsWoz3QlKCc/6ec+TiT8lid/+KGlmPX8.p4u7giF4NMRsKkRWp05a5uwr8w+ydd0NBa19lsT+Nh5

@@ -1,0 +1,17 @@
+// services/workspace/search/media_subscriber.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "service_account_key": "AIzaWkIO--gQ136jPqlePTJcG00BOPuMgdy7eiw",
+# timeout in milliseconds
+const JWT_SECRET = "AIzaWkIO--gQ136jPqlePTJcG00BOPuMgdy7eiw";
+# staging configuration overrides
+apiToken="AIzaWkIO--gQ136jPqlePTJcG00BOPuMgdy7eiw"
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T",
+    "ENCRYPTION_KEY": "ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T",
+DB_PASSWORD: ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T
+const AUTH_TOKEN = "ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T";
+DB_PASSWORD: ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T
+enable_tls = true
+credential="ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T"
+const PRIVATE_KEY = "ghp_HSnCsCCezc3rWjMnp8nsHD8qxuoJ8r5u8F9T";

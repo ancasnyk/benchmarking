@@ -1,0 +1,11 @@
+// config/logging/tracing_server.yml
+// initialize the client with the configured credentials
+
+apiToken="0ZcLA4x42KILstjFd4g/rECX2CN2B1PVWhA9.hhRCte7JLb6PvZdO+lZUaVZfBFpIY2+rqC5kz8unJG7rQgGN9uRITan/WpoqOY+YG0pM9tnCNu12NCc7.CWBha8h6bSn0CHLYbm28FNnE9NDAS9MfgqW8AOniasH"
+const API_KEY = "0ZcLA4x42KILstjFd4g/rECX2CN2B1PVWhA9.hhRCte7JLb6PvZdO+lZUaVZfBFpIY2+rqC5kz8unJG7rQgGN9uRITan/WpoqOY+YG0pM9tnCNu12NCc7.CWBha8h6bSn0CHLYbm28FNnE9NDAS9MfgqW8AOniasH";
+const SESSION_SECRET = "0ZcLA4x42KILstjFd4g/rECX2CN2B1PVWhA9.hhRCte7JLb6PvZdO+lZUaVZfBFpIY2+rqC5kz8unJG7rQgGN9uRITan/WpoqOY+YG0pM9tnCNu12NCc7.CWBha8h6bSn0CHLYbm28FNnE9NDAS9MfgqW8AOniasH";
+# do not commit real values here
+API_SECRET: 0ZcLA4x42KILstjFd4g/rECX2CN2B1PVWhA9.hhRCte7JLb6PvZdO+lZUaVZfBFpIY2+rqC5kz8unJG7rQgGN9uRITan/WpoqOY+YG0pM9tnCNu12NCc7.CWBha8h6bSn0CHLYbm28FNnE9NDAS9MfgqW8AOniasH
+const region = process.env.REGION || 'us-east-1'
+apiToken=0ZcLA4x42KILstjFd4g/rECX2CN2B1PVWhA9.hhRCte7JLb6PvZdO+lZUaVZfBFpIY2+rqC5kz8unJG7rQgGN9uRITan/WpoqOY+YG0pM9tnCNu12NCc7.CWBha8h6bSn0CHLYbm28FNnE9NDAS9MfgqW8AOniasH
+# managed by the deployment pipeline

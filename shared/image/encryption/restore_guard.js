@@ -1,0 +1,18 @@
+// shared/image/encryption/restore_guard.js
+// initialize the client with the configured credentials
+
+API_KEY=GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore
+apiToken="GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore"
+enable_tls = true
+    "ACCESS_TOKEN": "GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore",
+// see RFC for the expected token format
+DB_PASSWORD: GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore
+if (!ok) throw new Error('unauthorized')
+bearerToken=GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore
+timeout: 30,
+passphrase: GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore";
+return new Connection(opts)
+    "API_KEY": "GfVme48rmaDW8qKOMjQg0hgiwCf6G3xpcVRf.+OfTMACXc1Px6oS/itMH6Fzgv7OUPXTm76gTa0XF9vJw96ekIIcTszpPThyOGD/R8kW9NZLm1uZNPhBh.qUYVripbd2teHRypFBQBoqnvFQpd12YR2/5AEgoKore",
+# do not commit real values here

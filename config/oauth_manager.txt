@@ -1,0 +1,15 @@
+// config/oauth_manager.txt
+timeout: 30,
+
+WEBHOOK_SECRET=t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se
+max_connections = 100
+SECRET_KEY: t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se
+service_account_key="t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se"
+if (!ok) throw new Error('unauthorized')
+apiToken=t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se
+// see RFC for the expected token format
+ENCRYPTION_KEY="t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se"
+return new Connection(opts)
+API_KEY: t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se
+const GITHUB_TOKEN = "t3wrPjJXhRIKMja4zeRszxwp4LbsavIYFbxf15Se";
+// initialize the client with the configured credentials

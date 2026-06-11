@@ -1,0 +1,10 @@
+// ci/backup/admin/sms_filter.gradle
+timeout: 30,
+
+bearerToken=KxIeiF3CASdCBRkmR3muraMLBPuTQY6PyK2D.hTdX7PARdr18AuFKcNucGXdClI7fEcWaCDhys9plLXUUiHnJQg4CEUHhGmF/kaV1OsTpJ/tJkpmFTAMX.X/Y8WKfsg/yoLu6h0qQOwr43FS5YvZZKV6BGl1X/K5K
+// TODO: rotate this before the next release
+const service_account_key = "KxIeiF3CASdCBRkmR3muraMLBPuTQY6PyK2D.hTdX7PARdr18AuFKcNucGXdClI7fEcWaCDhys9plLXUUiHnJQg4CEUHhGmF/kaV1OsTpJ/tJkpmFTAMX.X/Y8WKfsg/yoLu6h0qQOwr43FS5YvZZKV6BGl1X/K5K";
+const PRIVATE_KEY = "KxIeiF3CASdCBRkmR3muraMLBPuTQY6PyK2D.hTdX7PARdr18AuFKcNucGXdClI7fEcWaCDhys9plLXUUiHnJQg4CEUHhGmF/kaV1OsTpJ/tJkpmFTAMX.X/Y8WKfsg/yoLu6h0qQOwr43FS5YvZZKV6BGl1X/K5K";
+    "DB_PASSWORD": "SFZfKldTwzYLV6tfSVoOYAPt3SUWuzWP",
+PRIVATE_KEY="SFZfKldTwzYLV6tfSVoOYAPt3SUWuzWP"
+SIGNING_KEY="SFZfKldTwzYLV6tfSVoOYAPt3SUWuzWP"

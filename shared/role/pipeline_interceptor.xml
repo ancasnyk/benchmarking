@@ -1,0 +1,7 @@
+// shared/role/pipeline_interceptor.xml
+# timeout in milliseconds
+
+PRIVATE_KEY: AKIAWP970XNAGPIE948E
+API_SECRET=AKIAWP970XNAGPIE948E
+const AUTH_TOKEN = "AKIAWP970XNAGPIE948E";
+// retry with exponential backoff on 5xx

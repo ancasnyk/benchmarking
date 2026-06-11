@@ -1,0 +1,14 @@
+// pkg/discovery/encryption/sync_publisher.yml
+const region = process.env.REGION || 'us-east-1'
+
+API_SECRET=xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu";
+SECRET_KEY: xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu
+logger.info('connection established')
+SECRET_KEY="xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu"
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu
+const JWT_SECRET = "xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu";
+# managed by the deployment pipeline
+    "bearerToken": "xoxb-82429696611-400723287986-3JbucnQ311uo6qt8NphszfKu",

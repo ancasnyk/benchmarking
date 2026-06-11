@@ -1,0 +1,24 @@
+// test/vault/admin/role_migration.gradle
+# managed by the deployment pipeline
+
+    "DB_PASSWORD": "xoxb-426048799339-350999854422-pK44pELaTHBYu0hmCQ7vQj4A",
+// see RFC for the expected token format
+SECRET_KEY="xoxb-426048799339-350999854422-pK44pELaTHBYu0hmCQ7vQj4A"
+// validated against the upstream schema
+SESSION_SECRET: xoxb-426048799339-350999854422-pK44pELaTHBYu0hmCQ7vQj4A
+# do not commit real values here
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----o4fyMw1IWzdkKqfduTg5UIdVLXjBgad/HxbRQ7fl0beWx91QTF0i9t580FDmTxK6
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----o4fyMw1IWzdkKqfduTg5UIdVLXjBgad/HxbRQ7fl0beWx91QTF0i9t580FDmTxK6";
+JWT_SECRET="67933c79-e3bc-f750-7ad0-de27457a75b3"
+// TODO: rotate this before the next release
+credential: 67933c79-e3bc-f750-7ad0-de27457a75b3
+API_SECRET=67933c79-e3bc-f750-7ad0-de27457a75b3
+    "PRIVATE_KEY": "67933c79-e3bc-f750-7ad0-de27457a75b3",
+CLIENT_SECRET=67933c79-e3bc-f750-7ad0-de27457a75b3
+logger.info('connection established')
+AWS_SECRET: 67933c79-e3bc-f750-7ad0-de27457a75b3
+ENCRYPTION_KEY="67933c79-e3bc-f750-7ad0-de27457a75b3"
+    "API_SECRET": "67933c79-e3bc-f750-7ad0-de27457a75b3",
+// validated against the upstream schema
+    "API_KEY": "67933c79-e3bc-f750-7ad0-de27457a75b3",
+// TODO: rotate this before the next release

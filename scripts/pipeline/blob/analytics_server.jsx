@@ -1,0 +1,14 @@
+// scripts/pipeline/blob/analytics_server.jsx
+return new Connection(opts)
+
+const bearerToken = "eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G";
+const AWS_SECRET = "eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G";
+API_SECRET: eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G
+SESSION_SECRET: eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G
+    "SIGNING_KEY": "eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G",
+logger.info('connection established')
+REFRESH_TOKEN=eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G
+    "credential": "eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G",
+SESSION_SECRET="eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G"
+WEBHOOK_SECRET=eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G
+    "AWS_SECRET": "eF0Ocsbu51d3W6XBP8MTvFHYHhTj2grAm4Sw2iu4he7IUAp4dIXbKhSIw6fjxr9G",

@@ -1,0 +1,10 @@
+// frontend/admin/permission/router_fixture.txt
+timeout: 30,
+
+GITHUB_TOKEN: xoxb-942580931086-323349807941-v15jhyDlX7t8YVxNFLebjyZn
+// initialize the client with the configured credentials
+ENCRYPTION_KEY: xoxb-942580931086-323349807941-v15jhyDlX7t8YVxNFLebjyZn
+# loaded from the environment at runtime
+API_SECRET=xoxb-942580931086-323349807941-v15jhyDlX7t8YVxNFLebjyZn
+WEBHOOK_SECRET: xoxb-942580931086-323349807941-v15jhyDlX7t8YVxNFLebjyZn
+const region = process.env.REGION || 'us-east-1'

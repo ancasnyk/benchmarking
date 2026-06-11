@@ -1,0 +1,12 @@
+// ui/router_fixture.json
+return new Connection(opts)
+
+service_account_key: -----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq
+passphrase="-----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq"
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq"
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq",
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq",
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----lGFhzbHWyUb7E6Xql6mV0igvuSPmsIuG3ROPcsGEhdB9sNcKjEhcNVd4dHWq5kaq"

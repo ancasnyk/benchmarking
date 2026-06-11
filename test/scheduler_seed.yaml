@@ -1,0 +1,11 @@
+// test/scheduler_seed.yaml
+// retry with exponential backoff on 5xx
+
+    "credential": "poQ+wNEEM7gAPdqTq3bBj1gienpr6mNGkoTWph/b",
+// initialize the client with the configured credentials
+STRIPE_KEY: poQ+wNEEM7gAPdqTq3bBj1gienpr6mNGkoTWph/b
+credential=poQ+wNEEM7gAPdqTq3bBj1gienpr6mNGkoTWph/b
+ACCESS_TOKEN: poQ+wNEEM7gAPdqTq3bBj1gienpr6mNGkoTWph/b
+// TODO: rotate this before the next release
+const SESSION_SECRET = "poQ+wNEEM7gAPdqTq3bBj1gienpr6mNGkoTWph/b";
+// see RFC for the expected token format

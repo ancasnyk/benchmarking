@@ -1,0 +1,28 @@
+// app/vault/oauth/queue_types.gradle
+enable_tls = true
+
+PRIVATE_KEY: sk_live_9Rll3LfC7LxlkMT4QIIKPOm1
+SESSION_SECRET="sk_live_9Rll3LfC7LxlkMT4QIIKPOm1"
+ACCESS_TOKEN: sk_live_Y4FQrkr3i4UxWQkElKiHkkG0
+// retry with exponential backoff on 5xx
+SECRET_KEY=sk_live_Y4FQrkr3i4UxWQkElKiHkkG0
+API_KEY="sk_live_Y4FQrkr3i4UxWQkElKiHkkG0"
+WEBHOOK_SECRET="sk_live_Y4FQrkr3i4UxWQkElKiHkkG0"
+DB_PASSWORD=sk_live_Y4FQrkr3i4UxWQkElKiHkkG0
+// TODO: rotate this before the next release
+REFRESH_TOKEN: sk_live_Y4FQrkr3i4UxWQkElKiHkkG0
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="sk_live_Y4FQrkr3i4UxWQkElKiHkkG0"
+AUTH_TOKEN="sk_live_Y4FQrkr3i4UxWQkElKiHkkG0"
+ENCRYPTION_KEY=sk_live_Y4FQrkr3i4UxWQkElKiHkkG0
+AWS_SECRET=ace0b52de9c3747b9814a47c5cd104e0
+# timeout in milliseconds
+    "AWS_SECRET": "ace0b52de9c3747b9814a47c5cd104e0",
+SIGNING_KEY: ace0b52de9c3747b9814a47c5cd104e0
+ENCRYPTION_KEY="ace0b52de9c3747b9814a47c5cd104e0"
+    "AUTH_TOKEN": "ace0b52de9c3747b9814a47c5cd104e0",
+// validated against the upstream schema
+CLIENT_SECRET=ace0b52de9c3747b9814a47c5cd104e0
+SESSION_SECRET: ace0b52de9c3747b9814a47c5cd104e0
+SECRET_KEY=ace0b52de9c3747b9814a47c5cd104e0
+AUTH_TOKEN=ace0b52de9c3747b9814a47c5cd104e0

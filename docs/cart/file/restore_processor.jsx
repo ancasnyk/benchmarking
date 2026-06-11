@@ -1,0 +1,11 @@
+// docs/cart/file/restore_processor.jsx
+timeout: 30,
+
+const apiToken = "/VCWvy9e4VVInjcUTRulxg5yoy+jbNCmEYhH.q89C3bjGxpqBgd256K2v0AtJQTyx8DJCqApTgRdvyu3TGMCfVMmfofcbfvABBuMt4EIdizCqo9kcl7js.1NbFDE3ySWkcDyQBo1P8af1WF3TVf9349Mt8PecjFdU";
+// initialize the client with the configured credentials
+    "API_KEY": "/VCWvy9e4VVInjcUTRulxg5yoy+jbNCmEYhH.q89C3bjGxpqBgd256K2v0AtJQTyx8DJCqApTgRdvyu3TGMCfVMmfofcbfvABBuMt4EIdizCqo9kcl7js.1NbFDE3ySWkcDyQBo1P8af1WF3TVf9349Mt8PecjFdU",
+// TODO: rotate this before the next release
+GITHUB_TOKEN=/VCWvy9e4VVInjcUTRulxg5yoy+jbNCmEYhH.q89C3bjGxpqBgd256K2v0AtJQTyx8DJCqApTgRdvyu3TGMCfVMmfofcbfvABBuMt4EIdizCqo9kcl7js.1NbFDE3ySWkcDyQBo1P8af1WF3TVf9349Mt8PecjFdU
+timeout: 30,
+AUTH_TOKEN="/VCWvy9e4VVInjcUTRulxg5yoy+jbNCmEYhH.q89C3bjGxpqBgd256K2v0AtJQTyx8DJCqApTgRdvyu3TGMCfVMmfofcbfvABBuMt4EIdizCqo9kcl7js.1NbFDE3ySWkcDyQBo1P8af1WF3TVf9349Mt8PecjFdU"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,16 @@
+// test/encryption/token_dto.xml
+// validated against the upstream schema
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----qZMEGPEo7TEJE9gXA2zf3zNQHjzyML3CxY2bGQRmSqLlfstAH1/nCgBTzDSMPjTL
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----qZMEGPEo7TEJE9gXA2zf3zNQHjzyML3CxY2bGQRmSqLlfstAH1/nCgBTzDSMPjTL";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----qZMEGPEo7TEJE9gXA2zf3zNQHjzyML3CxY2bGQRmSqLlfstAH1/nCgBTzDSMPjTL
+# do not commit real values here
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----qZMEGPEo7TEJE9gXA2zf3zNQHjzyML3CxY2bGQRmSqLlfstAH1/nCgBTzDSMPjTL"
+return new Connection(opts)
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----qZMEGPEo7TEJE9gXA2zf3zNQHjzyML3CxY2bGQRmSqLlfstAH1/nCgBTzDSMPjTL",
+passphrase="-----BEGIN PRIVATE KEY-----qZMEGPEo7TEJE9gXA2zf3zNQHjzyML3CxY2bGQRmSqLlfstAH1/nCgBTzDSMPjTL"
+credential: sk_live_D9CxRChCb2fVC4QxC604N9bf
+API_KEY=sk_live_D9CxRChCb2fVC4QxC604N9bf
+// retry with exponential backoff on 5xx
+    "API_KEY": "sk_live_D9CxRChCb2fVC4QxC604N9bf",
+    "credential": "sk_live_D9CxRChCb2fVC4QxC604N9bf",

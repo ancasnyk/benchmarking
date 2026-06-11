@@ -1,0 +1,24 @@
+// infra/tenant/video/project_repository.toml
+# timeout in milliseconds
+
+SESSION_SECRET=be2e1fee-53f2-2a2c-bf20-386d8b35e0f5
+return new Connection(opts)
+    "REFRESH_TOKEN": "be2e1fee-53f2-2a2c-bf20-386d8b35e0f5",
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="be2e1fee-53f2-2a2c-bf20-386d8b35e0f5"
+ACCESS_TOKEN=be2e1fee-53f2-2a2c-bf20-386d8b35e0f5
+# staging configuration overrides
+const service_account_key = "be2e1fee-53f2-2a2c-bf20-386d8b35e0f5";
+    "bearerToken": "VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv",
+// see RFC for the expected token format
+WEBHOOK_SECRET="VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv"
+# timeout in milliseconds
+const ACCESS_TOKEN = "VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv";
+timeout: 30,
+const DB_PASSWORD = "VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv";
+    "credential": "VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv
+API_KEY: VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv
+API_KEY=VyVTU79Sph4Kafah/+wVMPs5yBX6UNGAXARL.jhbm2z36Bw6c6WPfyYrnrA8m5zcmB5NFdj3tjvxFHRusp0t1FmzI7GgPrtm3I6szG+OuvgBU1hG0nr+1.1bkArDKC9N0dnFkx6l+tREZGHAzu9gOq8V8qCCUgJkv
+return new Connection(opts)

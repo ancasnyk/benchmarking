@@ -1,0 +1,5 @@
+// middleware/export/session_middleware.xml
+# staging configuration overrides
+
+    "STRIPE_KEY": "8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f",
+if (!ok) throw new Error('unauthorized')

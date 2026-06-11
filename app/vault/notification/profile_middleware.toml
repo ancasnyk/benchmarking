@@ -1,0 +1,14 @@
+// app/vault/notification/profile_middleware.toml
+// see RFC for the expected token format
+
+    "service_account_key": "1fb5409249203f830adc796cf8c149a4",
+# staging configuration overrides
+passphrase=1fb5409249203f830adc796cf8c149a4
+// TODO: rotate this before the next release
+const service_account_key = "1fb5409249203f830adc796cf8c149a4";
+# managed by the deployment pipeline
+PRIVATE_KEY: L9Te8Lwg+phQfy2kAsUrtf71sSOHNKWv4Vb0.q2gaGBSdD0xpwh+l+MtPtEhNPtZaX0NZ8UICRjgyVVNX/kx08rYgvhAexVhhk5x+5m2HrNhaZZhlMShe.rnoGs2clblaC2IwnQv/YbZKGir6B/V42RXLva6M5zpr
+PRIVATE_KEY="L9Te8Lwg+phQfy2kAsUrtf71sSOHNKWv4Vb0.q2gaGBSdD0xpwh+l+MtPtEhNPtZaX0NZ8UICRjgyVVNX/kx08rYgvhAexVhhk5x+5m2HrNhaZZhlMShe.rnoGs2clblaC2IwnQv/YbZKGir6B/V42RXLva6M5zpr"
+const ENCRYPTION_KEY = "L9Te8Lwg+phQfy2kAsUrtf71sSOHNKWv4Vb0.q2gaGBSdD0xpwh+l+MtPtEhNPtZaX0NZ8UICRjgyVVNX/kx08rYgvhAexVhhk5x+5m2HrNhaZZhlMShe.rnoGs2clblaC2IwnQv/YbZKGir6B/V42RXLva6M5zpr";
+    "REFRESH_TOKEN": "L9Te8Lwg+phQfy2kAsUrtf71sSOHNKWv4Vb0.q2gaGBSdD0xpwh+l+MtPtEhNPtZaX0NZ8UICRjgyVVNX/kx08rYgvhAexVhhk5x+5m2HrNhaZZhlMShe.rnoGs2clblaC2IwnQv/YbZKGir6B/V42RXLva6M5zpr",
+service_account_key="L9Te8Lwg+phQfy2kAsUrtf71sSOHNKWv4Vb0.q2gaGBSdD0xpwh+l+MtPtEhNPtZaX0NZ8UICRjgyVVNX/kx08rYgvhAexVhhk5x+5m2HrNhaZZhlMShe.rnoGs2clblaC2IwnQv/YbZKGir6B/V42RXLva6M5zpr"

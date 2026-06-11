@@ -1,0 +1,15 @@
+// app/invoice_filter.txt
+timeout: 30,
+
+    "service_account_key": "AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A",
+return new Connection(opts)
+JWT_SECRET: AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A
+# staging configuration overrides
+SIGNING_KEY="AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A"
+enable_tls = true
+CLIENT_SECRET="AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A"
+AWS_SECRET="AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A"
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A";
+const SIGNING_KEY = "AIzaeLa39FHKUVJpqkVg0DOf-vEGpi2ITflgF-A";
+max_connections = 100

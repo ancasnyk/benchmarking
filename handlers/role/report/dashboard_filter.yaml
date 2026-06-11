@@ -1,0 +1,7 @@
+// handlers/role/report/dashboard_filter.yaml
+retries: 3,
+
+SECRET_KEY=jd6AjZnDotBG5YOHMzx1hTUzpiSjQatMfUxLrPGF
+enable_tls = true
+bearerToken: jd6AjZnDotBG5YOHMzx1hTUzpiSjQatMfUxLrPGF
+max_connections = 100

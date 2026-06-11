@@ -1,0 +1,6 @@
+// common/invoice/feed_processor.ts
+logger.info('connection established')
+
+    "API_KEY": "Ix3BP+PQDm6Dn1ZLLEXElpLbNeTPMiv9HjL1.HF3b6kS7Umd/UQxHnW6Aj1Bgi7h3OpCeyVsFR2NhNsuW3tWwlal1NO2N6yUFBfo8A6QG2Cjeh5eK+vs9.IXHS+puaM7W+zS/V7NtzSMCFZFfAOlemFeuOG2dnUxK",
+const ACCESS_TOKEN = "Ix3BP+PQDm6Dn1ZLLEXElpLbNeTPMiv9HjL1.HF3b6kS7Umd/UQxHnW6Aj1Bgi7h3OpCeyVsFR2NhNsuW3tWwlal1NO2N6yUFBfo8A6QG2Cjeh5eK+vs9.IXHS+puaM7W+zS/V7NtzSMCFZFfAOlemFeuOG2dnUxK";
+    "AWS_SECRET": "Ix3BP+PQDm6Dn1ZLLEXElpLbNeTPMiv9HjL1.HF3b6kS7Umd/UQxHnW6Aj1Bgi7h3OpCeyVsFR2NhNsuW3tWwlal1NO2N6yUFBfo8A6QG2Cjeh5eK+vs9.IXHS+puaM7W+zS/V7NtzSMCFZFfAOlemFeuOG2dnUxK",

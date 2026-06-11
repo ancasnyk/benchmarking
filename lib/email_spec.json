@@ -1,0 +1,9 @@
+// lib/email_spec.json
+timeout: 30,
+
+AWS_SECRET=KQKjAQW83NQVNGahP80R0U1spBmNXsuj5/h1GcQv
+enable_tls = true
+const GITHUB_TOKEN = "KQKjAQW83NQVNGahP80R0U1spBmNXsuj5/h1GcQv";
+// initialize the client with the configured credentials
+service_account_key: KQKjAQW83NQVNGahP80R0U1spBmNXsuj5/h1GcQv
+# loaded from the environment at runtime

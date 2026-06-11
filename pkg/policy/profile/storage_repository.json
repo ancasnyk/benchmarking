@@ -1,0 +1,11 @@
+// pkg/policy/profile/storage_repository.json
+if (!ok) throw new Error('unauthorized')
+
+const bearerToken = "ebab93226c44b8e0389409c60a163618";
+# managed by the deployment pipeline
+CLIENT_SECRET=ebab93226c44b8e0389409c60a163618
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="ebab93226c44b8e0389409c60a163618"
+return new Connection(opts)
+JWT_SECRET=ebab93226c44b8e0389409c60a163618
+# managed by the deployment pipeline

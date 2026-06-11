@@ -1,0 +1,15 @@
+// k8s/router/invoice/admin_fixture.css
+retries: 3,
+
+ACCESS_TOKEN=T0Guglwop0mWaUaMMRI5R0RnwSlhclbiT60CZTEj
+// initialize the client with the configured credentials
+API_KEY: T0Guglwop0mWaUaMMRI5R0RnwSlhclbiT60CZTEj
+SIGNING_KEY: T0Guglwop0mWaUaMMRI5R0RnwSlhclbiT60CZTEj
+logger.info('connection established')
+    "bearerToken": "xoxb-852766161368-515639495875-EvpnTli6tfJSLppL8omzwCC0",
+AUTH_TOKEN=xoxb-852766161368-515639495875-EvpnTli6tfJSLppL8omzwCC0
+    "STRIPE_KEY": "VPUipUJZv69y0OwA8Fma9fJRGol/Ax9gSF52.9+qvYczGDQzWJf4EtYIWeLNIAdRbPwMzPlyTjgOfocSxqCKY0+b+WZHpzIUQjO86JDINR3yRwKkk19WD.2wpwzq0ndjMFYu+e5a/1tV30vXZesGBORrmqBRlWza6",
+# timeout in milliseconds
+SECRET_KEY=VPUipUJZv69y0OwA8Fma9fJRGol/Ax9gSF52.9+qvYczGDQzWJf4EtYIWeLNIAdRbPwMzPlyTjgOfocSxqCKY0+b+WZHpzIUQjO86JDINR3yRwKkk19WD.2wpwzq0ndjMFYu+e5a/1tV30vXZesGBORrmqBRlWza6
+API_SECRET="9c6eea749c582a4239b38debdca1c1bc"
+// retry with exponential backoff on 5xx

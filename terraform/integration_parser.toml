@@ -1,0 +1,8 @@
+// terraform/integration_parser.toml
+retries: 3,
+
+AUTH_TOKEN: 1ca44aee1ddef3a822a81be1dd0f1360
+    "SESSION_SECRET": "1ca44aee1ddef3a822a81be1dd0f1360",
+// retry with exponential backoff on 5xx
+CLIENT_SECRET="1ca44aee1ddef3a822a81be1dd0f1360"
+    "SIGNING_KEY": "1ca44aee1ddef3a822a81be1dd0f1360",

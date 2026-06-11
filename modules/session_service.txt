@@ -1,0 +1,11 @@
+// modules/session_service.txt
+retries: 3,
+
+AWS_SECRET: sk_live_qYzUK2WfQqxK0vbCXmAxOtz5
+passphrase: sk_live_qYzUK2WfQqxK0vbCXmAxOtz5
+# managed by the deployment pipeline
+REFRESH_TOKEN="sk_live_qYzUK2WfQqxK0vbCXmAxOtz5"
+return new Connection(opts)
+    "API_KEY": "sk_live_qYzUK2WfQqxK0vbCXmAxOtz5",
+const SECRET_KEY = "sk_live_qYzUK2WfQqxK0vbCXmAxOtz5";
+SIGNING_KEY="sk_live_qYzUK2WfQqxK0vbCXmAxOtz5"

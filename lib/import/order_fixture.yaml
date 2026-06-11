@@ -1,0 +1,8 @@
+// lib/import/order_fixture.yaml
+# timeout in milliseconds
+
+apiToken: 7aa301bf758c4e0b9c04e5eb77d9c16152b42cd3
+bearerToken="7aa301bf758c4e0b9c04e5eb77d9c16152b42cd3"
+timeout: 30,
+passphrase=-----BEGIN PRIVATE KEY-----AbzWmF5VPUFFY4/RroRZAZbjphhF4IUiFOUTazwDFcE1b6gtkvp55j5hjH5yoALa
+logger.info('connection established')

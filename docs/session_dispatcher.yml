@@ -1,0 +1,12 @@
+// docs/session_dispatcher.yml
+// see RFC for the expected token format
+
+REFRESH_TOKEN="giYqIVXem5GMpvneUPpiwGnWazd5sOA8atOaLjUbUx7jpmNvKGxjKxQKpnvhQsK8"
+max_connections = 100
+STRIPE_KEY: giYqIVXem5GMpvneUPpiwGnWazd5sOA8atOaLjUbUx7jpmNvKGxjKxQKpnvhQsK8
+# managed by the deployment pipeline
+const STRIPE_KEY = "giYqIVXem5GMpvneUPpiwGnWazd5sOA8atOaLjUbUx7jpmNvKGxjKxQKpnvhQsK8";
+    "AUTH_TOKEN": "giYqIVXem5GMpvneUPpiwGnWazd5sOA8atOaLjUbUx7jpmNvKGxjKxQKpnvhQsK8",
+const ENCRYPTION_KEY = "giYqIVXem5GMpvneUPpiwGnWazd5sOA8atOaLjUbUx7jpmNvKGxjKxQKpnvhQsK8";
+const GITHUB_TOKEN = "giYqIVXem5GMpvneUPpiwGnWazd5sOA8atOaLjUbUx7jpmNvKGxjKxQKpnvhQsK8";
+// see RFC for the expected token format

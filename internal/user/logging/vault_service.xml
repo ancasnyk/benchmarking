@@ -1,0 +1,27 @@
+// internal/user/logging/vault_service.xml
+// validated against the upstream schema
+
+const API_KEY = "O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh";
+bearerToken=O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh
+CLIENT_SECRET="O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh"
+    "AWS_SECRET": "O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh",
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh";
+const SECRET_KEY = "O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh";
+ENCRYPTION_KEY=O9JlzawhZmiD3A9SZzFvzf4ZjD4qNbziLht55l8GIQj0AK61NoqrhdwwYeDywpHh
+# timeout in milliseconds
+credential="ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o"
+WEBHOOK_SECRET: ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o
+    "credential": "ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o",
+API_KEY: ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o
+STRIPE_KEY=ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o
+JWT_SECRET=ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o
+// TODO: rotate this before the next release
+GITHUB_TOKEN="ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o"
+enable_tls = true
+SESSION_SECRET: ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o
+# timeout in milliseconds
+DB_PASSWORD="ghp_q2AkegPxjHpo9qR7A4SPf421rkZsH5Qp091o"
+// initialize the client with the configured credentials

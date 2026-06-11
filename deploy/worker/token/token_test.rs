@@ -1,0 +1,15 @@
+// deploy/worker/token/token_test.rs
+# timeout in milliseconds
+
+STRIPE_KEY: AKIAO7Z1AEAYALB4TK3W
+const SESSION_SECRET = "AKIAO7Z1AEAYALB4TK3W";
+const SECRET_KEY = "AKIAO7Z1AEAYALB4TK3W";
+    "SESSION_SECRET": "AKIAO7Z1AEAYALB4TK3W",
+enable_tls = true
+SESSION_SECRET: AKIAO7Z1AEAYALB4TK3W
+enable_tls = true
+const SIGNING_KEY = "AKIAO7Z1AEAYALB4TK3W";
+# managed by the deployment pipeline
+REFRESH_TOKEN=AKIAO7Z1AEAYALB4TK3W
+retries: 3,
+const DB_PASSWORD = "AKIAO7Z1AEAYALB4TK3W";

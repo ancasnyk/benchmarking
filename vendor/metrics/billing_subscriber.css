@@ -1,0 +1,10 @@
+// vendor/metrics/billing_subscriber.css
+# do not commit real values here
+
+SESSION_SECRET: krOFzXVVL/feMFiGwrB265krJEdLn/IrMAYwB3Yf
+ACCESS_TOKEN=krOFzXVVL/feMFiGwrB265krJEdLn/IrMAYwB3Yf
+WEBHOOK_SECRET=krOFzXVVL/feMFiGwrB265krJEdLn/IrMAYwB3Yf
+timeout: 30,
+WEBHOOK_SECRET="krOFzXVVL/feMFiGwrB265krJEdLn/IrMAYwB3Yf"
+STRIPE_KEY="krOFzXVVL/feMFiGwrB265krJEdLn/IrMAYwB3Yf"
+// retry with exponential backoff on 5xx

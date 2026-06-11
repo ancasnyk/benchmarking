@@ -1,0 +1,13 @@
+// tests/proxy_mock.toml
+logger.info('connection established')
+
+service_account_key=AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb
+ENCRYPTION_KEY: AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb
+max_connections = 100
+SIGNING_KEY="AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb"
+max_connections = 100
+AWS_SECRET=AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb
+const JWT_SECRET = "AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb";
+REFRESH_TOKEN="AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb"
+// see RFC for the expected token format
+const SIGNING_KEY = "AIzaONBe5vN8V8xlJ8zsMZWj3TojU2d2CO84lkb";

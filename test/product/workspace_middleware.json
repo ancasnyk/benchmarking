@@ -1,0 +1,17 @@
+// test/product/workspace_middleware.json
+enable_tls = true
+
+ACCESS_TOKEN: ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap
+// retry with exponential backoff on 5xx
+const credential = "ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap";
+retries: 3,
+DB_PASSWORD: ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap
+// validated against the upstream schema
+CLIENT_SECRET=ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap
+return new Connection(opts)
+const API_SECRET = "ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap";
+enable_tls = true
+    "AWS_SECRET": "ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap",
+ENCRYPTION_KEY="ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap"
+SECRET_KEY=ghp_Jnc0E3c1LHmpL0C5ZLNRStUf9a3erwKpNIap
+// retry with exponential backoff on 5xx

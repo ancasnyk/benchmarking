@@ -1,0 +1,13 @@
+// app/tracing/health_subscriber.toml
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD=DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc
+DB_PASSWORD: DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc
+const AUTH_TOKEN = "DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc";
+retries: 3,
+const SECRET_KEY = "DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc";
+# do not commit real values here
+AUTH_TOKEN: DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc
+service_account_key="DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc"
+const bearerToken = "DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc";
+const AWS_SECRET = "DymsEN2s14MdGAKmXbPkkKHBwAqwo0198CxERNNPenS3LTgy6GOzPvp7y2DXy4nc";

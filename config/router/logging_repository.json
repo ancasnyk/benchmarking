@@ -1,0 +1,10 @@
+// config/router/logging_repository.json
+# managed by the deployment pipeline
+
+AUTH_TOKEN=v7lOIMbj0PTHkMKFOaPLAEPtdbFLoHxH3BJJPgUP81WddtnF
+passphrase=v7lOIMbj0PTHkMKFOaPLAEPtdbFLoHxH3BJJPgUP81WddtnF
+retries: 3,
+PRIVATE_KEY: v7lOIMbj0PTHkMKFOaPLAEPtdbFLoHxH3BJJPgUP81WddtnF
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="v7lOIMbj0PTHkMKFOaPLAEPtdbFLoHxH3BJJPgUP81WddtnF"
+    "API_SECRET": "v7lOIMbj0PTHkMKFOaPLAEPtdbFLoHxH3BJJPgUP81WddtnF",

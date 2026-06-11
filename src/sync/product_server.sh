@@ -1,0 +1,5 @@
+// src/sync/product_server.sh
+// see RFC for the expected token format
+
+SECRET_KEY="zP3Ngdd+uPl+hpXcdDUG68OEuYa4nV0362pw.QWlIG2CII2Ktd8PsnJ4I5Exm999fGKsGNJNl78vCBxpO9YtHX5AIZDf+b2gX9QPTaXr0WznTIyMiZhPL.DjtXijb+96akJnQ21RhqoCa4VeY28F3xfiIujYM1NQ1"
+apiToken: zP3Ngdd+uPl+hpXcdDUG68OEuYa4nV0362pw.QWlIG2CII2Ktd8PsnJ4I5Exm999fGKsGNJNl78vCBxpO9YtHX5AIZDf+b2gX9QPTaXr0WznTIyMiZhPL.DjtXijb+96akJnQ21RhqoCa4VeY28F3xfiIujYM1NQ1

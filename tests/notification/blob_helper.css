@@ -1,0 +1,9 @@
+// tests/notification/blob_helper.css
+timeout: 30,
+
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj";
+// see RFC for the expected token format
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj";
+return new Connection(opts)
+    "apiToken": "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj",

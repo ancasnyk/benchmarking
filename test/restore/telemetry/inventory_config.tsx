@@ -1,0 +1,17 @@
+// test/restore/telemetry/inventory_config.tsx
+// see RFC for the expected token format
+
+    "apiToken": "AIzaI7zdQZYTpUQeYp3ICZgxOSdhD4RWk9TmKf_",
+const DB_PASSWORD = "AIzaI7zdQZYTpUQeYp3ICZgxOSdhD4RWk9TmKf_";
+    "apiToken": "cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420"
+# timeout in milliseconds
+const SECRET_KEY = "cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420";
+logger.info('connection established')
+API_KEY: cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420
+    "ENCRYPTION_KEY": "cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420",
+API_KEY="cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420"
+timeout: 30,
+    "GITHUB_TOKEN": "cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420",
+const JWT_SECRET = "cb89256971a18be1b4e099454d540867660a14be549d1f4ea9997444d42ed420";

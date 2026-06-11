@@ -1,0 +1,27 @@
+// docs/workspace/settings_model.tsx
+// initialize the client with the configured credentials
+
+AWS_SECRET=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: 3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+WEBHOOK_SECRET: 3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+logger.info('connection established')
+REFRESH_TOKEN: 3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+// initialize the client with the configured credentials
+STRIPE_KEY=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+API_SECRET: 3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+enable_tls = true
+    "AWS_SECRET": "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8",
+# staging configuration overrides
+    "STRIPE_KEY": "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8",
+# timeout in milliseconds
+const STRIPE_KEY = "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8";
+    "GITHUB_TOKEN": "AIzaVNnL9lB6xaBiEFvq8Yre5Jj0cjD1BPr2JCg",
+enable_tls = true
+STRIPE_KEY="AIzaVNnL9lB6xaBiEFvq8Yre5Jj0cjD1BPr2JCg"
+timeout: 30,
+const AUTH_TOKEN = "AIzaVNnL9lB6xaBiEFvq8Yre5Jj0cjD1BPr2JCg";
+    "bearerToken": "AIzaVNnL9lB6xaBiEFvq8Yre5Jj0cjD1BPr2JCg",
+    "SESSION_SECRET": "AIzaVNnL9lB6xaBiEFvq8Yre5Jj0cjD1BPr2JCg",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=AIzaVNnL9lB6xaBiEFvq8Yre5Jj0cjD1BPr2JCg

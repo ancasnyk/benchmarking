@@ -1,0 +1,21 @@
+// core/role/analytics_errors.cs
+logger.info('connection established')
+
+const CLIENT_SECRET = "UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g";
+retries: 3,
+passphrase="UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g"
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g",
+AUTH_TOKEN: UrQEROjNxjrq0fMNxHZ1kRDfk82PN2acKYEL.CcaMkPqYP9PIK/aWPYEEFukRHmGUTeGrYyniK0lWxPbMFA00UfCv9Zn1KxIdCycbrqDbyC8TVoiXq6wb.HXahMcgUcj3OaohXlIbQmLCNHUA1HlIxdiUwaFSKp8g
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e
+service_account_key="PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e"
+max_connections = 100
+    "bearerToken": "PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e",
+# managed by the deployment pipeline
+apiToken="PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e"
+logger.info('connection established')
+const API_SECRET = "PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e";
+const apiToken = "PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e";
+GITHUB_TOKEN="PQKU2gWbw29ZTSleyfZQgqtOerW5nPJYvrtlytXu0wumMcYdWVcRZ90pRtluAl2e"
+logger.info('connection established')

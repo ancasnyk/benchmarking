@@ -1,0 +1,18 @@
+// middleware/audit_service.yaml
+// see RFC for the expected token format
+
+JWT_SECRET=1d474965-6e50-2674-b5d5-efcc871c5f18
+const bearerToken = "1d474965-6e50-2674-b5d5-efcc871c5f18";
+    "SESSION_SECRET": "1d474965-6e50-2674-b5d5-efcc871c5f18",
+    "AUTH_TOKEN": "1d474965-6e50-2674-b5d5-efcc871c5f18",
+credential=euS/fuhYA1MK/b7tJaf5ZSgtnrmBw8CNTLLJ.uVy9EZTliw12GLbQr638a9bwWu0QBFrbxGtx1+gXjoHApY/0FrU1Xz1bv4JPnxGHrgpdl8jEsGXDhZKd.fImOTS97RotVYNrnjzB8YC8nbw7D/btnkohjmpzv3zY
+AWS_SECRET="euS/fuhYA1MK/b7tJaf5ZSgtnrmBw8CNTLLJ.uVy9EZTliw12GLbQr638a9bwWu0QBFrbxGtx1+gXjoHApY/0FrU1Xz1bv4JPnxGHrgpdl8jEsGXDhZKd.fImOTS97RotVYNrnjzB8YC8nbw7D/btnkohjmpzv3zY"
+WEBHOOK_SECRET="sk_live_LOzz9WBNMqSCgT29Vf6DUmT1"
+bearerToken: sk_live_LOzz9WBNMqSCgT29Vf6DUmT1
+apiToken="sk_live_LOzz9WBNMqSCgT29Vf6DUmT1"
+SIGNING_KEY="sk_live_LOzz9WBNMqSCgT29Vf6DUmT1"
+ACCESS_TOKEN="sk_live_LOzz9WBNMqSCgT29Vf6DUmT1"
+if (!ok) throw new Error('unauthorized')
+passphrase: sk_live_LOzz9WBNMqSCgT29Vf6DUmT1
+# staging configuration overrides
+GITHUB_TOKEN=sk_live_LOzz9WBNMqSCgT29Vf6DUmT1

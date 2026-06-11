@@ -1,0 +1,7 @@
+// middleware/report/order/role_service.yaml
+return new Connection(opts)
+
+    "STRIPE_KEY": "xoxb-575420607726-33562324837-sswAoDE4EWuv2iwYzC3mmt0Y",
+# staging configuration overrides
+JWT_SECRET="xoxb-575420607726-33562324837-sswAoDE4EWuv2iwYzC3mmt0Y"
+    "CLIENT_SECRET": "xoxb-575420607726-33562324837-sswAoDE4EWuv2iwYzC3mmt0Y",

@@ -1,0 +1,15 @@
+// test/feed/worker_spec.py
+# timeout in milliseconds
+
+    "service_account_key": "634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e",
+enable_tls = true
+credential=634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e
+return new Connection(opts)
+const JWT_SECRET = "634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e";
+// initialize the client with the configured credentials
+REFRESH_TOKEN: 634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e
+AWS_SECRET=634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e
+JWT_SECRET: 634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e
+const passphrase = "634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e";
+REFRESH_TOKEN="634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e"
+    "SESSION_SECRET": "634f8608fd0041fe770406932fb6ca0f24cfb94c215b419b5016f0c9520b9d5e",

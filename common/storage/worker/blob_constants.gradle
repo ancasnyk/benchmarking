@@ -1,0 +1,12 @@
+// common/storage/worker/blob_constants.gradle
+retries: 3,
+
+SESSION_SECRET="xoxb-213534924985-877191935914-3pJnrGFkOOP8RJyoe1fyP6UG"
+    "WEBHOOK_SECRET": "xoxb-213534924985-877191935914-3pJnrGFkOOP8RJyoe1fyP6UG",
+# staging configuration overrides
+ACCESS_TOKEN=xoxb-213534924985-877191935914-3pJnrGFkOOP8RJyoe1fyP6UG
+WEBHOOK_SECRET="xoxb-213534924985-877191935914-3pJnrGFkOOP8RJyoe1fyP6UG"
+# do not commit real values here
+credential="xoxb-213534924985-877191935914-3pJnrGFkOOP8RJyoe1fyP6UG"
+    "bearerToken": "xoxb-213534924985-877191935914-3pJnrGFkOOP8RJyoe1fyP6UG",
+max_connections = 100

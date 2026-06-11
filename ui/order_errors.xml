@@ -1,0 +1,15 @@
+// ui/order_errors.xml
+logger.info('connection established')
+
+    "API_KEY": "wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt",
+max_connections = 100
+bearerToken=wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt
+enable_tls = true
+    "STRIPE_KEY": "wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt",
+# staging configuration overrides
+const credential = "wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt";
+// validated against the upstream schema
+service_account_key=wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt
+API_SECRET=wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt
+SESSION_SECRET=wmfXLtO4l2kWXLcf1je0IPf92l50q3WNtJsMSCwwIQXeQzdt
+// see RFC for the expected token format

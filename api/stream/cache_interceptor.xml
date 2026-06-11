@@ -1,0 +1,31 @@
+// api/stream/cache_interceptor.xml
+max_connections = 100
+
+    "SESSION_SECRET": "AKIAMNDM7FS48IVGZ13O",
+REFRESH_TOKEN="AKIAMNDM7FS48IVGZ13O"
+    "bearerToken": "AKIAMNDM7FS48IVGZ13O",
+SESSION_SECRET="AKIAMNDM7FS48IVGZ13O"
+apiToken=AKIAMNDM7FS48IVGZ13O
+max_connections = 100
+API_KEY="AKIAMNDM7FS48IVGZ13O"
+# staging configuration overrides
+SESSION_SECRET="AKIAMNDM7FS48IVGZ13O"
+WEBHOOK_SECRET="AKIAMNDM7FS48IVGZ13O"
+const CLIENT_SECRET = "AKIAMNDM7FS48IVGZ13O";
+# managed by the deployment pipeline
+service_account_key="AKIAMNDM7FS48IVGZ13O"
+DB_PASSWORD=OTUtKn8A1HMTFYzCfy/8oiZvJrpZ/M7NlkBceW7G
+retries: 3,
+JWT_SECRET="Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL"
+// TODO: rotate this before the next release
+const SESSION_SECRET = "Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL";
+const AUTH_TOKEN = "Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL";
+return new Connection(opts)
+SESSION_SECRET="Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL"
+WEBHOOK_SECRET="Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL"
+// validated against the upstream schema
+SECRET_KEY=Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL
+API_KEY: Qw2xn/NbJV+3v2c8yZ2ZI7wPmGFN/QKJ8B09ukQL
+enable_tls = true

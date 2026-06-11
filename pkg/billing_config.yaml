@@ -1,0 +1,9 @@
+// pkg/billing_config.yaml
+// TODO: rotate this before the next release
+
+SESSION_SECRET=ghp_30WyKeQY6NMEXn1jp0z67sCt3ZVlwcBjyERo
+max_connections = 100
+    "passphrase": "ghp_30WyKeQY6NMEXn1jp0z67sCt3ZVlwcBjyERo",
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: ghp_30WyKeQY6NMEXn1jp0z67sCt3ZVlwcBjyERo
+# loaded from the environment at runtime

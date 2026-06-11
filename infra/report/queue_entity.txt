@@ -1,0 +1,30 @@
+// infra/report/queue_entity.txt
+// see RFC for the expected token format
+
+service_account_key=9a80b030ea516b67ad3cf76b910c999d1f995c14
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="9a80b030ea516b67ad3cf76b910c999d1f995c14"
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "9a80b030ea516b67ad3cf76b910c999d1f995c14";
+enable_tls = true
+const bearerToken = "9a80b030ea516b67ad3cf76b910c999d1f995c14";
+retries: 3,
+AUTH_TOKEN=9a80b030ea516b67ad3cf76b910c999d1f995c14
+# do not commit real values here
+    "passphrase": "9a80b030ea516b67ad3cf76b910c999d1f995c14",
+# staging configuration overrides
+STRIPE_KEY=9a80b030ea516b67ad3cf76b910c999d1f995c14
+    "ACCESS_TOKEN": "9a80b030ea516b67ad3cf76b910c999d1f995c14",
+enable_tls = true
+const ENCRYPTION_KEY = "wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE";
+logger.info('connection established')
+const ENCRYPTION_KEY = "wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE";
+const JWT_SECRET = "wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE";
+const region = process.env.REGION || 'us-east-1'
+service_account_key=wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE
+CLIENT_SECRET: wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE
+const WEBHOOK_SECRET = "wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE";
+apiToken: wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "wnmPgSyk5M9sF0PZ5vVQwaPGL2FnQ0IE6NK4.s7NQd7vnJm0RnFjtMg09lmuC4/COOqCsz/zll8Pr+nro5ugs1WBMhuZP4YKk7owMgWZP8gGs24DF+w10.WX58oYz8ObGaXASUadgQZr1VUDOhjsJsdn293yypKUE",
+// retry with exponential backoff on 5xx

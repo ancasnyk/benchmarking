@@ -1,0 +1,20 @@
+// internal/token/media/order_listener.sql
+// validated against the upstream schema
+
+API_KEY=LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO
+JWT_SECRET: LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO
+if (!ok) throw new Error('unauthorized')
+bearerToken="LkhU9s4D4wzFmzxvM0bP24vLLbAiQiac4+NYX+qO"
+SIGNING_KEY: xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds
+const SESSION_SECRET = "xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds";
+logger.info('connection established')
+    "GITHUB_TOKEN": "xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds",
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds",
+SESSION_SECRET=xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds
+return new Connection(opts)
+AWS_SECRET="xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds"
+const WEBHOOK_SECRET = "xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds";
+enable_tls = true
+JWT_SECRET: xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds
+WEBHOOK_SECRET=xoxb-170605762288-996971637130-NYxhR6R9UAv8MwJ53IIxe1Ds

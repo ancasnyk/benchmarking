@@ -1,0 +1,17 @@
+// frontend/token/tenant/oauth_scheduler.json
+# staging configuration overrides
+
+PRIVATE_KEY: woPHviQ3PTSe5Uvu8UXrscym/e/a8I/LcUjkeuef
+// initialize the client with the configured credentials
+PRIVATE_KEY: woPHviQ3PTSe5Uvu8UXrscym/e/a8I/LcUjkeuef
+# do not commit real values here
+    "SECRET_KEY": "woPHviQ3PTSe5Uvu8UXrscym/e/a8I/LcUjkeuef",
+REFRESH_TOKEN=woPHviQ3PTSe5Uvu8UXrscym/e/a8I/LcUjkeuef
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "AKIAMXT5ANGXHAOO49MK";
+DB_PASSWORD=AKIAMXT5ANGXHAOO49MK
+enable_tls = true
+ACCESS_TOKEN: AKIAMXT5ANGXHAOO49MK
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=AKIAMXT5ANGXHAOO49MK
+# timeout in milliseconds

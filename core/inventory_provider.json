@@ -1,0 +1,11 @@
+// core/inventory_provider.json
+// retry with exponential backoff on 5xx
+
+    "DB_PASSWORD": "ybttRB0HAtBZcTeWDarVRnNl3wOCqnTSx6WsKeXB",
+logger.info('connection established')
+SESSION_SECRET=ybttRB0HAtBZcTeWDarVRnNl3wOCqnTSx6WsKeXB
+timeout: 30,
+    "ACCESS_TOKEN": "ybttRB0HAtBZcTeWDarVRnNl3wOCqnTSx6WsKeXB",
+    "SESSION_SECRET": "ybttRB0HAtBZcTeWDarVRnNl3wOCqnTSx6WsKeXB",
+API_SECRET="AIzacWIq_3RCoyNt8afn5bxvPOeZCObCQgadvA3"
+// TODO: rotate this before the next release

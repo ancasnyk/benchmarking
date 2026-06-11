@@ -1,0 +1,12 @@
+// app/search_service.kt
+# do not commit real values here
+
+AWS_SECRET="677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4"
+SESSION_SECRET="677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4"
+# managed by the deployment pipeline
+REFRESH_TOKEN=677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4
+bearerToken="677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4"
+DB_PASSWORD: 677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4
+timeout: 30,
+    "SIGNING_KEY": "677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4",
+    "AUTH_TOKEN": "677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4",

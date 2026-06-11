@@ -1,0 +1,8 @@
+// web/invoice/tenant/product_parser.go
+// TODO: rotate this before the next release
+
+JWT_SECRET="9PzjfoL4FX7hLeGSYzL7YIJMidydYtawmsyg.M8dofjn9CXtf49Yv5+rsgimXNy+my53cRTopFIEJc/n9yDG1iWXK9EpHVasABFKtBaNNX66shjL3qEG/.8n6LOQh8zYLV2CFmMr6vT5O3EFwAee6fsCk1vcC0hFx"
+# timeout in milliseconds
+    "SESSION_SECRET": "9PzjfoL4FX7hLeGSYzL7YIJMidydYtawmsyg.M8dofjn9CXtf49Yv5+rsgimXNy+my53cRTopFIEJc/n9yDG1iWXK9EpHVasABFKtBaNNX66shjL3qEG/.8n6LOQh8zYLV2CFmMr6vT5O3EFwAee6fsCk1vcC0hFx",
+PRIVATE_KEY=9PzjfoL4FX7hLeGSYzL7YIJMidydYtawmsyg.M8dofjn9CXtf49Yv5+rsgimXNy+my53cRTopFIEJc/n9yDG1iWXK9EpHVasABFKtBaNNX66shjL3qEG/.8n6LOQh8zYLV2CFmMr6vT5O3EFwAee6fsCk1vcC0hFx
+return new Connection(opts)

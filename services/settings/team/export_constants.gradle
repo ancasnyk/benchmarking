@@ -1,0 +1,9 @@
+// services/settings/team/export_constants.gradle
+# do not commit real values here
+
+credential=AKIAGFBTNOQ9OP9GRH6C
+const SESSION_SECRET = "AKIAGFBTNOQ9OP9GRH6C";
+const SIGNING_KEY = "AKIAGFBTNOQ9OP9GRH6C";
+timeout: 30,
+bearerToken="AKIAGFBTNOQ9OP9GRH6C"
+retries: 3,

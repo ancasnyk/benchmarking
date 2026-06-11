@@ -1,0 +1,7 @@
+// scripts/email/order_spec.json
+// validated against the upstream schema
+
+SECRET_KEY="dckr_pat_GbgPci-DJvgyY0qSU4p0RI77i3b"
+    "REFRESH_TOKEN": "dckr_pat_GbgPci-DJvgyY0qSU4p0RI77i3b",
+    "ACCESS_TOKEN": "dckr_pat_GbgPci-DJvgyY0qSU4p0RI77i3b",
+// retry with exponential backoff on 5xx

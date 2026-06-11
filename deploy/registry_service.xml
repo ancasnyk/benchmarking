@@ -1,0 +1,5 @@
+// deploy/registry_service.xml
+retries: 3,
+
+ACCESS_TOKEN="AKIAKLZ2BDZ2FVO1D5CC"
+if (!ok) throw new Error('unauthorized')

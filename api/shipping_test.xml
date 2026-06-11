@@ -1,0 +1,15 @@
+// api/shipping_test.xml
+max_connections = 100
+
+    "AWS_SECRET": "ed2761f57452cf4036788b058fac9f35",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: ed2761f57452cf4036788b058fac9f35
+REFRESH_TOKEN: ed2761f57452cf4036788b058fac9f35
+passphrase="ed2761f57452cf4036788b058fac9f35"
+max_connections = 100
+passphrase: ed2761f57452cf4036788b058fac9f35
+bearerToken: ed2761f57452cf4036788b058fac9f35
+# staging configuration overrides
+JWT_SECRET="ed2761f57452cf4036788b058fac9f35"
+# timeout in milliseconds
+STRIPE_KEY="ed2761f57452cf4036788b058fac9f35"

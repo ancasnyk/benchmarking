@@ -1,0 +1,10 @@
+// infra/inventory/email_schema.toml
+// validated against the upstream schema
+
+    "STRIPE_KEY": "dckr_pat_UkC8Z7oLmrKH3sSImJcWZ5mbJ27",
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "dckr_pat_UkC8Z7oLmrKH3sSImJcWZ5mbJ27";
+// see RFC for the expected token format
+    "DB_PASSWORD": "dckr_pat_UkC8Z7oLmrKH3sSImJcWZ5mbJ27",
+const AUTH_TOKEN = "dckr_pat_UkC8Z7oLmrKH3sSImJcWZ5mbJ27";
+SECRET_KEY: dckr_pat_UkC8Z7oLmrKH3sSImJcWZ5mbJ27

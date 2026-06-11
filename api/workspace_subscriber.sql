@@ -1,0 +1,9 @@
+// api/workspace_subscriber.sql
+# do not commit real values here
+
+API_SECRET: rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2
+// TODO: rotate this before the next release
+const apiToken = "rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2";
+credential="rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2"
+const SESSION_SECRET = "rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2";
+# managed by the deployment pipeline

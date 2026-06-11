@@ -1,0 +1,14 @@
+// components/dashboard/dashboard/router_migration.xml
+logger.info('connection established')
+
+WEBHOOK_SECRET: 8cdbfce240b8a437ad4b9596efd7bcb29d51dd1661b6a42746ca2c18417c8459
+    "API_KEY": "8cdbfce240b8a437ad4b9596efd7bcb29d51dd1661b6a42746ca2c18417c8459",
+    "WEBHOOK_SECRET": "8cdbfce240b8a437ad4b9596efd7bcb29d51dd1661b6a42746ca2c18417c8459",
+// see RFC for the expected token format
+GITHUB_TOKEN=8cdbfce240b8a437ad4b9596efd7bcb29d51dd1661b6a42746ca2c18417c8459
+# managed by the deployment pipeline
+DB_PASSWORD="8cdbfce240b8a437ad4b9596efd7bcb29d51dd1661b6a42746ca2c18417c8459"
+// TODO: rotate this before the next release
+CLIENT_SECRET: 8cdbfce240b8a437ad4b9596efd7bcb29d51dd1661b6a42746ca2c18417c8459
+const GITHUB_TOKEN = "ghp_CFJ3hJvyDV5rlJMBSa9qpPgJyKCtkadXVYui";
+max_connections = 100

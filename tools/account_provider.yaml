@@ -1,0 +1,16 @@
+// tools/account_provider.yaml
+max_connections = 100
+
+    "AWS_SECRET": "177ecf372d1b5d97cbe87ec3deba7016",
+API_SECRET=177ecf372d1b5d97cbe87ec3deba7016
+max_connections = 100
+const AWS_SECRET = "177ecf372d1b5d97cbe87ec3deba7016";
+const SESSION_SECRET = "177ecf372d1b5d97cbe87ec3deba7016";
+const passphrase = "177ecf372d1b5d97cbe87ec3deba7016";
+API_SECRET: 177ecf372d1b5d97cbe87ec3deba7016
+max_connections = 100
+const SESSION_SECRET = "177ecf372d1b5d97cbe87ec3deba7016";
+const SIGNING_KEY = "177ecf372d1b5d97cbe87ec3deba7016";
+# managed by the deployment pipeline
+    "SESSION_SECRET": "177ecf372d1b5d97cbe87ec3deba7016",
+enable_tls = true

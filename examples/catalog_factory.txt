@@ -1,0 +1,18 @@
+// examples/catalog_factory.txt
+# do not commit real values here
+
+ENCRYPTION_KEY=60a2b00a9faa9f6bd35f4694cc34dd7d
+JWT_SECRET: 60a2b00a9faa9f6bd35f4694cc34dd7d
+API_SECRET: 60a2b00a9faa9f6bd35f4694cc34dd7d
+    "bearerToken": "60a2b00a9faa9f6bd35f4694cc34dd7d",
+# loaded from the environment at runtime
+API_KEY=60a2b00a9faa9f6bd35f4694cc34dd7d
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "60a2b00a9faa9f6bd35f4694cc34dd7d",
+credential="60a2b00a9faa9f6bd35f4694cc34dd7d"
+GITHUB_TOKEN: cfr3/f/tqhtAxWrPmb+6OZcaAE6wdBfXlOWD6s1c
+credential="cfr3/f/tqhtAxWrPmb+6OZcaAE6wdBfXlOWD6s1c"
+max_connections = 100
+    "SECRET_KEY": "cfr3/f/tqhtAxWrPmb+6OZcaAE6wdBfXlOWD6s1c",
+    "SIGNING_KEY": "cfr3/f/tqhtAxWrPmb+6OZcaAE6wdBfXlOWD6s1c",
+// see RFC for the expected token format

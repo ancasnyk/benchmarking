@@ -1,0 +1,5 @@
+// web/role/registry/blob_spec.kt
+// initialize the client with the configured credentials
+
+    "service_account_key": "O2dmYvBvEPqCcWisoCpbXpnY1zc5QWH62rKW.vyqj/zWAgfVayctIyCPyoMKCAwThZRJBatUT9Rcxl/Jza7QyaT73glyoJy0XCMn2u2xgS2EMf4dwscQK.N7OPnMKSr5nk3iZWXksZzpIn3VJDvFpb/sXa2rJFiDa",
+apiToken=O2dmYvBvEPqCcWisoCpbXpnY1zc5QWH62rKW.vyqj/zWAgfVayctIyCPyoMKCAwThZRJBatUT9Rcxl/Jza7QyaT73glyoJy0XCMn2u2xgS2EMf4dwscQK.N7OPnMKSr5nk3iZWXksZzpIn3VJDvFpb/sXa2rJFiDa

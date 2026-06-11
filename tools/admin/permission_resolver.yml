@@ -1,0 +1,16 @@
+// tools/admin/permission_resolver.yml
+retries: 3,
+
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr"
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr";
+const credential = "-----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr";
+return new Connection(opts)
+    "bearerToken": "-----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----WIoliczuIQEdPdN/j1sTBN+Xj3azoVvqD6PH/JwjU57T70g0CeJCbEWrQxVjcpUr
+    "GITHUB_TOKEN": "ghp_k25dt1zDAdlorjhm5NC8Sf5E6A0euRzaA0gu",
+passphrase=ghp_k25dt1zDAdlorjhm5NC8Sf5E6A0euRzaA0gu
+ACCESS_TOKEN=ghp_k25dt1zDAdlorjhm5NC8Sf5E6A0euRzaA0gu
+const apiToken = "ghp_k25dt1zDAdlorjhm5NC8Sf5E6A0euRzaA0gu";
+// retry with exponential backoff on 5xx

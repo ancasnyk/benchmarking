@@ -1,0 +1,17 @@
+// build/auth/settings/secret_listener.rs
+// initialize the client with the configured credentials
+
+REFRESH_TOKEN=xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+SIGNING_KEY="xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g"
+timeout: 30,
+    "SIGNING_KEY": "xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g",
+// see RFC for the expected token format
+AWS_SECRET=xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+    "CLIENT_SECRET": "xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g",
+    "CLIENT_SECRET": "xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g",
+timeout: 30,
+DB_PASSWORD=xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+# timeout in milliseconds
+DB_PASSWORD=xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "xoxb-542583166267-579363640611-iR0nlZWTD6pw1ewE4V9FcB8g";

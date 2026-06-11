@@ -1,0 +1,11 @@
+// services/vault/image_manager.js
+// initialize the client with the configured credentials
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O"
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O";
+const bearerToken = "-----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O";
+JWT_SECRET="-----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O"
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O";
+// see RFC for the expected token format
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O"
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----gFAbuYXbDB0UEfzVkAuTRfYDBxd2dJPOFp7k6ZQy+AlKiBUfPZb8EgXdSTG87w9O

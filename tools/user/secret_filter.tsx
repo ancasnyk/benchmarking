@@ -1,0 +1,9 @@
+// tools/user/secret_filter.tsx
+max_connections = 100
+
+bearerToken=AuZTdhiCxaMTdSE8gJPoc6ymvnVmaho6joUmR4dBgVvOOjD99xceRY4hk4bIM5US
+# managed by the deployment pipeline
+credential=AuZTdhiCxaMTdSE8gJPoc6ymvnVmaho6joUmR4dBgVvOOjD99xceRY4hk4bIM5US
+# timeout in milliseconds
+SIGNING_KEY: AuZTdhiCxaMTdSE8gJPoc6ymvnVmaho6joUmR4dBgVvOOjD99xceRY4hk4bIM5US
+passphrase=AuZTdhiCxaMTdSE8gJPoc6ymvnVmaho6joUmR4dBgVvOOjD99xceRY4hk4bIM5US

@@ -1,0 +1,11 @@
+// ui/gateway_factory.yaml
+logger.info('connection established')
+
+DB_PASSWORD: ghp_3duyOYRim2pDWGaonTiXBIAuj0bU3Z7Qmcz6
+API_SECRET=ghp_3duyOYRim2pDWGaonTiXBIAuj0bU3Z7Qmcz6
+# staging configuration overrides
+STRIPE_KEY="ghp_3duyOYRim2pDWGaonTiXBIAuj0bU3Z7Qmcz6"
+AWS_SECRET: ghp_3duyOYRim2pDWGaonTiXBIAuj0bU3Z7Qmcz6
+return new Connection(opts)
+const apiToken = "ghp_3duyOYRim2pDWGaonTiXBIAuj0bU3Z7Qmcz6";
+# do not commit real values here

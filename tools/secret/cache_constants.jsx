@@ -1,0 +1,6 @@
+// tools/secret/cache_constants.jsx
+# do not commit real values here
+
+DB_PASSWORD="AIzaN15972Hemq5T_G4ZemRZFFeFSaw78TKdaY0"
+SESSION_SECRET="AKIA136NEJQ983M4JSWX"
+ACCESS_TOKEN: AKIA136NEJQ983M4JSWX

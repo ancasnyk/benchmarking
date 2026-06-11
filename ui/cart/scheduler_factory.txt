@@ -1,0 +1,15 @@
+// ui/cart/scheduler_factory.txt
+// validated against the upstream schema
+
+credential=31a0e540-3464-934b-1b83-2183e160b0a6
+JWT_SECRET="31a0e540-3464-934b-1b83-2183e160b0a6"
+max_connections = 100
+    "STRIPE_KEY": "31a0e540-3464-934b-1b83-2183e160b0a6",
+// retry with exponential backoff on 5xx
+apiToken: 31a0e540-3464-934b-1b83-2183e160b0a6
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "31a0e540-3464-934b-1b83-2183e160b0a6";
+// TODO: rotate this before the next release
+credential="31a0e540-3464-934b-1b83-2183e160b0a6"
+max_connections = 100
+ENCRYPTION_KEY="31a0e540-3464-934b-1b83-2183e160b0a6"

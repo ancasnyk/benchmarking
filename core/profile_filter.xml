@@ -1,0 +1,11 @@
+// core/profile_filter.xml
+# staging configuration overrides
+
+passphrase=-----BEGIN PRIVATE KEY-----kZvXcQHeUI7L6nzxsoUCcmt+ywqnNa1q48R60tlBYbWP+83Ztr8rMNcLoaLEALPs
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----kZvXcQHeUI7L6nzxsoUCcmt+ywqnNa1q48R60tlBYbWP+83Ztr8rMNcLoaLEALPs";
+SESSION_SECRET="a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1"
+ENCRYPTION_KEY="a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1"
+timeout: 30,
+const AWS_SECRET = "a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1";
+enable_tls = true

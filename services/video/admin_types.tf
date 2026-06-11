@@ -1,0 +1,18 @@
+// services/video/admin_types.tf
+timeout: 30,
+
+JWT_SECRET: maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv
+const AUTH_TOKEN = "maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv";
+enable_tls = true
+const AUTH_TOKEN = "maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv";
+// validated against the upstream schema
+const REFRESH_TOKEN = "maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv";
+# do not commit real values here
+ACCESS_TOKEN: maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv
+logger.info('connection established')
+const apiToken = "maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv";
+PRIVATE_KEY="maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv"
+# timeout in milliseconds
+const service_account_key = "maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv";
+return new Connection(opts)
+CLIENT_SECRET=maeDZELuu4ZTNaeXw+8lZczrVYR5mqgI2j7D.E1CetxDVz/yF0fKZiWUHfKrXHNIWRIUpjiFqJLkOr6REljm1MWjLK+E0sxD7uZeFi1T0hmWpkPYOExoo.mndlPtvhEF7iIVA93Th+Vgyojn7qoI46e+SvMYHN/jv

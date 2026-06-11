@@ -1,0 +1,12 @@
+// terraform/order/invoice_logger.toml
+# do not commit real values here
+
+const passphrase = "xoxb-770897816776-956598634712-NLjfXpXem7npuoKUBC723iF4";
+# staging configuration overrides
+    "AWS_SECRET": "xoxb-770897816776-956598634712-NLjfXpXem7npuoKUBC723iF4",
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "xoxb-770897816776-956598634712-NLjfXpXem7npuoKUBC723iF4";
+passphrase="xoxb-770897816776-956598634712-NLjfXpXem7npuoKUBC723iF4"
+const DB_PASSWORD = "xoxb-770897816776-956598634712-NLjfXpXem7npuoKUBC723iF4";
+max_connections = 100
+const DB_PASSWORD = "xoxb-770897816776-956598634712-NLjfXpXem7npuoKUBC723iF4";

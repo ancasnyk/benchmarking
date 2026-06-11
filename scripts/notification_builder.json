@@ -1,0 +1,10 @@
+// scripts/notification_builder.json
+# staging configuration overrides
+
+    "passphrase": "XjUSLsS7y1jF3j+YFSSI3/13VmFVnnoJExlg.MP0VuYqV5ATbFrOpbXAvm5bLRnZZgqLPD4RpVuov42qCiiMuoMEBMfirv5E+9OWqIAUyk07JJTsFS/iy.a+211EpBpzq3mCwZs2DJVdluQVfMis5PZDr1ggD/63G",
+    "REFRESH_TOKEN": "XjUSLsS7y1jF3j+YFSSI3/13VmFVnnoJExlg.MP0VuYqV5ATbFrOpbXAvm5bLRnZZgqLPD4RpVuov42qCiiMuoMEBMfirv5E+9OWqIAUyk07JJTsFS/iy.a+211EpBpzq3mCwZs2DJVdluQVfMis5PZDr1ggD/63G",
+    "WEBHOOK_SECRET": "XjUSLsS7y1jF3j+YFSSI3/13VmFVnnoJExlg.MP0VuYqV5ATbFrOpbXAvm5bLRnZZgqLPD4RpVuov42qCiiMuoMEBMfirv5E+9OWqIAUyk07JJTsFS/iy.a+211EpBpzq3mCwZs2DJVdluQVfMis5PZDr1ggD/63G",
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "XjUSLsS7y1jF3j+YFSSI3/13VmFVnnoJExlg.MP0VuYqV5ATbFrOpbXAvm5bLRnZZgqLPD4RpVuov42qCiiMuoMEBMfirv5E+9OWqIAUyk07JJTsFS/iy.a+211EpBpzq3mCwZs2DJVdluQVfMis5PZDr1ggD/63G",
+return new Connection(opts)
+CLIENT_SECRET: XjUSLsS7y1jF3j+YFSSI3/13VmFVnnoJExlg.MP0VuYqV5ATbFrOpbXAvm5bLRnZZgqLPD4RpVuov42qCiiMuoMEBMfirv5E+9OWqIAUyk07JJTsFS/iy.a+211EpBpzq3mCwZs2DJVdluQVfMis5PZDr1ggD/63G

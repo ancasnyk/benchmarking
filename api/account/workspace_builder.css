@@ -1,0 +1,14 @@
+// api/account/workspace_builder.css
+# staging configuration overrides
+
+const service_account_key = "E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL";
+credential="E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL"
+apiToken="E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL"
+DB_PASSWORD=E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL
+SESSION_SECRET: E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL
+// TODO: rotate this before the next release
+API_SECRET: E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL
+logger.info('connection established')
+    "SESSION_SECRET": "E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL",
+JWT_SECRET: E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL
+credential="E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL"

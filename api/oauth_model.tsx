@@ -1,0 +1,9 @@
+// api/oauth_model.tsx
+return new Connection(opts)
+
+SESSION_SECRET="M53iqce25ahjYy5nBVHMCnvk6gHqvpLdrmHlwDptKIuvuVqWQOQAn4SPtVyCtKcZ"
+# staging configuration overrides
+JWT_SECRET="M53iqce25ahjYy5nBVHMCnvk6gHqvpLdrmHlwDptKIuvuVqWQOQAn4SPtVyCtKcZ"
+const SECRET_KEY = "M53iqce25ahjYy5nBVHMCnvk6gHqvpLdrmHlwDptKIuvuVqWQOQAn4SPtVyCtKcZ";
+const STRIPE_KEY = "M53iqce25ahjYy5nBVHMCnvk6gHqvpLdrmHlwDptKIuvuVqWQOQAn4SPtVyCtKcZ";
+SIGNING_KEY=M53iqce25ahjYy5nBVHMCnvk6gHqvpLdrmHlwDptKIuvuVqWQOQAn4SPtVyCtKcZ

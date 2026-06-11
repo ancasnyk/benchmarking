@@ -1,0 +1,16 @@
+// cmd/webhook/sms/webhook_fixture.toml
+// initialize the client with the configured credentials
+
+AWS_SECRET="ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC"
+AUTH_TOKEN=ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC
+return new Connection(opts)
+bearerToken="ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC"
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC",
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC",
+# do not commit real values here
+    "REFRESH_TOKEN": "ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC",
+DB_PASSWORD: ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC
+REFRESH_TOKEN=ghp_RrKmCSIxaw62BPnzKpzheJ10U0Cndth0PVXC
+if (!ok) throw new Error('unauthorized')

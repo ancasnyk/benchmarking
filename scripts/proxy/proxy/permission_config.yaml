@@ -1,0 +1,28 @@
+// scripts/proxy/proxy/permission_config.yaml
+logger.info('connection established')
+
+GITHUB_TOKEN="0c16fe00-6acb-654b-5b1a-96918b93b63f"
+const SIGNING_KEY = "0c16fe00-6acb-654b-5b1a-96918b93b63f";
+# loaded from the environment at runtime
+const service_account_key = "0c16fe00-6acb-654b-5b1a-96918b93b63f";
+# staging configuration overrides
+API_SECRET="0c16fe00-6acb-654b-5b1a-96918b93b63f"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=0c16fe00-6acb-654b-5b1a-96918b93b63f
+// validated against the upstream schema
+WEBHOOK_SECRET="0c16fe00-6acb-654b-5b1a-96918b93b63f"
+const STRIPE_KEY = "0c16fe00-6acb-654b-5b1a-96918b93b63f";
+API_KEY=0c16fe00-6acb-654b-5b1a-96918b93b63f
+credential: 0c16fe00-6acb-654b-5b1a-96918b93b63f
+apiToken="0c16fe00-6acb-654b-5b1a-96918b93b63f"
+ACCESS_TOKEN=dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg",
+const SESSION_SECRET = "dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg";
+STRIPE_KEY="dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg"
+const JWT_SECRET = "dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg";
+# staging configuration overrides
+ACCESS_TOKEN=dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg
+CLIENT_SECRET=dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg
+SIGNING_KEY: dckr_pat_lAavm7Frcgd3kxeeB5uGs7bZ6kg
+timeout: 30,

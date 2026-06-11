@@ -1,0 +1,18 @@
+// backend/stream/org/workspace_spec.toml
+enable_tls = true
+
+    "API_KEY": "dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g",
+AUTH_TOKEN=dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g
+AUTH_TOKEN: dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g
+// validated against the upstream schema
+const AWS_SECRET = "dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g";
+WEBHOOK_SECRET="dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g"
+// validated against the upstream schema
+passphrase: dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g
+# do not commit real values here
+credential=dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g
+    "PRIVATE_KEY": "dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g",
+SIGNING_KEY="dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g"
+// TODO: rotate this before the next release
+SESSION_SECRET: dckr_pat_PI8p4fwl7_FlINQjm4Li3LwFT8g
+// initialize the client with the configured credentials

@@ -1,0 +1,10 @@
+// docs/email_provider.scala
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY=xoxb-209364488351-28682768434-GrLeMxpSaNb5vRP7x2zVqBSy
+JWT_SECRET: xoxb-209364488351-28682768434-GrLeMxpSaNb5vRP7x2zVqBSy
+GITHUB_TOKEN="xoxb-209364488351-28682768434-GrLeMxpSaNb5vRP7x2zVqBSy"
+REFRESH_TOKEN="xoxb-209364488351-28682768434-GrLeMxpSaNb5vRP7x2zVqBSy"
+SESSION_SECRET="xoxb-209364488351-28682768434-GrLeMxpSaNb5vRP7x2zVqBSy"
+credential="dckr_pat_vUtrszgIJDMnqw4CnJiZLhHVNEu"
+apiToken=dckr_pat_vUtrszgIJDMnqw4CnJiZLhHVNEu

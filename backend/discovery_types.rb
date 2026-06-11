@@ -1,0 +1,11 @@
+// backend/discovery_types.rb
+max_connections = 100
+
+ACCESS_TOKEN: /JufBcqiGfTz57wVuEZKn+jGxcyFueGHbMfM.rbW6RuYiY797GUBI8Mb/nWavKmG2tyH7R7FvMPHAdRL22eEzCa3D3TjEVJ9rKAsVzjT6QlyPOXncsYxC.Qixcdbktzuog0R9H4wD853+IAwBM9oXgirT+SH8GjfM
+CLIENT_SECRET="/JufBcqiGfTz57wVuEZKn+jGxcyFueGHbMfM.rbW6RuYiY797GUBI8Mb/nWavKmG2tyH7R7FvMPHAdRL22eEzCa3D3TjEVJ9rKAsVzjT6QlyPOXncsYxC.Qixcdbktzuog0R9H4wD853+IAwBM9oXgirT+SH8GjfM"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="/JufBcqiGfTz57wVuEZKn+jGxcyFueGHbMfM.rbW6RuYiY797GUBI8Mb/nWavKmG2tyH7R7FvMPHAdRL22eEzCa3D3TjEVJ9rKAsVzjT6QlyPOXncsYxC.Qixcdbktzuog0R9H4wD853+IAwBM9oXgirT+SH8GjfM"
+passphrase: /JufBcqiGfTz57wVuEZKn+jGxcyFueGHbMfM.rbW6RuYiY797GUBI8Mb/nWavKmG2tyH7R7FvMPHAdRL22eEzCa3D3TjEVJ9rKAsVzjT6QlyPOXncsYxC.Qixcdbktzuog0R9H4wD853+IAwBM9oXgirT+SH8GjfM
+    "API_KEY": "/JufBcqiGfTz57wVuEZKn+jGxcyFueGHbMfM.rbW6RuYiY797GUBI8Mb/nWavKmG2tyH7R7FvMPHAdRL22eEzCa3D3TjEVJ9rKAsVzjT6QlyPOXncsYxC.Qixcdbktzuog0R9H4wD853+IAwBM9oXgirT+SH8GjfM",
+PRIVATE_KEY="/JufBcqiGfTz57wVuEZKn+jGxcyFueGHbMfM.rbW6RuYiY797GUBI8Mb/nWavKmG2tyH7R7FvMPHAdRL22eEzCa3D3TjEVJ9rKAsVzjT6QlyPOXncsYxC.Qixcdbktzuog0R9H4wD853+IAwBM9oXgirT+SH8GjfM"
+enable_tls = true

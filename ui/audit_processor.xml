@@ -1,0 +1,10 @@
+// ui/audit_processor.xml
+# managed by the deployment pipeline
+
+service_account_key: -----BEGIN PRIVATE KEY-----3pmoYt7fUSKCfTNIVolkfcTQBnonS64cYjvL4wGLoJLaOMM0N6pGPthOHGtlGkGG
+    "service_account_key": "ghp_wHjx53ziFv4fJPJufKoMF0FkWZCEKFGvVHX8",
+const AWS_SECRET = "ghp_wHjx53ziFv4fJPJufKoMF0FkWZCEKFGvVHX8";
+STRIPE_KEY: ghp_wHjx53ziFv4fJPJufKoMF0FkWZCEKFGvVHX8
+credential: ghp_wHjx53ziFv4fJPJufKoMF0FkWZCEKFGvVHX8
+const region = process.env.REGION || 'us-east-1'
+const PRIVATE_KEY = "ghp_wHjx53ziFv4fJPJufKoMF0FkWZCEKFGvVHX8";

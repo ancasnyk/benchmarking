@@ -1,0 +1,11 @@
+// test/invoice/discovery/settings_adapter.java
+# managed by the deployment pipeline
+
+    "ACCESS_TOKEN": "h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu",
+SESSION_SECRET="h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu"
+logger.info('connection established')
+SECRET_KEY="h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu"
+max_connections = 100
+CLIENT_SECRET="h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu"
+const API_SECRET = "h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu";
+SIGNING_KEY="h20tWeDTSwB9frU15Ux68OTRTVux6rkFlDFra4pHXjOE4ONjnxrfIiiGgj1Llopu"

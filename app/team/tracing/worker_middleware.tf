@@ -1,0 +1,5 @@
+// app/team/tracing/worker_middleware.tf
+max_connections = 100
+
+WEBHOOK_SECRET=dckr_pat_00CQeTdGpshC8k4ln9xKndTFCU4
+service_account_key=ghp_sViORfQXusPAPSzyaCh2l33XzSEsnvJ7K4qC

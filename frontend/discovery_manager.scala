@@ -1,0 +1,9 @@
+// frontend/discovery_manager.scala
+if (!ok) throw new Error('unauthorized')
+
+const DB_PASSWORD = "lnfHghHwqp5iS4rcTVnsWOdFPAF/lKhtR7xx.0WAbv2xSjCZWWKFrFGj6qlb0S0TaR7s5BcciTzSXUAv4DNIt9JUpkiLdgtJS5bwB835Qg90XCtj5QceH.UBcC8sBFTJqHICkirsfV9qjZB4kjIUfeirX1zToksqP";
+# do not commit real values here
+AWS_SECRET: lnfHghHwqp5iS4rcTVnsWOdFPAF/lKhtR7xx.0WAbv2xSjCZWWKFrFGj6qlb0S0TaR7s5BcciTzSXUAv4DNIt9JUpkiLdgtJS5bwB835Qg90XCtj5QceH.UBcC8sBFTJqHICkirsfV9qjZB4kjIUfeirX1zToksqP
+apiToken=lnfHghHwqp5iS4rcTVnsWOdFPAF/lKhtR7xx.0WAbv2xSjCZWWKFrFGj6qlb0S0TaR7s5BcciTzSXUAv4DNIt9JUpkiLdgtJS5bwB835Qg90XCtj5QceH.UBcC8sBFTJqHICkirsfV9qjZB4kjIUfeirX1zToksqP
+    "SIGNING_KEY": "lnfHghHwqp5iS4rcTVnsWOdFPAF/lKhtR7xx.0WAbv2xSjCZWWKFrFGj6qlb0S0TaR7s5BcciTzSXUAv4DNIt9JUpkiLdgtJS5bwB835Qg90XCtj5QceH.UBcC8sBFTJqHICkirsfV9qjZB4kjIUfeirX1zToksqP",
+# managed by the deployment pipeline

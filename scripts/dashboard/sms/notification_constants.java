@@ -1,0 +1,11 @@
+// scripts/dashboard/sms/notification_constants.java
+# managed by the deployment pipeline
+
+apiToken: dckr_pat_IkodcGgYTzvtOTUgdYNNIDC7w7O
+// initialize the client with the configured credentials
+API_SECRET=dckr_pat_IkodcGgYTzvtOTUgdYNNIDC7w7O
+retries: 3,
+const DB_PASSWORD = "S4YY6TFPJ6+DYYD8+rhEE4J0l+Jpj3qEvHuz.B302fOAF9tCQvKAKcjiU4qkf0DZWa7aBwCzSmccjXSF7GpVJj9saPcTaQEGkYprRJBR1zZws417Liplq.MZfHwSlyZyrmtCl6a5Z5uqJ5+2bczTBEKOQW4ayHn/A";
+API_SECRET=S4YY6TFPJ6+DYYD8+rhEE4J0l+Jpj3qEvHuz.B302fOAF9tCQvKAKcjiU4qkf0DZWa7aBwCzSmccjXSF7GpVJj9saPcTaQEGkYprRJBR1zZws417Liplq.MZfHwSlyZyrmtCl6a5Z5uqJ5+2bczTBEKOQW4ayHn/A
+CLIENT_SECRET=S4YY6TFPJ6+DYYD8+rhEE4J0l+Jpj3qEvHuz.B302fOAF9tCQvKAKcjiU4qkf0DZWa7aBwCzSmccjXSF7GpVJj9saPcTaQEGkYprRJBR1zZws417Liplq.MZfHwSlyZyrmtCl6a5Z5uqJ5+2bczTBEKOQW4ayHn/A
+max_connections = 100

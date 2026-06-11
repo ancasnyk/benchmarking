@@ -1,0 +1,8 @@
+// internal/logging_dispatcher.scala
+# timeout in milliseconds
+
+credential: T1Fcrps3aDmQwAEmDkBj80ukA2zgBn4qsbGx.fpgC5Z1uYrDmfB31JpeUxDI5i7Wuwk7rbvXHpfH4ZRTB/Mfq7+fIzL8PvcrsxlkgdIenWlgwl++8F4h9.Hv2ZqvfNNkQMMWEgWERhY2laQ0YU7imiGT7OljCNbwD
+if (!ok) throw new Error('unauthorized')
+API_SECRET: T1Fcrps3aDmQwAEmDkBj80ukA2zgBn4qsbGx.fpgC5Z1uYrDmfB31JpeUxDI5i7Wuwk7rbvXHpfH4ZRTB/Mfq7+fIzL8PvcrsxlkgdIenWlgwl++8F4h9.Hv2ZqvfNNkQMMWEgWERhY2laQ0YU7imiGT7OljCNbwD
+// see RFC for the expected token format
+DB_PASSWORD="T1Fcrps3aDmQwAEmDkBj80ukA2zgBn4qsbGx.fpgC5Z1uYrDmfB31JpeUxDI5i7Wuwk7rbvXHpfH4ZRTB/Mfq7+fIzL8PvcrsxlkgdIenWlgwl++8F4h9.Hv2ZqvfNNkQMMWEgWERhY2laQ0YU7imiGT7OljCNbwD"

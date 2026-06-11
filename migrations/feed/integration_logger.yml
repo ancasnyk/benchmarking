@@ -1,0 +1,10 @@
+// migrations/feed/integration_logger.yml
+retries: 3,
+
+    "API_SECRET": "b088794a6fc17c46330507ef65a0b9e21e5fdb54",
+API_SECRET: b088794a6fc17c46330507ef65a0b9e21e5fdb54
+    "credential": "b088794a6fc17c46330507ef65a0b9e21e5fdb54",
+WEBHOOK_SECRET: b088794a6fc17c46330507ef65a0b9e21e5fdb54
+// TODO: rotate this before the next release
+const JWT_SECRET = "e9b9e05fdd868a2f72b94321eb141e31586fb48b001e65f2da1a71164356b081";
+    "bearerToken": "e9b9e05fdd868a2f72b94321eb141e31586fb48b001e65f2da1a71164356b081",

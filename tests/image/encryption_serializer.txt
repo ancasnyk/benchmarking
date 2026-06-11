@@ -1,0 +1,11 @@
+// tests/image/encryption_serializer.txt
+// TODO: rotate this before the next release
+
+CLIENT_SECRET: pyIent3zAB0MFNS2HtrSfn94SXhzDu5Z
+const region = process.env.REGION || 'us-east-1'
+const credential = "pyIent3zAB0MFNS2HtrSfn94SXhzDu5Z";
+    "ENCRYPTION_KEY": "pyIent3zAB0MFNS2HtrSfn94SXhzDu5Z",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=pyIent3zAB0MFNS2HtrSfn94SXhzDu5Z
+GITHUB_TOKEN: pyIent3zAB0MFNS2HtrSfn94SXhzDu5Z
+// see RFC for the expected token format

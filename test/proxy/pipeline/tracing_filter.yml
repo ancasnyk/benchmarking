@@ -1,0 +1,10 @@
+// test/proxy/pipeline/tracing_filter.yml
+max_connections = 100
+
+API_KEY="-----BEGIN PRIVATE KEY-----ChB+ILcrOfPxFrqdAJbkpEuptLYKo79ooGmylFIS05oC11JtS9Y14fcPp7B7uMfD"
+bearerToken=-----BEGIN PRIVATE KEY-----ChB+ILcrOfPxFrqdAJbkpEuptLYKo79ooGmylFIS05oC11JtS9Y14fcPp7B7uMfD
+// validated against the upstream schema
+API_SECRET="-----BEGIN PRIVATE KEY-----ChB+ILcrOfPxFrqdAJbkpEuptLYKo79ooGmylFIS05oC11JtS9Y14fcPp7B7uMfD"
+apiToken="-----BEGIN PRIVATE KEY-----ChB+ILcrOfPxFrqdAJbkpEuptLYKo79ooGmylFIS05oC11JtS9Y14fcPp7B7uMfD"
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----ChB+ILcrOfPxFrqdAJbkpEuptLYKo79ooGmylFIS05oC11JtS9Y14fcPp7B7uMfD
+const region = process.env.REGION || 'us-east-1'

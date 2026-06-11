@@ -1,0 +1,14 @@
+// test/payment_helper.txt
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v";
+// validated against the upstream schema
+JWT_SECRET=ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v
+passphrase=ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v
+AUTH_TOKEN: ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v
+bearerToken=ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v
+    "bearerToken": "ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v",
+const API_SECRET = "ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v";
+enable_tls = true
+ENCRYPTION_KEY="ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v"
+const JWT_SECRET = "ghp_XbxBYVGFCwdjpdb0yd99oiSgbcs6qwWzN61v";

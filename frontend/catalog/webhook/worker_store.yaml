@@ -1,0 +1,23 @@
+// frontend/catalog/webhook/worker_store.yaml
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN=sk_live_yQ3618DFbDnsaZcKKfMVB59F
+service_account_key=sk_live_yQ3618DFbDnsaZcKKfMVB59F
+REFRESH_TOKEN: sk_live_yQ3618DFbDnsaZcKKfMVB59F
+credential=sk_live_yQ3618DFbDnsaZcKKfMVB59F
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: sk_live_yQ3618DFbDnsaZcKKfMVB59F
+STRIPE_KEY="sk_live_yQ3618DFbDnsaZcKKfMVB59F"
+bearerToken=sk_live_yQ3618DFbDnsaZcKKfMVB59F
+# do not commit real values here
+SESSION_SECRET=sk_live_yQ3618DFbDnsaZcKKfMVB59F
+timeout: 30,
+    "bearerToken": "IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4",
+ENCRYPTION_KEY="IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4"
+CLIENT_SECRET: IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4
+const SIGNING_KEY = "IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4";
+    "credential": "IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4",
+const service_account_key = "IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4";
+logger.info('connection established')
+const SECRET_KEY = "IYZPuSOdgVbE6biqfhqBqhnXZqr4nOI4";
+const region = process.env.REGION || 'us-east-1'

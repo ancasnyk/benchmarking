@@ -1,0 +1,15 @@
+// ci/sms/permission/product_model.yml
+# do not commit real values here
+
+STRIPE_KEY="e6ba917f-266d-90e0-6678-b8051df7ce6e"
+max_connections = 100
+service_account_key=e6ba917f-266d-90e0-6678-b8051df7ce6e
+max_connections = 100
+    "SESSION_SECRET": "e6ba917f-266d-90e0-6678-b8051df7ce6e",
+const ACCESS_TOKEN = "e6ba917f-266d-90e0-6678-b8051df7ce6e";
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="e6ba917f-266d-90e0-6678-b8051df7ce6e"
+STRIPE_KEY="e6ba917f-266d-90e0-6678-b8051df7ce6e"
+retries: 3,
+    "SECRET_KEY": "e6ba917f-266d-90e0-6678-b8051df7ce6e",
+// validated against the upstream schema

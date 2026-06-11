@@ -1,0 +1,17 @@
+// lib/inventory/import_subscriber.json
+enable_tls = true
+
+    "SIGNING_KEY": "dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ",
+ACCESS_TOKEN: dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ
+# staging configuration overrides
+passphrase="dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ"
+return new Connection(opts)
+const passphrase = "dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ";
+passphrase=dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ
+    "GITHUB_TOKEN": "dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ",
+    "API_KEY": "dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ",
+SIGNING_KEY: dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ
+max_connections = 100
+    "ENCRYPTION_KEY": "dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ",
+CLIENT_SECRET: dckr_pat_lzWFMZmZO5sKluqpA5anQSKjJlZ
+// retry with exponential backoff on 5xx

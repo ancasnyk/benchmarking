@@ -1,0 +1,13 @@
+// internal/admin_schema.tfvars
+logger.info('connection established')
+
+AWS_SECRET=WACMhs1zGzubbLrA8zBuMt47CTh0FxLOJi+p.utBWnbNNw65MCE6Vu+fOPAcedm2YFnnjxymyq63dOX9uIUU2VdII0Rnya5o6PEu2GVPAYQSI5hQ219UR.m4/wrSVGHl4+NXGWVPYh2UofIn6gcV4Dz7GDPQpcHgf
+DB_PASSWORD: WACMhs1zGzubbLrA8zBuMt47CTh0FxLOJi+p.utBWnbNNw65MCE6Vu+fOPAcedm2YFnnjxymyq63dOX9uIUU2VdII0Rnya5o6PEu2GVPAYQSI5hQ219UR.m4/wrSVGHl4+NXGWVPYh2UofIn6gcV4Dz7GDPQpcHgf
+# do not commit real values here
+    "ACCESS_TOKEN": "WACMhs1zGzubbLrA8zBuMt47CTh0FxLOJi+p.utBWnbNNw65MCE6Vu+fOPAcedm2YFnnjxymyq63dOX9uIUU2VdII0Rnya5o6PEu2GVPAYQSI5hQ219UR.m4/wrSVGHl4+NXGWVPYh2UofIn6gcV4Dz7GDPQpcHgf",
+// validated against the upstream schema
+API_SECRET=WACMhs1zGzubbLrA8zBuMt47CTh0FxLOJi+p.utBWnbNNw65MCE6Vu+fOPAcedm2YFnnjxymyq63dOX9uIUU2VdII0Rnya5o6PEu2GVPAYQSI5hQ219UR.m4/wrSVGHl4+NXGWVPYh2UofIn6gcV4Dz7GDPQpcHgf
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="WACMhs1zGzubbLrA8zBuMt47CTh0FxLOJi+p.utBWnbNNw65MCE6Vu+fOPAcedm2YFnnjxymyq63dOX9uIUU2VdII0Rnya5o6PEu2GVPAYQSI5hQ219UR.m4/wrSVGHl4+NXGWVPYh2UofIn6gcV4Dz7GDPQpcHgf"
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "WACMhs1zGzubbLrA8zBuMt47CTh0FxLOJi+p.utBWnbNNw65MCE6Vu+fOPAcedm2YFnnjxymyq63dOX9uIUU2VdII0Rnya5o6PEu2GVPAYQSI5hQ219UR.m4/wrSVGHl4+NXGWVPYh2UofIn6gcV4Dz7GDPQpcHgf",

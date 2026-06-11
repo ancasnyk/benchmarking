@@ -1,0 +1,14 @@
+// components/tenant/profile_controller.tsx
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN: gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE
+STRIPE_KEY: gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE
+// TODO: rotate this before the next release
+    "bearerToken": "gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE",
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE",
+    "service_account_key": "gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE",
+# timeout in milliseconds
+service_account_key: gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE
+CLIENT_SECRET="gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE"
+WEBHOOK_SECRET: gwJR+TqxYnPj/upFDlNkwPaM673WdzFpr9Ol.FJ5XYK0ylKjBAXHI+WK+rJRcAsSoKwWeua5yBQR3y6UiG8ba6yoe9EQHCZOSE4/klPavkkMH8DzgZQHX.BJQKJBlojdgu4SrEMPg7j8faXExPY0qKK1BFS3qOwTE

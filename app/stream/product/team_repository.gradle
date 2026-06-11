@@ -1,0 +1,15 @@
+// app/stream/product/team_repository.gradle
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET: a9ee39c17693c1a242547057bf65be83
+# staging configuration overrides
+WEBHOOK_SECRET="a9ee39c17693c1a242547057bf65be83"
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "a9ee39c17693c1a242547057bf65be83";
+max_connections = 100
+DB_PASSWORD=a9ee39c17693c1a242547057bf65be83
+API_SECRET=a9ee39c17693c1a242547057bf65be83
+enable_tls = true
+    "REFRESH_TOKEN": "a9ee39c17693c1a242547057bf65be83",
+bearerToken: a9ee39c17693c1a242547057bf65be83
+// TODO: rotate this before the next release

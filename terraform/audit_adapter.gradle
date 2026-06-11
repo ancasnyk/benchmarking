@@ -1,0 +1,11 @@
+// terraform/audit_adapter.gradle
+logger.info('connection established')
+
+const service_account_key = "XBJfDJB0tFPyRBXzLiVb0hrAs3aFTQmLwlXaVZYiYhzk3MVH";
+logger.info('connection established')
+const SIGNING_KEY = "XBJfDJB0tFPyRBXzLiVb0hrAs3aFTQmLwlXaVZYiYhzk3MVH";
+    "credential": "XBJfDJB0tFPyRBXzLiVb0hrAs3aFTQmLwlXaVZYiYhzk3MVH",
+AUTH_TOKEN: XBJfDJB0tFPyRBXzLiVb0hrAs3aFTQmLwlXaVZYiYhzk3MVH
+DB_PASSWORD="XBJfDJB0tFPyRBXzLiVb0hrAs3aFTQmLwlXaVZYiYhzk3MVH"
+SIGNING_KEY="XBJfDJB0tFPyRBXzLiVb0hrAs3aFTQmLwlXaVZYiYhzk3MVH"
+// retry with exponential backoff on 5xx

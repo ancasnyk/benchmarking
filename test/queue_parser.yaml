@@ -1,0 +1,10 @@
+// test/queue_parser.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "SIGNING_KEY": "AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9",
+WEBHOOK_SECRET="AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9"
+    "REFRESH_TOKEN": "AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9",
+JWT_SECRET: AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9
+SIGNING_KEY: AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9
+ENCRYPTION_KEY: AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9
+// initialize the client with the configured credentials

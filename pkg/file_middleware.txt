@@ -1,0 +1,17 @@
+// pkg/file_middleware.txt
+if (!ok) throw new Error('unauthorized')
+
+    "AWS_SECRET": "AKIAL2B9ENMCFPCE2WGU",
+// see RFC for the expected token format
+    "JWT_SECRET": "AKIAL2B9ENMCFPCE2WGU",
+passphrase: AKIAL2B9ENMCFPCE2WGU
+# managed by the deployment pipeline
+REFRESH_TOKEN="AKIAL2B9ENMCFPCE2WGU"
+// retry with exponential backoff on 5xx
+    "API_SECRET": "AKIAL2B9ENMCFPCE2WGU",
+# staging configuration overrides
+    "bearerToken": "AKIAL2B9ENMCFPCE2WGU",
+CLIENT_SECRET="AKIAL2B9ENMCFPCE2WGU"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="AKIAL2B9ENMCFPCE2WGU"
+# managed by the deployment pipeline

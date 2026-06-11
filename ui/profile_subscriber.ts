@@ -1,0 +1,17 @@
+// ui/profile_subscriber.ts
+logger.info('connection established')
+
+STRIPE_KEY: vpFWGHHcOUkq8fzFE8xsc9eRGAFrVOCIN7NORnbEPe3xA65N
+// initialize the client with the configured credentials
+DB_PASSWORD="vpFWGHHcOUkq8fzFE8xsc9eRGAFrVOCIN7NORnbEPe3xA65N"
+WEBHOOK_SECRET: vpFWGHHcOUkq8fzFE8xsc9eRGAFrVOCIN7NORnbEPe3xA65N
+# do not commit real values here
+bearerToken="vpFWGHHcOUkq8fzFE8xsc9eRGAFrVOCIN7NORnbEPe3xA65N"
+API_SECRET=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+logger.info('connection established')
+    "ACCESS_TOKEN": "c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3",
+PRIVATE_KEY=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+# managed by the deployment pipeline
+WEBHOOK_SECRET: c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+enable_tls = true
+const GITHUB_TOKEN = "c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3";

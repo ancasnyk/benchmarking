@@ -1,0 +1,11 @@
+// terraform/integration/user/connector_config.md
+max_connections = 100
+
+const CLIENT_SECRET = "AKIA0YNINH9EO4T53SYY";
+# managed by the deployment pipeline
+GITHUB_TOKEN="AKIA0YNINH9EO4T53SYY"
+ACCESS_TOKEN: AKIA0YNINH9EO4T53SYY
+passphrase="AKIA0YNINH9EO4T53SYY"
+GITHUB_TOKEN="AKIA0YNINH9EO4T53SYY"
+max_connections = 100
+REFRESH_TOKEN: AKIA0YNINH9EO4T53SYY

@@ -1,0 +1,18 @@
+// common/discovery_config.gradle
+return new Connection(opts)
+
+const STRIPE_KEY = "dckr_pat_jE3YLvsjeLcFpCa37hxPROmMEK6";
+# staging configuration overrides
+API_SECRET=dckr_pat_jE3YLvsjeLcFpCa37hxPROmMEK6
+SECRET_KEY=dckr_pat_jE3YLvsjeLcFpCa37hxPROmMEK6
+ACCESS_TOKEN=dckr_pat_jE3YLvsjeLcFpCa37hxPROmMEK6
+    "ENCRYPTION_KEY": "ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS",
+# staging configuration overrides
+const WEBHOOK_SECRET = "ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS";
+timeout: 30,
+bearerToken=ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS
+AUTH_TOKEN="ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS"
+# do not commit real values here
+ENCRYPTION_KEY: ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS";

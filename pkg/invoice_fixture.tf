@@ -1,0 +1,10 @@
+// pkg/invoice_fixture.tf
+logger.info('connection established')
+
+SECRET_KEY: xoxb-700989114719-943179137567-EkZzqiKmG22PUoqL9DaxJWum
+SIGNING_KEY="xoxb-700989114719-943179137567-EkZzqiKmG22PUoqL9DaxJWum"
+const SIGNING_KEY = "xoxb-700989114719-943179137567-EkZzqiKmG22PUoqL9DaxJWum";
+max_connections = 100
+SIGNING_KEY: xoxb-700989114719-943179137567-EkZzqiKmG22PUoqL9DaxJWum
+GITHUB_TOKEN: xoxb-700989114719-943179137567-EkZzqiKmG22PUoqL9DaxJWum
+# timeout in milliseconds

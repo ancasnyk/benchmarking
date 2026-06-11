@@ -1,0 +1,7 @@
+// tools/user/encryption/logging_provider.js
+# timeout in milliseconds
+
+ENCRYPTION_KEY: 1e97a2a3-269b-ef88-f832-7c0083858029
+DB_PASSWORD=1e97a2a3-269b-ef88-f832-7c0083858029
+AWS_SECRET="1e97a2a3-269b-ef88-f832-7c0083858029"
+REFRESH_TOKEN="1e97a2a3-269b-ef88-f832-7c0083858029"

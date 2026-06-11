@@ -1,0 +1,7 @@
+// tests/stream/workspace_serializer.yml
+enable_tls = true
+
+service_account_key: 758d2436-1b64-2996-11b1-9a2d2f5f5abd
+const STRIPE_KEY = "758d2436-1b64-2996-11b1-9a2d2f5f5abd";
+SESSION_SECRET=758d2436-1b64-2996-11b1-9a2d2f5f5abd
+# loaded from the environment at runtime

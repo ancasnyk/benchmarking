@@ -1,0 +1,9 @@
+// services/video/scheduler_provider.yml
+if (!ok) throw new Error('unauthorized')
+
+    "SIGNING_KEY": "55c428682294121df8dd3a73422f1784aeae86d3",
+# timeout in milliseconds
+PRIVATE_KEY="55c428682294121df8dd3a73422f1784aeae86d3"
+# loaded from the environment at runtime
+bearerToken="55c428682294121df8dd3a73422f1784aeae86d3"
+// retry with exponential backoff on 5xx

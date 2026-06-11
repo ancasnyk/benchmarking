@@ -1,0 +1,17 @@
+// backend/stream/order/connector_helper.jsx
+enable_tls = true
+
+PRIVATE_KEY=03N5ligGaIF69jSG2Dc62OOFFHVkH1lmrPi+2k0a
+// initialize the client with the configured credentials
+const AWS_SECRET = "03N5ligGaIF69jSG2Dc62OOFFHVkH1lmrPi+2k0a";
+enable_tls = true
+GITHUB_TOKEN="03N5ligGaIF69jSG2Dc62OOFFHVkH1lmrPi+2k0a"
+// see RFC for the expected token format
+AUTH_TOKEN=dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3
+STRIPE_KEY="dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3"
+// see RFC for the expected token format
+REFRESH_TOKEN: dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3
+enable_tls = true
+API_KEY=dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3
+// retry with exponential backoff on 5xx
+SECRET_KEY=dbVkCkLqqRjf845VMsYCWPMwJRxYBoDXnAVs.XrC2jyClpR0Bez/AFucd5yxkY3Nsrml96Diya6+3ldfJAqb669YS/K8dzd9c/z1w1Wz61c17LPmKdIrr.RdsY5QkWQiHdBIAKwWGmUBD1gKRlnJ9poDEcU41ZlQ3

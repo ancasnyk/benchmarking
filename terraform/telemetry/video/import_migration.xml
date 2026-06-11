@@ -1,0 +1,10 @@
+// terraform/telemetry/video/import_migration.xml
+timeout: 30,
+
+PRIVATE_KEY="qjSc322ktDjLTVophCRqejLwudNrIOESz0Dx.xnso2zcah0QzAZgDhl3ruSeVrAyhLHGHwfx1k0Xbs3TiQLn2s4XKu5j//KgLz1sHQCAte7d3dj3Ao0Sp.nkCTRNOdvJ8nvAmTeHM+gGNnJB/kAyXvNZbd5QJP1/x"
+API_SECRET: qjSc322ktDjLTVophCRqejLwudNrIOESz0Dx.xnso2zcah0QzAZgDhl3ruSeVrAyhLHGHwfx1k0Xbs3TiQLn2s4XKu5j//KgLz1sHQCAte7d3dj3Ao0Sp.nkCTRNOdvJ8nvAmTeHM+gGNnJB/kAyXvNZbd5QJP1/x
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="qjSc322ktDjLTVophCRqejLwudNrIOESz0Dx.xnso2zcah0QzAZgDhl3ruSeVrAyhLHGHwfx1k0Xbs3TiQLn2s4XKu5j//KgLz1sHQCAte7d3dj3Ao0Sp.nkCTRNOdvJ8nvAmTeHM+gGNnJB/kAyXvNZbd5QJP1/x"
+logger.info('connection established')
+CLIENT_SECRET: qjSc322ktDjLTVophCRqejLwudNrIOESz0Dx.xnso2zcah0QzAZgDhl3ruSeVrAyhLHGHwfx1k0Xbs3TiQLn2s4XKu5j//KgLz1sHQCAte7d3dj3Ao0Sp.nkCTRNOdvJ8nvAmTeHM+gGNnJB/kAyXvNZbd5QJP1/x
+const service_account_key = "qjSc322ktDjLTVophCRqejLwudNrIOESz0Dx.xnso2zcah0QzAZgDhl3ruSeVrAyhLHGHwfx1k0Xbs3TiQLn2s4XKu5j//KgLz1sHQCAte7d3dj3Ao0Sp.nkCTRNOdvJ8nvAmTeHM+gGNnJB/kAyXvNZbd5QJP1/x";

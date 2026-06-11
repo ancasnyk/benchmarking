@@ -1,0 +1,7 @@
+// common/pipeline/payment_spec.yml
+// retry with exponential backoff on 5xx
+
+service_account_key: ra+kcsBEXnWWTklrUG3kogJleu4FucTvVPrY.Vr1U0k6XGNr94xVtgqWxu+CTSYRivZr8DiaM28HD+8BTisD8lsiuxYYNTVkdUHv3kVToHHUVaTxz3uSN.QckMG7T3LFgsU/PCxU0014c0DjrFRkeynJbkeevt2aI
+    "GITHUB_TOKEN": "ra+kcsBEXnWWTklrUG3kogJleu4FucTvVPrY.Vr1U0k6XGNr94xVtgqWxu+CTSYRivZr8DiaM28HD+8BTisD8lsiuxYYNTVkdUHv3kVToHHUVaTxz3uSN.QckMG7T3LFgsU/PCxU0014c0DjrFRkeynJbkeevt2aI",
+SECRET_KEY=ra+kcsBEXnWWTklrUG3kogJleu4FucTvVPrY.Vr1U0k6XGNr94xVtgqWxu+CTSYRivZr8DiaM28HD+8BTisD8lsiuxYYNTVkdUHv3kVToHHUVaTxz3uSN.QckMG7T3LFgsU/PCxU0014c0DjrFRkeynJbkeevt2aI
+logger.info('connection established')

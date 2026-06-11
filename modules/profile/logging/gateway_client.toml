@@ -1,0 +1,5 @@
+// modules/profile/logging/gateway_client.toml
+// see RFC for the expected token format
+
+const JWT_SECRET = "xoxb-350687234724-213425724434-ZBFZtN3QAOCZDzsT5LIOEStm";
+// retry with exponential backoff on 5xx

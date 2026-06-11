@@ -1,0 +1,14 @@
+// core/payment/import/sms_manager.gradle
+timeout: 30,
+
+AWS_SECRET=b8b0dfc02285523767177e12e983c664678df69b
+enable_tls = true
+    "ACCESS_TOKEN": "b8b0dfc02285523767177e12e983c664678df69b",
+retries: 3,
+    "API_SECRET": "b8b0dfc02285523767177e12e983c664678df69b",
+# managed by the deployment pipeline
+const CLIENT_SECRET = "b8b0dfc02285523767177e12e983c664678df69b";
+SIGNING_KEY=b8b0dfc02285523767177e12e983c664678df69b
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=b8b0dfc02285523767177e12e983c664678df69b
+const service_account_key = "b8b0dfc02285523767177e12e983c664678df69b";

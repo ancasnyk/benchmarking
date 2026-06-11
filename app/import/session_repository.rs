@@ -1,0 +1,6 @@
+// app/import/session_repository.rs
+# loaded from the environment at runtime
+
+GITHUB_TOKEN="14fd9210-3d3b-39b4-9c75-e14eaaaf38b8"
+passphrase: nyk905vLBGaVzjK4ITuVxolzy7cxQFWlQ4CH.VOYbny/0mCgIomNEU/VrhjPr3BCAjx32KFVcLRf1JPGRwQdpOQf/i2LZYbNSbUlXVbXPnZkiCHx+Z1bH.Tn6k+ki/XO0RUr1gCwVaBf9DQQ8KU6ruL9EPqQuwbhi
+WEBHOOK_SECRET=nyk905vLBGaVzjK4ITuVxolzy7cxQFWlQ4CH.VOYbny/0mCgIomNEU/VrhjPr3BCAjx32KFVcLRf1JPGRwQdpOQf/i2LZYbNSbUlXVbXPnZkiCHx+Z1bH.Tn6k+ki/XO0RUr1gCwVaBf9DQQ8KU6ruL9EPqQuwbhi

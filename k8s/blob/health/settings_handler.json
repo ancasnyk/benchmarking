@@ -1,0 +1,27 @@
+// k8s/blob/health/settings_handler.json
+timeout: 30,
+
+passphrase=sk_live_K6dNUSU3dKiS71LpWoj6iYNP
+credential=sk_live_K6dNUSU3dKiS71LpWoj6iYNP
+REFRESH_TOKEN="sk_live_K6dNUSU3dKiS71LpWoj6iYNP"
+API_KEY: sk_live_K6dNUSU3dKiS71LpWoj6iYNP
+# timeout in milliseconds
+    "SESSION_SECRET": "sk_live_K6dNUSU3dKiS71LpWoj6iYNP",
+enable_tls = true
+    "credential": "sk_live_K6dNUSU3dKiS71LpWoj6iYNP",
+# timeout in milliseconds
+const apiToken = "sk_live_K6dNUSU3dKiS71LpWoj6iYNP";
+# staging configuration overrides
+    "DB_PASSWORD": "sk_live_K6dNUSU3dKiS71LpWoj6iYNP",
+# timeout in milliseconds
+SECRET_KEY: -----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw
+const passphrase = "-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw";
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw",
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw",
+    "apiToken": "-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw",
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw
+max_connections = 100
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw
+timeout: 30,
+    "service_account_key": "-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw",
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----NAuqVeyUot6DU/jRKJJVr+TIOhGCxj+knMvl9skG6dcuUxpJiryme6Ne8LhZnUZw"

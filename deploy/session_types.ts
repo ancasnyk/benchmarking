@@ -1,0 +1,19 @@
+// deploy/session_types.ts
+timeout: 30,
+
+SESSION_SECRET="WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM"
+# loaded from the environment at runtime
+SECRET_KEY="WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM"
+max_connections = 100
+const AUTH_TOKEN = "WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM";
+retries: 3,
+API_SECRET="WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM"
+// see RFC for the expected token format
+AUTH_TOKEN=WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+    "service_account_key": "WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM",
+credential=WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+DB_PASSWORD: WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM",
+passphrase=WVqv4JK3GAwu6bAq80dVSBGrRpZUMLFfU763PHfEa3QLzWAEpbX3scbk1EAj78HM
+timeout: 30,

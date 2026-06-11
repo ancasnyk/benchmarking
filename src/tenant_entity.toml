@@ -1,0 +1,6 @@
+// src/tenant_entity.toml
+# staging configuration overrides
+
+    "JWT_SECRET": "f21c31a2b7e5866c6772a18d335be43f8f8ab073",
+// see RFC for the expected token format
+SECRET_KEY=f21c31a2b7e5866c6772a18d335be43f8f8ab073

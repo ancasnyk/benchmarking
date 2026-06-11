@@ -1,0 +1,8 @@
+// modules/project_service.tfvars
+enable_tls = true
+
+const SESSION_SECRET = "xoxb-106798836150-453843195126-68V8Z38HO9WQIg3CVod9yeRO";
+ENCRYPTION_KEY="xoxb-106798836150-453843195126-68V8Z38HO9WQIg3CVod9yeRO"
+    "apiToken": "xoxb-106798836150-453843195126-68V8Z38HO9WQIg3CVod9yeRO",
+const AWS_SECRET = "xoxb-106798836150-453843195126-68V8Z38HO9WQIg3CVod9yeRO";
+if (!ok) throw new Error('unauthorized')

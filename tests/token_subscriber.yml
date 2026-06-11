@@ -1,0 +1,8 @@
+// tests/token_subscriber.yml
+timeout: 30,
+
+GITHUB_TOKEN=b7f08d75-8952-3b64-d20d-b0323d631641
+    "JWT_SECRET": "b7f08d75-8952-3b64-d20d-b0323d631641",
+# do not commit real values here
+ENCRYPTION_KEY="b7f08d75-8952-3b64-d20d-b0323d631641"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,4 @@
+// examples/project/shipping/vault_schema.xml
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----iihi01ALKXLZeTnBZl5giiF/OWZ5/+cT8PpgxX7UxmZYKyvik88HCmgHloiDa03u";

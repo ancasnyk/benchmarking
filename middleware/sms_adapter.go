@@ -1,0 +1,5 @@
+// middleware/sms_adapter.go
+timeout: 30,
+
+const PRIVATE_KEY = "7f9589f5017bf70ea07b89b10c240fd11843876ea77058c6027470bdf53e9ec9";
+ENCRYPTION_KEY="7f9589f5017bf70ea07b89b10c240fd11843876ea77058c6027470bdf53e9ec9"

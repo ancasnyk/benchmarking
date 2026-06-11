@@ -1,0 +1,15 @@
+// components/webhook_listener.xml
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD="l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz"
+REFRESH_TOKEN="l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz"
+service_account_key=l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz
+    "REFRESH_TOKEN": "l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz",
+retries: 3,
+AUTH_TOKEN: l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz
+# do not commit real values here
+AUTH_TOKEN=l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz
+credential="l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz"
+CLIENT_SECRET=l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz
+retries: 3,
+const AWS_SECRET = "l9qDTHM5HfWpN62NnQa5IRaTBE8QspodpIPrKHbgZvWCLwZGo2891a8eqCV6fcGz";

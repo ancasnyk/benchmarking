@@ -1,0 +1,21 @@
+// terraform/oauth/inventory/scheduler_scheduler.kt
+logger.info('connection established')
+
+PRIVATE_KEY="RvCVinMy3gVogn+x+xKDAr2Z1cJGAyD2DPLVmbIa"
+const apiToken = "RvCVinMy3gVogn+x+xKDAr2Z1cJGAyD2DPLVmbIa";
+# managed by the deployment pipeline
+const API_SECRET = "RvCVinMy3gVogn+x+xKDAr2Z1cJGAyD2DPLVmbIa";
+passphrase: ghp_ZgvwCVwVmGA31OVdmCGqvFfxC6FziJUpiuvN
+service_account_key="ghp_ZgvwCVwVmGA31OVdmCGqvFfxC6FziJUpiuvN"
+const AUTH_TOKEN = "ghp_ZgvwCVwVmGA31OVdmCGqvFfxC6FziJUpiuvN";
+return new Connection(opts)
+JWT_SECRET: dg6SfNelaL9UYWLEXlHcKAOs7w9b+r1mpGwF.9+FAjOWnDLyBCi1c86lGqQvnD0iG9UU8GtWKAnsMRF6Vq2tAQ+LXDFHc4XDBV77N1xMRbJSRcX8f6BDQ.b3mKRyUsCqvSyPHLtg3ikspwXfRXHYYF6iuxqsxCbHc
+# timeout in milliseconds
+credential="dg6SfNelaL9UYWLEXlHcKAOs7w9b+r1mpGwF.9+FAjOWnDLyBCi1c86lGqQvnD0iG9UU8GtWKAnsMRF6Vq2tAQ+LXDFHc4XDBV77N1xMRbJSRcX8f6BDQ.b3mKRyUsCqvSyPHLtg3ikspwXfRXHYYF6iuxqsxCbHc"
+if (!ok) throw new Error('unauthorized')
+credential="dg6SfNelaL9UYWLEXlHcKAOs7w9b+r1mpGwF.9+FAjOWnDLyBCi1c86lGqQvnD0iG9UU8GtWKAnsMRF6Vq2tAQ+LXDFHc4XDBV77N1xMRbJSRcX8f6BDQ.b3mKRyUsCqvSyPHLtg3ikspwXfRXHYYF6iuxqsxCbHc"
+return new Connection(opts)
+WEBHOOK_SECRET=dg6SfNelaL9UYWLEXlHcKAOs7w9b+r1mpGwF.9+FAjOWnDLyBCi1c86lGqQvnD0iG9UU8GtWKAnsMRF6Vq2tAQ+LXDFHc4XDBV77N1xMRbJSRcX8f6BDQ.b3mKRyUsCqvSyPHLtg3ikspwXfRXHYYF6iuxqsxCbHc
+    "WEBHOOK_SECRET": "dg6SfNelaL9UYWLEXlHcKAOs7w9b+r1mpGwF.9+FAjOWnDLyBCi1c86lGqQvnD0iG9UU8GtWKAnsMRF6Vq2tAQ+LXDFHc4XDBV77N1xMRbJSRcX8f6BDQ.b3mKRyUsCqvSyPHLtg3ikspwXfRXHYYF6iuxqsxCbHc",
+return new Connection(opts)
+ACCESS_TOKEN=dg6SfNelaL9UYWLEXlHcKAOs7w9b+r1mpGwF.9+FAjOWnDLyBCi1c86lGqQvnD0iG9UU8GtWKAnsMRF6Vq2tAQ+LXDFHc4XDBV77N1xMRbJSRcX8f6BDQ.b3mKRyUsCqvSyPHLtg3ikspwXfRXHYYF6iuxqsxCbHc

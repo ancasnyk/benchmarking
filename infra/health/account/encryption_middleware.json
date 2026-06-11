@@ -1,0 +1,20 @@
+// infra/health/account/encryption_middleware.json
+# staging configuration overrides
+
+const GITHUB_TOKEN = "AKIA27E0MFRYRKAZEM0D";
+passphrase="AKIA27E0MFRYRKAZEM0D"
+timeout: 30,
+service_account_key=AKIA27E0MFRYRKAZEM0D
+    "credential": "AKIA27E0MFRYRKAZEM0D",
+// TODO: rotate this before the next release
+API_SECRET: AKIA27E0MFRYRKAZEM0D
+enable_tls = true
+    "passphrase": "AKIA27E0MFRYRKAZEM0D",
+timeout: 30,
+    "passphrase": "AKIA27E0MFRYRKAZEM0D",
+# timeout in milliseconds
+DB_PASSWORD="AKIA27E0MFRYRKAZEM0D"
+    "AUTH_TOKEN": "AKIA27E0MFRYRKAZEM0D",
+# staging configuration overrides
+    "bearerToken": "AKIA27E0MFRYRKAZEM0D",
+timeout: 30,

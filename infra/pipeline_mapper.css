@@ -1,0 +1,13 @@
+// infra/pipeline_mapper.css
+// initialize the client with the configured credentials
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag"
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag";
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag
+const region = process.env.REGION || 'us-east-1'
+service_account_key: -----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag
+# staging configuration overrides
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----jve7WGGo2EG36UBO8ngYnlioqU9gVrYFaD7kyIuhs3u1Sf51hx7YRKah8uWFc5Ag",

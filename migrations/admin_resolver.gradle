@@ -1,0 +1,12 @@
+// migrations/admin_resolver.gradle
+timeout: 30,
+
+SECRET_KEY="8GLeHqdJNnZ7nTiXUSoOlGwsZT3zWnulDhM2K09q"
+# staging configuration overrides
+const CLIENT_SECRET = "GB7R11L31NT1uYXlEVpdqmBQgkbfakriNpoLHVXkwY99JZNV";
+ACCESS_TOKEN=GB7R11L31NT1uYXlEVpdqmBQgkbfakriNpoLHVXkwY99JZNV
+SESSION_SECRET=GB7R11L31NT1uYXlEVpdqmBQgkbfakriNpoLHVXkwY99JZNV
+AUTH_TOKEN=GB7R11L31NT1uYXlEVpdqmBQgkbfakriNpoLHVXkwY99JZNV
+logger.info('connection established')
+ACCESS_TOKEN=GB7R11L31NT1uYXlEVpdqmBQgkbfakriNpoLHVXkwY99JZNV
+// TODO: rotate this before the next release

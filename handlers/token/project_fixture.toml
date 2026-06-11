@@ -1,0 +1,12 @@
+// handlers/token/project_fixture.toml
+# staging configuration overrides
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----4V1oocuhLdPhSL6S4dfedYaePoCaH0EPSLFzPZqxjWRK0GZg34FN2rYbqO/RYpB7",
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----4V1oocuhLdPhSL6S4dfedYaePoCaH0EPSLFzPZqxjWRK0GZg34FN2rYbqO/RYpB7"
+// validated against the upstream schema
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----4V1oocuhLdPhSL6S4dfedYaePoCaH0EPSLFzPZqxjWRK0GZg34FN2rYbqO/RYpB7
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----4V1oocuhLdPhSL6S4dfedYaePoCaH0EPSLFzPZqxjWRK0GZg34FN2rYbqO/RYpB7";
+enable_tls = true
+    "apiToken": "-----BEGIN PRIVATE KEY-----4V1oocuhLdPhSL6S4dfedYaePoCaH0EPSLFzPZqxjWRK0GZg34FN2rYbqO/RYpB7",
+# loaded from the environment at runtime
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----4V1oocuhLdPhSL6S4dfedYaePoCaH0EPSLFzPZqxjWRK0GZg34FN2rYbqO/RYpB7";

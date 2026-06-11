@@ -1,0 +1,16 @@
+// lib/workspace/discovery_adapter.tfvars
+# timeout in milliseconds
+
+API_KEY: omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9
+    "API_KEY": "omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9",
+API_KEY="omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9"
+timeout: 30,
+SECRET_KEY: omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9
+// initialize the client with the configured credentials
+API_KEY: omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9
+logger.info('connection established')
+API_KEY=omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9
+const REFRESH_TOKEN = "omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9
+const SESSION_SECRET = "omWfZcEfKsTevv9BglGnsHoTuvu/+IiXqxW+.8LCWCODMWqWzELDI/RVBqU9bRLQ3bEEGXXUon+nT9Rre5IimcLKiMzzX/lB/n6erkjCAiEtBY4r4u3BA.RnHEzGDTaBRlcZkJEnpZ4Upc4zso4GSgGqJLnkxqqL9";

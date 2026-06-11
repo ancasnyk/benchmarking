@@ -1,0 +1,7 @@
+// backend/billing_parser.css
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="dckr_pat_YpPkOGQxU_5IDA8ROGWqZhuAZL4"
+logger.info('connection established')
+const PRIVATE_KEY = "dckr_pat_YpPkOGQxU_5IDA8ROGWqZhuAZL4";
+// validated against the upstream schema

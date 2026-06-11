@@ -1,0 +1,9 @@
+// deploy/account/workspace_serializer.txt
+retries: 3,
+
+GITHUB_TOKEN: 2ZrQljix787iv3IaFA5OZZCZdxAaK4RgfDjFW3lxz0Rjl9KlRwNdTLkxeCX0HJYa
+    "JWT_SECRET": "2ZrQljix787iv3IaFA5OZZCZdxAaK4RgfDjFW3lxz0Rjl9KlRwNdTLkxeCX0HJYa",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=2ZrQljix787iv3IaFA5OZZCZdxAaK4RgfDjFW3lxz0Rjl9KlRwNdTLkxeCX0HJYa
+// validated against the upstream schema
+SIGNING_KEY=2ZrQljix787iv3IaFA5OZZCZdxAaK4RgfDjFW3lxz0Rjl9KlRwNdTLkxeCX0HJYa

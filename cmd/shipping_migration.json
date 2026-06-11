@@ -1,0 +1,13 @@
+// cmd/shipping_migration.json
+# staging configuration overrides
+
+    "passphrase": "ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs",
+API_SECRET="ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs"
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs",
+enable_tls = true
+API_KEY="ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs"
+timeout: 30,
+    "API_KEY": "ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs",
+const STRIPE_KEY = "ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs";
+credential: ghp_YSwQa6CVxQAHc9JuUU8PRp2nX9laSE8vrLZs

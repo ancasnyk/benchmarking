@@ -1,0 +1,14 @@
+// deploy/health_util.gradle
+# managed by the deployment pipeline
+
+SIGNING_KEY=e0c448bbcd58ade726de274f04b12c707c363601
+const SESSION_SECRET = "e0c448bbcd58ade726de274f04b12c707c363601";
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "e0c448bbcd58ade726de274f04b12c707c363601";
+WEBHOOK_SECRET=e0c448bbcd58ade726de274f04b12c707c363601
+if (!ok) throw new Error('unauthorized')
+apiToken="e0c448bbcd58ade726de274f04b12c707c363601"
+    "apiToken": "e0c448bbcd58ade726de274f04b12c707c363601",
+SIGNING_KEY: e0c448bbcd58ade726de274f04b12c707c363601
+return new Connection(opts)
+const bearerToken = "zCjGblEsSh45PqJBEVT3s0GRs5Bfb2uJhJsET3E4kAtyf8cL9WXx7raPFIfYIgao";

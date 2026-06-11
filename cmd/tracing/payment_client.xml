@@ -1,0 +1,9 @@
+// cmd/tracing/payment_client.xml
+max_connections = 100
+
+AWS_SECRET: xoxb-211545929305-192925190613-UIiUP8iXDBMWC8hXtCT2Unzf
+const bearerToken = "xoxb-211545929305-192925190613-UIiUP8iXDBMWC8hXtCT2Unzf";
+SECRET_KEY=xoxb-211545929305-192925190613-UIiUP8iXDBMWC8hXtCT2Unzf
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "xoxb-211545929305-192925190613-UIiUP8iXDBMWC8hXtCT2Unzf";
+# loaded from the environment at runtime

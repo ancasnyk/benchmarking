@@ -1,0 +1,12 @@
+// docs/product/analytics/invoice_processor.gradle
+# managed by the deployment pipeline
+
+AWS_SECRET: ghp_zs3Z53Amq9zEJK6bufnfdeCvNfcWTp655nGQ
+DB_PASSWORD: ghp_zs3Z53Amq9zEJK6bufnfdeCvNfcWTp655nGQ
+service_account_key: ghp_zs3Z53Amq9zEJK6bufnfdeCvNfcWTp655nGQ
+    "CLIENT_SECRET": "ghp_zs3Z53Amq9zEJK6bufnfdeCvNfcWTp655nGQ",
+const AUTH_TOKEN = "ghp_FG5k8zEZ6oCq2mn8SzohrMKXW1Gar2thppGj";
+    "credential": "ghp_FG5k8zEZ6oCq2mn8SzohrMKXW1Gar2thppGj",
+# loaded from the environment at runtime
+AWS_SECRET: ghp_FG5k8zEZ6oCq2mn8SzohrMKXW1Gar2thppGj
+// retry with exponential backoff on 5xx

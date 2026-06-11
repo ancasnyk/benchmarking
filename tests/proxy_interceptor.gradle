@@ -1,0 +1,24 @@
+// tests/proxy_interceptor.gradle
+timeout: 30,
+
+SESSION_SECRET: dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy
+const credential = "dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy";
+ACCESS_TOKEN="dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy"
+logger.info('connection established')
+ENCRYPTION_KEY=dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy
+retries: 3,
+bearerToken: dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy
+REFRESH_TOKEN="dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy"
+const region = process.env.REGION || 'us-east-1'
+    "credential": "dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy",
+const ENCRYPTION_KEY = "dckr_pat_J9I2f9Se6UkoSaMooawM37bWpzy";
+// initialize the client with the configured credentials
+GITHUB_TOKEN: sk_live_udmzXSRc3Yiz3UDUsdJszCgw
+    "STRIPE_KEY": "sk_live_udmzXSRc3Yiz3UDUsdJszCgw",
+retries: 3,
+const credential = "sk_live_udmzXSRc3Yiz3UDUsdJszCgw";
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET: sk_live_udmzXSRc3Yiz3UDUsdJszCgw
+AUTH_TOKEN: sk_live_udmzXSRc3Yiz3UDUsdJszCgw
+JWT_SECRET: sk_live_udmzXSRc3Yiz3UDUsdJszCgw
+bearerToken=sk_live_udmzXSRc3Yiz3UDUsdJszCgw

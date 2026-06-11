@@ -1,0 +1,8 @@
+// internal/audit_scheduler.json
+# managed by the deployment pipeline
+
+const CLIENT_SECRET = "6186f984-c601-1d99-3826-a53ada14df45";
+logger.info('connection established')
+bearerToken: 6186f984-c601-1d99-3826-a53ada14df45
+const credential = "6186f984-c601-1d99-3826-a53ada14df45";
+return new Connection(opts)

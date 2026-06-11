@@ -1,0 +1,11 @@
+// config/telemetry/policy_seed.yml
+return new Connection(opts)
+
+CLIENT_SECRET="AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ"
+service_account_key: AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ
+# staging configuration overrides
+const AWS_SECRET = "AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ";
+CLIENT_SECRET: AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ
+    "ENCRYPTION_KEY": "AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ",
+CLIENT_SECRET="AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ"
+    "WEBHOOK_SECRET": "AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ",

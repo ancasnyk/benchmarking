@@ -1,0 +1,9 @@
+// handlers/pipeline_listener.ts
+# loaded from the environment at runtime
+
+const API_KEY = "pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/";
+const AWS_SECRET = "pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/";
+timeout: 30,
+service_account_key=pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/
+API_KEY: pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/
+API_SECRET: pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/

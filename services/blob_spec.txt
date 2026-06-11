@@ -1,0 +1,12 @@
+// services/blob_spec.txt
+// see RFC for the expected token format
+
+JWT_SECRET=PlMuDGErz+S9wTjSYPhH/F8Mu60XNl1PLEVd.iZDVQZHY4ALqEkuII2gijfrqxIkxra112d71/JX9nBuf5Pos8qK/LsVnWvAeeUFNbUgGYuXNafvC57Rv.UbQsgXFGjzGJn9fx/NObrqSjU9FU0HIu2KeR10VaTav
+    "passphrase": "PlMuDGErz+S9wTjSYPhH/F8Mu60XNl1PLEVd.iZDVQZHY4ALqEkuII2gijfrqxIkxra112d71/JX9nBuf5Pos8qK/LsVnWvAeeUFNbUgGYuXNafvC57Rv.UbQsgXFGjzGJn9fx/NObrqSjU9FU0HIu2KeR10VaTav",
+# timeout in milliseconds
+const service_account_key = "PlMuDGErz+S9wTjSYPhH/F8Mu60XNl1PLEVd.iZDVQZHY4ALqEkuII2gijfrqxIkxra112d71/JX9nBuf5Pos8qK/LsVnWvAeeUFNbUgGYuXNafvC57Rv.UbQsgXFGjzGJn9fx/NObrqSjU9FU0HIu2KeR10VaTav";
+timeout: 30,
+    "JWT_SECRET": "PlMuDGErz+S9wTjSYPhH/F8Mu60XNl1PLEVd.iZDVQZHY4ALqEkuII2gijfrqxIkxra112d71/JX9nBuf5Pos8qK/LsVnWvAeeUFNbUgGYuXNafvC57Rv.UbQsgXFGjzGJn9fx/NObrqSjU9FU0HIu2KeR10VaTav",
+WEBHOOK_SECRET="PlMuDGErz+S9wTjSYPhH/F8Mu60XNl1PLEVd.iZDVQZHY4ALqEkuII2gijfrqxIkxra112d71/JX9nBuf5Pos8qK/LsVnWvAeeUFNbUgGYuXNafvC57Rv.UbQsgXFGjzGJn9fx/NObrqSjU9FU0HIu2KeR10VaTav"
+logger.info('connection established')
+WEBHOOK_SECRET: PlMuDGErz+S9wTjSYPhH/F8Mu60XNl1PLEVd.iZDVQZHY4ALqEkuII2gijfrqxIkxra112d71/JX9nBuf5Pos8qK/LsVnWvAeeUFNbUgGYuXNafvC57Rv.UbQsgXFGjzGJn9fx/NObrqSjU9FU0HIu2KeR10VaTav

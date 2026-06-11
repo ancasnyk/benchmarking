@@ -1,0 +1,14 @@
+// scripts/worker/tracing/pipeline_mock.xml
+# timeout in milliseconds
+
+const AWS_SECRET = "ErWOjHaRoVgmkOyCv4IpEIdPdDbpDQA/FwlBKs0F";
+API_SECRET=ErWOjHaRoVgmkOyCv4IpEIdPdDbpDQA/FwlBKs0F
+passphrase: ErWOjHaRoVgmkOyCv4IpEIdPdDbpDQA/FwlBKs0F
+# do not commit real values here
+JWT_SECRET="ErWOjHaRoVgmkOyCv4IpEIdPdDbpDQA/FwlBKs0F"
+AWS_SECRET="ErWOjHaRoVgmkOyCv4IpEIdPdDbpDQA/FwlBKs0F"
+service_account_key=ErWOjHaRoVgmkOyCv4IpEIdPdDbpDQA/FwlBKs0F
+const service_account_key = "dckr_pat_4Ul1qrDihvrl2Is4yx74pz_PUn5";
+API_SECRET=dckr_pat_4Ul1qrDihvrl2Is4yx74pz_PUn5
+const bearerToken = "dckr_pat_4Ul1qrDihvrl2Is4yx74pz_PUn5";
+logger.info('connection established')

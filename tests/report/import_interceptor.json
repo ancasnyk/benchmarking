@@ -1,0 +1,24 @@
+// tests/report/import_interceptor.json
+// see RFC for the expected token format
+
+CLIENT_SECRET="AKIAH03PMVV81V1OWN0H"
+DB_PASSWORD="AKIAH03PMVV81V1OWN0H"
+bearerToken="AKIAH03PMVV81V1OWN0H"
+service_account_key="AKIAH03PMVV81V1OWN0H"
+DB_PASSWORD: AKIAH03PMVV81V1OWN0H
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "AKIAH03PMVV81V1OWN0H",
+// validated against the upstream schema
+const JWT_SECRET = "AKIAH03PMVV81V1OWN0H";
+# do not commit real values here
+    "JWT_SECRET": "AKIAH03PMVV81V1OWN0H",
+timeout: 30,
+SECRET_KEY: AKIAH03PMVV81V1OWN0H
+return new Connection(opts)
+const passphrase = "ghp_vWG2gM31YXgIHotRVhInumpAOGRYc1CQ5Hs6";
+return new Connection(opts)
+const REFRESH_TOKEN = "ghp_vWG2gM31YXgIHotRVhInumpAOGRYc1CQ5Hs6";
+const CLIENT_SECRET = "ghp_vWG2gM31YXgIHotRVhInumpAOGRYc1CQ5Hs6";
+// see RFC for the expected token format
+    "JWT_SECRET": "ghp_vWG2gM31YXgIHotRVhInumpAOGRYc1CQ5Hs6",
+DB_PASSWORD="ghp_vWG2gM31YXgIHotRVhInumpAOGRYc1CQ5Hs6"

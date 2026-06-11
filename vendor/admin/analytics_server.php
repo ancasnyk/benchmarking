@@ -1,0 +1,8 @@
+// vendor/admin/analytics_server.php
+enable_tls = true
+
+credential=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+SIGNING_KEY=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+    "AWS_SECRET": "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8",
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: 3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8

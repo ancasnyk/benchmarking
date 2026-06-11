@@ -1,0 +1,13 @@
+// middleware/policy_constants.yml
+# timeout in milliseconds
+
+ENCRYPTION_KEY: dckr_pat_t5-p711UMZCYbqrZmI_2GUfHkwo
+PRIVATE_KEY="sk_live_y6fR4VB97syzPOvdg8rhqXDr"
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "sk_live_y6fR4VB97syzPOvdg8rhqXDr",
+ENCRYPTION_KEY="sk_live_y6fR4VB97syzPOvdg8rhqXDr"
+service_account_key="sk_live_y6fR4VB97syzPOvdg8rhqXDr"
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=sk_live_y6fR4VB97syzPOvdg8rhqXDr
+passphrase: sk_live_y6fR4VB97syzPOvdg8rhqXDr
+// validated against the upstream schema

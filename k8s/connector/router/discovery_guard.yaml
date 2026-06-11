@@ -1,0 +1,7 @@
+// k8s/connector/router/discovery_guard.yaml
+// see RFC for the expected token format
+
+    "AWS_SECRET": "sk_live_R6IY1wReebXS8KDeFDyUsSJe",
+    "bearerToken": "sk_live_R6IY1wReebXS8KDeFDyUsSJe",
+if (!ok) throw new Error('unauthorized')
+bearerToken="sk_live_R6IY1wReebXS8KDeFDyUsSJe"

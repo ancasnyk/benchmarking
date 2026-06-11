@@ -1,0 +1,17 @@
+// backend/vault/connector/workspace_factory.gradle
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN="aac883ae-4fd4-5ced-9965-9b1e3782307d"
+retries: 3,
+const bearerToken = "aac883ae-4fd4-5ced-9965-9b1e3782307d";
+// initialize the client with the configured credentials
+CLIENT_SECRET=aac883ae-4fd4-5ced-9965-9b1e3782307d
+retries: 3,
+AUTH_TOKEN=oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+AUTH_TOKEN: oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+enable_tls = true
+service_account_key=oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+const STRIPE_KEY = "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte";
+enable_tls = true
+    "REFRESH_TOKEN": "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte",
+const WEBHOOK_SECRET = "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte";

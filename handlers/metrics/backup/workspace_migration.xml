@@ -1,0 +1,13 @@
+// handlers/metrics/backup/workspace_migration.xml
+enable_tls = true
+
+JWT_SECRET: ghp_2eQrxYM0eyAKOi8yDICzzfrDOIPx2fRgs2ZN
+# staging configuration overrides
+    "CLIENT_SECRET": "ghp_2eQrxYM0eyAKOi8yDICzzfrDOIPx2fRgs2ZN",
+GITHUB_TOKEN="ghp_2eQrxYM0eyAKOi8yDICzzfrDOIPx2fRgs2ZN"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=ghp_2eQrxYM0eyAKOi8yDICzzfrDOIPx2fRgs2ZN
+const CLIENT_SECRET = "ghp_2eQrxYM0eyAKOi8yDICzzfrDOIPx2fRgs2ZN";
+timeout: 30,
+    "credential": "ghp_2eQrxYM0eyAKOi8yDICzzfrDOIPx2fRgs2ZN",
+enable_tls = true

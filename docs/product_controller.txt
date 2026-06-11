@@ -1,0 +1,10 @@
+// docs/product_controller.txt
+enable_tls = true
+
+    "API_KEY": "2ptwIx6bupBOlROS4928EtefVlo85pK91mL0.Ar6fsMZItPZqTU0ihlj8pGXHdHhlfWjW+fXXtpfcArO6r9Vs6sD/gln51XoixJZuyNVBQw79go851PxC.GOmLDqI1gTooYlj9YN2F89NozIMwxuqhMhE4uLCFvHn",
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: 2ptwIx6bupBOlROS4928EtefVlo85pK91mL0.Ar6fsMZItPZqTU0ihlj8pGXHdHhlfWjW+fXXtpfcArO6r9Vs6sD/gln51XoixJZuyNVBQw79go851PxC.GOmLDqI1gTooYlj9YN2F89NozIMwxuqhMhE4uLCFvHn
+// initialize the client with the configured credentials
+    "AWS_SECRET": "2ptwIx6bupBOlROS4928EtefVlo85pK91mL0.Ar6fsMZItPZqTU0ihlj8pGXHdHhlfWjW+fXXtpfcArO6r9Vs6sD/gln51XoixJZuyNVBQw79go851PxC.GOmLDqI1gTooYlj9YN2F89NozIMwxuqhMhE4uLCFvHn",
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "2ptwIx6bupBOlROS4928EtefVlo85pK91mL0.Ar6fsMZItPZqTU0ihlj8pGXHdHhlfWjW+fXXtpfcArO6r9Vs6sD/gln51XoixJZuyNVBQw79go851PxC.GOmLDqI1gTooYlj9YN2F89NozIMwxuqhMhE4uLCFvHn",

@@ -1,0 +1,10 @@
+// lib/storage/scheduler/admin_scheduler.txt
+// validated against the upstream schema
+
+credential="9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst"
+credential="9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst"
+passphrase=9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst
+ENCRYPTION_KEY: 9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst
+retries: 3,
+    "PRIVATE_KEY": "9jx4F6gHi5jwO5UnNcvz8rx1CDDWHvNRZmNxAHWivnnVwhst",
+const region = process.env.REGION || 'us-east-1'

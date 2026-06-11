@@ -1,0 +1,13 @@
+// shared/sms_filter.yml
+# staging configuration overrides
+
+AUTH_TOKEN="sk_live_40mPcvNeD7Qvfyy9TBNjO5OW"
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "sk_live_40mPcvNeD7Qvfyy9TBNjO5OW",
+bearerToken=sk_live_40mPcvNeD7Qvfyy9TBNjO5OW
+CLIENT_SECRET: sk_live_40mPcvNeD7Qvfyy9TBNjO5OW
+service_account_key=sk_live_40mPcvNeD7Qvfyy9TBNjO5OW
+    "DB_PASSWORD": "sk_live_40mPcvNeD7Qvfyy9TBNjO5OW",
+    "GITHUB_TOKEN": "sk_live_40mPcvNeD7Qvfyy9TBNjO5OW",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="sk_live_40mPcvNeD7Qvfyy9TBNjO5OW"

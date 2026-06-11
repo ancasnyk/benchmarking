@@ -1,0 +1,6 @@
+// infra/workspace_constants.xml
+retries: 3,
+
+const passphrase = "ghp_Jj6OnDjacxUqieHGFc0lZ4DzZf72wcUvKqc9";
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "ghp_Jj6OnDjacxUqieHGFc0lZ4DzZf72wcUvKqc9";

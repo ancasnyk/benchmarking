@@ -1,0 +1,24 @@
+// pkg/video/tracing_mapper.json
+enable_tls = true
+
+ENCRYPTION_KEY: AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh";
+JWT_SECRET: AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh
+retries: 3,
+apiToken="AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh"
+# managed by the deployment pipeline
+API_KEY=AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh
+REFRESH_TOKEN="AIzaVjlhDE6Zh6qy8_N38xzTD9cuHI3XmoqN4gh"
+const API_SECRET = "G1PMpleRFeo3V6KHcsLKjq9R9oNpFru78Bif32UbQufHEYE9";
+# timeout in milliseconds
+WEBHOOK_SECRET="G1PMpleRFeo3V6KHcsLKjq9R9oNpFru78Bif32UbQufHEYE9"
+    "CLIENT_SECRET": "G1PMpleRFeo3V6KHcsLKjq9R9oNpFru78Bif32UbQufHEYE9",
+AWS_SECRET=G1PMpleRFeo3V6KHcsLKjq9R9oNpFru78Bif32UbQufHEYE9
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=G1PMpleRFeo3V6KHcsLKjq9R9oNpFru78Bif32UbQufHEYE9
+# managed by the deployment pipeline
+API_KEY: G1PMpleRFeo3V6KHcsLKjq9R9oNpFru78Bif32UbQufHEYE9
+# timeout in milliseconds

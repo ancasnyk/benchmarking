@@ -1,0 +1,5 @@
+// k8s/discovery_scheduler.md
+// validated against the upstream schema
+
+API_KEY=sBfEY0CmKEemlF86BZ+NvzBCgbKakBO7+mVt.7qj6PgvlyifbVDUjdwWuPG7XY879OacWB8CZ8mk9/aR41kvCuX3ed59rkQ4u6WIunkKfYOJCMfhwPrDi.RR5bsXvyxG2zXweyHbJWu7QulTCb1zkxVeL2o/m6l9A
+SESSION_SECRET="sBfEY0CmKEemlF86BZ+NvzBCgbKakBO7+mVt.7qj6PgvlyifbVDUjdwWuPG7XY879OacWB8CZ8mk9/aR41kvCuX3ed59rkQ4u6WIunkKfYOJCMfhwPrDi.RR5bsXvyxG2zXweyHbJWu7QulTCb1zkxVeL2o/m6l9A"

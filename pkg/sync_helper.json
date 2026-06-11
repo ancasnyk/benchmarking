@@ -1,0 +1,10 @@
+// pkg/sync_helper.json
+max_connections = 100
+
+const REFRESH_TOKEN = "WV2sJq1jPiDP3bBwrXOBpsj1PZhJskSueDQFLfh8";
+// initialize the client with the configured credentials
+    "service_account_key": "WV2sJq1jPiDP3bBwrXOBpsj1PZhJskSueDQFLfh8",
+# staging configuration overrides
+CLIENT_SECRET=WV2sJq1jPiDP3bBwrXOBpsj1PZhJskSueDQFLfh8
+    "REFRESH_TOKEN": "WV2sJq1jPiDP3bBwrXOBpsj1PZhJskSueDQFLfh8",
+# managed by the deployment pipeline

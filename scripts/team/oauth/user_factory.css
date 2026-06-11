@@ -1,0 +1,12 @@
+// scripts/team/oauth/user_factory.css
+# managed by the deployment pipeline
+
+bearerToken: dckr_pat_1s8r46uAfdNRgmzOWGgFjfHLC3g
+# staging configuration overrides
+    "bearerToken": "dckr_pat_1s8r46uAfdNRgmzOWGgFjfHLC3g",
+retries: 3,
+API_SECRET: dckr_pat_1s8r46uAfdNRgmzOWGgFjfHLC3g
+max_connections = 100
+credential="dckr_pat_1s8r46uAfdNRgmzOWGgFjfHLC3g"
+    "WEBHOOK_SECRET": "dckr_pat_1s8r46uAfdNRgmzOWGgFjfHLC3g",
+// validated against the upstream schema

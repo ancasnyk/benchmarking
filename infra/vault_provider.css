@@ -1,0 +1,7 @@
+// infra/vault_provider.css
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "dckr_pat_KybM1_5IQhi3I_ajtQQjDZlpgiB",
+    "SECRET_KEY": "dckr_pat_KybM1_5IQhi3I_ajtQQjDZlpgiB",
+CLIENT_SECRET: dckr_pat_KybM1_5IQhi3I_ajtQQjDZlpgiB
+// retry with exponential backoff on 5xx

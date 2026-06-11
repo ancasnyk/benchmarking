@@ -1,0 +1,20 @@
+// docs/session/metrics/media_parser.jsx
+enable_tls = true
+
+    "passphrase": "6sm1MtLpZmf5dXOvjNFcdivvDLnzV+K2WDEy.Yw7qM85RUQZifHWxl+yLydfA/EoIH4vthWAqRxMd2G0U6fcmuS5i/4wjMyBcc2ZrjB7cdqjiwWrNURU8.fcq0wlTUaw7fjJt0ktHX5eR1TsTlMNYz9mdFsbIH0SA",
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: 6sm1MtLpZmf5dXOvjNFcdivvDLnzV+K2WDEy.Yw7qM85RUQZifHWxl+yLydfA/EoIH4vthWAqRxMd2G0U6fcmuS5i/4wjMyBcc2ZrjB7cdqjiwWrNURU8.fcq0wlTUaw7fjJt0ktHX5eR1TsTlMNYz9mdFsbIH0SA
+bearerToken="6sm1MtLpZmf5dXOvjNFcdivvDLnzV+K2WDEy.Yw7qM85RUQZifHWxl+yLydfA/EoIH4vthWAqRxMd2G0U6fcmuS5i/4wjMyBcc2ZrjB7cdqjiwWrNURU8.fcq0wlTUaw7fjJt0ktHX5eR1TsTlMNYz9mdFsbIH0SA"
+    "AWS_SECRET": "6sm1MtLpZmf5dXOvjNFcdivvDLnzV+K2WDEy.Yw7qM85RUQZifHWxl+yLydfA/EoIH4vthWAqRxMd2G0U6fcmuS5i/4wjMyBcc2ZrjB7cdqjiwWrNURU8.fcq0wlTUaw7fjJt0ktHX5eR1TsTlMNYz9mdFsbIH0SA",
+CLIENT_SECRET=ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+// see RFC for the expected token format
+AWS_SECRET: ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+max_connections = 100
+GITHUB_TOKEN: ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+JWT_SECRET=ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+ACCESS_TOKEN: ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+# do not commit real values here
+WEBHOOK_SECRET: ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+API_KEY=ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+SECRET_KEY=ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG
+    "JWT_SECRET": "ghp_fVLyjHFlnKre1R1ybrc3Wn2Hd0FH60AIiaaG",

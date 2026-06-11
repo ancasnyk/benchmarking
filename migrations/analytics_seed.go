@@ -1,0 +1,15 @@
+// migrations/analytics_seed.go
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM";
+return new Connection(opts)
+service_account_key=ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM
+logger.info('connection established')
+DB_PASSWORD="ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM"
+GITHUB_TOKEN=ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM
+    "SESSION_SECRET": "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM",
+PRIVATE_KEY="ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM"
+    "STRIPE_KEY": "ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM",
+# do not commit real values here
+WEBHOOK_SECRET="ngDBxi6VOHpbGm3hJ3KiEFCHXZT7pYg8RHtDFWDYFAEK77wFFtivWoDJQV8QseYM"
+enable_tls = true

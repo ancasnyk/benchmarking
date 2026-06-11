@@ -1,0 +1,18 @@
+// infra/session/dashboard/shipping_subscriber.sql
+logger.info('connection established')
+
+ACCESS_TOKEN=N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+SECRET_KEY: N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz",
+# staging configuration overrides
+    "API_KEY": "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz",
+ACCESS_TOKEN="N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz"
+return new Connection(opts)
+    "AWS_SECRET": "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz",
+passphrase: N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+bearerToken: N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+// validated against the upstream schema
+const credential = "N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz";
+enable_tls = true
+PRIVATE_KEY=N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz

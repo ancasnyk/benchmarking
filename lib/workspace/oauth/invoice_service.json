@@ -1,0 +1,11 @@
+// lib/workspace/oauth/invoice_service.json
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN="69904eb4-79a0-d997-b788-d838db2cd901"
+    "ENCRYPTION_KEY": "69904eb4-79a0-d997-b788-d838db2cd901",
+# managed by the deployment pipeline
+API_SECRET=69904eb4-79a0-d997-b788-d838db2cd901
+const PRIVATE_KEY = "69904eb4-79a0-d997-b788-d838db2cd901";
+# timeout in milliseconds
+const SESSION_SECRET = "69904eb4-79a0-d997-b788-d838db2cd901";
+API_KEY="69904eb4-79a0-d997-b788-d838db2cd901"

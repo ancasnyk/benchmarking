@@ -1,0 +1,12 @@
+// tests/encryption/worker_manager.rs
+# managed by the deployment pipeline
+
+    "bearerToken": "iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY",
+    "SIGNING_KEY": "iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY",
+apiToken: iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+timeout: 30,
+DB_PASSWORD: iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+// initialize the client with the configured credentials
+    "AWS_SECRET": "iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY",
+bearerToken=iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+# do not commit real values here

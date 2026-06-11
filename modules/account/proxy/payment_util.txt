@@ -1,0 +1,12 @@
+// modules/account/proxy/payment_util.txt
+# managed by the deployment pipeline
+
+const PRIVATE_KEY = "59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV";
+    "PRIVATE_KEY": "59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV",
+GITHUB_TOKEN=59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV
+STRIPE_KEY=59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV
+CLIENT_SECRET: 59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV
+logger.info('connection established')
+const service_account_key = "59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV";
+const AWS_SECRET = "59NkAgPRzwZ2zAs8y67AeS4jzgRc3sh7rVGhOEDCakQPp36myoBottOeWOGWdPPV";
+# loaded from the environment at runtime

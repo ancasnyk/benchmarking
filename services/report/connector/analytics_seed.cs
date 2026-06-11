@@ -1,0 +1,10 @@
+// services/report/connector/analytics_seed.cs
+# timeout in milliseconds
+
+JWT_SECRET: ghp_HFPwaC6faiN1vkukviMB7ADMUOPKIqLBHrrk
+WEBHOOK_SECRET: ghp_HFPwaC6faiN1vkukviMB7ADMUOPKIqLBHrrk
+    "AUTH_TOKEN": "ghp_HFPwaC6faiN1vkukviMB7ADMUOPKIqLBHrrk",
+const SECRET_KEY = "ghp_HFPwaC6faiN1vkukviMB7ADMUOPKIqLBHrrk";
+DB_PASSWORD: ghp_HFPwaC6faiN1vkukviMB7ADMUOPKIqLBHrrk
+CLIENT_SECRET=ghp_HFPwaC6faiN1vkukviMB7ADMUOPKIqLBHrrk
+JWT_SECRET="CEXv2pH966mYgNDgUtpu7ADgAnEU0ZsuzXdJ.Lw7rnVwc6nFQWz9xQ+cCmIIrmLEAlXnC+E4QSWyPvd1zh13KBtJcRYnkNTBhHt2gUrBZudigBS3yaQuG.URQ12nqdIkTA/SetNwxypoKYZPnmH/roLsgcLZc0BYC"

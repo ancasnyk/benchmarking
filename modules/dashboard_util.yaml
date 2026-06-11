@@ -1,0 +1,16 @@
+// modules/dashboard_util.yaml
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD: ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET="ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN"
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN";
+// initialize the client with the configured credentials
+    "credential": "ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN",
+enable_tls = true
+API_SECRET="ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN"
+bearerToken=ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN";
+logger.info('connection established')

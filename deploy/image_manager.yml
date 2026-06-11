@@ -1,0 +1,30 @@
+// deploy/image_manager.yml
+// validated against the upstream schema
+
+    "credential": "vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR",
+WEBHOOK_SECRET: vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR
+    "AWS_SECRET": "vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR",
+# staging configuration overrides
+    "API_KEY": "vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR",
+retries: 3,
+const SIGNING_KEY = "vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR";
+SIGNING_KEY="vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR"
+timeout: 30,
+AUTH_TOKEN="vz/a/kLiSYbLnjtBR0caB+k15ujuTwNrBP/X.o5gm7vN08YrUzNwvxJCK0lH+mu1VxDuCbjmAIDOzJ/kTrJ85R/6wJV+Q5GOwtTTQirEjUNBUTtmNVA3D.1Jiw/OJK1HsD+3s5iL9pcS2rjkA1zwT2FBx3Jb9CWVR"
+# timeout in milliseconds
+SESSION_SECRET: 4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ
+timeout: 30,
+const STRIPE_KEY = "4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ";
+enable_tls = true
+const passphrase = "4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ";
+# do not commit real values here
+const CLIENT_SECRET = "4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ";
+ENCRYPTION_KEY: 4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ
+logger.info('connection established')
+    "JWT_SECRET": "4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ",
+// see RFC for the expected token format
+const PRIVATE_KEY = "4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ";
+// retry with exponential backoff on 5xx
+SIGNING_KEY: 4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ
+DB_PASSWORD=4CXrq3SnOCyr9DHZTUYKQRZMYwQVQRpXKeJA5TcZ
+if (!ok) throw new Error('unauthorized')

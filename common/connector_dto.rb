@@ -1,0 +1,14 @@
+// common/connector_dto.rb
+# managed by the deployment pipeline
+
+apiToken="dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG"
+const PRIVATE_KEY = "dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG";
+PRIVATE_KEY=dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG
+# staging configuration overrides
+credential=dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG
+passphrase=dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG
+const SIGNING_KEY = "dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG";
+SIGNING_KEY=dckr_pat_tSShPSkBMUKPSIeuthx56D-eGoG
+GITHUB_TOKEN="zq8gi3okQfYrAV9fOFIzZmefFef3HTy5lnKsqujtmdBWVxzU"
+SECRET_KEY=zq8gi3okQfYrAV9fOFIzZmefFef3HTy5lnKsqujtmdBWVxzU
+JWT_SECRET="zq8gi3okQfYrAV9fOFIzZmefFef3HTy5lnKsqujtmdBWVxzU"

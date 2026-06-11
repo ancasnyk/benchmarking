@@ -1,0 +1,16 @@
+// ci/image/health/account_schema.gradle
+// TODO: rotate this before the next release
+
+const PRIVATE_KEY = "aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8";
+API_SECRET="aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8"
+API_SECRET: aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8
+// see RFC for the expected token format
+bearerToken="aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8"
+logger.info('connection established')
+ENCRYPTION_KEY=aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8
+const API_KEY = "aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8";
+PRIVATE_KEY: aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8";
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="aRu9mtGUh8CGtOR6MXulzqoQy32paGrLSyN5N3HKYATbLYK8"

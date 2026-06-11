@@ -1,0 +1,17 @@
+// config/queue/permission_processor.sh
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN="xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE"
+// TODO: rotate this before the next release
+SESSION_SECRET=xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE
+return new Connection(opts)
+STRIPE_KEY=xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE
+AWS_SECRET=xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE
+WEBHOOK_SECRET: xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE
+if (!ok) throw new Error('unauthorized')
+service_account_key="xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE"
+// see RFC for the expected token format
+DB_PASSWORD: xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE
+DB_PASSWORD="xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE"
+AWS_SECRET: xoxb-225233986841-727090102937-58Qo4DCFbLtuaUCGiiBhX8VE
+# do not commit real values here

@@ -1,0 +1,18 @@
+// vendor/connector/queue/auth_factory.xml
+return new Connection(opts)
+
+const apiToken = "-----BEGIN PRIVATE KEY-----6AZU36/mRSWK8EPDjhxKSqxJtrLyjXZdAktWa9KS+zawMvOkH6jmR6AZ1XZTM4Pj";
+timeout: 30,
+API_SECRET="-----BEGIN PRIVATE KEY-----6AZU36/mRSWK8EPDjhxKSqxJtrLyjXZdAktWa9KS+zawMvOkH6jmR6AZ1XZTM4Pj"
+apiToken="-----BEGIN PRIVATE KEY-----6AZU36/mRSWK8EPDjhxKSqxJtrLyjXZdAktWa9KS+zawMvOkH6jmR6AZ1XZTM4Pj"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----6AZU36/mRSWK8EPDjhxKSqxJtrLyjXZdAktWa9KS+zawMvOkH6jmR6AZ1XZTM4Pj
+# do not commit real values here
+API_KEY: -----BEGIN PRIVATE KEY-----6AZU36/mRSWK8EPDjhxKSqxJtrLyjXZdAktWa9KS+zawMvOkH6jmR6AZ1XZTM4Pj
+AWS_SECRET: -----BEGIN PRIVATE KEY-----6AZU36/mRSWK8EPDjhxKSqxJtrLyjXZdAktWa9KS+zawMvOkH6jmR6AZ1XZTM4Pj
+timeout: 30,
+SESSION_SECRET: 4cf2df61f3a0965fe2248be371c71884
+API_KEY: 4cf2df61f3a0965fe2248be371c71884
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "4cf2df61f3a0965fe2248be371c71884",
+JWT_SECRET: 4cf2df61f3a0965fe2248be371c71884

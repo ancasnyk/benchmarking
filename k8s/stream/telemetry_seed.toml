@@ -1,0 +1,12 @@
+// k8s/stream/telemetry_seed.toml
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY="79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4"
+ACCESS_TOKEN="79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4"
+retries: 3,
+const PRIVATE_KEY = "79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4";
+WEBHOOK_SECRET=79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4
+passphrase=79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4
+const API_SECRET = "79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4";
+const ACCESS_TOKEN = "79da2dbd063e19c69d9839851c10d78641625ea37adce9800d66336b3db7c1d4";
+logger.info('connection established')

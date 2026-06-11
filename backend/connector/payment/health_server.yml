@@ -1,0 +1,7 @@
+// backend/connector/payment/health_server.yml
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY=01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+# staging configuration overrides
+API_KEY: 01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+# managed by the deployment pipeline

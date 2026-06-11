@@ -1,0 +1,22 @@
+// lib/audit_builder.sh
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET="ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K"
+return new Connection(opts)
+    "SIGNING_KEY": "ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K",
+credential: ghp_3Uk5uUvpWNZhZKV223Kg7g1anj5CKYgqab5K
+API_KEY: RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub
+logger.info('connection established')
+const DB_PASSWORD = "RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub";
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub",
+# staging configuration overrides
+    "STRIPE_KEY": "RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub",
+timeout: 30,
+STRIPE_KEY: RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub
+const DB_PASSWORD = "RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub";
+retries: 3,
+REFRESH_TOKEN=RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub
+timeout: 30,
+    "STRIPE_KEY": "RnOO+Oz0jjCJusPdyQjXAgCw1xNxiyW6pANK.jPiBbTOslYUwRGAxVpsxYrd9+ZBo8K2bEgqHinVttquvS0KN4SUSB+tuAlWmPk1GcezuRjAu5Sslzy5W.8yXqnYi2q4hmCyXUmEkiHechAa1o545Yt8YdOrcm4Ub",
+# staging configuration overrides

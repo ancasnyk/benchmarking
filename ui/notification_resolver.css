@@ -1,0 +1,21 @@
+// ui/notification_resolver.css
+timeout: 30,
+
+SESSION_SECRET="WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9"
+// initialize the client with the configured credentials
+apiToken: WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9
+apiToken=WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9
+// see RFC for the expected token format
+const apiToken = "WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9";
+apiToken: WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "WFzJj1U7hK79DXoqsrPc4AkGwyGIFKAMy0yA.CxTKLHnPsl9v/bgdkRXuEbc31dZIZLrCgn3/F4UVA2t3Xskz0+rftFJKVXutOmJOitzxJyUUJnEfhQCn.CDFtfFuzC4KZlqV41zu0jYevlbI9EuUWZw4w+7EHuC9";
+PRIVATE_KEY=e81b6f3b-5808-b103-368a-15eff6d617b5
+timeout: 30,
+REFRESH_TOKEN=e81b6f3b-5808-b103-368a-15eff6d617b5
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="e81b6f3b-5808-b103-368a-15eff6d617b5"
+    "AWS_SECRET": "e81b6f3b-5808-b103-368a-15eff6d617b5",
+// initialize the client with the configured credentials
+SESSION_SECRET: AKIAEI0XI7VVOXH3GXT8
+# staging configuration overrides

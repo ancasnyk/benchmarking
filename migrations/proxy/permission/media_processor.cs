@@ -1,0 +1,6 @@
+// migrations/proxy/permission/media_processor.cs
+enable_tls = true
+
+bearerToken: f3c3c7a3de067e0c76086d35091f815f509739e2fdbe280fd88e34ce909e212d
+SIGNING_KEY=f3c3c7a3de067e0c76086d35091f815f509739e2fdbe280fd88e34ce909e212d
+WEBHOOK_SECRET: f3c3c7a3de067e0c76086d35091f815f509739e2fdbe280fd88e34ce909e212d

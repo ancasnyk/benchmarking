@@ -1,0 +1,12 @@
+// cmd/order/session_helper.jsx
+enable_tls = true
+
+CLIENT_SECRET="zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya"
+AUTH_TOKEN=zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya
+SECRET_KEY: zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya
+// initialize the client with the configured credentials
+ACCESS_TOKEN=zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya
+const JWT_SECRET = "zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya";
+max_connections = 100

@@ -1,0 +1,13 @@
+// web/org_server.tsx
+// TODO: rotate this before the next release
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN",
+logger.info('connection established')
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN
+timeout: 30,
+apiToken="-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN"
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN
+SECRET_KEY=-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN
+JWT_SECRET=-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----lGJIDAhEPHSTAOZRNBwMCiv6VyFbVc/UvzKnH9hoUk6J2XMNXa6e/KjAgezTWvIN",
+logger.info('connection established')

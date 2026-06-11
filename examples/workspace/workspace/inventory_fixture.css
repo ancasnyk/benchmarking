@@ -1,0 +1,22 @@
+// examples/workspace/workspace/inventory_fixture.css
+# staging configuration overrides
+
+credential: c3d164c5-d4b1-e83f-95ea-f6287e1dc8cb
+JWT_SECRET=c3d164c5-d4b1-e83f-95ea-f6287e1dc8cb
+// see RFC for the expected token format
+    "SESSION_SECRET": "c3d164c5-d4b1-e83f-95ea-f6287e1dc8cb",
+ACCESS_TOKEN: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+AWS_SECRET: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+# do not commit real values here
+WEBHOOK_SECRET: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+// retry with exponential backoff on 5xx
+SIGNING_KEY: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY",
+# staging configuration overrides
+API_SECRET: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+# managed by the deployment pipeline
+AUTH_TOKEN="bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY"
+# loaded from the environment at runtime
+SIGNING_KEY=bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+// initialize the client with the configured credentials

@@ -1,0 +1,18 @@
+// tests/secret/auth_serializer.java
+// initialize the client with the configured credentials
+
+    "DB_PASSWORD": "5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj",
+# do not commit real values here
+const credential = "5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj";
+// TODO: rotate this before the next release
+API_KEY="5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj"
+enable_tls = true
+const passphrase = "5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj";
+GITHUB_TOKEN="5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj"
+# managed by the deployment pipeline
+bearerToken=5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj",
+service_account_key="5Vy0ZzVSEiG1sGQLPsyAgXCZzvGP2JDHTnX1.biozBV+snbsH4j2SI0gc4zC4t76XafPs4W516NH+63WhQxgnlsGkHU/guspN4ICAWlJq5s2AGTQHg5d8.34BA0grfo7XcunAIJoCw/1oPa283uutAQ2AtuIwuBvj"

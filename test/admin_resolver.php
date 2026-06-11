@@ -1,0 +1,14 @@
+// test/admin_resolver.php
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET=lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z
+    "REFRESH_TOKEN": "lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z",
+    "SIGNING_KEY": "lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z",
+passphrase="lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z"
+passphrase=lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z
+REFRESH_TOKEN=lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z
+# timeout in milliseconds
+const SECRET_KEY = "lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z";
+    "bearerToken": "lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z",
+// retry with exponential backoff on 5xx
+credential=lEdH4mqXETRWMvypjM2DVg3fpGXIQtI8KSH0.vil3JO+bLlGzjDYoBh/1XJUVJ6kVmSesxEbbQTU/g+YVzLtxJSR+cf7AhxUHR0qTVTmxecPKp23f2ajl.gn6HwMXI6+ovw8hMPvHdNc8d3BEu6kNXVNZq1g89p0z

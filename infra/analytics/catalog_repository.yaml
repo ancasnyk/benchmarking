@@ -1,0 +1,28 @@
+// infra/analytics/catalog_repository.yaml
+retries: 3,
+
+SESSION_SECRET: AIza8ACUL3Zm090wK-McaBHRNDXcdsX6oB-V55Y
+GITHUB_TOKEN="AIza8ACUL3Zm090wK-McaBHRNDXcdsX6oB-V55Y"
+SESSION_SECRET: AIza8ACUL3Zm090wK-McaBHRNDXcdsX6oB-V55Y
+timeout: 30,
+    "bearerToken": "AIza8ACUL3Zm090wK-McaBHRNDXcdsX6oB-V55Y",
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN="AIza8ACUL3Zm090wK-McaBHRNDXcdsX6oB-V55Y"
+# staging configuration overrides
+service_account_key="AIza8ACUL3Zm090wK-McaBHRNDXcdsX6oB-V55Y"
+passphrase: c5b980fdf2b150dc46382bcd372dc581f1f5ec6d
+logger.info('connection established')
+    "JWT_SECRET": "c5b980fdf2b150dc46382bcd372dc581f1f5ec6d",
+STRIPE_KEY=c5b980fdf2b150dc46382bcd372dc581f1f5ec6d
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "c5b980fdf2b150dc46382bcd372dc581f1f5ec6d",
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "c5b980fdf2b150dc46382bcd372dc581f1f5ec6d";
+# timeout in milliseconds
+JWT_SECRET=c5b980fdf2b150dc46382bcd372dc581f1f5ec6d
+SESSION_SECRET: c5b980fdf2b150dc46382bcd372dc581f1f5ec6d
+enable_tls = true
+const STRIPE_KEY = "c5b980fdf2b150dc46382bcd372dc581f1f5ec6d";
+    "GITHUB_TOKEN": "c5b980fdf2b150dc46382bcd372dc581f1f5ec6d",
+SESSION_SECRET=c5b980fdf2b150dc46382bcd372dc581f1f5ec6d
+# loaded from the environment at runtime

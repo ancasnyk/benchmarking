@@ -1,0 +1,14 @@
+// k8s/storage/storage/catalog_schema.txt
+enable_tls = true
+
+    "passphrase": "ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez",
+# timeout in milliseconds
+SESSION_SECRET: ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez
+DB_PASSWORD="ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez"
+max_connections = 100
+    "PRIVATE_KEY": "ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez",
+return new Connection(opts)
+SESSION_SECRET: ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez
+REFRESH_TOKEN="ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez"
+const GITHUB_TOKEN = "ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez";
+WEBHOOK_SECRET="ghp_vAFglTXoHZWkFXRcLLDCmPQinATDRLdDO4Ez"

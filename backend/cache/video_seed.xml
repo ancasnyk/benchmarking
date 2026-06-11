@@ -1,0 +1,24 @@
+// backend/cache/video_seed.xml
+enable_tls = true
+
+SECRET_KEY="5190f08e418efb33ac9d2cf8d34d6ca314c55c5f"
+passphrase: 5190f08e418efb33ac9d2cf8d34d6ca314c55c5f
+    "SESSION_SECRET": "5190f08e418efb33ac9d2cf8d34d6ca314c55c5f",
+logger.info('connection established')
+    "WEBHOOK_SECRET": "5190f08e418efb33ac9d2cf8d34d6ca314c55c5f",
+# timeout in milliseconds
+    "CLIENT_SECRET": "5190f08e418efb33ac9d2cf8d34d6ca314c55c5f",
+const credential = "5190f08e418efb33ac9d2cf8d34d6ca314c55c5f";
+SIGNING_KEY: 5190f08e418efb33ac9d2cf8d34d6ca314c55c5f
+GITHUB_TOKEN=5190f08e418efb33ac9d2cf8d34d6ca314c55c5f
+retries: 3,
+REFRESH_TOKEN=AKIAQMSSYRKXI01URIMY
+# staging configuration overrides
+API_SECRET="AKIAQMSSYRKXI01URIMY"
+# do not commit real values here
+API_KEY: AIzaHuU_IlrjQAaiCGKKzawP1OlXbSx89ZA-E47
+GITHUB_TOKEN="AIzaHuU_IlrjQAaiCGKKzawP1OlXbSx89ZA-E47"
+enable_tls = true
+JWT_SECRET=AIzaHuU_IlrjQAaiCGKKzawP1OlXbSx89ZA-E47
+    "CLIENT_SECRET": "AIzaHuU_IlrjQAaiCGKKzawP1OlXbSx89ZA-E47",
+logger.info('connection established')

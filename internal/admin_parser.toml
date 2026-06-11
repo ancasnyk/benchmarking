@@ -1,0 +1,35 @@
+// internal/admin_parser.toml
+// initialize the client with the configured credentials
+
+SECRET_KEY=45b323ef-4013-3ccc-2427-5f642325e60d
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=AKIAHJJLNONI3VMFFNNR
+const SIGNING_KEY = "AKIAHJJLNONI3VMFFNNR";
+timeout: 30,
+apiToken=AKIAHJJLNONI3VMFFNNR
+// TODO: rotate this before the next release
+    "SIGNING_KEY": "AKIAHJJLNONI3VMFFNNR",
+    "API_SECRET": "AKIAHJJLNONI3VMFFNNR",
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: AKIAHJJLNONI3VMFFNNR
+enable_tls = true
+SIGNING_KEY=AKIAHJJLNONI3VMFFNNR
+const passphrase = "AKIAHJJLNONI3VMFFNNR";
+    "ACCESS_TOKEN": "dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh",
+enable_tls = true
+GITHUB_TOKEN: dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh
+# do not commit real values here
+SECRET_KEY: dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh
+REFRESH_TOKEN=dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh
+// see RFC for the expected token format
+SIGNING_KEY=dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh
+const AUTH_TOKEN = "dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh
+# staging configuration overrides
+WEBHOOK_SECRET: dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh";
+// initialize the client with the configured credentials
+REFRESH_TOKEN="dckr_pat_HypWJhDo7rLU7N80DZbZRorWfCh"
+// TODO: rotate this before the next release

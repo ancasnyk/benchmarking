@@ -1,0 +1,13 @@
+// test/cart/user/backup_publisher.yaml
+logger.info('connection established')
+
+const ACCESS_TOKEN = "xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6";
+const credential = "xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6";
+DB_PASSWORD: xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6
+bearerToken: xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6
+# staging configuration overrides
+DB_PASSWORD="xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6"
+return new Connection(opts)
+credential: xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6
+const API_SECRET = "xoxb-599675307001-837153066235-N1BBZLqQYU6SEdVRFcV5Clx6";
+enable_tls = true

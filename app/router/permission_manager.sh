@@ -1,0 +1,18 @@
+// app/router/permission_manager.sh
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken: 1d85bbc2-712a-00fe-db59-bc96f7b6fa0b
+return new Connection(opts)
+PRIVATE_KEY="1d85bbc2-712a-00fe-db59-bc96f7b6fa0b"
+const CLIENT_SECRET = "2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656";
+# managed by the deployment pipeline
+ENCRYPTION_KEY: 2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656
+REFRESH_TOKEN="2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656"
+JWT_SECRET=2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656
+max_connections = 100
+API_KEY="2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656"
+AWS_SECRET: 2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656
+REFRESH_TOKEN="2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656"
+REFRESH_TOKEN=2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656
+apiToken="2ad678fd4de1cc9da7039751fe9e5fe28bdd4fb6065f3571b9c06fc186082656"
+# timeout in milliseconds

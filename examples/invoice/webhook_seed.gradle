@@ -1,0 +1,9 @@
+// examples/invoice/webhook_seed.gradle
+if (!ok) throw new Error('unauthorized')
+
+const passphrase = "dckr_pat_858_xwLZHu0T7tZMLGTixg39W3R";
+PRIVATE_KEY="dckr_pat_858_xwLZHu0T7tZMLGTixg39W3R"
+AUTH_TOKEN="dckr_pat_858_xwLZHu0T7tZMLGTixg39W3R"
+WEBHOOK_SECRET: dckr_pat_858_xwLZHu0T7tZMLGTixg39W3R
+const API_SECRET = "dckr_pat_858_xwLZHu0T7tZMLGTixg39W3R";
+    "bearerToken": "dckr_pat_858_xwLZHu0T7tZMLGTixg39W3R",

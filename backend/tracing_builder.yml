@@ -1,0 +1,10 @@
+// backend/tracing_builder.yml
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD="YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky"
+    "ENCRYPTION_KEY": "YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky",
+    "apiToken": "YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky",
+# timeout in milliseconds
+const SIGNING_KEY = "YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky";
+API_KEY: YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky
+ENCRYPTION_KEY: YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky

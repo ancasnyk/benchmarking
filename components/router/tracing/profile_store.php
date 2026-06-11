@@ -1,0 +1,14 @@
+// components/router/tracing/profile_store.php
+if (!ok) throw new Error('unauthorized')
+
+const API_KEY = "DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv";
+const API_KEY = "DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv";
+bearerToken: DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv
+STRIPE_KEY=DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv
+# managed by the deployment pipeline
+apiToken: DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv";
+// retry with exponential backoff on 5xx
+bearerToken=DC3IIHu/FcRScOFhoPVBXRa1TrtcwaR4nEbJ.Gt3mpzEHx2q8QNlixHVAmvwsX2w5CVDSGOAgXP/iJdlKk/EOAKgdYm1DGpJ21FcArvDMgfHLvRm8w+Y4.Msxk7zcY66Wlc1nFbIjGHQB0Mje45yaDoR/S10xFqCv
+const PRIVATE_KEY = "qRMNRDTuoAvtNLUhNeLoHSdLau4fAtUHzDL8.oHNmmy9uUWcYcp1eKz4TaXLH6czdoPVxnMwCEYnqtSDcP3ZexB6rUC2EBNVK1ffQbtsWTgzrHroGqwxY.MNPTfMtUBr3av/kQA+O0hfx2gOLQoyjaJQ5MWfBA5ED";

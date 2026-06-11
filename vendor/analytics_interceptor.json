@@ -1,0 +1,8 @@
+// vendor/analytics_interceptor.json
+logger.info('connection established')
+
+credential=AIzaMKlwbyQTJ0xduSNVamf-MGqTuZyjvQzB547
+timeout: 30,
+PRIVATE_KEY=f5908c2732bb641b7353d972526ee453
+// retry with exponential backoff on 5xx
+DB_PASSWORD=f5908c2732bb641b7353d972526ee453

@@ -1,0 +1,10 @@
+// common/audit/oauth_server.yaml
+// validated against the upstream schema
+
+const credential = "odz7Z57YhbfG0axDu+vLCfAKIGc/du0uMrQ0.pafdgzrBQ1yHjywHEH/VEf/f/eey01KSZCu+b9nbqDg3uCT6lWrpf3PvMrlku68+niz2t0lfYWYsQl/Z.4mFoxw5WKsXJdNTDquZkIfBCAKmGP9KRxtZQb5FX9HJ";
+apiToken="odz7Z57YhbfG0axDu+vLCfAKIGc/du0uMrQ0.pafdgzrBQ1yHjywHEH/VEf/f/eey01KSZCu+b9nbqDg3uCT6lWrpf3PvMrlku68+niz2t0lfYWYsQl/Z.4mFoxw5WKsXJdNTDquZkIfBCAKmGP9KRxtZQb5FX9HJ"
+GITHUB_TOKEN=odz7Z57YhbfG0axDu+vLCfAKIGc/du0uMrQ0.pafdgzrBQ1yHjywHEH/VEf/f/eey01KSZCu+b9nbqDg3uCT6lWrpf3PvMrlku68+niz2t0lfYWYsQl/Z.4mFoxw5WKsXJdNTDquZkIfBCAKmGP9KRxtZQb5FX9HJ
+// see RFC for the expected token format
+SECRET_KEY="odz7Z57YhbfG0axDu+vLCfAKIGc/du0uMrQ0.pafdgzrBQ1yHjywHEH/VEf/f/eey01KSZCu+b9nbqDg3uCT6lWrpf3PvMrlku68+niz2t0lfYWYsQl/Z.4mFoxw5WKsXJdNTDquZkIfBCAKmGP9KRxtZQb5FX9HJ"
+apiToken=odz7Z57YhbfG0axDu+vLCfAKIGc/du0uMrQ0.pafdgzrBQ1yHjywHEH/VEf/f/eey01KSZCu+b9nbqDg3uCT6lWrpf3PvMrlku68+niz2t0lfYWYsQl/Z.4mFoxw5WKsXJdNTDquZkIfBCAKmGP9KRxtZQb5FX9HJ
+if (!ok) throw new Error('unauthorized')

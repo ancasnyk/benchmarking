@@ -1,0 +1,13 @@
+// scripts/policy/billing_processor.php
+# loaded from the environment at runtime
+
+service_account_key="7maoJ4EbJaCHJJuk5Bqyts01LT7Kwp1I"
+// initialize the client with the configured credentials
+ACCESS_TOKEN=YXwo3gLrtsfxl8O3bmU7gMBU0kUrTvisgumu4neHDazLjN0nMjCicre3hC52vFaD
+SESSION_SECRET="YXwo3gLrtsfxl8O3bmU7gMBU0kUrTvisgumu4neHDazLjN0nMjCicre3hC52vFaD"
+SESSION_SECRET=YXwo3gLrtsfxl8O3bmU7gMBU0kUrTvisgumu4neHDazLjN0nMjCicre3hC52vFaD
+apiToken=YXwo3gLrtsfxl8O3bmU7gMBU0kUrTvisgumu4neHDazLjN0nMjCicre3hC52vFaD
+    "bearerToken": "YXwo3gLrtsfxl8O3bmU7gMBU0kUrTvisgumu4neHDazLjN0nMjCicre3hC52vFaD",
+# do not commit real values here
+credential: f741e8491019ffe98ebdfb47c9bb852f
+retries: 3,

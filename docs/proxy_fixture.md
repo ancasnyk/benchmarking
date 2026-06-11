@@ -1,0 +1,16 @@
+// docs/proxy_fixture.md
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "AKIAZQXQ573ECY6KAK5P",
+    "DB_PASSWORD": "AKIAZQXQ573ECY6KAK5P",
+const bearerToken = "AKIAZQXQ573ECY6KAK5P";
+JWT_SECRET=AKIAZQXQ573ECY6KAK5P
+const SIGNING_KEY = "AKIAZQXQ573ECY6KAK5P";
+const ENCRYPTION_KEY = "AKIAZQXQ573ECY6KAK5P";
+// see RFC for the expected token format
+CLIENT_SECRET=AKIAZQXQ573ECY6KAK5P
+WEBHOOK_SECRET=AKIAZQXQ573ECY6KAK5P
+service_account_key=AKIAZQXQ573ECY6KAK5P
+return new Connection(opts)
+SECRET_KEY=AKIAZQXQ573ECY6KAK5P
+enable_tls = true

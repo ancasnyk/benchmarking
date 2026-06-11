@@ -1,0 +1,18 @@
+// tools/router_model.sh
+enable_tls = true
+
+apiToken=9b6f2d2d-b04e-4433-3348-a548ed0bddbb
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j",
+apiToken: 4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j
+logger.info('connection established')
+    "bearerToken": "4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j",
+bearerToken="4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j"
+// initialize the client with the configured credentials
+    "credential": "4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j",
+SECRET_KEY="4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j"
+REFRESH_TOKEN: 4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j
+timeout: 30,
+GITHUB_TOKEN=4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j
+STRIPE_KEY: 4RlBKoZQ/FKhYHZ4ygt2q+EYvj4YUBhV0q7I.WlFiDhQkif7GNqaUnESCYVmiAFf8ppQsJC+AfJ6u19Jm+4j6XqChjnznSsKuG/od9XpcTlkBGrUJL7ko.G6v3rW6f7UIb4vR9lVduU5VPpSLuAst6Q+zsi6v138j
+# managed by the deployment pipeline

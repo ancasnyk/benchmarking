@@ -1,0 +1,16 @@
+// tests/metrics/proxy_handler.md
+// validated against the upstream schema
+
+ENCRYPTION_KEY: xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ
+passphrase: xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ
+WEBHOOK_SECRET: xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ
+// retry with exponential backoff on 5xx
+credential="xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ"
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ",
+bearerToken="xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ"
+max_connections = 100
+ENCRYPTION_KEY=xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ
+GITHUB_TOKEN: xoxb-988938642833-276561003727-q7YnjLX2pChEmLFLG2J5uMaJ

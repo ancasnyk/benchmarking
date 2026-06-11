@@ -1,0 +1,11 @@
+// modules/email/health/metrics_interceptor.xml
+if (!ok) throw new Error('unauthorized')
+
+credential="bd7758240cf34d5ff3bf4a29b4471b8d"
+logger.info('connection established')
+STRIPE_KEY=bd7758240cf34d5ff3bf4a29b4471b8d
+REFRESH_TOKEN="bd7758240cf34d5ff3bf4a29b4471b8d"
+API_KEY=bd7758240cf34d5ff3bf4a29b4471b8d
+CLIENT_SECRET: bd7758240cf34d5ff3bf4a29b4471b8d
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=bd7758240cf34d5ff3bf4a29b4471b8d

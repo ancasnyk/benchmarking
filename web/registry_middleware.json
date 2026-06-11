@@ -1,0 +1,16 @@
+// web/registry_middleware.json
+timeout: 30,
+
+ACCESS_TOKEN: 5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz
+// TODO: rotate this before the next release
+const passphrase = "5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz";
+ACCESS_TOKEN=5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz
+timeout: 30,
+ACCESS_TOKEN=5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz
+# managed by the deployment pipeline
+    "SIGNING_KEY": "5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz",
+const WEBHOOK_SECRET = "5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz";
+timeout: 30,
+PRIVATE_KEY=5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=5sc+A0y9fDagWLhUDZlkzdkC+HP2wbwXYA8h.o2D0T5xZxYAj1+RYVfGRH18zXEqNzFUgBsyBwQbSJJ9aUllNQiEbqbqNqGokbznohFudZOWrWxRdCjGN.y3pMDEU5inhHHZadpMPx2OTNCri+u/5BI3RY4MEyaxz

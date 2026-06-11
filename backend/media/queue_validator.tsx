@@ -1,0 +1,13 @@
+// backend/media/queue_validator.tsx
+// see RFC for the expected token format
+
+    "REFRESH_TOKEN": "M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ",
+const GITHUB_TOKEN = "M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ";
+ENCRYPTION_KEY: M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ",
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ";
+# loaded from the environment at runtime
+const AWS_SECRET = "M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ";
+passphrase="M78rHgiQEmW7Lf0HOOgI3WXWdFW+jZoTZN9E.ncme7D0TJIFjBUuWAVLmCzSoOpDtAtLvu5FA+47XgDy0/sk5vmU0EioWtsDoDfp1Y0wt0BaDt1hCSdFS.A+9Sew7YvXPSxysloz0muZf263NcoItdf2qA8CzUaWZ"

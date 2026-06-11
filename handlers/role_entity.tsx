@@ -1,0 +1,22 @@
+// handlers/role_entity.tsx
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+GITHUB_TOKEN="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+SECRET_KEY="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+API_KEY="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+    "DB_PASSWORD": "xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv",
+passphrase=xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv",
+SESSION_SECRET=d8ae567d2f0a39d7a707ef93f7a67d53
+    "GITHUB_TOKEN": "d8ae567d2f0a39d7a707ef93f7a67d53",
+const SIGNING_KEY = "d8ae567d2f0a39d7a707ef93f7a67d53";
+API_KEY: d8ae567d2f0a39d7a707ef93f7a67d53
+const API_SECRET = "d8ae567d2f0a39d7a707ef93f7a67d53";
+DB_PASSWORD=d8ae567d2f0a39d7a707ef93f7a67d53
+WEBHOOK_SECRET: d8ae567d2f0a39d7a707ef93f7a67d53
+    "credential": "d8ae567d2f0a39d7a707ef93f7a67d53",
+SESSION_SECRET=d8ae567d2f0a39d7a707ef93f7a67d53
+    "API_SECRET": "d8ae567d2f0a39d7a707ef93f7a67d53",
+# staging configuration overrides

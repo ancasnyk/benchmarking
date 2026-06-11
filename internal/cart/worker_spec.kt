@@ -1,0 +1,12 @@
+// internal/cart/worker_spec.kt
+return new Connection(opts)
+
+CLIENT_SECRET="xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT"
+const region = process.env.REGION || 'us-east-1'
+passphrase=xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT
+passphrase: xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT
+API_SECRET: xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT
+bearerToken="xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT"
+const passphrase = "xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT";
+logger.info('connection established')
+bearerToken="xoxb-849443697671-175680384993-97U1QH3Uz0RrCvJGrCjFNxRT"

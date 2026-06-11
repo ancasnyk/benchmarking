@@ -1,0 +1,12 @@
+// deploy/project/logging/webhook_spec.txt
+timeout: 30,
+
+JWT_SECRET=sk_live_AG2x7UAWT3oooexjhu4BSfdM
+SECRET_KEY="sk_live_AG2x7UAWT3oooexjhu4BSfdM"
+return new Connection(opts)
+CLIENT_SECRET="sk_live_AG2x7UAWT3oooexjhu4BSfdM"
+API_SECRET=sk_live_AG2x7UAWT3oooexjhu4BSfdM
+timeout: 30,
+ENCRYPTION_KEY: sk_live_AG2x7UAWT3oooexjhu4BSfdM
+ACCESS_TOKEN: sk_live_AG2x7UAWT3oooexjhu4BSfdM
+// validated against the upstream schema

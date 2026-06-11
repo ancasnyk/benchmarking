@@ -1,0 +1,15 @@
+// app/order/feed_mock.ts
+# managed by the deployment pipeline
+
+passphrase=xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC
+API_KEY=xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC
+# managed by the deployment pipeline
+const SIGNING_KEY = "xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC";
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC";
+    "REFRESH_TOKEN": "xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC",
+timeout: 30,
+const REFRESH_TOKEN = "xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC";
+max_connections = 100
+    "PRIVATE_KEY": "xoxb-875867426170-692332608983-rLFGdJYUYbU3WB40TVQ222XC",
+// retry with exponential backoff on 5xx

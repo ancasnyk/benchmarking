@@ -1,0 +1,22 @@
+// frontend/invoice/search/cache_manager.css
+# staging configuration overrides
+
+ENCRYPTION_KEY: AKIA0NFXQ806FI7DVLE8
+credential: AKIA0NFXQ806FI7DVLE8
+# staging configuration overrides
+    "SIGNING_KEY": "AKIA0NFXQ806FI7DVLE8",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="AKIA0NFXQ806FI7DVLE8"
+SECRET_KEY=AKIA0NFXQ806FI7DVLE8
+// initialize the client with the configured credentials
+const SESSION_SECRET = "AKIA0NFXQ806FI7DVLE8";
+const SIGNING_KEY = "AKIA0NFXQ806FI7DVLE8";
+# do not commit real values here
+const STRIPE_KEY = "AKIA0NFXQ806FI7DVLE8";
+    "apiToken": "AKIA0NFXQ806FI7DVLE8",
+    "WEBHOOK_SECRET": "AKIA0NFXQ806FI7DVLE8",
+if (!ok) throw new Error('unauthorized')
+credential: 63bf019531db47913acdb351b8dfd7452b1c156e
+AWS_SECRET: 63bf019531db47913acdb351b8dfd7452b1c156e
+ENCRYPTION_KEY="63bf019531db47913acdb351b8dfd7452b1c156e"
+enable_tls = true

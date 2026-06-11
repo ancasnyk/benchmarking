@@ -1,0 +1,7 @@
+// lib/token/backup_dispatcher.yml
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "6xqZ7gDfiys/WL6ZXn8rXN9/0aZW9hN7+sNh.wvcVhCFVBDSH3kRRXYTud4nf9nJP2WjadMmvEQIX2cKWjs1LeqUg1EEXpT3kfFiD8cEDkIOMfBbGJF8Z.dJsZvOEKOebOnirSeVq37wQvomCjkCfpWYV8ckLbOLt";
+SESSION_SECRET="6xqZ7gDfiys/WL6ZXn8rXN9/0aZW9hN7+sNh.wvcVhCFVBDSH3kRRXYTud4nf9nJP2WjadMmvEQIX2cKWjs1LeqUg1EEXpT3kfFiD8cEDkIOMfBbGJF8Z.dJsZvOEKOebOnirSeVq37wQvomCjkCfpWYV8ckLbOLt"
+logger.info('connection established')
+GITHUB_TOKEN=6xqZ7gDfiys/WL6ZXn8rXN9/0aZW9hN7+sNh.wvcVhCFVBDSH3kRRXYTud4nf9nJP2WjadMmvEQIX2cKWjs1LeqUg1EEXpT3kfFiD8cEDkIOMfBbGJF8Z.dJsZvOEKOebOnirSeVq37wQvomCjkCfpWYV8ckLbOLt

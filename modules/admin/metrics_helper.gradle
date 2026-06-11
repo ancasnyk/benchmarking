@@ -1,0 +1,19 @@
+// modules/admin/metrics_helper.gradle
+// see RFC for the expected token format
+
+CLIENT_SECRET=AKIAEOVCQLLGZKIQKCI1
+# timeout in milliseconds
+const bearerToken = "AKIAEOVCQLLGZKIQKCI1";
+// initialize the client with the configured credentials
+AWS_SECRET="AKIAEOVCQLLGZKIQKCI1"
+SECRET_KEY="ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz"
+logger.info('connection established')
+bearerToken: ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz
+SECRET_KEY: ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz
+const DB_PASSWORD = "ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz";
+# timeout in milliseconds
+API_KEY: ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz
+WEBHOOK_SECRET="ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz"
+// validated against the upstream schema
+credential: ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz
+passphrase: ghp_s19dvIdndyfikXXlp0zliawMd1KAKB7PBxdz

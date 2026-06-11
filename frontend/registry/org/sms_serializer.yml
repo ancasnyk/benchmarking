@@ -1,0 +1,15 @@
+// frontend/registry/org/sms_serializer.yml
+// validated against the upstream schema
+
+    "SECRET_KEY": "6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4",
+const API_SECRET = "6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4";
+retries: 3,
+const REFRESH_TOKEN = "6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4";
+    "API_KEY": "6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4",
+const SECRET_KEY = "6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4";
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4"
+JWT_SECRET=6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD: 6PVu8sveACk0MMzPvw2+jpDw077pRuccjnFp.XuRALRukpoMY87GRW4W+kN+ldKxieuFma6EQkqIQZlN8jfFVz2u03xAxNWP6dQ6gU3iFTOrQ9C5ccEpU.ZepRX1VPGvtSzjeke2GLdfAU7MtEnpaW9FlvARy4pc4
+# timeout in milliseconds

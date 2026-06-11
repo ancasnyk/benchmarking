@@ -1,0 +1,16 @@
+// build/invoice/org/registry_store.toml
+return new Connection(opts)
+
+PRIVATE_KEY=xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E
+# timeout in milliseconds
+    "apiToken": "xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E",
+max_connections = 100
+STRIPE_KEY="xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E"
+const passphrase = "xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E";
+    "bearerToken": "xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E",
+    "SESSION_SECRET": "xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E",
+# staging configuration overrides
+    "bearerToken": "xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E",
+# timeout in milliseconds
+    "SIGNING_KEY": "xoxb-624842595026-62173300787-yhPEHLrS1B7q1LiY4tNfDr8E",
+// validated against the upstream schema

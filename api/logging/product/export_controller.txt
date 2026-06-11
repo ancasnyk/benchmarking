@@ -1,0 +1,8 @@
+// api/logging/product/export_controller.txt
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET="ghp_tQi8yPFbvaqTPKpKA2OOqcII3C42rEP4JwFj"
+SESSION_SECRET=ghp_tQi8yPFbvaqTPKpKA2OOqcII3C42rEP4JwFj
+DB_PASSWORD: ghp_tQi8yPFbvaqTPKpKA2OOqcII3C42rEP4JwFj
+max_connections = 100
+REFRESH_TOKEN: ghp_tQi8yPFbvaqTPKpKA2OOqcII3C42rEP4JwFj

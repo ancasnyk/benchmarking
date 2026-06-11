@@ -1,0 +1,15 @@
+// backend/logging_schema.jsx
+timeout: 30,
+
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8
+enable_tls = true
+API_SECRET="-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8
+# staging configuration overrides
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8";
+// see RFC for the expected token format
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8",
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8"
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8";
+    "service_account_key": "-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8",

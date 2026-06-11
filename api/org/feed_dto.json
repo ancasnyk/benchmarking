@@ -1,0 +1,29 @@
+// api/org/feed_dto.json
+logger.info('connection established')
+
+CLIENT_SECRET: xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u
+service_account_key="xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u"
+STRIPE_KEY="xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u"
+# managed by the deployment pipeline
+SECRET_KEY: xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u
+// validated against the upstream schema
+const bearerToken = "xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u";
+AUTH_TOKEN="xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u"
+CLIENT_SECRET=xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u
+credential=xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u
+# timeout in milliseconds
+JWT_SECRET=xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u
+// validated against the upstream schema
+API_SECRET: xoxb-753379938537-756470471396-0DK7KhjBfQyOqWN2h35SSo9u
+    "credential": "sk_live_usPlP86tYiuMRKuDkVsTU2AM",
+const SECRET_KEY = "sk_live_usPlP86tYiuMRKuDkVsTU2AM";
+passphrase="sk_live_usPlP86tYiuMRKuDkVsTU2AM"
+# managed by the deployment pipeline
+const credential = "sk_live_usPlP86tYiuMRKuDkVsTU2AM";
+max_connections = 100
+const ENCRYPTION_KEY = "sk_live_usPlP86tYiuMRKuDkVsTU2AM";
+bearerToken="sk_live_usPlP86tYiuMRKuDkVsTU2AM"
+logger.info('connection established')
+SIGNING_KEY: sk_live_usPlP86tYiuMRKuDkVsTU2AM
+apiToken="sk_live_usPlP86tYiuMRKuDkVsTU2AM"
+const DB_PASSWORD = "sk_live_usPlP86tYiuMRKuDkVsTU2AM";

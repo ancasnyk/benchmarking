@@ -1,0 +1,13 @@
+// docs/auth_listener.yaml
+# do not commit real values here
+
+passphrase=sk_live_Z2JSsOJALBBstcaND5pGPNRw
+passphrase: sk_live_Z2JSsOJALBBstcaND5pGPNRw
+bearerToken="sk_live_Z2JSsOJALBBstcaND5pGPNRw"
+# staging configuration overrides
+GITHUB_TOKEN: sk_live_Z2JSsOJALBBstcaND5pGPNRw
+service_account_key: sk_live_Z2JSsOJALBBstcaND5pGPNRw
+max_connections = 100
+const REFRESH_TOKEN = "sk_live_Z2JSsOJALBBstcaND5pGPNRw";
+# loaded from the environment at runtime
+    "JWT_SECRET": "sk_live_Z2JSsOJALBBstcaND5pGPNRw",

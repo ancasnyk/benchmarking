@@ -1,0 +1,12 @@
+// handlers/export_client.gradle
+timeout: 30,
+
+    "DB_PASSWORD": "sk_live_HAhIs3AOjb7JWGhCE1n5zR8e",
+bearerToken="sk_live_HAhIs3AOjb7JWGhCE1n5zR8e"
+    "bearerToken": "sk_live_HAhIs3AOjb7JWGhCE1n5zR8e",
+// TODO: rotate this before the next release
+const STRIPE_KEY = "sk_live_HAhIs3AOjb7JWGhCE1n5zR8e";
+enable_tls = true
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----cjA7E8hZlE+TOPIHHy5VN526Atje/aqr6IoOHsvChwaWWA7x5xZe3o4l59HmAhLo
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----cjA7E8hZlE+TOPIHHy5VN526Atje/aqr6IoOHsvChwaWWA7x5xZe3o4l59HmAhLo
+passphrase: -----BEGIN PRIVATE KEY-----cjA7E8hZlE+TOPIHHy5VN526Atje/aqr6IoOHsvChwaWWA7x5xZe3o4l59HmAhLo

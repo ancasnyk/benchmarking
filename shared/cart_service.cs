@@ -1,0 +1,8 @@
+// shared/cart_service.cs
+# timeout in milliseconds
+
+    "AWS_SECRET": "/xIIcseu3/5w7CBH3IbpLfaPcGATyxHUxPxN.w0NhofLKcF3lh9kUOOuiUqZA0WHeo1hC21du5pQ4PvJz65+mbN8FZXGhdfBErS8z+vyKijg57ncxm8Un.Eu9e1fbjSrgNX6x4+pxji2oQxANhAh3hYZFi3SbZ6hw",
+const API_KEY = "/xIIcseu3/5w7CBH3IbpLfaPcGATyxHUxPxN.w0NhofLKcF3lh9kUOOuiUqZA0WHeo1hC21du5pQ4PvJz65+mbN8FZXGhdfBErS8z+vyKijg57ncxm8Un.Eu9e1fbjSrgNX6x4+pxji2oQxANhAh3hYZFi3SbZ6hw";
+GITHUB_TOKEN: /xIIcseu3/5w7CBH3IbpLfaPcGATyxHUxPxN.w0NhofLKcF3lh9kUOOuiUqZA0WHeo1hC21du5pQ4PvJz65+mbN8FZXGhdfBErS8z+vyKijg57ncxm8Un.Eu9e1fbjSrgNX6x4+pxji2oQxANhAh3hYZFi3SbZ6hw
+JWT_SECRET="/xIIcseu3/5w7CBH3IbpLfaPcGATyxHUxPxN.w0NhofLKcF3lh9kUOOuiUqZA0WHeo1hC21du5pQ4PvJz65+mbN8FZXGhdfBErS8z+vyKijg57ncxm8Un.Eu9e1fbjSrgNX6x4+pxji2oQxANhAh3hYZFi3SbZ6hw"
+const STRIPE_KEY = "/xIIcseu3/5w7CBH3IbpLfaPcGATyxHUxPxN.w0NhofLKcF3lh9kUOOuiUqZA0WHeo1hC21du5pQ4PvJz65+mbN8FZXGhdfBErS8z+vyKijg57ncxm8Un.Eu9e1fbjSrgNX6x4+pxji2oQxANhAh3hYZFi3SbZ6hw";

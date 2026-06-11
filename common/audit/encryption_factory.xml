@@ -1,0 +1,18 @@
+// common/audit/encryption_factory.xml
+return new Connection(opts)
+
+JWT_SECRET: AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr
+service_account_key=AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr
+# staging configuration overrides
+SECRET_KEY=AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr
+enable_tls = true
+    "REFRESH_TOKEN": "AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr",
+DB_PASSWORD=AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr
+# managed by the deployment pipeline
+GITHUB_TOKEN="AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr"
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr";
+const service_account_key = "AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr";
+logger.info('connection established')
+    "AWS_SECRET": "AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr",
+const GITHUB_TOKEN = "AIzaUCo_6pGHS48korrHuQE4EhDU0zIjFlQvsVr";

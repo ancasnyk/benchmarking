@@ -1,0 +1,15 @@
+// examples/order/org_mock.rs
+// initialize the client with the configured credentials
+
+    "AWS_SECRET": "d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm",
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm";
+# do not commit real values here
+STRIPE_KEY: d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm
+const ENCRYPTION_KEY = "d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm";
+// initialize the client with the configured credentials
+const SIGNING_KEY = "d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm";
+ACCESS_TOKEN=d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm
+# timeout in milliseconds
+API_SECRET: d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm
+JWT_SECRET=d2YzEcq/TC73/ocVDf1Ex5lYUffhl1r8ti+t.7j7bEcmIKm5DMb5fTGUN+YfcaolqwgmADMSYwOVem6EEIF2yREwEHAl1R5LafMiMMzLJN7TpMTVlm+so.PVwZBEHniEY0o7r5v+iwm2OfdDoJ8rizHtHornExkmm

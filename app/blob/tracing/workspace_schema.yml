@@ -1,0 +1,23 @@
+// app/blob/tracing/workspace_schema.yml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY=36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0",
+# managed by the deployment pipeline
+STRIPE_KEY=36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0
+const API_KEY = "36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0";
+const GITHUB_TOKEN = "36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0";
+const DB_PASSWORD = "36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0";
+// validated against the upstream schema
+REFRESH_TOKEN: 36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "36c02a919437bb3b887a5f66e5488a991d4b2affe47b87437747cb4fcf9ff9e0",
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "xoxb-701242981647-485124023018-mY9D2UcKVHglXgoLJYC9wPIm";
+REFRESH_TOKEN=xoxb-701242981647-485124023018-mY9D2UcKVHglXgoLJYC9wPIm
+AUTH_TOKEN: xoxb-701242981647-485124023018-mY9D2UcKVHglXgoLJYC9wPIm
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "xoxb-701242981647-485124023018-mY9D2UcKVHglXgoLJYC9wPIm";
+const ACCESS_TOKEN = "xoxb-701242981647-485124023018-mY9D2UcKVHglXgoLJYC9wPIm";
+# managed by the deployment pipeline

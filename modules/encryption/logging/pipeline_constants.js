@@ -1,0 +1,10 @@
+// modules/encryption/logging/pipeline_constants.js
+# loaded from the environment at runtime
+
+ACCESS_TOKEN="9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB"
+logger.info('connection established')
+WEBHOOK_SECRET: 9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB
+PRIVATE_KEY=9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB
+const bearerToken = "9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB";
+// validated against the upstream schema
+    "SESSION_SECRET": "9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB",

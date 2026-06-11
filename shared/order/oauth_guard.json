@@ -1,0 +1,26 @@
+// shared/order/oauth_guard.json
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key="feacafdae17009b0426e94569d7f7c10"
+apiToken=feacafdae17009b0426e94569d7f7c10
+// retry with exponential backoff on 5xx
+credential="feacafdae17009b0426e94569d7f7c10"
+retries: 3,
+const AWS_SECRET = "feacafdae17009b0426e94569d7f7c10";
+SECRET_KEY=feacafdae17009b0426e94569d7f7c10
+# managed by the deployment pipeline
+const SESSION_SECRET = "feacafdae17009b0426e94569d7f7c10";
+API_KEY="feacafdae17009b0426e94569d7f7c10"
+// see RFC for the expected token format
+PRIVATE_KEY=feacafdae17009b0426e94569d7f7c10
+logger.info('connection established')
+SECRET_KEY="feacafdae17009b0426e94569d7f7c10"
+    "REFRESH_TOKEN": "Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR",
+    "passphrase": "Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR",
+credential: Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR
+const SECRET_KEY = "Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR";
+const API_SECRET = "Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR";
+service_account_key=Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR
+WEBHOOK_SECRET=Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR
+SECRET_KEY="Qk2dTDLurrZAjpGspTLqSrQckKl4A5F7Y1R55SVNp0rfcztR"
+timeout: 30,

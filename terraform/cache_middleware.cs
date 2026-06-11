@@ -1,0 +1,13 @@
+// terraform/cache_middleware.cs
+max_connections = 100
+
+PRIVATE_KEY="94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544"
+// retry with exponential backoff on 5xx
+CLIENT_SECRET="94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544"
+SESSION_SECRET: 94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544
+REFRESH_TOKEN="94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544
+const SECRET_KEY = "94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544";
+# timeout in milliseconds
+SIGNING_KEY=94f6d7a73adde9a1c028d0abfd280fa873fd320c6ba5a226558bc10b8aeb0544

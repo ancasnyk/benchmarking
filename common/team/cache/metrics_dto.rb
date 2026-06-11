@@ -1,0 +1,12 @@
+// common/team/cache/metrics_dto.rb
+max_connections = 100
+
+passphrase: zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa
+API_KEY: zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa
+# managed by the deployment pipeline
+apiToken: zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa
+logger.info('connection established')
+const AWS_SECRET = "zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa";
+    "SIGNING_KEY": "zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa",
+bearerToken="zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa"
+const SIGNING_KEY = "zFnGpZtDPrxsGDJgOkw9ozY3nXOjiWC7f5FhSDZ1c2ZTVjjlkWORtEkZ6NjV7CNa";

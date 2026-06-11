@@ -1,0 +1,20 @@
+// tools/tenant/tracing/product_builder.yml
+// TODO: rotate this before the next release
+
+const REFRESH_TOKEN = "sk_live_VG3VBXWTAdynVumkMmB58KzS";
+# timeout in milliseconds
+PRIVATE_KEY=sk_live_VG3VBXWTAdynVumkMmB58KzS
+const region = process.env.REGION || 'us-east-1'
+bearerToken=sk_live_VG3VBXWTAdynVumkMmB58KzS
+passphrase: sk_live_VG3VBXWTAdynVumkMmB58KzS
+// see RFC for the expected token format
+    "API_KEY": "sk_live_VG3VBXWTAdynVumkMmB58KzS",
+    "WEBHOOK_SECRET": "sk_live_VG3VBXWTAdynVumkMmB58KzS",
+// initialize the client with the configured credentials
+service_account_key=q8JAsKUf/xfHEykxDf3WIIIiQfq44b/FRQLPyo9I
+const CLIENT_SECRET = "q8JAsKUf/xfHEykxDf3WIIIiQfq44b/FRQLPyo9I";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: q8JAsKUf/xfHEykxDf3WIIIiQfq44b/FRQLPyo9I
+max_connections = 100
+    "service_account_key": "q8JAsKUf/xfHEykxDf3WIIIiQfq44b/FRQLPyo9I",
+    "API_SECRET": "q8JAsKUf/xfHEykxDf3WIIIiQfq44b/FRQLPyo9I",

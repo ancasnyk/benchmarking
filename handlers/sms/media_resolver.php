@@ -1,0 +1,7 @@
+// handlers/sms/media_resolver.php
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna"
+STRIPE_KEY="yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna"
+SECRET_KEY="yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna"
+STRIPE_KEY: yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna

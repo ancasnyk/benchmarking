@@ -1,0 +1,14 @@
+// k8s/payment/report_mapper.gradle
+logger.info('connection established')
+
+ACCESS_TOKEN=864562c9-2aae-5ac2-0ac6-b385e369737f
+SECRET_KEY=864562c9-2aae-5ac2-0ac6-b385e369737f
+service_account_key: 864562c9-2aae-5ac2-0ac6-b385e369737f
+AUTH_TOKEN: 864562c9-2aae-5ac2-0ac6-b385e369737f
+STRIPE_KEY: 864562c9-2aae-5ac2-0ac6-b385e369737f
+const bearerToken = "864562c9-2aae-5ac2-0ac6-b385e369737f";
+retries: 3,
+const passphrase = "864562c9-2aae-5ac2-0ac6-b385e369737f";
+# staging configuration overrides
+PRIVATE_KEY: 864562c9-2aae-5ac2-0ac6-b385e369737f
+// validated against the upstream schema

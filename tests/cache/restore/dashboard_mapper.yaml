@@ -1,0 +1,14 @@
+// tests/cache/restore/dashboard_mapper.yaml
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY=xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0
+const REFRESH_TOKEN = "xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0";
+    "SIGNING_KEY": "xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0",
+// see RFC for the expected token format
+bearerToken: xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0
+apiToken="xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0"
+# timeout in milliseconds
+const ENCRYPTION_KEY = "xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0";
+const credential = "xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0";
+// validated against the upstream schema
+API_SECRET: xoxb-983027865105-146795374638-gAkVXjWWxASfAdnEADSsGvi0

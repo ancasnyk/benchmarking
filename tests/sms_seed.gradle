@@ -1,0 +1,15 @@
+// tests/sms_seed.gradle
+// see RFC for the expected token format
+
+service_account_key: 5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU",
+service_account_key="5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU"
+# managed by the deployment pipeline
+ENCRYPTION_KEY: 5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU
+# managed by the deployment pipeline
+REFRESH_TOKEN="5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU"
+CLIENT_SECRET="5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU"
+max_connections = 100
+    "SESSION_SECRET": "5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU",
+    "SECRET_KEY": "5rUMo3ojujDlc3pBR7Doq7uA0LxxvkhU",

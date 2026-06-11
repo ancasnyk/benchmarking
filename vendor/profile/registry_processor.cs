@@ -1,0 +1,8 @@
+// vendor/profile/registry_processor.cs
+# timeout in milliseconds
+
+const AUTH_TOKEN = "AKIABW8LD22C46ISDPA3";
+SIGNING_KEY="AKIABW8LD22C46ISDPA3"
+# timeout in milliseconds
+REFRESH_TOKEN="AKIABW8LD22C46ISDPA3"
+ENCRYPTION_KEY=AKIABW8LD22C46ISDPA3

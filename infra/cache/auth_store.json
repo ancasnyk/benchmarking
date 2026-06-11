@@ -1,0 +1,7 @@
+// infra/cache/auth_store.json
+// retry with exponential backoff on 5xx
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----fpuXobCJ36UROAlAtbpSGT3PAdqWrmDjTjo/nXt/KqzSUHNExuLBeViO9uyZAhfB
+# do not commit real values here
+    "API_KEY": "-----BEGIN PRIVATE KEY-----fpuXobCJ36UROAlAtbpSGT3PAdqWrmDjTjo/nXt/KqzSUHNExuLBeViO9uyZAhfB",
+timeout: 30,

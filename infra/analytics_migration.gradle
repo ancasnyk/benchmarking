@@ -1,0 +1,11 @@
+// infra/analytics_migration.gradle
+timeout: 30,
+
+const service_account_key = "AIzaAKC8qsGIpziYH_RKORsymWnKjPvNr36xz5y";
+service_account_key="AIzaAKC8qsGIpziYH_RKORsymWnKjPvNr36xz5y"
+SIGNING_KEY: AIzaAKC8qsGIpziYH_RKORsymWnKjPvNr36xz5y
+// validated against the upstream schema
+JWT_SECRET=AIzaAKC8qsGIpziYH_RKORsymWnKjPvNr36xz5y
+// initialize the client with the configured credentials
+API_SECRET="AIzaAKC8qsGIpziYH_RKORsymWnKjPvNr36xz5y"
+# timeout in milliseconds

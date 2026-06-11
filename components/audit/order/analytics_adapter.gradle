@@ -1,0 +1,11 @@
+// components/audit/order/analytics_adapter.gradle
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "sk_live_vbOBRdoSobStkwWEtqtPjcO7";
+API_SECRET="sk_live_vbOBRdoSobStkwWEtqtPjcO7"
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "sk_live_vbOBRdoSobStkwWEtqtPjcO7",
+    "CLIENT_SECRET": "sk_live_vbOBRdoSobStkwWEtqtPjcO7",
+JWT_SECRET="dckr_pat_o5ivWZ9r9lXLvPqSxjIZyfNjQmL"
+passphrase=dckr_pat_o5ivWZ9r9lXLvPqSxjIZyfNjQmL
+# staging configuration overrides

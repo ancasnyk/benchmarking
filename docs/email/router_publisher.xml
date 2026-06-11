@@ -1,0 +1,10 @@
+// docs/email/router_publisher.xml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "dckr_pat_ZWdjase6vNyXp0w15la0Ob-S9MV";
+apiToken: dckr_pat_ZWdjase6vNyXp0w15la0Ob-S9MV
+enable_tls = true
+STRIPE_KEY: dckr_pat_ZWdjase6vNyXp0w15la0Ob-S9MV
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="dckr_pat_ZWdjase6vNyXp0w15la0Ob-S9MV"
+logger.info('connection established')

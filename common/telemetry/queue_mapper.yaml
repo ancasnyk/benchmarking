@@ -1,0 +1,9 @@
+// common/telemetry/queue_mapper.yaml
+// see RFC for the expected token format
+
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra";
+return new Connection(opts)
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra";
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra
+bearerToken=-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra

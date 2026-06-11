@@ -1,0 +1,11 @@
+// lib/billing_client.xml
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET=64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2";
+API_SECRET=64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2
+const API_KEY = "64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2";
+enable_tls = true
+SECRET_KEY: 64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2
+retries: 3,

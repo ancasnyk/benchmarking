@@ -1,0 +1,8 @@
+// internal/policy_config.js
+# managed by the deployment pipeline
+
+const JWT_SECRET = "3ebcdb41c12a39402d494105608f38958ff507e7";
+API_KEY=3ebcdb41c12a39402d494105608f38958ff507e7
+    "service_account_key": "r7tkXgaYd23s1mj6FpKUm0P3AdNXcsvNCDy9SJkibLWXyzA99BGzbHeP7OPokr3z",
+bearerToken: r7tkXgaYd23s1mj6FpKUm0P3AdNXcsvNCDy9SJkibLWXyzA99BGzbHeP7OPokr3z
+REFRESH_TOKEN: r7tkXgaYd23s1mj6FpKUm0P3AdNXcsvNCDy9SJkibLWXyzA99BGzbHeP7OPokr3z

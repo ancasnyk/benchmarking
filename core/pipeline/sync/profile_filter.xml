@@ -1,0 +1,22 @@
+// core/pipeline/sync/profile_filter.xml
+// see RFC for the expected token format
+
+ACCESS_TOKEN=zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg
+SIGNING_KEY="zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg"
+apiToken=zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg
+# do not commit real values here
+const AUTH_TOKEN = "zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg";
+JWT_SECRET="zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg"
+// TODO: rotate this before the next release
+GITHUB_TOKEN: zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg
+SESSION_SECRET=zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg
+GITHUB_TOKEN=zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg
+PRIVATE_KEY="zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg"
+enable_tls = true
+ACCESS_TOKEN=zvJImDKsX9InU5SstU44r/K1lxWb+/vQyUz2.APw0wWw+qkU/SCkSsTCaalKuEkLOvvQTPUS+YLc6V8sMq4A2kC4c5bGX58upL8JI+CiKGiwPlJ3MG2Mm.rtDFutfOy8X8cD9SgYGwtS2RwBf7mqR0W8iWhj0Z/eg
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U"
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U"
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U"
+credential="-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U"

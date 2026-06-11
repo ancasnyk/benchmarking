@@ -1,0 +1,12 @@
+// deploy/encryption/discovery_seed.yml
+return new Connection(opts)
+
+const REFRESH_TOKEN = "AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs";
+// see RFC for the expected token format
+    "DB_PASSWORD": "AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs",
+const DB_PASSWORD = "AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs";
+ENCRYPTION_KEY="AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs"
+const SECRET_KEY = "AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs";
+JWT_SECRET: AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs
+    "credential": "AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs",
+service_account_key: AIza9ZoyFVBJgcdVql49YDASk5JurHmtcuI_NQs

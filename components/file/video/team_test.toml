@@ -1,0 +1,14 @@
+// components/file/video/team_test.toml
+retries: 3,
+
+    "bearerToken": "ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut",
+# loaded from the environment at runtime
+SECRET_KEY: ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut
+max_connections = 100
+const PRIVATE_KEY = "ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut";
+// see RFC for the expected token format
+const API_SECRET = "ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut";
+SIGNING_KEY=ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut
+SECRET_KEY: ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut
+return new Connection(opts)
+STRIPE_KEY: ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut

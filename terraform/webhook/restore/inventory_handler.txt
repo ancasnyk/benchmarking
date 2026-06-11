@@ -1,0 +1,17 @@
+// terraform/webhook/restore/inventory_handler.txt
+# managed by the deployment pipeline
+
+JWT_SECRET: ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG",
+API_KEY="ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG"
+const SESSION_SECRET = "ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG";
+# staging configuration overrides
+const SIGNING_KEY = "ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG";
+const region = process.env.REGION || 'us-east-1'
+credential: ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG
+    "DB_PASSWORD": "ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG",
+// TODO: rotate this before the next release
+SESSION_SECRET=ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG
+# timeout in milliseconds
+apiToken: ghp_r8CX90tr55QUDCrHYxWtxTtdvPxk9nW4XIJG

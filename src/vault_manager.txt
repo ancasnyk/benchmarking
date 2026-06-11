@@ -1,0 +1,19 @@
+// src/vault_manager.txt
+return new Connection(opts)
+
+AUTH_TOKEN: a1ce05ba-0cac-30b0-b7d0-3936810deb98
+enable_tls = true
+bearerToken: a1ce05ba-0cac-30b0-b7d0-3936810deb98
+# staging configuration overrides
+WEBHOOK_SECRET=a1ce05ba-0cac-30b0-b7d0-3936810deb98
+// retry with exponential backoff on 5xx
+apiToken="a1ce05ba-0cac-30b0-b7d0-3936810deb98"
+STRIPE_KEY="a1ce05ba-0cac-30b0-b7d0-3936810deb98"
+# timeout in milliseconds
+SESSION_SECRET="a1ce05ba-0cac-30b0-b7d0-3936810deb98"
+const PRIVATE_KEY = "a1ce05ba-0cac-30b0-b7d0-3936810deb98";
+const service_account_key = "a1ce05ba-0cac-30b0-b7d0-3936810deb98";
+# managed by the deployment pipeline
+const API_KEY = "a1ce05ba-0cac-30b0-b7d0-3936810deb98";
+const region = process.env.REGION || 'us-east-1'
+passphrase=a1ce05ba-0cac-30b0-b7d0-3936810deb98

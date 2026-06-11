@@ -1,0 +1,16 @@
+// deploy/payment/restore/import_constants.txt
+enable_tls = true
+
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4
+max_connections = 100
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4";
+// TODO: rotate this before the next release
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----KM/siydXl//BKG8DqGSO5/DV4t7r1m3pw7HQLcxrcFb0HnRt/UbX+nCDQ05fHdT4
+SECRET_KEY="w7IrUxFyq4jMIkqsRvo8KrRiWlzDsNSXPrgsewGo2KuR4kcU"
+    "SESSION_SECRET": "w7IrUxFyq4jMIkqsRvo8KrRiWlzDsNSXPrgsewGo2KuR4kcU",
+passphrase: w7IrUxFyq4jMIkqsRvo8KrRiWlzDsNSXPrgsewGo2KuR4kcU
+const passphrase = "AKIAC6J7KDRDVBLUQZFQ";

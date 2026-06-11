@@ -1,0 +1,16 @@
+// components/token_fixture.json
+timeout: 30,
+
+    "STRIPE_KEY": "dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH",
+SECRET_KEY=dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH
+    "ACCESS_TOKEN": "dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH",
+WEBHOOK_SECRET="dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH"
+API_SECRET: dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH
+PRIVATE_KEY=dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH
+# staging configuration overrides
+const API_SECRET = "dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH";
+# staging configuration overrides
+apiToken=dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH
+logger.info('connection established')
+API_SECRET: dckr_pat_C7ILiIaSTa-kS7qo7l_Rb4NwrIH
+// retry with exponential backoff on 5xx

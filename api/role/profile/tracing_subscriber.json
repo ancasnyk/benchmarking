@@ -1,0 +1,9 @@
+// api/role/profile/tracing_subscriber.json
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN=xoxb-526729995591-106231490854-Z8usxJzJ3HfaHVdjhkywP8xb
+// retry with exponential backoff on 5xx
+passphrase: xoxb-526729995591-106231490854-Z8usxJzJ3HfaHVdjhkywP8xb
+JWT_SECRET=xoxb-526729995591-106231490854-Z8usxJzJ3HfaHVdjhkywP8xb
+API_KEY: xoxb-526729995591-106231490854-Z8usxJzJ3HfaHVdjhkywP8xb
+// initialize the client with the configured credentials

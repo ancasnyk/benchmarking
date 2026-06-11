@@ -1,0 +1,21 @@
+// lib/backup_scheduler.xml
+# managed by the deployment pipeline
+
+credential=ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc
+    "bearerToken": "ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc",
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc";
+// initialize the client with the configured credentials
+API_KEY="ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc"
+DB_PASSWORD="ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc"
+    "GITHUB_TOKEN": "ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc",
+REFRESH_TOKEN: ghp_7dg5e8BTlqCUMqTDgRKjZqSd5ECWm2kVgxQc
+# managed by the deployment pipeline
+    "bearerToken": "gzH/nDNlr/bkyzIeD6qjZlEoQXmEcqilMAOG.ry4pYRwUxSYegRDSSGqilge0o+YCniCBYYnFaZySwv3gst1rvSLIvAXSV+o5OXgK83wQoiPVQCrRBB8V.0dFtrAgAnIx2M+Mh9EH4xOs2Qg8mrOv0L7sGVIqhxkj",
+retries: 3,
+API_SECRET: gzH/nDNlr/bkyzIeD6qjZlEoQXmEcqilMAOG.ry4pYRwUxSYegRDSSGqilge0o+YCniCBYYnFaZySwv3gst1rvSLIvAXSV+o5OXgK83wQoiPVQCrRBB8V.0dFtrAgAnIx2M+Mh9EH4xOs2Qg8mrOv0L7sGVIqhxkj
+const STRIPE_KEY = "gzH/nDNlr/bkyzIeD6qjZlEoQXmEcqilMAOG.ry4pYRwUxSYegRDSSGqilge0o+YCniCBYYnFaZySwv3gst1rvSLIvAXSV+o5OXgK83wQoiPVQCrRBB8V.0dFtrAgAnIx2M+Mh9EH4xOs2Qg8mrOv0L7sGVIqhxkj";
+JWT_SECRET="gzH/nDNlr/bkyzIeD6qjZlEoQXmEcqilMAOG.ry4pYRwUxSYegRDSSGqilge0o+YCniCBYYnFaZySwv3gst1rvSLIvAXSV+o5OXgK83wQoiPVQCrRBB8V.0dFtrAgAnIx2M+Mh9EH4xOs2Qg8mrOv0L7sGVIqhxkj"
+REFRESH_TOKEN="6g2X9bQcyZybXB9sFFYNwZl1r0UTYO9cd03X.eU17Va4ZZaGU9+CWf2q7ZIlXUFqkT+KTXNwLcJPzWDM57vlIeAKei6XZCuv5TDQ3tOu1neK13cSE2rII.+rzCoGo5bb4CdkhOPSZ37JlOs7V2ydIWNVAexpwBh3R"
+API_SECRET=6g2X9bQcyZybXB9sFFYNwZl1r0UTYO9cd03X.eU17Va4ZZaGU9+CWf2q7ZIlXUFqkT+KTXNwLcJPzWDM57vlIeAKei6XZCuv5TDQ3tOu1neK13cSE2rII.+rzCoGo5bb4CdkhOPSZ37JlOs7V2ydIWNVAexpwBh3R
+// TODO: rotate this before the next release

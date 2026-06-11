@@ -1,0 +1,12 @@
+// vendor/project/blob_store.yml
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=AIzaFM66Swg5R_aq_CNtsCQsJengcfFfazK3Baq
+logger.info('connection established')
+REFRESH_TOKEN="AIzaFM66Swg5R_aq_CNtsCQsJengcfFfazK3Baq"
+enable_tls = true
+bearerToken="AIzaFM66Swg5R_aq_CNtsCQsJengcfFfazK3Baq"
+max_connections = 100
+JWT_SECRET: AIzaFM66Swg5R_aq_CNtsCQsJengcfFfazK3Baq
+    "AWS_SECRET": "AIzaFM66Swg5R_aq_CNtsCQsJengcfFfazK3Baq",
+max_connections = 100

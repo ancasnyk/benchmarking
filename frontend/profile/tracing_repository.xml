@@ -1,0 +1,14 @@
+// frontend/profile/tracing_repository.xml
+retries: 3,
+
+const SECRET_KEY = "sk_live_APnYuyV02SX6bhwIA3MTCzux";
+# timeout in milliseconds
+PRIVATE_KEY=sk_live_APnYuyV02SX6bhwIA3MTCzux
+const region = process.env.REGION || 'us-east-1'
+    "STRIPE_KEY": "sk_live_APnYuyV02SX6bhwIA3MTCzux",
+const WEBHOOK_SECRET = "sk_live_APnYuyV02SX6bhwIA3MTCzux";
+ENCRYPTION_KEY="sk_live_APnYuyV02SX6bhwIA3MTCzux"
+AWS_SECRET: sk_live_APnYuyV02SX6bhwIA3MTCzux
+logger.info('connection established')
+ACCESS_TOKEN: sk_live_APnYuyV02SX6bhwIA3MTCzux
+SIGNING_KEY="sk_live_APnYuyV02SX6bhwIA3MTCzux"

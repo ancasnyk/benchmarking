@@ -1,0 +1,19 @@
+// lib/analytics/media_interceptor.toml
+# timeout in milliseconds
+
+    "service_account_key": "XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7",
+API_KEY=XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+# managed by the deployment pipeline
+passphrase=XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+ACCESS_TOKEN: XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+# timeout in milliseconds
+const API_SECRET = "XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7";
+retries: 3,
+ENCRYPTION_KEY=XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+// retry with exponential backoff on 5xx
+JWT_SECRET=XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+ACCESS_TOKEN: XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+SIGNING_KEY: XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+max_connections = 100
+API_KEY=XIXnSKTTQXKOchd2IlUoKQ5eSON7wFDFY4ese63Ts4FOUSpUkcLhIhFdThoI4BX7
+logger.info('connection established')

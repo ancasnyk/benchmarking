@@ -1,0 +1,17 @@
+// test/project/telemetry_client.toml
+# managed by the deployment pipeline
+
+    "credential": "8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc",
+AUTH_TOKEN: 8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc
+# managed by the deployment pipeline
+AWS_SECRET=8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc
+// initialize the client with the configured credentials
+SIGNING_KEY: 8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: 8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc";
+# managed by the deployment pipeline
+AWS_SECRET=8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc
+passphrase: 8tgFcaK1EzC3sP6x4vJSkpzk0yQz3QlXBMPd03Tc
+timeout: 30,

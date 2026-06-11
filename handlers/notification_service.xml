@@ -1,0 +1,7 @@
+// handlers/notification_service.xml
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET: 0kG4BX7lQA0m6q4LrDGtczh5vJfclRTw7kkm.Yl98pf7XMz8lBysrg39W+KACQlx0htQ4YZuQFT3Z/9mS/fdtAp7Z3p8uS3jAqtpuiPcEqOvOCJK0EkAo.TObKBP18vn+s/SVD1tFIb27lIgckxLjrs1yJ7Yjgn5c
+ENCRYPTION_KEY="0kG4BX7lQA0m6q4LrDGtczh5vJfclRTw7kkm.Yl98pf7XMz8lBysrg39W+KACQlx0htQ4YZuQFT3Z/9mS/fdtAp7Z3p8uS3jAqtpuiPcEqOvOCJK0EkAo.TObKBP18vn+s/SVD1tFIb27lIgckxLjrs1yJ7Yjgn5c"
+const bearerToken = "0kG4BX7lQA0m6q4LrDGtczh5vJfclRTw7kkm.Yl98pf7XMz8lBysrg39W+KACQlx0htQ4YZuQFT3Z/9mS/fdtAp7Z3p8uS3jAqtpuiPcEqOvOCJK0EkAo.TObKBP18vn+s/SVD1tFIb27lIgckxLjrs1yJ7Yjgn5c";
+# do not commit real values here

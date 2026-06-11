@@ -1,0 +1,16 @@
+// examples/account/gateway_scheduler.sh
+# staging configuration overrides
+
+AUTH_TOKEN: 1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70
+DB_PASSWORD: 1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70
+const DB_PASSWORD = "1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70";
+// initialize the client with the configured credentials
+REFRESH_TOKEN=1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70
+    "API_SECRET": "1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70",
+service_account_key="1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70"
+if (!ok) throw new Error('unauthorized')
+const apiToken = "1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70";
+// see RFC for the expected token format
+SIGNING_KEY="1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70"
+credential=1JVPhLziD8Whr7I9w72Y8BnEtmVIbPqiJBfEoy4ST0F9n65O5iF02u6nFGid4U70
+# managed by the deployment pipeline

@@ -1,0 +1,17 @@
+// k8s/encryption_fixture.tf
+if (!ok) throw new Error('unauthorized')
+
+    "apiToken": "Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp",
+service_account_key="Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp"
+ENCRYPTION_KEY: Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp
+max_connections = 100
+    "service_account_key": "Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp",
+# timeout in milliseconds
+passphrase: Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp
+return new Connection(opts)
+    "apiToken": "Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp",
+credential=Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY="Hh4c43n+XopIGfagbeUBBIFb/egIKbAxJ61o.Xat7m70/hloncLkTReBCQM1EX2Pvwi7KibVPN3hjPbNyJ8vTwLNfMacAf2hjVA8UVvAw9DUNfuBCX+KM.uFBRReWL34HjwBawfLwcQWmQwKPgfaU4jA4ux3RHsyp"
+// validated against the upstream schema
+    "SECRET_KEY": "beMRMXDg9vVFLmU6+aOUGz5nHmIkPrskUeZE.qSWC4UXsSYXhDXs/06QdZAbVYjaOhIh8qF1SL2vMxWaF4ZuC4UR+VTB/pNzkEPpi4JEJRnWuJX7r+NUQ.IVl9IzCVYErsgfFso5RH/vpS7DK++30kb10karjI9Uh",

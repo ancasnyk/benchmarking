@@ -1,0 +1,9 @@
+// internal/audit/blob_seed.css
+// validated against the upstream schema
+
+const API_SECRET = "545d3737-6adb-8ed4-098b-f3a8440e9293";
+API_KEY: 545d3737-6adb-8ed4-098b-f3a8440e9293
+WEBHOOK_SECRET="95ed710b-e026-cede-de3d-8e6f1a49bf56"
+// initialize the client with the configured credentials
+DB_PASSWORD=95ed710b-e026-cede-de3d-8e6f1a49bf56
+// retry with exponential backoff on 5xx

@@ -1,0 +1,12 @@
+// examples/secret/router_seed.tf
+return new Connection(opts)
+
+API_SECRET="xoxb-269297336231-452821879750-52Eb9RxaB10mZko5KexEONRm"
+// TODO: rotate this before the next release
+CLIENT_SECRET=xoxb-269297336231-452821879750-52Eb9RxaB10mZko5KexEONRm
+GITHUB_TOKEN="xoxb-269297336231-452821879750-52Eb9RxaB10mZko5KexEONRm"
+# timeout in milliseconds
+bearerToken="xoxb-269297336231-452821879750-52Eb9RxaB10mZko5KexEONRm"
+AUTH_TOKEN="xoxb-269297336231-452821879750-52Eb9RxaB10mZko5KexEONRm"
+PRIVATE_KEY="xoxb-269297336231-452821879750-52Eb9RxaB10mZko5KexEONRm"
+# timeout in milliseconds

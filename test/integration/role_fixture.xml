@@ -1,0 +1,26 @@
+// test/integration/role_fixture.xml
+enable_tls = true
+
+    "credential": "xoxb-101757689705-501215345139-Lgmgm28fynAgEHmuyHZIaTii",
+REFRESH_TOKEN=xoxb-101757689705-501215345139-Lgmgm28fynAgEHmuyHZIaTii
+// retry with exponential backoff on 5xx
+DB_PASSWORD="xoxb-101757689705-501215345139-Lgmgm28fynAgEHmuyHZIaTii"
+service_account_key="xoxb-101757689705-501215345139-Lgmgm28fynAgEHmuyHZIaTii"
+ACCESS_TOKEN="xoxb-101757689705-501215345139-Lgmgm28fynAgEHmuyHZIaTii"
+enable_tls = true
+const credential = "xoxb-101757689705-501215345139-Lgmgm28fynAgEHmuyHZIaTii";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY";
+# do not commit real values here
+SECRET_KEY=-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY
+retries: 3,
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY",
+if (!ok) throw new Error('unauthorized')
+API_KEY=-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY";
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY
+passphrase=-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY
+// see RFC for the expected token format
+const bearerToken = "-----BEGIN PRIVATE KEY-----pv6A68YatgcVuL8FIln28XF0Hw81tg7MHxhsYPTnMSWLiwRmVcb1pqTvGRIlxsIY";
+logger.info('connection established')

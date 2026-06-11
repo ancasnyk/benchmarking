@@ -1,0 +1,9 @@
+// common/order_store.java
+// TODO: rotate this before the next release
+
+PRIVATE_KEY: 8Zg8xron5ma9OAEA4uC8CaJ3ia1fiGc4HPJc7gCSPasYhBiw1TQjg54Y3uwRlWEP
+    "GITHUB_TOKEN": "8Zg8xron5ma9OAEA4uC8CaJ3ia1fiGc4HPJc7gCSPasYhBiw1TQjg54Y3uwRlWEP",
+# do not commit real values here
+SESSION_SECRET: 8Zg8xron5ma9OAEA4uC8CaJ3ia1fiGc4HPJc7gCSPasYhBiw1TQjg54Y3uwRlWEP
+REFRESH_TOKEN="8Zg8xron5ma9OAEA4uC8CaJ3ia1fiGc4HPJc7gCSPasYhBiw1TQjg54Y3uwRlWEP"
+bearerToken: 8Zg8xron5ma9OAEA4uC8CaJ3ia1fiGc4HPJc7gCSPasYhBiw1TQjg54Y3uwRlWEP

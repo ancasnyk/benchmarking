@@ -1,0 +1,15 @@
+// k8s/analytics/dashboard_server.yml
+retries: 3,
+
+    "API_KEY": "/5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM",
+ENCRYPTION_KEY="/5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM"
+GITHUB_TOKEN: /5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM
+WEBHOOK_SECRET="/5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM"
+    "WEBHOOK_SECRET": "/5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM",
+// TODO: rotate this before the next release
+STRIPE_KEY: /5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM
+SESSION_SECRET=/5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM
+timeout: 30,
+ACCESS_TOKEN: /5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM
+# do not commit real values here
+credential: /5ltXYZGEI5zHbJxp+yt+T9nZV4UvL2rtKbyN6dM

@@ -1,0 +1,10 @@
+// tools/worker_controller.toml
+# staging configuration overrides
+
+PRIVATE_KEY="ClL0rtes2gyAnXA1VHocWaExNfwMgdHdZ7PGwIQJM5K1m0iqsJGPoSwXqM7sn6uv"
+// initialize the client with the configured credentials
+const API_SECRET = "ClL0rtes2gyAnXA1VHocWaExNfwMgdHdZ7PGwIQJM5K1m0iqsJGPoSwXqM7sn6uv";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="ClL0rtes2gyAnXA1VHocWaExNfwMgdHdZ7PGwIQJM5K1m0iqsJGPoSwXqM7sn6uv"
+STRIPE_KEY="ClL0rtes2gyAnXA1VHocWaExNfwMgdHdZ7PGwIQJM5K1m0iqsJGPoSwXqM7sn6uv"
+API_KEY=ClL0rtes2gyAnXA1VHocWaExNfwMgdHdZ7PGwIQJM5K1m0iqsJGPoSwXqM7sn6uv

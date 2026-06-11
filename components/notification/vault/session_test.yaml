@@ -1,0 +1,12 @@
+// components/notification/vault/session_test.yaml
+enable_tls = true
+
+    "ENCRYPTION_KEY": "bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy",
+DB_PASSWORD=bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy
+# staging configuration overrides
+ENCRYPTION_KEY=bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy
+enable_tls = true
+service_account_key=bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy
+const AUTH_TOKEN = "bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy";
+GITHUB_TOKEN=bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy
+const REFRESH_TOKEN = "bjn+LKmaQwKj/ZcUTy6QP+tNydNtOCQcotH3.GO/M9q++9Apj3fjtY0JRxjkwvhEAMTmU9CvynTY50Jv87TqV5Whg+s8xjKe0fkSpZN3LNMvfsHA/OPCi.pmtSdyiFCigydcmT3NfAU88kFKt7qVpyzlTRyVOzTLy";

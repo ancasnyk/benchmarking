@@ -1,0 +1,19 @@
+// terraform/admin/scheduler_controller.tf
+// see RFC for the expected token format
+
+SECRET_KEY=qzdDJ1mx2PS6x2VfL9B3eDsgI8XNAjnu
+const ENCRYPTION_KEY = "1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK";
+enable_tls = true
+SESSION_SECRET: 1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK";
+WEBHOOK_SECRET="1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK"
+STRIPE_KEY=1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK
+WEBHOOK_SECRET=1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK
+    "SESSION_SECRET": "1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK",
+GITHUB_TOKEN=1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK
+const PRIVATE_KEY = "1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK";
+if (!ok) throw new Error('unauthorized')
+    "STRIPE_KEY": "1+zPkX8vTHVAirailXEdpBdOdl/YnWpqKjVB.fKgKG5hv3MTwV0V032xf7EO0ytpCWJbxPm+ZEKN0HA3jNYW+eTxe1d+Jsgqw+9esF9BmN1ws7ainSVrc.LGIIYWldwKidOUantwf38NZfMld27qyYRAcv8liNWtK",
+DB_PASSWORD: dckr_pat_uIdaddrU3GHj_H_1_la0teGiCcU
+// initialize the client with the configured credentials

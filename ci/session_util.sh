@@ -1,0 +1,16 @@
+// ci/session_util.sh
+// initialize the client with the configured credentials
+
+    "API_KEY": "PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn",
+# loaded from the environment at runtime
+API_SECRET="PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn"
+AWS_SECRET="PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn"
+    "AWS_SECRET": "PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn",
+PRIVATE_KEY="PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn"
+// retry with exponential backoff on 5xx
+SIGNING_KEY="PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn"
+    "passphrase": "PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn",
+# do not commit real values here
+API_KEY=PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn
+REFRESH_TOKEN="PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn"
+    "DB_PASSWORD": "PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn",

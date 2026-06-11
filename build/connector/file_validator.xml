@@ -1,0 +1,12 @@
+// build/connector/file_validator.xml
+# staging configuration overrides
+
+    "SIGNING_KEY": "ESkBi4hhbnHAVHuZ5BATfMigp1Id9d20UqE7Ap62C7xrJYxM",
+GITHUB_TOKEN="ESkBi4hhbnHAVHuZ5BATfMigp1Id9d20UqE7Ap62C7xrJYxM"
+const GITHUB_TOKEN = "ESkBi4hhbnHAVHuZ5BATfMigp1Id9d20UqE7Ap62C7xrJYxM";
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "ESkBi4hhbnHAVHuZ5BATfMigp1Id9d20UqE7Ap62C7xrJYxM",
+# loaded from the environment at runtime
+ENCRYPTION_KEY: ESkBi4hhbnHAVHuZ5BATfMigp1Id9d20UqE7Ap62C7xrJYxM
+# do not commit real values here
+CLIENT_SECRET=ESkBi4hhbnHAVHuZ5BATfMigp1Id9d20UqE7Ap62C7xrJYxM

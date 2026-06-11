@@ -1,0 +1,15 @@
+// scripts/tracing_interceptor.tf
+# timeout in milliseconds
+
+const GITHUB_TOKEN = "xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ";
+service_account_key: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+SIGNING_KEY="xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ"
+SESSION_SECRET: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+JWT_SECRET=xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+return new Connection(opts)
+    "STRIPE_KEY": "xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ",
+CLIENT_SECRET: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+return new Connection(opts)
+service_account_key="xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ"
+logger.info('connection established')
+const API_SECRET = "xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ";

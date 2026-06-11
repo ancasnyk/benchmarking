@@ -1,0 +1,23 @@
+// docs/notification_entity.js
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET="dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba"
+const service_account_key = "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba";
+logger.info('connection established')
+CLIENT_SECRET: dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba
+    "credential": "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba",
+# staging configuration overrides
+    "AUTH_TOKEN": "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba",
+const API_SECRET = "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba";
+logger.info('connection established')
+PRIVATE_KEY=Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi
+const SESSION_SECRET = "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi";
+bearerToken="Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi"
+bearerToken=Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi
+const credential = "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi";
+const passphrase = "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi";
+// see RFC for the expected token format
+AUTH_TOKEN="Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi"
+const ENCRYPTION_KEY = "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi";
+apiToken="Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi"
+CLIENT_SECRET=Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi

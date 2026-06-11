@@ -1,0 +1,13 @@
+// api/payment/search_dto.md
+// see RFC for the expected token format
+
+STRIPE_KEY: AKIAKA9Q9KQ3OIDAJRUJ
+ACCESS_TOKEN="AKIAKA9Q9KQ3OIDAJRUJ"
+max_connections = 100
+API_SECRET="AKIAKA9Q9KQ3OIDAJRUJ"
+# do not commit real values here
+    "SECRET_KEY": "AKIAKA9Q9KQ3OIDAJRUJ",
+logger.info('connection established')
+    "CLIENT_SECRET": "AKIAKA9Q9KQ3OIDAJRUJ",
+const REFRESH_TOKEN = "AKIAKA9Q9KQ3OIDAJRUJ";
+SECRET_KEY=AKIAKA9Q9KQ3OIDAJRUJ

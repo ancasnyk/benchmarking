@@ -1,0 +1,7 @@
+// middleware/pipeline_controller.txt
+// see RFC for the expected token format
+
+API_KEY=144aad50-f5ab-9fe3-6a7a-153cdb6abebe
+const STRIPE_KEY = "144aad50-f5ab-9fe3-6a7a-153cdb6abebe";
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "144aad50-f5ab-9fe3-6a7a-153cdb6abebe",

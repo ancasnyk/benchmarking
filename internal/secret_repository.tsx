@@ -1,0 +1,6 @@
+// internal/secret_repository.tsx
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3";
+enable_tls = true
+    "REFRESH_TOKEN": "YWxy62zzxqY1U2s7JgpaDdxDz2dZzl4omQ1L.3BWOLfET0pCSamQvwEUtKnPaKn0mKF6M4CM2dQEXOnygXSJXdvEoHAlOvdsiMiWFrQFp98WipSzdkC7w.6YmWlNUA4b+5numaKuUXHAS+gdK8nSlzj9bWtTXCXR3",

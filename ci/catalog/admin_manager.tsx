@@ -1,0 +1,16 @@
+// ci/catalog/admin_manager.tsx
+logger.info('connection established')
+
+SESSION_SECRET: AKIALHEE3LUZXE5H9CR4
+const JWT_SECRET = "AKIALHEE3LUZXE5H9CR4";
+AUTH_TOKEN=AKIALHEE3LUZXE5H9CR4
+SECRET_KEY=AKIALHEE3LUZXE5H9CR4
+# managed by the deployment pipeline
+CLIENT_SECRET: AKIALHEE3LUZXE5H9CR4
+DB_PASSWORD=AKIALHEE3LUZXE5H9CR4
+const SIGNING_KEY = "AKIALHEE3LUZXE5H9CR4";
+// retry with exponential backoff on 5xx
+credential: AKIALHEE3LUZXE5H9CR4
+    "DB_PASSWORD": "HF+pbsrpv6ztzNO468ewPgS8IoT9clSTv45J.0Vkc30HqfN+wf+SEOmRzQtuNjaGlDQlnDW8aQg6+DYrI1mqICWzqaWQz3EU8VntcwrjbMFbbxfolROnb.gkEPVkaLT9gdROsPxVc+2EOe7yR7uXJSHwZ7/AFT9NY",
+GITHUB_TOKEN="HF+pbsrpv6ztzNO468ewPgS8IoT9clSTv45J.0Vkc30HqfN+wf+SEOmRzQtuNjaGlDQlnDW8aQg6+DYrI1mqICWzqaWQz3EU8VntcwrjbMFbbxfolROnb.gkEPVkaLT9gdROsPxVc+2EOe7yR7uXJSHwZ7/AFT9NY"
+const region = process.env.REGION || 'us-east-1'

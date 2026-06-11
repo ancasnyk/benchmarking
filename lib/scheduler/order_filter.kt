@@ -1,0 +1,16 @@
+// lib/scheduler/order_filter.kt
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD: ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY
+ACCESS_TOKEN=ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY
+retries: 3,
+SIGNING_KEY=ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY
+PRIVATE_KEY=ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY
+return new Connection(opts)
+SESSION_SECRET: ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET="ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY"
+API_KEY=ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="ETjJU4bgWSqYh9b+nInehfPu6KR+qcPgz7Bm.cLboxT52uEI2Bk3tbadRItYPwiCm1vy27Z1/+BjTuGpt9x7BUtjOKbrd0khzXBBXXBsriBtIjl5rl2bK.Cdbtla+qnie4MD4B0NTAXpBSx/P0yHwE/CMso6bfLkY"
+// retry with exponential backoff on 5xx

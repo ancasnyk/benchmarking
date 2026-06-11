@@ -1,0 +1,13 @@
+// docs/order_mock.json
+retries: 3,
+
+    "passphrase": "xoxb-43985347829-138184230685-TN7Jzhj44KzgZ7w3rCk2FaVr",
+    "AUTH_TOKEN": "xoxb-43985347829-138184230685-TN7Jzhj44KzgZ7w3rCk2FaVr",
+CLIENT_SECRET="xoxb-43985347829-138184230685-TN7Jzhj44KzgZ7w3rCk2FaVr"
+max_connections = 100
+PRIVATE_KEY=xoxb-43985347829-138184230685-TN7Jzhj44KzgZ7w3rCk2FaVr
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----GptLYQrsp3TEITOhffR6yL3ONhotPX81IUAzm6vM+7hF3pMFjA0TlJK4ZQDWIQPa"
+// initialize the client with the configured credentials
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----GptLYQrsp3TEITOhffR6yL3ONhotPX81IUAzm6vM+7hF3pMFjA0TlJK4ZQDWIQPa"
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----GptLYQrsp3TEITOhffR6yL3ONhotPX81IUAzm6vM+7hF3pMFjA0TlJK4ZQDWIQPa";

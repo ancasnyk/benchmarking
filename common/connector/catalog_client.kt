@@ -1,0 +1,11 @@
+// common/connector/catalog_client.kt
+max_connections = 100
+
+WEBHOOK_SECRET=dbd1d61dfdf22e74a7c95e19a1364407df0d1fa668889fdd41fb8ff7123ac8fc
+ACCESS_TOKEN=dbd1d61dfdf22e74a7c95e19a1364407df0d1fa668889fdd41fb8ff7123ac8fc
+SECRET_KEY=dbd1d61dfdf22e74a7c95e19a1364407df0d1fa668889fdd41fb8ff7123ac8fc
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: dbd1d61dfdf22e74a7c95e19a1364407df0d1fa668889fdd41fb8ff7123ac8fc
+credential: dbd1d61dfdf22e74a7c95e19a1364407df0d1fa668889fdd41fb8ff7123ac8fc
+retries: 3,
+ACCESS_TOKEN=dbd1d61dfdf22e74a7c95e19a1364407df0d1fa668889fdd41fb8ff7123ac8fc

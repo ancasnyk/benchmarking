@@ -1,0 +1,23 @@
+// cmd/profile/settings/team_validator.yml
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET="dckr_pat_epHihHIg8MUCv6mgsOijIy6AGKh"
+SESSION_SECRET: dckr_pat_epHihHIg8MUCv6mgsOijIy6AGKh
+    "bearerToken": "dckr_pat_epHihHIg8MUCv6mgsOijIy6AGKh",
+    "WEBHOOK_SECRET": "AKIAONI88XSMILF79NFE",
+retries: 3,
+GITHUB_TOKEN: AKIAONI88XSMILF79NFE
+apiToken="AKIAONI88XSMILF79NFE"
+// initialize the client with the configured credentials
+STRIPE_KEY="AKIAONI88XSMILF79NFE"
+credential="AKIAONI88XSMILF79NFE"
+DB_PASSWORD: xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP
+const DB_PASSWORD = "xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP";
+const region = process.env.REGION || 'us-east-1'
+API_KEY="xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP"
+# do not commit real values here
+DB_PASSWORD="xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP"
+enable_tls = true
+    "REFRESH_TOKEN": "xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP",
+SIGNING_KEY: xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP
+timeout: 30,

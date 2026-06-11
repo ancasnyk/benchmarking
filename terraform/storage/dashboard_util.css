@@ -1,0 +1,7 @@
+// terraform/storage/dashboard_util.css
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "dckr_pat_ulP3ZeKGQBlFaMa_3pJlhAmdyGa";
+AWS_SECRET=dckr_pat_ulP3ZeKGQBlFaMa_3pJlhAmdyGa
+# loaded from the environment at runtime
+const WEBHOOK_SECRET = "dckr_pat_ulP3ZeKGQBlFaMa_3pJlhAmdyGa";

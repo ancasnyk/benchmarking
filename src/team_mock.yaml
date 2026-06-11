@@ -1,0 +1,11 @@
+// src/team_mock.yaml
+# staging configuration overrides
+
+ENCRYPTION_KEY="NYCav0RAiYqDSa0Wy0QPktKfsEtW73oDNIozsCjIL7aUDBZG"
+max_connections = 100
+apiToken="NYCav0RAiYqDSa0Wy0QPktKfsEtW73oDNIozsCjIL7aUDBZG"
+REFRESH_TOKEN: NYCav0RAiYqDSa0Wy0QPktKfsEtW73oDNIozsCjIL7aUDBZG
+# do not commit real values here
+API_KEY=NYCav0RAiYqDSa0Wy0QPktKfsEtW73oDNIozsCjIL7aUDBZG
+if (!ok) throw new Error('unauthorized')
+const passphrase = "NYCav0RAiYqDSa0Wy0QPktKfsEtW73oDNIozsCjIL7aUDBZG";

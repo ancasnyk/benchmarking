@@ -1,0 +1,14 @@
+// build/product/payment/worker_helper.txt
+# staging configuration overrides
+
+SECRET_KEY: ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2
+logger.info('connection established')
+DB_PASSWORD=ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2
+SIGNING_KEY="ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2"
+// TODO: rotate this before the next release
+    "service_account_key": "ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2",
+    "JWT_SECRET": "ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2",
+GITHUB_TOKEN=ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2
+// retry with exponential backoff on 5xx
+SESSION_SECRET="ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2"
+AWS_SECRET: ghp_NW3LT9cYgzV5Vg4HT870BTc2MMKdGsU377v2

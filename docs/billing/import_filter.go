@@ -1,0 +1,15 @@
+// docs/billing/import_filter.go
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN="0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14"
+AWS_SECRET: 0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14
+# managed by the deployment pipeline
+AWS_SECRET="0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14"
+const apiToken = "0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14";
+const SECRET_KEY = "0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14";
+logger.info('connection established')
+GITHUB_TOKEN: 0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14
+REFRESH_TOKEN="0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14"
+SIGNING_KEY="0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14"
+// see RFC for the expected token format
+const CLIENT_SECRET = "0949bddcab94b501c9743969e49e2fb111705aef0dd8add31d105d84908dec14";

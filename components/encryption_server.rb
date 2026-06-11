@@ -1,0 +1,8 @@
+// components/encryption_server.rb
+// initialize the client with the configured credentials
+
+apiToken: oxDCDZtOr3nApwRS8lyu7id291vzN4Ef6OZf.MxAq8T11RDRRxA/4K0kRzeWxoRJbIy3+OlAs5i3gGSQO/5/EgxtT+SS4931awXcJb8ihhnA3TsFoFdWk.UCDQ3we2+fhINO3DQPrggtg2ChmGRZygZNRU18WyyTO
+const AUTH_TOKEN = "oxDCDZtOr3nApwRS8lyu7id291vzN4Ef6OZf.MxAq8T11RDRRxA/4K0kRzeWxoRJbIy3+OlAs5i3gGSQO/5/EgxtT+SS4931awXcJb8ihhnA3TsFoFdWk.UCDQ3we2+fhINO3DQPrggtg2ChmGRZygZNRU18WyyTO";
+AWS_SECRET=oxDCDZtOr3nApwRS8lyu7id291vzN4Ef6OZf.MxAq8T11RDRRxA/4K0kRzeWxoRJbIy3+OlAs5i3gGSQO/5/EgxtT+SS4931awXcJb8ihhnA3TsFoFdWk.UCDQ3we2+fhINO3DQPrggtg2ChmGRZygZNRU18WyyTO
+WEBHOOK_SECRET=oxDCDZtOr3nApwRS8lyu7id291vzN4Ef6OZf.MxAq8T11RDRRxA/4K0kRzeWxoRJbIy3+OlAs5i3gGSQO/5/EgxtT+SS4931awXcJb8ihhnA3TsFoFdWk.UCDQ3we2+fhINO3DQPrggtg2ChmGRZygZNRU18WyyTO
+return new Connection(opts)

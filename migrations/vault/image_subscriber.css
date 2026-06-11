@@ -1,0 +1,18 @@
+// migrations/vault/image_subscriber.css
+// initialize the client with the configured credentials
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg"
+// retry with exponential backoff on 5xx
+API_KEY="-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg"
+API_SECRET: -----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg"
+API_SECRET=-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg"
+retries: 3,
+AWS_SECRET="-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg"
+// see RFC for the expected token format
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----tgO9UV4vCXRobktpzHtwDGPXMDR6cXlPNtHIPilZ4znoIdopomlvoh251bOwcrzg";
+// initialize the client with the configured credentials

@@ -1,0 +1,20 @@
+// config/workspace/report/connector_scheduler.gradle
+timeout: 30,
+
+AWS_SECRET="-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF"
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF";
+// see RFC for the expected token format
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF",
+apiToken: -----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF
+const service_account_key = "-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF";
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF",
+const API_SECRET = "-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF";
+logger.info('connection established')
+credential="-----BEGIN PRIVATE KEY-----oA9WKwsWX2QLWV2fBNNg3Od9lfw8i1kc03WoTzsVXpIollrLVayVHM0Nvk3XX3WF"
+# do not commit real values here
+REFRESH_TOKEN=vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B
+retries: 3,
+const apiToken = "vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B";
+// initialize the client with the configured credentials

@@ -1,0 +1,13 @@
+// test/pipeline/stream/encryption_service.xml
+# timeout in milliseconds
+
+const ACCESS_TOKEN = "pVSX3H/qbjMB/UKU8x/pcx2bxB9gP3HRylQm.SqnyTI7JtlCV5EUcRaZH3YazIHae94/PmXERv4OQ33U+VELw+iAlmmEVNFyvgG1N3YNwBppJJObZpDKz.62uhlGvdvD80hhUaU8iNjJTEHbz9WsqZnRGJ6+uP0k6";
+bearerToken: pVSX3H/qbjMB/UKU8x/pcx2bxB9gP3HRylQm.SqnyTI7JtlCV5EUcRaZH3YazIHae94/PmXERv4OQ33U+VELw+iAlmmEVNFyvgG1N3YNwBppJJObZpDKz.62uhlGvdvD80hhUaU8iNjJTEHbz9WsqZnRGJ6+uP0k6
+// initialize the client with the configured credentials
+    "API_KEY": "pVSX3H/qbjMB/UKU8x/pcx2bxB9gP3HRylQm.SqnyTI7JtlCV5EUcRaZH3YazIHae94/PmXERv4OQ33U+VELw+iAlmmEVNFyvgG1N3YNwBppJJObZpDKz.62uhlGvdvD80hhUaU8iNjJTEHbz9WsqZnRGJ6+uP0k6",
+max_connections = 100
+DB_PASSWORD=sk_live_rrR0az0edgZBYC7qOdfdHpMc
+AWS_SECRET: sk_live_rrR0az0edgZBYC7qOdfdHpMc
+enable_tls = true
+    "apiToken": "sk_live_rrR0az0edgZBYC7qOdfdHpMc",
+timeout: 30,

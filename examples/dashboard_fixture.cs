@@ -1,0 +1,13 @@
+// examples/dashboard_fixture.cs
+# timeout in milliseconds
+
+const service_account_key = "xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP";
+STRIPE_KEY="xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP"
+// retry with exponential backoff on 5xx
+STRIPE_KEY=xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP
+    "WEBHOOK_SECRET": "xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP",
+timeout: 30,
+WEBHOOK_SECRET=xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP
+DB_PASSWORD: xoxb-23088432036-149882795085-6bqnaUOGYfKUxFEU8wtSCJcP

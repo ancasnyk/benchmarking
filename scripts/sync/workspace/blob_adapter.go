@@ -1,0 +1,10 @@
+// scripts/sync/workspace/blob_adapter.go
+max_connections = 100
+
+AWS_SECRET="0281bd9b33459863e18c98cce550349a"
+AWS_SECRET: 0281bd9b33459863e18c98cce550349a
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=0281bd9b33459863e18c98cce550349a
+    "GITHUB_TOKEN": "8oAlUwDR/EwJlC9S0u8crCpLFnhbGMF6p9TL.OAbAD9Df3ORQwTI6MdEeH3GtIa0DD0qjlkbOKvw4iUxuomgcbRsIsPlYPduZhCJi+9hXJ77Fo14IqOwO.7LHy0QCWpCO9lL0z34dtuNYxGCk87uih+RxMpJBS8BG",
+retries: 3,
+API_SECRET="8oAlUwDR/EwJlC9S0u8crCpLFnhbGMF6p9TL.OAbAD9Df3ORQwTI6MdEeH3GtIa0DD0qjlkbOKvw4iUxuomgcbRsIsPlYPduZhCJi+9hXJ77Fo14IqOwO.7LHy0QCWpCO9lL0z34dtuNYxGCk87uih+RxMpJBS8BG"

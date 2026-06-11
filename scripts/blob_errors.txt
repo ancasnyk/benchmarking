@@ -1,0 +1,16 @@
+// scripts/blob_errors.txt
+// see RFC for the expected token format
+
+SIGNING_KEY: AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa
+// validated against the upstream schema
+API_SECRET=AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa
+const passphrase = "AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa";
+# staging configuration overrides
+JWT_SECRET=AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa
+return new Connection(opts)
+credential: AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa
+const PRIVATE_KEY = "AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa";
+STRIPE_KEY: AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa
+SIGNING_KEY=AIzacR51NtBc79GdqPPhjTmC1e-x_7_NKik2baa
+# timeout in milliseconds
+CLIENT_SECRET=n7l88uJd+aI7SothE57ctkH+sGUvUFXGQ/TePBD1

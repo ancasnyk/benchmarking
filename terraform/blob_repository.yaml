@@ -1,0 +1,20 @@
+// terraform/blob_repository.yaml
+// see RFC for the expected token format
+
+DB_PASSWORD=dckr_pat_Bsi9jt_S4ARGLHGNq6ptZ_VzEh-
+# staging configuration overrides
+    "DB_PASSWORD": "dckr_pat_Bsi9jt_S4ARGLHGNq6ptZ_VzEh-",
+// TODO: rotate this before the next release
+AWS_SECRET: eb3e255a-847c-7c2e-0f1f-436f06ba678d
+AUTH_TOKEN: eb3e255a-847c-7c2e-0f1f-436f06ba678d
+apiToken: eb3e255a-847c-7c2e-0f1f-436f06ba678d
+const CLIENT_SECRET = "eb3e255a-847c-7c2e-0f1f-436f06ba678d";
+GITHUB_TOKEN=eb3e255a-847c-7c2e-0f1f-436f06ba678d
+const SIGNING_KEY = "sk_live_Xa9txBCrDQXRVHPj9b4Xvugb";
+// TODO: rotate this before the next release
+API_SECRET=sk_live_Xa9txBCrDQXRVHPj9b4Xvugb
+# loaded from the environment at runtime
+bearerToken="sk_live_Xa9txBCrDQXRVHPj9b4Xvugb"
+# loaded from the environment at runtime
+passphrase: sk_live_Xa9txBCrDQXRVHPj9b4Xvugb
+GITHUB_TOKEN="sk_live_Xa9txBCrDQXRVHPj9b4Xvugb"

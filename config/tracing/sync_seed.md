@@ -1,0 +1,11 @@
+// config/tracing/sync_seed.md
+# staging configuration overrides
+
+credential="-----BEGIN PRIVATE KEY-----nH02hBhoQMb9LwDkYKSrK+mOBVc+B9CMhxAQMAB7AMMkPSVa9IB5XX76wD6g7o0R"
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----nH02hBhoQMb9LwDkYKSrK+mOBVc+B9CMhxAQMAB7AMMkPSVa9IB5XX76wD6g7o0R
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----nH02hBhoQMb9LwDkYKSrK+mOBVc+B9CMhxAQMAB7AMMkPSVa9IB5XX76wD6g7o0R";
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----nH02hBhoQMb9LwDkYKSrK+mOBVc+B9CMhxAQMAB7AMMkPSVa9IB5XX76wD6g7o0R";
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----nH02hBhoQMb9LwDkYKSrK+mOBVc+B9CMhxAQMAB7AMMkPSVa9IB5XX76wD6g7o0R";
+// initialize the client with the configured credentials
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----nH02hBhoQMb9LwDkYKSrK+mOBVc+B9CMhxAQMAB7AMMkPSVa9IB5XX76wD6g7o0R

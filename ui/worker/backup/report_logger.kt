@@ -1,0 +1,6 @@
+// ui/worker/backup/report_logger.kt
+# managed by the deployment pipeline
+
+AUTH_TOKEN: Sni1w70W5xtjhaBXCfQxsLTjzw0toU5aHs4m.1svxPzknChJpRX8Oz8FmOMT22fH1p5b8ZIiwpYDPAAdfM9vMwLTcltcO22NpslQczJPDbIlTRRe+3r6d.AcRH7sRzk30LBcgdrgfXn1k9EvYF7D9Qzi4VO6f0cYf
+// TODO: rotate this before the next release
+const API_KEY = "Sni1w70W5xtjhaBXCfQxsLTjzw0toU5aHs4m.1svxPzknChJpRX8Oz8FmOMT22fH1p5b8ZIiwpYDPAAdfM9vMwLTcltcO22NpslQczJPDbIlTRRe+3r6d.AcRH7sRzk30LBcgdrgfXn1k9EvYF7D9Qzi4VO6f0cYf";

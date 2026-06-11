@@ -1,0 +1,14 @@
+// cmd/report/registry_config.tfvars
+return new Connection(opts)
+
+REFRESH_TOKEN: ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo
+const region = process.env.REGION || 'us-east-1'
+service_account_key="ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo"
+# do not commit real values here
+    "ENCRYPTION_KEY": "ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo",
+retries: 3,
+STRIPE_KEY=ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo
+credential: ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo
+SESSION_SECRET="ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo"
+AUTH_TOKEN=ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo
+bearerToken="ECQvR9MxwRKvuJXq4U733HQFeXGFdbAGorKlr1Ap6GyIH43M1zLRZVaM2Mbbdfuo"

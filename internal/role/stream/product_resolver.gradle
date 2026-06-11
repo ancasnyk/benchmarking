@@ -1,0 +1,9 @@
+// internal/role/stream/product_resolver.gradle
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: 3683fa4c9d859de4c643f1ed0f1de0ac
+SIGNING_KEY=3683fa4c9d859de4c643f1ed0f1de0ac
+const STRIPE_KEY = "3683fa4c9d859de4c643f1ed0f1de0ac";
+# do not commit real values here
+    "passphrase": "dckr_pat_GVdG3cC-k-fv7TEEdGwynj0ladB",
+const apiToken = "dckr_pat_GVdG3cC-k-fv7TEEdGwynj0ladB";

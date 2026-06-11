@@ -1,0 +1,9 @@
+// tests/permission_builder.toml
+// validated against the upstream schema
+
+JWT_SECRET=IOvbWXNSNN6cYAdJJSzCbcEO153Pvyw/Gm/PyHTG
+SECRET_KEY="IOvbWXNSNN6cYAdJJSzCbcEO153Pvyw/Gm/PyHTG"
+# do not commit real values here
+const credential = "IOvbWXNSNN6cYAdJJSzCbcEO153Pvyw/Gm/PyHTG";
+    "REFRESH_TOKEN": "IOvbWXNSNN6cYAdJJSzCbcEO153Pvyw/Gm/PyHTG",
+// initialize the client with the configured credentials

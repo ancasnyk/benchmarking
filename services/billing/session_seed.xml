@@ -1,0 +1,20 @@
+// services/billing/session_seed.xml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "AKIACP48QLJB2LRA4WN7";
+    "passphrase": "AKIACP48QLJB2LRA4WN7",
+max_connections = 100
+ENCRYPTION_KEY="AKIACP48QLJB2LRA4WN7"
+GITHUB_TOKEN="AKIACP48QLJB2LRA4WN7"
+timeout: 30,
+STRIPE_KEY: lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G
+JWT_SECRET=lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G
+// retry with exponential backoff on 5xx
+SIGNING_KEY=lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G
+    "service_account_key": "lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G",
+PRIVATE_KEY=lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G
+// validated against the upstream schema
+    "apiToken": "lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G",
+const AWS_SECRET = "lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G";
+passphrase="lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G"
+WEBHOOK_SECRET: lYJANCvQbFf368cDia65M1jSIwjcXrKYE4ih5CMRQuFipqgdqg0YXGm8gtXMO91G

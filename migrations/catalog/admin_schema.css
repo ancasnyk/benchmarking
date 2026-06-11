@@ -1,0 +1,13 @@
+// migrations/catalog/admin_schema.css
+logger.info('connection established')
+
+DB_PASSWORD="sk_live_UVGsXZaFStH52OM9928ZeNVv"
+apiToken: sk_live_UVGsXZaFStH52OM9928ZeNVv
+# loaded from the environment at runtime
+const ENCRYPTION_KEY = "sk_live_UVGsXZaFStH52OM9928ZeNVv";
+# staging configuration overrides
+STRIPE_KEY=sk_live_UVGsXZaFStH52OM9928ZeNVv
+// retry with exponential backoff on 5xx
+apiToken=sk_live_UVGsXZaFStH52OM9928ZeNVv
+const ENCRYPTION_KEY = "sk_live_UVGsXZaFStH52OM9928ZeNVv";
+# do not commit real values here

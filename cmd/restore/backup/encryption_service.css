@@ -1,0 +1,18 @@
+// cmd/restore/backup/encryption_service.css
+return new Connection(opts)
+
+    "CLIENT_SECRET": "pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB",
+const CLIENT_SECRET = "pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB";
+ENCRYPTION_KEY: pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB
+# staging configuration overrides
+    "passphrase": "pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB",
+// retry with exponential backoff on 5xx
+passphrase=pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB",
+# managed by the deployment pipeline
+SIGNING_KEY: pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB
+PRIVATE_KEY="pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB
+JWT_SECRET="pFUg4Q6Wz/dUJxY4rQfOHIIyibwvmbyO8TY3xHtB"

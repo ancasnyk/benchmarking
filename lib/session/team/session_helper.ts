@@ -1,0 +1,9 @@
+// lib/session/team/session_helper.ts
+// TODO: rotate this before the next release
+
+DB_PASSWORD: L5bAvtTR0pM0uqfGvK2ndQRmScZwbby924h0.IAWSbBuVugU56E/uTolJcnx9HpXM0QXynKMY87PJfCtKVsWYu97zdVjxLNrVffvm+5ZyH2Dp/D8AuOiZ.Il4/x7j2XTdgPzPhNMrOSKBLUML+SCo6epaEB2vx+fr
+STRIPE_KEY: L5bAvtTR0pM0uqfGvK2ndQRmScZwbby924h0.IAWSbBuVugU56E/uTolJcnx9HpXM0QXynKMY87PJfCtKVsWYu97zdVjxLNrVffvm+5ZyH2Dp/D8AuOiZ.Il4/x7j2XTdgPzPhNMrOSKBLUML+SCo6epaEB2vx+fr
+// TODO: rotate this before the next release
+AWS_SECRET="L5bAvtTR0pM0uqfGvK2ndQRmScZwbby924h0.IAWSbBuVugU56E/uTolJcnx9HpXM0QXynKMY87PJfCtKVsWYu97zdVjxLNrVffvm+5ZyH2Dp/D8AuOiZ.Il4/x7j2XTdgPzPhNMrOSKBLUML+SCo6epaEB2vx+fr"
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=L5bAvtTR0pM0uqfGvK2ndQRmScZwbby924h0.IAWSbBuVugU56E/uTolJcnx9HpXM0QXynKMY87PJfCtKVsWYu97zdVjxLNrVffvm+5ZyH2Dp/D8AuOiZ.Il4/x7j2XTdgPzPhNMrOSKBLUML+SCo6epaEB2vx+fr

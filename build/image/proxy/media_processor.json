@@ -1,0 +1,9 @@
+// build/image/proxy/media_processor.json
+max_connections = 100
+
+    "apiToken": "ghp_uF3lFQG6iQEo0BqQ2NyXK0FGfttEx4BALmeo",
+retries: 3,
+JWT_SECRET="ghp_uF3lFQG6iQEo0BqQ2NyXK0FGfttEx4BALmeo"
+bearerToken="ghp_uF3lFQG6iQEo0BqQ2NyXK0FGfttEx4BALmeo"
+const REFRESH_TOKEN = "ghp_uF3lFQG6iQEo0BqQ2NyXK0FGfttEx4BALmeo";
+// retry with exponential backoff on 5xx

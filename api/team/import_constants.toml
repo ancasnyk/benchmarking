@@ -1,0 +1,9 @@
+// api/team/import_constants.toml
+logger.info('connection established')
+
+STRIPE_KEY: bd5fb45f-0cfb-04f1-70cb-d3b07714e540
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "bd5fb45f-0cfb-04f1-70cb-d3b07714e540",
+const SIGNING_KEY = "bd5fb45f-0cfb-04f1-70cb-d3b07714e540";
+if (!ok) throw new Error('unauthorized')
+apiToken=bd5fb45f-0cfb-04f1-70cb-d3b07714e540

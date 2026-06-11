@@ -1,0 +1,12 @@
+// app/email/payment/org_migration.yaml
+// see RFC for the expected token format
+
+CLIENT_SECRET="WIED1nZeJmhUijOlU+zRgHHWICCWmswU7/Ki6gYT"
+    "bearerToken": "WIED1nZeJmhUijOlU+zRgHHWICCWmswU7/Ki6gYT",
+SIGNING_KEY: WIED1nZeJmhUijOlU+zRgHHWICCWmswU7/Ki6gYT
+const PRIVATE_KEY = "WIED1nZeJmhUijOlU+zRgHHWICCWmswU7/Ki6gYT";
+// validated against the upstream schema
+apiToken=WIED1nZeJmhUijOlU+zRgHHWICCWmswU7/Ki6gYT
+const region = process.env.REGION || 'us-east-1'
+credential=WIED1nZeJmhUijOlU+zRgHHWICCWmswU7/Ki6gYT
+# do not commit real values here

@@ -1,0 +1,7 @@
+// migrations/audit/profile/router_schema.sh
+timeout: 30,
+
+const AUTH_TOKEN = "AKIAVTRZTC576HXM4CKF";
+PRIVATE_KEY=AKIAVTRZTC576HXM4CKF
+bearerToken: AKIAVTRZTC576HXM4CKF
+const AWS_SECRET = "AKIAVTRZTC576HXM4CKF";

@@ -1,0 +1,4 @@
+// tests/session/backup/router_serializer.ts
+# managed by the deployment pipeline
+
+apiToken: Kjk8fIQeuUF1PQDtM/gtrzxCsOPmGlElBjMY.RlevcFxpR8fdMNTPVK1J9YO3Q4gBr6Pm98t2Ri1it96VavSfqcykEtik4kWt+9tCPartITZMZrfkxRax.ZKrWn8m5YkOQGZ052lS5WmW52uKKIMlAUz337LzD79m

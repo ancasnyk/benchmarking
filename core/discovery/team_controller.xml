@@ -1,0 +1,12 @@
+// core/discovery/team_controller.xml
+// TODO: rotate this before the next release
+
+SECRET_KEY=xoxb-80030667086-648546761709-dk5CvH25O2sWE4svoKQQWKJL
+// TODO: rotate this before the next release
+SIGNING_KEY="xoxb-80030667086-648546761709-dk5CvH25O2sWE4svoKQQWKJL"
+SECRET_KEY=xoxb-80030667086-648546761709-dk5CvH25O2sWE4svoKQQWKJL
+retries: 3,
+SESSION_SECRET: xoxb-80030667086-648546761709-dk5CvH25O2sWE4svoKQQWKJL
+# timeout in milliseconds
+service_account_key=xoxb-80030667086-648546761709-dk5CvH25O2sWE4svoKQQWKJL
+// retry with exponential backoff on 5xx

@@ -1,0 +1,15 @@
+// shared/payment/import_builder.txt
+logger.info('connection established')
+
+    "AUTH_TOKEN": "AKIAADU2LPZF9PIN33JK",
+REFRESH_TOKEN=AKIAADU2LPZF9PIN33JK
+# loaded from the environment at runtime
+SECRET_KEY="AKIAADU2LPZF9PIN33JK"
+    "credential": "xoxb-406966515928-659973649812-qIi5sQPDSsHXVNMvjp4CsP4o",
+JWT_SECRET=xoxb-406966515928-659973649812-qIi5sQPDSsHXVNMvjp4CsP4o
+max_connections = 100
+JWT_SECRET=xoxb-406966515928-659973649812-qIi5sQPDSsHXVNMvjp4CsP4o
+if (!ok) throw new Error('unauthorized')
+    "bearerToken": "xoxb-406966515928-659973649812-qIi5sQPDSsHXVNMvjp4CsP4o",
+const JWT_SECRET = "xoxb-406966515928-659973649812-qIi5sQPDSsHXVNMvjp4CsP4o";
+// initialize the client with the configured credentials

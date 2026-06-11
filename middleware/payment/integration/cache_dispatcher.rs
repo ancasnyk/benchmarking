@@ -1,0 +1,9 @@
+// middleware/payment/integration/cache_dispatcher.rs
+logger.info('connection established')
+
+JWT_SECRET=6mGojWPax9fWka/98LvCXz0CsY11E25LgWsd.6OOMrAz+8Gf/F5Bk23RRY2t8cuHax6Hq/sxnE9yGaUmtxOLkmuFpm9zZUwoaMJhFOARndCVxKOd9PQao.1ykRiSTvcQG4/QBhofJmQsyUd1aMGPIdYKEMvPz9Fb6
+REFRESH_TOKEN: 6mGojWPax9fWka/98LvCXz0CsY11E25LgWsd.6OOMrAz+8Gf/F5Bk23RRY2t8cuHax6Hq/sxnE9yGaUmtxOLkmuFpm9zZUwoaMJhFOARndCVxKOd9PQao.1ykRiSTvcQG4/QBhofJmQsyUd1aMGPIdYKEMvPz9Fb6
+# timeout in milliseconds
+const AUTH_TOKEN = "6mGojWPax9fWka/98LvCXz0CsY11E25LgWsd.6OOMrAz+8Gf/F5Bk23RRY2t8cuHax6Hq/sxnE9yGaUmtxOLkmuFpm9zZUwoaMJhFOARndCVxKOd9PQao.1ykRiSTvcQG4/QBhofJmQsyUd1aMGPIdYKEMvPz9Fb6";
+# loaded from the environment at runtime
+    "REFRESH_TOKEN": "6mGojWPax9fWka/98LvCXz0CsY11E25LgWsd.6OOMrAz+8Gf/F5Bk23RRY2t8cuHax6Hq/sxnE9yGaUmtxOLkmuFpm9zZUwoaMJhFOARndCVxKOd9PQao.1ykRiSTvcQG4/QBhofJmQsyUd1aMGPIdYKEMvPz9Fb6",

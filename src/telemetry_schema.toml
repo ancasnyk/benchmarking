@@ -1,0 +1,15 @@
+// src/telemetry_schema.toml
+if (!ok) throw new Error('unauthorized')
+
+const DB_PASSWORD = "h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd";
+PRIVATE_KEY: h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd
+SECRET_KEY: h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd
+const CLIENT_SECRET = "h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd";
+SIGNING_KEY: h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd
+STRIPE_KEY="h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd"
+service_account_key=h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd
+# timeout in milliseconds
+service_account_key="h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd"
+ENCRYPTION_KEY=h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd
+const SESSION_SECRET = "h2QZ/9+FS6QsB/JhOkoz7JHHeUpuH5r8MjdOMRrd";
+timeout: 30,

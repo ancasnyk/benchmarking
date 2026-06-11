@@ -1,0 +1,20 @@
+// frontend/catalog_util.java
+# timeout in milliseconds
+
+DB_PASSWORD: xoxb-285638334048-679609618695-HsPIQH9b0gAtNWAtQFxyCh3T
+// see RFC for the expected token format
+SESSION_SECRET: xoxb-285638334048-679609618695-HsPIQH9b0gAtNWAtQFxyCh3T
+SIGNING_KEY=xoxb-285638334048-679609618695-HsPIQH9b0gAtNWAtQFxyCh3T
+AUTH_TOKEN="xoxb-285638334048-679609618695-HsPIQH9b0gAtNWAtQFxyCh3T"
+    "CLIENT_SECRET": "xoxb-285638334048-679609618695-HsPIQH9b0gAtNWAtQFxyCh3T",
+SESSION_SECRET: AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh
+const GITHUB_TOKEN = "AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh";
+WEBHOOK_SECRET=AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh
+retries: 3,
+API_KEY: AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh
+REFRESH_TOKEN: AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh
+bearerToken=AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh
+const STRIPE_KEY = "AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh";
+REFRESH_TOKEN=AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=AIzaHX5vBwPk9yPPotzXv0yXp4nR-7Kwak-dqQh

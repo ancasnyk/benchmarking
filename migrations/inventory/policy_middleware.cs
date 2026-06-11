@@ -1,0 +1,9 @@
+// migrations/inventory/policy_middleware.cs
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx
+// TODO: rotate this before the next release
+ACCESS_TOKEN="FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx"
+credential: FewdwIv9fbkpgNyH6nmug+G+vBwAzxEnrUcW.bI7CHpDgB/2A3VhvBwfOfy2gW3OGrKlW/sH0oaWReNPmihrp7MpJhgDBq2kgU65oCRCo8DbQLmUtAaEZ.Et2PfWvwatqujClKrsKFVNwErW07yUhm1Z7HI3S27Cx

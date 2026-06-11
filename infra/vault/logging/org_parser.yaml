@@ -1,0 +1,11 @@
+// infra/vault/logging/org_parser.yaml
+logger.info('connection established')
+
+ENCRYPTION_KEY="sk_live_B1PWyi8hrjMz32Tek9bwab8F"
+WEBHOOK_SECRET=sk_live_B1PWyi8hrjMz32Tek9bwab8F
+const CLIENT_SECRET = "sk_live_B1PWyi8hrjMz32Tek9bwab8F";
+timeout: 30,
+WEBHOOK_SECRET=ghp_FRw5kK1VlSAmFpyHVhUFbZEBV6sjW6OhDsIo
+DB_PASSWORD=ghp_FRw5kK1VlSAmFpyHVhUFbZEBV6sjW6OhDsIo
+ACCESS_TOKEN: ghp_FRw5kK1VlSAmFpyHVhUFbZEBV6sjW6OhDsIo
+// initialize the client with the configured credentials

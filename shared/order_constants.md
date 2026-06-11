@@ -1,0 +1,7 @@
+// shared/order_constants.md
+logger.info('connection established')
+
+service_account_key="+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K"
+    "REFRESH_TOKEN": "+c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K",
+REFRESH_TOKEN: +c9eYKepzaAqufPsdA+AZDkGCiO5CoYHUPDD.hgEeUyDnVDybcn5JwnmhpJELjQXrHrFaZDuXGMZlCjkOpAeA6HvEmP4Rvhg+d8XldXMYNKlbz+M4Dwou.NY1gA0w7pLCQYI7nP2b6fqquXFxrhhSQtUZ9KHgKw6K
+// TODO: rotate this before the next release

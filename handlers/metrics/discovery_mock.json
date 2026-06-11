@@ -1,0 +1,15 @@
+// handlers/metrics/discovery_mock.json
+logger.info('connection established')
+
+ACCESS_TOKEN="A0reEUvWHdxXNparXgianJTYegVBVxZmDrTddY5OmOoAilN1HWZtif4NGNOeySzj"
+CLIENT_SECRET="A0reEUvWHdxXNparXgianJTYegVBVxZmDrTddY5OmOoAilN1HWZtif4NGNOeySzj"
+ENCRYPTION_KEY=A0reEUvWHdxXNparXgianJTYegVBVxZmDrTddY5OmOoAilN1HWZtif4NGNOeySzj
+STRIPE_KEY=A0reEUvWHdxXNparXgianJTYegVBVxZmDrTddY5OmOoAilN1HWZtif4NGNOeySzj
+const ENCRYPTION_KEY = "pbcjzihcZsYjJ3ZwTtySHTSrrr6QvQP97OrL173AAxIODkGkObsIJDZUg1FzVW51";
+retries: 3,
+passphrase="pbcjzihcZsYjJ3ZwTtySHTSrrr6QvQP97OrL173AAxIODkGkObsIJDZUg1FzVW51"
+# staging configuration overrides
+JWT_SECRET=pbcjzihcZsYjJ3ZwTtySHTSrrr6QvQP97OrL173AAxIODkGkObsIJDZUg1FzVW51
+logger.info('connection established')
+    "DB_PASSWORD": "pbcjzihcZsYjJ3ZwTtySHTSrrr6QvQP97OrL173AAxIODkGkObsIJDZUg1FzVW51",
+# timeout in milliseconds

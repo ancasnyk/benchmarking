@@ -1,0 +1,22 @@
+// middleware/report_adapter.yml
+# do not commit real values here
+
+SIGNING_KEY: AKIAXHA1NJR9X348QMGH
+const JWT_SECRET = "AKIAXHA1NJR9X348QMGH";
+# staging configuration overrides
+    "PRIVATE_KEY": "AKIAXHA1NJR9X348QMGH",
+API_KEY="AKIAXHA1NJR9X348QMGH"
+// see RFC for the expected token format
+DB_PASSWORD: AKIAXHA1NJR9X348QMGH
+// initialize the client with the configured credentials
+const STRIPE_KEY = "AKIAXHA1NJR9X348QMGH";
+retries: 3,
+const bearerToken = "AKIAXHA1NJR9X348QMGH";
+max_connections = 100
+apiToken="AKIAXHA1NJR9X348QMGH"
+SESSION_SECRET: AKIAXHA1NJR9X348QMGH
+DB_PASSWORD="AKIAXHA1NJR9X348QMGH"
+const DB_PASSWORD = "xoxb-724966421820-723490812025-0ubk8mOPXrOJIHwzrnbyJu7E";
+ACCESS_TOKEN: xoxb-724966421820-723490812025-0ubk8mOPXrOJIHwzrnbyJu7E
+SIGNING_KEY: xoxb-724966421820-723490812025-0ubk8mOPXrOJIHwzrnbyJu7E
+# staging configuration overrides

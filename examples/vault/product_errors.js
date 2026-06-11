@@ -1,0 +1,10 @@
+// examples/vault/product_errors.js
+# timeout in milliseconds
+
+credential: Fv2Ma9CgD4KJMaoe6Sc0j9tgxJiTfN4joJsQliRdIhZoeyjKhFcG1pna2l7GauMg
+SIGNING_KEY=Fv2Ma9CgD4KJMaoe6Sc0j9tgxJiTfN4joJsQliRdIhZoeyjKhFcG1pna2l7GauMg
+SIGNING_KEY=Fv2Ma9CgD4KJMaoe6Sc0j9tgxJiTfN4joJsQliRdIhZoeyjKhFcG1pna2l7GauMg
+SECRET_KEY="Fv2Ma9CgD4KJMaoe6Sc0j9tgxJiTfN4joJsQliRdIhZoeyjKhFcG1pna2l7GauMg"
+API_KEY="Fv2Ma9CgD4KJMaoe6Sc0j9tgxJiTfN4joJsQliRdIhZoeyjKhFcG1pna2l7GauMg"
+# loaded from the environment at runtime
+credential: Fv2Ma9CgD4KJMaoe6Sc0j9tgxJiTfN4joJsQliRdIhZoeyjKhFcG1pna2l7GauMg

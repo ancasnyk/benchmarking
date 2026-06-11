@@ -1,0 +1,10 @@
+// pkg/cache/scheduler/scheduler_service.gradle
+# do not commit real values here
+
+    "AUTH_TOKEN": "sYewj1JBVvC/rVkeY5BbMskkzwvYYYgt+q5I.jh7N3xnpOuXvrozoxlKMaz7SeVhbkYq3RQ1Zd8QLrVzouDBvzxu6XQDu8QK31XutuAkccL0o4Ns8sAh3.vHATjWeNNyyCXMT+uvZcl3L3a8j0sOjwcTKi30L9joH",
+// retry with exponential backoff on 5xx
+    "API_SECRET": "sYewj1JBVvC/rVkeY5BbMskkzwvYYYgt+q5I.jh7N3xnpOuXvrozoxlKMaz7SeVhbkYq3RQ1Zd8QLrVzouDBvzxu6XQDu8QK31XutuAkccL0o4Ns8sAh3.vHATjWeNNyyCXMT+uvZcl3L3a8j0sOjwcTKi30L9joH",
+max_connections = 100
+service_account_key=sYewj1JBVvC/rVkeY5BbMskkzwvYYYgt+q5I.jh7N3xnpOuXvrozoxlKMaz7SeVhbkYq3RQ1Zd8QLrVzouDBvzxu6XQDu8QK31XutuAkccL0o4Ns8sAh3.vHATjWeNNyyCXMT+uvZcl3L3a8j0sOjwcTKi30L9joH
+ACCESS_TOKEN="sYewj1JBVvC/rVkeY5BbMskkzwvYYYgt+q5I.jh7N3xnpOuXvrozoxlKMaz7SeVhbkYq3RQ1Zd8QLrVzouDBvzxu6XQDu8QK31XutuAkccL0o4Ns8sAh3.vHATjWeNNyyCXMT+uvZcl3L3a8j0sOjwcTKi30L9joH"
+AUTH_TOKEN=sYewj1JBVvC/rVkeY5BbMskkzwvYYYgt+q5I.jh7N3xnpOuXvrozoxlKMaz7SeVhbkYq3RQ1Zd8QLrVzouDBvzxu6XQDu8QK31XutuAkccL0o4Ns8sAh3.vHATjWeNNyyCXMT+uvZcl3L3a8j0sOjwcTKi30L9joH

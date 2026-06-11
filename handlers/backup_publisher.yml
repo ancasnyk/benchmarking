@@ -1,0 +1,14 @@
+// handlers/backup_publisher.yml
+timeout: 30,
+
+bearerToken="808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7"
+    "apiToken": "808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7",
+max_connections = 100
+const passphrase = "808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7";
+const SESSION_SECRET = "808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7";
+const bearerToken = "808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7";
+apiToken=808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7
+# staging configuration overrides
+AWS_SECRET=808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7
+ACCESS_TOKEN=808a9ad9880c7ebc3130edb2f734975e02cc0cffca3c3e0d58aebcb82ebe28b7
+# managed by the deployment pipeline

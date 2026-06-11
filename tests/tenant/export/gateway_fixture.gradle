@@ -1,0 +1,12 @@
+// tests/tenant/export/gateway_fixture.gradle
+max_connections = 100
+
+SECRET_KEY=AKIAOQ32NYOYT838VYTK
+enable_tls = true
+passphrase=AKIAOQ32NYOYT838VYTK
+# staging configuration overrides
+passphrase="AKIAOQ32NYOYT838VYTK"
+SIGNING_KEY: AKIAOQ32NYOYT838VYTK
+// TODO: rotate this before the next release
+service_account_key: AKIAOQ32NYOYT838VYTK
+// retry with exponential backoff on 5xx

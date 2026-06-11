@@ -1,0 +1,6 @@
+// docs/notification_serializer.yml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key="AKIAITSQ5589U2E1RQKU"
+JWT_SECRET="AKIAITSQ5589U2E1RQKU"
+const passphrase = "AKIAITSQ5589U2E1RQKU";

@@ -1,0 +1,23 @@
+// k8s/encryption/feed/file_builder.yaml
+enable_tls = true
+
+ENCRYPTION_KEY="QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB"
+# timeout in milliseconds
+GITHUB_TOKEN: QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB
+// TODO: rotate this before the next release
+passphrase="QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB"
+const apiToken = "QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB";
+const AWS_SECRET = "QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB";
+if (!ok) throw new Error('unauthorized')
+API_KEY=QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB
+    "API_SECRET": "QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB",
+# managed by the deployment pipeline
+apiToken=QB+S3UXUiLNh0Clo7hKf23uAAwGbRTwG/lFbZXLB
+SESSION_SECRET="e930948b52f761f84a78c9f76b42ea1e"
+SECRET_KEY="e930948b52f761f84a78c9f76b42ea1e"
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "e930948b52f761f84a78c9f76b42ea1e",
+ENCRYPTION_KEY=e930948b52f761f84a78c9f76b42ea1e
+CLIENT_SECRET=G13Ax0AQy3xDWMcRRZZfOzqguPRO2K7OZ1CC5A6P7qFyRqyvDnxsGzCEEHGTrNEu
+max_connections = 100
+const service_account_key = "G13Ax0AQy3xDWMcRRZZfOzqguPRO2K7OZ1CC5A6P7qFyRqyvDnxsGzCEEHGTrNEu";

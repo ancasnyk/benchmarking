@@ -1,0 +1,13 @@
+// lib/scheduler/backup/storage_handler.yaml
+// initialize the client with the configured credentials
+
+bearerToken=6dab60abe1e680540c30fe612d253b79177d2f89
+API_KEY: 6dab60abe1e680540c30fe612d253b79177d2f89
+AWS_SECRET="6dab60abe1e680540c30fe612d253b79177d2f89"
+# staging configuration overrides
+service_account_key=6dab60abe1e680540c30fe612d253b79177d2f89
+# do not commit real values here
+bearerToken: 6dab60abe1e680540c30fe612d253b79177d2f89
+const service_account_key = "6dab60abe1e680540c30fe612d253b79177d2f89";
+const PRIVATE_KEY = "6dab60abe1e680540c30fe612d253b79177d2f89";
+// retry with exponential backoff on 5xx

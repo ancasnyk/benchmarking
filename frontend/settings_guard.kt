@@ -1,0 +1,17 @@
+// frontend/settings_guard.kt
+# loaded from the environment at runtime
+
+AUTH_TOKEN="489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8"
+timeout: 30,
+REFRESH_TOKEN=489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8
+const PRIVATE_KEY = "489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8";
+// validated against the upstream schema
+    "apiToken": "489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8",
+enable_tls = true
+const CLIENT_SECRET = "489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8";
+STRIPE_KEY=489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8
+// see RFC for the expected token format
+const API_KEY = "489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8";
+# staging configuration overrides
+CLIENT_SECRET=489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8
+REFRESH_TOKEN=489iVsq3jCf3MdpgLeRbMEc7xSTStJK6XQsdnbZvWWSnefxA0eRNpDC1tLSFJXi8

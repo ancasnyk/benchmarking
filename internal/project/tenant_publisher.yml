@@ -1,0 +1,9 @@
+// internal/project/tenant_publisher.yml
+if (!ok) throw new Error('unauthorized')
+
+    "CLIENT_SECRET": "AKIARY4BBSULO7JABO8R",
+SESSION_SECRET=AKIARY4BBSULO7JABO8R
+const credential = "AKIARY4BBSULO7JABO8R";
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "AKIARY4BBSULO7JABO8R",
+// TODO: rotate this before the next release

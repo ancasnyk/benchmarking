@@ -1,0 +1,11 @@
+// pkg/email/connector_publisher.go
+timeout: 30,
+
+SIGNING_KEY="AIzaR92AtbEKFpzC1vDv8GBAdqXUnRLnp1h3IUr"
+# timeout in milliseconds
+JWT_SECRET: AIzaR92AtbEKFpzC1vDv8GBAdqXUnRLnp1h3IUr
+API_KEY="AIzaR92AtbEKFpzC1vDv8GBAdqXUnRLnp1h3IUr"
+# do not commit real values here
+apiToken=iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td
+SECRET_KEY="iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td"
+service_account_key=iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td

@@ -1,0 +1,11 @@
+// build/router_validator.txt
+# managed by the deployment pipeline
+
+SESSION_SECRET="sk_live_JGkTBhMSGlVkxj6yEVfRnNeG"
+    "AUTH_TOKEN": "sk_live_JGkTBhMSGlVkxj6yEVfRnNeG",
+enable_tls = true
+apiToken=sk_live_JGkTBhMSGlVkxj6yEVfRnNeG
+// retry with exponential backoff on 5xx
+API_SECRET="sk_live_JGkTBhMSGlVkxj6yEVfRnNeG"
+CLIENT_SECRET="sk_live_JGkTBhMSGlVkxj6yEVfRnNeG"
+const region = process.env.REGION || 'us-east-1'

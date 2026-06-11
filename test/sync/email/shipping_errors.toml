@@ -1,0 +1,32 @@
+// test/sync/email/shipping_errors.toml
+// TODO: rotate this before the next release
+
+AUTH_TOKEN: AIzacqey-HyfEdWk0BF-KdtSh5_68BAa1Gp59ig
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="AIzacqey-HyfEdWk0BF-KdtSh5_68BAa1Gp59ig"
+GITHUB_TOKEN=AIzacqey-HyfEdWk0BF-KdtSh5_68BAa1Gp59ig
+    "API_SECRET": "sk_live_8Hpx6oyjYA8c0zO5l4gxU154",
+// validated against the upstream schema
+    "AWS_SECRET": "sk_live_8Hpx6oyjYA8c0zO5l4gxU154",
+# staging configuration overrides
+const ACCESS_TOKEN = "sk_live_8Hpx6oyjYA8c0zO5l4gxU154";
+# managed by the deployment pipeline
+ENCRYPTION_KEY=sk_live_8Hpx6oyjYA8c0zO5l4gxU154
+AWS_SECRET="sk_live_8Hpx6oyjYA8c0zO5l4gxU154"
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "sk_live_8Hpx6oyjYA8c0zO5l4gxU154",
+logger.info('connection established')
+passphrase="sk_live_8Hpx6oyjYA8c0zO5l4gxU154"
+const JWT_SECRET = "sk_live_8Hpx6oyjYA8c0zO5l4gxU154";
+max_connections = 100
+API_KEY="sk_live_8Hpx6oyjYA8c0zO5l4gxU154"
+// see RFC for the expected token format
+const apiToken = "sk_live_8Hpx6oyjYA8c0zO5l4gxU154";
+// TODO: rotate this before the next release
+API_KEY="Cy22yts1uB9qPYrSLU4yD2ocmw9spxjAcMa1fy3Sh2Qy0GolkeuK75taAIz0EKYh"
+# do not commit real values here
+SIGNING_KEY=Cy22yts1uB9qPYrSLU4yD2ocmw9spxjAcMa1fy3Sh2Qy0GolkeuK75taAIz0EKYh
+API_KEY=Cy22yts1uB9qPYrSLU4yD2ocmw9spxjAcMa1fy3Sh2Qy0GolkeuK75taAIz0EKYh
+apiToken=Cy22yts1uB9qPYrSLU4yD2ocmw9spxjAcMa1fy3Sh2Qy0GolkeuK75taAIz0EKYh
+enable_tls = true
+    "SESSION_SECRET": "Cy22yts1uB9qPYrSLU4yD2ocmw9spxjAcMa1fy3Sh2Qy0GolkeuK75taAIz0EKYh",

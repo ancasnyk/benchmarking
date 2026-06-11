@@ -1,0 +1,11 @@
+// components/session/tenant/account_store.xml
+// retry with exponential backoff on 5xx
+
+    "REFRESH_TOKEN": "sk_live_MoWbKv3mxVfe4gJvnI1SgmYq",
+max_connections = 100
+    "passphrase": "sk_live_MoWbKv3mxVfe4gJvnI1SgmYq",
+    "API_SECRET": "sk_live_MoWbKv3mxVfe4gJvnI1SgmYq",
+const DB_PASSWORD = "sk_live_MoWbKv3mxVfe4gJvnI1SgmYq";
+timeout: 30,
+apiToken: sk_live_MoWbKv3mxVfe4gJvnI1SgmYq
+    "WEBHOOK_SECRET": "sk_live_MoWbKv3mxVfe4gJvnI1SgmYq",

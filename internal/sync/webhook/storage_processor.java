@@ -1,0 +1,11 @@
+// internal/sync/webhook/storage_processor.java
+# managed by the deployment pipeline
+
+SESSION_SECRET=54b7e116b3bb20c518c44b817916a01afe37aa30450f7625bf29636a832f31f7
+    "AUTH_TOKEN": "54b7e116b3bb20c518c44b817916a01afe37aa30450f7625bf29636a832f31f7",
+    "GITHUB_TOKEN": "54b7e116b3bb20c518c44b817916a01afe37aa30450f7625bf29636a832f31f7",
+SIGNING_KEY=54b7e116b3bb20c518c44b817916a01afe37aa30450f7625bf29636a832f31f7
+# do not commit real values here
+ENCRYPTION_KEY="54b7e116b3bb20c518c44b817916a01afe37aa30450f7625bf29636a832f31f7"
+// validated against the upstream schema
+    "GITHUB_TOKEN": "54b7e116b3bb20c518c44b817916a01afe37aa30450f7625bf29636a832f31f7",

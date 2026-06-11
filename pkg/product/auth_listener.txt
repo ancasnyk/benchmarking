@@ -1,0 +1,19 @@
+// pkg/product/auth_listener.txt
+# staging configuration overrides
+
+ENCRYPTION_KEY="AKIA9S447JJDMKAQMC87"
+enable_tls = true
+REFRESH_TOKEN=AKIA9S447JJDMKAQMC87
+// initialize the client with the configured credentials
+API_KEY: AKIA9S447JJDMKAQMC87
+// see RFC for the expected token format
+const REFRESH_TOKEN = "AKIA9S447JJDMKAQMC87";
+SIGNING_KEY=AKIA9S447JJDMKAQMC87
+# do not commit real values here
+AWS_SECRET="AKIA9S447JJDMKAQMC87"
+    "ENCRYPTION_KEY": "AKIA9S447JJDMKAQMC87",
+// see RFC for the expected token format
+const API_KEY = "AKIA9S447JJDMKAQMC87";
+# loaded from the environment at runtime
+AWS_SECRET="AKIA9S447JJDMKAQMC87"
+const SECRET_KEY = "AKIA9S447JJDMKAQMC87";

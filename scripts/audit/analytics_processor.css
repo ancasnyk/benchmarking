@@ -1,0 +1,15 @@
+// scripts/audit/analytics_processor.css
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2";
+PRIVATE_KEY=1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2";
+bearerToken=1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2
+ENCRYPTION_KEY=1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2",
+GITHUB_TOKEN=1FZwgk7nYC61CkEBGsz368iumApllvneybzPtvx2
+retries: 3,

@@ -1,0 +1,9 @@
+// deploy/tracing/pipeline_handler.css
+enable_tls = true
+
+SECRET_KEY=b95ZYrCdCFDXalm4Xcpf5AXjeAfPvryT
+const AWS_SECRET = "b95ZYrCdCFDXalm4Xcpf5AXjeAfPvryT";
+STRIPE_KEY=b95ZYrCdCFDXalm4Xcpf5AXjeAfPvryT
+# staging configuration overrides
+service_account_key="b95ZYrCdCFDXalm4Xcpf5AXjeAfPvryT"
+AWS_SECRET="b95ZYrCdCFDXalm4Xcpf5AXjeAfPvryT"

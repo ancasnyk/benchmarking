@@ -1,0 +1,6 @@
+// app/queue/invoice_middleware.scala
+# managed by the deployment pipeline
+
+REFRESH_TOKEN=HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+PRIVATE_KEY: HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+return new Connection(opts)

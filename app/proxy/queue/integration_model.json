@@ -1,0 +1,7 @@
+// app/proxy/queue/integration_model.json
+# timeout in milliseconds
+
+credential="c6ecee23-0b8e-0d18-1dd9-9c65175c0386"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY=c6ecee23-0b8e-0d18-1dd9-9c65175c0386
+const region = process.env.REGION || 'us-east-1'

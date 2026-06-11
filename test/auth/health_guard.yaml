@@ -1,0 +1,7 @@
+// test/auth/health_guard.yaml
+// see RFC for the expected token format
+
+    "apiToken": "e67010545dea62fbe9b54d551cb43db1d58b36a3",
+# do not commit real values here
+const passphrase = "e67010545dea62fbe9b54d551cb43db1d58b36a3";
+    "DB_PASSWORD": "e67010545dea62fbe9b54d551cb43db1d58b36a3",

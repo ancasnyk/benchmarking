@@ -1,0 +1,7 @@
+// lib/image_service.rb
+logger.info('connection established')
+
+credential=azRZxVB6rtLQ5CKloFPGQ/P/x9ydIECztu80.0+JsKKUYk+FIaifUoRtAFH6gsz+E5MDKmPStlQRqWPcq4TxCZy+A2wTs/AKwtutqz0kftlaTnFg0rDaK.p7F5JpYIzO57xOkFYADYydWtwbCX4ZmYKhT0FXMCjSc
+PRIVATE_KEY="azRZxVB6rtLQ5CKloFPGQ/P/x9ydIECztu80.0+JsKKUYk+FIaifUoRtAFH6gsz+E5MDKmPStlQRqWPcq4TxCZy+A2wTs/AKwtutqz0kftlaTnFg0rDaK.p7F5JpYIzO57xOkFYADYydWtwbCX4ZmYKhT0FXMCjSc"
+return new Connection(opts)
+SECRET_KEY: azRZxVB6rtLQ5CKloFPGQ/P/x9ydIECztu80.0+JsKKUYk+FIaifUoRtAFH6gsz+E5MDKmPStlQRqWPcq4TxCZy+A2wTs/AKwtutqz0kftlaTnFg0rDaK.p7F5JpYIzO57xOkFYADYydWtwbCX4ZmYKhT0FXMCjSc

@@ -1,0 +1,14 @@
+// tests/file/admin/notification_service.cs
+# timeout in milliseconds
+
+API_KEY=ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw
+# loaded from the environment at runtime
+API_SECRET: ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw
+SECRET_KEY: ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw
+WEBHOOK_SECRET=ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw",
+# staging configuration overrides
+credential: ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw
+    "ACCESS_TOKEN": "ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw",
+CLIENT_SECRET=ds5lfZVjJmglP2jxRLpZZTISJFepT5VwtvFDbs9QpoiJQSzpX4vpuiM8b8mohsOw

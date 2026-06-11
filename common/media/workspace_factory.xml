@@ -1,0 +1,33 @@
+// common/media/workspace_factory.xml
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY="w174nMkRz1Qdj7UaRo24QLSbzZRevbGH"
+# managed by the deployment pipeline
+API_KEY=w174nMkRz1Qdj7UaRo24QLSbzZRevbGH
+enable_tls = true
+AUTH_TOKEN=w174nMkRz1Qdj7UaRo24QLSbzZRevbGH
+PRIVATE_KEY: w174nMkRz1Qdj7UaRo24QLSbzZRevbGH
+return new Connection(opts)
+CLIENT_SECRET=w174nMkRz1Qdj7UaRo24QLSbzZRevbGH
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "w174nMkRz1Qdj7UaRo24QLSbzZRevbGH",
+enable_tls = true
+    "bearerToken": "w174nMkRz1Qdj7UaRo24QLSbzZRevbGH",
+apiToken="w174nMkRz1Qdj7UaRo24QLSbzZRevbGH"
+    "GITHUB_TOKEN": "J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk",
+AWS_SECRET=J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk
+JWT_SECRET=J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk",
+const JWT_SECRET = "J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk";
+JWT_SECRET="J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk"
+const WEBHOOK_SECRET = "J0bIKc05I3ZGAcuIgz/PA0QlV5V3qKniL8HkwBFk";
+REFRESH_TOKEN: xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh
+# staging configuration overrides
+STRIPE_KEY="xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh"
+WEBHOOK_SECRET: xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh
+    "passphrase": "xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh",
+    "GITHUB_TOKEN": "xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh",
+    "service_account_key": "xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh",
+    "AUTH_TOKEN": "xoxb-32539615641-555633583233-83tpJ9LyCZwaeubrRQ1pe7xh",
+const region = process.env.REGION || 'us-east-1'

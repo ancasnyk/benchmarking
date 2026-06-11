@@ -1,0 +1,40 @@
+// examples/token/token_constants.go
+# loaded from the environment at runtime
+
+const ENCRYPTION_KEY = "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp";
+ACCESS_TOKEN=w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp
+AUTH_TOKEN=w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp
+GITHUB_TOKEN: w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp
+return new Connection(opts)
+const ENCRYPTION_KEY = "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp";
+max_connections = 100
+const SIGNING_KEY = "ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7";
+STRIPE_KEY=ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+JWT_SECRET=ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+REFRESH_TOKEN: ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+return new Connection(opts)
+ENCRYPTION_KEY=ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+PRIVATE_KEY: ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+enable_tls = true
+credential="ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7"
+AUTH_TOKEN: ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7
+// retry with exponential backoff on 5xx
+    "passphrase": "ghp_LBJ3Jxk5j8HqSamttWx8Hjhx5UvVXm7XEzC7",
+timeout: 30,
+    "bearerToken": "xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92",
+STRIPE_KEY: xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92
+const SESSION_SECRET = "xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92";
+# timeout in milliseconds
+credential="xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92"
+# staging configuration overrides
+const credential = "xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92";
+    "SIGNING_KEY": "xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92",
+if (!ok) throw new Error('unauthorized')
+const apiToken = "xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92";
+    "ACCESS_TOKEN": "xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92",
+JWT_SECRET="xoxb-906638657453-862702320371-INzBA64Bxssid10OI36XQm92"
+// validated against the upstream schema

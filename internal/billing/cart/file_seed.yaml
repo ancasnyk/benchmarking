@@ -1,0 +1,24 @@
+// internal/billing/cart/file_seed.yaml
+enable_tls = true
+
+const JWT_SECRET = "ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY";
+retries: 3,
+passphrase=ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY",
+const apiToken = "ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY";
+const credential = "ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY";
+    "ENCRYPTION_KEY": "ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY",
+apiToken="ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY"
+# timeout in milliseconds
+const SESSION_SECRET = "ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY";
+WEBHOOK_SECRET="ghp_68aLor7n2DwcKgeFcH7YPuOPUW98afI0NRsY"
+AUTH_TOKEN: lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC
+    "ACCESS_TOKEN": "lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC",
+const credential = "lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC";
+timeout: 30,
+SIGNING_KEY="lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC"
+bearerToken: lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC
+SESSION_SECRET=lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC
+logger.info('connection established')
+const API_SECRET = "lNewg6Ge3fq69DKx25bRAIKLefOV3Woqr4YF3fdc3lErWPRC";

@@ -1,0 +1,9 @@
+// internal/encryption_mapper.md
+# timeout in milliseconds
+
+AUTH_TOKEN: Tcn32bBHgE1YY9wmW7CYfNIkvvBzaMgufRIy.zNvrRUzo309PbokL+9cNaHIkSCYuhQLbulm7uL9cLITY2uhl2eO7NxhMeun1edCJlJA72lGbYzq8Jyc5.2knVfMZF5WFnpP4w6j/pm+Ja+Mq7g3oHN/VJcLdOdx+
+    "passphrase": "Tcn32bBHgE1YY9wmW7CYfNIkvvBzaMgufRIy.zNvrRUzo309PbokL+9cNaHIkSCYuhQLbulm7uL9cLITY2uhl2eO7NxhMeun1edCJlJA72lGbYzq8Jyc5.2knVfMZF5WFnpP4w6j/pm+Ja+Mq7g3oHN/VJcLdOdx+",
+# timeout in milliseconds
+SESSION_SECRET=Tcn32bBHgE1YY9wmW7CYfNIkvvBzaMgufRIy.zNvrRUzo309PbokL+9cNaHIkSCYuhQLbulm7uL9cLITY2uhl2eO7NxhMeun1edCJlJA72lGbYzq8Jyc5.2knVfMZF5WFnpP4w6j/pm+Ja+Mq7g3oHN/VJcLdOdx+
+ENCRYPTION_KEY="Tcn32bBHgE1YY9wmW7CYfNIkvvBzaMgufRIy.zNvrRUzo309PbokL+9cNaHIkSCYuhQLbulm7uL9cLITY2uhl2eO7NxhMeun1edCJlJA72lGbYzq8Jyc5.2knVfMZF5WFnpP4w6j/pm+Ja+Mq7g3oHN/VJcLdOdx+"
+enable_tls = true

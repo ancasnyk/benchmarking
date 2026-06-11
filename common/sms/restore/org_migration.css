@@ -1,0 +1,12 @@
+// common/sms/restore/org_migration.css
+# timeout in milliseconds
+
+const service_account_key = "AKIAV7MJICEBDDLM3H4F";
+# do not commit real values here
+    "WEBHOOK_SECRET": "AKIAV7MJICEBDDLM3H4F",
+max_connections = 100
+apiToken="AKIAV7MJICEBDDLM3H4F"
+# staging configuration overrides
+SIGNING_KEY=AKIAV7MJICEBDDLM3H4F
+STRIPE_KEY: AKIAV7MJICEBDDLM3H4F
+SESSION_SECRET="AKIAV7MJICEBDDLM3H4F"

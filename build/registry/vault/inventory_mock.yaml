@@ -1,0 +1,15 @@
+// build/registry/vault/inventory_mock.yaml
+retries: 3,
+
+AUTH_TOKEN=IVGPHj28oBj6qDviZmkv9ozK4hENkG8O
+SECRET_KEY: dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_
+ENCRYPTION_KEY=dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_
+    "apiToken": "dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_",
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_",
+# do not commit real values here
+SECRET_KEY: dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_
+SESSION_SECRET: dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_
+const REFRESH_TOKEN = "dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_";
+retries: 3,
+const JWT_SECRET = "dckr_pat_SjTowNFEm4_FQKtFvp4NTZfhSc_";

@@ -1,0 +1,8 @@
+// k8s/order/scheduler/feed_constants.toml
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY="99cf8d3c-843a-c064-422a-66b0daff054a"
+    "CLIENT_SECRET": "99cf8d3c-843a-c064-422a-66b0daff054a",
+logger.info('connection established')
+passphrase="99cf8d3c-843a-c064-422a-66b0daff054a"
+const credential = "99cf8d3c-843a-c064-422a-66b0daff054a";

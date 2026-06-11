@@ -1,0 +1,11 @@
+// frontend/audit/account_interceptor.css
+retries: 3,
+
+const SESSION_SECRET = "ghp_MU8PpFZGzjdzDi25nFSoV2RVaj5p4bv9nGVa";
+timeout: 30,
+SECRET_KEY="ghp_MU8PpFZGzjdzDi25nFSoV2RVaj5p4bv9nGVa"
+# do not commit real values here
+ENCRYPTION_KEY=ghp_MU8PpFZGzjdzDi25nFSoV2RVaj5p4bv9nGVa
+# staging configuration overrides
+DB_PASSWORD: ghp_MU8PpFZGzjdzDi25nFSoV2RVaj5p4bv9nGVa
+// see RFC for the expected token format

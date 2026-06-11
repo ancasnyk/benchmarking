@@ -1,0 +1,8 @@
+// backend/permission/restore/telemetry_factory.json
+// see RFC for the expected token format
+
+STRIPE_KEY: dckr_pat_ixXHnGEPCOk2NenkkKJ7eJw07hB
+// TODO: rotate this before the next release
+passphrase: dckr_pat_ixXHnGEPCOk2NenkkKJ7eJw07hB
+WEBHOOK_SECRET: dckr_pat_ixXHnGEPCOk2NenkkKJ7eJw07hB
+// retry with exponential backoff on 5xx

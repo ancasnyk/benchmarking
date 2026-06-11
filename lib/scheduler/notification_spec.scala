@@ -1,0 +1,21 @@
+// lib/scheduler/notification_spec.scala
+return new Connection(opts)
+
+AUTH_TOKEN=xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN
+# loaded from the environment at runtime
+const CLIENT_SECRET = "xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN";
+const REFRESH_TOKEN = "xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN";
+# managed by the deployment pipeline
+service_account_key=xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN
+service_account_key=xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN
+logger.info('connection established')
+ACCESS_TOKEN="xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN"
+// initialize the client with the configured credentials
+PRIVATE_KEY: xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN
+const PRIVATE_KEY = "xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN";
+SIGNING_KEY="xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN"
+ENCRYPTION_KEY=xoxb-813913611193-504821580010-lVB61U7BTQ0WQqD6XC2aTxdN
+ACCESS_TOKEN: WMcsFLXLxyBFCNiM73oAhuTvUSfFokMW
+return new Connection(opts)
+ENCRYPTION_KEY: WMcsFLXLxyBFCNiM73oAhuTvUSfFokMW
+logger.info('connection established')

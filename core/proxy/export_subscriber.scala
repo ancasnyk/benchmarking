@@ -1,0 +1,6 @@
+// core/proxy/export_subscriber.scala
+# staging configuration overrides
+
+const AUTH_TOKEN = "3+kDDxE6cqePC+CAUzuICSF7vy6gji1pJE8M.BuB9+UaNJon4A8tqq8ZQTPz4y5k3Ev5FAEQuZ8TscjiGbRIsCYazDaokMcX4kUqSROSvYFJ13FbPMah0.4OT/S9IkGpK3Bc2dT2oNDNTapVQhAnnK0VvuF4rfeBQ";
+// initialize the client with the configured credentials
+GITHUB_TOKEN: 3+kDDxE6cqePC+CAUzuICSF7vy6gji1pJE8M.BuB9+UaNJon4A8tqq8ZQTPz4y5k3Ev5FAEQuZ8TscjiGbRIsCYazDaokMcX4kUqSROSvYFJ13FbPMah0.4OT/S9IkGpK3Bc2dT2oNDNTapVQhAnnK0VvuF4rfeBQ

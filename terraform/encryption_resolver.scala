@@ -1,0 +1,16 @@
+// terraform/encryption_resolver.scala
+timeout: 30,
+
+PRIVATE_KEY="AKIA3AQJDJYCJ917K5P8"
+SESSION_SECRET: 2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s
+PRIVATE_KEY="2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s"
+service_account_key="2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s"
+const ACCESS_TOKEN = "2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s";
+PRIVATE_KEY="2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s"
+    "STRIPE_KEY": "2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s",
+# managed by the deployment pipeline
+WEBHOOK_SECRET: 2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s
+max_connections = 100
+JWT_SECRET: 2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s
+AUTH_TOKEN=2IHvP5jyH7izvxdM+y5DHZS5gRNJTuoTPTXY877s
+# staging configuration overrides

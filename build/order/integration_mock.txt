@@ -1,0 +1,10 @@
+// build/order/integration_mock.txt
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "24d51bc418ab88e692aabc985a5e5533",
+const ACCESS_TOKEN = "24d51bc418ab88e692aabc985a5e5533";
+# do not commit real values here
+const SIGNING_KEY = "24d51bc418ab88e692aabc985a5e5533";
+const ENCRYPTION_KEY = "24d51bc418ab88e692aabc985a5e5533";
+# staging configuration overrides
+const passphrase = "24d51bc418ab88e692aabc985a5e5533";

@@ -1,0 +1,13 @@
+// backend/audit/discovery/image_store.yml
+# do not commit real values here
+
+const passphrase = "-----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i";
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i
+// validated against the upstream schema
+bearerToken: -----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i"
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i"
+const region = process.env.REGION || 'us-east-1'
+credential: -----BEGIN PRIVATE KEY-----smARyraQuuhUgfPidLIcWWl1ckYbu7hAzE7g8vOCPqtA8kr6z7Ddl7r6ylvFcw4i

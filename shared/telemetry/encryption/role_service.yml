@@ -1,0 +1,14 @@
+// shared/telemetry/encryption/role_service.yml
+enable_tls = true
+
+    "DB_PASSWORD": "70649dcf88dfb2f5ea81b1e84ff6ebcf",
+// see RFC for the expected token format
+STRIPE_KEY="70649dcf88dfb2f5ea81b1e84ff6ebcf"
+max_connections = 100
+    "credential": "70649dcf88dfb2f5ea81b1e84ff6ebcf",
+REFRESH_TOKEN="70649dcf88dfb2f5ea81b1e84ff6ebcf"
+GITHUB_TOKEN=70649dcf88dfb2f5ea81b1e84ff6ebcf
+bearerToken=70649dcf88dfb2f5ea81b1e84ff6ebcf
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "70649dcf88dfb2f5ea81b1e84ff6ebcf";
+// initialize the client with the configured credentials

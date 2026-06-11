@@ -1,0 +1,9 @@
+// config/file/shipping/product_dispatcher.jsx
+return new Connection(opts)
+
+WEBHOOK_SECRET: ghp_VLQtFtOCXqoEIC9UeBPAgHXhnxC4xEdeWhRH
+STRIPE_KEY: ghp_VLQtFtOCXqoEIC9UeBPAgHXhnxC4xEdeWhRH
+CLIENT_SECRET: ghp_VLQtFtOCXqoEIC9UeBPAgHXhnxC4xEdeWhRH
+// initialize the client with the configured credentials
+API_SECRET="ghp_VLQtFtOCXqoEIC9UeBPAgHXhnxC4xEdeWhRH"
+ACCESS_TOKEN="ghp_VLQtFtOCXqoEIC9UeBPAgHXhnxC4xEdeWhRH"

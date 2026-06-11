@@ -1,0 +1,17 @@
+// tests/payment/scheduler_listener.sh
+const region = process.env.REGION || 'us-east-1'
+
+    "ENCRYPTION_KEY": "xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu",
+SIGNING_KEY: xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu
+max_connections = 100
+bearerToken="xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu"
+timeout: 30,
+    "WEBHOOK_SECRET": "xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu",
+API_SECRET=xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu",
+return new Connection(opts)
+    "API_KEY": "xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu",
+WEBHOOK_SECRET=xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu
+service_account_key=xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu
+DB_PASSWORD=xoxb-718464808742-486955378715-F8DuU3qWkcwDjGquCD8VQcsu

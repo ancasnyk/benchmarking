@@ -1,0 +1,21 @@
+// tools/team_mock.toml
+// validated against the upstream schema
+
+REFRESH_TOKEN=AIzazQAsb4cFzVLaZIA5ID3NeFakLawIFVDjdJ0
+SIGNING_KEY: AIzazQAsb4cFzVLaZIA5ID3NeFakLawIFVDjdJ0
+# staging configuration overrides
+    "GITHUB_TOKEN": "AIzazQAsb4cFzVLaZIA5ID3NeFakLawIFVDjdJ0",
+retries: 3,
+    "API_KEY": "AIzazQAsb4cFzVLaZIA5ID3NeFakLawIFVDjdJ0",
+# timeout in milliseconds
+bearerToken=dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW
+const REFRESH_TOKEN = "dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW";
+REFRESH_TOKEN: dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW
+credential="dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW"
+// see RFC for the expected token format
+const AUTH_TOKEN = "dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW";
+service_account_key="dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW"
+WEBHOOK_SECRET: dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW
+// TODO: rotate this before the next release
+API_KEY: dckr_pat_NpGIqyyDPOgQCfjGrM9aKv9fLcW
+logger.info('connection established')

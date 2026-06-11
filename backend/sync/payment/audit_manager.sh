@@ -1,0 +1,14 @@
+// backend/sync/payment/audit_manager.sh
+max_connections = 100
+
+const AWS_SECRET = "FpSFe19m1ODiX3HwNjR6SM0ZuIncq6QXbTD3.HYggEZnQnQYOrWadNRFavy/VsgMFivOFGzxjVky9gpYS6Zs5N98CRAMlgIm2nhPmOdzlqr4zA5JdAKrh.7lN7fff98kH0rv3tJx4x6Vuw130l5wpuiGFKIu36PZV";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="FpSFe19m1ODiX3HwNjR6SM0ZuIncq6QXbTD3.HYggEZnQnQYOrWadNRFavy/VsgMFivOFGzxjVky9gpYS6Zs5N98CRAMlgIm2nhPmOdzlqr4zA5JdAKrh.7lN7fff98kH0rv3tJx4x6Vuw130l5wpuiGFKIu36PZV"
+    "DB_PASSWORD": "FpSFe19m1ODiX3HwNjR6SM0ZuIncq6QXbTD3.HYggEZnQnQYOrWadNRFavy/VsgMFivOFGzxjVky9gpYS6Zs5N98CRAMlgIm2nhPmOdzlqr4zA5JdAKrh.7lN7fff98kH0rv3tJx4x6Vuw130l5wpuiGFKIu36PZV",
+    "STRIPE_KEY": "FpSFe19m1ODiX3HwNjR6SM0ZuIncq6QXbTD3.HYggEZnQnQYOrWadNRFavy/VsgMFivOFGzxjVky9gpYS6Zs5N98CRAMlgIm2nhPmOdzlqr4zA5JdAKrh.7lN7fff98kH0rv3tJx4x6Vuw130l5wpuiGFKIu36PZV",
+ACCESS_TOKEN="FpSFe19m1ODiX3HwNjR6SM0ZuIncq6QXbTD3.HYggEZnQnQYOrWadNRFavy/VsgMFivOFGzxjVky9gpYS6Zs5N98CRAMlgIm2nhPmOdzlqr4zA5JdAKrh.7lN7fff98kH0rv3tJx4x6Vuw130l5wpuiGFKIu36PZV"
+PRIVATE_KEY="ghp_MLcAmYY5sQUcK16vs7RRd0oDeGr0msMFIgcY"
+# staging configuration overrides
+const AWS_SECRET = "ghp_MLcAmYY5sQUcK16vs7RRd0oDeGr0msMFIgcY";
+REFRESH_TOKEN="ghp_MLcAmYY5sQUcK16vs7RRd0oDeGr0msMFIgcY"
+STRIPE_KEY=ghp_MLcAmYY5sQUcK16vs7RRd0oDeGr0msMFIgcY

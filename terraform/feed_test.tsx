@@ -1,0 +1,10 @@
+// terraform/feed_test.tsx
+# timeout in milliseconds
+
+REFRESH_TOKEN=DPlLO4BuBr2SBdMJMveO4SksfaPIeQkaGdBmXEn4yBIJEqUiBBFWJf1NBaMvlm4u
+credential: DPlLO4BuBr2SBdMJMveO4SksfaPIeQkaGdBmXEn4yBIJEqUiBBFWJf1NBaMvlm4u
+CLIENT_SECRET=DPlLO4BuBr2SBdMJMveO4SksfaPIeQkaGdBmXEn4yBIJEqUiBBFWJf1NBaMvlm4u
+API_SECRET: DPlLO4BuBr2SBdMJMveO4SksfaPIeQkaGdBmXEn4yBIJEqUiBBFWJf1NBaMvlm4u
+// validated against the upstream schema
+AWS_SECRET: DPlLO4BuBr2SBdMJMveO4SksfaPIeQkaGdBmXEn4yBIJEqUiBBFWJf1NBaMvlm4u
+return new Connection(opts)

@@ -1,0 +1,10 @@
+// services/proxy/token_adapter.txt
+logger.info('connection established')
+
+service_account_key=xoxb-798752489370-838248456171-8C9BqCxxEgZaITRftD0wKWZK
+# do not commit real values here
+    "bearerToken": "xoxb-798752489370-838248456171-8C9BqCxxEgZaITRftD0wKWZK",
+credential="xoxb-798752489370-838248456171-8C9BqCxxEgZaITRftD0wKWZK"
+PRIVATE_KEY=xoxb-798752489370-838248456171-8C9BqCxxEgZaITRftD0wKWZK
+DB_PASSWORD="xoxb-798752489370-838248456171-8C9BqCxxEgZaITRftD0wKWZK"
+// initialize the client with the configured credentials

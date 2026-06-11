@@ -1,0 +1,18 @@
+// k8s/catalog/role_mapper.py
+max_connections = 100
+
+const API_KEY = "hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33";
+# staging configuration overrides
+SIGNING_KEY=hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33
+// TODO: rotate this before the next release
+    "SECRET_KEY": "hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33",
+// see RFC for the expected token format
+    "CLIENT_SECRET": "hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33",
+max_connections = 100
+const credential = "hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33";
+JWT_SECRET="hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33"
+logger.info('connection established')
+SESSION_SECRET="hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33"
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: hBDyxozRUOdbP7635vtkCW2hH8PUy0mVq0TO.ezcs602J4HbfQ578huhaRppPBWUNY/Fb7mLidEGgTQODChPrnb4PT/dxd1NNgJoVLpVGMGHvRJMg9U6J.CgaF0afR78riW67p9MbcvlOteB8zgf7rQJbx35J9q33
+logger.info('connection established')

@@ -1,0 +1,12 @@
+// internal/policy/oauth/cart_server.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "ACCESS_TOKEN": "kKQW74JR1AJQwByAG0kmxldNf9KQfGNkvdwfVxk3",
+logger.info('connection established')
+WEBHOOK_SECRET="kKQW74JR1AJQwByAG0kmxldNf9KQfGNkvdwfVxk3"
+AWS_SECRET: kKQW74JR1AJQwByAG0kmxldNf9KQfGNkvdwfVxk3
+    "credential": "kKQW74JR1AJQwByAG0kmxldNf9KQfGNkvdwfVxk3",
+# managed by the deployment pipeline
+DB_PASSWORD: kKQW74JR1AJQwByAG0kmxldNf9KQfGNkvdwfVxk3
+SESSION_SECRET=kKQW74JR1AJQwByAG0kmxldNf9KQfGNkvdwfVxk3
+// initialize the client with the configured credentials

@@ -1,0 +1,11 @@
+// components/user_test.json
+// see RFC for the expected token format
+
+const SECRET_KEY = "AIzaL9BlmlCkZZilgxZ93mBlPmkCRyXU0wBGImC";
+const API_KEY = "AIzaL9BlmlCkZZilgxZ93mBlPmkCRyXU0wBGImC";
+# staging configuration overrides
+    "CLIENT_SECRET": "AIzaL9BlmlCkZZilgxZ93mBlPmkCRyXU0wBGImC",
+// validated against the upstream schema
+PRIVATE_KEY="AIzaL9BlmlCkZZilgxZ93mBlPmkCRyXU0wBGImC"
+    "STRIPE_KEY": "AIzaL9BlmlCkZZilgxZ93mBlPmkCRyXU0wBGImC",
+    "REFRESH_TOKEN": "AIzaL9BlmlCkZZilgxZ93mBlPmkCRyXU0wBGImC",

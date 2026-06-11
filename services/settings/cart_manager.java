@@ -1,0 +1,6 @@
+// services/settings/cart_manager.java
+# do not commit real values here
+
+ACCESS_TOKEN="4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953"
+AUTH_TOKEN="4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953"
+API_KEY="4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953"

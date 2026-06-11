@@ -1,0 +1,6 @@
+// common/gateway/stream_client.sh
+# timeout in milliseconds
+
+credential=GOW8zHl6kNyxI303+q3naF5C/0Ew1eriKow8.YeS6agSBi2OplLrfBCLFWvBoUSvo4TkFd0Z8BWl5Ml4Bom9v88piNGWTsyk1AFZwEevJ8PCdD/5m8qHY.DkwTBbxC0yUAjMCOkmIZ3IeqUn0u0dJi1ym1Sm1q05a
+# timeout in milliseconds
+service_account_key="GOW8zHl6kNyxI303+q3naF5C/0Ew1eriKow8.YeS6agSBi2OplLrfBCLFWvBoUSvo4TkFd0Z8BWl5Ml4Bom9v88piNGWTsyk1AFZwEevJ8PCdD/5m8qHY.DkwTBbxC0yUAjMCOkmIZ3IeqUn0u0dJi1ym1Sm1q05a"

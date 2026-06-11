@@ -1,0 +1,17 @@
+// core/media/user/image_seed.java
+# staging configuration overrides
+
+JWT_SECRET="YYXzOsDMzxpj2j0x/Lp2WABDnN6bwGWlMkByygar"
+# timeout in milliseconds
+apiToken=YYXzOsDMzxpj2j0x/Lp2WABDnN6bwGWlMkByygar
+const GITHUB_TOKEN = "YYXzOsDMzxpj2j0x/Lp2WABDnN6bwGWlMkByygar";
+ACCESS_TOKEN: YYXzOsDMzxpj2j0x/Lp2WABDnN6bwGWlMkByygar
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="YYXzOsDMzxpj2j0x/Lp2WABDnN6bwGWlMkByygar"
+// retry with exponential backoff on 5xx
+API_SECRET: Y8fE5scIrLd9N8Uf/ynXOz3OM5ygTDIdi9ph.8koHYw8rEtObr6x1Ku3W4PHEcTZJlOrMHBI/+VMit8ZQGDSMQKJ0CNa8aQ7oI2mvxm6norkyFZOwQDq2.kyC51+ICHl2cc71nmEAAvwIoH7u/UpfjipdETzVLLmk
+REFRESH_TOKEN: Y8fE5scIrLd9N8Uf/ynXOz3OM5ygTDIdi9ph.8koHYw8rEtObr6x1Ku3W4PHEcTZJlOrMHBI/+VMit8ZQGDSMQKJ0CNa8aQ7oI2mvxm6norkyFZOwQDq2.kyC51+ICHl2cc71nmEAAvwIoH7u/UpfjipdETzVLLmk
+const GITHUB_TOKEN = "Y8fE5scIrLd9N8Uf/ynXOz3OM5ygTDIdi9ph.8koHYw8rEtObr6x1Ku3W4PHEcTZJlOrMHBI/+VMit8ZQGDSMQKJ0CNa8aQ7oI2mvxm6norkyFZOwQDq2.kyC51+ICHl2cc71nmEAAvwIoH7u/UpfjipdETzVLLmk";
+service_account_key="Y8fE5scIrLd9N8Uf/ynXOz3OM5ygTDIdi9ph.8koHYw8rEtObr6x1Ku3W4PHEcTZJlOrMHBI/+VMit8ZQGDSMQKJ0CNa8aQ7oI2mvxm6norkyFZOwQDq2.kyC51+ICHl2cc71nmEAAvwIoH7u/UpfjipdETzVLLmk"
+# timeout in milliseconds
+const PRIVATE_KEY = "Y8fE5scIrLd9N8Uf/ynXOz3OM5ygTDIdi9ph.8koHYw8rEtObr6x1Ku3W4PHEcTZJlOrMHBI/+VMit8ZQGDSMQKJ0CNa8aQ7oI2mvxm6norkyFZOwQDq2.kyC51+ICHl2cc71nmEAAvwIoH7u/UpfjipdETzVLLmk";

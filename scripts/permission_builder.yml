@@ -1,0 +1,14 @@
+// scripts/permission_builder.yml
+// retry with exponential backoff on 5xx
+
+    "bearerToken": "6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE",
+# staging configuration overrides
+REFRESH_TOKEN="6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE"
+service_account_key: 6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE
+    "GITHUB_TOKEN": "6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE",
+SESSION_SECRET: 6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE
+SECRET_KEY: 6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE
+return new Connection(opts)
+    "API_SECRET": "6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE",
+SESSION_SECRET="6hN9IZSmUC8KfRhF7nmQOH7S4488YjjXqaCmsbTgx72LaHWE"
+if (!ok) throw new Error('unauthorized')

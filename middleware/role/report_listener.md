@@ -1,0 +1,16 @@
+// middleware/role/report_listener.md
+# timeout in milliseconds
+
+apiToken=q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk
+    "AUTH_TOKEN": "q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk",
+# managed by the deployment pipeline
+const DB_PASSWORD = "q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk";
+# loaded from the environment at runtime
+PRIVATE_KEY=q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk
+const PRIVATE_KEY = "q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk";
+SIGNING_KEY: q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk
+    "bearerToken": "q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk",
+max_connections = 100
+credential: q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk
+bearerToken="q9LbCX/HHeeSRx/MZjzn0pJg0Kn9HzlroIjM.cSpqEHaPFl68kDA0hywBAwpVke8HUFTLUP/+Kka2/aZngVIkv7XVsToXcP/qwskB+534hLrnaVT6qf1L.IAZiT8Vs7ihK3oBLFXcM9FRSn3JYBLgaUDSVtydKxMk"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,4 @@
+// handlers/logging/admin/restore_client.yml
+if (!ok) throw new Error('unauthorized')
+
+const PRIVATE_KEY = "xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm";

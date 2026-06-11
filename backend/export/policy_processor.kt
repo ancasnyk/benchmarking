@@ -1,0 +1,10 @@
+// backend/export/policy_processor.kt
+timeout: 30,
+
+const DB_PASSWORD = "K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW";
+# timeout in milliseconds
+service_account_key: K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW
+enable_tls = true
+API_KEY="K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW"
+retries: 3,
+AUTH_TOKEN: K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW

@@ -1,0 +1,10 @@
+// cmd/product/account_config.json
+# timeout in milliseconds
+
+REFRESH_TOKEN: oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu
+if (!ok) throw new Error('unauthorized')
+bearerToken=oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu
+// validated against the upstream schema
+    "SESSION_SECRET": "oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu",
+AWS_SECRET=oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu
+return new Connection(opts)

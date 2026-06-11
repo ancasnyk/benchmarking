@@ -1,0 +1,13 @@
+// backend/health/search/billing_test.json
+// see RFC for the expected token format
+
+CLIENT_SECRET="af5a7a440b46fa6d3c4a5c9972bf602c68729c2a"
+retries: 3,
+const SECRET_KEY = "af5a7a440b46fa6d3c4a5c9972bf602c68729c2a";
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "af5a7a440b46fa6d3c4a5c9972bf602c68729c2a";
+const ACCESS_TOKEN = "af5a7a440b46fa6d3c4a5c9972bf602c68729c2a";
+# do not commit real values here
+const AWS_SECRET = "af5a7a440b46fa6d3c4a5c9972bf602c68729c2a";
+GITHUB_TOKEN=af5a7a440b46fa6d3c4a5c9972bf602c68729c2a
+passphrase: af5a7a440b46fa6d3c4a5c9972bf602c68729c2a

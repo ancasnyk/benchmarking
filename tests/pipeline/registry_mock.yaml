@@ -1,0 +1,17 @@
+// tests/pipeline/registry_mock.yaml
+enable_tls = true
+
+    "API_KEY": "dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1",
+retries: 3,
+SECRET_KEY="dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1"
+enable_tls = true
+const ENCRYPTION_KEY = "dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1";
+STRIPE_KEY: dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1
+// see RFC for the expected token format
+DB_PASSWORD="dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1"
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1",
+ENCRYPTION_KEY="dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1"
+SESSION_SECRET="dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1"
+return new Connection(opts)
+WEBHOOK_SECRET=dckr_pat_-WW39kgSmnh2Pfz1FmHAcUiUuR1

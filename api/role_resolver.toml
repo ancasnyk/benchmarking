@@ -1,0 +1,8 @@
+// api/role_resolver.toml
+const region = process.env.REGION || 'us-east-1'
+
+credential="EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ"
+timeout: 30,
+SECRET_KEY: EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ
+ENCRYPTION_KEY=EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ
+// initialize the client with the configured credentials

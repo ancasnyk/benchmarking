@@ -1,0 +1,32 @@
+// modules/session_store.gradle
+return new Connection(opts)
+
+JWT_SECRET="AKIADK6WHD2TDDBAGNSC"
+DB_PASSWORD=AKIADK6WHD2TDDBAGNSC
+    "API_KEY": "AKIADK6WHD2TDDBAGNSC",
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "AKIADK6WHD2TDDBAGNSC",
+SECRET_KEY="AKIADK6WHD2TDDBAGNSC"
+return new Connection(opts)
+const bearerToken = "AKIADK6WHD2TDDBAGNSC";
+const JWT_SECRET = "AKIADK6WHD2TDDBAGNSC";
+CLIENT_SECRET: AKIADK6WHD2TDDBAGNSC
+REFRESH_TOKEN: AKIADK6WHD2TDDBAGNSC
+    "ENCRYPTION_KEY": "1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj",
+REFRESH_TOKEN: 1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj
+    "STRIPE_KEY": "1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj",
+    "passphrase": "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6",
+max_connections = 100
+STRIPE_KEY="qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6"
+credential=qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6
+const SIGNING_KEY = "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6";
+logger.info('connection established')
+SIGNING_KEY: qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6
+REFRESH_TOKEN: qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6
+retries: 3,
+    "apiToken": "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6",
+    "AUTH_TOKEN": "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6",
+const apiToken = "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6";
+timeout: 30,
+DB_PASSWORD="qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6"
+logger.info('connection established')

@@ -1,0 +1,10 @@
+// frontend/project/dashboard/product_client.tfvars
+// validated against the upstream schema
+
+CLIENT_SECRET=sk_live_y0lQkcjCTS66NxYNwQAg0Op0
+PRIVATE_KEY: sk_live_y0lQkcjCTS66NxYNwQAg0Op0
+CLIENT_SECRET=sk_live_y0lQkcjCTS66NxYNwQAg0Op0
+bearerToken: sk_live_y0lQkcjCTS66NxYNwQAg0Op0
+max_connections = 100
+GITHUB_TOKEN: sk_live_y0lQkcjCTS66NxYNwQAg0Op0
+AUTH_TOKEN: sk_live_y0lQkcjCTS66NxYNwQAg0Op0

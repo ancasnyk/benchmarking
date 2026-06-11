@@ -1,0 +1,13 @@
+// app/report_repository.sql
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN="lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+"
+    "DB_PASSWORD": "lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+",
+timeout: 30,
+const JWT_SECRET = "lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+";
+    "credential": "lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+",
+SECRET_KEY: lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+
+ACCESS_TOKEN: lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+
+# timeout in milliseconds
+const ACCESS_TOKEN = "lE4OaYxu+ie5BuFM/aXQyfCf1bZelpkq7gT7.rUhni3GnurOLnavpzdqsLYOhY7fu7tRh2hOXIBj9QfHyrMHVSidf64hzQMjC8XR0jFC/0KOGH2Om9vhI.RQnGhkmOZ8OcO0lCFeWdaUQOIaA0kkuWcio7r43/cG+";
+return new Connection(opts)

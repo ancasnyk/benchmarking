@@ -1,0 +1,7 @@
+// config/token/queue/import_server.scala
+timeout: 30,
+
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----z6k40jBBaZAXN1GG0T/olfRPVkn6AMG/KZ68evdO65V0XLoCeX1YMkkPRYt82SBR
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----z6k40jBBaZAXN1GG0T/olfRPVkn6AMG/KZ68evdO65V0XLoCeX1YMkkPRYt82SBR";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: -----BEGIN PRIVATE KEY-----z6k40jBBaZAXN1GG0T/olfRPVkn6AMG/KZ68evdO65V0XLoCeX1YMkkPRYt82SBR

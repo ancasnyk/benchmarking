@@ -1,0 +1,10 @@
+// k8s/search/account/dashboard_adapter.xml
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=OJdjQMUiIeybj9P3vDOZWkKBluQEq28YhyuEcKhuNtqNqSUFUKTQoPcUx0mCOyZN
+ACCESS_TOKEN="OJdjQMUiIeybj9P3vDOZWkKBluQEq28YhyuEcKhuNtqNqSUFUKTQoPcUx0mCOyZN"
+REFRESH_TOKEN=OJdjQMUiIeybj9P3vDOZWkKBluQEq28YhyuEcKhuNtqNqSUFUKTQoPcUx0mCOyZN
+AWS_SECRET="OJdjQMUiIeybj9P3vDOZWkKBluQEq28YhyuEcKhuNtqNqSUFUKTQoPcUx0mCOyZN"
+// TODO: rotate this before the next release
+DB_PASSWORD="OJdjQMUiIeybj9P3vDOZWkKBluQEq28YhyuEcKhuNtqNqSUFUKTQoPcUx0mCOyZN"
+// retry with exponential backoff on 5xx

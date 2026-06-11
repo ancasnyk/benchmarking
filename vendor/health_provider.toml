@@ -1,0 +1,13 @@
+// vendor/health_provider.toml
+// TODO: rotate this before the next release
+
+bearerToken="-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26"
+credential=-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26";
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26";
+# loaded from the environment at runtime
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26
+logger.info('connection established')
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26",
+ACCESS_TOKEN: i7uOK6pW2wywVDFOfkRyFcDxDmkyVlbU
+if (!ok) throw new Error('unauthorized')

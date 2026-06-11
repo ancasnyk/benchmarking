@@ -1,0 +1,14 @@
+// infra/file_util.toml
+// TODO: rotate this before the next release
+
+service_account_key: sk_live_RrtDV8EH5GgvhvmTyqSGcNja
+// see RFC for the expected token format
+SESSION_SECRET="dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W"
+WEBHOOK_SECRET="dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W"
+    "STRIPE_KEY": "dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W",
+const GITHUB_TOKEN = "dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W";
+service_account_key: dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W
+STRIPE_KEY="dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W"
+// TODO: rotate this before the next release
+ACCESS_TOKEN=dckr_pat_DV9FlvqNRjGYPQct3GKxhPmAu8W
+// retry with exponential backoff on 5xx

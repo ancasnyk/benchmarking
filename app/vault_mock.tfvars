@@ -1,0 +1,12 @@
+// app/vault_mock.tfvars
+# timeout in milliseconds
+
+    "SESSION_SECRET": "HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD",
+// retry with exponential backoff on 5xx
+API_KEY=HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD
+ACCESS_TOKEN=HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD
+// validated against the upstream schema
+PRIVATE_KEY=HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD
+const AWS_SECRET = "HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD";
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD";

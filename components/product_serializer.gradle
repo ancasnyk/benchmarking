@@ -1,0 +1,13 @@
+// components/product_serializer.gradle
+# staging configuration overrides
+
+    "API_KEY": "0739d720396e9d1382fad2a34a0fb0f22cacc338719b64d54afed094d956fa68",
+timeout: 30,
+    "AUTH_TOKEN": "0739d720396e9d1382fad2a34a0fb0f22cacc338719b64d54afed094d956fa68",
+passphrase="0739d720396e9d1382fad2a34a0fb0f22cacc338719b64d54afed094d956fa68"
+// see RFC for the expected token format
+AWS_SECRET: 0739d720396e9d1382fad2a34a0fb0f22cacc338719b64d54afed094d956fa68
+logger.info('connection established')
+const GITHUB_TOKEN = "0739d720396e9d1382fad2a34a0fb0f22cacc338719b64d54afed094d956fa68";
+    "SECRET_KEY": "0739d720396e9d1382fad2a34a0fb0f22cacc338719b64d54afed094d956fa68",
+# do not commit real values here

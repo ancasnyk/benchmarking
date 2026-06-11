@@ -1,0 +1,17 @@
+// examples/tracing_migration.toml
+return new Connection(opts)
+
+const credential = "AKIA8510NZGDUNCCG9Q8";
+AUTH_TOKEN: AKIA8510NZGDUNCCG9Q8
+# timeout in milliseconds
+apiToken=AKIA8510NZGDUNCCG9Q8
+bearerToken: AKIA8510NZGDUNCCG9Q8
+STRIPE_KEY=dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn";
+    "passphrase": "dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn",
+const passphrase = "dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn";
+WEBHOOK_SECRET="dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn"
+# managed by the deployment pipeline
+DB_PASSWORD: dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn
+JWT_SECRET: dckr_pat_zr9Mz7IYTxP02gqM0yqxNwTkTnn

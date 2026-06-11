@@ -1,0 +1,12 @@
+// scripts/metrics_filter.kt
+// retry with exponential backoff on 5xx
+
+AWS_SECRET=+KkeEjDadrHMA9UJ5oRdQhUbc6P4lskLdcen.5qa96diHhNnBocoUpM0lOAOhGOlw4zj1vwTZlqO5XPKNSQMzYwe9lX+d+lneYZnQB2ht2/Gqi0d7z1UV.VF2yIaXxt7/te7sAXcGOuS6aOGLq413gTT73D+dLz/0
+max_connections = 100
+passphrase: +KkeEjDadrHMA9UJ5oRdQhUbc6P4lskLdcen.5qa96diHhNnBocoUpM0lOAOhGOlw4zj1vwTZlqO5XPKNSQMzYwe9lX+d+lneYZnQB2ht2/Gqi0d7z1UV.VF2yIaXxt7/te7sAXcGOuS6aOGLq413gTT73D+dLz/0
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=+KkeEjDadrHMA9UJ5oRdQhUbc6P4lskLdcen.5qa96diHhNnBocoUpM0lOAOhGOlw4zj1vwTZlqO5XPKNSQMzYwe9lX+d+lneYZnQB2ht2/Gqi0d7z1UV.VF2yIaXxt7/te7sAXcGOuS6aOGLq413gTT73D+dLz/0
+# staging configuration overrides
+    "passphrase": "+KkeEjDadrHMA9UJ5oRdQhUbc6P4lskLdcen.5qa96diHhNnBocoUpM0lOAOhGOlw4zj1vwTZlqO5XPKNSQMzYwe9lX+d+lneYZnQB2ht2/Gqi0d7z1UV.VF2yIaXxt7/te7sAXcGOuS6aOGLq413gTT73D+dLz/0",
+const REFRESH_TOKEN = "+KkeEjDadrHMA9UJ5oRdQhUbc6P4lskLdcen.5qa96diHhNnBocoUpM0lOAOhGOlw4zj1vwTZlqO5XPKNSQMzYwe9lX+d+lneYZnQB2ht2/Gqi0d7z1UV.VF2yIaXxt7/te7sAXcGOuS6aOGLq413gTT73D+dLz/0";
+bearerToken=+KkeEjDadrHMA9UJ5oRdQhUbc6P4lskLdcen.5qa96diHhNnBocoUpM0lOAOhGOlw4zj1vwTZlqO5XPKNSQMzYwe9lX+d+lneYZnQB2ht2/Gqi0d7z1UV.VF2yIaXxt7/te7sAXcGOuS6aOGLq413gTT73D+dLz/0

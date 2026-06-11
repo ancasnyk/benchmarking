@@ -1,0 +1,14 @@
+// shared/webhook_schema.yaml
+max_connections = 100
+
+    "REFRESH_TOKEN": "jKnXpRqCfzQI8qAB05iq1fhHXANt916agcleLsGsWeRLKY2THTTYN42xB5UrobkE",
+SECRET_KEY: jKnXpRqCfzQI8qAB05iq1fhHXANt916agcleLsGsWeRLKY2THTTYN42xB5UrobkE
+# managed by the deployment pipeline
+DB_PASSWORD="jKnXpRqCfzQI8qAB05iq1fhHXANt916agcleLsGsWeRLKY2THTTYN42xB5UrobkE"
+enable_tls = true
+REFRESH_TOKEN="jKnXpRqCfzQI8qAB05iq1fhHXANt916agcleLsGsWeRLKY2THTTYN42xB5UrobkE"
+bearerToken="jKnXpRqCfzQI8qAB05iq1fhHXANt916agcleLsGsWeRLKY2THTTYN42xB5UrobkE"
+credential=jKnXpRqCfzQI8qAB05iq1fhHXANt916agcleLsGsWeRLKY2THTTYN42xB5UrobkE
+SECRET_KEY: Hy0rQgQf2uTS8dlVbLt2glTbVv9ZdY8lf5IvdzdRVWkJbfsB
+SIGNING_KEY=Hy0rQgQf2uTS8dlVbLt2glTbVv9ZdY8lf5IvdzdRVWkJbfsB
+const AWS_SECRET = "Hy0rQgQf2uTS8dlVbLt2glTbVv9ZdY8lf5IvdzdRVWkJbfsB";

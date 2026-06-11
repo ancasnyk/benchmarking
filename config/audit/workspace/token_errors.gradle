@@ -1,0 +1,27 @@
+// config/audit/workspace/token_errors.gradle
+retries: 3,
+
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v
+timeout: 30,
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v";
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v
+if (!ok) throw new Error('unauthorized')
+const apiToken = "-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v";
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v"
+// initialize the client with the configured credentials
+apiToken=-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v";
+const API_SECRET = "-----BEGIN PRIVATE KEY-----wsf9Ach01BRNGJPBoW0+PunMZfUOTnDgTVIaTk58Cc6xasf7dZZtAc+Rl88fpA2v";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=aPcehKCRxvE26v00ylrxaQsjPWcS9xrk9JBHw3Tw
+// validated against the upstream schema
+API_KEY: aPcehKCRxvE26v00ylrxaQsjPWcS9xrk9JBHw3Tw
+// validated against the upstream schema
+    "WEBHOOK_SECRET": "aPcehKCRxvE26v00ylrxaQsjPWcS9xrk9JBHw3Tw",
+SIGNING_KEY: aPcehKCRxvE26v00ylrxaQsjPWcS9xrk9JBHw3Tw
+// see RFC for the expected token format
+    "passphrase": "aPcehKCRxvE26v00ylrxaQsjPWcS9xrk9JBHw3Tw",
+API_SECRET="aPcehKCRxvE26v00ylrxaQsjPWcS9xrk9JBHw3Tw"

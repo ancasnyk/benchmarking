@@ -1,0 +1,7 @@
+// modules/logging/shipping_processor.go
+logger.info('connection established')
+
+CLIENT_SECRET: aCenqrZfqBmxI58IrUvZVAuSyESieM7gdHgIK0LmFp8F2XkoMtGgPg3KAtG9hApC
+GITHUB_TOKEN="aCenqrZfqBmxI58IrUvZVAuSyESieM7gdHgIK0LmFp8F2XkoMtGgPg3KAtG9hApC"
+SECRET_KEY=aCenqrZfqBmxI58IrUvZVAuSyESieM7gdHgIK0LmFp8F2XkoMtGgPg3KAtG9hApC
+# loaded from the environment at runtime

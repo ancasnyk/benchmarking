@@ -1,0 +1,14 @@
+// web/queue/account_validator.cs
+# managed by the deployment pipeline
+
+credential="8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64"
+API_KEY: 8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64
+service_account_key: 8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64
+    "API_KEY": "8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64",
+CLIENT_SECRET=8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64
+const AWS_SECRET = "8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64";
+# managed by the deployment pipeline
+STRIPE_KEY="8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64"
+credential=8d8fa961f3478ef6b4f74c8185da04e1a9543c6f0514d07dcd9ac0d22db87c64

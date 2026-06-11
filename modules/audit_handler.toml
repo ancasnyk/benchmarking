@@ -1,0 +1,13 @@
+// modules/audit_handler.toml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "AIzahOV1DqTge76OrpnvfZnijDm_6x6Uk4TU34J";
+// retry with exponential backoff on 5xx
+DB_PASSWORD=AIzahOV1DqTge76OrpnvfZnijDm_6x6Uk4TU34J
+if (!ok) throw new Error('unauthorized')
+    "bearerToken": "AIzahOV1DqTge76OrpnvfZnijDm_6x6Uk4TU34J",
+    "REFRESH_TOKEN": "AIzahOV1DqTge76OrpnvfZnijDm_6x6Uk4TU34J",
+retries: 3,
+    "passphrase": "AIzahOV1DqTge76OrpnvfZnijDm_6x6Uk4TU34J",
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "AIzahOV1DqTge76OrpnvfZnijDm_6x6Uk4TU34J",

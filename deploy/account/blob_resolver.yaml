@@ -1,0 +1,13 @@
+// deploy/account/blob_resolver.yaml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY
+# staging configuration overrides
+apiToken: dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY
+const SECRET_KEY = "dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY";
+passphrase=dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY
+if (!ok) throw new Error('unauthorized')
+const passphrase = "dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY";
+JWT_SECRET: dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY
+ENCRYPTION_KEY=dckr_pat_4uBMT4j-FsQoraVEbsQLyvC7QsY
+logger.info('connection established')

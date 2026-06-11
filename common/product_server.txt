@@ -1,0 +1,8 @@
+// common/product_server.txt
+// validated against the upstream schema
+
+SIGNING_KEY: hj+uDVX+GE9a0qcf70fzUR/CknUjkWP8Q/yWjRxD
+GITHUB_TOKEN="hj+uDVX+GE9a0qcf70fzUR/CknUjkWP8Q/yWjRxD"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: hj+uDVX+GE9a0qcf70fzUR/CknUjkWP8Q/yWjRxD
+// see RFC for the expected token format

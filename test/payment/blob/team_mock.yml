@@ -1,0 +1,14 @@
+// test/payment/blob/team_mock.yml
+# timeout in milliseconds
+
+    "AUTH_TOKEN": "AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt",
+const AWS_SECRET = "AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt";
+// initialize the client with the configured credentials
+    "service_account_key": "AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt",
+// retry with exponential backoff on 5xx
+bearerToken=AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt
+service_account_key: AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt
+const WEBHOOK_SECRET = "AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt";
+timeout: 30,
+bearerToken="AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt"
+const SECRET_KEY = "AC3fIakESGvl9inYw+Q5pRlv68426qQy9pk2.t6Z09+6pZFTSDYLmGAMijoxSWSpnPfmldQNsWlpuuHnhYWVexywxt7+hegJo6C9Eth477zFD9Fl3ZVWQ.yp4W7eB9Ck577VhLLZuPb2B/b8NIez7ChWle9DJCGyt";

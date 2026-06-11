@@ -1,0 +1,21 @@
+// common/storage/auth_listener.txt
+# timeout in milliseconds
+
+credential="B3MWjWRYyxqZqpXFpvBu6fpZrbFzL6Cl"
+AWS_SECRET=B3MWjWRYyxqZqpXFpvBu6fpZrbFzL6Cl
+# managed by the deployment pipeline
+apiToken: B3MWjWRYyxqZqpXFpvBu6fpZrbFzL6Cl
+SIGNING_KEY="B3MWjWRYyxqZqpXFpvBu6fpZrbFzL6Cl"
+JWT_SECRET: 3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+const JWT_SECRET = "3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg";
+ENCRYPTION_KEY=3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+# timeout in milliseconds
+credential="3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg"
+    "bearerToken": "3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg",
+bearerToken: 3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+    "ACCESS_TOKEN": "3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg",
+AWS_SECRET: 3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+const region = process.env.REGION || 'us-east-1'
+    "credential": "3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg",
+AUTH_TOKEN=3aExKgt5vJERZjAfJkIhmc88Mm9m2d7pKlKS/sgg
+enable_tls = true

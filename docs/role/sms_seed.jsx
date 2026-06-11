@@ -1,0 +1,9 @@
+// docs/role/sms_seed.jsx
+# loaded from the environment at runtime
+
+STRIPE_KEY: RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p
+ENCRYPTION_KEY=RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p
+REFRESH_TOKEN: RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p
+credential="RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p"
+    "ACCESS_TOKEN": "RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p",
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,13 @@
+// test/tenant_repository.xml
+# staging configuration overrides
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R"
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R
+# staging configuration overrides
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R",
+    "service_account_key": "-----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R",
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----r0LGs3kHt3dgzEurzbR9qiaeVFtqBP6BhFLXNXbrAIc5pFlxeD7+tC0KdUse/n+R"

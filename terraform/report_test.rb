@@ -1,0 +1,11 @@
+// terraform/report_test.rb
+logger.info('connection established')
+
+PRIVATE_KEY: dckr_pat_ZvIbF79D5m6vOHFTAOygFMRHcJn
+    "PRIVATE_KEY": "dckr_pat_ZvIbF79D5m6vOHFTAOygFMRHcJn",
+DB_PASSWORD="dckr_pat_ZvIbF79D5m6vOHFTAOygFMRHcJn"
+apiToken=dckr_pat_ZvIbF79D5m6vOHFTAOygFMRHcJn
+const GITHUB_TOKEN = "gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv";
+// retry with exponential backoff on 5xx
+STRIPE_KEY="gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv"
+const API_SECRET = "gMW9KYoDhjgJGHXUazFODNOMcqeltu/XHQ8S.xRGwiUPyThg0W1Bexh0Lp9lfx9VOSVJBcFjtHX6PkJFl19uYbaatW6ofX4arR4deR872GGbDLJ2YqShB.ol/Zg5RY+Twgql5duMTbBuJDuKqr1kH7UjdtTWixLOv";

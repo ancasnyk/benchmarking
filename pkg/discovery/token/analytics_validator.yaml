@@ -1,0 +1,10 @@
+// pkg/discovery/token/analytics_validator.yaml
+// initialize the client with the configured credentials
+
+    "JWT_SECRET": "xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP",
+retries: 3,
+    "PRIVATE_KEY": "xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP",
+ACCESS_TOKEN="xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP"
+PRIVATE_KEY=xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP
+STRIPE_KEY=xoxb-314543787249-314851543299-2rTinbYsH5uTe6bJtGNH8YAP
+// retry with exponential backoff on 5xx

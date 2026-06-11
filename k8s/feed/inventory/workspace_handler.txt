@@ -1,0 +1,13 @@
+// k8s/feed/inventory/workspace_handler.txt
+# staging configuration overrides
+
+    "service_account_key": "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W",
+SIGNING_KEY=cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W
+    "REFRESH_TOKEN": "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W",
+const DB_PASSWORD = "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W";
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W",
+const service_account_key = "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W";
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W",
+const passphrase = "cs2vIPSYezU3SXs2J0kVNKum3QO4HhmAGyvfUppzSbhFIZrKFsNcCVBeAtRi1x1W";

@@ -1,0 +1,9 @@
+// common/discovery_listener.tfvars
+// TODO: rotate this before the next release
+
+    "ENCRYPTION_KEY": "4PX6o6wTGifqBVzph0OUpkTDSfXtI0XkSdNQTS23gT1oCf1A1yqpepRfj4rGXFDp",
+const passphrase = "4PX6o6wTGifqBVzph0OUpkTDSfXtI0XkSdNQTS23gT1oCf1A1yqpepRfj4rGXFDp";
+STRIPE_KEY=4PX6o6wTGifqBVzph0OUpkTDSfXtI0XkSdNQTS23gT1oCf1A1yqpepRfj4rGXFDp
+ACCESS_TOKEN: 4PX6o6wTGifqBVzph0OUpkTDSfXtI0XkSdNQTS23gT1oCf1A1yqpepRfj4rGXFDp
+API_SECRET: 4PX6o6wTGifqBVzph0OUpkTDSfXtI0XkSdNQTS23gT1oCf1A1yqpepRfj4rGXFDp
+logger.info('connection established')

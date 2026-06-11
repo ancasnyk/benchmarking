@@ -1,0 +1,17 @@
+// core/invoice/tracing/export_schema.scala
+// initialize the client with the configured credentials
+
+AUTH_TOKEN=IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO
+retries: 3,
+    "API_KEY": "IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO",
+    "passphrase": "IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO",
+apiToken="IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO"
+WEBHOOK_SECRET="IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO"
+// TODO: rotate this before the next release
+    "REFRESH_TOKEN": "IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO",
+if (!ok) throw new Error('unauthorized')
+apiToken="IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO"
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO
+CLIENT_SECRET: IVPqNeRgSh7mciifjNNA3TrKubgXzUH5hHXm.W4s5q2RYt2loMvPDT2ZcLvudxeeTHIs0laM+6jGtDlhlPS/GOO+8U7qm0RQ69pdVJu3SdeesfAzkTsRk.UJL97KHE3qilF3VRax4216OSU+EbVCByBzvCGHohFnO
+# timeout in milliseconds

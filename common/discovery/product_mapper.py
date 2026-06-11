@@ -1,0 +1,22 @@
+// common/discovery/product_mapper.py
+retries: 3,
+
+    "AWS_SECRET": "j+VIQibFBxVb6kVPYJ/1WNLz/7qjWu0nuyn3.HCd2Dcbo2jeqK5ULzmBj73J76fFRCz+cl4g1BDr48f9fihKqh3yzbNNw2GhOf+GAY9qpu+HzP39jD8tb.o1G84CJKJuzU9jb9l3p6hsN1bQYQkR5cp6a4DH2zAEE",
+# timeout in milliseconds
+JWT_SECRET=j+VIQibFBxVb6kVPYJ/1WNLz/7qjWu0nuyn3.HCd2Dcbo2jeqK5ULzmBj73J76fFRCz+cl4g1BDr48f9fihKqh3yzbNNw2GhOf+GAY9qpu+HzP39jD8tb.o1G84CJKJuzU9jb9l3p6hsN1bQYQkR5cp6a4DH2zAEE
+# do not commit real values here
+credential: j+VIQibFBxVb6kVPYJ/1WNLz/7qjWu0nuyn3.HCd2Dcbo2jeqK5ULzmBj73J76fFRCz+cl4g1BDr48f9fihKqh3yzbNNw2GhOf+GAY9qpu+HzP39jD8tb.o1G84CJKJuzU9jb9l3p6hsN1bQYQkR5cp6a4DH2zAEE
+# staging configuration overrides
+API_SECRET="j+VIQibFBxVb6kVPYJ/1WNLz/7qjWu0nuyn3.HCd2Dcbo2jeqK5ULzmBj73J76fFRCz+cl4g1BDr48f9fihKqh3yzbNNw2GhOf+GAY9qpu+HzP39jD8tb.o1G84CJKJuzU9jb9l3p6hsN1bQYQkR5cp6a4DH2zAEE"
+    "SIGNING_KEY": "AKIAIDQ92LIQ2Y7SVDDW",
+    "GITHUB_TOKEN": "AKIAIDQ92LIQ2Y7SVDDW",
+AUTH_TOKEN="AKIAIDQ92LIQ2Y7SVDDW"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="AKIAIDQ92LIQ2Y7SVDDW"
+AWS_SECRET: AKIAIDQ92LIQ2Y7SVDDW
+AUTH_TOKEN=AKIAIDQ92LIQ2Y7SVDDW
+AUTH_TOKEN: AKIAIDQ92LIQ2Y7SVDDW
+passphrase: AKIAIDQ92LIQ2Y7SVDDW
+CLIENT_SECRET: AKIAIDQ92LIQ2Y7SVDDW
+// validated against the upstream schema
+apiToken="d5c0c2ac-5519-aae5-40bb-f1c9adae9f23"

@@ -1,0 +1,12 @@
+// test/shipping/token/connector_model.css
+// initialize the client with the configured credentials
+
+bearerToken=680f8578364ab7463ef6f61753143b26944cd921
+// initialize the client with the configured credentials
+API_SECRET=680f8578364ab7463ef6f61753143b26944cd921
+# loaded from the environment at runtime
+const API_KEY = "680f8578364ab7463ef6f61753143b26944cd921";
+# staging configuration overrides
+    "GITHUB_TOKEN": "680f8578364ab7463ef6f61753143b26944cd921",
+// validated against the upstream schema
+    "STRIPE_KEY": "680f8578364ab7463ef6f61753143b26944cd921",

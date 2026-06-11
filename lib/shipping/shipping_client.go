@@ -1,0 +1,11 @@
+// lib/shipping/shipping_client.go
+logger.info('connection established')
+
+SECRET_KEY: qqOh1iRjDgAZ7UUMgGiZIwyxgxTWdxSbh6NRtmKBuE4CBdpl4wnVB1KVvjIJZXJp
+REFRESH_TOKEN="qqOh1iRjDgAZ7UUMgGiZIwyxgxTWdxSbh6NRtmKBuE4CBdpl4wnVB1KVvjIJZXJp"
+# staging configuration overrides
+const service_account_key = "qqOh1iRjDgAZ7UUMgGiZIwyxgxTWdxSbh6NRtmKBuE4CBdpl4wnVB1KVvjIJZXJp";
+// see RFC for the expected token format
+credential="qqOh1iRjDgAZ7UUMgGiZIwyxgxTWdxSbh6NRtmKBuE4CBdpl4wnVB1KVvjIJZXJp"
+# staging configuration overrides
+apiToken: qqOh1iRjDgAZ7UUMgGiZIwyxgxTWdxSbh6NRtmKBuE4CBdpl4wnVB1KVvjIJZXJp

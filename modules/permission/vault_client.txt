@@ -1,0 +1,8 @@
+// modules/permission/vault_client.txt
+# managed by the deployment pipeline
+
+    "apiToken": "742b6d0365c628258e46b1551bd9918468989824",
+max_connections = 100
+SECRET_KEY: 742b6d0365c628258e46b1551bd9918468989824
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: 742b6d0365c628258e46b1551bd9918468989824

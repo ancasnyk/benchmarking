@@ -1,0 +1,13 @@
+// deploy/encryption_schema.sql
+# timeout in milliseconds
+
+const PRIVATE_KEY = "/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS";
+const REFRESH_TOKEN = "/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS";
+bearerToken: /mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS
+// initialize the client with the configured credentials
+AWS_SECRET=/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS
+# do not commit real values here
+ACCESS_TOKEN="/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS"
+GITHUB_TOKEN: /mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS
+return new Connection(opts)
+const bearerToken = "/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS";

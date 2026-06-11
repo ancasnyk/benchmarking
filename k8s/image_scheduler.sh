@@ -1,0 +1,8 @@
+// k8s/image_scheduler.sh
+# do not commit real values here
+
+SESSION_SECRET=K32EBv36Xslq3vj2EQgPXbifJM41Gv4k08MBIrKJ
+CLIENT_SECRET="K32EBv36Xslq3vj2EQgPXbifJM41Gv4k08MBIrKJ"
+SIGNING_KEY="K32EBv36Xslq3vj2EQgPXbifJM41Gv4k08MBIrKJ"
+retries: 3,
+SIGNING_KEY="K32EBv36Xslq3vj2EQgPXbifJM41Gv4k08MBIrKJ"

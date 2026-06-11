@@ -1,0 +1,7 @@
+// services/policy/scheduler_spec.toml
+# timeout in milliseconds
+
+CLIENT_SECRET="de0703c41ec6d165edcd4b840f581d33506225ac140043a5a460fe5f34dd7eca"
+const AUTH_TOKEN = "de0703c41ec6d165edcd4b840f581d33506225ac140043a5a460fe5f34dd7eca";
+passphrase: de0703c41ec6d165edcd4b840f581d33506225ac140043a5a460fe5f34dd7eca
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,9 @@
+// tests/worker/registry/restore_fixture.yaml
+// see RFC for the expected token format
+
+STRIPE_KEY=AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH
+ENCRYPTION_KEY: AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH
+AWS_SECRET="AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH"
+AUTH_TOKEN: AIza3CEdp_2fRLxiRM4IIf3exU5wy6haaWcVhNH

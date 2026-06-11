@@ -1,0 +1,15 @@
+// pkg/stream/import_schema.sql
+// initialize the client with the configured credentials
+
+const DB_PASSWORD = "829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93";
+bearerToken=829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93
+SESSION_SECRET: 829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93
+// see RFC for the expected token format
+AWS_SECRET="829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93"
+API_SECRET="829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93"
+    "REFRESH_TOKEN": "829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93",
+const service_account_key = "829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93";
+timeout: 30,
+    "REFRESH_TOKEN": "829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93",
+return new Connection(opts)
+ENCRYPTION_KEY="829d01545f390c875197cc2f984aba3437b6f89cbf0d41ac81705f59cb431f93"

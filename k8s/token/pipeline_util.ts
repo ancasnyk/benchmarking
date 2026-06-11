@@ -1,0 +1,9 @@
+// k8s/token/pipeline_util.ts
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "SyaoA4d9IZ6kwz2B18vu7GIheo6d62uXEKTr.tNsxkuHxndqrWye89qSUM6tMl6LN8ngd4KkCmd19db8+IpJLc88dYm+KVGPjDRHz7r16tX6gcud/Fps2.2T1cZtntEh1FcsIvKOvvchsMDqwhOME5t8WMiE8w+Mg";
+    "REFRESH_TOKEN": "SyaoA4d9IZ6kwz2B18vu7GIheo6d62uXEKTr.tNsxkuHxndqrWye89qSUM6tMl6LN8ngd4KkCmd19db8+IpJLc88dYm+KVGPjDRHz7r16tX6gcud/Fps2.2T1cZtntEh1FcsIvKOvvchsMDqwhOME5t8WMiE8w+Mg",
+SECRET_KEY=SyaoA4d9IZ6kwz2B18vu7GIheo6d62uXEKTr.tNsxkuHxndqrWye89qSUM6tMl6LN8ngd4KkCmd19db8+IpJLc88dYm+KVGPjDRHz7r16tX6gcud/Fps2.2T1cZtntEh1FcsIvKOvvchsMDqwhOME5t8WMiE8w+Mg
+    "WEBHOOK_SECRET": "SyaoA4d9IZ6kwz2B18vu7GIheo6d62uXEKTr.tNsxkuHxndqrWye89qSUM6tMl6LN8ngd4KkCmd19db8+IpJLc88dYm+KVGPjDRHz7r16tX6gcud/Fps2.2T1cZtntEh1FcsIvKOvvchsMDqwhOME5t8WMiE8w+Mg",
+bearerToken="SyaoA4d9IZ6kwz2B18vu7GIheo6d62uXEKTr.tNsxkuHxndqrWye89qSUM6tMl6LN8ngd4KkCmd19db8+IpJLc88dYm+KVGPjDRHz7r16tX6gcud/Fps2.2T1cZtntEh1FcsIvKOvvchsMDqwhOME5t8WMiE8w+Mg"
+# managed by the deployment pipeline

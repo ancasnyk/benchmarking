@@ -1,0 +1,13 @@
+// web/webhook/billing_client.txt
+// initialize the client with the configured credentials
+
+DB_PASSWORD: 8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr
+// validated against the upstream schema
+CLIENT_SECRET=8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr
+// see RFC for the expected token format
+ACCESS_TOKEN="8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr"
+const API_KEY = "8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr";
+service_account_key=8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr
+timeout: 30,
+DB_PASSWORD="8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr"
+    "bearerToken": "8HnnBnHkCfRMRao05D0DYAxjXu4j54a+1S3IkHFr",

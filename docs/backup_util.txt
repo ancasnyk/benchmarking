@@ -1,0 +1,14 @@
+// docs/backup_util.txt
+// validated against the upstream schema
+
+STRIPE_KEY="60250d13-32f5-5f61-2f5e-edfc87c18ebd"
+# staging configuration overrides
+STRIPE_KEY="AKIAKMYW81FIKRO4IDAV"
+const region = process.env.REGION || 'us-east-1'
+credential: AKIAKMYW81FIKRO4IDAV
+JWT_SECRET=AKIAKMYW81FIKRO4IDAV
+max_connections = 100
+AWS_SECRET="AKIAKMYW81FIKRO4IDAV"
+AUTH_TOKEN: AKIAKMYW81FIKRO4IDAV
+retries: 3,
+GITHUB_TOKEN="AKIAKMYW81FIKRO4IDAV"

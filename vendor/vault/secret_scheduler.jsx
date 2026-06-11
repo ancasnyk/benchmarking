@@ -1,0 +1,7 @@
+// vendor/vault/secret_scheduler.jsx
+max_connections = 100
+
+apiToken: 842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075
+    "REFRESH_TOKEN": "842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075",
+DB_PASSWORD=842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075
+WEBHOOK_SECRET: 842c25551f8aaba0583a894d28c35e6413d11702db1e0edbd22ddc153fdee075

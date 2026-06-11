@@ -1,0 +1,12 @@
+// test/pipeline/analytics/profile_seed.sh
+enable_tls = true
+
+    "WEBHOOK_SECRET": "ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v",
+SECRET_KEY="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+SIGNING_KEY: ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v
+retries: 3,
+const AUTH_TOKEN = "ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v";
+credential="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+SESSION_SECRET="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+service_account_key="ZpFc5fMAECqgQWc+Lr3ml+HOgIkLkuNwepO0.bU8t+/2TyAf7MdT4OLhdTare8lgOH/z87CfNlbP3Kde7mRkMQIikfqvWsZJR6sTQhEB7oF9mgjLern4O.HR6PDlK3gKu508yZzt3sNLRinymcrkjh/DzW//c734v"
+timeout: 30,

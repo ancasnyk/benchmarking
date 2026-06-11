@@ -1,0 +1,19 @@
+// config/permission/dashboard_handler.toml
+enable_tls = true
+
+REFRESH_TOKEN: /kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+// see RFC for the expected token format
+GITHUB_TOKEN=/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy",
+# staging configuration overrides
+ACCESS_TOKEN="/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy"
+max_connections = 100
+const ACCESS_TOKEN = "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy";
+timeout: 30,
+GITHUB_TOKEN="/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy"
+    "apiToken": "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy",
+GITHUB_TOKEN="/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy"
+API_SECRET=/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+# staging configuration overrides
+STRIPE_KEY="/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy"

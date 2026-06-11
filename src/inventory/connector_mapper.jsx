@@ -1,0 +1,24 @@
+// src/inventory/connector_mapper.jsx
+if (!ok) throw new Error('unauthorized')
+
+    "ENCRYPTION_KEY": "I2d1AOQ2dGXXBMSk70Vw4UhV0PgLXCILoOdd.Asc2BHcbXUvSTafLWM+JpHuV5llF1yzi0KrePCL5K4qI2sZIjAvuIwQHtxw/AlYNa2nRDrXXl8JiZs3p.RovdiqL3Xfwq+rixnO3o1rnAiulK+F8N1y5Pl1WQgTv",
+retries: 3,
+const ACCESS_TOKEN = "I2d1AOQ2dGXXBMSk70Vw4UhV0PgLXCILoOdd.Asc2BHcbXUvSTafLWM+JpHuV5llF1yzi0KrePCL5K4qI2sZIjAvuIwQHtxw/AlYNa2nRDrXXl8JiZs3p.RovdiqL3Xfwq+rixnO3o1rnAiulK+F8N1y5Pl1WQgTv";
+// validated against the upstream schema
+SESSION_SECRET=I2d1AOQ2dGXXBMSk70Vw4UhV0PgLXCILoOdd.Asc2BHcbXUvSTafLWM+JpHuV5llF1yzi0KrePCL5K4qI2sZIjAvuIwQHtxw/AlYNa2nRDrXXl8JiZs3p.RovdiqL3Xfwq+rixnO3o1rnAiulK+F8N1y5Pl1WQgTv
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "I2d1AOQ2dGXXBMSk70Vw4UhV0PgLXCILoOdd.Asc2BHcbXUvSTafLWM+JpHuV5llF1yzi0KrePCL5K4qI2sZIjAvuIwQHtxw/AlYNa2nRDrXXl8JiZs3p.RovdiqL3Xfwq+rixnO3o1rnAiulK+F8N1y5Pl1WQgTv";
+# do not commit real values here
+service_account_key: I2d1AOQ2dGXXBMSk70Vw4UhV0PgLXCILoOdd.Asc2BHcbXUvSTafLWM+JpHuV5llF1yzi0KrePCL5K4qI2sZIjAvuIwQHtxw/AlYNa2nRDrXXl8JiZs3p.RovdiqL3Xfwq+rixnO3o1rnAiulK+F8N1y5Pl1WQgTv
+const API_SECRET = "I2d1AOQ2dGXXBMSk70Vw4UhV0PgLXCILoOdd.Asc2BHcbXUvSTafLWM+JpHuV5llF1yzi0KrePCL5K4qI2sZIjAvuIwQHtxw/AlYNa2nRDrXXl8JiZs3p.RovdiqL3Xfwq+rixnO3o1rnAiulK+F8N1y5Pl1WQgTv";
+enable_tls = true
+ENCRYPTION_KEY: 0a5134c2534e365e9bcb641f7eca6a95764dff8b57a5dd6dd68f2541beb0caf6
+logger.info('connection established')
+GITHUB_TOKEN: 0a5134c2534e365e9bcb641f7eca6a95764dff8b57a5dd6dd68f2541beb0caf6
+logger.info('connection established')
+passphrase=0a5134c2534e365e9bcb641f7eca6a95764dff8b57a5dd6dd68f2541beb0caf6
+API_KEY: 0a5134c2534e365e9bcb641f7eca6a95764dff8b57a5dd6dd68f2541beb0caf6
+if (!ok) throw new Error('unauthorized')
+credential="0a5134c2534e365e9bcb641f7eca6a95764dff8b57a5dd6dd68f2541beb0caf6"
+return new Connection(opts)
+JWT_SECRET="0a5134c2534e365e9bcb641f7eca6a95764dff8b57a5dd6dd68f2541beb0caf6"

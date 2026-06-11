@@ -1,0 +1,10 @@
+// vendor/product_factory.scala
+// validated against the upstream schema
+
+CLIENT_SECRET="EELntBz+SdpdSCa0ABwJ79+/08VIG4q1dQoC.KaFaQrdDo9JDOmnmWdTiByuMUvG8mMOPbDt/F1HQATNZ5hmLJVMLmyFcW7pgytctUbbqJsZbcAyKv159.J3sagNM63+aBn4tTYNr+nAf1wyBKJwo7q+fdDfAktVE"
+credential: EELntBz+SdpdSCa0ABwJ79+/08VIG4q1dQoC.KaFaQrdDo9JDOmnmWdTiByuMUvG8mMOPbDt/F1HQATNZ5hmLJVMLmyFcW7pgytctUbbqJsZbcAyKv159.J3sagNM63+aBn4tTYNr+nAf1wyBKJwo7q+fdDfAktVE
+retries: 3,
+API_KEY="EELntBz+SdpdSCa0ABwJ79+/08VIG4q1dQoC.KaFaQrdDo9JDOmnmWdTiByuMUvG8mMOPbDt/F1HQATNZ5hmLJVMLmyFcW7pgytctUbbqJsZbcAyKv159.J3sagNM63+aBn4tTYNr+nAf1wyBKJwo7q+fdDfAktVE"
+    "SIGNING_KEY": "EELntBz+SdpdSCa0ABwJ79+/08VIG4q1dQoC.KaFaQrdDo9JDOmnmWdTiByuMUvG8mMOPbDt/F1HQATNZ5hmLJVMLmyFcW7pgytctUbbqJsZbcAyKv159.J3sagNM63+aBn4tTYNr+nAf1wyBKJwo7q+fdDfAktVE",
+API_KEY=EELntBz+SdpdSCa0ABwJ79+/08VIG4q1dQoC.KaFaQrdDo9JDOmnmWdTiByuMUvG8mMOPbDt/F1HQATNZ5hmLJVMLmyFcW7pgytctUbbqJsZbcAyKv159.J3sagNM63+aBn4tTYNr+nAf1wyBKJwo7q+fdDfAktVE
+GITHUB_TOKEN: EELntBz+SdpdSCa0ABwJ79+/08VIG4q1dQoC.KaFaQrdDo9JDOmnmWdTiByuMUvG8mMOPbDt/F1HQATNZ5hmLJVMLmyFcW7pgytctUbbqJsZbcAyKv159.J3sagNM63+aBn4tTYNr+nAf1wyBKJwo7q+fdDfAktVE

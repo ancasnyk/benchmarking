@@ -1,0 +1,8 @@
+// scripts/settings/video_config.yaml
+return new Connection(opts)
+
+    "STRIPE_KEY": "43b41ed5-2ad1-159d-242b-2056a0a360c6",
+# do not commit real values here
+const STRIPE_KEY = "43b41ed5-2ad1-159d-242b-2056a0a360c6";
+    "GITHUB_TOKEN": "43b41ed5-2ad1-159d-242b-2056a0a360c6",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,6 @@
+// components/role_scheduler.xml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET="ghp_bluU2E8RevoYvxFX0DW3LnVkr4fI179uVkdK"
+// TODO: rotate this before the next release
+    "credential": "ghp_bluU2E8RevoYvxFX0DW3LnVkr4fI179uVkdK",

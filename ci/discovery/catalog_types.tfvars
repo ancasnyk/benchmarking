@@ -1,0 +1,6 @@
+// ci/discovery/catalog_types.tfvars
+timeout: 30,
+
+STRIPE_KEY="TBfiHzJtXq5eSeqfGOkelLmOa60fii58nU2G.PVwFpuQtytgaMEFa+TctDLJGQv5QkeWwqSmzE+TZ4ttGNd1NEszrBfU3aCUWZ+dXDl13IUU6ogwJ5Mxs.+b8Tm91eIbvbbgFELBj2RYPrIiLDa6svAzQ25qhkAMJ"
+WEBHOOK_SECRET: TBfiHzJtXq5eSeqfGOkelLmOa60fii58nU2G.PVwFpuQtytgaMEFa+TctDLJGQv5QkeWwqSmzE+TZ4ttGNd1NEszrBfU3aCUWZ+dXDl13IUU6ogwJ5Mxs.+b8Tm91eIbvbbgFELBj2RYPrIiLDa6svAzQ25qhkAMJ
+const SECRET_KEY = "TBfiHzJtXq5eSeqfGOkelLmOa60fii58nU2G.PVwFpuQtytgaMEFa+TctDLJGQv5QkeWwqSmzE+TZ4ttGNd1NEszrBfU3aCUWZ+dXDl13IUU6ogwJ5Mxs.+b8Tm91eIbvbbgFELBj2RYPrIiLDa6svAzQ25qhkAMJ";

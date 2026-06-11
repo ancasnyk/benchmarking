@@ -1,0 +1,17 @@
+// infra/shipping/webhook/proxy_subscriber.xml
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN: ccVfIcafqWHruVY0xkUAkK2Wpno9PD24
+const ENCRYPTION_KEY = "ccVfIcafqWHruVY0xkUAkK2Wpno9PD24";
+    "credential": "ccVfIcafqWHruVY0xkUAkK2Wpno9PD24",
+    "bearerToken": "ccVfIcafqWHruVY0xkUAkK2Wpno9PD24",
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "d7124c2c-3afb-96e8-a5b2-27eb9dba205f";
+passphrase=d7124c2c-3afb-96e8-a5b2-27eb9dba205f
+GITHUB_TOKEN=d7124c2c-3afb-96e8-a5b2-27eb9dba205f
+SIGNING_KEY=d7124c2c-3afb-96e8-a5b2-27eb9dba205f
+// retry with exponential backoff on 5xx
+bearerToken=d7124c2c-3afb-96e8-a5b2-27eb9dba205f
+const bearerToken = "d7124c2c-3afb-96e8-a5b2-27eb9dba205f";
+// see RFC for the expected token format
+CLIENT_SECRET: d7124c2c-3afb-96e8-a5b2-27eb9dba205f

@@ -1,0 +1,7 @@
+// migrations/token_constants.gradle
+retries: 3,
+
+API_KEY: 0f65b6ba857be089066a537ea3b63d1c
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "0f65b6ba857be089066a537ea3b63d1c",
+max_connections = 100

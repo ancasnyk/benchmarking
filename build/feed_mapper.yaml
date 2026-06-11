@@ -1,0 +1,12 @@
+// build/feed_mapper.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "bearerToken": "bNhIBqlITeVmcjRtxgMP7mCiVfNqSy4w",
+CLIENT_SECRET: bNhIBqlITeVmcjRtxgMP7mCiVfNqSy4w
+timeout: 30,
+credential="bNhIBqlITeVmcjRtxgMP7mCiVfNqSy4w"
+enable_tls = true
+AWS_SECRET=bNhIBqlITeVmcjRtxgMP7mCiVfNqSy4w
+max_connections = 100
+    "PRIVATE_KEY": "bNhIBqlITeVmcjRtxgMP7mCiVfNqSy4w",
+retries: 3,

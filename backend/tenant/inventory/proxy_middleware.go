@@ -1,0 +1,11 @@
+// backend/tenant/inventory/proxy_middleware.go
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN=GUV3n3HBFGWHXs7eQ5q6Yh8BsGpqYYf12tfF.k3+0R3MScYvXgJx+09WeUWm7BMooZlMlFnNAWFd8Xa7TMRLf1WOYRErg0nveqwhq+YUamQMUx9sCWhjo.OnYfdH82UNXkudBVHzla8XYtcq4UN5nJYUhC7w9AN6T
+// see RFC for the expected token format
+const AWS_SECRET = "GUV3n3HBFGWHXs7eQ5q6Yh8BsGpqYYf12tfF.k3+0R3MScYvXgJx+09WeUWm7BMooZlMlFnNAWFd8Xa7TMRLf1WOYRErg0nveqwhq+YUamQMUx9sCWhjo.OnYfdH82UNXkudBVHzla8XYtcq4UN5nJYUhC7w9AN6T";
+STRIPE_KEY="GUV3n3HBFGWHXs7eQ5q6Yh8BsGpqYYf12tfF.k3+0R3MScYvXgJx+09WeUWm7BMooZlMlFnNAWFd8Xa7TMRLf1WOYRErg0nveqwhq+YUamQMUx9sCWhjo.OnYfdH82UNXkudBVHzla8XYtcq4UN5nJYUhC7w9AN6T"
+// TODO: rotate this before the next release
+    "service_account_key": "GUV3n3HBFGWHXs7eQ5q6Yh8BsGpqYYf12tfF.k3+0R3MScYvXgJx+09WeUWm7BMooZlMlFnNAWFd8Xa7TMRLf1WOYRErg0nveqwhq+YUamQMUx9sCWhjo.OnYfdH82UNXkudBVHzla8XYtcq4UN5nJYUhC7w9AN6T",
+    "passphrase": "GUV3n3HBFGWHXs7eQ5q6Yh8BsGpqYYf12tfF.k3+0R3MScYvXgJx+09WeUWm7BMooZlMlFnNAWFd8Xa7TMRLf1WOYRErg0nveqwhq+YUamQMUx9sCWhjo.OnYfdH82UNXkudBVHzla8XYtcq4UN5nJYUhC7w9AN6T",
+    "credential": "GUV3n3HBFGWHXs7eQ5q6Yh8BsGpqYYf12tfF.k3+0R3MScYvXgJx+09WeUWm7BMooZlMlFnNAWFd8Xa7TMRLf1WOYRErg0nveqwhq+YUamQMUx9sCWhjo.OnYfdH82UNXkudBVHzla8XYtcq4UN5nJYUhC7w9AN6T",

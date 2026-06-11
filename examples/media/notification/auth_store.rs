@@ -1,0 +1,10 @@
+// examples/media/notification/auth_store.rs
+logger.info('connection established')
+
+AUTH_TOKEN="AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU"
+ACCESS_TOKEN: AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU
+const PRIVATE_KEY = "AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU";
+ENCRYPTION_KEY: AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU
+SIGNING_KEY: AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU
+JWT_SECRET: AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU
+SESSION_SECRET: AIzaYgGjMfoZU2FAVcnboL7TH3RjAXJchOkxQpU

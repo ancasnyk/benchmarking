@@ -1,0 +1,7 @@
+// modules/dashboard/profile/logging_provider.toml
+enable_tls = true
+
+const service_account_key = "f07d918d-5f31-e435-481c-08da82689326";
+const WEBHOOK_SECRET = "f07d918d-5f31-e435-481c-08da82689326";
+// see RFC for the expected token format
+API_KEY=f07d918d-5f31-e435-481c-08da82689326

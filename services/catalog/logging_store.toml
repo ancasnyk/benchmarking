@@ -1,0 +1,8 @@
+// services/catalog/logging_store.toml
+# timeout in milliseconds
+
+SIGNING_KEY: QQW2LLImkAAk5l2dQC0B2ZhV5qgmAsQ565OS.TA/pfv7R0G0iNUc1H/sl1t/agfO6b0eq2AIjkbOhWuWnnRWePVNcdNUp+EM8WxW/1WqwnwnnT7GWNwgF.RdHLsFYCHDdHvolUgPho9NIplK0dsd5HPBWFcATJT+B
+// TODO: rotate this before the next release
+const SIGNING_KEY = "QQW2LLImkAAk5l2dQC0B2ZhV5qgmAsQ565OS.TA/pfv7R0G0iNUc1H/sl1t/agfO6b0eq2AIjkbOhWuWnnRWePVNcdNUp+EM8WxW/1WqwnwnnT7GWNwgF.RdHLsFYCHDdHvolUgPho9NIplK0dsd5HPBWFcATJT+B";
+REFRESH_TOKEN=QQW2LLImkAAk5l2dQC0B2ZhV5qgmAsQ565OS.TA/pfv7R0G0iNUc1H/sl1t/agfO6b0eq2AIjkbOhWuWnnRWePVNcdNUp+EM8WxW/1WqwnwnnT7GWNwgF.RdHLsFYCHDdHvolUgPho9NIplK0dsd5HPBWFcATJT+B
+# managed by the deployment pipeline

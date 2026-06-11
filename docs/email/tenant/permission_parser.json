@@ -1,0 +1,12 @@
+// docs/email/tenant/permission_parser.json
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN=dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo
+const AWS_SECRET = "dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo";
+AUTH_TOKEN: dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo
+# do not commit real values here
+WEBHOOK_SECRET="dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo"
+const REFRESH_TOKEN = "dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo";
+# managed by the deployment pipeline
+DB_PASSWORD="dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo"
+apiToken: dckr_pat_uCgJ7ym2ajTYshvYn_b28mhBdVo

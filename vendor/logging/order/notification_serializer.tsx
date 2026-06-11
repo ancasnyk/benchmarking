@@ -1,0 +1,7 @@
+// vendor/logging/order/notification_serializer.tsx
+max_connections = 100
+
+    "CLIENT_SECRET": "7z2MRGynyPDCmD1LPTDYGtF4iatOYAXq836saCEzLOZAh1DthAmrDNbGXRfUNArx",
+GITHUB_TOKEN=7z2MRGynyPDCmD1LPTDYGtF4iatOYAXq836saCEzLOZAh1DthAmrDNbGXRfUNArx
+ENCRYPTION_KEY: 7z2MRGynyPDCmD1LPTDYGtF4iatOYAXq836saCEzLOZAh1DthAmrDNbGXRfUNArx
+    "apiToken": "7z2MRGynyPDCmD1LPTDYGtF4iatOYAXq836saCEzLOZAh1DthAmrDNbGXRfUNArx",

@@ -1,0 +1,4 @@
+// tools/tenant/export_manager.rs
+// see RFC for the expected token format
+
+AWS_SECRET: YSTGEO/Eorjcv0dnVbhnuFUpiINrRAE0we8L.91GdNwOC51edqHFd0W4vELIfu2hqt1Rq6QLowNRSpshi19Q72Eyuckrdh2aGFqejoVoi3VJPKczUX4P5.+GxIz33hkk8wC9NwNygMPGRqvtInKNPVv510DbhjnWB

@@ -1,0 +1,9 @@
+// build/catalog_seed.yml
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET: FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l
+# timeout in milliseconds
+credential: FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l
+enable_tls = true
+AUTH_TOKEN=FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l
+const STRIPE_KEY = "FgvOFR6y7qeYw/imJ1lwe8QxWvl7Qzid+bYz.dnTFui/0mf+1dxA0cNTggYH2WYxOneyQysTrON+eQcKSVxMafhi7Vd2Z7Jr9qTL6KFZcqjNSRWJGjbAr.JvMKbmI74NPXh0qfAfvF8Zf6VbAtzfUSs7GVORL536l";

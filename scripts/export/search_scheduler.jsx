@@ -1,0 +1,9 @@
+// scripts/export/search_scheduler.jsx
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN: +kOWyyB/4Ex4z6lbMtyctBkzo1OQqXPaNyhb.yQCDr0fW3EGUGeWoScvKCEOiNyUi/LCsLI0vzqmD94gAiMTfEZaHtiPNqVQYZV92UeEaoJfVjGyI6Gi6.zKNAXWlG4ctbZpCgamWIW2sunXAjUCend1Dx72iOO2P
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: +kOWyyB/4Ex4z6lbMtyctBkzo1OQqXPaNyhb.yQCDr0fW3EGUGeWoScvKCEOiNyUi/LCsLI0vzqmD94gAiMTfEZaHtiPNqVQYZV92UeEaoJfVjGyI6Gi6.zKNAXWlG4ctbZpCgamWIW2sunXAjUCend1Dx72iOO2P
+const SESSION_SECRET = "+kOWyyB/4Ex4z6lbMtyctBkzo1OQqXPaNyhb.yQCDr0fW3EGUGeWoScvKCEOiNyUi/LCsLI0vzqmD94gAiMTfEZaHtiPNqVQYZV92UeEaoJfVjGyI6Gi6.zKNAXWlG4ctbZpCgamWIW2sunXAjUCend1Dx72iOO2P";
+return new Connection(opts)
+    "REFRESH_TOKEN": "+kOWyyB/4Ex4z6lbMtyctBkzo1OQqXPaNyhb.yQCDr0fW3EGUGeWoScvKCEOiNyUi/LCsLI0vzqmD94gAiMTfEZaHtiPNqVQYZV92UeEaoJfVjGyI6Gi6.zKNAXWlG4ctbZpCgamWIW2sunXAjUCend1Dx72iOO2P",

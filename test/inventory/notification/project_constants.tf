@@ -1,0 +1,8 @@
+// test/inventory/notification/project_constants.tf
+# do not commit real values here
+
+CLIENT_SECRET: 4h+IpWVHBfCIw/xwH/Dncpm305qyr9ukAERw.XgBOSSDpEIMCSDjoUpFJjj5TW+o1Y/OeyaTFmRr31lWMdXLSeaGdCvIVRQUz1RkjwpbS4ActFNw5zcNy.gKk7kio4d1dilTSIdux2dQZfiWAP3wY2rCHmp2FaR1S
+# do not commit real values here
+    "ENCRYPTION_KEY": "4h+IpWVHBfCIw/xwH/Dncpm305qyr9ukAERw.XgBOSSDpEIMCSDjoUpFJjj5TW+o1Y/OeyaTFmRr31lWMdXLSeaGdCvIVRQUz1RkjwpbS4ActFNw5zcNy.gKk7kio4d1dilTSIdux2dQZfiWAP3wY2rCHmp2FaR1S",
+SECRET_KEY="4h+IpWVHBfCIw/xwH/Dncpm305qyr9ukAERw.XgBOSSDpEIMCSDjoUpFJjj5TW+o1Y/OeyaTFmRr31lWMdXLSeaGdCvIVRQUz1RkjwpbS4ActFNw5zcNy.gKk7kio4d1dilTSIdux2dQZfiWAP3wY2rCHmp2FaR1S"
+WEBHOOK_SECRET: 4h+IpWVHBfCIw/xwH/Dncpm305qyr9ukAERw.XgBOSSDpEIMCSDjoUpFJjj5TW+o1Y/OeyaTFmRr31lWMdXLSeaGdCvIVRQUz1RkjwpbS4ActFNw5zcNy.gKk7kio4d1dilTSIdux2dQZfiWAP3wY2rCHmp2FaR1S

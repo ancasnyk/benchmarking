@@ -1,0 +1,19 @@
+// k8s/integration/notification/notification_dto.cs
+enable_tls = true
+
+    "API_KEY": "xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e",
+timeout: 30,
+apiToken="xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e"
+passphrase: xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e
+timeout: 30,
+GITHUB_TOKEN=xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e
+API_SECRET="xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e"
+# timeout in milliseconds
+AWS_SECRET="xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e"
+// retry with exponential backoff on 5xx
+DB_PASSWORD="xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e"
+const AWS_SECRET = "xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e";
+# managed by the deployment pipeline
+API_SECRET=xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e
+enable_tls = true
+CLIENT_SECRET: xoxb-106025966945-316399289137-y3YXrqt6Qi7gdIa6F04WF35e

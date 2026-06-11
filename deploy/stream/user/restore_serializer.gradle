@@ -1,0 +1,6 @@
+// deploy/stream/user/restore_serializer.gradle
+// TODO: rotate this before the next release
+
+DB_PASSWORD="dckr_pat_fG0-3yBuCJjJVWt34UPv8C3tm0-"
+const bearerToken = "dckr_pat_fG0-3yBuCJjJVWt34UPv8C3tm0-";
+// retry with exponential backoff on 5xx

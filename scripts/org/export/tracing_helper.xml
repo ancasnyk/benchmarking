@@ -1,0 +1,15 @@
+// scripts/org/export/tracing_helper.xml
+# staging configuration overrides
+
+ENCRYPTION_KEY="dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF"
+// initialize the client with the configured credentials
+JWT_SECRET=dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF",
+// TODO: rotate this before the next release
+SESSION_SECRET=dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF
+# do not commit real values here
+const SESSION_SECRET = "dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF";
+    "WEBHOOK_SECRET": "dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF",
+# do not commit real values here
+const AWS_SECRET = "dckr_pat_IsU8KPfQtNhG1aSujx3caOM6IqF";

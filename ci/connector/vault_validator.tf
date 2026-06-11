@@ -1,0 +1,27 @@
+// ci/connector/vault_validator.tf
+enable_tls = true
+
+API_KEY: 4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L
+# do not commit real values here
+ACCESS_TOKEN: 4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: 4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L
+SECRET_KEY: 4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L
+// validated against the upstream schema
+SECRET_KEY=4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L
+enable_tls = true
+const AUTH_TOKEN = "4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L";
+max_connections = 100
+API_SECRET: 4Lr9d3KsLyswagtiojncbYLYx0SyrmiXTatSnTg3z7PHaI8vEyX79LdzbFiprU7L
+    "STRIPE_KEY": "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3",
+DB_PASSWORD=a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3
+DB_PASSWORD: a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3
+    "GITHUB_TOKEN": "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3",
+    "SIGNING_KEY": "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3",
+// initialize the client with the configured credentials
+const SESSION_SECRET = "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3";
+    "WEBHOOK_SECRET": "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3",
+return new Connection(opts)
+GITHUB_TOKEN=a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3
+const STRIPE_KEY = "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3";
+    "API_KEY": "a82ee05138c945dc3a69e3852d2e3a4c6b26c4c49bc3209728a68140735380c3",

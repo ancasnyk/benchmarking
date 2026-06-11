@@ -1,0 +1,13 @@
+// deploy/search/billing/settings_handler.json
+if (!ok) throw new Error('unauthorized')
+
+    "DB_PASSWORD": "3d5f5208-fa00-a3fb-1068-713ec726cc3e",
+    "SIGNING_KEY": "3d5f5208-fa00-a3fb-1068-713ec726cc3e",
+const service_account_key = "3d5f5208-fa00-a3fb-1068-713ec726cc3e";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=3d5f5208-fa00-a3fb-1068-713ec726cc3e
+    "DB_PASSWORD": "3d5f5208-fa00-a3fb-1068-713ec726cc3e",
+return new Connection(opts)
+apiToken: 3d5f5208-fa00-a3fb-1068-713ec726cc3e
+SECRET_KEY="3d5f5208-fa00-a3fb-1068-713ec726cc3e"
+// TODO: rotate this before the next release

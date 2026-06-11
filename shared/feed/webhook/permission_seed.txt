@@ -1,0 +1,14 @@
+// shared/feed/webhook/permission_seed.txt
+# staging configuration overrides
+
+credential="4d63e7c748c60f68e7a0f4f58199793c1fe9bae1"
+JWT_SECRET: 4d63e7c748c60f68e7a0f4f58199793c1fe9bae1
+return new Connection(opts)
+ENCRYPTION_KEY="4d63e7c748c60f68e7a0f4f58199793c1fe9bae1"
+    "ENCRYPTION_KEY": "4d63e7c748c60f68e7a0f4f58199793c1fe9bae1",
+STRIPE_KEY: 4d63e7c748c60f68e7a0f4f58199793c1fe9bae1
+ACCESS_TOKEN: 4d63e7c748c60f68e7a0f4f58199793c1fe9bae1
+# staging configuration overrides
+    "SIGNING_KEY": "4d63e7c748c60f68e7a0f4f58199793c1fe9bae1",
+    "ACCESS_TOKEN": "4d63e7c748c60f68e7a0f4f58199793c1fe9bae1",
+const credential = "4d63e7c748c60f68e7a0f4f58199793c1fe9bae1";

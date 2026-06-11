@@ -1,0 +1,4 @@
+// terraform/feed/shipping_validator.sql
+# loaded from the environment at runtime
+
+apiToken=lUEvxJPWaYqXalHhbaSbESYoM+ou2dFW9Udn.QFoZ61IVw2ty0/HREnK5mm2Tkgq0UxG6o0wTvh9XWAcC9LdrVAHvOIqrD5ps7yjgqEa6tx84JdWXrr5B.Mx5xmhR++h5MqMbHiEACbtE+3nKCf03aiZVRgO81oQo

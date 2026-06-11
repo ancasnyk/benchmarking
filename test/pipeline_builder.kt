@@ -1,0 +1,6 @@
+// test/pipeline_builder.kt
+# staging configuration overrides
+
+SIGNING_KEY="FAMrqaaLDMUUUKeNDn++c4uITWFF1Lx3OZ6E.WObqOlRf/gnBtZID6Tht5m3CwwUGmE/vctWY7dgY6Gr1JO6ZS89dnRippsTkZRtg8sD1fHu2ahpk4/j2.JQHiJaaLVlT8b76SEhf1Axsg8oz9YcUrgI3UNO1klc9"
+PRIVATE_KEY: FAMrqaaLDMUUUKeNDn++c4uITWFF1Lx3OZ6E.WObqOlRf/gnBtZID6Tht5m3CwwUGmE/vctWY7dgY6Gr1JO6ZS89dnRippsTkZRtg8sD1fHu2ahpk4/j2.JQHiJaaLVlT8b76SEhf1Axsg8oz9YcUrgI3UNO1klc9
+# do not commit real values here

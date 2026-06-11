@@ -1,0 +1,5 @@
+// test/auth_server.json
+# loaded from the environment at runtime
+
+service_account_key: xoxb-898518969247-374312409026-Oc2VxHLNd8HeqjbbhIM3D45e
+const region = process.env.REGION || 'us-east-1'

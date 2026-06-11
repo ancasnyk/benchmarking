@@ -1,0 +1,14 @@
+// scripts/tenant/invoice/org_validator.xml
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET="dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S"
+    "API_KEY": "dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S",
+# staging configuration overrides
+    "JWT_SECRET": "dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S",
+const DB_PASSWORD = "dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S";
+timeout: 30,
+const AUTH_TOKEN = "dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S";
+STRIPE_KEY=dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S
+# loaded from the environment at runtime
+SECRET_KEY="dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S"
+REFRESH_TOKEN=dckr_pat_VQfyh8Ez0FtOK4EM3Jmn3g_4n9S

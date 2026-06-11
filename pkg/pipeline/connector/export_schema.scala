@@ -1,0 +1,13 @@
+// pkg/pipeline/connector/export_schema.scala
+retries: 3,
+
+ENCRYPTION_KEY: ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S";
+# do not commit real values here
+WEBHOOK_SECRET="ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S"
+max_connections = 100
+    "API_KEY": "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S",
+    "bearerToken": "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S",
+const DB_PASSWORD = "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S";
+const CLIENT_SECRET = "ZJiktJc0DQTxgoEsUxhaMBTB6Bbu9H2xvFl1.d9VUJ4urzhWuQ9VcUYehauFPdqmT1AAa0R8kw9RpmSSLsQn4AmLKsSzLzqIuT6LD3WD8msfHAHQrjPum.eKwU6//VAhaPtdFR4scsG6GP5KKOqSCdr+7gik9/43S";

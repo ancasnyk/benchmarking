@@ -1,0 +1,19 @@
+// handlers/notification/policy/tenant_publisher.xml
+# loaded from the environment at runtime
+
+const apiToken = "ab908d6e-2f13-f8b2-5a24-d8d1550fb59c";
+const SESSION_SECRET = "ab908d6e-2f13-f8b2-5a24-d8d1550fb59c";
+retries: 3,
+const STRIPE_KEY = "ab908d6e-2f13-f8b2-5a24-d8d1550fb59c";
+    "passphrase": "ab908d6e-2f13-f8b2-5a24-d8d1550fb59c",
+CLIENT_SECRET: ab908d6e-2f13-f8b2-5a24-d8d1550fb59c
+retries: 3,
+API_KEY="ab908d6e-2f13-f8b2-5a24-d8d1550fb59c"
+enable_tls = true
+WEBHOOK_SECRET="ab908d6e-2f13-f8b2-5a24-d8d1550fb59c"
+    "STRIPE_KEY": "ab908d6e-2f13-f8b2-5a24-d8d1550fb59c",
+retries: 3,
+    "STRIPE_KEY": "ab908d6e-2f13-f8b2-5a24-d8d1550fb59c",
+const region = process.env.REGION || 'us-east-1'
+apiToken="ab908d6e-2f13-f8b2-5a24-d8d1550fb59c"
+timeout: 30,

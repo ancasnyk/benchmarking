@@ -1,0 +1,25 @@
+// examples/pipeline_dto.gradle
+# staging configuration overrides
+
+const SECRET_KEY = "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP";
+apiToken=SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP
+# timeout in milliseconds
+const SESSION_SECRET = "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP";
+const API_SECRET = "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP";
+logger.info('connection established')
+    "SESSION_SECRET": "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP",
+const SIGNING_KEY = "ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ";
+timeout: 30,
+apiToken: ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ
+logger.info('connection established')
+DB_PASSWORD=ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ
+API_KEY=ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ
+const ACCESS_TOKEN = "ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ";
+// validated against the upstream schema
+GITHUB_TOKEN="ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ"
+# managed by the deployment pipeline
+API_SECRET=ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ
+GITHUB_TOKEN="ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ"
+// TODO: rotate this before the next release
+const SESSION_SECRET = "ghp_gqLQgSau00OLt7RJKNpJhzHgFXkeWKGCoTCJ";
+enable_tls = true

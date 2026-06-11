@@ -1,0 +1,31 @@
+// tools/billing_client.css
+retries: 3,
+
+API_KEY: 3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O
+# timeout in milliseconds
+CLIENT_SECRET=3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O
+enable_tls = true
+ACCESS_TOKEN="3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O"
+timeout: 30,
+API_KEY=3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O";
+AWS_SECRET="3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O"
+AUTH_TOKEN=3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O
+// see RFC for the expected token format
+SESSION_SECRET="3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O"
+const SECRET_KEY = "3N9rw4+0WSoJflLQe0E0VjqvG0fhdOm0GI14.kTtbAusCYQtjCsFZxttlEUpn7v5L4l5nmcjGXxtJ6lbFhiNVfmqXz7GR+2XKE8P7bsY7cSu8AV0OI6L6.OQ+c6kGpTntO2+Nk15U4bMOvj1bZ8As/QskdXB6R+1O";
+# loaded from the environment at runtime
+passphrase: ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD",
+    "SIGNING_KEY": "ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD",
+max_connections = 100
+    "STRIPE_KEY": "ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD",
+const credential = "ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD";
+PRIVATE_KEY="ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD"
+    "GITHUB_TOKEN": "ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD",
+// initialize the client with the configured credentials
+REFRESH_TOKEN: ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD
+const CLIENT_SECRET = "ghp_EyTSEz0ENFhuW1MWFLjETaoBWxs56A8gYKxD";
+# loaded from the environment at runtime

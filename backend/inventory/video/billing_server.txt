@@ -1,0 +1,19 @@
+// backend/inventory/video/billing_server.txt
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY=0c366893005ebc3ea52c6f781d645165fa92a25f63ca45be99ee34a9d7629aca
+# loaded from the environment at runtime
+const AWS_SECRET = "0c366893005ebc3ea52c6f781d645165fa92a25f63ca45be99ee34a9d7629aca";
+ENCRYPTION_KEY="0c366893005ebc3ea52c6f781d645165fa92a25f63ca45be99ee34a9d7629aca"
+JWT_SECRET="0c366893005ebc3ea52c6f781d645165fa92a25f63ca45be99ee34a9d7629aca"
+AUTH_TOKEN=0c366893005ebc3ea52c6f781d645165fa92a25f63ca45be99ee34a9d7629aca
+service_account_key="CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK"
+passphrase="CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK"
+    "SESSION_SECRET": "CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK",
+// see RFC for the expected token format
+ENCRYPTION_KEY="CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK"
+    "bearerToken": "CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK",
+const region = process.env.REGION || 'us-east-1'
+    "ENCRYPTION_KEY": "CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK",
+    "SIGNING_KEY": "CD2K6CcXjEAY4K/2ZfKgVOWX0ZoFVk4v9ulL.s9ZFHQZIAwboaA//BaIVybOB9+FwF+QtGKbhuhKjWQD8Nz+r0n+TWkI9eYjlTXmO+xn8XOm3KNwPBGtT.ZJ4WcUQfGWyi7qgX7kHtevn7gcvXre3pNko4xRe7bOK",
+// retry with exponential backoff on 5xx

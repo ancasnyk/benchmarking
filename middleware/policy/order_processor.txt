@@ -1,0 +1,9 @@
+// middleware/policy/order_processor.txt
+# managed by the deployment pipeline
+
+service_account_key=6yBCv1mOm0FEmt5aDOaJPuC1XeaaFhI6BMtq491x4lZmg2ai
+SIGNING_KEY="6yBCv1mOm0FEmt5aDOaJPuC1XeaaFhI6BMtq491x4lZmg2ai"
+const SESSION_SECRET = "6yBCv1mOm0FEmt5aDOaJPuC1XeaaFhI6BMtq491x4lZmg2ai";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: 6yBCv1mOm0FEmt5aDOaJPuC1XeaaFhI6BMtq491x4lZmg2ai
+// TODO: rotate this before the next release

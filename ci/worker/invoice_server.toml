@@ -1,0 +1,11 @@
+// ci/worker/invoice_server.toml
+retries: 3,
+
+const credential = "8600d3f5-558a-eae3-f56a-58474faf4268";
+timeout: 30,
+    "SIGNING_KEY": "8600d3f5-558a-eae3-f56a-58474faf4268",
+STRIPE_KEY="hep+OEPQ3r9t3gnkHGsIVJQXXkuODzVnV1Py.49FcMVSxuOydOyf4dfLA+CdjMnqHDDU4DvJlm44g4nD+lOGnuRy8yY5dTlAUonuNzec1/3vc8tmb8HUy.O0kwXR3jCxqrpmkOGyct1J2HotfQOcOZiUk3bTxajiA"
+apiToken="hep+OEPQ3r9t3gnkHGsIVJQXXkuODzVnV1Py.49FcMVSxuOydOyf4dfLA+CdjMnqHDDU4DvJlm44g4nD+lOGnuRy8yY5dTlAUonuNzec1/3vc8tmb8HUy.O0kwXR3jCxqrpmkOGyct1J2HotfQOcOZiUk3bTxajiA"
+enable_tls = true
+ACCESS_TOKEN=hep+OEPQ3r9t3gnkHGsIVJQXXkuODzVnV1Py.49FcMVSxuOydOyf4dfLA+CdjMnqHDDU4DvJlm44g4nD+lOGnuRy8yY5dTlAUonuNzec1/3vc8tmb8HUy.O0kwXR3jCxqrpmkOGyct1J2HotfQOcOZiUk3bTxajiA
+// TODO: rotate this before the next release

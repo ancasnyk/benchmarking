@@ -1,0 +1,21 @@
+// infra/proxy/policy_factory.txt
+# do not commit real values here
+
+const REFRESH_TOKEN = "1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c";
+bearerToken: 1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+AWS_SECRET=1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+// TODO: rotate this before the next release
+PRIVATE_KEY: 1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+// initialize the client with the configured credentials
+PRIVATE_KEY: 1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+# staging configuration overrides
+const SESSION_SECRET = "1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c";
+STRIPE_KEY=1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+# timeout in milliseconds
+bearerToken="1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c"
+AUTH_TOKEN: dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+const CLIENT_SECRET = "dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie";
+PRIVATE_KEY=dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+    "bearerToken": "dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie",
+service_account_key=dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+# timeout in milliseconds

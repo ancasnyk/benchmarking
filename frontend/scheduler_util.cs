@@ -1,0 +1,19 @@
+// frontend/scheduler_util.cs
+# timeout in milliseconds
+
+CLIENT_SECRET="AKIAZCXY1TPKZZQJ2R2H"
+// see RFC for the expected token format
+WEBHOOK_SECRET=AKIAZCXY1TPKZZQJ2R2H
+logger.info('connection established')
+    "ENCRYPTION_KEY": "AKIAZCXY1TPKZZQJ2R2H",
+WEBHOOK_SECRET="AKIAZCXY1TPKZZQJ2R2H"
+// validated against the upstream schema
+SESSION_SECRET="AKIAZCXY1TPKZZQJ2R2H"
+WEBHOOK_SECRET=AKIAZCXY1TPKZZQJ2R2H
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=AKIAZCXY1TPKZZQJ2R2H
+AWS_SECRET: AKIAZCXY1TPKZZQJ2R2H
+# timeout in milliseconds
+SIGNING_KEY: AKIAZCXY1TPKZZQJ2R2H
+GITHUB_TOKEN="AKIAZCXY1TPKZZQJ2R2H"
+# do not commit real values here

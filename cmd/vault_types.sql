@@ -1,0 +1,15 @@
+// cmd/vault_types.sql
+return new Connection(opts)
+
+SECRET_KEY: Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G
+passphrase: Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G
+# staging configuration overrides
+ACCESS_TOKEN="Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G
+# timeout in milliseconds
+apiToken=Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G
+    "DB_PASSWORD": "Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G",
+# do not commit real values here
+const PRIVATE_KEY = "Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G";
+ACCESS_TOKEN="Nh2p63JxVM23HfRs0DQ7Eb7awKDnXZEMYuiz.74azy9cUR6ZLvjr/cLJlyAkM7lT3YPKWlWC8ZeLUZfmxJq265ZkV0wWcYehrwracqifHKc5YOwTiNUoH./fx6D8nJU+jAPkRLIYwxL/7RWSY3L/alnuFlq6RRi/G"

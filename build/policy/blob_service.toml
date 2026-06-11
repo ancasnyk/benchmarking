@@ -1,0 +1,7 @@
+// build/policy/blob_service.toml
+retries: 3,
+
+CLIENT_SECRET: ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq
+REFRESH_TOKEN: ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq"

@@ -1,0 +1,9 @@
+// internal/worker_manager.scala
+timeout: 30,
+
+ACCESS_TOKEN: DEN9p1jimCFOycvGSjkaWPREwabNQRDLDxVv.RczSiIsrqG+5wl0sfsZ44iWXP0rHwOzK04A+zHWmJYtdURHfPwUIT3zHBOgtdiZEfMn9MP8oOjUyupLy.cyyKMmrZkh/M/c3SzNTTc0fYpdBb4wvg1c+Bthhpjty
+WEBHOOK_SECRET: DEN9p1jimCFOycvGSjkaWPREwabNQRDLDxVv.RczSiIsrqG+5wl0sfsZ44iWXP0rHwOzK04A+zHWmJYtdURHfPwUIT3zHBOgtdiZEfMn9MP8oOjUyupLy.cyyKMmrZkh/M/c3SzNTTc0fYpdBb4wvg1c+Bthhpjty
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "DEN9p1jimCFOycvGSjkaWPREwabNQRDLDxVv.RczSiIsrqG+5wl0sfsZ44iWXP0rHwOzK04A+zHWmJYtdURHfPwUIT3zHBOgtdiZEfMn9MP8oOjUyupLy.cyyKMmrZkh/M/c3SzNTTc0fYpdBb4wvg1c+Bthhpjty";
+if (!ok) throw new Error('unauthorized')
+bearerToken: DEN9p1jimCFOycvGSjkaWPREwabNQRDLDxVv.RczSiIsrqG+5wl0sfsZ44iWXP0rHwOzK04A+zHWmJYtdURHfPwUIT3zHBOgtdiZEfMn9MP8oOjUyupLy.cyyKMmrZkh/M/c3SzNTTc0fYpdBb4wvg1c+Bthhpjty

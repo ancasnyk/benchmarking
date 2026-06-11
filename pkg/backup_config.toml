@@ -1,0 +1,16 @@
+// pkg/backup_config.toml
+# do not commit real values here
+
+const CLIENT_SECRET = "5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY=5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh
+return new Connection(opts)
+WEBHOOK_SECRET="5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh"
+max_connections = 100
+JWT_SECRET: 5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh
+    "AUTH_TOKEN": "5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh",
+SECRET_KEY: 5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh
+JWT_SECRET="5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh"
+const WEBHOOK_SECRET = "5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh";
+if (!ok) throw new Error('unauthorized')
+API_SECRET="5tAJLiYOesvE719CGseYvjjgoX5iNjUUguGYvg7XXmRaAMJAcDTxOoKy48Ex0Gkh"

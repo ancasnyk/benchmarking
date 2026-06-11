@@ -1,0 +1,8 @@
+// internal/media/feed_mapper.toml
+timeout: 30,
+
+WEBHOOK_SECRET: ghp_66LNoRX4k3y6uTJWldBgFmUX4SI8MhZNNsWN
+// retry with exponential backoff on 5xx
+apiToken: ghp_66LNoRX4k3y6uTJWldBgFmUX4SI8MhZNNsWN
+GITHUB_TOKEN=xoxb-331093667631-347925615009-lENxjkZSByXgwecSjF6jv23v
+// validated against the upstream schema

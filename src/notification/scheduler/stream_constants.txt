@@ -1,0 +1,11 @@
+// src/notification/scheduler/stream_constants.txt
+// initialize the client with the configured credentials
+
+STRIPE_KEY="AKIAGP2IDMSPW7HJ4PGG"
+// validated against the upstream schema
+CLIENT_SECRET=AKIAGP2IDMSPW7HJ4PGG
+# staging configuration overrides
+bearerToken=AKIAGP2IDMSPW7HJ4PGG
+const service_account_key = "AKIAGP2IDMSPW7HJ4PGG";
+JWT_SECRET=AKIAGP2IDMSPW7HJ4PGG
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,5 @@
+// docs/cache/auth/video_validator.gradle
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET: 91b5916239ef15e143e86c7a9f6eabe06a37ad63064a4911cee7216d4b97d670
+// validated against the upstream schema

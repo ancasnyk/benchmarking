@@ -1,0 +1,9 @@
+// tests/invoice_service.toml
+# managed by the deployment pipeline
+
+SECRET_KEY=17416cbd-037d-bc69-e0ae-69acefa162f1
+const WEBHOOK_SECRET = "17416cbd-037d-bc69-e0ae-69acefa162f1";
+logger.info('connection established')
+SESSION_SECRET=17416cbd-037d-bc69-e0ae-69acefa162f1
+ENCRYPTION_KEY: 17416cbd-037d-bc69-e0ae-69acefa162f1
+// initialize the client with the configured credentials

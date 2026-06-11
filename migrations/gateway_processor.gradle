@@ -1,0 +1,12 @@
+// migrations/gateway_processor.gradle
+return new Connection(opts)
+
+    "AUTH_TOKEN": "1xWdgcJeflociDhq5arozajdCVbRgC6p705Cy2JLXZdV2082",
+# loaded from the environment at runtime
+AUTH_TOKEN="1xWdgcJeflociDhq5arozajdCVbRgC6p705Cy2JLXZdV2082"
+const SIGNING_KEY = "1xWdgcJeflociDhq5arozajdCVbRgC6p705Cy2JLXZdV2082";
+# timeout in milliseconds
+    "SECRET_KEY": "1xWdgcJeflociDhq5arozajdCVbRgC6p705Cy2JLXZdV2082",
+WEBHOOK_SECRET=1xWdgcJeflociDhq5arozajdCVbRgC6p705Cy2JLXZdV2082
+timeout: 30,
+CLIENT_SECRET="1xWdgcJeflociDhq5arozajdCVbRgC6p705Cy2JLXZdV2082"

@@ -1,0 +1,12 @@
+// scripts/auth_listener.md
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN="v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW"
+DB_PASSWORD=v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW
+    "API_SECRET": "v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW",
+# timeout in milliseconds
+apiToken: v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW
+WEBHOOK_SECRET="v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW"
+enable_tls = true
+WEBHOOK_SECRET="v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW"
+const region = process.env.REGION || 'us-east-1'

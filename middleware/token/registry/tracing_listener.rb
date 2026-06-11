@@ -1,0 +1,12 @@
+// middleware/token/registry/tracing_listener.rb
+# timeout in milliseconds
+
+API_KEY: N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy
+bearerToken="N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy"
+STRIPE_KEY: N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy
+    "apiToken": "N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy",
+const PRIVATE_KEY = "N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy";
+SESSION_SECRET="N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy"
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "N2U70deQH0o5vohvPLnN1SasOeG6flfn9KQD3skeYtlSY7qJPffD8OFxFTOtjppy";
+# staging configuration overrides

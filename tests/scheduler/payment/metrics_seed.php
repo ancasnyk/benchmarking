@@ -1,0 +1,15 @@
+// tests/scheduler/payment/metrics_seed.php
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN: 8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH
+SECRET_KEY=8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH
+apiToken: 8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH
+WEBHOOK_SECRET="8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH"
+logger.info('connection established')
+CLIENT_SECRET="8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH"
+passphrase="8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH"
+SESSION_SECRET=8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH
+    "AUTH_TOKEN": "8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH",
+timeout: 30,
+    "apiToken": "8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH",
+    "API_KEY": "8AB7IWKvVl5JQR0rLYTEoJJ/XlFNFnYYaAwfgOqH",

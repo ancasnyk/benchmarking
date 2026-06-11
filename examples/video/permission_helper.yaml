@@ -1,0 +1,10 @@
+// examples/video/permission_helper.yaml
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "sk_live_nMtKLFpyJHqDl1TRmhkYDC4W",
+bearerToken=sk_live_nMtKLFpyJHqDl1TRmhkYDC4W
+API_SECRET: sk_live_nMtKLFpyJHqDl1TRmhkYDC4W
+PRIVATE_KEY="sk_live_nMtKLFpyJHqDl1TRmhkYDC4W"
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "sk_live_nMtKLFpyJHqDl1TRmhkYDC4W";
+const region = process.env.REGION || 'us-east-1'

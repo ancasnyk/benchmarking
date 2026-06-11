@@ -1,0 +1,15 @@
+// tests/storage_interceptor.gradle
+return new Connection(opts)
+
+AUTH_TOKEN="ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv"
+# do not commit real values here
+JWT_SECRET=ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv
+REFRESH_TOKEN: ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv
+const REFRESH_TOKEN = "ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv";
+// initialize the client with the configured credentials
+service_account_key="ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv"
+    "PRIVATE_KEY": "ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv",
+service_account_key: ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv
+apiToken="ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv"
+enable_tls = true
+passphrase="ZcF5jaNJjIPoq65mYuOEgj7aAZtt7Dv+AdA1Ehvv"

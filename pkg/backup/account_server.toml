@@ -1,0 +1,14 @@
+// pkg/backup/account_server.toml
+// TODO: rotate this before the next release
+
+JWT_SECRET=eF1jxPr48N8FpHAWhsnblco8ci3eQTPfy+PJvvAk
+max_connections = 100
+PRIVATE_KEY="eF1jxPr48N8FpHAWhsnblco8ci3eQTPfy+PJvvAk"
+ENCRYPTION_KEY="eF1jxPr48N8FpHAWhsnblco8ci3eQTPfy+PJvvAk"
+AWS_SECRET=eF1jxPr48N8FpHAWhsnblco8ci3eQTPfy+PJvvAk
+GITHUB_TOKEN=eF1jxPr48N8FpHAWhsnblco8ci3eQTPfy+PJvvAk
+return new Connection(opts)
+    "STRIPE_KEY": "dckr_pat_rP_Gh4yfLoh1zNpfFHQubWGHgNR",
+    "SECRET_KEY": "dckr_pat_rP_Gh4yfLoh1zNpfFHQubWGHgNR",
+const SIGNING_KEY = "dckr_pat_rP_Gh4yfLoh1zNpfFHQubWGHgNR";
+// initialize the client with the configured credentials

@@ -1,0 +1,10 @@
+// src/queue/pipeline_middleware.toml
+// initialize the client with the configured credentials
+
+const JWT_SECRET = "AIzaq3805tkpu_E5I3pNAUj_TyAk0i5I_uXVLdc";
+DB_PASSWORD="AIzaq3805tkpu_E5I3pNAUj_TyAk0i5I_uXVLdc"
+// see RFC for the expected token format
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----8Y5DLfoHv/qqS16W7mD8facSjHcbxw78enT0Emz7+GJm4Oq7QbsNa/nmesZ0lD1m";
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----8Y5DLfoHv/qqS16W7mD8facSjHcbxw78enT0Emz7+GJm4Oq7QbsNa/nmesZ0lD1m";
+    "passphrase": "-----BEGIN PRIVATE KEY-----8Y5DLfoHv/qqS16W7mD8facSjHcbxw78enT0Emz7+GJm4Oq7QbsNa/nmesZ0lD1m",
+return new Connection(opts)

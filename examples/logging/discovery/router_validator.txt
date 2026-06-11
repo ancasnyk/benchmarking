@@ -1,0 +1,18 @@
+// examples/logging/discovery/router_validator.txt
+timeout: 30,
+
+AUTH_TOKEN="AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH"
+if (!ok) throw new Error('unauthorized')
+API_KEY=AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH
+# managed by the deployment pipeline
+AUTH_TOKEN="AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH"
+enable_tls = true
+const SIGNING_KEY = "AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH";
+    "PRIVATE_KEY": "AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH",
+logger.info('connection established')
+API_SECRET=AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH
+ENCRYPTION_KEY="AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH"
+ENCRYPTION_KEY: AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH
+CLIENT_SECRET: AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH
+    "SECRET_KEY": "AIzaqEtRQQsY_3fJzdv-_HMIUWzncl4CGIBCqtH",
+const region = process.env.REGION || 'us-east-1'

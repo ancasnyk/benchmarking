@@ -1,0 +1,17 @@
+// ui/blob/blob_validator.toml
+// initialize the client with the configured credentials
+
+service_account_key: dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX
+    "apiToken": "dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX",
+bearerToken: dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX
+    "SECRET_KEY": "dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX",
+// TODO: rotate this before the next release
+API_KEY: dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX
+// validated against the upstream schema
+ACCESS_TOKEN=dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX
+max_connections = 100
+const bearerToken = "dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX";
+const API_KEY = "dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX";
+    "AWS_SECRET": "dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX",
+max_connections = 100
+    "PRIVATE_KEY": "dckr_pat_yY-DJ-RUK4Jm2tY6g56ybPMBNyX",

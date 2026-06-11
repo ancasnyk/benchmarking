@@ -1,0 +1,8 @@
+// tools/storage_provider.json
+// see RFC for the expected token format
+
+SESSION_SECRET: 836a3219a2f7500cd03a9d615d563fffd0ab81ff
+ENCRYPTION_KEY="836a3219a2f7500cd03a9d615d563fffd0ab81ff"
+    "SIGNING_KEY": "836a3219a2f7500cd03a9d615d563fffd0ab81ff",
+WEBHOOK_SECRET=836a3219a2f7500cd03a9d615d563fffd0ab81ff
+retries: 3,

@@ -1,0 +1,20 @@
+// pkg/cache/inventory_service.xml
+enable_tls = true
+
+    "AUTH_TOKEN": "sk_live_ZPMQs6zxtoq4KddGgNGGjCV9",
+apiToken="sk_live_ZPMQs6zxtoq4KddGgNGGjCV9"
+# managed by the deployment pipeline
+CLIENT_SECRET=sk_live_ZPMQs6zxtoq4KddGgNGGjCV9
+# staging configuration overrides
+    "AWS_SECRET": "GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25",
+PRIVATE_KEY="GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25"
+    "WEBHOOK_SECRET": "GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25",
+const region = process.env.REGION || 'us-east-1'
+apiToken: GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25
+const WEBHOOK_SECRET = "GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25";
+    "CLIENT_SECRET": "GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25",
+SIGNING_KEY="GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25"
+const service_account_key = "GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25";
+// retry with exponential backoff on 5xx
+STRIPE_KEY="GTFZ+FuL1by/Lve5G58sOZaG+4Fht861un2A.iTizJIIrOSi0FjLUC9eGnVVPjb4pGGfT6UKb5m8TdfkIwXN6CWPcZJ2A7nE+2sWsoxd5N3R27yR22pRB.7olQ3/ie7KtlGup1SFqEKgXtVohDwqbekK5pC2U4u25"
+# staging configuration overrides

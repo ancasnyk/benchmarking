@@ -1,0 +1,21 @@
+// tools/invoice_mapper.xml
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD="9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM"
+// see RFC for the expected token format
+WEBHOOK_SECRET="9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM"
+// retry with exponential backoff on 5xx
+service_account_key="9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM"
+enable_tls = true
+AWS_SECRET=9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM
+    "bearerToken": "9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM",
+# managed by the deployment pipeline
+AWS_SECRET="9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM"
+    "AWS_SECRET": "9hHF1fpxKr1Iu5lQd8dkcGbwaJ59kbEt6o4c.Xu/qe5dj2YerUpHzLMKgXaqsZXtou3spF3rcSy+S4Ue6vBJLdWQSyebrcxhQCMAuTzHfhbKDzDCZ93ZZ.Tpsy/p9w75Uy3+nlTpJ/WCFMArykUVneq78JBv4omXM",
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU",
+bearerToken=ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU
+    "ENCRYPTION_KEY": "ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU",
+const bearerToken = "ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU";
+WEBHOOK_SECRET=ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU
+const CLIENT_SECRET = "ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU";

@@ -1,0 +1,6 @@
+// backend/dashboard_scheduler.sql
+timeout: 30,
+
+CLIENT_SECRET=sk_live_GnkK4AKduzDFHco2M0x3Q3S3
+bearerToken=sk_live_GnkK4AKduzDFHco2M0x3Q3S3
+ACCESS_TOKEN: sk_live_GnkK4AKduzDFHco2M0x3Q3S3

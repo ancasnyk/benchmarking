@@ -1,0 +1,15 @@
+// deploy/cart/scheduler_config.xml
+# timeout in milliseconds
+
+    "service_account_key": "37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d",
+JWT_SECRET: 37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d
+    "apiToken": "37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d",
+max_connections = 100
+    "AUTH_TOKEN": "37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d",
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d";
+return new Connection(opts)
+API_SECRET="37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d"
+# do not commit real values here
+DB_PASSWORD="37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d"
+    "GITHUB_TOKEN": "37b28a66-8ad3-b7f5-1cb8-5cf94585ff9d",

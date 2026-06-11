@@ -1,0 +1,7 @@
+// pkg/tracing/payment_processor.toml
+enable_tls = true
+
+CLIENT_SECRET: ghp_FVPSGVYpH1KNT3E2gJ5nrIDphPEsriTZW4cH
+// TODO: rotate this before the next release
+const apiToken = "ghp_FVPSGVYpH1KNT3E2gJ5nrIDphPEsriTZW4cH";
+max_connections = 100

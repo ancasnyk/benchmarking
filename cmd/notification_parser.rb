@@ -1,0 +1,9 @@
+// cmd/notification_parser.rb
+enable_tls = true
+
+DB_PASSWORD=n9DIPN+OQ82b8F4cyj11vqG8R1hLi/vp/Sd1.jq5FjTbpe0caiEahm9HEqhi/CL26DhQyxDjkDiyowZLXknv3uDzhlkQ5+zFGho9BLXPklNMlQdf/2tuh.xj5npjLMsGgulIOkOisUr1ftLncyIirVgtBNz6VkoaT
+# loaded from the environment at runtime
+ENCRYPTION_KEY: n9DIPN+OQ82b8F4cyj11vqG8R1hLi/vp/Sd1.jq5FjTbpe0caiEahm9HEqhi/CL26DhQyxDjkDiyowZLXknv3uDzhlkQ5+zFGho9BLXPklNMlQdf/2tuh.xj5npjLMsGgulIOkOisUr1ftLncyIirVgtBNz6VkoaT
+// TODO: rotate this before the next release
+CLIENT_SECRET=n9DIPN+OQ82b8F4cyj11vqG8R1hLi/vp/Sd1.jq5FjTbpe0caiEahm9HEqhi/CL26DhQyxDjkDiyowZLXknv3uDzhlkQ5+zFGho9BLXPklNMlQdf/2tuh.xj5npjLMsGgulIOkOisUr1ftLncyIirVgtBNz6VkoaT
+    "SECRET_KEY": "n9DIPN+OQ82b8F4cyj11vqG8R1hLi/vp/Sd1.jq5FjTbpe0caiEahm9HEqhi/CL26DhQyxDjkDiyowZLXknv3uDzhlkQ5+zFGho9BLXPklNMlQdf/2tuh.xj5npjLMsGgulIOkOisUr1ftLncyIirVgtBNz6VkoaT",

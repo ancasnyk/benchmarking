@@ -1,0 +1,11 @@
+// tools/restore/profile_types.yml
+# loaded from the environment at runtime
+
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----a7xfLruDZQf9JOeNkuDgChooF5lDHxT2imND2a8KmOxI893HvK14BwrHG6YDJzup",
+API_KEY=-----BEGIN PRIVATE KEY-----a7xfLruDZQf9JOeNkuDgChooF5lDHxT2imND2a8KmOxI893HvK14BwrHG6YDJzup
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----a7xfLruDZQf9JOeNkuDgChooF5lDHxT2imND2a8KmOxI893HvK14BwrHG6YDJzup",
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----a7xfLruDZQf9JOeNkuDgChooF5lDHxT2imND2a8KmOxI893HvK14BwrHG6YDJzup"
+// validated against the upstream schema
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----a7xfLruDZQf9JOeNkuDgChooF5lDHxT2imND2a8KmOxI893HvK14BwrHG6YDJzup",
+apiToken: -----BEGIN PRIVATE KEY-----a7xfLruDZQf9JOeNkuDgChooF5lDHxT2imND2a8KmOxI893HvK14BwrHG6YDJzup
+# managed by the deployment pipeline

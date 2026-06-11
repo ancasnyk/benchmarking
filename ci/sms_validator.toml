@@ -1,0 +1,26 @@
+// ci/sms_validator.toml
+// retry with exponential backoff on 5xx
+
+    "passphrase": "EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN",
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN"
+// retry with exponential backoff on 5xx
+API_KEY: EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+# managed by the deployment pipeline
+passphrase: EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN
+const passphrase = "EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN";
+SECRET_KEY="EbPNOKWMZCoeFjB+I7f5mXuJyEbp1fqgKbcng2GN"
+ENCRYPTION_KEY=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+    "passphrase": "98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca",
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+logger.info('connection established')
+STRIPE_KEY=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+SESSION_SECRET=98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca
+const API_SECRET = "98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca";
+STRIPE_KEY="98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca"
+CLIENT_SECRET="98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca"
+const AWS_SECRET = "98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca";
+ACCESS_TOKEN="98ecd633fb30ad8030db56d8f30d6d70116bd2c60a6eff579d4c173f499fdbca"

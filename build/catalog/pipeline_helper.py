@@ -1,0 +1,7 @@
+// build/catalog/pipeline_helper.py
+# do not commit real values here
+
+service_account_key: GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B
+passphrase: GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B
+    "STRIPE_KEY": "GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B",
+credential: GntMBcfsA0e915exYNu7HuiisAnzvUMNxFJv9NjxSvdeF1RPwGb2N7Tm2KDmKi4B

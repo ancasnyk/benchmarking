@@ -1,0 +1,14 @@
+// ci/role/role/notification_schema.json
+# timeout in milliseconds
+
+WEBHOOK_SECRET="0dd04297-30fa-b031-7460-cea6b148deed"
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "0dd04297-30fa-b031-7460-cea6b148deed";
+    "AUTH_TOKEN": "0dd04297-30fa-b031-7460-cea6b148deed",
+# do not commit real values here
+service_account_key: 0dd04297-30fa-b031-7460-cea6b148deed
+# managed by the deployment pipeline
+REFRESH_TOKEN: 0dd04297-30fa-b031-7460-cea6b148deed
+CLIENT_SECRET: 0dd04297-30fa-b031-7460-cea6b148deed
+ACCESS_TOKEN: 0dd04297-30fa-b031-7460-cea6b148deed
+    "STRIPE_KEY": "0dd04297-30fa-b031-7460-cea6b148deed",

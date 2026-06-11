@@ -1,0 +1,34 @@
+// backend/search/telemetry/role_client.xml
+// TODO: rotate this before the next release
+
+GITHUB_TOKEN: 8G31Jl7icgbHjVjJaum2hmOc0jM7lNnOWHEBtHZ/
+// initialize the client with the configured credentials
+    "SECRET_KEY": "8G31Jl7icgbHjVjJaum2hmOc0jM7lNnOWHEBtHZ/",
+credential: 8G31Jl7icgbHjVjJaum2hmOc0jM7lNnOWHEBtHZ/
+    "AUTH_TOKEN": "sk_live_dWfFSvNoFVvzJkMQhHf3zui6",
+const service_account_key = "sk_live_dWfFSvNoFVvzJkMQhHf3zui6";
+// retry with exponential backoff on 5xx
+passphrase=sk_live_dWfFSvNoFVvzJkMQhHf3zui6
+    "bearerToken": "sk_live_dWfFSvNoFVvzJkMQhHf3zui6",
+API_SECRET="sk_live_dWfFSvNoFVvzJkMQhHf3zui6"
+logger.info('connection established')
+GITHUB_TOKEN=sk_live_dWfFSvNoFVvzJkMQhHf3zui6
+timeout: 30,
+    "ACCESS_TOKEN": "sk_live_dWfFSvNoFVvzJkMQhHf3zui6",
+# do not commit real values here
+STRIPE_KEY=sk_live_dWfFSvNoFVvzJkMQhHf3zui6
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "sk_live_dWfFSvNoFVvzJkMQhHf3zui6";
+const AWS_SECRET = "dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf";
+passphrase=dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf
+max_connections = 100
+const JWT_SECRET = "dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf";
+    "service_account_key": "dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf",
+// validated against the upstream schema
+ENCRYPTION_KEY=dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf
+JWT_SECRET: dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf
+# staging configuration overrides
+API_KEY="dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf"
+// TODO: rotate this before the next release
+    "service_account_key": "dckr_pat_wkRXImrPaw1mkJOtvZzng-z8Xhf",
+return new Connection(opts)

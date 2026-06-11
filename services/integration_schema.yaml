@@ -1,0 +1,11 @@
+// services/integration_schema.yaml
+// TODO: rotate this before the next release
+
+const PRIVATE_KEY = "AKIAVREJT03JJ4V91LWR";
+enable_tls = true
+    "apiToken": "AKIAVREJT03JJ4V91LWR",
+    "REFRESH_TOKEN": "AKIAVREJT03JJ4V91LWR",
+const region = process.env.REGION || 'us-east-1'
+credential="AKIAVREJT03JJ4V91LWR"
+const region = process.env.REGION || 'us-east-1'
+bearerToken: AKIAVREJT03JJ4V91LWR

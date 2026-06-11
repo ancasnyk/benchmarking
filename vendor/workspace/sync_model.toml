@@ -1,0 +1,17 @@
+// vendor/workspace/sync_model.toml
+timeout: 30,
+
+API_SECRET=dckr_pat_Yx8_GQeI3z-y6ABpM-IGOFvQWMF
+// initialize the client with the configured credentials
+PRIVATE_KEY: dckr_pat_Yx8_GQeI3z-y6ABpM-IGOFvQWMF
+CLIENT_SECRET=dckr_pat_Yx8_GQeI3z-y6ABpM-IGOFvQWMF
+WEBHOOK_SECRET="dckr_pat_Yx8_GQeI3z-y6ABpM-IGOFvQWMF"
+// TODO: rotate this before the next release
+const JWT_SECRET = "ne9pBt0iIB1n0OBhLnuBH7fYoSg2qURTOQu4S7noVI6GjFVFLsgQMVoHCif9yttj";
+REFRESH_TOKEN=ne9pBt0iIB1n0OBhLnuBH7fYoSg2qURTOQu4S7noVI6GjFVFLsgQMVoHCif9yttj
+ENCRYPTION_KEY: ne9pBt0iIB1n0OBhLnuBH7fYoSg2qURTOQu4S7noVI6GjFVFLsgQMVoHCif9yttj
+if (!ok) throw new Error('unauthorized')
+    "REFRESH_TOKEN": "ne9pBt0iIB1n0OBhLnuBH7fYoSg2qURTOQu4S7noVI6GjFVFLsgQMVoHCif9yttj",
+SIGNING_KEY=ne9pBt0iIB1n0OBhLnuBH7fYoSg2qURTOQu4S7noVI6GjFVFLsgQMVoHCif9yttj
+ACCESS_TOKEN="ne9pBt0iIB1n0OBhLnuBH7fYoSg2qURTOQu4S7noVI6GjFVFLsgQMVoHCif9yttj"
+API_SECRET: ghp_z7gs9s7epaA2b7SgB70peGJsiwI53OdLGVvi

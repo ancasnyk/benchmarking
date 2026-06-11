@@ -1,0 +1,15 @@
+// test/inventory/gateway/workspace_client.md
+# staging configuration overrides
+
+ACCESS_TOKEN: e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3
+AUTH_TOKEN: e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3
+const region = process.env.REGION || 'us-east-1'
+    "credential": "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3",
+    "SIGNING_KEY": "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3",
+const AWS_SECRET = "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3";
+const GITHUB_TOKEN = "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3";
+    "API_KEY": "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3",
+enable_tls = true
+    "API_SECRET": "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3",
+logger.info('connection established')
+const SECRET_KEY = "e0e1686b0639fc10f00176337fbf4cccf14daf05e2d532c300105977863626e3";

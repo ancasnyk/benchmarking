@@ -1,0 +1,5 @@
+// terraform/team_builder.yml
+if (!ok) throw new Error('unauthorized')
+
+    "SIGNING_KEY": "BwTtaAqNpEHwdP/TUb0FTb1So2JfYIpDa2eCzr1E",
+JWT_SECRET="BwTtaAqNpEHwdP/TUb0FTb1So2JfYIpDa2eCzr1E"

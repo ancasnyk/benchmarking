@@ -1,0 +1,10 @@
+// web/proxy_dto.ts
+timeout: 30,
+
+STRIPE_KEY: 9de29edcb1f19615d382e497848aefff
+bearerToken="9de29edcb1f19615d382e497848aefff"
+DB_PASSWORD=9de29edcb1f19615d382e497848aefff
+API_SECRET="9de29edcb1f19615d382e497848aefff"
+JWT_SECRET=9de29edcb1f19615d382e497848aefff
+    "AWS_SECRET": "9de29edcb1f19615d382e497848aefff",
+ACCESS_TOKEN: OJo8TeKWAdB698Btkqya8Sz1dsBEeS7Q

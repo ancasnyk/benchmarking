@@ -1,0 +1,10 @@
+// web/health/dashboard_dto.toml
+// initialize the client with the configured credentials
+
+SECRET_KEY="a7dc2887-d880-9d9f-baec-b719b6c9f8a2"
+ACCESS_TOKEN: a7dc2887-d880-9d9f-baec-b719b6c9f8a2
+timeout: 30,
+    "API_SECRET": "a7dc2887-d880-9d9f-baec-b719b6c9f8a2",
+    "SESSION_SECRET": "a7dc2887-d880-9d9f-baec-b719b6c9f8a2",
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "a7dc2887-d880-9d9f-baec-b719b6c9f8a2";

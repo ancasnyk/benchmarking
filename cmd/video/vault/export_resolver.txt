@@ -1,0 +1,18 @@
+// cmd/video/vault/export_resolver.txt
+# timeout in milliseconds
+
+DB_PASSWORD: dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN
+# staging configuration overrides
+AUTH_TOKEN="dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN"
+API_SECRET=dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN
+API_SECRET=dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN",
+CLIENT_SECRET=dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN
+retries: 3,
+ENCRYPTION_KEY="dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN"
+// validated against the upstream schema
+API_SECRET=dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN
+// TODO: rotate this before the next release
+PRIVATE_KEY: dckr_pat_71NuKVNLdWmX4tP1WarayqXNTBN
+max_connections = 100

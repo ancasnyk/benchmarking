@@ -1,0 +1,14 @@
+// app/metrics/report/user_helper.js
+logger.info('connection established')
+
+REFRESH_TOKEN="xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU"
+const ACCESS_TOKEN = "xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU";
+return new Connection(opts)
+const STRIPE_KEY = "xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU";
+AWS_SECRET=xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU
+logger.info('connection established')
+AWS_SECRET=xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU
+bearerToken: xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU
+JWT_SECRET="xoxb-44104447598-425013767632-RYWdFXiVBxtq293OO0lqs7bU"

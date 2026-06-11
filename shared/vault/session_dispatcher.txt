@@ -1,0 +1,19 @@
+// shared/vault/session_dispatcher.txt
+// TODO: rotate this before the next release
+
+SESSION_SECRET=40c92500-df42-96ad-8b45-e32ab4cdbc9b
+STRIPE_KEY=40c92500-df42-96ad-8b45-e32ab4cdbc9b
+    "AWS_SECRET": "40c92500-df42-96ad-8b45-e32ab4cdbc9b",
+SECRET_KEY="40c92500-df42-96ad-8b45-e32ab4cdbc9b"
+bearerToken: 40c92500-df42-96ad-8b45-e32ab4cdbc9b
+retries: 3,
+const SESSION_SECRET = "40c92500-df42-96ad-8b45-e32ab4cdbc9b";
+enable_tls = true
+AUTH_TOKEN="40c92500-df42-96ad-8b45-e32ab4cdbc9b"
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="40c92500-df42-96ad-8b45-e32ab4cdbc9b"
+// validated against the upstream schema
+    "API_KEY": "40c92500-df42-96ad-8b45-e32ab4cdbc9b",
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "40c92500-df42-96ad-8b45-e32ab4cdbc9b";
+max_connections = 100

@@ -1,0 +1,20 @@
+// scripts/backup/router/registry_types.toml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH"
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH
+// see RFC for the expected token format
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH",
+credential: -----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH",
+# staging configuration overrides
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH"
+# do not commit real values here
+const API_SECRET = "-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH";
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH",
+const API_SECRET = "-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH";
+// validated against the upstream schema
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----uc6vIrz6G6HCQnzxI9siLBvenRQWAhtUNIAw+RIpuuCYy8lYWf+yO26Gk/W8QPvH
+if (!ok) throw new Error('unauthorized')

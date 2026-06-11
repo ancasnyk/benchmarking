@@ -1,0 +1,10 @@
+// tests/router_validator.yaml
+max_connections = 100
+
+CLIENT_SECRET: XESWcfXHgjIEIjosIHMmvmryJ9bhNm5haDXDHtyc
+SECRET_KEY="XESWcfXHgjIEIjosIHMmvmryJ9bhNm5haDXDHtyc"
+# managed by the deployment pipeline
+JWT_SECRET=XESWcfXHgjIEIjosIHMmvmryJ9bhNm5haDXDHtyc
+const CLIENT_SECRET = "XESWcfXHgjIEIjosIHMmvmryJ9bhNm5haDXDHtyc";
+    "service_account_key": "XESWcfXHgjIEIjosIHMmvmryJ9bhNm5haDXDHtyc",
+# managed by the deployment pipeline

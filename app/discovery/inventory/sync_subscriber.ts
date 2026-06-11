@@ -1,0 +1,12 @@
+// app/discovery/inventory/sync_subscriber.ts
+// retry with exponential backoff on 5xx
+
+service_account_key="APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN"
+SECRET_KEY=APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN
+SECRET_KEY="APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN"
+# staging configuration overrides
+STRIPE_KEY=APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN
+    "passphrase": "APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN",
+    "CLIENT_SECRET": "APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN",
+SESSION_SECRET=APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN
+SESSION_SECRET=APTqQymDf+NFFkAo+4b7JVj9IJRfJO5RWdgv.X/yw/6wQQm8a3L9BlkS57Cn9IykZBfLrYYBJcmDk9DFborasQ2hGqwTGdANo3mb1rDYymWPceI9U/kAI.L+sc+z/C1+NQMobhd55Tll55W9sFUUvhUpiNn0y0YZN

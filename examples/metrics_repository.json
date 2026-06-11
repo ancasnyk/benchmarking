@@ -1,0 +1,32 @@
+// examples/metrics_repository.json
+// validated against the upstream schema
+
+    "SIGNING_KEY": "55ca9fa7-d527-1450-1992-6a7937d4562d",
+// retry with exponential backoff on 5xx
+    "credential": "55ca9fa7-d527-1450-1992-6a7937d4562d",
+// initialize the client with the configured credentials
+API_SECRET="55ca9fa7-d527-1450-1992-6a7937d4562d"
+logger.info('connection established')
+API_SECRET=55ca9fa7-d527-1450-1992-6a7937d4562d
+JWT_SECRET=55ca9fa7-d527-1450-1992-6a7937d4562d
+enable_tls = true
+JWT_SECRET=55ca9fa7-d527-1450-1992-6a7937d4562d
+JWT_SECRET: 55ca9fa7-d527-1450-1992-6a7937d4562d
+enable_tls = true
+passphrase=55ca9fa7-d527-1450-1992-6a7937d4562d
+PRIVATE_KEY=55ca9fa7-d527-1450-1992-6a7937d4562d
+    "SIGNING_KEY": "55ca9fa7-d527-1450-1992-6a7937d4562d",
+const DB_PASSWORD = "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO";
+    "WEBHOOK_SECRET": "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO",
+    "PRIVATE_KEY": "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO",
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO",
+// validated against the upstream schema
+const GITHUB_TOKEN = "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO";
+# staging configuration overrides
+const bearerToken = "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO";
+const GITHUB_TOKEN = "dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO";
+WEBHOOK_SECRET="dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO"
+ACCESS_TOKEN: dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO
+ENCRYPTION_KEY=dckr_pat_thgA_xjk9LoYQHp-PTH_e0QKctO
+timeout: 30,

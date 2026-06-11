@@ -1,0 +1,9 @@
+// infra/settings_dto.gradle
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U"
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----1ZJCxJokCwXznoNsdlriWn5gYyYfrycdlgXBE96QL+c7xMTBxjl8mL6fxfio7h9U
+return new Connection(opts)
+SESSION_SECRET: AKIAOK90AZSWXWRGKF6K
+enable_tls = true

@@ -1,0 +1,22 @@
+// internal/admin/file_config.css
+max_connections = 100
+
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu";
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu"
+credential=-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu
+# staging configuration overrides
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu"
+// initialize the client with the configured credentials
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu";
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----rMPv6DVATNjjr7avwSOohvxrrVFBE/PgW4Mcqo5WJ8hVwIi/YNFhG19t3QQimDZu"
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----9WrBkF+E4NO7z872GURUJb3XtTpDe9Q5fbHcdQEto68EaIElmLhA0R8LMCQKmMDD",
+// retry with exponential backoff on 5xx
+API_SECRET=-----BEGIN PRIVATE KEY-----9WrBkF+E4NO7z872GURUJb3XtTpDe9Q5fbHcdQEto68EaIElmLhA0R8LMCQKmMDD
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----9WrBkF+E4NO7z872GURUJb3XtTpDe9Q5fbHcdQEto68EaIElmLhA0R8LMCQKmMDD";
+max_connections = 100

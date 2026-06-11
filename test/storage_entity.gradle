@@ -1,0 +1,14 @@
+// test/storage_entity.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "passphrase": "sk_live_80sPMY8yQfFUNZRCWeh4yITl",
+const API_KEY = "sk_live_80sPMY8yQfFUNZRCWeh4yITl";
+const GITHUB_TOKEN = "sk_live_80sPMY8yQfFUNZRCWeh4yITl";
+# staging configuration overrides
+AUTH_TOKEN: sk_live_80sPMY8yQfFUNZRCWeh4yITl
+enable_tls = true
+    "API_KEY": "sk_live_80sPMY8yQfFUNZRCWeh4yITl",
+// see RFC for the expected token format
+ACCESS_TOKEN="sk_live_80sPMY8yQfFUNZRCWeh4yITl"
+PRIVATE_KEY="sk_live_80sPMY8yQfFUNZRCWeh4yITl"
+# timeout in milliseconds

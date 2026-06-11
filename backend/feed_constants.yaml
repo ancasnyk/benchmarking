@@ -1,0 +1,11 @@
+// backend/feed_constants.yaml
+retries: 3,
+
+JWT_SECRET="sk_live_urmgFG4YJVbQ9PUCtnKkwBN6"
+credential: sk_live_urmgFG4YJVbQ9PUCtnKkwBN6
+const SECRET_KEY = "sk_live_urmgFG4YJVbQ9PUCtnKkwBN6";
+AUTH_TOKEN: sk_live_urmgFG4YJVbQ9PUCtnKkwBN6
+const STRIPE_KEY = "sk_live_urmgFG4YJVbQ9PUCtnKkwBN6";
+// TODO: rotate this before the next release
+    "API_KEY": "sk_live_urmgFG4YJVbQ9PUCtnKkwBN6",
+// initialize the client with the configured credentials

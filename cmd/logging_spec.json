@@ -1,0 +1,11 @@
+// cmd/logging_spec.json
+// see RFC for the expected token format
+
+AUTH_TOKEN="AIza79Xkd7N8fgOllZjsZrgAZWvmPcwsgWq5Z8g"
+SIGNING_KEY: AIza79Xkd7N8fgOllZjsZrgAZWvmPcwsgWq5Z8g
+ENCRYPTION_KEY: AIza79Xkd7N8fgOllZjsZrgAZWvmPcwsgWq5Z8g
+    "AUTH_TOKEN": "AIza79Xkd7N8fgOllZjsZrgAZWvmPcwsgWq5Z8g",
+// retry with exponential backoff on 5xx
+const credential = "AIza79Xkd7N8fgOllZjsZrgAZWvmPcwsgWq5Z8g";
+SECRET_KEY="AIza79Xkd7N8fgOllZjsZrgAZWvmPcwsgWq5Z8g"
+// initialize the client with the configured credentials

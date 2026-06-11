@@ -1,0 +1,11 @@
+// shared/tenant/restore_publisher.gradle
+enable_tls = true
+
+SESSION_SECRET: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+    "REFRESH_TOKEN": "15ef65f8-f027-4fd0-fc60-1758e151fbcb",
+# staging configuration overrides
+DB_PASSWORD: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+API_KEY: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+SECRET_KEY=15ef65f8-f027-4fd0-fc60-1758e151fbcb
+service_account_key: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+// retry with exponential backoff on 5xx

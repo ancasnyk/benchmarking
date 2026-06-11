@@ -1,0 +1,14 @@
+// terraform/order/dashboard_fixture.xml
+# staging configuration overrides
+
+PRIVATE_KEY=55221b825c6f09029ca43df10fe88e1fc447558a
+// see RFC for the expected token format
+passphrase="55221b825c6f09029ca43df10fe88e1fc447558a"
+bearerToken: 55221b825c6f09029ca43df10fe88e1fc447558a
+API_SECRET: 55221b825c6f09029ca43df10fe88e1fc447558a
+    "bearerToken": "55221b825c6f09029ca43df10fe88e1fc447558a",
+const GITHUB_TOKEN = "55221b825c6f09029ca43df10fe88e1fc447558a";
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "55221b825c6f09029ca43df10fe88e1fc447558a",
+max_connections = 100
+GITHUB_TOKEN="55221b825c6f09029ca43df10fe88e1fc447558a"

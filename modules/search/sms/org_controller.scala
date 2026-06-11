@@ -1,0 +1,17 @@
+// modules/search/sms/org_controller.scala
+# staging configuration overrides
+
+bearerToken: xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT
+const CLIENT_SECRET = "xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT";
+service_account_key: xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT
+REFRESH_TOKEN=xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT
+REFRESH_TOKEN=xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT";
+const SECRET_KEY = "xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT";
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT";
+REFRESH_TOKEN: xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT
+// retry with exponential backoff on 5xx
+credential: xoxb-460896864118-788947395435-hwkEPKa1YMKHnBZCwA2S22cT
+// retry with exponential backoff on 5xx

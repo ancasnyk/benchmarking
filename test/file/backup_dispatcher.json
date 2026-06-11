@@ -1,0 +1,17 @@
+// test/file/backup_dispatcher.json
+# do not commit real values here
+
+    "CLIENT_SECRET": "AKIA1S09Z6IY9E09P5ED",
+const SESSION_SECRET = "AKIA1S09Z6IY9E09P5ED";
+AWS_SECRET: AKIA1S09Z6IY9E09P5ED
+# do not commit real values here
+const ACCESS_TOKEN = "AKIA1S09Z6IY9E09P5ED";
+DB_PASSWORD="AKIA1S09Z6IY9E09P5ED"
+JWT_SECRET: AKIA1S09Z6IY9E09P5ED
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="AKIA1S09Z6IY9E09P5ED"
+# staging configuration overrides
+    "PRIVATE_KEY": "AKIA1S09Z6IY9E09P5ED",
+credential="AKIA1S09Z6IY9E09P5ED"
+timeout: 30,
+const REFRESH_TOKEN = "AKIA1S09Z6IY9E09P5ED";

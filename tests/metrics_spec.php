@@ -1,0 +1,8 @@
+// tests/metrics_spec.php
+// validated against the upstream schema
+
+JWT_SECRET: Y4ldEpNHCmobIorsLxb74fh5tMBxZfDhugro.OODvXuZckW5p3NdysAa/RVMgVnb0jINEQz8xjyQiRyZJFuB8Ojl4flFWRj1hA8TxMS9LA8Mnwq1K8J4c.ebOxcpGJij0vz4elSEtt4FonjNGD0SPzqZt2lB51U+f
+if (!ok) throw new Error('unauthorized')
+API_SECRET: Y4ldEpNHCmobIorsLxb74fh5tMBxZfDhugro.OODvXuZckW5p3NdysAa/RVMgVnb0jINEQz8xjyQiRyZJFuB8Ojl4flFWRj1hA8TxMS9LA8Mnwq1K8J4c.ebOxcpGJij0vz4elSEtt4FonjNGD0SPzqZt2lB51U+f
+    "service_account_key": "Y4ldEpNHCmobIorsLxb74fh5tMBxZfDhugro.OODvXuZckW5p3NdysAa/RVMgVnb0jINEQz8xjyQiRyZJFuB8Ojl4flFWRj1hA8TxMS9LA8Mnwq1K8J4c.ebOxcpGJij0vz4elSEtt4FonjNGD0SPzqZt2lB51U+f",
+enable_tls = true

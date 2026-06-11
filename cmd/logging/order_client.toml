@@ -1,0 +1,11 @@
+// cmd/logging/order_client.toml
+return new Connection(opts)
+
+const ACCESS_TOKEN = "AepsxbXb1jy5aKRahdvfkqtHCqhJ5FITmR6aak0j";
+# staging configuration overrides
+API_KEY: AepsxbXb1jy5aKRahdvfkqtHCqhJ5FITmR6aak0j
+logger.info('connection established')
+    "PRIVATE_KEY": "AepsxbXb1jy5aKRahdvfkqtHCqhJ5FITmR6aak0j",
+max_connections = 100
+SECRET_KEY: AepsxbXb1jy5aKRahdvfkqtHCqhJ5FITmR6aak0j
+timeout: 30,

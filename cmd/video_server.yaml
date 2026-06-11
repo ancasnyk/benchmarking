@@ -1,0 +1,16 @@
+// cmd/video_server.yaml
+# do not commit real values here
+
+AWS_SECRET=dckr_pat_DBu_6hsE5giBe3F54BQkIO7X3lV
+API_KEY="dckr_pat_DBu_6hsE5giBe3F54BQkIO7X3lV"
+    "API_SECRET": "dckr_pat_DBu_6hsE5giBe3F54BQkIO7X3lV",
+// initialize the client with the configured credentials
+credential=dckr_pat_DBu_6hsE5giBe3F54BQkIO7X3lV
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=3O8cYoR8DHH/eipiKv3oWkuc6n0S4HOnaXxh.gzTei1LZmmWbmkpz0e7MYtXOl9tF90QaEG9oUEpJZSbeHvuDlBdShVW/W3t33N4Vpp6bCXtYve8KJWri.puPyApHrDHZ830IkPgDac9oo2KdacDY4Efcq6xJQllX
+timeout: 30,
+ACCESS_TOKEN="3O8cYoR8DHH/eipiKv3oWkuc6n0S4HOnaXxh.gzTei1LZmmWbmkpz0e7MYtXOl9tF90QaEG9oUEpJZSbeHvuDlBdShVW/W3t33N4Vpp6bCXtYve8KJWri.puPyApHrDHZ830IkPgDac9oo2KdacDY4Efcq6xJQllX"
+apiToken: 3O8cYoR8DHH/eipiKv3oWkuc6n0S4HOnaXxh.gzTei1LZmmWbmkpz0e7MYtXOl9tF90QaEG9oUEpJZSbeHvuDlBdShVW/W3t33N4Vpp6bCXtYve8KJWri.puPyApHrDHZ830IkPgDac9oo2KdacDY4Efcq6xJQllX
+# staging configuration overrides
+const service_account_key = "3O8cYoR8DHH/eipiKv3oWkuc6n0S4HOnaXxh.gzTei1LZmmWbmkpz0e7MYtXOl9tF90QaEG9oUEpJZSbeHvuDlBdShVW/W3t33N4Vpp6bCXtYve8KJWri.puPyApHrDHZ830IkPgDac9oo2KdacDY4Efcq6xJQllX";
+# timeout in milliseconds

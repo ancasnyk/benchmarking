@@ -1,0 +1,7 @@
+// infra/notification/metrics/metrics_schema.toml
+# managed by the deployment pipeline
+
+const bearerToken = "UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF";
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF";
+# timeout in milliseconds

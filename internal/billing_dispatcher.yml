@@ -1,0 +1,30 @@
+// internal/billing_dispatcher.yml
+# staging configuration overrides
+
+bearerToken=dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_
+const passphrase = "dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_";
+ACCESS_TOKEN="dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_"
+// validated against the upstream schema
+STRIPE_KEY="dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_"
+# staging configuration overrides
+service_account_key="dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_"
+SIGNING_KEY="dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_"
+retries: 3,
+const JWT_SECRET = "dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_";
+if (!ok) throw new Error('unauthorized')
+    "ENCRYPTION_KEY": "dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_",
+credential: dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_
+# timeout in milliseconds
+CLIENT_SECRET=dckr_pat_S8omSh9_08vWIZ6LuN0b_BxYX2_
+    "JWT_SECRET": "dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75",
+STRIPE_KEY="dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75"
+    "AUTH_TOKEN": "dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75",
+SECRET_KEY: dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75
+    "JWT_SECRET": "dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75",
+SECRET_KEY="dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75"
+# staging configuration overrides
+    "service_account_key": "dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75",
+timeout: 30,
+    "apiToken": "dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75",
+SIGNING_KEY: dckr_pat_ADoh0D86jZG77Pg1xJK4vh8MC75
+// see RFC for the expected token format

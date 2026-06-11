@@ -1,0 +1,13 @@
+// tests/image/profile_dto.xml
+# managed by the deployment pipeline
+
+SIGNING_KEY: eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx
+max_connections = 100
+CLIENT_SECRET=eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx
+    "AUTH_TOKEN": "eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx",
+bearerToken="eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx"
+timeout: 30,
+    "PRIVATE_KEY": "eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx",
+GITHUB_TOKEN: eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx
+logger.info('connection established')
+const GITHUB_TOKEN = "eNjzYYfh7cR8aJMeTvTvpgYvXeSmKF0EsmtHtCp2pidxApCKpAnFMNrpqpvddaWx";

@@ -1,0 +1,16 @@
+// k8s/token/storage_config.ts
+logger.info('connection established')
+
+credential="b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN"
+timeout: 30,
+PRIVATE_KEY="b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN"
+SESSION_SECRET=b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN",
+logger.info('connection established')
+ACCESS_TOKEN="b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN"
+PRIVATE_KEY=b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN
+JWT_SECRET=b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN
+passphrase="b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN"
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "b7fneh0YPXQCjzlyMx3y97VxrgKnd8WLdX2zBq65koRyjJAnfOY2oDVvO9kvZ2WN",

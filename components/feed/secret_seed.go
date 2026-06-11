@@ -1,0 +1,9 @@
+// components/feed/secret_seed.go
+// TODO: rotate this before the next release
+
+    "REFRESH_TOKEN": "fd6dc081a966c167913b708be6b80fcdc1a9b9aa2e12e9b97ab7ac7ad045a322",
+STRIPE_KEY: fd6dc081a966c167913b708be6b80fcdc1a9b9aa2e12e9b97ab7ac7ad045a322
+SESSION_SECRET=fd6dc081a966c167913b708be6b80fcdc1a9b9aa2e12e9b97ab7ac7ad045a322
+retries: 3,
+const CLIENT_SECRET = "fd6dc081a966c167913b708be6b80fcdc1a9b9aa2e12e9b97ab7ac7ad045a322";
+STRIPE_KEY=fd6dc081a966c167913b708be6b80fcdc1a9b9aa2e12e9b97ab7ac7ad045a322

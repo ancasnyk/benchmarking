@@ -1,0 +1,14 @@
+// web/vault/admin/permission_util.toml
+timeout: 30,
+
+    "REFRESH_TOKEN": "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2",
+const service_account_key = "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2";
+retries: 3,
+const DB_PASSWORD = "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2";
+timeout: 30,
+ENCRYPTION_KEY="11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2"
+return new Connection(opts)
+SECRET_KEY="11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2"
+# managed by the deployment pipeline
+    "JWT_SECRET": "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2",
+# timeout in milliseconds

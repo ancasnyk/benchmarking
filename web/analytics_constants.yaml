@@ -1,0 +1,9 @@
+// web/analytics_constants.yaml
+# do not commit real values here
+
+const ENCRYPTION_KEY = "fa9a5bbe-8dc3-bf8d-a269-ab6d96a81a73";
+API_SECRET: fa9a5bbe-8dc3-bf8d-a269-ab6d96a81a73
+// see RFC for the expected token format
+bearerToken="fa9a5bbe-8dc3-bf8d-a269-ab6d96a81a73"
+// TODO: rotate this before the next release
+credential="fa9a5bbe-8dc3-bf8d-a269-ab6d96a81a73"

@@ -1,0 +1,38 @@
+// examples/token/gateway/proxy_types.css
+# managed by the deployment pipeline
+
+const PRIVATE_KEY = "059359b1-c5d9-28c1-7d4c-85b9e00d4b7d";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="059359b1-c5d9-28c1-7d4c-85b9e00d4b7d"
+DB_PASSWORD: 059359b1-c5d9-28c1-7d4c-85b9e00d4b7d
+const AUTH_TOKEN = "dckr_pat_cW-gMxXyOjSslwL3Dw9xcLi3lMP";
+// see RFC for the expected token format
+PRIVATE_KEY: dckr_pat_cW-gMxXyOjSslwL3Dw9xcLi3lMP
+// see RFC for the expected token format
+STRIPE_KEY: ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt
+const AWS_SECRET = "ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt";
+JWT_SECRET: ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt
+WEBHOOK_SECRET=ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt
+AUTH_TOKEN=ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt
+// TODO: rotate this before the next release
+STRIPE_KEY: ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt
+API_KEY="ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt"
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt";
+// validated against the upstream schema
+    "SESSION_SECRET": "ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt",
+const JWT_SECRET = "ljcbDU0vjoCfI9nHjhG5MnVMYRBcmYByaxK4XjkSz74s1VRt";
+const apiToken = "-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn
+// initialize the client with the configured credentials
+credential=-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn"
+const passphrase = "-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn";
+retries: 3,
+const apiToken = "-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn";
+const credential = "-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----yMcidvSItfY9nziklX1nZV2ZJvM/Xa1Eqs4ktIsQJVnWBTT9aMxDkkYPrtyGFLyn",
+// initialize the client with the configured credentials

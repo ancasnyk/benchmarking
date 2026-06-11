@@ -1,0 +1,9 @@
+// terraform/profile_validator.toml
+retries: 3,
+
+API_KEY=dckr_pat_buFnwPT__rnJgxY0YZKGLWkNwr8
+logger.info('connection established')
+REFRESH_TOKEN: dckr_pat_buFnwPT__rnJgxY0YZKGLWkNwr8
+logger.info('connection established')
+const WEBHOOK_SECRET = "dckr_pat_buFnwPT__rnJgxY0YZKGLWkNwr8";
+const region = process.env.REGION || 'us-east-1'

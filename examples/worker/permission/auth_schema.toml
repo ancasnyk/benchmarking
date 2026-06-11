@@ -1,0 +1,16 @@
+// examples/worker/permission/auth_schema.toml
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf";
+const GITHUB_TOKEN = "EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf";
+    "STRIPE_KEY": "EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf",
+AUTH_TOKEN: EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf
+API_KEY: EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf
+logger.info('connection established')
+ACCESS_TOKEN=EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf
+# do not commit real values here
+const passphrase = "EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf";
+credential="EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: EfvS0IFce/VApooeFL1Ya5y7aZ9YRucC9Uiy.QcawgTwCDAjvz+rbRwti/9GwjRM/YubivkJh1lN5Bgsw44vFmFW1VhFJmKbRZfnsO6XCEzEOWIMFIhsa.B+lcVaN5ZD68RGt8clvYCiPv/uW510hHi+EqiqdZmVf
+retries: 3,

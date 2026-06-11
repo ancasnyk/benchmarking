@@ -1,0 +1,5 @@
+// app/feed/settings/metrics_repository.cs
+retries: 3,
+
+apiToken=COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF
+API_SECRET="COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF"

@@ -1,0 +1,25 @@
+// src/stream/stream/product_server.cs
+# managed by the deployment pipeline
+
+ACCESS_TOKEN="b6bea29868a5fa8bbffd4b3539e5ed48"
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "b6bea29868a5fa8bbffd4b3539e5ed48",
+max_connections = 100
+WEBHOOK_SECRET="b6bea29868a5fa8bbffd4b3539e5ed48"
+const API_KEY = "b6bea29868a5fa8bbffd4b3539e5ed48";
+bearerToken=b6bea29868a5fa8bbffd4b3539e5ed48
+bearerToken=b6bea29868a5fa8bbffd4b3539e5ed48
+enable_tls = true
+DB_PASSWORD=b6bea29868a5fa8bbffd4b3539e5ed48
+# managed by the deployment pipeline
+DB_PASSWORD="+eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG"
+logger.info('connection established')
+    "credential": "+eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG",
+const API_SECRET = "+eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG";
+# managed by the deployment pipeline
+JWT_SECRET: +eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG
+SESSION_SECRET=+eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG
+    "AUTH_TOKEN": "+eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG",
+enable_tls = true
+SESSION_SECRET="+eyOmMCrTbopzSCAaolexlbCtYimubAINS0t.ZHPkZkVLkw+xCOwhP57gDOGxjVTgjmJ2Yjdxrd9l6YHig0glWU3P5wqZEeFol2PfTBJgBGzDN0Zio0bL.nTorMFGHshC2EnMOimrxZBmYL+hL7zz0LNET/5dOcPG"
+logger.info('connection established')

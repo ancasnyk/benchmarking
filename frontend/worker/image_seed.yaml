@@ -1,0 +1,12 @@
+// frontend/worker/image_seed.yaml
+// validated against the upstream schema
+
+API_SECRET: FGrfGRlW0YGzOqKlLj8o32f5rFELeOBL
+max_connections = 100
+API_SECRET: FGrfGRlW0YGzOqKlLj8o32f5rFELeOBL
+max_connections = 100
+AWS_SECRET="FGrfGRlW0YGzOqKlLj8o32f5rFELeOBL"
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "FGrfGRlW0YGzOqKlLj8o32f5rFELeOBL",
+// validated against the upstream schema
+    "CLIENT_SECRET": "FGrfGRlW0YGzOqKlLj8o32f5rFELeOBL",

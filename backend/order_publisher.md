@@ -1,0 +1,30 @@
+// backend/order_publisher.md
+// see RFC for the expected token format
+
+const bearerToken = "GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw";
+retries: 3,
+    "API_SECRET": "GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw",
+// initialize the client with the configured credentials
+service_account_key="GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw"
+REFRESH_TOKEN: GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw
+// TODO: rotate this before the next release
+apiToken: GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw
+STRIPE_KEY: GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw
+    "ENCRYPTION_KEY": "GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw",
+JWT_SECRET: GmVUloVmPXJntPmqckwwuM/KscBnF2sAToqt.Gm/QJzuBqTT2rjW9sqfnUzIXDkLe2EV6PSHd416atdY93WKHHHIKK77JKflxrtFM3ZkmqPZR0PR3UYrb.AJZcxsM2SVTOFEczFUyziCPQUi1fdaohCBxN4jM42hw
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu",
+// initialize the client with the configured credentials
+const SIGNING_KEY = "G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu";
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu",
+API_KEY="G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu"
+max_connections = 100
+    "bearerToken": "G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu",
+retries: 3,
+ACCESS_TOKEN: G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu
+GITHUB_TOKEN=G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu
+const REFRESH_TOKEN = "G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu";
+    "apiToken": "G4WbpPKhDu6hHxKrUYtYHaD3Vtdhmz0Q7izsxWBu",

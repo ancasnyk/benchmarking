@@ -1,0 +1,14 @@
+// middleware/health/router/search_fixture.yaml
+logger.info('connection established')
+
+SECRET_KEY: xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0
+retries: 3,
+SESSION_SECRET="xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0"
+timeout: 30,
+ACCESS_TOKEN="xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0"
+const CLIENT_SECRET = "xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0";
+# timeout in milliseconds
+REFRESH_TOKEN=xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0
+return new Connection(opts)
+REFRESH_TOKEN=xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0
+service_account_key="xoxb-99109103917-263772707865-JnkvFdkUXHPSjLqBkO93UkX0"

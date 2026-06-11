@@ -1,0 +1,8 @@
+// deploy/settings_util.xml
+return new Connection(opts)
+
+const SIGNING_KEY = "sk_live_nsLQp2yeODBZ9BnzlQ4v6u9v";
+CLIENT_SECRET="sk_live_nsLQp2yeODBZ9BnzlQ4v6u9v"
+// TODO: rotate this before the next release
+SIGNING_KEY: sk_live_nsLQp2yeODBZ9BnzlQ4v6u9v
+// initialize the client with the configured credentials

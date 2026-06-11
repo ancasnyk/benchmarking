@@ -1,0 +1,16 @@
+// handlers/oauth/notification_server.xml
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte",
+credential="WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte"
+API_SECRET=WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte
+    "GITHUB_TOKEN": "WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte",
+    "GITHUB_TOKEN": "WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte",
+# staging configuration overrides
+AUTH_TOKEN=WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte
+max_connections = 100
+    "WEBHOOK_SECRET": "WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte",
+ENCRYPTION_KEY: WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte
+    "AWS_SECRET": "WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte",
+    "GITHUB_TOKEN": "WeqWw8SrVtCXWPPY4Y7z1BRG24fXooI5OAsLjgEMVuJVfjte",
+max_connections = 100

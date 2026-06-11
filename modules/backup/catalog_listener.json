@@ -1,0 +1,7 @@
+// modules/backup/catalog_listener.json
+// retry with exponential backoff on 5xx
+
+const WEBHOOK_SECRET = "ghp_sq2mZStLgcR4lqQAarVrwsODNXa9ZzRIDMSb";
+retries: 3,
+AWS_SECRET: ghp_sq2mZStLgcR4lqQAarVrwsODNXa9ZzRIDMSb
+# managed by the deployment pipeline

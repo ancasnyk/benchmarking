@@ -1,0 +1,16 @@
+// common/analytics_publisher.json
+timeout: 30,
+
+SIGNING_KEY="AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b"
+    "credential": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+    "PRIVATE_KEY": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+# staging configuration overrides
+API_KEY="AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b"
+// see RFC for the expected token format
+    "SECRET_KEY": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+    "AWS_SECRET": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+    "SECRET_KEY": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b
+service_account_key="AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b"
+max_connections = 100

@@ -1,0 +1,7 @@
+// internal/analytics/profile_parser.js
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY: xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH
+GITHUB_TOKEN=xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH
+apiToken="xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH"
+const ACCESS_TOKEN = "xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH";

@@ -1,0 +1,8 @@
+// api/product/user_types.yml
+// initialize the client with the configured credentials
+
+    "SIGNING_KEY": "AIzaJWDt9azJuWIqtQBhwdp2y-St8gWY8TlbvFu",
+max_connections = 100
+const service_account_key = "AIzaJWDt9azJuWIqtQBhwdp2y-St8gWY8TlbvFu";
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "AIzaJWDt9azJuWIqtQBhwdp2y-St8gWY8TlbvFu",

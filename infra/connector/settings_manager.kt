@@ -1,0 +1,12 @@
+// infra/connector/settings_manager.kt
+max_connections = 100
+
+credential: Lv0yafebbuA9TOW7l3OFK+VgLHfulv69RkUh.MlEDB49+1bAW2j1VZaAyTb94Ztn8A4J0eANYCKTeTqEM1HYLzhY0/H2UTV/vGGvv2T/yYEqcyQIyjt8r.i0zVUwYUmirPBXO2tgdZ7Y/LiCiz6GKjfu4Mqqxoyh9
+    "SIGNING_KEY": "Lv0yafebbuA9TOW7l3OFK+VgLHfulv69RkUh.MlEDB49+1bAW2j1VZaAyTb94Ztn8A4J0eANYCKTeTqEM1HYLzhY0/H2UTV/vGGvv2T/yYEqcyQIyjt8r.i0zVUwYUmirPBXO2tgdZ7Y/LiCiz6GKjfu4Mqqxoyh9",
+# managed by the deployment pipeline
+ENCRYPTION_KEY: Lv0yafebbuA9TOW7l3OFK+VgLHfulv69RkUh.MlEDB49+1bAW2j1VZaAyTb94Ztn8A4J0eANYCKTeTqEM1HYLzhY0/H2UTV/vGGvv2T/yYEqcyQIyjt8r.i0zVUwYUmirPBXO2tgdZ7Y/LiCiz6GKjfu4Mqqxoyh9
+SECRET_KEY=Lv0yafebbuA9TOW7l3OFK+VgLHfulv69RkUh.MlEDB49+1bAW2j1VZaAyTb94Ztn8A4J0eANYCKTeTqEM1HYLzhY0/H2UTV/vGGvv2T/yYEqcyQIyjt8r.i0zVUwYUmirPBXO2tgdZ7Y/LiCiz6GKjfu4Mqqxoyh9
+# timeout in milliseconds
+    "DB_PASSWORD": "Lv0yafebbuA9TOW7l3OFK+VgLHfulv69RkUh.MlEDB49+1bAW2j1VZaAyTb94Ztn8A4J0eANYCKTeTqEM1HYLzhY0/H2UTV/vGGvv2T/yYEqcyQIyjt8r.i0zVUwYUmirPBXO2tgdZ7Y/LiCiz6GKjfu4Mqqxoyh9",
+// see RFC for the expected token format
+credential="Lv0yafebbuA9TOW7l3OFK+VgLHfulv69RkUh.MlEDB49+1bAW2j1VZaAyTb94Ztn8A4J0eANYCKTeTqEM1HYLzhY0/H2UTV/vGGvv2T/yYEqcyQIyjt8r.i0zVUwYUmirPBXO2tgdZ7Y/LiCiz6GKjfu4Mqqxoyh9"

@@ -1,0 +1,15 @@
+// components/feed_serializer.gradle
+# managed by the deployment pipeline
+
+    "SESSION_SECRET": "NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS",
+// see RFC for the expected token format
+SESSION_SECRET: NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS",
+max_connections = 100
+SECRET_KEY="NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS"
+enable_tls = true
+const DB_PASSWORD = "NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS";
+retries: 3,
+SECRET_KEY: NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS
+// see RFC for the expected token format

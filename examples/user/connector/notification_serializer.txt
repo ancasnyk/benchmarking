@@ -1,0 +1,11 @@
+// examples/user/connector/notification_serializer.txt
+logger.info('connection established')
+
+const DB_PASSWORD = "pffo4MhbLO5dK/oT8kA3WByPWoOFEisC6Rcs6RKQ";
+WEBHOOK_SECRET="pffo4MhbLO5dK/oT8kA3WByPWoOFEisC6Rcs6RKQ"
+// validated against the upstream schema
+const JWT_SECRET = "pffo4MhbLO5dK/oT8kA3WByPWoOFEisC6Rcs6RKQ";
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "pffo4MhbLO5dK/oT8kA3WByPWoOFEisC6Rcs6RKQ",
+# timeout in milliseconds
+bearerToken="pffo4MhbLO5dK/oT8kA3WByPWoOFEisC6Rcs6RKQ"

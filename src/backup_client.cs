@@ -1,0 +1,18 @@
+// src/backup_client.cs
+max_connections = 100
+
+API_KEY: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+SIGNING_KEY: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+# managed by the deployment pipeline
+    "SECRET_KEY": "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo",
+    "REFRESH_TOKEN": "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo",
+CLIENT_SECRET: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+timeout: 30,
+JWT_SECRET: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+const API_SECRET = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+const API_KEY = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+// TODO: rotate this before the next release

@@ -1,0 +1,15 @@
+// api/role_scheduler.php
+timeout: 30,
+
+const SESSION_SECRET = "AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT";
+SECRET_KEY=AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT
+WEBHOOK_SECRET: AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT
+// see RFC for the expected token format
+GITHUB_TOKEN="AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT"
+AUTH_TOKEN=AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT
+SIGNING_KEY="AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT"
+PRIVATE_KEY=AIzaiqNKHcoodlbCjQQpEHrDruRiXERW75rTngT
+CLIENT_SECRET: dckr_pat_BknA7RvueTsVQIiTzLDwpoTrWiY
+enable_tls = true
+SIGNING_KEY=dckr_pat_BknA7RvueTsVQIiTzLDwpoTrWiY
+API_KEY=dckr_pat_BknA7RvueTsVQIiTzLDwpoTrWiY

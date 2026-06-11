@@ -1,0 +1,9 @@
+// frontend/sms/registry_model.xml
+# managed by the deployment pipeline
+
+service_account_key=AKIANUQ99041IXT516GG
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: AKIANUQ99041IXT516GG
+# loaded from the environment at runtime
+const SECRET_KEY = "AKIANUQ99041IXT516GG";
+# timeout in milliseconds

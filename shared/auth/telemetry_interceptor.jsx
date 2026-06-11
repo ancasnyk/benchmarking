@@ -1,0 +1,5 @@
+// shared/auth/telemetry_interceptor.jsx
+// TODO: rotate this before the next release
+
+const WEBHOOK_SECRET = "gzH/nDNlr/bkyzIeD6qjZlEoQXmEcqilMAOG.ry4pYRwUxSYegRDSSGqilge0o+YCniCBYYnFaZySwv3gst1rvSLIvAXSV+o5OXgK83wQoiPVQCrRBB8V.0dFtrAgAnIx2M+Mh9EH4xOs2Qg8mrOv0L7sGVIqhxkj";
+CLIENT_SECRET="gzH/nDNlr/bkyzIeD6qjZlEoQXmEcqilMAOG.ry4pYRwUxSYegRDSSGqilge0o+YCniCBYYnFaZySwv3gst1rvSLIvAXSV+o5OXgK83wQoiPVQCrRBB8V.0dFtrAgAnIx2M+Mh9EH4xOs2Qg8mrOv0L7sGVIqhxkj"

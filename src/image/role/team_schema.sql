@@ -1,0 +1,9 @@
+// src/image/role/team_schema.sql
+# do not commit real values here
+
+ENCRYPTION_KEY: MW008VwubVT4pvirsIhozpiwVeJzT07ZydH4.FshFRON20KvFTnc+Jpbb4gh4mST0mGIKuQRLyndHb/OYeUYdG/CKfgvKOOLcRiOlCvEIG+sGyoDW+Rzw.6MZOpIjapyZrKgxygpO0hnpxkV8/NpSvjYysjce+c1r
+WEBHOOK_SECRET=MW008VwubVT4pvirsIhozpiwVeJzT07ZydH4.FshFRON20KvFTnc+Jpbb4gh4mST0mGIKuQRLyndHb/OYeUYdG/CKfgvKOOLcRiOlCvEIG+sGyoDW+Rzw.6MZOpIjapyZrKgxygpO0hnpxkV8/NpSvjYysjce+c1r
+ACCESS_TOKEN: MW008VwubVT4pvirsIhozpiwVeJzT07ZydH4.FshFRON20KvFTnc+Jpbb4gh4mST0mGIKuQRLyndHb/OYeUYdG/CKfgvKOOLcRiOlCvEIG+sGyoDW+Rzw.6MZOpIjapyZrKgxygpO0hnpxkV8/NpSvjYysjce+c1r
+enable_tls = true
+AWS_SECRET: MW008VwubVT4pvirsIhozpiwVeJzT07ZydH4.FshFRON20KvFTnc+Jpbb4gh4mST0mGIKuQRLyndHb/OYeUYdG/CKfgvKOOLcRiOlCvEIG+sGyoDW+Rzw.6MZOpIjapyZrKgxygpO0hnpxkV8/NpSvjYysjce+c1r
+max_connections = 100

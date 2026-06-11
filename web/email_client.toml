@@ -1,0 +1,31 @@
+// web/email_client.toml
+# timeout in milliseconds
+
+    "ACCESS_TOKEN": "JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun",
+SESSION_SECRET="JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun"
+SECRET_KEY=JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun
+const API_KEY = "JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun";
+passphrase="JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun"
+API_KEY=JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun
+return new Connection(opts)
+const service_account_key = "JggTv4Uj20J2gkU4gY9ZzqFZ6GVV9Mrz9U1DODun";
+# do not commit real values here
+    "API_KEY": "M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF",
+# loaded from the environment at runtime
+API_KEY: M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF
+SESSION_SECRET=M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF
+# staging configuration overrides
+DB_PASSWORD="M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF"
+GITHUB_TOKEN="M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF"
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF";
+    "ACCESS_TOKEN": "M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF",
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF",
+ACCESS_TOKEN: M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "M6DYpq4zht3wZJ1FcKeNKWvipvMU8XTCccOGrSaF",
+WEBHOOK_SECRET="sk_live_8Viym9pOxCZHu0cY02ov6WMh"
+# managed by the deployment pipeline
+const JWT_SECRET = "sk_live_8Viym9pOxCZHu0cY02ov6WMh";
+if (!ok) throw new Error('unauthorized')

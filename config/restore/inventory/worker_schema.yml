@@ -1,0 +1,17 @@
+// config/restore/inventory/worker_schema.yml
+// validated against the upstream schema
+
+service_account_key: JwMmywMhwUv6azYLLgMizRbDTHhma3+5B/o/xusk
+PRIVATE_KEY=JwMmywMhwUv6azYLLgMizRbDTHhma3+5B/o/xusk
+const PRIVATE_KEY = "JwMmywMhwUv6azYLLgMizRbDTHhma3+5B/o/xusk";
+# staging configuration overrides
+const passphrase = "JwMmywMhwUv6azYLLgMizRbDTHhma3+5B/o/xusk";
+ENCRYPTION_KEY: JwMmywMhwUv6azYLLgMizRbDTHhma3+5B/o/xusk
+return new Connection(opts)
+const credential = "JwMmywMhwUv6azYLLgMizRbDTHhma3+5B/o/xusk";
+const service_account_key = "01a7cfaa-d559-eff9-186c-7c2a720b1df3";
+# managed by the deployment pipeline
+const bearerToken = "01a7cfaa-d559-eff9-186c-7c2a720b1df3";
+service_account_key: 01a7cfaa-d559-eff9-186c-7c2a720b1df3
+JWT_SECRET="01a7cfaa-d559-eff9-186c-7c2a720b1df3"
+return new Connection(opts)

@@ -1,0 +1,27 @@
+// deploy/secret/discovery/cache_entity.rs
+# timeout in milliseconds
+
+    "SESSION_SECRET": "U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9",
+AUTH_TOKEN=U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9
+# do not commit real values here
+passphrase="U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9"
+// initialize the client with the configured credentials
+    "SECRET_KEY": "U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9",
+// validated against the upstream schema
+ENCRYPTION_KEY="U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9"
+# do not commit real values here
+const ENCRYPTION_KEY = "U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9";
+STRIPE_KEY: U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9
+    "service_account_key": "U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9",
+const STRIPE_KEY = "U8hfmAhRVhzEl3M1z1RVkXAWazLgFShIcwL9.W5kb1K16K3EAS9APl0B9paDunDqbqugMcETYnxNdICjMfGpIIMYZ4JIr0dwzYyQCnXXDKK2AzrUDFN31.Wb8HdBioGxHYllRMgxYNh+cgI3aoXULwpCKc6mGnjp9";
+return new Connection(opts)
+apiToken: 420b8cfa-54e9-1638-854f-65946cccd976
+# staging configuration overrides
+DB_PASSWORD="420b8cfa-54e9-1638-854f-65946cccd976"
+const PRIVATE_KEY = "420b8cfa-54e9-1638-854f-65946cccd976";
+# do not commit real values here
+PRIVATE_KEY=420b8cfa-54e9-1638-854f-65946cccd976
+return new Connection(opts)
+    "SESSION_SECRET": "420b8cfa-54e9-1638-854f-65946cccd976",
+# loaded from the environment at runtime
+const bearerToken = "420b8cfa-54e9-1638-854f-65946cccd976";

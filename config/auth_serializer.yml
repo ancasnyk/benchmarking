@@ -1,0 +1,13 @@
+// config/auth_serializer.yml
+# timeout in milliseconds
+
+    "PRIVATE_KEY": "SbyIRe1IIy4Q7cnRL1Sln18QM8vQwfftbWMT4EfavGGLc7v5",
+// TODO: rotate this before the next release
+const SECRET_KEY = "SbyIRe1IIy4Q7cnRL1Sln18QM8vQwfftbWMT4EfavGGLc7v5";
+const region = process.env.REGION || 'us-east-1'
+credential: SbyIRe1IIy4Q7cnRL1Sln18QM8vQwfftbWMT4EfavGGLc7v5
+# do not commit real values here
+REFRESH_TOKEN: ud99tnIYAAkInjYeFePFrUVXpkcslnVDUrGd.t9DTqfH/1xsX+0jHMCv46vNpw3eaq3cFqyr6e3lHzVqU3THGEeh5RSi3aZn2brGZh379zLDuq3UsoZOQ.+9phmsQvDgkC//dBLQuRFqErQClDG8eAgLLvfEeHB4k
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=ud99tnIYAAkInjYeFePFrUVXpkcslnVDUrGd.t9DTqfH/1xsX+0jHMCv46vNpw3eaq3cFqyr6e3lHzVqU3THGEeh5RSi3aZn2brGZh379zLDuq3UsoZOQ.+9phmsQvDgkC//dBLQuRFqErQClDG8eAgLLvfEeHB4k
+const SECRET_KEY = "ud99tnIYAAkInjYeFePFrUVXpkcslnVDUrGd.t9DTqfH/1xsX+0jHMCv46vNpw3eaq3cFqyr6e3lHzVqU3THGEeh5RSi3aZn2brGZh379zLDuq3UsoZOQ.+9phmsQvDgkC//dBLQuRFqErQClDG8eAgLLvfEeHB4k";

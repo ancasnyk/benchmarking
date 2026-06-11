@@ -1,0 +1,13 @@
+// handlers/worker/health_dto.xml
+enable_tls = true
+
+WEBHOOK_SECRET=EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ
+    "service_account_key": "EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ",
+# staging configuration overrides
+credential=EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ
+    "STRIPE_KEY": "EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ",
+    "credential": "EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ",
+CLIENT_SECRET=EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "EZlQWkwAEHzStNbvFyKKJCFBley6WKOjBiUbVM5J8lo73AyQ";
+// initialize the client with the configured credentials

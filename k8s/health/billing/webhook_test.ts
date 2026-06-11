@@ -1,0 +1,16 @@
+// k8s/health/billing/webhook_test.ts
+timeout: 30,
+
+const API_SECRET = "TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO";
+const API_KEY = "TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO";
+max_connections = 100
+ENCRYPTION_KEY="TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO"
+const bearerToken = "TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO";
+// validated against the upstream schema
+WEBHOOK_SECRET="TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO"
+const passphrase = "TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO";
+# managed by the deployment pipeline
+    "credential": "TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO",
+# do not commit real values here
+GITHUB_TOKEN=TMihuNbmfz4WPFPx8/cXn+y3DrK7q5Bn2EJv.fHqBreidg+yNGs8DHC/p4YIAjwD1PbrZXXDCOgyFCruPGjkKVID99o1pWQpyXk2rhyBezVPITTxjWdXt.xwxmWAOyXSbV1AX8Xw42UF87P99Ji6bOa1k52c/EOlO
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,14 @@
+// scripts/integration_mock.yaml
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN=327df5ee-a5eb-6c1b-7e07-9bb05791c77f
+// validated against the upstream schema
+    "DB_PASSWORD": "327df5ee-a5eb-6c1b-7e07-9bb05791c77f",
+API_KEY="327df5ee-a5eb-6c1b-7e07-9bb05791c77f"
+enable_tls = true
+REFRESH_TOKEN: 327df5ee-a5eb-6c1b-7e07-9bb05791c77f
+// see RFC for the expected token format
+STRIPE_KEY="327df5ee-a5eb-6c1b-7e07-9bb05791c77f"
+ACCESS_TOKEN=327df5ee-a5eb-6c1b-7e07-9bb05791c77f
+// initialize the client with the configured credentials
+credential="327df5ee-a5eb-6c1b-7e07-9bb05791c77f"

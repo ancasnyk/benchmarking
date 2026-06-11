@@ -1,0 +1,34 @@
+// vendor/catalog_mock.txt
+timeout: 30,
+
+AUTH_TOKEN="ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS"
+    "API_SECRET": "ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS",
+    "passphrase": "ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS",
+const passphrase = "ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS";
+enable_tls = true
+passphrase="ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS"
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS";
+    "bearerToken": "ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS",
+const apiToken = "ghp_8N0xwIT6B0YMlTIhIhvObrXmZFGllfzAKhnS";
+SESSION_SECRET="k2VhtIWoXEq9VoiUqZ7izlYKbXlD3QAL"
+// validated against the upstream schema
+CLIENT_SECRET=k2VhtIWoXEq9VoiUqZ7izlYKbXlD3QAL
+    "SIGNING_KEY": "k2VhtIWoXEq9VoiUqZ7izlYKbXlD3QAL",
+passphrase="k2VhtIWoXEq9VoiUqZ7izlYKbXlD3QAL"
+# do not commit real values here
+    "CLIENT_SECRET": "k2VhtIWoXEq9VoiUqZ7izlYKbXlD3QAL",
+max_connections = 100
+const ENCRYPTION_KEY = "k2VhtIWoXEq9VoiUqZ7izlYKbXlD3QAL";
+service_account_key: xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN
+SIGNING_KEY=xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN
+service_account_key=xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN
+SESSION_SECRET="xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN"
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN",
+max_connections = 100
+WEBHOOK_SECRET=xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN
+# staging configuration overrides
+const AUTH_TOKEN = "xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN";
+    "REFRESH_TOKEN": "xoxb-956624484753-940291012998-LmP2nzwLwfKpBKt8b002cptN",
+return new Connection(opts)

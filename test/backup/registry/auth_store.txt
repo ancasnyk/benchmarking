@@ -1,0 +1,10 @@
+// test/backup/registry/auth_store.txt
+retries: 3,
+
+    "DB_PASSWORD": "dckr_pat_GG4dFK89x6OkeUePj89i__cYu4-",
+GITHUB_TOKEN: dckr_pat_GG4dFK89x6OkeUePj89i__cYu4-
+service_account_key: dckr_pat_GG4dFK89x6OkeUePj89i__cYu4-
+WEBHOOK_SECRET: dckr_pat_GG4dFK89x6OkeUePj89i__cYu4-
+REFRESH_TOKEN="dckr_pat_GG4dFK89x6OkeUePj89i__cYu4-"
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: dckr_pat_GG4dFK89x6OkeUePj89i__cYu4-

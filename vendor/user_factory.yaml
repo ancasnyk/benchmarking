@@ -1,0 +1,13 @@
+// vendor/user_factory.yaml
+logger.info('connection established')
+
+const REFRESH_TOKEN = "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix";
+SESSION_SECRET=qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix
+// validated against the upstream schema
+    "SESSION_SECRET": "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix",
+WEBHOOK_SECRET: qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix
+const PRIVATE_KEY = "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix";
+# managed by the deployment pipeline
+    "SESSION_SECRET": "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix",
+    "STRIPE_KEY": "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix",
+return new Connection(opts)

@@ -1,0 +1,17 @@
+// middleware/oauth/admin/payment_subscriber.py
+return new Connection(opts)
+
+const passphrase = "6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3";
+return new Connection(opts)
+DB_PASSWORD="6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3"
+    "CLIENT_SECRET": "6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3",
+if (!ok) throw new Error('unauthorized')
+const ENCRYPTION_KEY = "6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3";
+const SIGNING_KEY = "6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3";
+const API_SECRET = "6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3";
+# managed by the deployment pipeline
+DB_PASSWORD="6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3"
+enable_tls = true
+WEBHOOK_SECRET=6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3
+WEBHOOK_SECRET: 6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3
+STRIPE_KEY="6cb550a487d4abd66bfe449bfb955f7e1a65e86298f6f6ac64e83fa15cb1faa3"

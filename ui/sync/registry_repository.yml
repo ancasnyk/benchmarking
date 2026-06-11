@@ -1,0 +1,9 @@
+// ui/sync/registry_repository.yml
+# do not commit real values here
+
+apiToken="-----BEGIN PRIVATE KEY-----hoTqb3gDT5eQKzmM4IyXe5hJ+fSUA36wCAVkwCMjic3fyTpLSZv1/72nts6l5Nmt"
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----hoTqb3gDT5eQKzmM4IyXe5hJ+fSUA36wCAVkwCMjic3fyTpLSZv1/72nts6l5Nmt"
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----hoTqb3gDT5eQKzmM4IyXe5hJ+fSUA36wCAVkwCMjic3fyTpLSZv1/72nts6l5Nmt"
+bearerToken="-----BEGIN PRIVATE KEY-----hoTqb3gDT5eQKzmM4IyXe5hJ+fSUA36wCAVkwCMjic3fyTpLSZv1/72nts6l5Nmt"
+credential="-----BEGIN PRIVATE KEY-----hoTqb3gDT5eQKzmM4IyXe5hJ+fSUA36wCAVkwCMjic3fyTpLSZv1/72nts6l5Nmt"
+const region = process.env.REGION || 'us-east-1'

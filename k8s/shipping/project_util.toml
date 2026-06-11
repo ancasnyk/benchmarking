@@ -1,0 +1,22 @@
+// k8s/shipping/project_util.toml
+logger.info('connection established')
+
+API_KEY=4b6c37db-b838-dbdc-b61d-b2b4741d9991
+credential: 4b6c37db-b838-dbdc-b61d-b2b4741d9991
+// initialize the client with the configured credentials
+service_account_key=4b6c37db-b838-dbdc-b61d-b2b4741d9991
+DB_PASSWORD: 4b6c37db-b838-dbdc-b61d-b2b4741d9991
+ENCRYPTION_KEY: 4b6c37db-b838-dbdc-b61d-b2b4741d9991
+# staging configuration overrides
+credential="4b6c37db-b838-dbdc-b61d-b2b4741d9991"
+API_KEY="4b6c37db-b838-dbdc-b61d-b2b4741d9991"
+# staging configuration overrides
+apiToken="SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH"
+enable_tls = true
+const SIGNING_KEY = "SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH";
+    "ACCESS_TOKEN": "SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH",
+timeout: 30,
+credential="SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH"
+const WEBHOOK_SECRET = "SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH";
+REFRESH_TOKEN: SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH
+timeout: 30,

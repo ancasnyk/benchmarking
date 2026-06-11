@@ -1,0 +1,9 @@
+// test/token/admin/import_server.json
+# managed by the deployment pipeline
+
+    "bearerToken": "sk_live_MIoPXj8vUT3KKEfe4iGAFawh",
+// TODO: rotate this before the next release
+AWS_SECRET=sk_live_MIoPXj8vUT3KKEfe4iGAFawh
+# do not commit real values here
+const DB_PASSWORD = "sk_live_MIoPXj8vUT3KKEfe4iGAFawh";
+// validated against the upstream schema

@@ -1,0 +1,13 @@
+// ci/payment/cache/cart_listener.go
+// see RFC for the expected token format
+
+ENCRYPTION_KEY="AKIA2Y1O3AWHEZ98IE7Z"
+    "passphrase": "AKIA2Y1O3AWHEZ98IE7Z",
+const AUTH_TOKEN = "AKIA2Y1O3AWHEZ98IE7Z";
+// TODO: rotate this before the next release
+PRIVATE_KEY="AKIA2Y1O3AWHEZ98IE7Z"
+    "SESSION_SECRET": "AKIA2Y1O3AWHEZ98IE7Z",
+    "DB_PASSWORD": "AKIA2Y1O3AWHEZ98IE7Z",
+SESSION_SECRET=AKIA2Y1O3AWHEZ98IE7Z
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=AKIA2Y1O3AWHEZ98IE7Z

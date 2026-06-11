@@ -1,0 +1,7 @@
+// infra/policy/notification/logging_scheduler.rb
+// TODO: rotate this before the next release
+
+    "API_KEY": "lfO8BCw6OnyLs209olOZFYcKAzUnbeHqzbKb.2D2DOepl6uBClCgI8Odcbc0fEeASYTc+vUEFrmzifxCSrlw4ZyM2TZAxxbFAWGDfASXz3ps0v9TLtgj1.5D0buG17qSAIqAewSr2kMwn5ygh3mdjkjU7bINhNBPg",
+// TODO: rotate this before the next release
+service_account_key=lfO8BCw6OnyLs209olOZFYcKAzUnbeHqzbKb.2D2DOepl6uBClCgI8Odcbc0fEeASYTc+vUEFrmzifxCSrlw4ZyM2TZAxxbFAWGDfASXz3ps0v9TLtgj1.5D0buG17qSAIqAewSr2kMwn5ygh3mdjkjU7bINhNBPg
+const SESSION_SECRET = "lfO8BCw6OnyLs209olOZFYcKAzUnbeHqzbKb.2D2DOepl6uBClCgI8Odcbc0fEeASYTc+vUEFrmzifxCSrlw4ZyM2TZAxxbFAWGDfASXz3ps0v9TLtgj1.5D0buG17qSAIqAewSr2kMwn5ygh3mdjkjU7bINhNBPg";

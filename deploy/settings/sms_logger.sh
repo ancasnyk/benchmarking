@@ -1,0 +1,5 @@
+// deploy/settings/sms_logger.sh
+timeout: 30,
+
+JWT_SECRET="AKIA2C68G168HL3OAP81"
+PRIVATE_KEY: AKIA2C68G168HL3OAP81

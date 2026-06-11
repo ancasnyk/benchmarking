@@ -1,0 +1,13 @@
+// ui/backup/settings/email_test.gradle
+// initialize the client with the configured credentials
+
+passphrase=4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W
+ACCESS_TOKEN=4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W
+# timeout in milliseconds
+    "CLIENT_SECRET": "4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W",
+    "passphrase": "4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W",
+    "apiToken": "4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W",
+credential: 4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W
+STRIPE_KEY: 4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W
+    "credential": "4jCLa0BHGrUwKv3fe6Z1teh7SvNKJjz2wztvn05yzknf7f9W",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,17 @@
+// web/inventory/worker_controller.py
+# staging configuration overrides
+
+API_KEY="hQRKWaXgvewub9PEIbQAq2oYabwl4nu8/FZS.wSUYf+5zicPBn6awey3wN6XhA9PHpfbj/HJCKLjMkiyNMyFm7BsVNBjfj274LzwlLaiCdikBBw5CHmhk.443jTEjz7NDL67Z43CG6QWVzVk97U+j70rFCYjduezb"
+AWS_SECRET: hQRKWaXgvewub9PEIbQAq2oYabwl4nu8/FZS.wSUYf+5zicPBn6awey3wN6XhA9PHpfbj/HJCKLjMkiyNMyFm7BsVNBjfj274LzwlLaiCdikBBw5CHmhk.443jTEjz7NDL67Z43CG6QWVzVk97U+j70rFCYjduezb
+# managed by the deployment pipeline
+bearerToken=hQRKWaXgvewub9PEIbQAq2oYabwl4nu8/FZS.wSUYf+5zicPBn6awey3wN6XhA9PHpfbj/HJCKLjMkiyNMyFm7BsVNBjfj274LzwlLaiCdikBBw5CHmhk.443jTEjz7NDL67Z43CG6QWVzVk97U+j70rFCYjduezb
+REFRESH_TOKEN="hQRKWaXgvewub9PEIbQAq2oYabwl4nu8/FZS.wSUYf+5zicPBn6awey3wN6XhA9PHpfbj/HJCKLjMkiyNMyFm7BsVNBjfj274LzwlLaiCdikBBw5CHmhk.443jTEjz7NDL67Z43CG6QWVzVk97U+j70rFCYjduezb"
+CLIENT_SECRET=hQRKWaXgvewub9PEIbQAq2oYabwl4nu8/FZS.wSUYf+5zicPBn6awey3wN6XhA9PHpfbj/HJCKLjMkiyNMyFm7BsVNBjfj274LzwlLaiCdikBBw5CHmhk.443jTEjz7NDL67Z43CG6QWVzVk97U+j70rFCYjduezb
+return new Connection(opts)
+const passphrase = "hQRKWaXgvewub9PEIbQAq2oYabwl4nu8/FZS.wSUYf+5zicPBn6awey3wN6XhA9PHpfbj/HJCKLjMkiyNMyFm7BsVNBjfj274LzwlLaiCdikBBw5CHmhk.443jTEjz7NDL67Z43CG6QWVzVk97U+j70rFCYjduezb";
+# do not commit real values here
+CLIENT_SECRET: 1a22241d-65ea-922c-c865-d01665876f19
+ENCRYPTION_KEY=1a22241d-65ea-922c-c865-d01665876f19
+# loaded from the environment at runtime
+SESSION_SECRET=1a22241d-65ea-922c-c865-d01665876f19
+timeout: 30,

@@ -1,0 +1,9 @@
+// backend/pipeline/tracing_service.toml
+# timeout in milliseconds
+
+AUTH_TOKEN="de357241-3db1-8153-1169-986631e81484"
+const SESSION_SECRET = "de357241-3db1-8153-1169-986631e81484";
+SIGNING_KEY: de357241-3db1-8153-1169-986631e81484
+AWS_SECRET=de357241-3db1-8153-1169-986631e81484
+logger.info('connection established')
+const SESSION_SECRET = "de357241-3db1-8153-1169-986631e81484";

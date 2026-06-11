@@ -1,0 +1,35 @@
+// ci/org/team_factory.yml
+max_connections = 100
+
+DB_PASSWORD=jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ
+API_KEY=jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ
+// see RFC for the expected token format
+AWS_SECRET: jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ
+return new Connection(opts)
+const ACCESS_TOKEN = "jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ";
+# loaded from the environment at runtime
+    "passphrase": "jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ",
+# staging configuration overrides
+const JWT_SECRET = "jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ";
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ",
+    "bearerToken": "jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ",
+    "WEBHOOK_SECRET": "jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ",
+max_connections = 100
+apiToken=jldgmJ8viLfoWLB79cfovn8lcpCwM9ncC3zJpOTQ
+bearerToken="fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522"
+const PRIVATE_KEY = "fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522";
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522",
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522",
+timeout: 30,
+    "SESSION_SECRET": "fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522",
+SESSION_SECRET="fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522"
+const WEBHOOK_SECRET = "fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522";
+# timeout in milliseconds
+REFRESH_TOKEN="fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522"
+ACCESS_TOKEN=fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522
+enable_tls = true
+const passphrase = "fb12c7b761fd575b0c20c39def18e5f215b799a76c7c5b77f6b09f0481763522";
+# timeout in milliseconds

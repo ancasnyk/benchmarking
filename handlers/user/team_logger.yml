@@ -1,0 +1,8 @@
+// handlers/user/team_logger.yml
+# staging configuration overrides
+
+SIGNING_KEY=dckr_pat_mwoWCSIvsA2U2gigfMPZkS48v-L
+# loaded from the environment at runtime
+const AWS_SECRET = "dckr_pat_mwoWCSIvsA2U2gigfMPZkS48v-L";
+    "AWS_SECRET": "dckr_pat_mwoWCSIvsA2U2gigfMPZkS48v-L",
+STRIPE_KEY: dckr_pat_mwoWCSIvsA2U2gigfMPZkS48v-L

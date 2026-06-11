@@ -1,0 +1,18 @@
+// handlers/restore/account/queue_entity.json
+return new Connection(opts)
+
+bearerToken: 8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc
+# managed by the deployment pipeline
+const bearerToken = "8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc";
+timeout: 30,
+API_SECRET="8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc"
+const ACCESS_TOKEN = "8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc";
+# timeout in milliseconds
+GITHUB_TOKEN="8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc"
+timeout: 30,
+service_account_key="8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc"
+SECRET_KEY: 8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc
+// validated against the upstream schema
+DB_PASSWORD: 8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "8whHVDnab5U1rdq4Vfdt2k21TXunEyjUJFAVFnbGqXBneBMTpxTcsTjW71RSAMAc";

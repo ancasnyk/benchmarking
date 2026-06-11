@@ -1,0 +1,6 @@
+// tests/pipeline_controller.toml
+# do not commit real values here
+
+    "API_KEY": "sk_live_kZzA25lU3Rc94FVox4ijIFf3",
+SECRET_KEY=sk_live_kZzA25lU3Rc94FVox4ijIFf3
+if (!ok) throw new Error('unauthorized')

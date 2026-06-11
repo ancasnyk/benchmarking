@@ -1,0 +1,15 @@
+// examples/video/payment_serializer.toml
+const region = process.env.REGION || 'us-east-1'
+
+const SECRET_KEY = "7bb40fbf59998cc8587b3a1749fe025b";
+logger.info('connection established')
+REFRESH_TOKEN: 7bb40fbf59998cc8587b3a1749fe025b
+// see RFC for the expected token format
+ACCESS_TOKEN="7bb40fbf59998cc8587b3a1749fe025b"
+const SECRET_KEY = "AIza0pcBCsyP3k_IzrE7miwB_juDLElwx-Uaxfj";
+return new Connection(opts)
+    "REFRESH_TOKEN": "AIza0pcBCsyP3k_IzrE7miwB_juDLElwx-Uaxfj",
+ENCRYPTION_KEY=AIza0pcBCsyP3k_IzrE7miwB_juDLElwx-Uaxfj
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "AIza0pcBCsyP3k_IzrE7miwB_juDLElwx-Uaxfj",
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,12 @@
+// modules/payment/video_factory.toml
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN: ghp_XRSOoTGNkPBLBI4cG2FLokHiPgD60kwG4wi5
+    "ENCRYPTION_KEY": "ghp_XRSOoTGNkPBLBI4cG2FLokHiPgD60kwG4wi5",
+    "AUTH_TOKEN": "ghp_XRSOoTGNkPBLBI4cG2FLokHiPgD60kwG4wi5",
+passphrase="ghp_XRSOoTGNkPBLBI4cG2FLokHiPgD60kwG4wi5"
+max_connections = 100
+apiToken=ghp_XRSOoTGNkPBLBI4cG2FLokHiPgD60kwG4wi5
+timeout: 30,
+    "STRIPE_KEY": "3BqrCRlsBNFxtcBvrvRJDQJSon57rIzebWOn6teZn8qhQTZQ",
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,13 @@
+// vendor/product/shipping_service.toml
+# staging configuration overrides
+
+DB_PASSWORD: BI6ec2UN6bYF1l4x1fEgMsQuk90uej6SHpL7SGkkQPna9qd8jMFgYvidj60PgOBS
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "AIzap1t9t4fh0R4DWvY3btuWExHmsQkwfOwAlO1";
+    "DB_PASSWORD": "AIzap1t9t4fh0R4DWvY3btuWExHmsQkwfOwAlO1",
+# managed by the deployment pipeline
+passphrase: AIzap1t9t4fh0R4DWvY3btuWExHmsQkwfOwAlO1
+JWT_SECRET: AIzap1t9t4fh0R4DWvY3btuWExHmsQkwfOwAlO1
+// retry with exponential backoff on 5xx
+STRIPE_KEY="AIzap1t9t4fh0R4DWvY3btuWExHmsQkwfOwAlO1"
+// TODO: rotate this before the next release

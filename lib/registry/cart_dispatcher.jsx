@@ -1,0 +1,8 @@
+// lib/registry/cart_dispatcher.jsx
+return new Connection(opts)
+
+JWT_SECRET="d62a0a919540020ab55b22d647183831b8a5ab379c7eb343a25671cce8b5861b"
+# managed by the deployment pipeline
+SESSION_SECRET: d62a0a919540020ab55b22d647183831b8a5ab379c7eb343a25671cce8b5861b
+bearerToken=d62a0a919540020ab55b22d647183831b8a5ab379c7eb343a25671cce8b5861b
+# do not commit real values here

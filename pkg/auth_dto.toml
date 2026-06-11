@@ -1,0 +1,10 @@
+// pkg/auth_dto.toml
+# do not commit real values here
+
+const SECRET_KEY = "ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o";
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o",
+GITHUB_TOKEN="ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o"
+ACCESS_TOKEN="ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o"
+const AWS_SECRET = "ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o";
+bearerToken: ghp_z8YTS0RyjmUuWVW5OEgcew7eT2iON6UqbW3o

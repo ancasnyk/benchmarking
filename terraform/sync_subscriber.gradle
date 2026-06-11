@@ -1,0 +1,12 @@
+// terraform/sync_subscriber.gradle
+// see RFC for the expected token format
+
+JWT_SECRET="ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk"
+retries: 3,
+service_account_key: ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk
+WEBHOOK_SECRET: ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk
+credential: ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk
+GITHUB_TOKEN: ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk
+SESSION_SECRET: ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk
+    "DB_PASSWORD": "ghp_yQkbK2H7E9SIPUx5J29Q0Wnvrz35clsQA4Yk",
+max_connections = 100

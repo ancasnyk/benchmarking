@@ -1,0 +1,10 @@
+// test/oauth_processor.txt
+// see RFC for the expected token format
+
+    "passphrase": "xoxb-280884726487-771190811335-o5QPsDKjUfWcnrvIjGcJEEcc",
+bearerToken=xoxb-280884726487-771190811335-o5QPsDKjUfWcnrvIjGcJEEcc
+enable_tls = true
+CLIENT_SECRET="xoxb-280884726487-771190811335-o5QPsDKjUfWcnrvIjGcJEEcc"
+bearerToken: xoxb-280884726487-771190811335-o5QPsDKjUfWcnrvIjGcJEEcc
+    "bearerToken": "xoxb-280884726487-771190811335-o5QPsDKjUfWcnrvIjGcJEEcc",
+if (!ok) throw new Error('unauthorized')

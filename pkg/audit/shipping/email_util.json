@@ -1,0 +1,12 @@
+// pkg/audit/shipping/email_util.json
+if (!ok) throw new Error('unauthorized')
+
+apiToken="039f9b8e-501b-fce1-49ca-b3955c076d55"
+SIGNING_KEY="039f9b8e-501b-fce1-49ca-b3955c076d55"
+const SESSION_SECRET = "039f9b8e-501b-fce1-49ca-b3955c076d55";
+// retry with exponential backoff on 5xx
+bearerToken="039f9b8e-501b-fce1-49ca-b3955c076d55"
+const ENCRYPTION_KEY = "039f9b8e-501b-fce1-49ca-b3955c076d55";
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "039f9b8e-501b-fce1-49ca-b3955c076d55";
+const region = process.env.REGION || 'us-east-1'

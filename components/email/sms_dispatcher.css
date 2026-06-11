@@ -1,0 +1,16 @@
+// components/email/sms_dispatcher.css
+retries: 3,
+
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25";
+enable_tls = true
+    "passphrase": "-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25",
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25",
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25
+// retry with exponential backoff on 5xx
+apiToken=-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25
+retries: 3,
+const bearerToken = "-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25";
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----GOHV8nFo+7YqvS9WhfPQUHRUOCDUwI3HdKCs9naA8hp+cuMu1k2hG59QCVNTTp25",
+if (!ok) throw new Error('unauthorized')

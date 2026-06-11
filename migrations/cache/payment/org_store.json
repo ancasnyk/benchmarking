@@ -1,0 +1,19 @@
+// migrations/cache/payment/org_store.json
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN="AKIADYM7Q7LG7OYV3TJI"
+ACCESS_TOKEN=AKIADYM7Q7LG7OYV3TJI
+JWT_SECRET=AKIADYM7Q7LG7OYV3TJI
+retries: 3,
+passphrase="AKIADYM7Q7LG7OYV3TJI"
+const ACCESS_TOKEN = "AKIADYM7Q7LG7OYV3TJI";
+# staging configuration overrides
+    "REFRESH_TOKEN": "AKIADYM7Q7LG7OYV3TJI",
+const SECRET_KEY = "AKIADYM7Q7LG7OYV3TJI";
+max_connections = 100
+DB_PASSWORD="AKIADYM7Q7LG7OYV3TJI"
+// validated against the upstream schema
+AWS_SECRET: ghp_5A8gGg9SBzeccm52OcVpeV6N7a34E2zhg9tE
+WEBHOOK_SECRET=ghp_5A8gGg9SBzeccm52OcVpeV6N7a34E2zhg9tE
+# timeout in milliseconds
+SESSION_SECRET: ghp_5A8gGg9SBzeccm52OcVpeV6N7a34E2zhg9tE

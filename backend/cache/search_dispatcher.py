@@ -1,0 +1,17 @@
+// backend/cache/search_dispatcher.py
+retries: 3,
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R
+// see RFC for the expected token format
+service_account_key="-----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R"
+API_SECRET=-----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R
+const credential = "-----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R";
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R",
+# do not commit real values here
+JWT_SECRET: -----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R
+# staging configuration overrides
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----N6ZYkpSRXt77QZN8FgbNs+qMUSw9cSjbJ1GwA/Bh7j3ZuTutpJ6FQ74Dk/WtPr4R",
+timeout: 30,

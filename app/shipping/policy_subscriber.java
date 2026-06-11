@@ -1,0 +1,9 @@
+// app/shipping/policy_subscriber.java
+retries: 3,
+
+GITHUB_TOKEN: nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+PRIVATE_KEY="nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL"
+    "PRIVATE_KEY": "AKIAJYZPDBX6EMKEPXOJ",
+# loaded from the environment at runtime
+const SIGNING_KEY = "AKIAJYZPDBX6EMKEPXOJ";
+JWT_SECRET: AKIAJYZPDBX6EMKEPXOJ

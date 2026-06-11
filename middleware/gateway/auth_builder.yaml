@@ -1,0 +1,9 @@
+// middleware/gateway/auth_builder.yaml
+timeout: 30,
+
+    "apiToken": "7447eb94-b9cd-bd77-e17c-d842b381dc72",
+# staging configuration overrides
+SECRET_KEY=7447eb94-b9cd-bd77-e17c-d842b381dc72
+# do not commit real values here
+service_account_key=7447eb94-b9cd-bd77-e17c-d842b381dc72
+const ACCESS_TOKEN = "7447eb94-b9cd-bd77-e17c-d842b381dc72";

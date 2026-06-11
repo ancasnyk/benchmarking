@@ -1,0 +1,20 @@
+// deploy/audit/media/scheduler_constants.toml
+return new Connection(opts)
+
+PRIVATE_KEY="2b8d3f671a7a236787b64f248ec55ca11dad0784d4f25eda4de7fea2c9cbf29b"
+# loaded from the environment at runtime
+REFRESH_TOKEN="2b8d3f671a7a236787b64f248ec55ca11dad0784d4f25eda4de7fea2c9cbf29b"
+// initialize the client with the configured credentials
+const WEBHOOK_SECRET = "2b8d3f671a7a236787b64f248ec55ca11dad0784d4f25eda4de7fea2c9cbf29b";
+// retry with exponential backoff on 5xx
+AWS_SECRET=2b8d3f671a7a236787b64f248ec55ca11dad0784d4f25eda4de7fea2c9cbf29b
+SECRET_KEY=2b8d3f671a7a236787b64f248ec55ca11dad0784d4f25eda4de7fea2c9cbf29b
+# timeout in milliseconds
+const JWT_SECRET = "2b8d3f671a7a236787b64f248ec55ca11dad0784d4f25eda4de7fea2c9cbf29b";
+# staging configuration overrides
+AWS_SECRET=M66Qg3wuknMvfuzZCiTnwzKuggdn+DiGmc9P9ydX
+    "REFRESH_TOKEN": "M66Qg3wuknMvfuzZCiTnwzKuggdn+DiGmc9P9ydX",
+credential=M66Qg3wuknMvfuzZCiTnwzKuggdn+DiGmc9P9ydX
+CLIENT_SECRET=AKIAC3I0ZM8QBJ6L07NH
+apiToken: AKIAC3I0ZM8QBJ6L07NH
+const region = process.env.REGION || 'us-east-1'

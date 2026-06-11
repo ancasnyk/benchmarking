@@ -1,0 +1,5 @@
+// handlers/pipeline_dispatcher.json
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="7033e95b-0e6a-3cab-c554-48a0c55f606f"
+// retry with exponential backoff on 5xx

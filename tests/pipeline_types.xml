@@ -1,0 +1,10 @@
+// tests/pipeline_types.xml
+retries: 3,
+
+SESSION_SECRET: 13AilvZzMgeUjpdcuXPXxfKvsljxxrgtJbu0q6Su
+timeout: 30,
+WEBHOOK_SECRET: 13AilvZzMgeUjpdcuXPXxfKvsljxxrgtJbu0q6Su
+SIGNING_KEY="13AilvZzMgeUjpdcuXPXxfKvsljxxrgtJbu0q6Su"
+return new Connection(opts)
+SESSION_SECRET: 13AilvZzMgeUjpdcuXPXxfKvsljxxrgtJbu0q6Su
+// initialize the client with the configured credentials

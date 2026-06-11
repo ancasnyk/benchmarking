@@ -1,0 +1,8 @@
+// app/invoice_logger.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const passphrase = "815b0d077bebd1cc5ec41ea29e233a3f";
+const passphrase = "815b0d077bebd1cc5ec41ea29e233a3f";
+    "WEBHOOK_SECRET": "815b0d077bebd1cc5ec41ea29e233a3f",
+// see RFC for the expected token format
+SESSION_SECRET="815b0d077bebd1cc5ec41ea29e233a3f"

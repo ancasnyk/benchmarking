@@ -1,0 +1,17 @@
+// services/restore/search_builder.toml
+# do not commit real values here
+
+WEBHOOK_SECRET: s8SgdzyqmQTAbHBMpRYxwEEtW5hxKiPYDAdViavcgjtNkOAeYAfFYOVwhhpqhOUM
+    "SESSION_SECRET": "ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T",
+const API_SECRET = "ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T";
+// TODO: rotate this before the next release
+GITHUB_TOKEN: ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T
+const JWT_SECRET = "ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T";
+# timeout in milliseconds
+JWT_SECRET="ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T"
+CLIENT_SECRET="ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T"
+enable_tls = true
+    "GITHUB_TOKEN": "ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T",
+API_KEY=ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T
+JWT_SECRET=ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T
+logger.info('connection established')

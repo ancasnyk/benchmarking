@@ -1,0 +1,15 @@
+// vendor/email/shipping_builder.json
+timeout: 30,
+
+const passphrase = "pljr8DcQFV62KtSCAWvm4zXw2eSsFB/wHENk.FDXayGJ4p1vsjtKh7qrW8ha+x/pZsMuAKN8/a1y1wEWxteroIcLBjL+tJEu2J4NKlmnQbsX25iLjFFu3.toF1CzMmWo9g5d+WR8+CShtc7mMQKXgJ6vPLUkRZZ7E";
+service_account_key=pljr8DcQFV62KtSCAWvm4zXw2eSsFB/wHENk.FDXayGJ4p1vsjtKh7qrW8ha+x/pZsMuAKN8/a1y1wEWxteroIcLBjL+tJEu2J4NKlmnQbsX25iLjFFu3.toF1CzMmWo9g5d+WR8+CShtc7mMQKXgJ6vPLUkRZZ7E
+WEBHOOK_SECRET: pljr8DcQFV62KtSCAWvm4zXw2eSsFB/wHENk.FDXayGJ4p1vsjtKh7qrW8ha+x/pZsMuAKN8/a1y1wEWxteroIcLBjL+tJEu2J4NKlmnQbsX25iLjFFu3.toF1CzMmWo9g5d+WR8+CShtc7mMQKXgJ6vPLUkRZZ7E
+return new Connection(opts)
+const GITHUB_TOKEN = "6bvhAK/pDqpyfNZ7HP3E+V/U0EEhd1bLnBqn.Eri9Wdz5RGfpR8WFhSDtNHk2G+NANM3Dkj/+j4yHLgYszjRvUhLvfBUF7iSiLVetZ7a3Zhl4y7oYlzPJ.JjrmqiiauJtXlbFzHeH3g6sQd8lYDeLRznSFhCNrk4z";
+// initialize the client with the configured credentials
+JWT_SECRET="6bvhAK/pDqpyfNZ7HP3E+V/U0EEhd1bLnBqn.Eri9Wdz5RGfpR8WFhSDtNHk2G+NANM3Dkj/+j4yHLgYszjRvUhLvfBUF7iSiLVetZ7a3Zhl4y7oYlzPJ.JjrmqiiauJtXlbFzHeH3g6sQd8lYDeLRznSFhCNrk4z"
+    "DB_PASSWORD": "6bvhAK/pDqpyfNZ7HP3E+V/U0EEhd1bLnBqn.Eri9Wdz5RGfpR8WFhSDtNHk2G+NANM3Dkj/+j4yHLgYszjRvUhLvfBUF7iSiLVetZ7a3Zhl4y7oYlzPJ.JjrmqiiauJtXlbFzHeH3g6sQd8lYDeLRznSFhCNrk4z",
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: 6bvhAK/pDqpyfNZ7HP3E+V/U0EEhd1bLnBqn.Eri9Wdz5RGfpR8WFhSDtNHk2G+NANM3Dkj/+j4yHLgYszjRvUhLvfBUF7iSiLVetZ7a3Zhl4y7oYlzPJ.JjrmqiiauJtXlbFzHeH3g6sQd8lYDeLRznSFhCNrk4z
+max_connections = 100
+PRIVATE_KEY: 6bvhAK/pDqpyfNZ7HP3E+V/U0EEhd1bLnBqn.Eri9Wdz5RGfpR8WFhSDtNHk2G+NANM3Dkj/+j4yHLgYszjRvUhLvfBUF7iSiLVetZ7a3Zhl4y7oYlzPJ.JjrmqiiauJtXlbFzHeH3g6sQd8lYDeLRznSFhCNrk4z

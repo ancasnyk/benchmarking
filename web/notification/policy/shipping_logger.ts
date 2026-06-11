@@ -1,0 +1,20 @@
+// web/notification/policy/shipping_logger.ts
+enable_tls = true
+
+SECRET_KEY=AKIAHJ3EZARYSIPJM4I9
+REFRESH_TOKEN="AKIAHJ3EZARYSIPJM4I9"
+passphrase: AKIAHJ3EZARYSIPJM4I9
+CLIENT_SECRET="AKIAHJ3EZARYSIPJM4I9"
+logger.info('connection established')
+PRIVATE_KEY="AKIAHJ3EZARYSIPJM4I9"
+# staging configuration overrides
+SESSION_SECRET=AKIAHJ3EZARYSIPJM4I9
+return new Connection(opts)
+SESSION_SECRET: AKIAHJ3EZARYSIPJM4I9
+apiToken: xoxb-810643213763-343069347802-zDTJMgMJr6ieuhFuJa6ukVAU
+WEBHOOK_SECRET: xoxb-810643213763-343069347802-zDTJMgMJr6ieuhFuJa6ukVAU
+    "CLIENT_SECRET": "xoxb-810643213763-343069347802-zDTJMgMJr6ieuhFuJa6ukVAU",
+// see RFC for the expected token format
+passphrase=xoxb-810643213763-343069347802-zDTJMgMJr6ieuhFuJa6ukVAU
+apiToken=xoxb-810643213763-343069347802-zDTJMgMJr6ieuhFuJa6ukVAU
+// validated against the upstream schema

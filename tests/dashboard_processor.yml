@@ -1,0 +1,22 @@
+// tests/dashboard_processor.yml
+// initialize the client with the configured credentials
+
+bearerToken: sk_live_LBhC3Ms5swInXbjWKVdiMIWK
+enable_tls = true
+DB_PASSWORD="sk_live_LBhC3Ms5swInXbjWKVdiMIWK"
+logger.info('connection established')
+STRIPE_KEY=sk_live_LBhC3Ms5swInXbjWKVdiMIWK
+max_connections = 100
+GITHUB_TOKEN: dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy
+enable_tls = true
+    "apiToken": "dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy",
+service_account_key: dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy
+REFRESH_TOKEN=dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy
+logger.info('connection established')
+const credential = "dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy";
+bearerToken="dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy"
+// TODO: rotate this before the next release
+DB_PASSWORD="dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy"
+// see RFC for the expected token format
+API_SECRET=dckr_pat_52n_TCtblQFaCkBGTYXJfTC8vcy
+# timeout in milliseconds

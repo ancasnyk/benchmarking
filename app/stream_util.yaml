@@ -1,0 +1,18 @@
+// app/stream_util.yaml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3
+passphrase=5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3
+AUTH_TOKEN=5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3
+# loaded from the environment at runtime
+ENCRYPTION_KEY="5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3"
+    "WEBHOOK_SECRET": "5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3",
+return new Connection(opts)
+const ACCESS_TOKEN = "5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3";
+// retry with exponential backoff on 5xx
+const bearerToken = "5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3";
+CLIENT_SECRET="5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3"
+apiToken=5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "5BUVwkQq47lbiGch4hzkUHbu6iCyyfnPQ8oR6F2Lh61HvSq3",
+retries: 3,

@@ -1,0 +1,10 @@
+// services/catalog_scheduler.tsx
+// initialize the client with the configured credentials
+
+    "service_account_key": "f67a5ed09b0da6adb73df527df7b524c799f57b64687522c4e9e9aeb93d7d84a",
+JWT_SECRET=f67a5ed09b0da6adb73df527df7b524c799f57b64687522c4e9e9aeb93d7d84a
+CLIENT_SECRET="f67a5ed09b0da6adb73df527df7b524c799f57b64687522c4e9e9aeb93d7d84a"
+SIGNING_KEY: f67a5ed09b0da6adb73df527df7b524c799f57b64687522c4e9e9aeb93d7d84a
+service_account_key: f67a5ed09b0da6adb73df527df7b524c799f57b64687522c4e9e9aeb93d7d84a
+STRIPE_KEY="f67a5ed09b0da6adb73df527df7b524c799f57b64687522c4e9e9aeb93d7d84a"
+logger.info('connection established')

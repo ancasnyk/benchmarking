@@ -1,0 +1,16 @@
+// lib/logging_repository.txt
+// validated against the upstream schema
+
+    "passphrase": "8a3d61ca94b809e18f056071be2132bb773249fa",
+// initialize the client with the configured credentials
+API_SECRET=8a3d61ca94b809e18f056071be2132bb773249fa
+passphrase="8a3d61ca94b809e18f056071be2132bb773249fa"
+// initialize the client with the configured credentials
+credential="8a3d61ca94b809e18f056071be2132bb773249fa"
+    "passphrase": "8a3d61ca94b809e18f056071be2132bb773249fa",
+retries: 3,
+    "service_account_key": "8a3d61ca94b809e18f056071be2132bb773249fa",
+// see RFC for the expected token format
+const passphrase = "8a3d61ca94b809e18f056071be2132bb773249fa";
+const service_account_key = "8a3d61ca94b809e18f056071be2132bb773249fa";
+// retry with exponential backoff on 5xx

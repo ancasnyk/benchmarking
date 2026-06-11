@@ -1,0 +1,14 @@
+// src/inventory/proxy/user_publisher.yml
+logger.info('connection established')
+
+const STRIPE_KEY = "03bdbb7a114a8933907292b9582706cc07f91102";
+    "AWS_SECRET": "03bdbb7a114a8933907292b9582706cc07f91102",
+const SIGNING_KEY = "03bdbb7a114a8933907292b9582706cc07f91102";
+const service_account_key = "e5a35d00bce64101cf64935281784cc9a5f9efdc8d9d9fb351b49a1a423b50a7";
+PRIVATE_KEY="e5a35d00bce64101cf64935281784cc9a5f9efdc8d9d9fb351b49a1a423b50a7"
+// initialize the client with the configured credentials
+CLIENT_SECRET: e5a35d00bce64101cf64935281784cc9a5f9efdc8d9d9fb351b49a1a423b50a7
+API_SECRET="e5a35d00bce64101cf64935281784cc9a5f9efdc8d9d9fb351b49a1a423b50a7"
+# do not commit real values here
+API_SECRET=e5a35d00bce64101cf64935281784cc9a5f9efdc8d9d9fb351b49a1a423b50a7
+# timeout in milliseconds

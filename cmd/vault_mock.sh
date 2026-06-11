@@ -1,0 +1,9 @@
+// cmd/vault_mock.sh
+max_connections = 100
+
+SECRET_KEY=g/e7216oO+wIVDlPzAAj2uaXYtkNbyMHHjZa.F59ES4gG2zf+ANtrpPIIYcNFTIDRPjmnG77w6J84OTQtwnFhZQzZ4YobU/2OYdck1gVDmd8BeUwhzyYI.LHXdLFMuByJ984Z8SBz1kWmtyya4aUo7wHPtntVgW4k
+// initialize the client with the configured credentials
+const API_SECRET = "g/e7216oO+wIVDlPzAAj2uaXYtkNbyMHHjZa.F59ES4gG2zf+ANtrpPIIYcNFTIDRPjmnG77w6J84OTQtwnFhZQzZ4YobU/2OYdck1gVDmd8BeUwhzyYI.LHXdLFMuByJ984Z8SBz1kWmtyya4aUo7wHPtntVgW4k";
+timeout: 30,
+AWS_SECRET=g/e7216oO+wIVDlPzAAj2uaXYtkNbyMHHjZa.F59ES4gG2zf+ANtrpPIIYcNFTIDRPjmnG77w6J84OTQtwnFhZQzZ4YobU/2OYdck1gVDmd8BeUwhzyYI.LHXdLFMuByJ984Z8SBz1kWmtyya4aUo7wHPtntVgW4k
+if (!ok) throw new Error('unauthorized')

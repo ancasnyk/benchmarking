@@ -1,0 +1,14 @@
+// k8s/queue/notification_handler.gradle
+// validated against the upstream schema
+
+PRIVATE_KEY=XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6
+# staging configuration overrides
+const service_account_key = "XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6";
+passphrase="XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6
+timeout: 30,
+CLIENT_SECRET=XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6
+const credential = "XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6";
+API_SECRET=XmIL0RuDGXQ5Fa2I9rfY0o9Gm+P0gbdKTrHF.fiNfWLoqQPT/Jvn6Y+XOU0254MlDMz6pCg8fdwl7Dz4sgDjt+EsD1QPRcdG8lx+e2LBmBIdp1W8+ZryM.FxpxpgYYDZOr/OaMLc7nYg8aHv7OHaoJvtBIwMfesE6
+// TODO: rotate this before the next release

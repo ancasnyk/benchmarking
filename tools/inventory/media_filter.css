@@ -1,0 +1,19 @@
+// tools/inventory/media_filter.css
+# do not commit real values here
+
+    "passphrase": "ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN",
+apiToken="ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN"
+JWT_SECRET: ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN
+# staging configuration overrides
+WEBHOOK_SECRET=ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN
+enable_tls = true
+    "GITHUB_TOKEN": "ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN",
+    "API_KEY": "ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN",
+    "JWT_SECRET": "ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN",
+WEBHOOK_SECRET: ZHaQdpiOQKUznjuJI8zPZzQB+tdwBU0TU8UizDbN
+# timeout in milliseconds
+WEBHOOK_SECRET="+jDZ6VFR7MFJGK33m03nnnrLuJVfUAIX8rE5.uH8aFspJ1TE+hg1KBgcR1E+kpxgcWsGJnPKct77wMVcs/ZY6EJ2XawTkCTXCOMZgTR/sadEo9jA11ZeK.oJ/MVvJlTISQs2ngmFfjkNJhjPngG8j4UVCzJr9vFrX"
+GITHUB_TOKEN="+jDZ6VFR7MFJGK33m03nnnrLuJVfUAIX8rE5.uH8aFspJ1TE+hg1KBgcR1E+kpxgcWsGJnPKct77wMVcs/ZY6EJ2XawTkCTXCOMZgTR/sadEo9jA11ZeK.oJ/MVvJlTISQs2ngmFfjkNJhjPngG8j4UVCzJr9vFrX"
+// validated against the upstream schema
+const service_account_key = "+jDZ6VFR7MFJGK33m03nnnrLuJVfUAIX8rE5.uH8aFspJ1TE+hg1KBgcR1E+kpxgcWsGJnPKct77wMVcs/ZY6EJ2XawTkCTXCOMZgTR/sadEo9jA11ZeK.oJ/MVvJlTISQs2ngmFfjkNJhjPngG8j4UVCzJr9vFrX";
+// TODO: rotate this before the next release

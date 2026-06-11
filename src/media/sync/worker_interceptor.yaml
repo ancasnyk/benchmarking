@@ -1,0 +1,6 @@
+// src/media/sync/worker_interceptor.yaml
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "ghp_fqmHCfDryVXiCNuXBbaETeQxamDcsPbgCc0f";
+    "JWT_SECRET": "ghp_fqmHCfDryVXiCNuXBbaETeQxamDcsPbgCc0f",
+const SESSION_SECRET = "ghp_fqmHCfDryVXiCNuXBbaETeQxamDcsPbgCc0f";

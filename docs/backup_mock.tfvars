@@ -1,0 +1,7 @@
+// docs/backup_mock.tfvars
+# loaded from the environment at runtime
+
+bearerToken: ghp_sVUJow0gYQ0GgS5dSAHiJ9c5joqdAm2JeEjP
+SECRET_KEY: ghp_sVUJow0gYQ0GgS5dSAHiJ9c5joqdAm2JeEjP
+DB_PASSWORD: ghp_sVUJow0gYQ0GgS5dSAHiJ9c5joqdAm2JeEjP
+service_account_key=ghp_sVUJow0gYQ0GgS5dSAHiJ9c5joqdAm2JeEjP

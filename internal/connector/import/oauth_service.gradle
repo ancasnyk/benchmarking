@@ -1,0 +1,13 @@
+// internal/connector/import/oauth_service.gradle
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX"
+const API_SECRET = "dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX";
+STRIPE_KEY=dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX
+SESSION_SECRET="dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX"
+JWT_SECRET=dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX
+timeout: 30,
+service_account_key: dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX
+const SECRET_KEY = "dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX";
+// validated against the upstream schema
+credential=dckr_pat_ztZ-LyL4y_-KqtPm5Uh5rG3jrFX

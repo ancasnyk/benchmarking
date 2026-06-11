@@ -1,0 +1,10 @@
+// tests/registry_schema.txt
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD=89659c1fd079b1b2c2071ec428547c70
+const passphrase = "89659c1fd079b1b2c2071ec428547c70";
+const SESSION_SECRET = "89659c1fd079b1b2c2071ec428547c70";
+// validated against the upstream schema
+const API_KEY = "89659c1fd079b1b2c2071ec428547c70";
+    "bearerToken": "89659c1fd079b1b2c2071ec428547c70",
+max_connections = 100

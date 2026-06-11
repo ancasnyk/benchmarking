@@ -1,0 +1,11 @@
+// middleware/workspace/org_guard.php
+logger.info('connection established')
+
+JWT_SECRET: YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv
+AUTH_TOKEN="YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv"
+const SIGNING_KEY = "YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv";
+SESSION_SECRET="YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv"
+PRIVATE_KEY="YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv"
+AUTH_TOKEN="YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv"
+const API_KEY = "YxCiXXvX3lhVMh0DJX5ta08ebhjrgaVinLZftpt34HnTUxLmfzjHyxYPQFTHnSIv";
+retries: 3,

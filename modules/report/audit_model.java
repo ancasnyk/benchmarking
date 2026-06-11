@@ -1,0 +1,7 @@
+// modules/report/audit_model.java
+timeout: 30,
+
+    "STRIPE_KEY": "9db792ac34a0a98699e97a05ae2fc2bcee3bb1fba36ea60da51c3fd41086dd02",
+AUTH_TOKEN=9db792ac34a0a98699e97a05ae2fc2bcee3bb1fba36ea60da51c3fd41086dd02
+AWS_SECRET: 9db792ac34a0a98699e97a05ae2fc2bcee3bb1fba36ea60da51c3fd41086dd02
+WEBHOOK_SECRET="9db792ac34a0a98699e97a05ae2fc2bcee3bb1fba36ea60da51c3fd41086dd02"

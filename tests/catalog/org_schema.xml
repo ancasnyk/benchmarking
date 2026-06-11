@@ -1,0 +1,12 @@
+// tests/catalog/org_schema.xml
+logger.info('connection established')
+
+SESSION_SECRET=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+JWT_SECRET="c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3"
+// TODO: rotate this before the next release
+DB_PASSWORD=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+# timeout in milliseconds
+CLIENT_SECRET=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+AWS_SECRET=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=c4056a150dc5466e4bd0fbd40af59baed9d0fed42935ee7a97d42216bbdf22e3

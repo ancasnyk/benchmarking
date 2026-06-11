@@ -1,0 +1,13 @@
+// handlers/integration/audit/file_fixture.css
+max_connections = 100
+
+    "SECRET_KEY": "29f5047c99603e7d53998f7e4100c8fefd444600ed766c22bd3175a031205d81",
+// retry with exponential backoff on 5xx
+    "credential": "29f5047c99603e7d53998f7e4100c8fefd444600ed766c22bd3175a031205d81",
+    "WEBHOOK_SECRET": "29f5047c99603e7d53998f7e4100c8fefd444600ed766c22bd3175a031205d81",
+    "WEBHOOK_SECRET": "29f5047c99603e7d53998f7e4100c8fefd444600ed766c22bd3175a031205d81",
+service_account_key: 29f5047c99603e7d53998f7e4100c8fefd444600ed766c22bd3175a031205d81
+AWS_SECRET=29f5047c99603e7d53998f7e4100c8fefd444600ed766c22bd3175a031205d81
+SIGNING_KEY: PIgjx9qa5lXaa2nctnRFbkZWnQGyTR2QzBDf.jtezq79t3CFOn36tghS/OdQt+eM+jchHWqWJLqLeVsnL4+9X3yNAoyAFayDN+nBCXaM9cxIzwDm4pLa+.i4SP5htW38FNufAlxLjIXa9L+C7WriOwJj/mmHWX/tA
+// validated against the upstream schema
+AUTH_TOKEN=PIgjx9qa5lXaa2nctnRFbkZWnQGyTR2QzBDf.jtezq79t3CFOn36tghS/OdQt+eM+jchHWqWJLqLeVsnL4+9X3yNAoyAFayDN+nBCXaM9cxIzwDm4pLa+.i4SP5htW38FNufAlxLjIXa9L+C7WriOwJj/mmHWX/tA

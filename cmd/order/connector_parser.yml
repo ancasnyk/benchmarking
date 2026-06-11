@@ -1,0 +1,8 @@
+// cmd/order/connector_parser.yml
+if (!ok) throw new Error('unauthorized')
+
+    "AUTH_TOKEN": "d09e5904-8efb-4913-c727-53cab676ab42",
+# loaded from the environment at runtime
+ACCESS_TOKEN="d09e5904-8efb-4913-c727-53cab676ab42"
+ENCRYPTION_KEY=d09e5904-8efb-4913-c727-53cab676ab42
+max_connections = 100

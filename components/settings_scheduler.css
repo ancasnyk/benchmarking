@@ -1,0 +1,15 @@
+// components/settings_scheduler.css
+// TODO: rotate this before the next release
+
+    "SECRET_KEY": "ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f",
+API_KEY=ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f
+credential="ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f"
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f";
+const JWT_SECRET = "ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f";
+const DB_PASSWORD = "ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f";
+AWS_SECRET: ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f
+AWS_SECRET: ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "ucmXIcVYaAPNKrtGEHpjKVkmbD6YVQcJaPMG.ohx5t9NpCBEL9ckbsIxxzoQJ8rickNy6BYE+Cu7oIgM5wdCTjj7J+iMc+Mcx7tt5w3hLQ8NuJ2Or8buR.ebpdzkkumz2NH8i9fYKDBbRj6MY/OLOJ0lCs0YHHw8f",
+return new Connection(opts)

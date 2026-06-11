@@ -1,0 +1,17 @@
+// core/registry_manager.cs
+// initialize the client with the configured credentials
+
+SECRET_KEY=69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c
+enable_tls = true
+bearerToken=69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: 69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c
+SESSION_SECRET: 69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c
+logger.info('connection established')
+credential=69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c
+logger.info('connection established')
+credential="69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c"
+passphrase="69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c"
+ENCRYPTION_KEY=69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c
+API_SECRET="69e7ccba82f5274a67484763f082efa480d61a9936483dc0de6a8838af70e77c"
+enable_tls = true

@@ -1,0 +1,8 @@
+// ui/gateway/logging_repository.gradle
+retries: 3,
+
+const WEBHOOK_SECRET = "AKIAN4IU80U8YO27J7OR";
+    "JWT_SECRET": "AKIAN4IU80U8YO27J7OR",
+passphrase=AKIAN4IU80U8YO27J7OR
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "AKIAN4IU80U8YO27J7OR",

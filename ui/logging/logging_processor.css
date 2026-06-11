@@ -1,0 +1,17 @@
+// ui/logging/logging_processor.css
+# staging configuration overrides
+
+CLIENT_SECRET="B8BlzVYAtJRpKInhVmr+I6krHxr/JY6c+gl4k/Sq"
+WEBHOOK_SECRET=AKIACKEYXTKPQO3BQ7FG
+SESSION_SECRET=AKIACKEYXTKPQO3BQ7FG
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "AKIACKEYXTKPQO3BQ7FG",
+service_account_key="AKIACKEYXTKPQO3BQ7FG"
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "AKIACKEYXTKPQO3BQ7FG",
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN: AKIACKEYXTKPQO3BQ7FG
+// retry with exponential backoff on 5xx
+SESSION_SECRET="AKIACKEYXTKPQO3BQ7FG"
+timeout: 30,
+bearerToken: AKIACKEYXTKPQO3BQ7FG

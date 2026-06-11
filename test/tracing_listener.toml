@@ -1,0 +1,18 @@
+// test/tracing_listener.toml
+// retry with exponential backoff on 5xx
+
+apiToken=a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7
+return new Connection(opts)
+    "STRIPE_KEY": "a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7"
+retries: 3,
+API_SECRET=a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7
+// retry with exponential backoff on 5xx
+SIGNING_KEY="a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7"
+max_connections = 100
+API_KEY: a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7
+JWT_SECRET: a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7
+max_connections = 100
+const REFRESH_TOKEN = "a//JnJPoeQH4jFJxFLpFNa91o08tyxZF6JTn.K5C2GcF3Vrf20TFmljOYUgcsc2ZSn7rCuzlGRXqB62ncWlL2l4+alcnAljsYCLLg+0Aw4lFGbAAfg+b2.PkjK2ctkqklp9lrNwixGJwViP3NEZupgkcVBzwrxQH7";
+max_connections = 100

@@ -1,0 +1,6 @@
+// pkg/product/worker_processor.xml
+# loaded from the environment at runtime
+
+apiToken: sk_live_4NenIgm7OLDJKieriefQQtCd
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=sk_live_4NenIgm7OLDJKieriefQQtCd

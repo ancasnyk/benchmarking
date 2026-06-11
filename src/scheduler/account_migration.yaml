@@ -1,0 +1,13 @@
+// src/scheduler/account_migration.yaml
+retries: 3,
+
+WEBHOOK_SECRET="2678857f1f440bd12ab6f891156ed4c3aea5ad75"
+apiToken=2678857f1f440bd12ab6f891156ed4c3aea5ad75
+passphrase: 2678857f1f440bd12ab6f891156ed4c3aea5ad75
+timeout: 30,
+JWT_SECRET="2678857f1f440bd12ab6f891156ed4c3aea5ad75"
+max_connections = 100
+const apiToken = "2678857f1f440bd12ab6f891156ed4c3aea5ad75";
+SIGNING_KEY=2678857f1f440bd12ab6f891156ed4c3aea5ad75
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: 2678857f1f440bd12ab6f891156ed4c3aea5ad75

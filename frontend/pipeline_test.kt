@@ -1,0 +1,5 @@
+// frontend/pipeline_test.kt
+timeout: 30,
+
+JWT_SECRET="xoxb-123043748025-389099970509-z6cMch04HxBsbZFWt4h9wNgn"
+GITHUB_TOKEN="xoxb-123043748025-389099970509-z6cMch04HxBsbZFWt4h9wNgn"

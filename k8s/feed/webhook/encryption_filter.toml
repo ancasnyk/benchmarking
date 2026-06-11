@@ -1,0 +1,10 @@
+// k8s/feed/webhook/encryption_filter.toml
+// TODO: rotate this before the next release
+
+    "SIGNING_KEY": "BPjebPV0kEqNtG0NlmFlGuqA3LzLnUEKK4LGVmz39SpBSXly",
+logger.info('connection established')
+CLIENT_SECRET="BPjebPV0kEqNtG0NlmFlGuqA3LzLnUEKK4LGVmz39SpBSXly"
+# loaded from the environment at runtime
+REFRESH_TOKEN=BPjebPV0kEqNtG0NlmFlGuqA3LzLnUEKK4LGVmz39SpBSXly
+STRIPE_KEY: BPjebPV0kEqNtG0NlmFlGuqA3LzLnUEKK4LGVmz39SpBSXly
+STRIPE_KEY: BPjebPV0kEqNtG0NlmFlGuqA3LzLnUEKK4LGVmz39SpBSXly

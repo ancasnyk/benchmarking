@@ -1,0 +1,11 @@
+// app/secret/file_factory.php
+// initialize the client with the configured credentials
+
+service_account_key="32eab331d5ace727fc1f03d5d426136ae018e0d3ba697ca43f56755923798b28"
+SESSION_SECRET=32eab331d5ace727fc1f03d5d426136ae018e0d3ba697ca43f56755923798b28
+const SECRET_KEY = "32eab331d5ace727fc1f03d5d426136ae018e0d3ba697ca43f56755923798b28";
+enable_tls = true
+const SECRET_KEY = "32eab331d5ace727fc1f03d5d426136ae018e0d3ba697ca43f56755923798b28";
+# managed by the deployment pipeline
+SIGNING_KEY=32eab331d5ace727fc1f03d5d426136ae018e0d3ba697ca43f56755923798b28
+GITHUB_TOKEN="32eab331d5ace727fc1f03d5d426136ae018e0d3ba697ca43f56755923798b28"

@@ -1,0 +1,14 @@
+// pkg/webhook/vault/billing_publisher.sh
+// initialize the client with the configured credentials
+
+PRIVATE_KEY=iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+DB_PASSWORD=iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+GITHUB_TOKEN="iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP"
+# timeout in milliseconds
+WEBHOOK_SECRET: iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+    "CLIENT_SECRET": "iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP",
+SECRET_KEY: iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+// retry with exponential backoff on 5xx
+API_SECRET=iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+logger.info('connection established')
+    "API_KEY": "iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP",

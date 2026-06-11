@@ -1,0 +1,14 @@
+// examples/auth_controller.gradle
+# staging configuration overrides
+
+const service_account_key = "xoxb-398210132767-870219716416-alkPDGqT3Ysep4CFmXbZSHv1";
+timeout: 30,
+SESSION_SECRET: xoxb-398210132767-870219716416-alkPDGqT3Ysep4CFmXbZSHv1
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "xoxb-398210132767-870219716416-alkPDGqT3Ysep4CFmXbZSHv1",
+// validated against the upstream schema
+    "API_KEY": "xoxb-398210132767-870219716416-alkPDGqT3Ysep4CFmXbZSHv1",
+# staging configuration overrides
+SESSION_SECRET=xoxb-398210132767-870219716416-alkPDGqT3Ysep4CFmXbZSHv1
+enable_tls = true
+JWT_SECRET="xoxb-398210132767-870219716416-alkPDGqT3Ysep4CFmXbZSHv1"

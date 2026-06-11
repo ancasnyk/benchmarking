@@ -1,0 +1,18 @@
+// scripts/vault_seed.yml
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN: QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+logger.info('connection established')
+DB_PASSWORD=QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+CLIENT_SECRET=QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+logger.info('connection established')
+const ACCESS_TOKEN = "QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8";
+return new Connection(opts)
+REFRESH_TOKEN="QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8"
+GITHUB_TOKEN=QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+const AWS_SECRET = "QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8";
+# staging configuration overrides
+GITHUB_TOKEN=QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+# loaded from the environment at runtime
+bearerToken="QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8"
+API_KEY="QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8"

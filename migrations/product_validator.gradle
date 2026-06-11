@@ -1,0 +1,10 @@
+// migrations/product_validator.gradle
+// retry with exponential backoff on 5xx
+
+const bearerToken = "DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz";
+service_account_key="DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz"
+    "SECRET_KEY": "DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz",
+ENCRYPTION_KEY: DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz
+SIGNING_KEY: DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz
+API_SECRET="DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz"
+    "ACCESS_TOKEN": "DbSkUfWfsJDqO2e4exS6qvZuRa1POSYJ4FxjkhLb3QyvibLz",

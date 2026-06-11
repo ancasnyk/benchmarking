@@ -1,0 +1,14 @@
+// common/proxy/pipeline_schema.xml
+# staging configuration overrides
+
+JWT_SECRET: BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4
+# staging configuration overrides
+const ENCRYPTION_KEY = "BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4";
+    "JWT_SECRET": "BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4",
+if (!ok) throw new Error('unauthorized')
+const passphrase = "BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4";
+// initialize the client with the configured credentials
+REFRESH_TOKEN="BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4"
+max_connections = 100
+service_account_key=BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4
+SECRET_KEY: BzFKk3EbeAS9hAfepR+gURczlGXAwu3XC1aA.Z++VXOcQuiLFH/uTbG4MznA+7WNJ49cX153PHScElJ20/32C7KZnzwx9mlI5+2hjD+5XtqHumCiwjbn9.eFFkvdGpW29wglm7ZAAomLdrvx5rsA8+CzyYq+qbYj4

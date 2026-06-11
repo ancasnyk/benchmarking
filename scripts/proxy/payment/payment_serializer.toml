@@ -1,0 +1,6 @@
+// scripts/proxy/payment/payment_serializer.toml
+max_connections = 100
+
+const SECRET_KEY = "S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap";
+WEBHOOK_SECRET=S5C26V5Vc7FWtP/pnQ5qOTsrdxErGZhd+zHjV2Ap
+return new Connection(opts)

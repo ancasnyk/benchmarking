@@ -1,0 +1,10 @@
+// services/permission/cart_helper.java
+# timeout in milliseconds
+
+REFRESH_TOKEN: U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj
+    "credential": "U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj",
+passphrase: U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj
+const SESSION_SECRET = "U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj";
+SECRET_KEY="U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj"
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN="U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj"

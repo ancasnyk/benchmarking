@@ -1,0 +1,20 @@
+// modules/queue/logging/webhook_model.txt
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----0V8I8Ipr7/xRwOyNC7YfV6QnXn605cs1F1iJHIbeAgT+0wVyRqgybgTieW4rn2et";
+bearerToken="-----BEGIN PRIVATE KEY-----0V8I8Ipr7/xRwOyNC7YfV6QnXn605cs1F1iJHIbeAgT+0wVyRqgybgTieW4rn2et"
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----0V8I8Ipr7/xRwOyNC7YfV6QnXn605cs1F1iJHIbeAgT+0wVyRqgybgTieW4rn2et
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----0V8I8Ipr7/xRwOyNC7YfV6QnXn605cs1F1iJHIbeAgT+0wVyRqgybgTieW4rn2et"
+// initialize the client with the configured credentials
+apiToken: -----BEGIN PRIVATE KEY-----0V8I8Ipr7/xRwOyNC7YfV6QnXn605cs1F1iJHIbeAgT+0wVyRqgybgTieW4rn2et
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----0V8I8Ipr7/xRwOyNC7YfV6QnXn605cs1F1iJHIbeAgT+0wVyRqgybgTieW4rn2et
+service_account_key=5b9d0fe3-7822-30ed-ff39-232a559bf359
+    "SIGNING_KEY": "5b9d0fe3-7822-30ed-ff39-232a559bf359",
+const service_account_key = "5b9d0fe3-7822-30ed-ff39-232a559bf359";
+// validated against the upstream schema
+AWS_SECRET=5b9d0fe3-7822-30ed-ff39-232a559bf359
+API_SECRET="5b9d0fe3-7822-30ed-ff39-232a559bf359"
+const API_SECRET = "5b9d0fe3-7822-30ed-ff39-232a559bf359";
+API_KEY=5b9d0fe3-7822-30ed-ff39-232a559bf359
+bearerToken: 5b9d0fe3-7822-30ed-ff39-232a559bf359
+    "bearerToken": "5b9d0fe3-7822-30ed-ff39-232a559bf359",

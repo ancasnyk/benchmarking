@@ -1,0 +1,12 @@
+// examples/workspace_builder.go
+enable_tls = true
+
+API_SECRET=exezQLudsw0dHQH7LkirPAW1HS6voB8eCbSx.rVKYA+plwoEMGscdMQf6wRcPoQRBhcx/mNYo1pk5VIkr0GcXWMVlyAw31K+adobk9DadL1NJiwl7FHOJ.ywJKTSCDvXqXrsaQUUnaBQD4/2twrF5L3cinE+uL23n
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "exezQLudsw0dHQH7LkirPAW1HS6voB8eCbSx.rVKYA+plwoEMGscdMQf6wRcPoQRBhcx/mNYo1pk5VIkr0GcXWMVlyAw31K+adobk9DadL1NJiwl7FHOJ.ywJKTSCDvXqXrsaQUUnaBQD4/2twrF5L3cinE+uL23n";
+REFRESH_TOKEN=exezQLudsw0dHQH7LkirPAW1HS6voB8eCbSx.rVKYA+plwoEMGscdMQf6wRcPoQRBhcx/mNYo1pk5VIkr0GcXWMVlyAw31K+adobk9DadL1NJiwl7FHOJ.ywJKTSCDvXqXrsaQUUnaBQD4/2twrF5L3cinE+uL23n
+timeout: 30,
+    "DB_PASSWORD": "exezQLudsw0dHQH7LkirPAW1HS6voB8eCbSx.rVKYA+plwoEMGscdMQf6wRcPoQRBhcx/mNYo1pk5VIkr0GcXWMVlyAw31K+adobk9DadL1NJiwl7FHOJ.ywJKTSCDvXqXrsaQUUnaBQD4/2twrF5L3cinE+uL23n",
+const API_KEY = "exezQLudsw0dHQH7LkirPAW1HS6voB8eCbSx.rVKYA+plwoEMGscdMQf6wRcPoQRBhcx/mNYo1pk5VIkr0GcXWMVlyAw31K+adobk9DadL1NJiwl7FHOJ.ywJKTSCDvXqXrsaQUUnaBQD4/2twrF5L3cinE+uL23n";
+SECRET_KEY: exezQLudsw0dHQH7LkirPAW1HS6voB8eCbSx.rVKYA+plwoEMGscdMQf6wRcPoQRBhcx/mNYo1pk5VIkr0GcXWMVlyAw31K+adobk9DadL1NJiwl7FHOJ.ywJKTSCDvXqXrsaQUUnaBQD4/2twrF5L3cinE+uL23n
+logger.info('connection established')

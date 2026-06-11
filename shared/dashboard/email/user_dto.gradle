@@ -1,0 +1,17 @@
+// shared/dashboard/email/user_dto.gradle
+// retry with exponential backoff on 5xx
+
+JWT_SECRET="xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU"
+const service_account_key = "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU";
+// initialize the client with the configured credentials
+    "API_SECRET": "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU",
+const apiToken = "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU";
+    "credential": "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU",
+WEBHOOK_SECRET="xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU"
+return new Connection(opts)
+    "CLIENT_SECRET": "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU",
+    "JWT_SECRET": "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU",
+enable_tls = true
+    "SIGNING_KEY": "xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU",
+timeout: 30,
+service_account_key: xoxb-489981199004-705085342601-9KDcQa4g6OS3DMlsQEFUCxrU

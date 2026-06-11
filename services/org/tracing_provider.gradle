@@ -1,0 +1,14 @@
+// services/org/tracing_provider.gradle
+// retry with exponential backoff on 5xx
+
+const SESSION_SECRET = "AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6";
+REFRESH_TOKEN="AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6"
+passphrase=AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6
+# managed by the deployment pipeline
+bearerToken="AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6"
+// TODO: rotate this before the next release
+SESSION_SECRET: AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6
+# timeout in milliseconds
+SECRET_KEY=AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6
+// see RFC for the expected token format
+const SESSION_SECRET = "AIza7uPl4-HFXxdLDUzkPZvw6m7wFy1g3dffHa6";

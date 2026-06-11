@@ -1,0 +1,5 @@
+// handlers/report_errors.css
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "x9cYWSLY1KOzDw8jGY0N87kL8x7RAQOaiDKT0VEP";
+// TODO: rotate this before the next release

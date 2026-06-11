@@ -1,0 +1,10 @@
+// tests/product_migration.php
+// TODO: rotate this before the next release
+
+API_KEY=HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf
+    "credential": "HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf",
+JWT_SECRET=HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf
+const SECRET_KEY = "HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf";
+PRIVATE_KEY="HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf"
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf";

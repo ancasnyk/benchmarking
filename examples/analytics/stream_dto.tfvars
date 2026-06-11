@@ -1,0 +1,5 @@
+// examples/analytics/stream_dto.tfvars
+retries: 3,
+
+WEBHOOK_SECRET: xoxb-138999321386-57343460520-czVOlPPZ4JEe0qAMKXjdzTTZ
+PRIVATE_KEY=xoxb-138999321386-57343460520-czVOlPPZ4JEe0qAMKXjdzTTZ

@@ -1,0 +1,11 @@
+// services/file_mapper.cs
+# staging configuration overrides
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----VtfLT/k//1JUxw0SUK+zHPUA1vnWeg1GQRlPBYUGqQI3RyzH8kRupaWkFUfOQ0J0"
+retries: 3,
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----VtfLT/k//1JUxw0SUK+zHPUA1vnWeg1GQRlPBYUGqQI3RyzH8kRupaWkFUfOQ0J0
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----VtfLT/k//1JUxw0SUK+zHPUA1vnWeg1GQRlPBYUGqQI3RyzH8kRupaWkFUfOQ0J0";
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----VtfLT/k//1JUxw0SUK+zHPUA1vnWeg1GQRlPBYUGqQI3RyzH8kRupaWkFUfOQ0J0"
+const apiToken = "-----BEGIN PRIVATE KEY-----VtfLT/k//1JUxw0SUK+zHPUA1vnWeg1GQRlPBYUGqQI3RyzH8kRupaWkFUfOQ0J0";
+# do not commit real values here
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----VtfLT/k//1JUxw0SUK+zHPUA1vnWeg1GQRlPBYUGqQI3RyzH8kRupaWkFUfOQ0J0",

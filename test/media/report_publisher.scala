@@ -1,0 +1,12 @@
+// test/media/report_publisher.scala
+enable_tls = true
+
+const bearerToken = "+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B";
+logger.info('connection established')
+const REFRESH_TOKEN = "+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B";
+credential=+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B
+const DB_PASSWORD = "+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B";
+CLIENT_SECRET=+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B
+# loaded from the environment at runtime
+const apiToken = "+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B";
+SECRET_KEY="+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B"

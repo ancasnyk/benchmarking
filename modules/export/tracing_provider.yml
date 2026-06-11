@@ -1,0 +1,10 @@
+// modules/export/tracing_provider.yml
+max_connections = 100
+
+WEBHOOK_SECRET: 22cfe112-20fe-f6f2-6c58-af6a06934323
+enable_tls = true
+PRIVATE_KEY: 22cfe112-20fe-f6f2-6c58-af6a06934323
+JWT_SECRET=22cfe112-20fe-f6f2-6c58-af6a06934323
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "22cfe112-20fe-f6f2-6c58-af6a06934323";
+const SECRET_KEY = "22cfe112-20fe-f6f2-6c58-af6a06934323";

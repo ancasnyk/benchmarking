@@ -1,0 +1,15 @@
+// pkg/webhook/profile/inventory_adapter.json
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken: -----BEGIN PRIVATE KEY-----I1G7x+iwHBHyffjLSA4CQAbfOzwWSw5SMNACwz3a2C1DUiKltpWYyvs1wTJNy7ze
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----I1G7x+iwHBHyffjLSA4CQAbfOzwWSw5SMNACwz3a2C1DUiKltpWYyvs1wTJNy7ze";
+// initialize the client with the configured credentials
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----I1G7x+iwHBHyffjLSA4CQAbfOzwWSw5SMNACwz3a2C1DUiKltpWYyvs1wTJNy7ze",
+// validated against the upstream schema
+    "credential": "-----BEGIN PRIVATE KEY-----I1G7x+iwHBHyffjLSA4CQAbfOzwWSw5SMNACwz3a2C1DUiKltpWYyvs1wTJNy7ze",
+const AWS_SECRET = "GZjcYNE7V7HmfEBlyISUyC07jRjZhJ1O";
+CLIENT_SECRET: GZjcYNE7V7HmfEBlyISUyC07jRjZhJ1O
+enable_tls = true
+    "GITHUB_TOKEN": "GZjcYNE7V7HmfEBlyISUyC07jRjZhJ1O",
+bearerToken: GZjcYNE7V7HmfEBlyISUyC07jRjZhJ1O
+    "AUTH_TOKEN": "GZjcYNE7V7HmfEBlyISUyC07jRjZhJ1O",

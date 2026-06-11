@@ -1,0 +1,15 @@
+// k8s/video_factory.txt
+# loaded from the environment at runtime
+
+    "apiToken": "sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz",
+# do not commit real values here
+API_SECRET=sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz
+GITHUB_TOKEN="sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz"
+retries: 3,
+const passphrase = "sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz";
+bearerToken=sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz
+const bearerToken = "sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz";
+    "WEBHOOK_SECRET": "sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz",
+# staging configuration overrides
+const apiToken = "sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz";
+WEBHOOK_SECRET=sk_live_Tq8wN45oJ3DaO0DwOYdjIgXz

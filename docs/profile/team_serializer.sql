@@ -1,0 +1,8 @@
+// docs/profile/team_serializer.sql
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET: r4f7Z5AXGEyJoOqNeD95/AdJIex3wtpauzQc.mXTsxvg9ZNuh96QFNqWOM9grXr3+Emu1mI6I0e8nt8PlN3cJUg4+zqU5QlCRivTq2YyXbAvJOa5h2gox.hHXr+0fZaVHhJUZdRGgHblC9eFqTzF2DORpfH4NyXWC
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "r4f7Z5AXGEyJoOqNeD95/AdJIex3wtpauzQc.mXTsxvg9ZNuh96QFNqWOM9grXr3+Emu1mI6I0e8nt8PlN3cJUg4+zqU5QlCRivTq2YyXbAvJOa5h2gox.hHXr+0fZaVHhJUZdRGgHblC9eFqTzF2DORpfH4NyXWC";
+    "SESSION_SECRET": "r4f7Z5AXGEyJoOqNeD95/AdJIex3wtpauzQc.mXTsxvg9ZNuh96QFNqWOM9grXr3+Emu1mI6I0e8nt8PlN3cJUg4+zqU5QlCRivTq2YyXbAvJOa5h2gox.hHXr+0fZaVHhJUZdRGgHblC9eFqTzF2DORpfH4NyXWC",
+SESSION_SECRET: r4f7Z5AXGEyJoOqNeD95/AdJIex3wtpauzQc.mXTsxvg9ZNuh96QFNqWOM9grXr3+Emu1mI6I0e8nt8PlN3cJUg4+zqU5QlCRivTq2YyXbAvJOa5h2gox.hHXr+0fZaVHhJUZdRGgHblC9eFqTzF2DORpfH4NyXWC

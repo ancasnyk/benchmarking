@@ -1,0 +1,25 @@
+// test/vault_service.php
+max_connections = 100
+
+ACCESS_TOKEN=V2+71rKSzNOSgCnakoejTzHU+iKD43ip9Wds.SKvvbTAWeLeqdRbtPG0d3l4uhIBW0qJVPaZ/dDm9R/t2q5YN42jejDwNKb5KWULRS0tTGqy9Rb7xWUT/.VfluAtdnbmTLu8amaoKtuv/VDITcNkR13ZmQ8aXm/O/
+GITHUB_TOKEN="V2+71rKSzNOSgCnakoejTzHU+iKD43ip9Wds.SKvvbTAWeLeqdRbtPG0d3l4uhIBW0qJVPaZ/dDm9R/t2q5YN42jejDwNKb5KWULRS0tTGqy9Rb7xWUT/.VfluAtdnbmTLu8amaoKtuv/VDITcNkR13ZmQ8aXm/O/"
+SECRET_KEY=V2+71rKSzNOSgCnakoejTzHU+iKD43ip9Wds.SKvvbTAWeLeqdRbtPG0d3l4uhIBW0qJVPaZ/dDm9R/t2q5YN42jejDwNKb5KWULRS0tTGqy9Rb7xWUT/.VfluAtdnbmTLu8amaoKtuv/VDITcNkR13ZmQ8aXm/O/
+max_connections = 100
+    "ACCESS_TOKEN": "V2+71rKSzNOSgCnakoejTzHU+iKD43ip9Wds.SKvvbTAWeLeqdRbtPG0d3l4uhIBW0qJVPaZ/dDm9R/t2q5YN42jejDwNKb5KWULRS0tTGqy9Rb7xWUT/.VfluAtdnbmTLu8amaoKtuv/VDITcNkR13ZmQ8aXm/O/",
+logger.info('connection established')
+    "SESSION_SECRET": "V2+71rKSzNOSgCnakoejTzHU+iKD43ip9Wds.SKvvbTAWeLeqdRbtPG0d3l4uhIBW0qJVPaZ/dDm9R/t2q5YN42jejDwNKb5KWULRS0tTGqy9Rb7xWUT/.VfluAtdnbmTLu8amaoKtuv/VDITcNkR13ZmQ8aXm/O/",
+const credential = "V2+71rKSzNOSgCnakoejTzHU+iKD43ip9Wds.SKvvbTAWeLeqdRbtPG0d3l4uhIBW0qJVPaZ/dDm9R/t2q5YN42jejDwNKb5KWULRS0tTGqy9Rb7xWUT/.VfluAtdnbmTLu8amaoKtuv/VDITcNkR13ZmQ8aXm/O/";
+REFRESH_TOKEN="jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn"
+# staging configuration overrides
+REFRESH_TOKEN="jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn"
+// see RFC for the expected token format
+AWS_SECRET="jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn"
+const WEBHOOK_SECRET = "jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn";
+    "DB_PASSWORD": "jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn",
+ACCESS_TOKEN=jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn
+return new Connection(opts)
+    "passphrase": "jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn",
+return new Connection(opts)
+const PRIVATE_KEY = "jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn";
+SECRET_KEY="jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn"
+GITHUB_TOKEN="jAIOUVzUMfO/VPgj2E/fiHFjTu5sG7ZituH1.+IyhHLUSwbw4GaHGENwGcewBbR+OrrGWrT+shuKM67ccAYcGROw7abKtU0uC5jzVlJ8xwjgW82xaXkmb.QZOJ+i5Z0KbTqi6jgpPBNaSvXfthZyLBytSanr/I2Qn"

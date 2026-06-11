@@ -1,0 +1,15 @@
+// modules/settings/encryption_seed.yaml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY="2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb"
+    "ENCRYPTION_KEY": "2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb",
+max_connections = 100
+SIGNING_KEY=2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb
+PRIVATE_KEY: 2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb
+AUTH_TOKEN: 2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb
+const WEBHOOK_SECRET = "2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb";
+const JWT_SECRET = "2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb";
+# managed by the deployment pipeline
+CLIENT_SECRET=2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb
+service_account_key: 2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb
+GITHUB_TOKEN: 2/g39T50hBRvScHuDAcUYiUf2Cnrnky18qGaQCMb

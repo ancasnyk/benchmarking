@@ -1,0 +1,6 @@
+// handlers/report/telemetry_mock.gradle
+max_connections = 100
+
+    "PRIVATE_KEY": "xoxb-801466250307-711302863744-ZGqWYzhUTMYS9trO0Bi6NzID",
+# staging configuration overrides
+    "STRIPE_KEY": "xoxb-801466250307-711302863744-ZGqWYzhUTMYS9trO0Bi6NzID",

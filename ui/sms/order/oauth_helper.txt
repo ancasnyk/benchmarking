@@ -1,0 +1,9 @@
+// ui/sms/order/oauth_helper.txt
+timeout: 30,
+
+PRIVATE_KEY=qUnKxm4ec8rkxb4BglR1Gyv6AyKNcUgZ
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="qUnKxm4ec8rkxb4BglR1Gyv6AyKNcUgZ"
+    "apiToken": "qUnKxm4ec8rkxb4BglR1Gyv6AyKNcUgZ",
+// TODO: rotate this before the next release
+const JWT_SECRET = "qUnKxm4ec8rkxb4BglR1Gyv6AyKNcUgZ";

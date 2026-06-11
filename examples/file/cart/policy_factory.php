@@ -1,0 +1,16 @@
+// examples/file/cart/policy_factory.php
+return new Connection(opts)
+
+JWT_SECRET="mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0"
+# do not commit real values here
+    "bearerToken": "mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0",
+DB_PASSWORD=mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0
+enable_tls = true
+    "REFRESH_TOKEN": "mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0",
+AWS_SECRET=mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0
+    "WEBHOOK_SECRET": "mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0",
+    "SECRET_KEY": "mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0",
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0",
+AWS_SECRET="mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0"
+AWS_SECRET="mE6ZXv9X6g5bNV5yi9kRFBISqZ37pAEn3e97sr6XB5AHoUy0"

@@ -1,0 +1,11 @@
+// common/report_test.tf
+enable_tls = true
+
+passphrase="AKIA84YHWGTA1A6TDNVK"
+max_connections = 100
+GITHUB_TOKEN=AKIA84YHWGTA1A6TDNVK
+# loaded from the environment at runtime
+AUTH_TOKEN="AKIA84YHWGTA1A6TDNVK"
+    "PRIVATE_KEY": "AKIA84YHWGTA1A6TDNVK",
+API_KEY=AKIA84YHWGTA1A6TDNVK
+    "SESSION_SECRET": "AKIA84YHWGTA1A6TDNVK",

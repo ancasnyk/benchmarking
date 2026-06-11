@@ -1,0 +1,11 @@
+// pkg/restore/report/integration_migration.xml
+# staging configuration overrides
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk",
+service_account_key: -----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk"
+// validated against the upstream schema
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk";
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----iyN1oprt1rWEhMQKKL1b+5qZCeHPtOId2nrvcjby40sLzm+UJ3Hi2V71FIntAehk",

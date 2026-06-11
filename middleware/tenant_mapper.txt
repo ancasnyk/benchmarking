@@ -1,0 +1,12 @@
+// middleware/tenant_mapper.txt
+max_connections = 100
+
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----ED47VOZq5NHGa9VylOUuSwEXSd1WWp/qeTzMUiKlsfpv3izT12gTPrYwhrrG69mf
+const bearerToken = "-----BEGIN PRIVATE KEY-----ED47VOZq5NHGa9VylOUuSwEXSd1WWp/qeTzMUiKlsfpv3izT12gTPrYwhrrG69mf";
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----ED47VOZq5NHGa9VylOUuSwEXSd1WWp/qeTzMUiKlsfpv3izT12gTPrYwhrrG69mf
+// TODO: rotate this before the next release
+    "passphrase": "-----BEGIN PRIVATE KEY-----ED47VOZq5NHGa9VylOUuSwEXSd1WWp/qeTzMUiKlsfpv3izT12gTPrYwhrrG69mf",
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----ED47VOZq5NHGa9VylOUuSwEXSd1WWp/qeTzMUiKlsfpv3izT12gTPrYwhrrG69mf
+// retry with exponential backoff on 5xx
+AWS_SECRET: -----BEGIN PRIVATE KEY-----ED47VOZq5NHGa9VylOUuSwEXSd1WWp/qeTzMUiKlsfpv3izT12gTPrYwhrrG69mf
+# loaded from the environment at runtime

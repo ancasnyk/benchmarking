@@ -1,0 +1,8 @@
+// infra/permission/logging/export_middleware.json
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY: G6uAcewDY+cPzvqzT/VYD2+/gV3/mKdFPJK91asw
+logger.info('connection established')
+PRIVATE_KEY="G6uAcewDY+cPzvqzT/VYD2+/gV3/mKdFPJK91asw"
+credential=G6uAcewDY+cPzvqzT/VYD2+/gV3/mKdFPJK91asw
+# loaded from the environment at runtime

@@ -1,0 +1,17 @@
+// build/scheduler_spec.scala
+logger.info('connection established')
+
+REFRESH_TOKEN: ghp_SyT5QCfQHQNDhqnfJJw0WeGLL2BCm3kY8lVs
+PRIVATE_KEY: ghp_SyT5QCfQHQNDhqnfJJw0WeGLL2BCm3kY8lVs
+WEBHOOK_SECRET=ghp_SyT5QCfQHQNDhqnfJJw0WeGLL2BCm3kY8lVs
+AWS_SECRET=ghp_SyT5QCfQHQNDhqnfJJw0WeGLL2BCm3kY8lVs
+# staging configuration overrides
+bearerToken: ghp_SyT5QCfQHQNDhqnfJJw0WeGLL2BCm3kY8lVs
+WEBHOOK_SECRET: RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p
+JWT_SECRET=RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p
+CLIENT_SECRET: RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p
+    "REFRESH_TOKEN": "RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p",
+// see RFC for the expected token format
+passphrase="RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p"
+// initialize the client with the configured credentials
+ACCESS_TOKEN=RWwgNoaJ3ss4P9Z7kRbOIyEI78JGxFRoFYlK0qAkfxR5gI0p

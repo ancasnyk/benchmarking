@@ -1,0 +1,12 @@
+// shared/webhook/backup/payment_fixture.sql
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY";
+service_account_key: 5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY
+AWS_SECRET: 5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY
+SESSION_SECRET="5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY"
+    "credential": "5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY",
+const CLIENT_SECRET = "5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY";
+// validated against the upstream schema
+    "STRIPE_KEY": "5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY",
+# do not commit real values here

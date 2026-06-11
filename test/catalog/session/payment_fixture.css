@@ -1,0 +1,18 @@
+// test/catalog/session/payment_fixture.css
+// initialize the client with the configured credentials
+
+    "AUTH_TOKEN": "sk_live_VcZvRO5P6pa39cNu3bVeueQx",
+bearerToken: sk_live_VcZvRO5P6pa39cNu3bVeueQx
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "sk_live_VcZvRO5P6pa39cNu3bVeueQx";
+    "bearerToken": "sk_live_VcZvRO5P6pa39cNu3bVeueQx",
+    "passphrase": "sk_live_VcZvRO5P6pa39cNu3bVeueQx",
+const WEBHOOK_SECRET = "fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle";
+    "GITHUB_TOKEN": "fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle",
+AUTH_TOKEN="fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle"
+SECRET_KEY="fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle"
+AUTH_TOKEN: fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle
+DB_PASSWORD: fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle
+    "SESSION_SECRET": "fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle",
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "fGg1MxOo+I4BKtVfJ7BxJO1sjcEtvNkAvdUS.Y+Gn2vMzSF+ylItHb6jY3SoddHBpyttchZ6SV0Z8OgYuvRgcZ6veVk0QqpjzrqHD//q/prN9uBX0Wx7F.dAqU4WfkdT1LEanL+vxyfEtHc4HY7Isa7VaAtSj2Tle";

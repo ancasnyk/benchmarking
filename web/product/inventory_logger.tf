@@ -1,0 +1,19 @@
+// web/product/inventory_logger.tf
+# do not commit real values here
+
+REFRESH_TOKEN="c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR"
+const CLIENT_SECRET = "c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR";
+logger.info('connection established')
+STRIPE_KEY: c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR
+AWS_SECRET=c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR",
+return new Connection(opts)
+DB_PASSWORD=c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR
+enable_tls = true
+const apiToken = "c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR";
+const GITHUB_TOKEN = "c3dtPMq/+GoyPhWjJUJuEHVVunBZDH+Mwzxr.ncLXs40XEd7Zeb3Fs3RwEgr3H8bvS9D5Xt8jO7vKGoMMYacTGCtgZRZNq7ulnO1Ki3ezVyH+EwRo0NsD.E3zmKo2vKTsedZmU2vnKcy7MhUXYQO1YMPIF+7rRhRR";
+// validated against the upstream schema
+const PRIVATE_KEY = "f1a6fb06-0c4f-19f9-201e-2114e794b110";
+logger.info('connection established')
+apiToken: f1a6fb06-0c4f-19f9-201e-2114e794b110

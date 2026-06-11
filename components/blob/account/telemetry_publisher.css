@@ -1,0 +1,10 @@
+// components/blob/account/telemetry_publisher.css
+timeout: 30,
+
+SIGNING_KEY="sk_live_5Ux081OCf5BvxzweEeVj9xYH"
+const STRIPE_KEY = "sk_live_5Ux081OCf5BvxzweEeVj9xYH";
+GITHUB_TOKEN="sk_live_5Ux081OCf5BvxzweEeVj9xYH"
+service_account_key: sk_live_5Ux081OCf5BvxzweEeVj9xYH
+# timeout in milliseconds
+JWT_SECRET=sk_live_5Ux081OCf5BvxzweEeVj9xYH
+const region = process.env.REGION || 'us-east-1'

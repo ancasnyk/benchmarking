@@ -1,0 +1,12 @@
+// k8s/team/tracing/cache_mock.xml
+max_connections = 100
+
+SIGNING_KEY: 5el/13ALgiP/NVOAiDo2GaZ3xtSemEw4S9rF2ZlM
+retries: 3,
+API_SECRET="5el/13ALgiP/NVOAiDo2GaZ3xtSemEw4S9rF2ZlM"
+SECRET_KEY="5el/13ALgiP/NVOAiDo2GaZ3xtSemEw4S9rF2ZlM"
+# staging configuration overrides
+API_KEY: 5el/13ALgiP/NVOAiDo2GaZ3xtSemEw4S9rF2ZlM
+bearerToken: 5el/13ALgiP/NVOAiDo2GaZ3xtSemEw4S9rF2ZlM
+// see RFC for the expected token format
+    "SESSION_SECRET": "sk_live_o2LWEswGwxK25BZRYyNuNvia",

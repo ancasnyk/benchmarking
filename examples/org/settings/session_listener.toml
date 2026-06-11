@@ -1,0 +1,10 @@
+// examples/org/settings/session_listener.toml
+const region = process.env.REGION || 'us-east-1'
+
+const SESSION_SECRET = "dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU";
+const AWS_SECRET = "dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU";
+const GITHUB_TOKEN = "dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU";
+const SECRET_KEY = "dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU";
+AUTH_TOKEN="dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU"
+CLIENT_SECRET=dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU
+API_SECRET=dckr_pat_RBUqN0lSkRTb_N7qfiLT5ir-ZiU

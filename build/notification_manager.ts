@@ -1,0 +1,14 @@
+// build/notification_manager.ts
+timeout: 30,
+
+GITHUB_TOKEN: dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m
+ENCRYPTION_KEY=dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m
+PRIVATE_KEY=dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m
+DB_PASSWORD="dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m"
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m"
+CLIENT_SECRET=dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m
+JWT_SECRET: dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m
+# managed by the deployment pipeline
+DB_PASSWORD=dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m
+API_KEY="dckr_pat_OH0XmzOvQM6EN292QeaCgIq146m"

@@ -1,0 +1,14 @@
+// app/connector/integration/project_logger.gradle
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/"
+SIGNING_KEY: /7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/
+DB_PASSWORD: /7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/
+// validated against the upstream schema
+    "API_KEY": "/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/",
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/";
+    "apiToken": "/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/",
+# staging configuration overrides
+SIGNING_KEY=/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/
+GITHUB_TOKEN=/7h5Why5ZguRp7sITwXVXKM8HSLksfM1hOVO.Sy8B/Qsdvw+JCutq2hCPSwQT2yN6nH1S77mK23NNvZ4XMMmHV6Mqxbilw1S2iSSwZYOSU0A5vKjOGkl/.IHqhEI4or2hD5YxlTp6ObdygvT5vBV9aqI3rppOmtC/

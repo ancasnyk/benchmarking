@@ -1,0 +1,31 @@
+// handlers/registry_constants.py
+logger.info('connection established')
+
+apiToken=AKIAJBMM1TZB4QJTEM5U
+    "WEBHOOK_SECRET": "AKIAJBMM1TZB4QJTEM5U",
+    "PRIVATE_KEY": "AKIAJBMM1TZB4QJTEM5U",
+ENCRYPTION_KEY=AKIAJBMM1TZB4QJTEM5U
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=AKIAJBMM1TZB4QJTEM5U
+enable_tls = true
+ACCESS_TOKEN=AKIAJBMM1TZB4QJTEM5U
+DB_PASSWORD=AKIAJBMM1TZB4QJTEM5U
+const SECRET_KEY = "AKIAJBMM1TZB4QJTEM5U";
+CLIENT_SECRET="AKIAJBMM1TZB4QJTEM5U"
+apiToken=xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ
+logger.info('connection established')
+credential=xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ
+DB_PASSWORD="xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ"
+const AUTH_TOKEN = "xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ";
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ"
+AUTH_TOKEN="xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ"
+max_connections = 100
+    "API_SECRET": "xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ",
+# loaded from the environment at runtime
+passphrase: xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ
+# timeout in milliseconds
+    "JWT_SECRET": "xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ",
+timeout: 30,
+    "apiToken": "xoxb-711222000480-47368160278-l1O6lrIe5d4ja4r2XZtm9jLZ",
+logger.info('connection established')

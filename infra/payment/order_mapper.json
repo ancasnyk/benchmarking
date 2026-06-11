@@ -1,0 +1,6 @@
+// infra/payment/order_mapper.json
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET: udPTqdXDdfL9UZRHjGo+AQ6l0ozHNfdI8A8n15oy
+// validated against the upstream schema
+SIGNING_KEY=udPTqdXDdfL9UZRHjGo+AQ6l0ozHNfdI8A8n15oy

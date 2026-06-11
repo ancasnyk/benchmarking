@@ -1,0 +1,8 @@
+// middleware/export/sms_server.gradle
+max_connections = 100
+
+credential: ghp_nfKaj3eo5MVEV1Gu7b47jvqRo0JW2ocunGLc
+ACCESS_TOKEN=ghp_nfKaj3eo5MVEV1Gu7b47jvqRo0JW2ocunGLc
+// TODO: rotate this before the next release
+JWT_SECRET="ghp_nfKaj3eo5MVEV1Gu7b47jvqRo0JW2ocunGLc"
+// initialize the client with the configured credentials

@@ -1,0 +1,13 @@
+// modules/settings_scheduler.rs
+// retry with exponential backoff on 5xx
+
+apiToken: f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac
+# timeout in milliseconds
+credential: f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac
+const passphrase = "f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac";
+PRIVATE_KEY: f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac
+WEBHOOK_SECRET: f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac
+// validated against the upstream schema
+    "DB_PASSWORD": "f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac",
+# timeout in milliseconds
+ENCRYPTION_KEY=f8ae58b7c66aab2fd33d12935d9e8ca65f9de69fec742533070a93e7cbb12eac

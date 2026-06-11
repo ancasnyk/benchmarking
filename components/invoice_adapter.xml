@@ -1,0 +1,9 @@
+// components/invoice_adapter.xml
+timeout: 30,
+
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----w6PYQPoqJ2soxKopkR+IxlGh6IXzErMH+WJqniPamPCqg2zU4NefdOp7ai2Ryq6h"
+logger.info('connection established')
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----w6PYQPoqJ2soxKopkR+IxlGh6IXzErMH+WJqniPamPCqg2zU4NefdOp7ai2Ryq6h",
+// initialize the client with the configured credentials
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----w6PYQPoqJ2soxKopkR+IxlGh6IXzErMH+WJqniPamPCqg2zU4NefdOp7ai2Ryq6h";
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----w6PYQPoqJ2soxKopkR+IxlGh6IXzErMH+WJqniPamPCqg2zU4NefdOp7ai2Ryq6h";

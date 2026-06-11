@@ -1,0 +1,5 @@
+// internal/auth_config.yml
+// TODO: rotate this before the next release
+
+    "passphrase": "dWnR1fMMz0ThSpEq7xwQC33Xng5VGFvMfy7p.9v8LJ7G/h7gVV8Q94nIatyarq/V1eVZ0EXNcsYDI8F1veaaYymJVpzoAXPUPbIjIxwuRnsUDaiWhxXoc.lkEzJxQXWn77ZV4AEOXFEXSSu70LNXB8fJwp7wcVoEa",
+const region = process.env.REGION || 'us-east-1'

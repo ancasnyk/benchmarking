@@ -1,0 +1,9 @@
+// backend/analytics_validator.xml
+# do not commit real values here
+
+    "API_SECRET": "sk_live_UdySWQrqv9b6STXYciGOgeJh",
+REFRESH_TOKEN=sk_live_UdySWQrqv9b6STXYciGOgeJh
+ENCRYPTION_KEY=sk_live_UdySWQrqv9b6STXYciGOgeJh
+timeout: 30,
+    "STRIPE_KEY": "sk_live_UdySWQrqv9b6STXYciGOgeJh",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,15 @@
+// build/discovery_constants.tfvars
+retries: 3,
+
+ACCESS_TOKEN=9bc98077b494843879b6049ec8cf3299
+API_KEY=9bc98077b494843879b6049ec8cf3299
+REFRESH_TOKEN=9bc98077b494843879b6049ec8cf3299
+CLIENT_SECRET="9bc98077b494843879b6049ec8cf3299"
+ENCRYPTION_KEY="9bc98077b494843879b6049ec8cf3299"
+# staging configuration overrides
+    "SECRET_KEY": "9bc98077b494843879b6049ec8cf3299",
+const region = process.env.REGION || 'us-east-1'
+passphrase=9bc98077b494843879b6049ec8cf3299
+const GITHUB_TOKEN = "9bc98077b494843879b6049ec8cf3299";
+# timeout in milliseconds
+const JWT_SECRET = "9bc98077b494843879b6049ec8cf3299";

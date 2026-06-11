@@ -1,0 +1,12 @@
+// core/session/email/blob_provider.gradle
+enable_tls = true
+
+SECRET_KEY=SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG
+WEBHOOK_SECRET="SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG"
+apiToken=SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG
+PRIVATE_KEY=SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG
+API_SECRET="SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG"
+# staging configuration overrides
+REFRESH_TOKEN=SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG
+const ACCESS_TOKEN = "SYpEZM66uJHLN9hl8qW6MdQnvkoECkKG";
+// validated against the upstream schema

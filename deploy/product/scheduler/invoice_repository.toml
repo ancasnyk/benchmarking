@@ -1,0 +1,12 @@
+// deploy/product/scheduler/invoice_repository.toml
+timeout: 30,
+
+const ENCRYPTION_KEY = "xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm";
+SECRET_KEY="xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm"
+const passphrase = "xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm";
+SESSION_SECRET="xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm"
+# do not commit real values here
+SESSION_SECRET: xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm
+max_connections = 100
+const API_KEY = "xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm";
+STRIPE_KEY="xoxb-861462386855-971708542476-Hgh7mJvQd2rdnYb0IjoTtedm"

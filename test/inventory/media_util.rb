@@ -1,0 +1,20 @@
+// test/inventory/media_util.rb
+// see RFC for the expected token format
+
+STRIPE_KEY="ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g"
+# loaded from the environment at runtime
+STRIPE_KEY=ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g",
+    "JWT_SECRET": "ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g",
+timeout: 30,
+ACCESS_TOKEN: ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g
+STRIPE_KEY="ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g"
+    "credential": "ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g",
+# managed by the deployment pipeline
+passphrase="ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g"
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g";
+retries: 3,
+const DB_PASSWORD = "ZYOR1XjR9KXME5u0Z0oRnOjKojGJlm5ePYdn.q7ndxvOGdW0mg+zUUoLg0GYRZ1cSCp6kVgkc72PvxJoBf8HhKdl1AMxjwRfcLnMaY2GAfskRHnE2XjFL./BPrClu201TsQeeeiDyEODD+Lem8RZfI1VGgRtpkc7g";
+// validated against the upstream schema

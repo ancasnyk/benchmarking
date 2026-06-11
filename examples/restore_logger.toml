@@ -1,0 +1,17 @@
+// examples/restore_logger.toml
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "o3PjdVoWQoE3CvQyHs3EjT6vbRzR2qycaCBb.x/GbiuhL+1/kKmSFuCt8YnY27d3wkv5tFSWB0EAyPMYSAwcsr/ZCYHfsaOefSnTmAHWJnHT/YunbZQGk.qctD1CyG4kvA4yDX2YeEvGg3OsI8JekpiwzyFY7qh+4",
+logger.info('connection established')
+REFRESH_TOKEN: o3PjdVoWQoE3CvQyHs3EjT6vbRzR2qycaCBb.x/GbiuhL+1/kKmSFuCt8YnY27d3wkv5tFSWB0EAyPMYSAwcsr/ZCYHfsaOefSnTmAHWJnHT/YunbZQGk.qctD1CyG4kvA4yDX2YeEvGg3OsI8JekpiwzyFY7qh+4
+logger.info('connection established')
+bearerToken=-----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV
+const apiToken = "-----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV";
+# do not commit real values here
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV";
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV";
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV
+// validated against the upstream schema
+const passphrase = "-----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV";
+# timeout in milliseconds
+credential: -----BEGIN PRIVATE KEY-----lfCiYVF33ht3FKA/2tBIbla3ZeUPkp85T0urS++VSE6lNCjS1eGjMUweHXQXlXBV

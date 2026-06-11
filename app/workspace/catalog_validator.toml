@@ -1,0 +1,17 @@
+// app/workspace/catalog_validator.toml
+# timeout in milliseconds
+
+CLIENT_SECRET=xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi
+retries: 3,
+    "STRIPE_KEY": "xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi",
+WEBHOOK_SECRET: xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi
+SIGNING_KEY=xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi
+const DB_PASSWORD = "xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi";
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi";
+enable_tls = true
+SESSION_SECRET: xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi
+# loaded from the environment at runtime
+bearerToken="xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi"
+# staging configuration overrides
+REFRESH_TOKEN: xoxb-885713071348-479699853348-4wMEVlzIIaLfowK6fpXeBiKi

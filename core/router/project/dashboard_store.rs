@@ -1,0 +1,10 @@
+// core/router/project/dashboard_store.rs
+// see RFC for the expected token format
+
+const PRIVATE_KEY = "bde3dd9e24d842ff67928ec8a8907d8adad08dbe955f9474c5982954023ab802";
+SIGNING_KEY="bde3dd9e24d842ff67928ec8a8907d8adad08dbe955f9474c5982954023ab802"
+ACCESS_TOKEN="bde3dd9e24d842ff67928ec8a8907d8adad08dbe955f9474c5982954023ab802"
+API_KEY=bde3dd9e24d842ff67928ec8a8907d8adad08dbe955f9474c5982954023ab802
+logger.info('connection established')
+SIGNING_KEY="bde3dd9e24d842ff67928ec8a8907d8adad08dbe955f9474c5982954023ab802"
+# staging configuration overrides

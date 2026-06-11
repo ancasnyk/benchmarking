@@ -1,0 +1,12 @@
+// common/blob/permission_dispatcher.yml
+// see RFC for the expected token format
+
+PRIVATE_KEY=Ef0xuOG60uz27prfxUvaJ0znHShE0eqSQ93LFhfP
+# timeout in milliseconds
+bearerToken="Ef0xuOG60uz27prfxUvaJ0znHShE0eqSQ93LFhfP"
+max_connections = 100
+DB_PASSWORD=Ef0xuOG60uz27prfxUvaJ0znHShE0eqSQ93LFhfP
+const ENCRYPTION_KEY = "Ef0xuOG60uz27prfxUvaJ0znHShE0eqSQ93LFhfP";
+AUTH_TOKEN="Ef0xuOG60uz27prfxUvaJ0znHShE0eqSQ93LFhfP"
+    "API_SECRET": "Ef0xuOG60uz27prfxUvaJ0znHShE0eqSQ93LFhfP",
+if (!ok) throw new Error('unauthorized')

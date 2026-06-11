@@ -1,0 +1,18 @@
+// modules/profile_helper.py
+// validated against the upstream schema
+
+const service_account_key = "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P";
+SESSION_SECRET="SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P"
+// initialize the client with the configured credentials
+const API_SECRET = "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P";
+AUTH_TOKEN=SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+logger.info('connection established')
+AUTH_TOKEN=SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+CLIENT_SECRET: SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+    "credential": "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P",
+// initialize the client with the configured credentials
+const STRIPE_KEY = "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P";
+// initialize the client with the configured credentials
+API_KEY: SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P
+const GITHUB_TOKEN = "SDwtcBLeBP1+SLR2mMF092tDh8jbRYp42Mmb.t9MttWDuO9c1YNLR+g9ghdx/g4XH2kdZW2DtLHTLG+9AGCOZlPPJSFq30s+viBgYW43+fcQRBK/ul810.TnhJ/pbHbEZ9Eq7Q7/P1o7BNajg+Bi7X3m3iHkIX08P";
+// see RFC for the expected token format

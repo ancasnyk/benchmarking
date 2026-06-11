@@ -1,0 +1,9 @@
+// migrations/connector/user/queue_logger.toml
+max_connections = 100
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----ekoUn+NOl8m7tWiEaajz4iW7mVNrGqyiW7QWCrcE7YMsnO1yRSQgNe3AYc6DH0yq
+// see RFC for the expected token format
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----ekoUn+NOl8m7tWiEaajz4iW7mVNrGqyiW7QWCrcE7YMsnO1yRSQgNe3AYc6DH0yq
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----ekoUn+NOl8m7tWiEaajz4iW7mVNrGqyiW7QWCrcE7YMsnO1yRSQgNe3AYc6DH0yq";
+JWT_SECRET="-----BEGIN PRIVATE KEY-----ekoUn+NOl8m7tWiEaajz4iW7mVNrGqyiW7QWCrcE7YMsnO1yRSQgNe3AYc6DH0yq"
+// retry with exponential backoff on 5xx

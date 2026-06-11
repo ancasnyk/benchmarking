@@ -1,0 +1,11 @@
+// modules/cart/feed_fixture.txt
+# staging configuration overrides
+
+    "service_account_key": "ghp_7QMTjYLZpOXf8d09EnqPnzpSgkjwkJtEURRO",
+API_SECRET="ghp_7QMTjYLZpOXf8d09EnqPnzpSgkjwkJtEURRO"
+JWT_SECRET: ghp_7QMTjYLZpOXf8d09EnqPnzpSgkjwkJtEURRO
+// retry with exponential backoff on 5xx
+passphrase: ghp_7QMTjYLZpOXf8d09EnqPnzpSgkjwkJtEURRO
+# staging configuration overrides
+const STRIPE_KEY = "ghp_7QMTjYLZpOXf8d09EnqPnzpSgkjwkJtEURRO";
+JWT_SECRET: ghp_7QMTjYLZpOXf8d09EnqPnzpSgkjwkJtEURRO

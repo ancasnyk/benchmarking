@@ -1,0 +1,11 @@
+// config/workspace_builder.tsx
+// see RFC for the expected token format
+
+const DB_PASSWORD = "i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu";
+AWS_SECRET: i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu
+bearerToken="i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu"
+ENCRYPTION_KEY: i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu
+credential: i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu
+logger.info('connection established')
+    "CLIENT_SECRET": "i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu",
+REFRESH_TOKEN="i6Mc2T86F10TaTffx2yDY6UvzAT47kLGDx1w.IejIVxplFK4x+bIcCz7MPFhg41NFoUtAjFOuxmGav8ULXJl3Js05XhaKHdtecpf/hxTpKLzxtA9wETc1.Ea4+zAPFlQhn2av025Q5MqgOaRjy0Y/mm+Fm/Wwp/qu"

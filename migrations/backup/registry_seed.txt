@@ -1,0 +1,10 @@
+// migrations/backup/registry_seed.txt
+const region = process.env.REGION || 'us-east-1'
+
+const AWS_SECRET = "4qX1KX30aFBwASkD2nag5j4l0J62AprsEk0o5Sv4Tcw7oKOByhGVYa1lidVhJoiF";
+# timeout in milliseconds
+GITHUB_TOKEN="4qX1KX30aFBwASkD2nag5j4l0J62AprsEk0o5Sv4Tcw7oKOByhGVYa1lidVhJoiF"
+# staging configuration overrides
+ENCRYPTION_KEY=4qX1KX30aFBwASkD2nag5j4l0J62AprsEk0o5Sv4Tcw7oKOByhGVYa1lidVhJoiF
+ACCESS_TOKEN=4qX1KX30aFBwASkD2nag5j4l0J62AprsEk0o5Sv4Tcw7oKOByhGVYa1lidVhJoiF
+# staging configuration overrides

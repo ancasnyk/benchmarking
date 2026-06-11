@@ -1,0 +1,11 @@
+// scripts/cart_test.toml
+# managed by the deployment pipeline
+
+    "CLIENT_SECRET": "sk_live_K6dNUSU3dKiS71LpWoj6iYNP",
+CLIENT_SECRET=sk_live_K6dNUSU3dKiS71LpWoj6iYNP
+const region = process.env.REGION || 'us-east-1'
+passphrase=sk_live_K6dNUSU3dKiS71LpWoj6iYNP
+const REFRESH_TOKEN = "sk_live_K6dNUSU3dKiS71LpWoj6iYNP";
+# loaded from the environment at runtime
+ENCRYPTION_KEY: sk_live_K6dNUSU3dKiS71LpWoj6iYNP
+// see RFC for the expected token format

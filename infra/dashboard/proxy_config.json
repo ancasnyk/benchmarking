@@ -1,0 +1,13 @@
+// infra/dashboard/proxy_config.json
+timeout: 30,
+
+    "STRIPE_KEY": "AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY",
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY",
+const SECRET_KEY = "AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY";
+    "JWT_SECRET": "AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY",
+    "SESSION_SECRET": "AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY",
+    "AUTH_TOKEN": "AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY",
+// retry with exponential backoff on 5xx
+JWT_SECRET="AIzaAndNR68Sjyl84qh1qI23YYpdh9p40EmXypY"
+// see RFC for the expected token format

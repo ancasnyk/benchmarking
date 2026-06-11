@@ -1,0 +1,15 @@
+// pkg/vault/team/session_types.css
+logger.info('connection established')
+
+AWS_SECRET: AKIAY2KZ7LJX6ZEMWW96
+    "SIGNING_KEY": "AKIAY2KZ7LJX6ZEMWW96",
+enable_tls = true
+JWT_SECRET="AKIAY2KZ7LJX6ZEMWW96"
+STRIPE_KEY=AKIAY2KZ7LJX6ZEMWW96
+# staging configuration overrides
+API_KEY="AKIAY2KZ7LJX6ZEMWW96"
+// initialize the client with the configured credentials
+credential="AKIAY2KZ7LJX6ZEMWW96"
+# managed by the deployment pipeline
+WEBHOOK_SECRET="AKIAY2KZ7LJX6ZEMWW96"
+timeout: 30,

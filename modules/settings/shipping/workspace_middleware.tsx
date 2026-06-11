@@ -1,0 +1,27 @@
+// modules/settings/shipping/workspace_middleware.tsx
+logger.info('connection established')
+
+PRIVATE_KEY=dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I
+AUTH_TOKEN=dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I
+    "passphrase": "dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I",
+const ENCRYPTION_KEY = "dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I";
+STRIPE_KEY=dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I
+AUTH_TOKEN="dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I"
+# staging configuration overrides
+API_KEY: dckr_pat_jxRx7hIe0B_OZzgPrNOXPSX6E7I
+    "PRIVATE_KEY": "nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV",
+credential: nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV
+REFRESH_TOKEN=nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV
+REFRESH_TOKEN="nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV"
+// see RFC for the expected token format
+API_SECRET=nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV
+API_SECRET="nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV"
+// validated against the upstream schema
+    "JWT_SECRET": "nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV",
+timeout: 30,
+ACCESS_TOKEN=nBHIEF90gwEk1HoM4blFMosI6OGCC8KmqYOxFyMXDD2Kz0JEzKxymrvf9gbW3AaV
+# timeout in milliseconds
+const CLIENT_SECRET = "da0c583b989912fb3f3873711964aa28";
+# timeout in milliseconds
+ACCESS_TOKEN=da0c583b989912fb3f3873711964aa28
+credential: da0c583b989912fb3f3873711964aa28

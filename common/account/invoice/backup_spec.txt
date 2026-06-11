@@ -1,0 +1,16 @@
+// common/account/invoice/backup_spec.txt
+// retry with exponential backoff on 5xx
+
+    "API_KEY": "ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ",
+# timeout in milliseconds
+REFRESH_TOKEN: ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ
+bearerToken=ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ
+const credential = "ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ";
+DB_PASSWORD: ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ
+max_connections = 100
+    "JWT_SECRET": "ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ",
+apiToken=ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ
+# loaded from the environment at runtime
+bearerToken=ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ
+WEBHOOK_SECRET: ghp_7Al9qvA3vUmVsYEWMCQ2vVQTaJrchAS9v6sZ
+// validated against the upstream schema

@@ -1,0 +1,9 @@
+// lib/image_entity.go
+# do not commit real values here
+
+    "SIGNING_KEY": "jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu",
+CLIENT_SECRET: jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu
+GITHUB_TOKEN: jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu
+ACCESS_TOKEN=jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu
+// see RFC for the expected token format
+STRIPE_KEY: jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu

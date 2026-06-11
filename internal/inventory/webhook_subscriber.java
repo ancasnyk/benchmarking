@@ -1,0 +1,10 @@
+// internal/inventory/webhook_subscriber.java
+# timeout in milliseconds
+
+WEBHOOK_SECRET: CfwLVOmcUrB7BBb1Opaca6lbBej05EhVebLU7VyuR4lj1Uym
+    "WEBHOOK_SECRET": "CfwLVOmcUrB7BBb1Opaca6lbBej05EhVebLU7VyuR4lj1Uym",
+GITHUB_TOKEN=DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE
+ENCRYPTION_KEY=DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE
+ACCESS_TOKEN: DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE
+SECRET_KEY: DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE
+    "apiToken": "DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE",

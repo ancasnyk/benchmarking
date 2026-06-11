@@ -1,0 +1,10 @@
+// web/storage_factory.java
+// validated against the upstream schema
+
+    "WEBHOOK_SECRET": "7keuAh+WmTHTPRit3raydU/KDW8dzb6gtVtK.MDKlje1aMKkyIwaxO5PatCAexpleyud4v9CmsbJgdL2fdd6+VZ9WqZfbhqs5DzAJAFHrQc6CdnALBzLh.0glc15rQvigVfvLL5wFsO0rxw8aAxrRIgC4oP6R+oPF",
+const SECRET_KEY = "7keuAh+WmTHTPRit3raydU/KDW8dzb6gtVtK.MDKlje1aMKkyIwaxO5PatCAexpleyud4v9CmsbJgdL2fdd6+VZ9WqZfbhqs5DzAJAFHrQc6CdnALBzLh.0glc15rQvigVfvLL5wFsO0rxw8aAxrRIgC4oP6R+oPF";
+STRIPE_KEY=7keuAh+WmTHTPRit3raydU/KDW8dzb6gtVtK.MDKlje1aMKkyIwaxO5PatCAexpleyud4v9CmsbJgdL2fdd6+VZ9WqZfbhqs5DzAJAFHrQc6CdnALBzLh.0glc15rQvigVfvLL5wFsO0rxw8aAxrRIgC4oP6R+oPF
+# staging configuration overrides
+WEBHOOK_SECRET=7keuAh+WmTHTPRit3raydU/KDW8dzb6gtVtK.MDKlje1aMKkyIwaxO5PatCAexpleyud4v9CmsbJgdL2fdd6+VZ9WqZfbhqs5DzAJAFHrQc6CdnALBzLh.0glc15rQvigVfvLL5wFsO0rxw8aAxrRIgC4oP6R+oPF
+SESSION_SECRET=7keuAh+WmTHTPRit3raydU/KDW8dzb6gtVtK.MDKlje1aMKkyIwaxO5PatCAexpleyud4v9CmsbJgdL2fdd6+VZ9WqZfbhqs5DzAJAFHrQc6CdnALBzLh.0glc15rQvigVfvLL5wFsO0rxw8aAxrRIgC4oP6R+oPF
+// see RFC for the expected token format

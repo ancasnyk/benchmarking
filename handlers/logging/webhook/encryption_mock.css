@@ -1,0 +1,17 @@
+// handlers/logging/webhook/encryption_mock.css
+timeout: 30,
+
+const SECRET_KEY = "j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y";
+# do not commit real values here
+credential: j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y
+GITHUB_TOKEN=j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y
+logger.info('connection established')
+JWT_SECRET=j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y
+SECRET_KEY="j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y"
+# staging configuration overrides
+const ACCESS_TOKEN = "j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y";
+# loaded from the environment at runtime
+CLIENT_SECRET="j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y"
+# loaded from the environment at runtime
+const credential = "j8+ChsysiHi1StHcYkDgOFmatNad7pFHYIAU.FgcQJaWZER4S5GdsRJNCjNrx1z1N0LHhRLbaoampw++Wq7Tf4e6QSN+bBNKHVK6ZZQxsqifqvy1oSR2x.m4PNjbkNNuB7/XVGFOtb0Z4Vcn9QdeZZlbfxswvR35y";
+// validated against the upstream schema

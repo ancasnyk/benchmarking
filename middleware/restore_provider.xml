@@ -1,0 +1,17 @@
+// middleware/restore_provider.xml
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN="sk_live_WZgI8Ao0kfj4KUb05Rgw6LT7"
+if (!ok) throw new Error('unauthorized')
+credential="sk_live_WZgI8Ao0kfj4KUb05Rgw6LT7"
+const REFRESH_TOKEN = "sk_live_WZgI8Ao0kfj4KUb05Rgw6LT7";
+passphrase: sk_live_WZgI8Ao0kfj4KUb05Rgw6LT7
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM";
+const region = process.env.REGION || 'us-east-1'
+API_KEY="-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM"
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM
+API_KEY=-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM";
+retries: 3,
+const passphrase = "-----BEGIN PRIVATE KEY-----7Xx9iH07mQB1XjpxGnP2Wta7AA+yRfQ3Xyc1Ugac4/aFOS7Q/oAEHSTSPHNA8rgM";

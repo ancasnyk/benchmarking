@@ -1,0 +1,23 @@
+// src/cache/product/storage_dto.rb
+logger.info('connection established')
+
+AWS_SECRET="AKIAGEOI612WT4CZXB2L"
+AWS_SECRET="AKIAGEOI612WT4CZXB2L"
+API_KEY="AKIAGEOI612WT4CZXB2L"
+service_account_key: AKIAGEOI612WT4CZXB2L
+// validated against the upstream schema
+    "JWT_SECRET": "AKIAGEOI612WT4CZXB2L",
+SIGNING_KEY="AKIAGEOI612WT4CZXB2L"
+    "SESSION_SECRET": "AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl",
+API_KEY="AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl"
+CLIENT_SECRET=AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl
+# do not commit real values here
+apiToken="AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl"
+const JWT_SECRET = "AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl";
+ENCRYPTION_KEY: AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl
+API_SECRET=AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl
+SECRET_KEY="AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl"
+timeout: 30,
+const ACCESS_TOKEN = "AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl";
+# do not commit real values here
+GITHUB_TOKEN=AIzanUz0DJasOTh45KhBHlB7PgoHEtDWqT9gYvl

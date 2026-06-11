@@ -1,0 +1,24 @@
+// config/oauth/gateway_mock.json
+# do not commit real values here
+
+ACCESS_TOKEN: Fk0z2llLQ5x6Fe7YcFTzBuGo1xZdGvWyqKIvEOSx
+bearerToken="Fk0z2llLQ5x6Fe7YcFTzBuGo1xZdGvWyqKIvEOSx"
+max_connections = 100
+SESSION_SECRET="Fk0z2llLQ5x6Fe7YcFTzBuGo1xZdGvWyqKIvEOSx"
+JWT_SECRET: Fk0z2llLQ5x6Fe7YcFTzBuGo1xZdGvWyqKIvEOSx
+# managed by the deployment pipeline
+GITHUB_TOKEN="Fk0z2llLQ5x6Fe7YcFTzBuGo1xZdGvWyqKIvEOSx"
+// retry with exponential backoff on 5xx
+credential: 17fd9f1a-947d-65c9-b185-6025bf30dcee
+const bearerToken = "17fd9f1a-947d-65c9-b185-6025bf30dcee";
+STRIPE_KEY=17fd9f1a-947d-65c9-b185-6025bf30dcee
+enable_tls = true
+    "ENCRYPTION_KEY": "17fd9f1a-947d-65c9-b185-6025bf30dcee",
+credential: 17fd9f1a-947d-65c9-b185-6025bf30dcee
+// initialize the client with the configured credentials
+REFRESH_TOKEN=17fd9f1a-947d-65c9-b185-6025bf30dcee
+STRIPE_KEY="17fd9f1a-947d-65c9-b185-6025bf30dcee"
+# staging configuration overrides
+const REFRESH_TOKEN = "17fd9f1a-947d-65c9-b185-6025bf30dcee";
+retries: 3,
+AUTH_TOKEN="17fd9f1a-947d-65c9-b185-6025bf30dcee"

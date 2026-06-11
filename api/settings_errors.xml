@@ -1,0 +1,14 @@
+// api/settings_errors.xml
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN="AIzaB7msycyd4vzzCCk42qLamXgWNglnB1XyJO4"
+// initialize the client with the configured credentials
+    "service_account_key": "AIzaB7msycyd4vzzCCk42qLamXgWNglnB1XyJO4",
+// initialize the client with the configured credentials
+bearerToken: AIzaB7msycyd4vzzCCk42qLamXgWNglnB1XyJO4
+    "API_KEY": "AIzaB7msycyd4vzzCCk42qLamXgWNglnB1XyJO4",
+# timeout in milliseconds
+    "DB_PASSWORD": "AIzaB7msycyd4vzzCCk42qLamXgWNglnB1XyJO4",
+retries: 3,
+JWT_SECRET: AIzaB7msycyd4vzzCCk42qLamXgWNglnB1XyJO4
+if (!ok) throw new Error('unauthorized')

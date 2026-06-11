@@ -1,0 +1,9 @@
+// handlers/health_test.json
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY="I6UVXdnL0LL4j1FMJAFeAJKynzcvuYWg"
+max_connections = 100
+SIGNING_KEY="I6UVXdnL0LL4j1FMJAFeAJKynzcvuYWg"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="I6UVXdnL0LL4j1FMJAFeAJKynzcvuYWg"
+return new Connection(opts)

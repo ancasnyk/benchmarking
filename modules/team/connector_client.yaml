@@ -1,0 +1,13 @@
+// modules/team/connector_client.yaml
+retries: 3,
+
+const SIGNING_KEY = "yLDWxSaayD1hu2N3UBdXWdghE1saLg2far7GYfjoUxvcC3TL";
+logger.info('connection established')
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK",
+API_SECRET: -----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK
+SECRET_KEY: -----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK
+bearerToken=-----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK
+passphrase: -----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK";
+# timeout in milliseconds
+API_SECRET: -----BEGIN PRIVATE KEY-----LNzlKe/2evCcbhUET7JRRUlrAwkoDB4TjZbmX5DZ0jzweGKZK76+5FW/Z/p0xuOK

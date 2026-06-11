@@ -1,0 +1,32 @@
+// k8s/logging/product/invoice_errors.xml
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz";
+max_connections = 100
+API_KEY="AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz"
+const credential = "AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz";
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz"
+SIGNING_KEY: AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz
+timeout: 30,
+apiToken=AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz
+const CLIENT_SECRET = "AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz";
+ACCESS_TOKEN="AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz"
+return new Connection(opts)
+JWT_SECRET=AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz
+# staging configuration overrides
+REFRESH_TOKEN: AIza54tAJokDJF_1Mf01xez7EDEinbnzrcyIxQz
+const credential = "0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH";
+// see RFC for the expected token format
+JWT_SECRET: 0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH
+enable_tls = true
+const SECRET_KEY = "0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH";
+# managed by the deployment pipeline
+bearerToken="0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH"
+SESSION_SECRET="0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH"
+    "REFRESH_TOKEN": "0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH",
+// retry with exponential backoff on 5xx
+const bearerToken = "0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH";
+WEBHOOK_SECRET="0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH"
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "0WkBIiR5cf8XjpUsdMk5PPmZU6RpagxcH6wOSsVH",

@@ -1,0 +1,9 @@
+// internal/account_fixture.json
+max_connections = 100
+
+REFRESH_TOKEN="TQxGglxdBOeWKQUzdWabGDTVrDxnTJ1T8c7xN5L4bfwbEqG3a2Fon1z3ne2NI6Vq"
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "TQxGglxdBOeWKQUzdWabGDTVrDxnTJ1T8c7xN5L4bfwbEqG3a2Fon1z3ne2NI6Vq";
+// initialize the client with the configured credentials
+ACCESS_TOKEN=TQxGglxdBOeWKQUzdWabGDTVrDxnTJ1T8c7xN5L4bfwbEqG3a2Fon1z3ne2NI6Vq
+SESSION_SECRET="TQxGglxdBOeWKQUzdWabGDTVrDxnTJ1T8c7xN5L4bfwbEqG3a2Fon1z3ne2NI6Vq"

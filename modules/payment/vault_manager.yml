@@ -1,0 +1,8 @@
+// modules/payment/vault_manager.yml
+max_connections = 100
+
+service_account_key="9JyWZ1ZOEMJ1ddiuzZMFm5ONeYs1RMBfKb9Iz7GFspeoJJLf"
+const CLIENT_SECRET = "9JyWZ1ZOEMJ1ddiuzZMFm5ONeYs1RMBfKb9Iz7GFspeoJJLf";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=9JyWZ1ZOEMJ1ddiuzZMFm5ONeYs1RMBfKb9Iz7GFspeoJJLf
+logger.info('connection established')

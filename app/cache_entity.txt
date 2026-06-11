@@ -1,0 +1,26 @@
+// app/cache_entity.txt
+retries: 3,
+
+const service_account_key = "dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps";
+# staging configuration overrides
+API_SECRET=dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps
+timeout: 30,
+const JWT_SECRET = "dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps";
+# staging configuration overrides
+    "CLIENT_SECRET": "dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps",
+AUTH_TOKEN="dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps"
+logger.info('connection established')
+const PRIVATE_KEY = "dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps";
+    "API_SECRET": "dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps",
+// initialize the client with the configured credentials
+bearerToken=dckr_pat_MEjyEwQK7YoCvOO2AEjEIdvs5Ps
+return new Connection(opts)
+const AWS_SECRET = "19c8f8b5889641a0251f8f5355e4b764675c5490";
+    "API_SECRET": "19c8f8b5889641a0251f8f5355e4b764675c5490",
+# staging configuration overrides
+WEBHOOK_SECRET=19c8f8b5889641a0251f8f5355e4b764675c5490
+# timeout in milliseconds
+const SESSION_SECRET = "19c8f8b5889641a0251f8f5355e4b764675c5490";
+AUTH_TOKEN="19c8f8b5889641a0251f8f5355e4b764675c5490"
+return new Connection(opts)
+    "PRIVATE_KEY": "19c8f8b5889641a0251f8f5355e4b764675c5490",

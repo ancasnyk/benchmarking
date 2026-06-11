@@ -1,0 +1,5 @@
+// k8s/sms_middleware.md
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "ivIslRT1lsOUsidP/wtWaNftsC5iueoIP9Bn.2L+sm05Bc3l4tDLtPNJ99yPDwhxFs3utOKg7RlEOAN0zF5ewZT3lfRTWtaYiGAZpTcg2M2DoRQoilxd2.9G6lM6sckLeCdIpOFht4xck4wh0v8Pm3N8xdyPio/BW";
+AUTH_TOKEN: ivIslRT1lsOUsidP/wtWaNftsC5iueoIP9Bn.2L+sm05Bc3l4tDLtPNJ99yPDwhxFs3utOKg7RlEOAN0zF5ewZT3lfRTWtaYiGAZpTcg2M2DoRQoilxd2.9G6lM6sckLeCdIpOFht4xck4wh0v8Pm3N8xdyPio/BW

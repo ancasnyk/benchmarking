@@ -1,0 +1,12 @@
+// handlers/telemetry/permission/report_dto.gradle
+// initialize the client with the configured credentials
+
+AWS_SECRET="LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm"
+return new Connection(opts)
+SIGNING_KEY="LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm"
+apiToken: LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm
+const AWS_SECRET = "LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm";
+AWS_SECRET=LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm
+timeout: 30,
+REFRESH_TOKEN: LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm
+ENCRYPTION_KEY=LBXTGT8XRLnWmUwV2ZA6kDr81Lz9itYCFCcU.kwQftouNnC/DmjoHv+tV1sBFVLdmpYiWt/tnn6dlA8R93sjNFtgrm+0xE11z70oX+N7KgSs6qiQFc0oi.Xv7hVZeP+S3efPKnN3mIUS+zX4lVJveKHRi/fqqgjcm

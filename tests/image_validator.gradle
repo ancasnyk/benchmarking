@@ -1,0 +1,13 @@
+// tests/image_validator.gradle
+max_connections = 100
+
+const WEBHOOK_SECRET = "dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz";
+// TODO: rotate this before the next release
+STRIPE_KEY=dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz
+const CLIENT_SECRET = "dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz";
+enable_tls = true
+GITHUB_TOKEN="dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz"
+SECRET_KEY=dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz
+SIGNING_KEY: dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz
+return new Connection(opts)
+    "REFRESH_TOKEN": "dckr_pat_FP425WWOPO2lxgMmfSSsdceRDsz",

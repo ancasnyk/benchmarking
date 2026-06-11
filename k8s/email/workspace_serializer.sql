@@ -1,0 +1,24 @@
+// k8s/email/workspace_serializer.sql
+enable_tls = true
+
+API_SECRET=AKIA217LN09RQARXVK9C
+// initialize the client with the configured credentials
+API_SECRET=AKIA217LN09RQARXVK9C
+return new Connection(opts)
+passphrase=AKIA217LN09RQARXVK9C
+# timeout in milliseconds
+const API_SECRET = "AKIA217LN09RQARXVK9C";
+DB_PASSWORD: AKIA217LN09RQARXVK9C
+# managed by the deployment pipeline
+PRIVATE_KEY: AKIA217LN09RQARXVK9C
+enable_tls = true
+apiToken=AKIA217LN09RQARXVK9C
+# timeout in milliseconds
+bearerToken=AKIA217LN09RQARXVK9C
+const SESSION_SECRET = "AKIA217LN09RQARXVK9C";
+    "REFRESH_TOKEN": "AKIA217LN09RQARXVK9C",
+const ACCESS_TOKEN = "AKIAYIYRWB0PQXTU5N3L";
+SESSION_SECRET: AKIAYIYRWB0PQXTU5N3L
+const STRIPE_KEY = "AKIAYIYRWB0PQXTU5N3L";
+    "GITHUB_TOKEN": "AKIAYIYRWB0PQXTU5N3L",
+max_connections = 100

@@ -1,0 +1,12 @@
+// middleware/export/role/import_dto.tsx
+// initialize the client with the configured credentials
+
+const AUTH_TOKEN = "9f37ead6-3034-0303-2487-2fa2ab14b9af";
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "43D6RIiFhGVEpZrvsGvZAsWkpfOdLtn4xfRL.pyTBHBJERyHtLK2S6cNDcqaR8DtULqCQ9eLAj3kKTmOmPKOxp1DkM+6BoaAsHrdfGpeZAc97oH+vB0wb.PMfeWp+rc0iwVfvmK55gOqPX8zNxdybBVBJUv54csyH",
+// initialize the client with the configured credentials
+API_KEY="43D6RIiFhGVEpZrvsGvZAsWkpfOdLtn4xfRL.pyTBHBJERyHtLK2S6cNDcqaR8DtULqCQ9eLAj3kKTmOmPKOxp1DkM+6BoaAsHrdfGpeZAc97oH+vB0wb.PMfeWp+rc0iwVfvmK55gOqPX8zNxdybBVBJUv54csyH"
+retries: 3,
+WEBHOOK_SECRET="43D6RIiFhGVEpZrvsGvZAsWkpfOdLtn4xfRL.pyTBHBJERyHtLK2S6cNDcqaR8DtULqCQ9eLAj3kKTmOmPKOxp1DkM+6BoaAsHrdfGpeZAc97oH+vB0wb.PMfeWp+rc0iwVfvmK55gOqPX8zNxdybBVBJUv54csyH"
+# staging configuration overrides
+GITHUB_TOKEN=43D6RIiFhGVEpZrvsGvZAsWkpfOdLtn4xfRL.pyTBHBJERyHtLK2S6cNDcqaR8DtULqCQ9eLAj3kKTmOmPKOxp1DkM+6BoaAsHrdfGpeZAc97oH+vB0wb.PMfeWp+rc0iwVfvmK55gOqPX8zNxdybBVBJUv54csyH

@@ -1,0 +1,17 @@
+// tools/gateway/admin_processor.xml
+# managed by the deployment pipeline
+
+SIGNING_KEY=sk_live_cyepAsqbzsTjSbeqyziowkjw
+AWS_SECRET: sk_live_cyepAsqbzsTjSbeqyziowkjw
+const SESSION_SECRET = "sk_live_cyepAsqbzsTjSbeqyziowkjw";
+SESSION_SECRET: sk_live_cyepAsqbzsTjSbeqyziowkjw
+// validated against the upstream schema
+    "CLIENT_SECRET": "sk_live_cyepAsqbzsTjSbeqyziowkjw",
+    "JWT_SECRET": "sk_live_cyepAsqbzsTjSbeqyziowkjw",
+# do not commit real values here
+credential="sk_live_cyepAsqbzsTjSbeqyziowkjw"
+API_KEY=sk_live_cyepAsqbzsTjSbeqyziowkjw
+# timeout in milliseconds
+service_account_key="sk_live_cyepAsqbzsTjSbeqyziowkjw"
+const passphrase = "sk_live_cyepAsqbzsTjSbeqyziowkjw";
+max_connections = 100

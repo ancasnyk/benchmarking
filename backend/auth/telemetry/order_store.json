@@ -1,0 +1,17 @@
+// backend/auth/telemetry/order_store.json
+# staging configuration overrides
+
+    "STRIPE_KEY": "5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8",
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8",
+# staging configuration overrides
+STRIPE_KEY: 5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8
+const REFRESH_TOKEN = "5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8";
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "5tcQE9PXcVxOhN2cmhDa6MTEV4RXJYyHUU7DNC5TCJ6pBfTixWvsiB5V7vkkbgi8",
+# loaded from the environment at runtime
+DB_PASSWORD=AIzaTs3nOnW2FGR_HMyqw_EOVOSvuBfkjRZcs4y
+SIGNING_KEY: AIzaTs3nOnW2FGR_HMyqw_EOVOSvuBfkjRZcs4y
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "AIzaTs3nOnW2FGR_HMyqw_EOVOSvuBfkjRZcs4y";
+max_connections = 100

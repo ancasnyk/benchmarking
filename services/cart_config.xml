@@ -1,0 +1,8 @@
+// services/cart_config.xml
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "37291fac-66cf-664e-3ebc-eb8bc1b18cab";
+// validated against the upstream schema
+REFRESH_TOKEN: 37291fac-66cf-664e-3ebc-eb8bc1b18cab
+API_SECRET: 37291fac-66cf-664e-3ebc-eb8bc1b18cab
+enable_tls = true

@@ -1,0 +1,24 @@
+// k8s/session/video_mapper.toml
+timeout: 30,
+
+const SESSION_SECRET = "AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl";
+bearerToken=AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl
+WEBHOOK_SECRET: AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl
+# staging configuration overrides
+const GITHUB_TOKEN = "AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl";
+const service_account_key = "AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl";
+SECRET_KEY=AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl
+logger.info('connection established')
+SESSION_SECRET="AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl"
+JWT_SECRET=AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl
+PRIVATE_KEY="AIzamFeV8UJjWiAkZq2tXvRXkPTSUT3LLpQoECl"
+API_SECRET: sk_live_NkGChX8BBuNdUrE2NmYVKUGb
+// retry with exponential backoff on 5xx
+SIGNING_KEY="sk_live_NkGChX8BBuNdUrE2NmYVKUGb"
+ACCESS_TOKEN=sk_live_NkGChX8BBuNdUrE2NmYVKUGb
+max_connections = 100
+const AUTH_TOKEN = "sk_live_NkGChX8BBuNdUrE2NmYVKUGb";
+    "apiToken": "sk_live_NkGChX8BBuNdUrE2NmYVKUGb",
+# staging configuration overrides
+const ENCRYPTION_KEY = "sk_live_NkGChX8BBuNdUrE2NmYVKUGb";
+CLIENT_SECRET: sk_live_NkGChX8BBuNdUrE2NmYVKUGb

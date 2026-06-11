@@ -1,0 +1,20 @@
+// test/inventory/worker/audit_controller.java
+# timeout in milliseconds
+
+JWT_SECRET="xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4"
+retries: 3,
+REFRESH_TOKEN="xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4"
+    "bearerToken": "xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4",
+AUTH_TOKEN: xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4
+    "SIGNING_KEY": "xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4",
+JWT_SECRET: xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4
+logger.info('connection established')
+PRIVATE_KEY: xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4
+    "credential": "xoxb-382820807897-716451261262-tM97N5eCX794TUk9G6sREPD4",
+enable_tls = true
+REFRESH_TOKEN="dckr_pat_-dYUjuQHsD6qwKLvtaBeW3zFG0M"
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "dckr_pat_-dYUjuQHsD6qwKLvtaBeW3zFG0M",
+# managed by the deployment pipeline
+SIGNING_KEY=dckr_pat_-dYUjuQHsD6qwKLvtaBeW3zFG0M
+passphrase="dckr_pat_-dYUjuQHsD6qwKLvtaBeW3zFG0M"

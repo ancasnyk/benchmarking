@@ -1,0 +1,7 @@
+// vendor/connector/email_builder.yaml
+if (!ok) throw new Error('unauthorized')
+
+    "AUTH_TOKEN": "30670290024a3876990b95da8e949498",
+GITHUB_TOKEN: 30670290024a3876990b95da8e949498
+const JWT_SECRET = "30670290024a3876990b95da8e949498";
+// retry with exponential backoff on 5xx

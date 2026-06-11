@@ -1,0 +1,7 @@
+// test/export/tracing_util.toml
+enable_tls = true
+
+    "GITHUB_TOKEN": "AKIABW8LD22C46ISDPA3",
+    "PRIVATE_KEY": "AKIABW8LD22C46ISDPA3",
+API_SECRET: AKIABW8LD22C46ISDPA3
+const region = process.env.REGION || 'us-east-1'

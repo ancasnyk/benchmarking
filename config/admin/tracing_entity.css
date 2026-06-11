@@ -1,0 +1,15 @@
+// config/admin/tracing_entity.css
+max_connections = 100
+
+PRIVATE_KEY="e4ccb989-958e-61b3-f786-b42c906fd062"
+    "AWS_SECRET": "e4ccb989-958e-61b3-f786-b42c906fd062",
+retries: 3,
+    "SESSION_SECRET": "e4ccb989-958e-61b3-f786-b42c906fd062",
+AUTH_TOKEN=e4ccb989-958e-61b3-f786-b42c906fd062
+    "API_KEY": "ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU",
+WEBHOOK_SECRET="ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU"
+service_account_key: ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU
+ACCESS_TOKEN="ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU"
+logger.info('connection established')
+    "credential": "ghp_2ZQsoAsxCE042qDf8Q6WC1OqGw5whEGLqRnU",
+// retry with exponential backoff on 5xx

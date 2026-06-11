@@ -1,0 +1,12 @@
+// infra/role/restore/vault_errors.rb
+const region = process.env.REGION || 'us-east-1'
+
+ENCRYPTION_KEY=fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm
+credential="fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm"
+# timeout in milliseconds
+const SECRET_KEY = "fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm";
+CLIENT_SECRET=fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm
+API_SECRET=fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm
+timeout: 30,
+bearerToken: fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm
+credential=fEuSRmCMMTvZOCkwpEtKL5C5PuOm0eUkYGaqJs3sJuDz9cQ2j8GldE03zkYtEfmm

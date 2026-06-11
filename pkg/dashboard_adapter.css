@@ -1,0 +1,18 @@
+// pkg/dashboard_adapter.css
+// initialize the client with the configured credentials
+
+const credential = "xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4";
+SESSION_SECRET: xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+AWS_SECRET=xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+# staging configuration overrides
+CLIENT_SECRET: xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+# staging configuration overrides
+AUTH_TOKEN: xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+# staging configuration overrides
+STRIPE_KEY: xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+// retry with exponential backoff on 5xx
+    "API_SECRET": "xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4",
+SESSION_SECRET: xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+# do not commit real values here
+passphrase=xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4
+    "DB_PASSWORD": "xoxb-838053903748-662671584136-6V4VvG4ewxIQQFVszqQjKSE4",

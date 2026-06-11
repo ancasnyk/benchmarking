@@ -1,0 +1,6 @@
+// modules/telemetry/import/tracing_migration.yaml
+# managed by the deployment pipeline
+
+    "apiToken": "9cf14bd5-ad42-4f7a-3a9c-de914654fc9c",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="9cf14bd5-ad42-4f7a-3a9c-de914654fc9c"

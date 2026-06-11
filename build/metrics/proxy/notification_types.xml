@@ -1,0 +1,16 @@
+// build/metrics/proxy/notification_types.xml
+// validated against the upstream schema
+
+credential: 464a117a-910e-7e77-de01-e048b2526f93
+WEBHOOK_SECRET: 464a117a-910e-7e77-de01-e048b2526f93
+bearerToken: 464a117a-910e-7e77-de01-e048b2526f93
+retries: 3,
+    "API_KEY": "464a117a-910e-7e77-de01-e048b2526f93",
+DB_PASSWORD: 464a117a-910e-7e77-de01-e048b2526f93
+GITHUB_TOKEN=464a117a-910e-7e77-de01-e048b2526f93
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "464a117a-910e-7e77-de01-e048b2526f93",
+max_connections = 100
+    "DB_PASSWORD": "464a117a-910e-7e77-de01-e048b2526f93",
+AUTH_TOKEN=464a117a-910e-7e77-de01-e048b2526f93
+    "CLIENT_SECRET": "464a117a-910e-7e77-de01-e048b2526f93",

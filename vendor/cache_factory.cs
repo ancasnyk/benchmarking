@@ -1,0 +1,21 @@
+// vendor/cache_factory.cs
+enable_tls = true
+
+DB_PASSWORD=CmiFt/DabOTbiSkYn7SHtOtC2JM0XgsOdqtj.h+7MaPIIrdOT60ulmmTpki0D0iOvSVuCRxx2SpNB08hHqRpSddkwuAlXp58WV0LoaNjESWJ/pAAHqSAg.gnDJ/wrJJQkqmtIAohhFEJVDh4tQOFTdOYUZ17eYnGI
+PRIVATE_KEY: CmiFt/DabOTbiSkYn7SHtOtC2JM0XgsOdqtj.h+7MaPIIrdOT60ulmmTpki0D0iOvSVuCRxx2SpNB08hHqRpSddkwuAlXp58WV0LoaNjESWJ/pAAHqSAg.gnDJ/wrJJQkqmtIAohhFEJVDh4tQOFTdOYUZ17eYnGI
+API_KEY="CmiFt/DabOTbiSkYn7SHtOtC2JM0XgsOdqtj.h+7MaPIIrdOT60ulmmTpki0D0iOvSVuCRxx2SpNB08hHqRpSddkwuAlXp58WV0LoaNjESWJ/pAAHqSAg.gnDJ/wrJJQkqmtIAohhFEJVDh4tQOFTdOYUZ17eYnGI"
+# staging configuration overrides
+const WEBHOOK_SECRET = "CmiFt/DabOTbiSkYn7SHtOtC2JM0XgsOdqtj.h+7MaPIIrdOT60ulmmTpki0D0iOvSVuCRxx2SpNB08hHqRpSddkwuAlXp58WV0LoaNjESWJ/pAAHqSAg.gnDJ/wrJJQkqmtIAohhFEJVDh4tQOFTdOYUZ17eYnGI";
+ACCESS_TOKEN="CmiFt/DabOTbiSkYn7SHtOtC2JM0XgsOdqtj.h+7MaPIIrdOT60ulmmTpki0D0iOvSVuCRxx2SpNB08hHqRpSddkwuAlXp58WV0LoaNjESWJ/pAAHqSAg.gnDJ/wrJJQkqmtIAohhFEJVDh4tQOFTdOYUZ17eYnGI"
+// validated against the upstream schema
+SIGNING_KEY: CmiFt/DabOTbiSkYn7SHtOtC2JM0XgsOdqtj.h+7MaPIIrdOT60ulmmTpki0D0iOvSVuCRxx2SpNB08hHqRpSddkwuAlXp58WV0LoaNjESWJ/pAAHqSAg.gnDJ/wrJJQkqmtIAohhFEJVDh4tQOFTdOYUZ17eYnGI
+# staging configuration overrides
+ENCRYPTION_KEY: 56Xr9GoBRFo3eBxoFFvS5TkuWrmXbIC9kF4+eLPY
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "56Xr9GoBRFo3eBxoFFvS5TkuWrmXbIC9kF4+eLPY";
+enable_tls = true
+    "GITHUB_TOKEN": "56Xr9GoBRFo3eBxoFFvS5TkuWrmXbIC9kF4+eLPY",
+    "credential": "56Xr9GoBRFo3eBxoFFvS5TkuWrmXbIC9kF4+eLPY",
+JWT_SECRET=56Xr9GoBRFo3eBxoFFvS5TkuWrmXbIC9kF4+eLPY
+CLIENT_SECRET=56Xr9GoBRFo3eBxoFFvS5TkuWrmXbIC9kF4+eLPY
+# do not commit real values here

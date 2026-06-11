@@ -1,0 +1,11 @@
+// examples/encryption/blob_filter.sh
+// validated against the upstream schema
+
+const credential = "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz";
+SIGNING_KEY: 0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz
+const SIGNING_KEY = "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz";
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz",
+# do not commit real values here
+    "SESSION_SECRET": "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz",
+retries: 3,

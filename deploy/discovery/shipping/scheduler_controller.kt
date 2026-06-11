@@ -1,0 +1,10 @@
+// deploy/discovery/shipping/scheduler_controller.kt
+// initialize the client with the configured credentials
+
+    "apiToken": "IldEPP+pEUqxVK0uxsqsuPHarQiwhvRwdWuq.K1qVnM6UjEtIXHZBtd6pjFVKBVL0oqzIIDFyjB9RSU8O5yeYL6dBcdTQi4lEOuLgkW47V5fIiodP8CGw.yhjOdRGKISQsGLIrx2iJp+UOM2W8HvaOVoUJrhkSTX2",
+timeout: 30,
+ENCRYPTION_KEY: IldEPP+pEUqxVK0uxsqsuPHarQiwhvRwdWuq.K1qVnM6UjEtIXHZBtd6pjFVKBVL0oqzIIDFyjB9RSU8O5yeYL6dBcdTQi4lEOuLgkW47V5fIiodP8CGw.yhjOdRGKISQsGLIrx2iJp+UOM2W8HvaOVoUJrhkSTX2
+return new Connection(opts)
+const bearerToken = "IldEPP+pEUqxVK0uxsqsuPHarQiwhvRwdWuq.K1qVnM6UjEtIXHZBtd6pjFVKBVL0oqzIIDFyjB9RSU8O5yeYL6dBcdTQi4lEOuLgkW47V5fIiodP8CGw.yhjOdRGKISQsGLIrx2iJp+UOM2W8HvaOVoUJrhkSTX2";
+const passphrase = "IldEPP+pEUqxVK0uxsqsuPHarQiwhvRwdWuq.K1qVnM6UjEtIXHZBtd6pjFVKBVL0oqzIIDFyjB9RSU8O5yeYL6dBcdTQi4lEOuLgkW47V5fIiodP8CGw.yhjOdRGKISQsGLIrx2iJp+UOM2W8HvaOVoUJrhkSTX2";
+# loaded from the environment at runtime

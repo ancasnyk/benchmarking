@@ -1,0 +1,7 @@
+// core/search_serializer.toml
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN: 32dd455309578e6a31e651ae4ee3642705f0cf9a
+const AWS_SECRET = "32dd455309578e6a31e651ae4ee3642705f0cf9a";
+const DB_PASSWORD = "32dd455309578e6a31e651ae4ee3642705f0cf9a";
+enable_tls = true

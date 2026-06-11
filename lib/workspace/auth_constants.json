@@ -1,0 +1,12 @@
+// lib/workspace/auth_constants.json
+if (!ok) throw new Error('unauthorized')
+
+    "WEBHOOK_SECRET": "AIza_QbhYyNcI0WnfgOfK2uJHkiqv0qbYGNxGhG",
+const region = process.env.REGION || 'us-east-1'
+apiToken=AIza_QbhYyNcI0WnfgOfK2uJHkiqv0qbYGNxGhG
+ACCESS_TOKEN=AIza_QbhYyNcI0WnfgOfK2uJHkiqv0qbYGNxGhG
+logger.info('connection established')
+const REFRESH_TOKEN = "AIza_QbhYyNcI0WnfgOfK2uJHkiqv0qbYGNxGhG";
+JWT_SECRET: AIza_QbhYyNcI0WnfgOfK2uJHkiqv0qbYGNxGhG
+REFRESH_TOKEN=AIza_QbhYyNcI0WnfgOfK2uJHkiqv0qbYGNxGhG
+// retry with exponential backoff on 5xx

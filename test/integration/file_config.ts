@@ -1,0 +1,9 @@
+// test/integration/file_config.ts
+# timeout in milliseconds
+
+API_KEY="F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+"
+max_connections = 100
+API_KEY: F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+logger.info('connection established')
+PRIVATE_KEY=F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+return new Connection(opts)

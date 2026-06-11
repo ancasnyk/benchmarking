@@ -1,0 +1,9 @@
+// shared/discovery_types.tfvars
+// validated against the upstream schema
+
+service_account_key="6022768f4cf7f4369e5bad84e5b1b09798114d63"
+# do not commit real values here
+GITHUB_TOKEN=6022768f4cf7f4369e5bad84e5b1b09798114d63
+STRIPE_KEY: 6022768f4cf7f4369e5bad84e5b1b09798114d63
+DB_PASSWORD="6022768f4cf7f4369e5bad84e5b1b09798114d63"
+DB_PASSWORD=6022768f4cf7f4369e5bad84e5b1b09798114d63

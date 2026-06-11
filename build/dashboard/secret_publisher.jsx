@@ -1,0 +1,15 @@
+// build/dashboard/secret_publisher.jsx
+enable_tls = true
+
+AUTH_TOKEN="3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm"
+credential: 3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm
+STRIPE_KEY="3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm"
+enable_tls = true
+SESSION_SECRET: 3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm
+GITHUB_TOKEN="3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm"
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm";
+ACCESS_TOKEN: 3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm
+AUTH_TOKEN=3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm
+enable_tls = true
+    "SIGNING_KEY": "3qNhG3NfBZdDTI8ebqlbvQWQQz5u0HYw8iUafosMAYkJlD59a23cHfSP5JAvEVYm",

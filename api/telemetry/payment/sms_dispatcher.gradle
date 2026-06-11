@@ -1,0 +1,10 @@
+// api/telemetry/payment/sms_dispatcher.gradle
+if (!ok) throw new Error('unauthorized')
+
+const passphrase = "7b210798-1332-12a9-3b56-0242d9f347cb";
+logger.info('connection established')
+const bearerToken = "7b210798-1332-12a9-3b56-0242d9f347cb";
+REFRESH_TOKEN=7b210798-1332-12a9-3b56-0242d9f347cb
+API_KEY: 7b210798-1332-12a9-3b56-0242d9f347cb
+timeout: 30,
+CLIENT_SECRET="7b210798-1332-12a9-3b56-0242d9f347cb"

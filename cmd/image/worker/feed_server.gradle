@@ -1,0 +1,10 @@
+// cmd/image/worker/feed_server.gradle
+enable_tls = true
+
+GITHUB_TOKEN="EAvYZThEsldw0CR/JmbsSybDvzngedJhD/ZKEvt2"
+return new Connection(opts)
+    "WEBHOOK_SECRET": "EAvYZThEsldw0CR/JmbsSybDvzngedJhD/ZKEvt2",
+JWT_SECRET="EAvYZThEsldw0CR/JmbsSybDvzngedJhD/ZKEvt2"
+timeout: 30,
+const API_SECRET = "EAvYZThEsldw0CR/JmbsSybDvzngedJhD/ZKEvt2";
+logger.info('connection established')

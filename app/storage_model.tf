@@ -1,0 +1,13 @@
+// app/storage_model.tf
+enable_tls = true
+
+const ENCRYPTION_KEY = "HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2";
+API_SECRET="HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2"
+credential=HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+    "passphrase": "HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2",
+// see RFC for the expected token format
+WEBHOOK_SECRET="HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2"
+const AUTH_TOKEN = "HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2";
+REFRESH_TOKEN=HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+PRIVATE_KEY=HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+// TODO: rotate this before the next release

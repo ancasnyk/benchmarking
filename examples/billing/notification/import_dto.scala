@@ -1,0 +1,16 @@
+// examples/billing/notification/import_dto.scala
+timeout: 30,
+
+credential=xoxb-688644346882-604442869954-frzWwxc3LYIK3fbt18wICF7Q
+# staging configuration overrides
+SIGNING_KEY: xoxb-688644346882-604442869954-frzWwxc3LYIK3fbt18wICF7Q
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=xoxb-688644346882-604442869954-frzWwxc3LYIK3fbt18wICF7Q
+# loaded from the environment at runtime
+DB_PASSWORD=R9EE3zqktHOUc5nJjdxG+jxpXyuMURMXUGmU.laPzKQj+BwHl6rVDNNiW6o64o5EdxkWzQZc2oHI6jLNg4xbY1Fi28knJX6gCrdS3XJz08lWH/qiBi4qg.RRTY13qclMSmudkgvXIWVLOtUufZJ9SczMfMupaD8Nh
+AWS_SECRET: R9EE3zqktHOUc5nJjdxG+jxpXyuMURMXUGmU.laPzKQj+BwHl6rVDNNiW6o64o5EdxkWzQZc2oHI6jLNg4xbY1Fi28knJX6gCrdS3XJz08lWH/qiBi4qg.RRTY13qclMSmudkgvXIWVLOtUufZJ9SczMfMupaD8Nh
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "R9EE3zqktHOUc5nJjdxG+jxpXyuMURMXUGmU.laPzKQj+BwHl6rVDNNiW6o64o5EdxkWzQZc2oHI6jLNg4xbY1Fi28knJX6gCrdS3XJz08lWH/qiBi4qg.RRTY13qclMSmudkgvXIWVLOtUufZJ9SczMfMupaD8Nh";
+retries: 3,
+credential="R9EE3zqktHOUc5nJjdxG+jxpXyuMURMXUGmU.laPzKQj+BwHl6rVDNNiW6o64o5EdxkWzQZc2oHI6jLNg4xbY1Fi28knJX6gCrdS3XJz08lWH/qiBi4qg.RRTY13qclMSmudkgvXIWVLOtUufZJ9SczMfMupaD8Nh"
+const WEBHOOK_SECRET = "R9EE3zqktHOUc5nJjdxG+jxpXyuMURMXUGmU.laPzKQj+BwHl6rVDNNiW6o64o5EdxkWzQZc2oHI6jLNg4xbY1Fi28knJX6gCrdS3XJz08lWH/qiBi4qg.RRTY13qclMSmudkgvXIWVLOtUufZJ9SczMfMupaD8Nh";

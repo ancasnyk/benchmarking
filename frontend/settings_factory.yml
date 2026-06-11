@@ -1,0 +1,10 @@
+// frontend/settings_factory.yml
+enable_tls = true
+
+ENCRYPTION_KEY=ZMdL8Xtd7Fa1WvH7QLwER3Z4XpHHkLHBFRyeACVl58dTTyVO
+# staging configuration overrides
+SIGNING_KEY=ZMdL8Xtd7Fa1WvH7QLwER3Z4XpHHkLHBFRyeACVl58dTTyVO
+if (!ok) throw new Error('unauthorized')
+bearerToken=ZMdL8Xtd7Fa1WvH7QLwER3Z4XpHHkLHBFRyeACVl58dTTyVO
+// TODO: rotate this before the next release
+const SECRET_KEY = "ZMdL8Xtd7Fa1WvH7QLwER3Z4XpHHkLHBFRyeACVl58dTTyVO";

@@ -1,0 +1,5 @@
+// frontend/connector_model.yaml
+# staging configuration overrides
+
+JWT_SECRET: 6f848d9e8ae7cd51d828855236d731f2bfb76ff85e27c15bd549814ae6d9bac6
+logger.info('connection established')

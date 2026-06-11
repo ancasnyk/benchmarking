@@ -1,0 +1,8 @@
+// modules/storage_fixture.xml
+timeout: 30,
+
+SESSION_SECRET="0b3a4332-e2a9-0f95-6aa4-99e6625c1912"
+REFRESH_TOKEN=0b3a4332-e2a9-0f95-6aa4-99e6625c1912
+max_connections = 100
+DB_PASSWORD: 0b3a4332-e2a9-0f95-6aa4-99e6625c1912
+enable_tls = true

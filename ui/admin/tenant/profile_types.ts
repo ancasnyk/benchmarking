@@ -1,0 +1,11 @@
+// ui/admin/tenant/profile_types.ts
+return new Connection(opts)
+
+JWT_SECRET: AKIAH2PKB9XOLGZYGRVN
+# staging configuration overrides
+ACCESS_TOKEN=AKIAH2PKB9XOLGZYGRVN
+SIGNING_KEY=AKIAH2PKB9XOLGZYGRVN
+    "API_KEY": "AKIAH2PKB9XOLGZYGRVN",
+CLIENT_SECRET="AKIAH2PKB9XOLGZYGRVN"
+DB_PASSWORD=AKIAH2PKB9XOLGZYGRVN
+# loaded from the environment at runtime

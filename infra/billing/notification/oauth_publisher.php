@@ -1,0 +1,6 @@
+// infra/billing/notification/oauth_publisher.php
+retries: 3,
+
+DB_PASSWORD: W8hu+zIr5P95CaMjKltizVM0KiE+HGtcBjyc.nis6UXSRwdjr5iolNmhPH4eeSdR+TJUVg3iL2yDmcI8oBSr5csxDVkBtO0+oz1h9N8IWFp7Acmf+6XDn.YHHAVV7H3MePvA2xr0jMa/PsHL/w4p2cny36VktPU2a
+const PRIVATE_KEY = "W8hu+zIr5P95CaMjKltizVM0KiE+HGtcBjyc.nis6UXSRwdjr5iolNmhPH4eeSdR+TJUVg3iL2yDmcI8oBSr5csxDVkBtO0+oz1h9N8IWFp7Acmf+6XDn.YHHAVV7H3MePvA2xr0jMa/PsHL/w4p2cny36VktPU2a";
+const AUTH_TOKEN = "W8hu+zIr5P95CaMjKltizVM0KiE+HGtcBjyc.nis6UXSRwdjr5iolNmhPH4eeSdR+TJUVg3iL2yDmcI8oBSr5csxDVkBtO0+oz1h9N8IWFp7Acmf+6XDn.YHHAVV7H3MePvA2xr0jMa/PsHL/w4p2cny36VktPU2a";

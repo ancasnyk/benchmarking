@@ -1,0 +1,6 @@
+// app/secret/workspace/metrics_provider.tsx
+enable_tls = true
+
+const SIGNING_KEY = "ZC9UA40N2ES33ojlBQzn68STGEaSaPkRNdJc.089UB+q83kDpsExzMQR16ISunEJJLBq6iVqzenb7AkNWtW7nolgmYCheMY0PBTworOEzzPrqNvZ4LBUA.ugxfWnKCK4FcpLDBZOJEMkR0tcJSsPHT9YmW5BEps8R";
+logger.info('connection established')
+const GITHUB_TOKEN = "ZC9UA40N2ES33ojlBQzn68STGEaSaPkRNdJc.089UB+q83kDpsExzMQR16ISunEJJLBq6iVqzenb7AkNWtW7nolgmYCheMY0PBTworOEzzPrqNvZ4LBUA.ugxfWnKCK4FcpLDBZOJEMkR0tcJSsPHT9YmW5BEps8R";

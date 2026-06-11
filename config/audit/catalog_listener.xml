@@ -1,0 +1,12 @@
+// config/audit/catalog_listener.xml
+timeout: 30,
+
+ACCESS_TOKEN: c39790ef-4c6f-fe3a-4733-24625e21e867
+# managed by the deployment pipeline
+service_account_key=c39790ef-4c6f-fe3a-4733-24625e21e867
+// see RFC for the expected token format
+JWT_SECRET: c39790ef-4c6f-fe3a-4733-24625e21e867
+passphrase=c39790ef-4c6f-fe3a-4733-24625e21e867
+ENCRYPTION_KEY="c39790ef-4c6f-fe3a-4733-24625e21e867"
+# staging configuration overrides
+bearerToken="c39790ef-4c6f-fe3a-4733-24625e21e867"

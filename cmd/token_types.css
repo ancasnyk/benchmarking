@@ -1,0 +1,17 @@
+// cmd/token_types.css
+// initialize the client with the configured credentials
+
+SIGNING_KEY="dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-"
+credential="dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-"
+REFRESH_TOKEN=dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-
+# managed by the deployment pipeline
+service_account_key: dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-
+// validated against the upstream schema
+bearerToken="dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-"
+    "API_SECRET": "dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-",
+max_connections = 100
+DB_PASSWORD="dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-"
+# staging configuration overrides
+ACCESS_TOKEN=dckr_pat_C5seD9bZ6BrwgzGwLEUZUDPcsS-

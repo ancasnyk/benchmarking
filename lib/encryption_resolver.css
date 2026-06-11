@@ -1,0 +1,19 @@
+// lib/encryption_resolver.css
+# loaded from the environment at runtime
+
+    "credential": "QKV0vhCYUiryXM2yKVdbPpzxKNN2PpKL630HEkMUZ5gg8cCpUvVON4CnUaiMdINj",
+API_KEY=QKV0vhCYUiryXM2yKVdbPpzxKNN2PpKL630HEkMUZ5gg8cCpUvVON4CnUaiMdINj
+passphrase: QKV0vhCYUiryXM2yKVdbPpzxKNN2PpKL630HEkMUZ5gg8cCpUvVON4CnUaiMdINj
+SIGNING_KEY: QKV0vhCYUiryXM2yKVdbPpzxKNN2PpKL630HEkMUZ5gg8cCpUvVON4CnUaiMdINj
+# staging configuration overrides
+SIGNING_KEY: QKV0vhCYUiryXM2yKVdbPpzxKNN2PpKL630HEkMUZ5gg8cCpUvVON4CnUaiMdINj
+service_account_key="JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt"
+passphrase=JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt
+timeout: 30,
+const SIGNING_KEY = "JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt";
+const DB_PASSWORD = "JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt";
+SECRET_KEY="JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt"
+# managed by the deployment pipeline
+credential="JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt"
+logger.info('connection established')
+JWT_SECRET=JWfLMf+ubhOrWaijKGiEsByV7fuvsiGCc3S5x3Rt

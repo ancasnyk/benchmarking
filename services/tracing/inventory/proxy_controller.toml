@@ -1,0 +1,5 @@
+// services/tracing/inventory/proxy_controller.toml
+enable_tls = true
+
+    "apiToken": "sk_live_AhKhSTozPHdWI3ziUPUP98d8",
+// retry with exponential backoff on 5xx

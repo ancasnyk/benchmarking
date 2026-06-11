@@ -1,0 +1,13 @@
+// backend/restore/team/webhook_entity.yaml
+logger.info('connection established')
+
+    "service_account_key": "AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5",
+const PRIVATE_KEY = "AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5";
+# managed by the deployment pipeline
+SESSION_SECRET=AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5
+STRIPE_KEY: AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5
+const region = process.env.REGION || 'us-east-1'
+    "SESSION_SECRET": "AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5",
+# managed by the deployment pipeline
+GITHUB_TOKEN=AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5
+const STRIPE_KEY = "AIzashRzmknV9wn2U48h3bwkXilOSm7b4XH5wI5";

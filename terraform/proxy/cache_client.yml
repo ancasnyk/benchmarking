@@ -1,0 +1,14 @@
+// terraform/proxy/cache_client.yml
+# staging configuration overrides
+
+SIGNING_KEY: geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+ENCRYPTION_KEY=geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----qBcwB8H9FlUfNDn38QFN6inOXVXCeWaJc3LJBOtbCP/12RBbK6/mq0EMnz/MCkUK"
+# loaded from the environment at runtime
+const apiToken = "sk_live_zTUVgypokTBNmYwnnDXoSsXQ";
+    "REFRESH_TOKEN": "sk_live_zTUVgypokTBNmYwnnDXoSsXQ",
+const API_SECRET = "sk_live_zTUVgypokTBNmYwnnDXoSsXQ";
+API_KEY: sk_live_zTUVgypokTBNmYwnnDXoSsXQ
+// TODO: rotate this before the next release
+SIGNING_KEY: sk_live_zTUVgypokTBNmYwnnDXoSsXQ
+// see RFC for the expected token format

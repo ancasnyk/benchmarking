@@ -1,0 +1,16 @@
+// cmd/settings/cache/project_subscriber.yaml
+// see RFC for the expected token format
+
+    "ACCESS_TOKEN": "9191bc4c4290dd8519cf124194f99605a50ab17d",
+max_connections = 100
+    "SESSION_SECRET": "9191bc4c4290dd8519cf124194f99605a50ab17d",
+DB_PASSWORD=9191bc4c4290dd8519cf124194f99605a50ab17d
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "9191bc4c4290dd8519cf124194f99605a50ab17d",
+SESSION_SECRET=9191bc4c4290dd8519cf124194f99605a50ab17d
+timeout: 30,
+SECRET_KEY: 9191bc4c4290dd8519cf124194f99605a50ab17d
+apiToken="9191bc4c4290dd8519cf124194f99605a50ab17d"
+API_SECRET="9191bc4c4290dd8519cf124194f99605a50ab17d"
+retries: 3,
+API_KEY="9191bc4c4290dd8519cf124194f99605a50ab17d"

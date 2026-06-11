@@ -1,0 +1,11 @@
+// scripts/gateway_logger.toml
+# timeout in milliseconds
+
+STRIPE_KEY: ghp_OP9SjbIgYUqdTiyyWOf0ZI3yCd3Boh15w7zb
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "ghp_OP9SjbIgYUqdTiyyWOf0ZI3yCd3Boh15w7zb",
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "ghp_OP9SjbIgYUqdTiyyWOf0ZI3yCd3Boh15w7zb";
+    "STRIPE_KEY": "ghp_OP9SjbIgYUqdTiyyWOf0ZI3yCd3Boh15w7zb",
+// see RFC for the expected token format
+SIGNING_KEY: ghp_OP9SjbIgYUqdTiyyWOf0ZI3yCd3Boh15w7zb

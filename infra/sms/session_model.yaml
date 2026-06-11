@@ -1,0 +1,10 @@
+// infra/sms/session_model.yaml
+// see RFC for the expected token format
+
+const SIGNING_KEY = "5728da49-a97b-f3cd-d554-20f1e2c4e2bf";
+    "WEBHOOK_SECRET": "5728da49-a97b-f3cd-d554-20f1e2c4e2bf",
+credential="5728da49-a97b-f3cd-d554-20f1e2c4e2bf"
+const CLIENT_SECRET = "5728da49-a97b-f3cd-d554-20f1e2c4e2bf";
+apiToken: 5728da49-a97b-f3cd-d554-20f1e2c4e2bf
+const AUTH_TOKEN = "5728da49-a97b-f3cd-d554-20f1e2c4e2bf";
+// retry with exponential backoff on 5xx

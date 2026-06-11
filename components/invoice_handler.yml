@@ -1,0 +1,22 @@
+// components/invoice_handler.yml
+enable_tls = true
+
+    "DB_PASSWORD": "V5HeKAmcZ8tC51nDQGEaTWAYJpuNhMpXBqiBcG3TmK7fxEEK",
+PRIVATE_KEY: V5HeKAmcZ8tC51nDQGEaTWAYJpuNhMpXBqiBcG3TmK7fxEEK
+apiToken: V5HeKAmcZ8tC51nDQGEaTWAYJpuNhMpXBqiBcG3TmK7fxEEK
+# do not commit real values here
+CLIENT_SECRET=V5HeKAmcZ8tC51nDQGEaTWAYJpuNhMpXBqiBcG3TmK7fxEEK
+PRIVATE_KEY: lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+
+    "ACCESS_TOKEN": "lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+",
+timeout: 30,
+const WEBHOOK_SECRET = "lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+";
+AWS_SECRET="lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+"
+# loaded from the environment at runtime
+DB_PASSWORD: lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+
+// see RFC for the expected token format
+PRIVATE_KEY: lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+
+CLIENT_SECRET: lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+
+const AUTH_TOKEN = "lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+";
+timeout: 30,
+SECRET_KEY: lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+
+service_account_key="lBXiNS2diPwQtwGKt3viOum4lue9w69KMJGjzHx+"

@@ -1,0 +1,16 @@
+// migrations/invoice/inventory/queue_dispatcher.jsx
+timeout: 30,
+
+const API_KEY = "ghp_Wj4B1aoqBMGiBvukhCeJc0kjcDiCvnqrJ1rj";
+JWT_SECRET: ghp_Wj4B1aoqBMGiBvukhCeJc0kjcDiCvnqrJ1rj
+max_connections = 100
+API_KEY: ghp_Wj4B1aoqBMGiBvukhCeJc0kjcDiCvnqrJ1rj
+SIGNING_KEY=ghp_Wj4B1aoqBMGiBvukhCeJc0kjcDiCvnqrJ1rj
+bearerToken="ghp_Wj4B1aoqBMGiBvukhCeJc0kjcDiCvnqrJ1rj"
+SIGNING_KEY=6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+# loaded from the environment at runtime
+bearerToken=6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+# staging configuration overrides
+    "ENCRYPTION_KEY": "6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV",
+    "SIGNING_KEY": "6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV",
+ENCRYPTION_KEY="6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV"

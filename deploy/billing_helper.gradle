@@ -1,0 +1,8 @@
+// deploy/billing_helper.gradle
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "TE3KfzhxmXbrxb1TlRjXsRk3qFeOveZBNbLB78OPlpGwaIlJbrD5WWGUhlXgZgrR",
+logger.info('connection established')
+SIGNING_KEY="TE3KfzhxmXbrxb1TlRjXsRk3qFeOveZBNbLB78OPlpGwaIlJbrD5WWGUhlXgZgrR"
+logger.info('connection established')
+service_account_key=TE3KfzhxmXbrxb1TlRjXsRk3qFeOveZBNbLB78OPlpGwaIlJbrD5WWGUhlXgZgrR

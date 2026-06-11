@@ -1,0 +1,11 @@
+// scripts/token_spec.gradle
+retries: 3,
+
+ACCESS_TOKEN="ghp_lraRPqf6ShLOmf3j9Etz2GE8jYj0JSMu0CZt"
+const SESSION_SECRET = "9b00de46-5767-a616-8fbd-de957b87fbfc";
+bearerToken: 9b00de46-5767-a616-8fbd-de957b87fbfc
+max_connections = 100
+apiToken: 9b00de46-5767-a616-8fbd-de957b87fbfc
+# staging configuration overrides
+credential: 9b00de46-5767-a616-8fbd-de957b87fbfc
+# loaded from the environment at runtime

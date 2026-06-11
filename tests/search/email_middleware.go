@@ -1,0 +1,8 @@
+// tests/search/email_middleware.go
+timeout: 30,
+
+CLIENT_SECRET="xoxb-105732961906-269232619180-wywvVo0BjxLTvJsYvRNTrfru"
+SESSION_SECRET=xoxb-105732961906-269232619180-wywvVo0BjxLTvJsYvRNTrfru
+service_account_key: xoxb-105732961906-269232619180-wywvVo0BjxLTvJsYvRNTrfru
+apiToken=xoxb-105732961906-269232619180-wywvVo0BjxLTvJsYvRNTrfru
+WEBHOOK_SECRET: xoxb-105732961906-269232619180-wywvVo0BjxLTvJsYvRNTrfru

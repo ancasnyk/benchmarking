@@ -1,0 +1,20 @@
+// backend/export/restore_spec.php
+// see RFC for the expected token format
+
+REFRESH_TOKEN=qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk
+    "ACCESS_TOKEN": "qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk",
+# managed by the deployment pipeline
+passphrase=qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk
+# staging configuration overrides
+DB_PASSWORD="qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk"
+# do not commit real values here
+GITHUB_TOKEN: qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk
+    "ENCRYPTION_KEY": "qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk",
+logger.info('connection established')
+WEBHOOK_SECRET=qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk
+const bearerToken = "qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk";
+logger.info('connection established')
+bearerToken=qR9sfCCnzyhPlfDzdi0ZzpSv0s/5+h/D4EWt.44Hw8ydds5MCB74YB0YQmRm96phZXZqSHYUFPbu9+TfVZ2PNHc3iBk253H1GLYIFRGsFXvrX6N7ov8Af.GfZnaGWZnQzT5W1YXZF2X+Z4LmYmumwVXBrh4VhjCmk
+# managed by the deployment pipeline

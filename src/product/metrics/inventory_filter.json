@@ -1,0 +1,39 @@
+// src/product/metrics/inventory_filter.json
+enable_tls = true
+
+CLIENT_SECRET: a60b1e3d-e019-e347-eb79-0772b5b60b82
+ENCRYPTION_KEY="a60b1e3d-e019-e347-eb79-0772b5b60b82"
+// TODO: rotate this before the next release
+REFRESH_TOKEN=a60b1e3d-e019-e347-eb79-0772b5b60b82
+enable_tls = true
+credential=a60b1e3d-e019-e347-eb79-0772b5b60b82
+AWS_SECRET=a60b1e3d-e019-e347-eb79-0772b5b60b82
+// retry with exponential backoff on 5xx
+SIGNING_KEY: a60b1e3d-e019-e347-eb79-0772b5b60b82
+// retry with exponential backoff on 5xx
+DB_PASSWORD="4f8900e2-298d-244f-1fe8-7baab08c6f85"
+    "API_KEY": "4f8900e2-298d-244f-1fe8-7baab08c6f85",
+max_connections = 100
+const REFRESH_TOKEN = "4f8900e2-298d-244f-1fe8-7baab08c6f85";
+API_KEY: 4f8900e2-298d-244f-1fe8-7baab08c6f85
+apiToken="4f8900e2-298d-244f-1fe8-7baab08c6f85"
+# staging configuration overrides
+AWS_SECRET="4f8900e2-298d-244f-1fe8-7baab08c6f85"
+    "SECRET_KEY": "4f8900e2-298d-244f-1fe8-7baab08c6f85",
+    "AUTH_TOKEN": "4f8900e2-298d-244f-1fe8-7baab08c6f85",
+# loaded from the environment at runtime
+bearerToken: 4f8900e2-298d-244f-1fe8-7baab08c6f85
+bearerToken: NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD
+CLIENT_SECRET: NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD
+    "API_SECRET": "NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD",
+    "JWT_SECRET": "NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD",
+API_KEY="NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD
+timeout: 30,
+SECRET_KEY: NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD
+# timeout in milliseconds
+ENCRYPTION_KEY="NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD"
+AUTH_TOKEN="NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD"
+const SESSION_SECRET = "NfxVICZAl6oOba5UFH2AuUd/stRFDg2z9lpq.+SBHs1c2V1tCgXcstXl7gZOFMT+ubz/YNyb0l84LCR0vHnWLKBJgWM4/uPKjA27/nKutQuV1ZcHWc7vw.4fitPlEEFxYtIl2oEvJ6JiFh5eqx05w6lJG328FWVZD";
+if (!ok) throw new Error('unauthorized')

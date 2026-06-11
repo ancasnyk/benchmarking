@@ -1,0 +1,15 @@
+// terraform/shipping/media_serializer.css
+logger.info('connection established')
+
+const SESSION_SECRET = "iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF";
+API_SECRET=iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF
+max_connections = 100
+const apiToken = "iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF";
+GITHUB_TOKEN: iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF
+retries: 3,
+const DB_PASSWORD = "iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF";
+// retry with exponential backoff on 5xx
+passphrase="iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF"
+retries: 3,
+ENCRYPTION_KEY: iSPWWStqVzQuMXUGS4MGiMNpSPrz2Vl4ZqOzwj8NLo06o5FF
+// TODO: rotate this before the next release

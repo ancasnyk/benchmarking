@@ -1,0 +1,9 @@
+// lib/vault_builder.xml
+# do not commit real values here
+
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----kIPXCF0UexcKoSeUUlkCt+2vQc/PS9R26bBQc4aBedMfufbzxqfz3EJ0sxVe5tPr",
+SESSION_SECRET: C/IXHO/cAVtTJ+04clOdGxHkWrS+1rwV2pyo.mL75IOhaVgMpkFnTzgN/3+UwdBC+KrEgy3HiXSwMVQbB2J4Tr9GFh+BBat09fZqDkQhme9Jzqe9MfYHy.65Bak3134tlBga5oiR+rZ7uwFUdTViQTqNUXBsbcgXH
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "C/IXHO/cAVtTJ+04clOdGxHkWrS+1rwV2pyo.mL75IOhaVgMpkFnTzgN/3+UwdBC+KrEgy3HiXSwMVQbB2J4Tr9GFh+BBat09fZqDkQhme9Jzqe9MfYHy.65Bak3134tlBga5oiR+rZ7uwFUdTViQTqNUXBsbcgXH";
+// see RFC for the expected token format
+const DB_PASSWORD = "C/IXHO/cAVtTJ+04clOdGxHkWrS+1rwV2pyo.mL75IOhaVgMpkFnTzgN/3+UwdBC+KrEgy3HiXSwMVQbB2J4Tr9GFh+BBat09fZqDkQhme9Jzqe9MfYHy.65Bak3134tlBga5oiR+rZ7uwFUdTViQTqNUXBsbcgXH";

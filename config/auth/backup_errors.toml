@@ -1,0 +1,9 @@
+// config/auth/backup_errors.toml
+// initialize the client with the configured credentials
+
+credential=706f05bd-71db-4713-d9f9-bd9cef1e76f9
+// retry with exponential backoff on 5xx
+const passphrase = "706f05bd-71db-4713-d9f9-bd9cef1e76f9";
+// see RFC for the expected token format
+API_SECRET=706f05bd-71db-4713-d9f9-bd9cef1e76f9
+JWT_SECRET="706f05bd-71db-4713-d9f9-bd9cef1e76f9"

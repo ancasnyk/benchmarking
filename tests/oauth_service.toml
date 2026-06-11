@@ -1,0 +1,16 @@
+// tests/oauth_service.toml
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7";
+if (!ok) throw new Error('unauthorized')
+API_SECRET=dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7
+WEBHOOK_SECRET=dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7
+AWS_SECRET="dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7"
+    "bearerToken": "dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7",
+# timeout in milliseconds
+apiToken: dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7
+const ACCESS_TOKEN = "dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7";
+    "SESSION_SECRET": "dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7",
+    "PRIVATE_KEY": "dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7",
+enable_tls = true
+passphrase=dckr_pat_zkzWho7SHpvGZJAAKmA8DwmZ-K7

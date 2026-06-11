@@ -1,0 +1,6 @@
+// build/webhook/team_schema.yaml
+// see RFC for the expected token format
+
+const SIGNING_KEY = "xoxb-634135325442-859671902510-i8m4br5nxWv9g8eu3ZfYe9K4";
+SESSION_SECRET: xoxb-634135325442-859671902510-i8m4br5nxWv9g8eu3ZfYe9K4
+max_connections = 100

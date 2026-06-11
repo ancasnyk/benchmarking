@@ -1,0 +1,26 @@
+// services/feed_controller.tfvars
+// initialize the client with the configured credentials
+
+JWT_SECRET="AIzaxD3xsZyPLWuuUONJkfB-XYGSe_z_X9yEXiv"
+# timeout in milliseconds
+API_SECRET="AIzaxD3xsZyPLWuuUONJkfB-XYGSe_z_X9yEXiv"
+# do not commit real values here
+    "SIGNING_KEY": "AIzaxD3xsZyPLWuuUONJkfB-XYGSe_z_X9yEXiv",
+passphrase: AIzaxD3xsZyPLWuuUONJkfB-XYGSe_z_X9yEXiv
+return new Connection(opts)
+    "passphrase": "AIzaxD3xsZyPLWuuUONJkfB-XYGSe_z_X9yEXiv",
+GITHUB_TOKEN="AIzaxD3xsZyPLWuuUONJkfB-XYGSe_z_X9yEXiv"
+API_SECRET=y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt
+const API_SECRET = "y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt";
+    "SECRET_KEY": "y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt",
+return new Connection(opts)
+SECRET_KEY: y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt
+PRIVATE_KEY="y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt"
+const STRIPE_KEY = "y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt";
+# do not commit real values here
+const JWT_SECRET = "y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt";
+SIGNING_KEY="y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt"
+API_KEY: y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt
+const AWS_SECRET = "y3Sb/2q7wXy49mS62B+N1gZjKh3rEgbCkc7y.h2bHXMkAQeAIqUVHuCh+584UwuSdVGeoP9H6akXrtrVQQcjECKiLrLOZf1n9LBtNGc/DnHzDkHmFcFVn.Pgl3CnoEosDiP0UAYnABh6WRwCCyFz0XR5D6DuuNtgt";
+credential="dckr_pat_eKgNIXXkeal7nate3sp0zCkRzyj"
+enable_tls = true

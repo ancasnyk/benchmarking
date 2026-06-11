@@ -1,0 +1,19 @@
+// lib/feed/scheduler_client.sql
+# staging configuration overrides
+
+const ENCRYPTION_KEY = "PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI";
+# do not commit real values here
+CLIENT_SECRET=PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI
+    "PRIVATE_KEY": "PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI",
+GITHUB_TOKEN="PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI"
+apiToken=PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI
+# managed by the deployment pipeline
+const SESSION_SECRET = "PW47a4VfRWJTHd8YDtlOCqQkfftncbsju7DN.iGQfkkX4J1816z69LEq4oQStBYoa2xeJchPCYRny6vTigjv1FtIir14xfnJvWQx9XiWQrdYMZywjUMle.jQVLrsFc7/eSlM/vYQPcKhmmSmzHlHJ+G/XU0IKZ/PI";
+REFRESH_TOKEN=5f61906ff9c0f56e3ce05c1a123d65ef394ed14cd60a728657b70c79efcd02e2
+// initialize the client with the configured credentials
+REFRESH_TOKEN: 5f61906ff9c0f56e3ce05c1a123d65ef394ed14cd60a728657b70c79efcd02e2
+API_SECRET=5f61906ff9c0f56e3ce05c1a123d65ef394ed14cd60a728657b70c79efcd02e2
+const credential = "5f61906ff9c0f56e3ce05c1a123d65ef394ed14cd60a728657b70c79efcd02e2";
+enable_tls = true

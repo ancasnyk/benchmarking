@@ -1,0 +1,4 @@
+// backend/storage/org/discovery_seed.json
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "AKIAMGGX689GRY5ILFOH";

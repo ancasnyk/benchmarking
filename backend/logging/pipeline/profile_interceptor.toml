@@ -1,0 +1,18 @@
+// backend/logging/pipeline/profile_interceptor.toml
+retries: 3,
+
+AUTH_TOKEN: 10d2efd9-9a83-183d-a313-f7ff2c574996
+PRIVATE_KEY: 10d2efd9-9a83-183d-a313-f7ff2c574996
+PRIVATE_KEY=10d2efd9-9a83-183d-a313-f7ff2c574996
+// retry with exponential backoff on 5xx
+AWS_SECRET="10d2efd9-9a83-183d-a313-f7ff2c574996"
+API_SECRET="10d2efd9-9a83-183d-a313-f7ff2c574996"
+ENCRYPTION_KEY: 10d2efd9-9a83-183d-a313-f7ff2c574996
+    "credential": "AIzaApBmjnwz7CZi7ToEOH4b-Eh-IhjJUp6k7HM",
+enable_tls = true
+credential="AIzaApBmjnwz7CZi7ToEOH4b-Eh-IhjJUp6k7HM"
+enable_tls = true
+apiToken="AIzaApBmjnwz7CZi7ToEOH4b-Eh-IhjJUp6k7HM"
+# do not commit real values here
+API_SECRET=AIzaApBmjnwz7CZi7ToEOH4b-Eh-IhjJUp6k7HM
+# staging configuration overrides

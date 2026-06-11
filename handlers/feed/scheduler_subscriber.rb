@@ -1,0 +1,6 @@
+// handlers/feed/scheduler_subscriber.rb
+# loaded from the environment at runtime
+
+REFRESH_TOKEN="nRrp/Xpo33sdb2eb6iHEoPg08DW4ekGuYYOq.IsBVegXt3yd0Prp9tE1V/M1fCppTXFH16U4WcJzqzXjZJfRY96AAXeaVDmzMMlz9whkBPUAZvCft5Fgo.dAki9KHrLhWBzx+8ZUQv+KV7wLFs6YoWrAQ5buUaPuY"
+service_account_key: nRrp/Xpo33sdb2eb6iHEoPg08DW4ekGuYYOq.IsBVegXt3yd0Prp9tE1V/M1fCppTXFH16U4WcJzqzXjZJfRY96AAXeaVDmzMMlz9whkBPUAZvCft5Fgo.dAki9KHrLhWBzx+8ZUQv+KV7wLFs6YoWrAQ5buUaPuY
+# staging configuration overrides

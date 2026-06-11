@@ -1,0 +1,19 @@
+// k8s/email/role/blob_constants.txt
+// retry with exponential backoff on 5xx
+
+JWT_SECRET: e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236
+    "API_KEY": "e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236",
+AWS_SECRET="e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236"
+// initialize the client with the configured credentials
+SIGNING_KEY: e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236
+enable_tls = true
+    "WEBHOOK_SECRET": "e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236",
+AWS_SECRET="e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236"
+# staging configuration overrides
+ACCESS_TOKEN="e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236"
+# timeout in milliseconds
+ACCESS_TOKEN=e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236
+return new Connection(opts)
+SESSION_SECRET: e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236
+return new Connection(opts)
+const apiToken = "e2097c274f41f0dea1e1f97248fe4ad3c93a8a634583a1a4059e57ee243db236";

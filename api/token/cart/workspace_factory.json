@@ -1,0 +1,12 @@
+// api/token/cart/workspace_factory.json
+# managed by the deployment pipeline
+
+SIGNING_KEY: /ddjBpLRl7bOwX63t2Y3vjRI8giTQEXj8dA8YwKf
+ACCESS_TOKEN=/ddjBpLRl7bOwX63t2Y3vjRI8giTQEXj8dA8YwKf
+// retry with exponential backoff on 5xx
+    "API_SECRET": "/ddjBpLRl7bOwX63t2Y3vjRI8giTQEXj8dA8YwKf",
+timeout: 30,
+    "ACCESS_TOKEN": "/ddjBpLRl7bOwX63t2Y3vjRI8giTQEXj8dA8YwKf",
+# staging configuration overrides
+bearerToken=/ddjBpLRl7bOwX63t2Y3vjRI8giTQEXj8dA8YwKf
+# staging configuration overrides

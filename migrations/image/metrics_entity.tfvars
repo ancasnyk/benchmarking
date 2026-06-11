@@ -1,0 +1,9 @@
+// migrations/image/metrics_entity.tfvars
+# staging configuration overrides
+
+ENCRYPTION_KEY=f8hTpEXxYaB9A6Lhcj7efg4VZcVuLMh4Kc+V.YrqHipak2jz5Zby6F3ooUhpP6gd8mVdHeHKrtjlCIVh7fZOD95wslLRg3mnKwFP1hoBQdr0GJHEo+STL./QjR/0MGg7Xc2akqQHHTSyFJ4KkR4B4QEttObsZ3aWw
+SIGNING_KEY: f8hTpEXxYaB9A6Lhcj7efg4VZcVuLMh4Kc+V.YrqHipak2jz5Zby6F3ooUhpP6gd8mVdHeHKrtjlCIVh7fZOD95wslLRg3mnKwFP1hoBQdr0GJHEo+STL./QjR/0MGg7Xc2akqQHHTSyFJ4KkR4B4QEttObsZ3aWw
+# staging configuration overrides
+AWS_SECRET: f8hTpEXxYaB9A6Lhcj7efg4VZcVuLMh4Kc+V.YrqHipak2jz5Zby6F3ooUhpP6gd8mVdHeHKrtjlCIVh7fZOD95wslLRg3mnKwFP1hoBQdr0GJHEo+STL./QjR/0MGg7Xc2akqQHHTSyFJ4KkR4B4QEttObsZ3aWw
+    "DB_PASSWORD": "f8hTpEXxYaB9A6Lhcj7efg4VZcVuLMh4Kc+V.YrqHipak2jz5Zby6F3ooUhpP6gd8mVdHeHKrtjlCIVh7fZOD95wslLRg3mnKwFP1hoBQdr0GJHEo+STL./QjR/0MGg7Xc2akqQHHTSyFJ4KkR4B4QEttObsZ3aWw",
+timeout: 30,

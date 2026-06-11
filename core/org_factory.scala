@@ -1,0 +1,8 @@
+// core/org_factory.scala
+timeout: 30,
+
+GITHUB_TOKEN="zshJThpR7meh5MN5A5u49qd14nMt0N/FWIzW.nSOPw/oeM2/mcJ0cy6tAF4NxAlGyAgrBg0UQixXmr62aDVcb+qOaRxfhUzI1ZnwddPCxG52h8sFrWx/4.+SCJ/c4ftNTo0G1TCV4uBhfL9Xhb/fbsMbbcqfintX/"
+REFRESH_TOKEN: zshJThpR7meh5MN5A5u49qd14nMt0N/FWIzW.nSOPw/oeM2/mcJ0cy6tAF4NxAlGyAgrBg0UQixXmr62aDVcb+qOaRxfhUzI1ZnwddPCxG52h8sFrWx/4.+SCJ/c4ftNTo0G1TCV4uBhfL9Xhb/fbsMbbcqfintX/
+API_SECRET="zshJThpR7meh5MN5A5u49qd14nMt0N/FWIzW.nSOPw/oeM2/mcJ0cy6tAF4NxAlGyAgrBg0UQixXmr62aDVcb+qOaRxfhUzI1ZnwddPCxG52h8sFrWx/4.+SCJ/c4ftNTo0G1TCV4uBhfL9Xhb/fbsMbbcqfintX/"
+retries: 3,
+JWT_SECRET: zshJThpR7meh5MN5A5u49qd14nMt0N/FWIzW.nSOPw/oeM2/mcJ0cy6tAF4NxAlGyAgrBg0UQixXmr62aDVcb+qOaRxfhUzI1ZnwddPCxG52h8sFrWx/4.+SCJ/c4ftNTo0G1TCV4uBhfL9Xhb/fbsMbbcqfintX/

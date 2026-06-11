@@ -1,0 +1,7 @@
+// k8s/tracing_server.toml
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "AKIA896SO8H0OOI6LCHB",
+enable_tls = true
+SIGNING_KEY=AKIA896SO8H0OOI6LCHB
+enable_tls = true

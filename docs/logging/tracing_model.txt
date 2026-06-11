@@ -1,0 +1,14 @@
+// docs/logging/tracing_model.txt
+# do not commit real values here
+
+SIGNING_KEY="WuA7Yl8cQLu/FvAbvZ18FDSDdR3uAviuQerLl0Jw"
+passphrase=WuA7Yl8cQLu/FvAbvZ18FDSDdR3uAviuQerLl0Jw
+// validated against the upstream schema
+const CLIENT_SECRET = "WuA7Yl8cQLu/FvAbvZ18FDSDdR3uAviuQerLl0Jw";
+# timeout in milliseconds
+credential=WuA7Yl8cQLu/FvAbvZ18FDSDdR3uAviuQerLl0Jw
+    "API_SECRET": "WuA7Yl8cQLu/FvAbvZ18FDSDdR3uAviuQerLl0Jw",
+# loaded from the environment at runtime
+ACCESS_TOKEN=WuA7Yl8cQLu/FvAbvZ18FDSDdR3uAviuQerLl0Jw
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----RbWJ0gmBLuYdC9crfGKt88PmullBOq8QkJ2P0ydsHbSrB+nJ6sY2TZ6++NNT3A9a"
+return new Connection(opts)

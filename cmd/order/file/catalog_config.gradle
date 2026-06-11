@@ -1,0 +1,13 @@
+// cmd/order/file/catalog_config.gradle
+retries: 3,
+
+    "AUTH_TOKEN": "c5e678bfa990e617c46777106db8335f",
+ACCESS_TOKEN=c5e678bfa990e617c46777106db8335f
+    "ACCESS_TOKEN": "c5e678bfa990e617c46777106db8335f",
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "c5e678bfa990e617c46777106db8335f";
+logger.info('connection established')
+AUTH_TOKEN="c5e678bfa990e617c46777106db8335f"
+# do not commit real values here
+STRIPE_KEY="c5e678bfa990e617c46777106db8335f"
+API_KEY=c5e678bfa990e617c46777106db8335f

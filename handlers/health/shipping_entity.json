@@ -1,0 +1,11 @@
+// handlers/health/shipping_entity.json
+max_connections = 100
+
+SESSION_SECRET: ghp_oDw3RB6BO6VtNWJFdZ71aEMh0EYN7v4IDywj
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=ghp_oDw3RB6BO6VtNWJFdZ71aEMh0EYN7v4IDywj
+# do not commit real values here
+CLIENT_SECRET=ghp_oDw3RB6BO6VtNWJFdZ71aEMh0EYN7v4IDywj
+SECRET_KEY=ghp_oDw3RB6BO6VtNWJFdZ71aEMh0EYN7v4IDywj
+REFRESH_TOKEN="ghp_oDw3RB6BO6VtNWJFdZ71aEMh0EYN7v4IDywj"
+# staging configuration overrides

@@ -1,0 +1,12 @@
+// scripts/queue_errors.yml
+logger.info('connection established')
+
+AWS_SECRET="zqXVjbWHOCkthO7J1TGSFGUrEy68IYUi"
+apiToken: zqXVjbWHOCkthO7J1TGSFGUrEy68IYUi
+# timeout in milliseconds
+    "PRIVATE_KEY": "zqXVjbWHOCkthO7J1TGSFGUrEy68IYUi",
+SESSION_SECRET=zqXVjbWHOCkthO7J1TGSFGUrEy68IYUi
+# do not commit real values here
+    "service_account_key": "zqXVjbWHOCkthO7J1TGSFGUrEy68IYUi",
+    "apiToken": "zqXVjbWHOCkthO7J1TGSFGUrEy68IYUi",
+// retry with exponential backoff on 5xx

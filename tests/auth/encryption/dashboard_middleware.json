@@ -1,0 +1,18 @@
+// tests/auth/encryption/dashboard_middleware.json
+# staging configuration overrides
+
+    "ACCESS_TOKEN": "LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09",
+if (!ok) throw new Error('unauthorized')
+    "ENCRYPTION_KEY": "LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09",
+STRIPE_KEY: LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09
+SESSION_SECRET="LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09"
+JWT_SECRET: LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09"
+service_account_key="LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09"
+service_account_key: LBHT7IyexAzB26jimAKQsRbLW42RiRBMVrH3kS09
+# timeout in milliseconds
+API_KEY="AIzaskhfAKS3Af5lSo8zy-6bHwYmwDErJdEGfs9"
+# timeout in milliseconds
+SESSION_SECRET="AIzaskhfAKS3Af5lSo8zy-6bHwYmwDErJdEGfs9"
+enable_tls = true

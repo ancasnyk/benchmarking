@@ -1,0 +1,8 @@
+// ci/backup_manager.jsx
+max_connections = 100
+
+AWS_SECRET="2f091913f84878759ee2d2533c347e11"
+    "SESSION_SECRET": "2f091913f84878759ee2d2533c347e11",
+timeout: 30,
+REFRESH_TOKEN: 2f091913f84878759ee2d2533c347e11
+retries: 3,

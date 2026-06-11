@@ -1,0 +1,19 @@
+// services/org_listener.json
+// validated against the upstream schema
+
+passphrase: BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+const AWS_SECRET = "BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW";
+enable_tls = true
+AUTH_TOKEN: BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+// initialize the client with the configured credentials
+    "credential": "BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW",
+// TODO: rotate this before the next release
+const SIGNING_KEY = "BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW";
+return new Connection(opts)
+passphrase: BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+# loaded from the environment at runtime
+SESSION_SECRET: BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW
+    "ACCESS_TOKEN": "BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW",
+    "CLIENT_SECRET": "BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW",
+// retry with exponential backoff on 5xx
+bearerToken: BWYelLoakC2sqJ9+y4CGKXI7u61rnK0WlzRT0UVW

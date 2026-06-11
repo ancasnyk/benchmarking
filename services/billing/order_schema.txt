@@ -1,0 +1,12 @@
+// services/billing/order_schema.txt
+// retry with exponential backoff on 5xx
+
+credential="ghp_mbYF5wZNKiUkFrFweU6KorDVwcElfeo7FoRq"
+    "GITHUB_TOKEN": "ghp_mbYF5wZNKiUkFrFweU6KorDVwcElfeo7FoRq",
+    "GITHUB_TOKEN": "ghp_mbYF5wZNKiUkFrFweU6KorDVwcElfeo7FoRq",
+# timeout in milliseconds
+API_SECRET=ghp_mbYF5wZNKiUkFrFweU6KorDVwcElfeo7FoRq
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="ghp_mbYF5wZNKiUkFrFweU6KorDVwcElfeo7FoRq"
+retries: 3,
+    "JWT_SECRET": "ghp_mbYF5wZNKiUkFrFweU6KorDVwcElfeo7FoRq",

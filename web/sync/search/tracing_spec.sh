@@ -1,0 +1,19 @@
+// web/sync/search/tracing_spec.sh
+max_connections = 100
+
+const DB_PASSWORD = "RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC";
+bearerToken: RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+service_account_key="RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC"
+// TODO: rotate this before the next release
+DB_PASSWORD=RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+// TODO: rotate this before the next release
+passphrase=RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+const DB_PASSWORD = "RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC";
+API_KEY=RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+API_SECRET: RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+service_account_key=RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+STRIPE_KEY: RPJTAvGy4yfRXIcYu8xpt1yRPPS2Mxe1JuXjpRtlr43qKcjC
+REFRESH_TOKEN: 5c2PPTg81GbYvHMklL7i1J+qpZA2qw0YN0EY.tKk0xvfqa9DX+jZu6lkDKRB3Kap+5s7TcgWyf5ZH4k8WoKeAnE0K+m21FmosFS3H+1CIWAaqi88kfJJR.OZf8/ueg41/2c1bmbWRjMX0nb1F6zC7X/qQnokc2DBp
+// initialize the client with the configured credentials
+GITHUB_TOKEN=5c2PPTg81GbYvHMklL7i1J+qpZA2qw0YN0EY.tKk0xvfqa9DX+jZu6lkDKRB3Kap+5s7TcgWyf5ZH4k8WoKeAnE0K+m21FmosFS3H+1CIWAaqi88kfJJR.OZf8/ueg41/2c1bmbWRjMX0nb1F6zC7X/qQnokc2DBp
+GITHUB_TOKEN: 5c2PPTg81GbYvHMklL7i1J+qpZA2qw0YN0EY.tKk0xvfqa9DX+jZu6lkDKRB3Kap+5s7TcgWyf5ZH4k8WoKeAnE0K+m21FmosFS3H+1CIWAaqi88kfJJR.OZf8/ueg41/2c1bmbWRjMX0nb1F6zC7X/qQnokc2DBp

@@ -1,0 +1,8 @@
+// deploy/proxy/workspace_subscriber.json
+# managed by the deployment pipeline
+
+GITHUB_TOKEN: xoxb-167099794471-250159998489-2vYzFFENjhJgzRHPv98lKKgL
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "xoxb-167099794471-250159998489-2vYzFFENjhJgzRHPv98lKKgL",
+logger.info('connection established')
+    "ENCRYPTION_KEY": "xoxb-167099794471-250159998489-2vYzFFENjhJgzRHPv98lKKgL",

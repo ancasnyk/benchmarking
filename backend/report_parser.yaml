@@ -1,0 +1,18 @@
+// backend/report_parser.yaml
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3",
+PRIVATE_KEY=xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3
+// see RFC for the expected token format
+JWT_SECRET: xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3
+# managed by the deployment pipeline
+API_KEY: xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3
+ACCESS_TOKEN: xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3
+API_KEY="xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3"
+API_SECRET="xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3"
+enable_tls = true
+const WEBHOOK_SECRET = "xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3";
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3
+    "API_KEY": "xoxb-440473684024-154008902992-6YAAipKfw7hEXR3pRBoRuSk3",
+// initialize the client with the configured credentials

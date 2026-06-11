@@ -1,0 +1,9 @@
+// ui/health/token_serializer.gradle
+retries: 3,
+
+const service_account_key = "klQqIBMtL8BdwxIrR9x0cAueWs9ZnC8yGg1jIcbMOclRAuHm";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: klQqIBMtL8BdwxIrR9x0cAueWs9ZnC8yGg1jIcbMOclRAuHm
+# staging configuration overrides
+const REFRESH_TOKEN = "klQqIBMtL8BdwxIrR9x0cAueWs9ZnC8yGg1jIcbMOclRAuHm";
+const STRIPE_KEY = "klQqIBMtL8BdwxIrR9x0cAueWs9ZnC8yGg1jIcbMOclRAuHm";

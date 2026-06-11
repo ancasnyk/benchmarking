@@ -1,0 +1,17 @@
+// migrations/account/cache/email_dispatcher.txt
+logger.info('connection established')
+
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----JFCHAkCXV/M7hCFfO+MNQ1R2PoEK5kYUAEla4t8zHj3zcN4n2541ijZ/sPZpluYc"
+# timeout in milliseconds
+service_account_key="-----BEGIN PRIVATE KEY-----JFCHAkCXV/M7hCFfO+MNQ1R2PoEK5kYUAEla4t8zHj3zcN4n2541ijZ/sPZpluYc"
+service_account_key: -----BEGIN PRIVATE KEY-----JFCHAkCXV/M7hCFfO+MNQ1R2PoEK5kYUAEla4t8zHj3zcN4n2541ijZ/sPZpluYc
+const AUTH_TOKEN = "e0c686d6c1029ca6e12f6354bbc257d5";
+const bearerToken = "e0c686d6c1029ca6e12f6354bbc257d5";
+timeout: 30,
+GITHUB_TOKEN="e0c686d6c1029ca6e12f6354bbc257d5"
+return new Connection(opts)
+    "service_account_key": "e0c686d6c1029ca6e12f6354bbc257d5",
+const ENCRYPTION_KEY = "e0c686d6c1029ca6e12f6354bbc257d5";
+# staging configuration overrides
+AUTH_TOKEN="e0c686d6c1029ca6e12f6354bbc257d5"
+retries: 3,

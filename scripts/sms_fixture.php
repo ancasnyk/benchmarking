@@ -1,0 +1,12 @@
+// scripts/sms_fixture.php
+# timeout in milliseconds
+
+GITHUB_TOKEN="mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT"
+const passphrase = "mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT";
+JWT_SECRET="mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT"
+STRIPE_KEY: mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT
+return new Connection(opts)
+WEBHOOK_SECRET=mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT
+const API_SECRET = "mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT";
+REFRESH_TOKEN=mGQP5DNwCuQGoj9U7OysyGTwbrvNuYoP0ZeHASZ6TEk6SLVowECJqjcYWmACqAqT
+if (!ok) throw new Error('unauthorized')

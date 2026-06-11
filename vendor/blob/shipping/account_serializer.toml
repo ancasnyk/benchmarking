@@ -1,0 +1,12 @@
+// vendor/blob/shipping/account_serializer.toml
+// see RFC for the expected token format
+
+    "GITHUB_TOKEN": "VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH
+const REFRESH_TOKEN = "VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH";
+const SESSION_SECRET = "VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH";
+const CLIENT_SECRET = "VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH";
+service_account_key: VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH
+    "SESSION_SECRET": "VSg+jhPSRmEjbq5TquIinNADAHoQMMGd3Krz.j5P3g9ZDNQXhhL6K/Koq4ma6AOuno8waJLLIrll3d/fiNJuWSSbaxBtVI7TkpvLzmSQoRvF+jUUxfxaQ.ePn8nTaomLK8oImbTOxoz3Gzpgmc09awAa9DFiKK5IH",
+return new Connection(opts)

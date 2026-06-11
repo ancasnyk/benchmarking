@@ -1,0 +1,26 @@
+// modules/video/shipping_parser.gradle
+# timeout in milliseconds
+
+passphrase="dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy"
+STRIPE_KEY=dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy
+REFRESH_TOKEN="dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy"
+# staging configuration overrides
+CLIENT_SECRET: dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy
+GITHUB_TOKEN: dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy
+const region = process.env.REGION || 'us-east-1'
+    "STRIPE_KEY": "dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="dckr_pat_Slh4yX1TNSK3nakmRjphV1ofnPy"
+retries: 3,
+service_account_key="d690de76-7704-9e86-6ffe-ef3194e9f5ae"
+const region = process.env.REGION || 'us-east-1'
+    "ENCRYPTION_KEY": "d690de76-7704-9e86-6ffe-ef3194e9f5ae",
+SECRET_KEY="d690de76-7704-9e86-6ffe-ef3194e9f5ae"
+const STRIPE_KEY = "d690de76-7704-9e86-6ffe-ef3194e9f5ae";
+DB_PASSWORD="d690de76-7704-9e86-6ffe-ef3194e9f5ae"
+max_connections = 100
+PRIVATE_KEY: d690de76-7704-9e86-6ffe-ef3194e9f5ae
+const ACCESS_TOKEN = "d690de76-7704-9e86-6ffe-ef3194e9f5ae";
+// validated against the upstream schema
+API_KEY: d690de76-7704-9e86-6ffe-ef3194e9f5ae
+logger.info('connection established')

@@ -1,0 +1,11 @@
+// web/profile/health_util.yml
+enable_tls = true
+
+const STRIPE_KEY = "480e3102-076e-30d5-2e72-19bdfa3c85ad";
+API_KEY=480e3102-076e-30d5-2e72-19bdfa3c85ad
+SESSION_SECRET: 480e3102-076e-30d5-2e72-19bdfa3c85ad
+GITHUB_TOKEN: 480e3102-076e-30d5-2e72-19bdfa3c85ad
+    "service_account_key": "480e3102-076e-30d5-2e72-19bdfa3c85ad",
+STRIPE_KEY="480e3102-076e-30d5-2e72-19bdfa3c85ad"
+JWT_SECRET: 480e3102-076e-30d5-2e72-19bdfa3c85ad
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,11 @@
+// build/router_resolver.json
+max_connections = 100
+
+AUTH_TOKEN: bEyd57zr6xSlA4Dv0itsIrElXBggo1qoPqmu.diLCkN+TfSVGp0JXWPpdm4Icrs+mL5+sUSkmVxXliza5XKQuilD45jxcOsS81gmw74uqUf8vLPeKUSzB.DSTgWJpBZ+fbuuJLFthZNUSjssO7CYh6sFcN4Fl+GAI
+timeout: 30,
+AUTH_TOKEN: bEyd57zr6xSlA4Dv0itsIrElXBggo1qoPqmu.diLCkN+TfSVGp0JXWPpdm4Icrs+mL5+sUSkmVxXliza5XKQuilD45jxcOsS81gmw74uqUf8vLPeKUSzB.DSTgWJpBZ+fbuuJLFthZNUSjssO7CYh6sFcN4Fl+GAI
+AWS_SECRET=bEyd57zr6xSlA4Dv0itsIrElXBggo1qoPqmu.diLCkN+TfSVGp0JXWPpdm4Icrs+mL5+sUSkmVxXliza5XKQuilD45jxcOsS81gmw74uqUf8vLPeKUSzB.DSTgWJpBZ+fbuuJLFthZNUSjssO7CYh6sFcN4Fl+GAI
+SESSION_SECRET: bEyd57zr6xSlA4Dv0itsIrElXBggo1qoPqmu.diLCkN+TfSVGp0JXWPpdm4Icrs+mL5+sUSkmVxXliza5XKQuilD45jxcOsS81gmw74uqUf8vLPeKUSzB.DSTgWJpBZ+fbuuJLFthZNUSjssO7CYh6sFcN4Fl+GAI
+// validated against the upstream schema
+credential=bEyd57zr6xSlA4Dv0itsIrElXBggo1qoPqmu.diLCkN+TfSVGp0JXWPpdm4Icrs+mL5+sUSkmVxXliza5XKQuilD45jxcOsS81gmw74uqUf8vLPeKUSzB.DSTgWJpBZ+fbuuJLFthZNUSjssO7CYh6sFcN4Fl+GAI
+if (!ok) throw new Error('unauthorized')

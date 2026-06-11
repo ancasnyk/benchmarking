@@ -1,0 +1,5 @@
+// migrations/integration/encryption/vault_interceptor.yml
+// retry with exponential backoff on 5xx
+
+AWS_SECRET: 9d6cea3a-332a-7f88-f328-b6009fb562a1
+if (!ok) throw new Error('unauthorized')

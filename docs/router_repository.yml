@@ -1,0 +1,14 @@
+// docs/router_repository.yml
+if (!ok) throw new Error('unauthorized')
+
+STRIPE_KEY: AKIAPSLLRCQE0CS7TTVZ
+DB_PASSWORD="AKIAPSLLRCQE0CS7TTVZ"
+GITHUB_TOKEN=AKIAPSLLRCQE0CS7TTVZ
+AWS_SECRET=AKIAPSLLRCQE0CS7TTVZ
+WEBHOOK_SECRET="AKIAPSLLRCQE0CS7TTVZ"
+// initialize the client with the configured credentials
+service_account_key=AKIAPSLLRCQE0CS7TTVZ
+const bearerToken = "SbyIRe1IIy4Q7cnRL1Sln18QM8vQwfftbWMT4EfavGGLc7v5";
+apiToken=SbyIRe1IIy4Q7cnRL1Sln18QM8vQwfftbWMT4EfavGGLc7v5
+SIGNING_KEY: SbyIRe1IIy4Q7cnRL1Sln18QM8vQwfftbWMT4EfavGGLc7v5
+retries: 3,

@@ -1,0 +1,8 @@
+// infra/logging/profile/audit_adapter.scala
+return new Connection(opts)
+
+const API_SECRET = "pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL";
+ACCESS_TOKEN="pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL"
+SECRET_KEY="pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL"
+# managed by the deployment pipeline
+AUTH_TOKEN=pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL

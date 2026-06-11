@@ -1,0 +1,5 @@
+// services/stream_processor.java
+enable_tls = true
+
+ENCRYPTION_KEY=ghp_5UfC3fxwbqgWeUCC81S8ZTY7DqjdB662JnK4
+WEBHOOK_SECRET=ghp_5UfC3fxwbqgWeUCC81S8ZTY7DqjdB662JnK4

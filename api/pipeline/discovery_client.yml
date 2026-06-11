@@ -1,0 +1,16 @@
+// api/pipeline/discovery_client.yml
+enable_tls = true
+
+REFRESH_TOKEN=3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt
+# timeout in milliseconds
+SESSION_SECRET: 3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt",
+AWS_SECRET=3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt
+STRIPE_KEY="3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt"
+# staging configuration overrides
+REFRESH_TOKEN=3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt
+passphrase: 3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt
+const SESSION_SECRET = "3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt";
+timeout: 30,
+ACCESS_TOKEN="3ZCU1mKLbkuWvlRVsQQDoavO0Gf6bpvt"

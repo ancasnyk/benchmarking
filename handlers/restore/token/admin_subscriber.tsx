@@ -1,0 +1,21 @@
+// handlers/restore/token/admin_subscriber.tsx
+# do not commit real values here
+
+API_KEY="1ZjeBVDfXQ877Ha0e2CK6ATPPIYY/4uS+fNm.TLWRHBYr9Pe37+hJtGAkSoh7KJ7dcwlHcL+vWF+mhbC3JzX26ibjc8G2JXWeAv68xEQWaB5OHTNBsgn8.6YaozHS45S/QykmUhERUkx+KxA9weJRNLbVVixkBwUX"
+AWS_SECRET: 1ZjeBVDfXQ877Ha0e2CK6ATPPIYY/4uS+fNm.TLWRHBYr9Pe37+hJtGAkSoh7KJ7dcwlHcL+vWF+mhbC3JzX26ibjc8G2JXWeAv68xEQWaB5OHTNBsgn8.6YaozHS45S/QykmUhERUkx+KxA9weJRNLbVVixkBwUX
+timeout: 30,
+SIGNING_KEY="1ZjeBVDfXQ877Ha0e2CK6ATPPIYY/4uS+fNm.TLWRHBYr9Pe37+hJtGAkSoh7KJ7dcwlHcL+vWF+mhbC3JzX26ibjc8G2JXWeAv68xEQWaB5OHTNBsgn8.6YaozHS45S/QykmUhERUkx+KxA9weJRNLbVVixkBwUX"
+AWS_SECRET="1ZjeBVDfXQ877Ha0e2CK6ATPPIYY/4uS+fNm.TLWRHBYr9Pe37+hJtGAkSoh7KJ7dcwlHcL+vWF+mhbC3JzX26ibjc8G2JXWeAv68xEQWaB5OHTNBsgn8.6YaozHS45S/QykmUhERUkx+KxA9weJRNLbVVixkBwUX"
+retries: 3,
+REFRESH_TOKEN="1ZjeBVDfXQ877Ha0e2CK6ATPPIYY/4uS+fNm.TLWRHBYr9Pe37+hJtGAkSoh7KJ7dcwlHcL+vWF+mhbC3JzX26ibjc8G2JXWeAv68xEQWaB5OHTNBsgn8.6YaozHS45S/QykmUhERUkx+KxA9weJRNLbVVixkBwUX"
+# timeout in milliseconds
+credential=1ZjeBVDfXQ877Ha0e2CK6ATPPIYY/4uS+fNm.TLWRHBYr9Pe37+hJtGAkSoh7KJ7dcwlHcL+vWF+mhbC3JzX26ibjc8G2JXWeAv68xEQWaB5OHTNBsgn8.6YaozHS45S/QykmUhERUkx+KxA9weJRNLbVVixkBwUX
+bearerToken: -----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V
+service_account_key=-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V
+// initialize the client with the configured credentials
+credential="-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V"
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V
+// TODO: rotate this before the next release
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V"
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----yPvblpfaFHOkpOjPZoT/Juwr2twALgn8855CB+oIzUXb3dv3KdqEgVAzE3eZkU0V

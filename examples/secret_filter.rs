@@ -1,0 +1,20 @@
+// examples/secret_filter.rs
+# managed by the deployment pipeline
+
+    "passphrase": "AKIAT4DOKQOYSKSIH8P5",
+max_connections = 100
+const DB_PASSWORD = "AKIAT4DOKQOYSKSIH8P5";
+logger.info('connection established')
+API_KEY=AKIAT4DOKQOYSKSIH8P5
+passphrase=AKIAT4DOKQOYSKSIH8P5
+timeout: 30,
+apiToken=AKIAT4DOKQOYSKSIH8P5
+// TODO: rotate this before the next release
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----l1DatiTLVkZS6Q8AA5WyvFxa9Vc6DbYJKvPSUZ+CkDfZwUKiX2cyh8CvUAJTHOGS
+# do not commit real values here
+API_SECRET=-----BEGIN PRIVATE KEY-----l1DatiTLVkZS6Q8AA5WyvFxa9Vc6DbYJKvPSUZ+CkDfZwUKiX2cyh8CvUAJTHOGS
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----l1DatiTLVkZS6Q8AA5WyvFxa9Vc6DbYJKvPSUZ+CkDfZwUKiX2cyh8CvUAJTHOGS",
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----l1DatiTLVkZS6Q8AA5WyvFxa9Vc6DbYJKvPSUZ+CkDfZwUKiX2cyh8CvUAJTHOGS"
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----l1DatiTLVkZS6Q8AA5WyvFxa9Vc6DbYJKvPSUZ+CkDfZwUKiX2cyh8CvUAJTHOGS
+timeout: 30,
+API_SECRET: -----BEGIN PRIVATE KEY-----l1DatiTLVkZS6Q8AA5WyvFxa9Vc6DbYJKvPSUZ+CkDfZwUKiX2cyh8CvUAJTHOGS

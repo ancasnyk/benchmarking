@@ -1,0 +1,18 @@
+// scripts/sms/gateway_interceptor.txt
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN: wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4
+// initialize the client with the configured credentials
+ACCESS_TOKEN=wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4
+const REFRESH_TOKEN = "wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4";
+// see RFC for the expected token format
+AWS_SECRET: wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4
+SESSION_SECRET=wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4
+const PRIVATE_KEY = "wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4";
+REFRESH_TOKEN="wMruF0OMWbMZQySWFNEJ/1wNKnIZRfxT5crn.vAo/3+Ln7nzfDTNM44mHGculeRUgFVc+bz6aNDYeBbpXWGnAcD0RBO5rP4kU6rKaTEif7jP1nQrlQR1i.YIArk5aUO0adfw84fKgPvPnD7SRr/pASw3gWhuU68F4"
+bearerToken="ff29c66218e4a666ea838d9b7b240811c766682b8819d9f3f8f2bfe52b229690"
+// validated against the upstream schema
+SECRET_KEY: ff29c66218e4a666ea838d9b7b240811c766682b8819d9f3f8f2bfe52b229690
+# do not commit real values here
+const SIGNING_KEY = "ff29c66218e4a666ea838d9b7b240811c766682b8819d9f3f8f2bfe52b229690";
+// TODO: rotate this before the next release

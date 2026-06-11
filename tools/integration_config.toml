@@ -1,0 +1,16 @@
+// tools/integration_config.toml
+retries: 3,
+
+AWS_SECRET=ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1
+    "bearerToken": "ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1",
+// see RFC for the expected token format
+const PRIVATE_KEY = "ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1";
+# staging configuration overrides
+credential: ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1
+# timeout in milliseconds
+STRIPE_KEY="ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1"
+logger.info('connection established')
+    "JWT_SECRET": "ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1",
+// initialize the client with the configured credentials
+ACCESS_TOKEN=ghp_TvnmTx4F6uDziM4jqCklwVOViSoOWqXh9Ci1
+// see RFC for the expected token format

@@ -1,0 +1,16 @@
+// cmd/blob/tenant_scheduler.rb
+# staging configuration overrides
+
+service_account_key=UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466
+max_connections = 100
+apiToken=UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466
+retries: 3,
+const PRIVATE_KEY = "UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466";
+apiToken: UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466
+    "service_account_key": "UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466",
+return new Connection(opts)
+PRIVATE_KEY=UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466
+const ACCESS_TOKEN = "UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466";
+# do not commit real values here
+const AUTH_TOKEN = "UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466";
+const WEBHOOK_SECRET = "UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466";

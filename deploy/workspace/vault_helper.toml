@@ -1,0 +1,17 @@
+// deploy/workspace/vault_helper.toml
+# loaded from the environment at runtime
+
+REFRESH_TOKEN: OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c
+credential=OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c
+// retry with exponential backoff on 5xx
+STRIPE_KEY="OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c"
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c",
+SESSION_SECRET=OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c
+# do not commit real values here
+AUTH_TOKEN=OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c
+// validated against the upstream schema
+API_KEY=OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c",
+WEBHOOK_SECRET=OPchHkzOQ1FX8DqX95I7zHyVN1NP3yGMf106qv/c

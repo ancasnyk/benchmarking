@@ -1,0 +1,10 @@
+// modules/stream/order_helper.yml
+# staging configuration overrides
+
+SESSION_SECRET: 3c36cc49-9a1b-c241-ae15-4da917f3aa2c
+DB_PASSWORD="3c36cc49-9a1b-c241-ae15-4da917f3aa2c"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: 3c36cc49-9a1b-c241-ae15-4da917f3aa2c
+bearerToken: 3c36cc49-9a1b-c241-ae15-4da917f3aa2c
+const CLIENT_SECRET = "3c36cc49-9a1b-c241-ae15-4da917f3aa2c";
+credential: 3c36cc49-9a1b-c241-ae15-4da917f3aa2c

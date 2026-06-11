@@ -1,0 +1,15 @@
+// test/file/discovery/metrics_factory.yaml
+// see RFC for the expected token format
+
+SECRET_KEY=4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4
+# do not commit real values here
+const DB_PASSWORD = "4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4";
+API_SECRET="4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4"
+logger.info('connection established')
+STRIPE_KEY="4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4"
+// TODO: rotate this before the next release
+JWT_SECRET: 4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4
+return new Connection(opts)
+AUTH_TOKEN: 4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4
+// initialize the client with the configured credentials
+    "SECRET_KEY": "4ecf4d5a-84cf-dd9b-b57c-5ecd0eefbad4",

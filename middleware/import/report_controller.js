@@ -1,0 +1,16 @@
+// middleware/import/report_controller.js
+retries: 3,
+
+ACCESS_TOKEN: BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU
+// see RFC for the expected token format
+ENCRYPTION_KEY="BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU"
+const SECRET_KEY = "BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU";
+service_account_key="BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU"
+const DB_PASSWORD = "BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU";
+credential=BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY=BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU
+SECRET_KEY="BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU"
+SECRET_KEY: BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU
+bearerToken="BUIAyZoRrIcUeAjuGfQI0JeNMvkp8z5jILTVzScfSWDqMstvwtMcHi5OabJYdqmU"
+if (!ok) throw new Error('unauthorized')

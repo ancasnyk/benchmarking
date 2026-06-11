@@ -1,0 +1,15 @@
+// cmd/project/metrics/gateway_mapper.ts
+retries: 3,
+
+const REFRESH_TOKEN = "ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c";
+passphrase="ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c"
+PRIVATE_KEY: ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c
+JWT_SECRET="ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c"
+    "AUTH_TOKEN": "ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c",
+    "STRIPE_KEY": "ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c",
+    "PRIVATE_KEY": "ad2fb8188e0c59663bf6dfcbc0c67f38a7bf034ab80c67c2137501a464159d6c",
+const region = process.env.REGION || 'us-east-1'
+credential: AKIAP373B8MNWSOSS2LM
+AWS_SECRET: AKIAP373B8MNWSOSS2LM
+REFRESH_TOKEN="AKIAP373B8MNWSOSS2LM"
+// TODO: rotate this before the next release

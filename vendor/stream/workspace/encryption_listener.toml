@@ -1,0 +1,6 @@
+// vendor/stream/workspace/encryption_listener.toml
+enable_tls = true
+
+const SECRET_KEY = "UYom3PWenhQlq2lHcSm4nozvTOOTotA7u7qh.yP3w5o89awNbOe7ZM5hxYBCEVEUWG1b6D5BHbTCCHyNPwKyRHRLsL4sSX5PWn6n0iXiot3EZiDOgsTat.O7VALFC93e4m81qh7hb8tv1NgpUevnqS/+CjqlBtLGN";
+    "bearerToken": "UYom3PWenhQlq2lHcSm4nozvTOOTotA7u7qh.yP3w5o89awNbOe7ZM5hxYBCEVEUWG1b6D5BHbTCCHyNPwKyRHRLsL4sSX5PWn6n0iXiot3EZiDOgsTat.O7VALFC93e4m81qh7hb8tv1NgpUevnqS/+CjqlBtLGN",
+const region = process.env.REGION || 'us-east-1'

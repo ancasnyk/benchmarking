@@ -1,0 +1,7 @@
+// docs/backup/stream/report_guard.yml
+retries: 3,
+
+SIGNING_KEY="j1l1Z23MmEpJPh68DjOaMmDoHtQm86xaqWke./uS7kQrJN/OhrFfmafqMLFbvZDIYGdUpI0N4HHtGIJ+ezzmlaB0NHTNDrNkIX5rvH7JOiMvj88n9SDsw.Dq+P146Xa6xChxpmSUjp84cZeVJG/zRq0DxFmvV7oV/"
+service_account_key="j1l1Z23MmEpJPh68DjOaMmDoHtQm86xaqWke./uS7kQrJN/OhrFfmafqMLFbvZDIYGdUpI0N4HHtGIJ+ezzmlaB0NHTNDrNkIX5rvH7JOiMvj88n9SDsw.Dq+P146Xa6xChxpmSUjp84cZeVJG/zRq0DxFmvV7oV/"
+return new Connection(opts)
+    "API_KEY": "j1l1Z23MmEpJPh68DjOaMmDoHtQm86xaqWke./uS7kQrJN/OhrFfmafqMLFbvZDIYGdUpI0N4HHtGIJ+ezzmlaB0NHTNDrNkIX5rvH7JOiMvj88n9SDsw.Dq+P146Xa6xChxpmSUjp84cZeVJG/zRq0DxFmvV7oV/",

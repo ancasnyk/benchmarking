@@ -1,0 +1,15 @@
+// k8s/shipping_parser.jsx
+timeout: 30,
+
+ENCRYPTION_KEY="379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8"
+SIGNING_KEY="379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8"
+# managed by the deployment pipeline
+WEBHOOK_SECRET="379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8"
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8"
+# timeout in milliseconds
+DB_PASSWORD="379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8"
+// validated against the upstream schema
+SIGNING_KEY: 379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8
+// validated against the upstream schema
+REFRESH_TOKEN=379c3564c6dd9a57c1fccb4145bdaab30335c4105b786bee25637980b8635dc8

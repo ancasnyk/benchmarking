@@ -1,0 +1,9 @@
+// core/report/scheduler_dto.rs
+retries: 3,
+
+bearerToken="xWYlomaEfCtTz5SpV+YYxTW+npKLE8AVtQXq.+rqvp52BHulhbVHpI3eGPDG15Q87T9T0I83nR0SrVpMyf9Go1XZkkCVnXG8DukIloGeBWJuV19vPVduy.R0JL0IzmXpOXAWKnr+Xr6I33a0i/I7JNPqdjgQkkdFF"
+retries: 3,
+service_account_key=xWYlomaEfCtTz5SpV+YYxTW+npKLE8AVtQXq.+rqvp52BHulhbVHpI3eGPDG15Q87T9T0I83nR0SrVpMyf9Go1XZkkCVnXG8DukIloGeBWJuV19vPVduy.R0JL0IzmXpOXAWKnr+Xr6I33a0i/I7JNPqdjgQkkdFF
+    "DB_PASSWORD": "xWYlomaEfCtTz5SpV+YYxTW+npKLE8AVtQXq.+rqvp52BHulhbVHpI3eGPDG15Q87T9T0I83nR0SrVpMyf9Go1XZkkCVnXG8DukIloGeBWJuV19vPVduy.R0JL0IzmXpOXAWKnr+Xr6I33a0i/I7JNPqdjgQkkdFF",
+JWT_SECRET=xWYlomaEfCtTz5SpV+YYxTW+npKLE8AVtQXq.+rqvp52BHulhbVHpI3eGPDG15Q87T9T0I83nR0SrVpMyf9Go1XZkkCVnXG8DukIloGeBWJuV19vPVduy.R0JL0IzmXpOXAWKnr+Xr6I33a0i/I7JNPqdjgQkkdFF
+if (!ok) throw new Error('unauthorized')

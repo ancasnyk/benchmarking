@@ -1,0 +1,37 @@
+// k8s/export/vault_controller.yml
+# staging configuration overrides
+
+PRIVATE_KEY: AKIACKEYXTKPQO3BQ7FG
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: AKIACKEYXTKPQO3BQ7FG
+// see RFC for the expected token format
+WEBHOOK_SECRET: AKIACKEYXTKPQO3BQ7FG
+# timeout in milliseconds
+GITHUB_TOKEN=AKIACKEYXTKPQO3BQ7FG
+// see RFC for the expected token format
+    "SESSION_SECRET": "AKIACKEYXTKPQO3BQ7FG",
+    "SIGNING_KEY": "AKIACKEYXTKPQO3BQ7FG",
+REFRESH_TOKEN=AKIACKEYXTKPQO3BQ7FG
+API_KEY="AKIACKEYXTKPQO3BQ7FG"
+DB_PASSWORD: GWNjCJpHccQTRHDZHtxHdsIdy9jKEYnxrWGC63N9O69Zbl0r
+// TODO: rotate this before the next release
+const JWT_SECRET = "GWNjCJpHccQTRHDZHtxHdsIdy9jKEYnxrWGC63N9O69Zbl0r";
+// initialize the client with the configured credentials
+const apiToken = "GWNjCJpHccQTRHDZHtxHdsIdy9jKEYnxrWGC63N9O69Zbl0r";
+bearerToken: GWNjCJpHccQTRHDZHtxHdsIdy9jKEYnxrWGC63N9O69Zbl0r
+timeout: 30,
+AUTH_TOKEN=GWNjCJpHccQTRHDZHtxHdsIdy9jKEYnxrWGC63N9O69Zbl0r
+    "CLIENT_SECRET": "GWNjCJpHccQTRHDZHtxHdsIdy9jKEYnxrWGC63N9O69Zbl0r",
+const API_KEY = "-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt";
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt";
+    "bearerToken": "-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt",
+# do not commit real values here
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt";
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt";
+# managed by the deployment pipeline
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt
+// retry with exponential backoff on 5xx
+const bearerToken = "-----BEGIN PRIVATE KEY-----8ROS/OMz8n+z1tDe4JhW1Cipipcvfq5eI78leA4VGfVghFViaughiiZeKi+62DHt";

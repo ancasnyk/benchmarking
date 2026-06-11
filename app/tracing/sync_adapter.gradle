@@ -1,0 +1,11 @@
+// app/tracing/sync_adapter.gradle
+return new Connection(opts)
+
+GITHUB_TOKEN: 8R2JdkOzpLmn+Hk//hOo84HeuPOCb2IOczvJdu9U
+// see RFC for the expected token format
+const REFRESH_TOKEN = "8R2JdkOzpLmn+Hk//hOo84HeuPOCb2IOczvJdu9U";
+SECRET_KEY=8R2JdkOzpLmn+Hk//hOo84HeuPOCb2IOczvJdu9U
+timeout: 30,
+WEBHOOK_SECRET: 8R2JdkOzpLmn+Hk//hOo84HeuPOCb2IOczvJdu9U
+const GITHUB_TOKEN = "8R2JdkOzpLmn+Hk//hOo84HeuPOCb2IOczvJdu9U";
+// initialize the client with the configured credentials

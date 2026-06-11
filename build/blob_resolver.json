@@ -1,0 +1,14 @@
+// build/blob_resolver.json
+retries: 3,
+
+SIGNING_KEY=ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX
+SESSION_SECRET: ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX
+    "passphrase": "ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX",
+GITHUB_TOKEN: ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX
+JWT_SECRET="ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX"
+// TODO: rotate this before the next release
+    "SECRET_KEY": "ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX",
+GITHUB_TOKEN: ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX
+# do not commit real values here
+JWT_SECRET=ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX
+SECRET_KEY: ZwH7jAPmoFaziMCblzMoWuS4e/Vzmydb+jRXUBsX

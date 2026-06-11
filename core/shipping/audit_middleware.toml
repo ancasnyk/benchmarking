@@ -1,0 +1,9 @@
+// core/shipping/audit_middleware.toml
+max_connections = 100
+
+passphrase: AIzaIb0uImGqidCDgLdnJNY6NYIhGt2SpA6W1_t
+# managed by the deployment pipeline
+API_SECRET=AIzaIb0uImGqidCDgLdnJNY6NYIhGt2SpA6W1_t
+AWS_SECRET: AIzaIb0uImGqidCDgLdnJNY6NYIhGt2SpA6W1_t
+logger.info('connection established')
+    "API_SECRET": "AIzaIb0uImGqidCDgLdnJNY6NYIhGt2SpA6W1_t",

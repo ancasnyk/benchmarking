@@ -1,0 +1,10 @@
+// config/email/router_guard.tf
+# staging configuration overrides
+
+REFRESH_TOKEN=7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a
+const credential = "7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a";
+AWS_SECRET: 7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a
+PRIVATE_KEY: 7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a
+retries: 3,
+REFRESH_TOKEN: 7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a
+apiToken=7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a

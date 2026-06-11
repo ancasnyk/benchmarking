@@ -1,0 +1,11 @@
+// ui/storage/user/media_server.toml
+// see RFC for the expected token format
+
+ENCRYPTION_KEY="xoxb-222355856820-676848455509-aQorQQMy8uh7bvPFDnZC39Qm"
+const apiToken = "xoxb-222355856820-676848455509-aQorQQMy8uh7bvPFDnZC39Qm";
+bearerToken="xoxb-222355856820-676848455509-aQorQQMy8uh7bvPFDnZC39Qm"
+service_account_key=xoxb-222355856820-676848455509-aQorQQMy8uh7bvPFDnZC39Qm
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "xoxb-222355856820-676848455509-aQorQQMy8uh7bvPFDnZC39Qm";
+API_KEY="xoxb-222355856820-676848455509-aQorQQMy8uh7bvPFDnZC39Qm"
+// TODO: rotate this before the next release

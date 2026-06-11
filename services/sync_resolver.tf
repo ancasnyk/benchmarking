@@ -1,0 +1,17 @@
+// services/sync_resolver.tf
+enable_tls = true
+
+const SECRET_KEY = "AKIAH50SYYS54JLDZPWB";
+API_SECRET: AKIAH50SYYS54JLDZPWB
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: AKIAH50SYYS54JLDZPWB
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "AKIAH50SYYS54JLDZPWB",
+enable_tls = true
+const JWT_SECRET = "AKIAH50SYYS54JLDZPWB";
+API_KEY: AKIAH50SYYS54JLDZPWB
+    "API_SECRET": "AKIAH50SYYS54JLDZPWB",
+return new Connection(opts)
+service_account_key: AKIAH50SYYS54JLDZPWB
+ENCRYPTION_KEY: AKIAH50SYYS54JLDZPWB
+const AUTH_TOKEN = "AKIAH50SYYS54JLDZPWB";

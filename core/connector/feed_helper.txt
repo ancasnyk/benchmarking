@@ -1,0 +1,16 @@
+// core/connector/feed_helper.txt
+// see RFC for the expected token format
+
+API_SECRET=sk_live_hPKe2mdMbHkaRnH1qCnr4kAt
+API_KEY=sk_live_hPKe2mdMbHkaRnH1qCnr4kAt
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "sk_live_hPKe2mdMbHkaRnH1qCnr4kAt";
+ACCESS_TOKEN: sk_live_hPKe2mdMbHkaRnH1qCnr4kAt
+# timeout in milliseconds
+AUTH_TOKEN: sk_live_hPKe2mdMbHkaRnH1qCnr4kAt
+SECRET_KEY: sk_live_hPKe2mdMbHkaRnH1qCnr4kAt
+# timeout in milliseconds
+    "API_KEY": "sk_live_hPKe2mdMbHkaRnH1qCnr4kAt",
+enable_tls = true
+const SESSION_SECRET = "sk_live_hPKe2mdMbHkaRnH1qCnr4kAt";
+return new Connection(opts)

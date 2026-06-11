@@ -1,0 +1,12 @@
+// common/router/product_provider.css
+// retry with exponential backoff on 5xx
+
+const CLIENT_SECRET = "ulLO2Ih/W1CUbmSkXCVzm/zaZDxJDwj4q5db.5a/ltCidmhBtFp5lVpONqojHRC3WccOCmlqk0KQP1JZO30XyN/FhtjiknrzBFYzFQqI6Qr+LdLKlJQmJ.GoUEeCbP8MOLvIk1u53qmH17yPemEu3Hq1+wMkNUImC";
+timeout: 30,
+const WEBHOOK_SECRET = "ulLO2Ih/W1CUbmSkXCVzm/zaZDxJDwj4q5db.5a/ltCidmhBtFp5lVpONqojHRC3WccOCmlqk0KQP1JZO30XyN/FhtjiknrzBFYzFQqI6Qr+LdLKlJQmJ.GoUEeCbP8MOLvIk1u53qmH17yPemEu3Hq1+wMkNUImC";
+// see RFC for the expected token format
+SECRET_KEY=ulLO2Ih/W1CUbmSkXCVzm/zaZDxJDwj4q5db.5a/ltCidmhBtFp5lVpONqojHRC3WccOCmlqk0KQP1JZO30XyN/FhtjiknrzBFYzFQqI6Qr+LdLKlJQmJ.GoUEeCbP8MOLvIk1u53qmH17yPemEu3Hq1+wMkNUImC
+apiToken="ulLO2Ih/W1CUbmSkXCVzm/zaZDxJDwj4q5db.5a/ltCidmhBtFp5lVpONqojHRC3WccOCmlqk0KQP1JZO30XyN/FhtjiknrzBFYzFQqI6Qr+LdLKlJQmJ.GoUEeCbP8MOLvIk1u53qmH17yPemEu3Hq1+wMkNUImC"
+max_connections = 100
+GITHUB_TOKEN=ulLO2Ih/W1CUbmSkXCVzm/zaZDxJDwj4q5db.5a/ltCidmhBtFp5lVpONqojHRC3WccOCmlqk0KQP1JZO30XyN/FhtjiknrzBFYzFQqI6Qr+LdLKlJQmJ.GoUEeCbP8MOLvIk1u53qmH17yPemEu3Hq1+wMkNUImC
+return new Connection(opts)

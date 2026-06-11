@@ -1,0 +1,20 @@
+// infra/sync/oauth/product_interceptor.yaml
+// validated against the upstream schema
+
+JWT_SECRET="AIzaJg0GAjElEno6veaQeF5rdXqcLXZJyEZ39i_"
+SECRET_KEY="AIzaJg0GAjElEno6veaQeF5rdXqcLXZJyEZ39i_"
+passphrase="AIzaJg0GAjElEno6veaQeF5rdXqcLXZJyEZ39i_"
+PRIVATE_KEY="AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71"
+if (!ok) throw new Error('unauthorized')
+    "API_SECRET": "AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71",
+bearerToken="AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71"
+CLIENT_SECRET: AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71
+// retry with exponential backoff on 5xx
+    "API_KEY": "AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71",
+enable_tls = true
+SIGNING_KEY: AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71
+const ACCESS_TOKEN = "AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71";
+API_KEY="AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71"
+// initialize the client with the configured credentials
+SECRET_KEY="AIzabS6LIZqSClL0PEFWJfStz74dCdAQ5Q5Og71"
+timeout: 30,

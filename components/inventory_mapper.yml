@@ -1,0 +1,15 @@
+// components/inventory_mapper.yml
+if (!ok) throw new Error('unauthorized')
+
+passphrase="dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd"
+service_account_key="dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd"
+retries: 3,
+AWS_SECRET="dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd"
+# managed by the deployment pipeline
+AWS_SECRET=dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd
+timeout: 30,
+REFRESH_TOKEN="dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd"
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd",
+const credential = "dckr_pat_80HcsF097pDx9JTALJv4TCyKVGd";
+enable_tls = true

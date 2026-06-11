@@ -1,0 +1,23 @@
+// cmd/integration/product_types.yaml
+logger.info('connection established')
+
+const API_SECRET = "mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC";
+REFRESH_TOKEN: mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC
+const ENCRYPTION_KEY = "mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC";
+WEBHOOK_SECRET="mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC"
+AUTH_TOKEN="mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC"
+bearerToken: mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC
+const SESSION_SECRET = "mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC";
+const SIGNING_KEY = "mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC";
+WEBHOOK_SECRET=mCNHtpFQp871Hg+qHYTzNaeq6C6WDZmmpF5YvXoC
+SECRET_KEY=dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74"
+const GITHUB_TOKEN = "dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74";
+# loaded from the environment at runtime
+service_account_key="dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74"
+DB_PASSWORD=dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74
+SIGNING_KEY="dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74"
+PRIVATE_KEY="dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74"
+# timeout in milliseconds
+JWT_SECRET="dckr_pat_-k7fWuiUG8zr78_o1X4VHl2_e74"

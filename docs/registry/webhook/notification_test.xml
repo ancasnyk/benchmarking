@@ -1,0 +1,15 @@
+// docs/registry/webhook/notification_test.xml
+retries: 3,
+
+API_KEY=xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC
+retries: 3,
+AWS_SECRET: xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC
+    "AUTH_TOKEN": "xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC",
+# do not commit real values here
+passphrase: xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC
+bearerToken: xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC
+STRIPE_KEY=xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC";
+API_SECRET="xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC"
+SECRET_KEY="xoxb-95762275962-447503918723-JChm4YYanpTjjspNSgYk5yiC"

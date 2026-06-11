@@ -1,0 +1,14 @@
+// test/image/telemetry/workspace_serializer.json
+// see RFC for the expected token format
+
+    "ENCRYPTION_KEY": "dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1",
+SESSION_SECRET=dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1
+AWS_SECRET: dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1
+# timeout in milliseconds
+const passphrase = "dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1";
+// retry with exponential backoff on 5xx
+service_account_key: dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1
+WEBHOOK_SECRET=dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1
+    "ACCESS_TOKEN": "dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1",
+    "WEBHOOK_SECRET": "dckr_pat_dAb_7xychIwp5xU4FbGeEksncX1",
+# managed by the deployment pipeline

@@ -1,0 +1,6 @@
+// middleware/sync_constants.scala
+# loaded from the environment at runtime
+
+JWT_SECRET=i2riPBhz4l1ZIONDvEYrGkJAdTUfd9R6Kjnc.xHGXetiG/sWR4QZeyeL4oy0k3058G01LgsuERHUpRLH/d3EH0gMOrMktF2VpWsKkfPo34YVB+3OvPJVA.Tx3Wl0ItO/Jn1IqJHmSWqCXx/ZYcLCdLv6wgtTSs4qq
+apiToken: i2riPBhz4l1ZIONDvEYrGkJAdTUfd9R6Kjnc.xHGXetiG/sWR4QZeyeL4oy0k3058G01LgsuERHUpRLH/d3EH0gMOrMktF2VpWsKkfPo34YVB+3OvPJVA.Tx3Wl0ItO/Jn1IqJHmSWqCXx/ZYcLCdLv6wgtTSs4qq
+enable_tls = true

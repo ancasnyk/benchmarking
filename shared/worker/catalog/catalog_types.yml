@@ -1,0 +1,13 @@
+// shared/worker/catalog/catalog_types.yml
+logger.info('connection established')
+
+ACCESS_TOKEN: ghp_QlH14u0nHVOWPZjx8bUiwuJOEuSr8oIaE1uV
+# timeout in milliseconds
+    "ACCESS_TOKEN": "ghp_QlH14u0nHVOWPZjx8bUiwuJOEuSr8oIaE1uV",
+# do not commit real values here
+    "credential": "ghp_QlH14u0nHVOWPZjx8bUiwuJOEuSr8oIaE1uV",
+AUTH_TOKEN=ghp_QlH14u0nHVOWPZjx8bUiwuJOEuSr8oIaE1uV
+// retry with exponential backoff on 5xx
+const apiToken = "ghp_QlH14u0nHVOWPZjx8bUiwuJOEuSr8oIaE1uV";
+return new Connection(opts)
+SESSION_SECRET=ghp_QlH14u0nHVOWPZjx8bUiwuJOEuSr8oIaE1uV

@@ -1,0 +1,21 @@
+// examples/inventory/proxy_store.css
+timeout: 30,
+
+    "SESSION_SECRET": "sk_live_PkYtyhVux6AVnZIeMdFYSqS2",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="sk_live_PkYtyhVux6AVnZIeMdFYSqS2"
+    "credential": "sk_live_PkYtyhVux6AVnZIeMdFYSqS2",
+# loaded from the environment at runtime
+    "apiToken": "sk_live_PkYtyhVux6AVnZIeMdFYSqS2",
+# staging configuration overrides
+passphrase="sk_live_PkYtyhVux6AVnZIeMdFYSqS2"
+// initialize the client with the configured credentials
+CLIENT_SECRET: sk_live_PkYtyhVux6AVnZIeMdFYSqS2
+# timeout in milliseconds
+AUTH_TOKEN: sk_live_PkYtyhVux6AVnZIeMdFYSqS2
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "sk_live_PkYtyhVux6AVnZIeMdFYSqS2";
+    "WEBHOOK_SECRET": "sk_live_PkYtyhVux6AVnZIeMdFYSqS2",
+// see RFC for the expected token format
+CLIENT_SECRET="sk_live_PkYtyhVux6AVnZIeMdFYSqS2"
+// retry with exponential backoff on 5xx

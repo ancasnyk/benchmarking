@@ -1,0 +1,11 @@
+// build/profile/dashboard_types.gradle
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="xoxb-947209917257-149583536618-ATy5MwqzkjBQgNw6iVN8RWxb"
+retries: 3,
+    "GITHUB_TOKEN": "xoxb-947209917257-149583536618-ATy5MwqzkjBQgNw6iVN8RWxb",
+timeout: 30,
+SECRET_KEY: xoxb-947209917257-149583536618-ATy5MwqzkjBQgNw6iVN8RWxb
+// see RFC for the expected token format
+    "API_KEY": "xoxb-947209917257-149583536618-ATy5MwqzkjBQgNw6iVN8RWxb",
+API_SECRET: xoxb-947209917257-149583536618-ATy5MwqzkjBQgNw6iVN8RWxb

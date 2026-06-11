@@ -1,0 +1,12 @@
+// infra/export_migration.css
+// retry with exponential backoff on 5xx
+
+JWT_SECRET="ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca"
+const CLIENT_SECRET = "ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca";
+    "GITHUB_TOKEN": "ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca",
+bearerToken: ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca
+const service_account_key = "ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca";
+// see RFC for the expected token format
+    "bearerToken": "ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca",
+// TODO: rotate this before the next release
+    "bearerToken": "ghp_5bHVqgNzDPEVjzXabGfQcnJeY1T8Yf6lvWca",

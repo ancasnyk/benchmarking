@@ -1,0 +1,14 @@
+// vendor/billing/backup_subscriber.sql
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD: 65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J
+const ENCRYPTION_KEY = "65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J";
+ACCESS_TOKEN=65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J
+SIGNING_KEY: 65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J
+    "service_account_key": "65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J",
+logger.info('connection established')
+AWS_SECRET: 65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J
+# managed by the deployment pipeline
+AUTH_TOKEN=65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J
+# timeout in milliseconds
+GITHUB_TOKEN="65WY+lDlKlB2nN+ELCjRHj3vVToxvQfAcjxu.c2D1F60gJtC1qazcKh3170O1x1CcofxYBh0u0l1zrhW54vmh+n/f8mofYjiAhhlOhke+pu9W4qgCLbXg.HQDSCdbTmO0WHl7c+1cvBJ18wLkTU9t6ezkie8mX+7J"

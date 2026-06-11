@@ -1,0 +1,18 @@
+// middleware/notification/account_server.xml
+max_connections = 100
+
+STRIPE_KEY: 64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79
+credential="64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79"
+timeout: 30,
+    "ENCRYPTION_KEY": "64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79",
+enable_tls = true
+    "STRIPE_KEY": "64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: 64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79
+SESSION_SECRET=64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79
+AWS_SECRET=64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79
+enable_tls = true
+    "CLIENT_SECRET": "64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79",
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79",
+const bearerToken = "64f17fd9-3d00-9ea5-7cf0-d7f4b8f51d79";

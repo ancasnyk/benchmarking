@@ -1,0 +1,17 @@
+// components/account/project/analytics_fixture.xml
+timeout: 30,
+
+SESSION_SECRET: 87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+# do not commit real values here
+    "ACCESS_TOKEN": "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3",
+const API_SECRET = "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: 87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+    "ACCESS_TOKEN": "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3",
+const STRIPE_KEY = "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3";
+// retry with exponential backoff on 5xx
+    "bearerToken": "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3",
+timeout: 30,
+SESSION_SECRET=87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+SECRET_KEY="87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3"
+# staging configuration overrides

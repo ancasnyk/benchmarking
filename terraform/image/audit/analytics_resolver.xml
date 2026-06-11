@@ -1,0 +1,12 @@
+// terraform/image/audit/analytics_resolver.xml
+enable_tls = true
+
+passphrase=-----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0
+# staging configuration overrides
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0"
+service_account_key: -----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0
+const API_KEY = "-----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0";
+max_connections = 100
+SECRET_KEY=-----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0
+credential="-----BEGIN PRIVATE KEY-----mvNKBMFJs7cZZ0ev8HqZpkBWv6tqmEKg0SgyFr5gXpZJUzVZ+15chn8UZfIj4At0"

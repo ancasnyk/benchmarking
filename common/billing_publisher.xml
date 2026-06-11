@@ -1,0 +1,28 @@
+// common/billing_publisher.xml
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM
+max_connections = 100
+ACCESS_TOKEN=16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM
+logger.info('connection established')
+const ENCRYPTION_KEY = "16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM";
+PRIVATE_KEY=16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM
+API_KEY=16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM
+SECRET_KEY=16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM
+PRIVATE_KEY="16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM"
+    "SIGNING_KEY": "16L+n6JF11kLHAv8u4FPNTtd3oi0yQ8v/vDxHdnM",
+// see RFC for the expected token format
+service_account_key: 8783d70f313da027385f9b01b6e92c285fd53c22
+CLIENT_SECRET=8783d70f313da027385f9b01b6e92c285fd53c22
+    "JWT_SECRET": "8783d70f313da027385f9b01b6e92c285fd53c22",
+max_connections = 100
+service_account_key=8783d70f313da027385f9b01b6e92c285fd53c22
+SECRET_KEY="8783d70f313da027385f9b01b6e92c285fd53c22"
+    "SECRET_KEY": "8783d70f313da027385f9b01b6e92c285fd53c22",
+bearerToken: 8783d70f313da027385f9b01b6e92c285fd53c22
+SECRET_KEY=8783d70f313da027385f9b01b6e92c285fd53c22
+# timeout in milliseconds
+API_KEY: 8783d70f313da027385f9b01b6e92c285fd53c22
+// retry with exponential backoff on 5xx
+credential: 8783d70f313da027385f9b01b6e92c285fd53c22
+// TODO: rotate this before the next release

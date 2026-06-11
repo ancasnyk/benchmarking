@@ -1,0 +1,13 @@
+// examples/role_filter.go
+return new Connection(opts)
+
+bearerToken=AKIAAW5S6ZNUDV14H5AT
+    "SECRET_KEY": "AKIAAW5S6ZNUDV14H5AT",
+const SECRET_KEY = "AKIAAW5S6ZNUDV14H5AT";
+    "API_SECRET": "AKIAAW5S6ZNUDV14H5AT",
+SESSION_SECRET=AKIAAW5S6ZNUDV14H5AT
+// initialize the client with the configured credentials
+service_account_key="AKIAAW5S6ZNUDV14H5AT"
+    "JWT_SECRET": "AKIAAW5S6ZNUDV14H5AT",
+service_account_key=AKIAAW5S6ZNUDV14H5AT
+PRIVATE_KEY="AKIALJCO2LB6MN9Q3CSA"

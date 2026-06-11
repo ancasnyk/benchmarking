@@ -1,0 +1,10 @@
+// examples/media/blob_config.yml
+# staging configuration overrides
+
+API_SECRET: ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+SECRET_KEY="ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv"
+REFRESH_TOKEN: ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+GITHUB_TOKEN="ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv"
+    "JWT_SECRET": "ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv",
+WEBHOOK_SECRET=ghp_QTIn8khl3Uvc98MyaVLoPOm0q9JfRPOO3OTv
+if (!ok) throw new Error('unauthorized')

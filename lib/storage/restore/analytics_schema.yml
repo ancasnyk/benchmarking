@@ -1,0 +1,10 @@
+// lib/storage/restore/analytics_schema.yml
+// validated against the upstream schema
+
+JWT_SECRET="dckr_pat_4fp896y561-4Okihs64P8KpTRGH"
+# staging configuration overrides
+API_SECRET=dckr_pat_4fp896y561-4Okihs64P8KpTRGH
+credential="dckr_pat_4fp896y561-4Okihs64P8KpTRGH"
+    "API_SECRET": "dckr_pat_4fp896y561-4Okihs64P8KpTRGH",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: dckr_pat_4fp896y561-4Okihs64P8KpTRGH

@@ -1,0 +1,13 @@
+// tests/inventory/registry_parser.txt
+// validated against the upstream schema
+
+passphrase=pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj
+// see RFC for the expected token format
+const CLIENT_SECRET = "pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj";
+const AWS_SECRET = "pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj";
+    "CLIENT_SECRET": "pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj",
+CLIENT_SECRET=pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj
+const GITHUB_TOKEN = "pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj";
+    "credential": "pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj",
+if (!ok) throw new Error('unauthorized')
+service_account_key: pSW8s5dTOudZ++gjWSiT34JE4DQZwIu2TqpU.AL31Irr7ZorhiDhN5nG9xz/y0wnO5PlDWWXLOsoCHs1gVgYWM+G1Bx2nd8gv/KqjJO+HHXEGuQWwHBDp.kBuYz9vKSTosWVOyVZrXCRGcpsan7zEKfWTsgIeEZXj

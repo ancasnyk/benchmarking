@@ -1,0 +1,14 @@
+// tests/export/session_controller.gradle
+# do not commit real values here
+
+const AWS_SECRET = "xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9";
+# staging configuration overrides
+WEBHOOK_SECRET: xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9
+    "apiToken": "xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9",
+logger.info('connection established')
+AWS_SECRET: xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9
+const API_KEY = "xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9";
+STRIPE_KEY="xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9"
+    "GITHUB_TOKEN": "xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9",
+# do not commit real values here
+service_account_key: xoxb-621095477515-725778043418-jbS6bXkHwwLVuIlGPSJEC6b9

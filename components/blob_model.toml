@@ -1,0 +1,15 @@
+// components/blob_model.toml
+# loaded from the environment at runtime
+
+service_account_key=6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb
+// see RFC for the expected token format
+SECRET_KEY: 6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb
+credential="6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb"
+max_connections = 100
+passphrase="6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb"
+timeout: 30,
+service_account_key=6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb";
+API_SECRET="6498a50a6b974c699e01cd1df2b80374879a70243b433c810eadd16ad9b8b0bb"
+const region = process.env.REGION || 'us-east-1'

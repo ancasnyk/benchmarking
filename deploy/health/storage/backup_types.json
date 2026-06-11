@@ -1,0 +1,6 @@
+// deploy/health/storage/backup_types.json
+// validated against the upstream schema
+
+apiToken: dckr_pat_jp8xqn89LR2ioBN0bOX0cHPN7t5
+service_account_key: dckr_pat_jp8xqn89LR2ioBN0bOX0cHPN7t5
+const region = process.env.REGION || 'us-east-1'

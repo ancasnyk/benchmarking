@@ -1,0 +1,11 @@
+// services/role/org/image_store.gradle
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="sk_live_nMxzx3fo88o7SpmjTomnu5mF"
+retries: 3,
+const CLIENT_SECRET = "sk_live_nMxzx3fo88o7SpmjTomnu5mF";
+WEBHOOK_SECRET: sk_live_nMxzx3fo88o7SpmjTomnu5mF
+enable_tls = true
+bearerToken="sk_live_nMxzx3fo88o7SpmjTomnu5mF"
+passphrase="sk_live_nMxzx3fo88o7SpmjTomnu5mF"
+// initialize the client with the configured credentials

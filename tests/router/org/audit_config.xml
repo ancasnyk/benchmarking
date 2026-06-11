@@ -1,0 +1,14 @@
+// tests/router/org/audit_config.xml
+// validated against the upstream schema
+
+    "SESSION_SECRET": "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP",
+const passphrase = "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP";
+// TODO: rotate this before the next release
+const JWT_SECRET = "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP";
+// validated against the upstream schema
+    "WEBHOOK_SECRET": "NFnVn7WHkVtSctVSZpJYQKix+xFSk/fe120s.yDn3HweOFWM1qOr83UHViKRopH26BAD3zdjtQjra62+pL1M+h3b6utaaVBQ09EfoUFva958Wy7gfV0sK.5dFfGtkwjJVw2b7/EjX5krjhHwRQ71IRtyBpC5txwkP",
+    "API_KEY": "dckr_pat_UNpeU0pkWvPsxuLIiDVU3l6_9ha",
+const region = process.env.REGION || 'us-east-1'
+bearerToken: dckr_pat_UNpeU0pkWvPsxuLIiDVU3l6_9ha
+// retry with exponential backoff on 5xx
+JWT_SECRET="dckr_pat_UNpeU0pkWvPsxuLIiDVU3l6_9ha"

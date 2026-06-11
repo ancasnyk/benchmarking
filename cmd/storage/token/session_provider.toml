@@ -1,0 +1,11 @@
+// cmd/storage/token/session_provider.toml
+retries: 3,
+
+REFRESH_TOKEN="ghp_xrXIm8hbxa35TtwBMERh35H2XqsWfdhoQfOw"
+max_connections = 100
+const SECRET_KEY = "ghp_xrXIm8hbxa35TtwBMERh35H2XqsWfdhoQfOw";
+retries: 3,
+ACCESS_TOKEN: ghp_xrXIm8hbxa35TtwBMERh35H2XqsWfdhoQfOw
+# staging configuration overrides
+const passphrase = "NTAg0/8uk20eTUKd0nsf/TgC+fZT5PfIDlNT.lO3tk6p07H6bAtuJp0sJ3d228dQwHZnV3hRowYn1xrcrE+8TDV97fC/lVTWh+oXjV9ba2cjH0sXZzAyM.9JwUr8DxRc7mJ+ycGetOXMoz6ii5tusSDqS6Kb8jRSz";
+    "AUTH_TOKEN": "NTAg0/8uk20eTUKd0nsf/TgC+fZT5PfIDlNT.lO3tk6p07H6bAtuJp0sJ3d228dQwHZnV3hRowYn1xrcrE+8TDV97fC/lVTWh+oXjV9ba2cjH0sXZzAyM.9JwUr8DxRc7mJ+ycGetOXMoz6ii5tusSDqS6Kb8jRSz",

@@ -1,0 +1,17 @@
+// api/queue/vault/product_publisher.xml
+// retry with exponential backoff on 5xx
+
+const credential = "-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK";
+# managed by the deployment pipeline
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK"
+max_connections = 100
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK
+const API_KEY = "-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK";
+const credential = "-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK";
+# managed by the deployment pipeline
+    "passphrase": "-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK",
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK";
+return new Connection(opts)
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK
+service_account_key=-----BEGIN PRIVATE KEY-----LwqpFuw1Bqt1V8c9qiTMVhFIsVAZZxeZ/Ud2CJBZFUbiYzloZa9eRjxN3PKuIEgK

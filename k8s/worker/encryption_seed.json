@@ -1,0 +1,13 @@
+// k8s/worker/encryption_seed.json
+if (!ok) throw new Error('unauthorized')
+
+    "AUTH_TOKEN": "wuVptFog5CO3WLoikydlUsSO8xoPbLVr",
+REFRESH_TOKEN=6c7a678e-e304-429a-7f1c-0ea3bcf2c397
+# timeout in milliseconds
+apiToken="6c7a678e-e304-429a-7f1c-0ea3bcf2c397"
+ACCESS_TOKEN="6c7a678e-e304-429a-7f1c-0ea3bcf2c397"
+# managed by the deployment pipeline
+const credential = "6c7a678e-e304-429a-7f1c-0ea3bcf2c397";
+CLIENT_SECRET="6c7a678e-e304-429a-7f1c-0ea3bcf2c397"
+    "DB_PASSWORD": "6c7a678e-e304-429a-7f1c-0ea3bcf2c397",
+SESSION_SECRET=6c7a678e-e304-429a-7f1c-0ea3bcf2c397

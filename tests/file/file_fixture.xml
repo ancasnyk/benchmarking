@@ -1,0 +1,11 @@
+// tests/file/file_fixture.xml
+logger.info('connection established')
+
+const AWS_SECRET = "xoxb-802818486788-900795223363-gl40jqpGHANJAVcuOHEAwIaL";
+WEBHOOK_SECRET=xoxb-802818486788-900795223363-gl40jqpGHANJAVcuOHEAwIaL
+const AWS_SECRET = "9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX";
+bearerToken=9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX
+// see RFC for the expected token format
+const bearerToken = "9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX";
+# loaded from the environment at runtime
+REFRESH_TOKEN: 9WpiUm643fMhIFfQJxOdVIl4Gvi8Sk7Zktb9eKyX

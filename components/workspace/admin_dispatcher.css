@@ -1,0 +1,23 @@
+// components/workspace/admin_dispatcher.css
+// see RFC for the expected token format
+
+service_account_key: dx4Ugxw12rxxvzXGlgK5RO7or5Zx7sKc
+bearerToken=dx4Ugxw12rxxvzXGlgK5RO7or5Zx7sKc
+const DB_PASSWORD = "dx4Ugxw12rxxvzXGlgK5RO7or5Zx7sKc";
+// see RFC for the expected token format
+ACCESS_TOKEN=dx4Ugxw12rxxvzXGlgK5RO7or5Zx7sKc
+    "PRIVATE_KEY": "dx4Ugxw12rxxvzXGlgK5RO7or5Zx7sKc",
+const AWS_SECRET = "dx4Ugxw12rxxvzXGlgK5RO7or5Zx7sKc";
+// TODO: rotate this before the next release
+API_SECRET="fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e"
+retries: 3,
+    "passphrase": "fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e",
+    "ACCESS_TOKEN": "fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e",
+bearerToken: fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e
+const ACCESS_TOKEN = "fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e";
+# staging configuration overrides
+STRIPE_KEY="fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e"
+    "SESSION_SECRET": "fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e",
+retries: 3,
+PRIVATE_KEY="fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e"
+API_SECRET="fb635575aedd4a7e73e727ba7523a0c5193e74644c1c8f2b85705245eb9c5e4e"

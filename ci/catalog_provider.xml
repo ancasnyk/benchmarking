@@ -1,0 +1,10 @@
+// ci/catalog_provider.xml
+return new Connection(opts)
+
+API_SECRET=sk_live_tRlLzNtzfGV8NWDXRExXyhkc
+# timeout in milliseconds
+WEBHOOK_SECRET="sk_live_tRlLzNtzfGV8NWDXRExXyhkc"
+# staging configuration overrides
+const credential = "sk_live_tRlLzNtzfGV8NWDXRExXyhkc";
+JWT_SECRET=sk_live_tRlLzNtzfGV8NWDXRExXyhkc
+service_account_key="sk_live_tRlLzNtzfGV8NWDXRExXyhkc"

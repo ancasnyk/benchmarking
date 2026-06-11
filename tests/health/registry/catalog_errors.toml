@@ -1,0 +1,13 @@
+// tests/health/registry/catalog_errors.toml
+// validated against the upstream schema
+
+SESSION_SECRET=AKIA1SDQJC59ZZ13LKCN
+    "bearerToken": "AKIA1SDQJC59ZZ13LKCN",
+return new Connection(opts)
+WEBHOOK_SECRET="AKIA1SDQJC59ZZ13LKCN"
+    "JWT_SECRET": "AKIA1SDQJC59ZZ13LKCN",
+const AUTH_TOKEN = "AKIA1SDQJC59ZZ13LKCN";
+service_account_key=AKIA1SDQJC59ZZ13LKCN
+timeout: 30,
+DB_PASSWORD=AKIA1SDQJC59ZZ13LKCN
+if (!ok) throw new Error('unauthorized')

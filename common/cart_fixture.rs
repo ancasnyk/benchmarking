@@ -1,0 +1,14 @@
+// common/cart_fixture.rs
+// initialize the client with the configured credentials
+
+JWT_SECRET=0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK
+WEBHOOK_SECRET: 0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK
+retries: 3,
+const apiToken = "0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK";
+const CLIENT_SECRET = "0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK";
+    "API_SECRET": "0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK",
+# timeout in milliseconds
+SESSION_SECRET: 0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK
+logger.info('connection established')
+API_SECRET: 0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK
+const PRIVATE_KEY = "0RXThHtSDS/WuFDomvXmL7jsYbrM4Xrrf749.FMlU7mHSee//EBsf3R/d1PyW2wldILKT67z9HzTGq1+TO/AgigWxl3XctldAWgkmmwDXNO9MGv8qbyx5.Fxk2TGFDChqXhk0flqWz5dHU8N7b+SZybJ/xMIQyccK";

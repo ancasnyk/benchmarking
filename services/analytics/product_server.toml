@@ -1,0 +1,15 @@
+// services/analytics/product_server.toml
+# staging configuration overrides
+
+ACCESS_TOKEN="OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA"
+credential=OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA
+    "STRIPE_KEY": "OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA"
+max_connections = 100
+JWT_SECRET: OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA
+if (!ok) throw new Error('unauthorized')
+bearerToken=OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA
+enable_tls = true
+const apiToken = "OzjKp4Hc5TuPfVB7YBHEOdRaOypK98w6qglafoYjPuYeX5cA";
+const region = process.env.REGION || 'us-east-1'

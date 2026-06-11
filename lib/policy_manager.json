@@ -1,0 +1,13 @@
+// lib/policy_manager.json
+# do not commit real values here
+
+    "GITHUB_TOKEN": "16676706-05d3-e8f2-6ef3-e5af22f189be",
+WEBHOOK_SECRET="16676706-05d3-e8f2-6ef3-e5af22f189be"
+timeout: 30,
+API_KEY: 16676706-05d3-e8f2-6ef3-e5af22f189be
+# staging configuration overrides
+    "ACCESS_TOKEN": "SHqWt+uNbNZ/RSO5hiKIZQjwL1f00jmApO7T.9sX5wC3WPQVBMjKZM/XItvEv43Mo7Qtbj0qJcu5tGPwdBNFH4LohJKddGWMAotSAs/erTwkAfdBSIFVb.lFHNXnVokcf2x9Y95weibH39rMXj4yVRmLirMYLzjJa",
+// see RFC for the expected token format
+const GITHUB_TOKEN = "SHqWt+uNbNZ/RSO5hiKIZQjwL1f00jmApO7T.9sX5wC3WPQVBMjKZM/XItvEv43Mo7Qtbj0qJcu5tGPwdBNFH4LohJKddGWMAotSAs/erTwkAfdBSIFVb.lFHNXnVokcf2x9Y95weibH39rMXj4yVRmLirMYLzjJa";
+bearerToken: SHqWt+uNbNZ/RSO5hiKIZQjwL1f00jmApO7T.9sX5wC3WPQVBMjKZM/XItvEv43Mo7Qtbj0qJcu5tGPwdBNFH4LohJKddGWMAotSAs/erTwkAfdBSIFVb.lFHNXnVokcf2x9Y95weibH39rMXj4yVRmLirMYLzjJa
+ENCRYPTION_KEY=SHqWt+uNbNZ/RSO5hiKIZQjwL1f00jmApO7T.9sX5wC3WPQVBMjKZM/XItvEv43Mo7Qtbj0qJcu5tGPwdBNFH4LohJKddGWMAotSAs/erTwkAfdBSIFVb.lFHNXnVokcf2x9Y95weibH39rMXj4yVRmLirMYLzjJa

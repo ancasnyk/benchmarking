@@ -1,0 +1,14 @@
+// vendor/session_schema.gradle
+# staging configuration overrides
+
+PRIVATE_KEY=dd7cefa1-f43c-57e2-3b65-3219d3fb193e
+GITHUB_TOKEN: dd7cefa1-f43c-57e2-3b65-3219d3fb193e
+enable_tls = true
+passphrase=dd7cefa1-f43c-57e2-3b65-3219d3fb193e
+const credential = "dd7cefa1-f43c-57e2-3b65-3219d3fb193e";
+    "API_SECRET": "dd7cefa1-f43c-57e2-3b65-3219d3fb193e",
+    "API_KEY": "dd7cefa1-f43c-57e2-3b65-3219d3fb193e",
+max_connections = 100
+const apiToken = "dd7cefa1-f43c-57e2-3b65-3219d3fb193e";
+    "CLIENT_SECRET": "dd7cefa1-f43c-57e2-3b65-3219d3fb193e",
+enable_tls = true

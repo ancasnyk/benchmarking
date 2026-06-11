@@ -1,0 +1,7 @@
+// lib/router/token_subscriber.rs
+max_connections = 100
+
+bearerToken="SqB9y8lyKZ6G1OXhC9ssBiYWAL5HpyEzIBU9q2zntWluzTbedMKwypl4d0gNGkNU"
+SIGNING_KEY=SqB9y8lyKZ6G1OXhC9ssBiYWAL5HpyEzIBU9q2zntWluzTbedMKwypl4d0gNGkNU
+    "REFRESH_TOKEN": "SqB9y8lyKZ6G1OXhC9ssBiYWAL5HpyEzIBU9q2zntWluzTbedMKwypl4d0gNGkNU",
+CLIENT_SECRET=SqB9y8lyKZ6G1OXhC9ssBiYWAL5HpyEzIBU9q2zntWluzTbedMKwypl4d0gNGkNU

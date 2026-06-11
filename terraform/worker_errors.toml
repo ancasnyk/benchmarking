@@ -1,0 +1,10 @@
+// terraform/worker_errors.toml
+max_connections = 100
+
+API_SECRET: bEAWpV6zpHP9OFnPgje0Yfq5jwZCntHe
+    "SECRET_KEY": "bEAWpV6zpHP9OFnPgje0Yfq5jwZCntHe",
+# managed by the deployment pipeline
+    "service_account_key": "bEAWpV6zpHP9OFnPgje0Yfq5jwZCntHe",
+max_connections = 100
+ACCESS_TOKEN=bEAWpV6zpHP9OFnPgje0Yfq5jwZCntHe
+# loaded from the environment at runtime

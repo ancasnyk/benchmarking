@@ -1,0 +1,10 @@
+// handlers/pipeline/worker_dispatcher.scala
+# managed by the deployment pipeline
+
+    "PRIVATE_KEY": "kA5KrVlxsZbeciJoxYzvSp3YyR/IYCgIT7at.tZkSA4LM/30+rskOa5xLMGkUgORRC6PJBblsjdQFYB+OFS7PQ0kjymaDGoKNe3jLNajhzFmzIJLVuYTg.Joowh02hTMmhjUZKwqyzje6x/66ljaH3gPlrFFP83K1",
+    "JWT_SECRET": "kA5KrVlxsZbeciJoxYzvSp3YyR/IYCgIT7at.tZkSA4LM/30+rskOa5xLMGkUgORRC6PJBblsjdQFYB+OFS7PQ0kjymaDGoKNe3jLNajhzFmzIJLVuYTg.Joowh02hTMmhjUZKwqyzje6x/66ljaH3gPlrFFP83K1",
+const WEBHOOK_SECRET = "kA5KrVlxsZbeciJoxYzvSp3YyR/IYCgIT7at.tZkSA4LM/30+rskOa5xLMGkUgORRC6PJBblsjdQFYB+OFS7PQ0kjymaDGoKNe3jLNajhzFmzIJLVuYTg.Joowh02hTMmhjUZKwqyzje6x/66ljaH3gPlrFFP83K1";
+AWS_SECRET: kA5KrVlxsZbeciJoxYzvSp3YyR/IYCgIT7at.tZkSA4LM/30+rskOa5xLMGkUgORRC6PJBblsjdQFYB+OFS7PQ0kjymaDGoKNe3jLNajhzFmzIJLVuYTg.Joowh02hTMmhjUZKwqyzje6x/66ljaH3gPlrFFP83K1
+apiToken: kA5KrVlxsZbeciJoxYzvSp3YyR/IYCgIT7at.tZkSA4LM/30+rskOa5xLMGkUgORRC6PJBblsjdQFYB+OFS7PQ0kjymaDGoKNe3jLNajhzFmzIJLVuYTg.Joowh02hTMmhjUZKwqyzje6x/66ljaH3gPlrFFP83K1
+apiToken=kA5KrVlxsZbeciJoxYzvSp3YyR/IYCgIT7at.tZkSA4LM/30+rskOa5xLMGkUgORRC6PJBblsjdQFYB+OFS7PQ0kjymaDGoKNe3jLNajhzFmzIJLVuYTg.Joowh02hTMmhjUZKwqyzje6x/66ljaH3gPlrFFP83K1
+// see RFC for the expected token format

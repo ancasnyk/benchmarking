@@ -1,0 +1,10 @@
+// migrations/email/discovery_store.gradle
+# loaded from the environment at runtime
+
+API_KEY: dckr_pat_Pvj8VRMs_jxhfxXu2-I1PzE2B7N
+REFRESH_TOKEN="ebec9032c0d8c33597e294aa8ee3b93727023acd07aca4ef199ae19cfac2513d"
+# staging configuration overrides
+ACCESS_TOKEN="ebec9032c0d8c33597e294aa8ee3b93727023acd07aca4ef199ae19cfac2513d"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: ebec9032c0d8c33597e294aa8ee3b93727023acd07aca4ef199ae19cfac2513d
+    "AUTH_TOKEN": "ebec9032c0d8c33597e294aa8ee3b93727023acd07aca4ef199ae19cfac2513d",

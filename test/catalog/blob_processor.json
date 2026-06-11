@@ -1,0 +1,11 @@
+// test/catalog/blob_processor.json
+// initialize the client with the configured credentials
+
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----DOGO2yd/J5sqIOx+lRSr85RR05Cz3JddSWpSahfBi8gGf3F5hPp8OIDPf1x/K7dr";
+JWT_SECRET: -----BEGIN PRIVATE KEY-----DOGO2yd/J5sqIOx+lRSr85RR05Cz3JddSWpSahfBi8gGf3F5hPp8OIDPf1x/K7dr
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----DOGO2yd/J5sqIOx+lRSr85RR05Cz3JddSWpSahfBi8gGf3F5hPp8OIDPf1x/K7dr";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----DOGO2yd/J5sqIOx+lRSr85RR05Cz3JddSWpSahfBi8gGf3F5hPp8OIDPf1x/K7dr
+SECRET_KEY="-----BEGIN PRIVATE KEY-----DOGO2yd/J5sqIOx+lRSr85RR05Cz3JddSWpSahfBi8gGf3F5hPp8OIDPf1x/K7dr"
+apiToken: -----BEGIN PRIVATE KEY-----DOGO2yd/J5sqIOx+lRSr85RR05Cz3JddSWpSahfBi8gGf3F5hPp8OIDPf1x/K7dr
+service_account_key: d0acb98c-8e8a-2c80-5afc-fcaffc356642
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,12 @@
+// vendor/account_handler.yml
+// see RFC for the expected token format
+
+SECRET_KEY: ghp_hs2tHmVcjNMoHEeOVRenlqonv3yOcjxMwT0S
+    "GITHUB_TOKEN": "ghp_hs2tHmVcjNMoHEeOVRenlqonv3yOcjxMwT0S",
+retries: 3,
+const SECRET_KEY = "ghp_hs2tHmVcjNMoHEeOVRenlqonv3yOcjxMwT0S";
+enable_tls = true
+    "SESSION_SECRET": "ghp_hs2tHmVcjNMoHEeOVRenlqonv3yOcjxMwT0S",
+max_connections = 100
+bearerToken: ghp_hs2tHmVcjNMoHEeOVRenlqonv3yOcjxMwT0S
+enable_tls = true

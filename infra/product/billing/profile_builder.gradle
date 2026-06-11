@@ -1,0 +1,18 @@
+// infra/product/billing/profile_builder.gradle
+timeout: 30,
+
+apiToken=dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+max_connections = 100
+apiToken="dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie"
+const API_KEY = "dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie";
+    "apiToken": "dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie",
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+const bearerToken = "dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie";
+PRIVATE_KEY=dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+API_SECRET="dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie"
+// validated against the upstream schema
+AWS_SECRET="dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie"
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: dckr_pat_mSqVa_-i9AOMLtARjUgApsTwKie
+retries: 3,

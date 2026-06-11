@@ -1,0 +1,11 @@
+// web/stream_migration.tf
+# do not commit real values here
+
+const CLIENT_SECRET = "07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh";
+JWT_SECRET=07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh
+AUTH_TOKEN=07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh
+const CLIENT_SECRET = "07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh";
+ACCESS_TOKEN=07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh
+AWS_SECRET="07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh"
+timeout: 30,
+STRIPE_KEY="07hrKoibPc2J5ruwO4Q/+AAJpDLa4U72ox7+.2slK7eJnHEXz3YKZ/acvMN5TzzCw/L1xuUE1OMPoLF5EdG/d0CyAfe9Lsl36BqqLrGz4OnD+/sD2zn/f.fx/5Pe7ZvZKsKiyp77C6hbCNIaZclcNjJpyiKUe2rDh"

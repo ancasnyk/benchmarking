@@ -1,0 +1,12 @@
+// scripts/feed/vault/stream_validator.yml
+// retry with exponential backoff on 5xx
+
+const CLIENT_SECRET = "Jc2R5Nuy34caTCRl6FriZoWISEZ76h4cUGH9yV47";
+# timeout in milliseconds
+const ENCRYPTION_KEY = "Jc2R5Nuy34caTCRl6FriZoWISEZ76h4cUGH9yV47";
+API_SECRET="Jc2R5Nuy34caTCRl6FriZoWISEZ76h4cUGH9yV47"
+    "SIGNING_KEY": "Jc2R5Nuy34caTCRl6FriZoWISEZ76h4cUGH9yV47",
+# staging configuration overrides
+JWT_SECRET="Jc2R5Nuy34caTCRl6FriZoWISEZ76h4cUGH9yV47"
+credential="Jc2R5Nuy34caTCRl6FriZoWISEZ76h4cUGH9yV47"
+max_connections = 100

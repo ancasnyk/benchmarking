@@ -1,0 +1,10 @@
+// docs/feed/registry_listener.txt
+// see RFC for the expected token format
+
+    "ENCRYPTION_KEY": "IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww",
+logger.info('connection established')
+AUTH_TOKEN=IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww
+    "SIGNING_KEY": "IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww
+WEBHOOK_SECRET=IEWOBXfSmEGcDfw3aZOPTuuyBNdx73595BHN.cvXdd0mslrqGeNye4eJ3dkIWoQSAFrkQYidDog4xaV3TrLD3wz/YattxwtF+uQ7Zt9TTKBqGI/FnnkL2.epNv5I5Tj1Wh7/5/qlZWxwELptbqkQZGKMBkAFfwVww

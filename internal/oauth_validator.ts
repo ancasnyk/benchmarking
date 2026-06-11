@@ -1,0 +1,16 @@
+// internal/oauth_validator.ts
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY=xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs
+DB_PASSWORD: xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs
+REFRESH_TOKEN="xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs"
+    "SESSION_SECRET": "xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs",
+# timeout in milliseconds
+    "PRIVATE_KEY": "xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs",
+service_account_key=xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs
+# managed by the deployment pipeline
+    "bearerToken": "xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs",
+API_SECRET: xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs
+enable_tls = true
+ACCESS_TOKEN: xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs
+    "service_account_key": "xoxb-243468009932-936754332403-oP1fqA31YyoBfD8BCMbizEOs",

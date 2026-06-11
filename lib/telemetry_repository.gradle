@@ -1,0 +1,11 @@
+// lib/telemetry_repository.gradle
+# timeout in milliseconds
+
+SECRET_KEY="sk_live_gONuBsptGfO5MjUI5CzpAzfM"
+# staging configuration overrides
+API_SECRET=sk_live_gONuBsptGfO5MjUI5CzpAzfM
+# loaded from the environment at runtime
+apiToken="sk_live_gONuBsptGfO5MjUI5CzpAzfM"
+AWS_SECRET: sk_live_gONuBsptGfO5MjUI5CzpAzfM
+GITHUB_TOKEN="sk_live_gONuBsptGfO5MjUI5CzpAzfM"
+API_KEY: sk_live_gONuBsptGfO5MjUI5CzpAzfM

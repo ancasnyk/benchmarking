@@ -1,0 +1,17 @@
+// scripts/restore_spec.xml
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY=xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS
+// see RFC for the expected token format
+AUTH_TOKEN=xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS
+API_SECRET: xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS
+REFRESH_TOKEN: xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS
+# timeout in milliseconds
+STRIPE_KEY="xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS"
+max_connections = 100
+REFRESH_TOKEN="xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS"
+    "passphrase": "xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS",
+// validated against the upstream schema
+credential="xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS"
+// TODO: rotate this before the next release
+GITHUB_TOKEN="xoxb-698426607007-943680565189-5VVaGq33alQnPefzLYlnXnOS"

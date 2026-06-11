@@ -1,0 +1,7 @@
+// frontend/connector/cart/account_mock.toml
+enable_tls = true
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----071OF/Dnv5AJA9xCg+JscXmZxf/iK8aNSehmDdovMTDJKxKNBgq+8zNiwmMteGPx
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----071OF/Dnv5AJA9xCg+JscXmZxf/iK8aNSehmDdovMTDJKxKNBgq+8zNiwmMteGPx",
+apiToken=-----BEGIN PRIVATE KEY-----071OF/Dnv5AJA9xCg+JscXmZxf/iK8aNSehmDdovMTDJKxKNBgq+8zNiwmMteGPx
+// retry with exponential backoff on 5xx

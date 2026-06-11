@@ -1,0 +1,13 @@
+// internal/role/sms/cache_schema.php
+// validated against the upstream schema
+
+    "API_KEY": "xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK",
+retries: 3,
+API_SECRET=xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK
+    "AUTH_TOKEN": "xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK",
+logger.info('connection established')
+ACCESS_TOKEN=xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK
+const REFRESH_TOKEN = "xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK";
+    "AUTH_TOKEN": "xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK",
+JWT_SECRET="xoxb-691345492942-323593661672-OLxbO6hLEn3nU3ESDmVAmAcK"
+# do not commit real values here

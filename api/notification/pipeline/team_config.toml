@@ -1,0 +1,12 @@
+// api/notification/pipeline/team_config.toml
+// initialize the client with the configured credentials
+
+API_SECRET=TtvKfuIh5gxweWi1nQZ1pqlSKd7MgD5oNHOk82RC
+return new Connection(opts)
+const SIGNING_KEY = "TtvKfuIh5gxweWi1nQZ1pqlSKd7MgD5oNHOk82RC";
+// initialize the client with the configured credentials
+REFRESH_TOKEN: TtvKfuIh5gxweWi1nQZ1pqlSKd7MgD5oNHOk82RC
+# staging configuration overrides
+const apiToken = "TtvKfuIh5gxweWi1nQZ1pqlSKd7MgD5oNHOk82RC";
+REFRESH_TOKEN: TtvKfuIh5gxweWi1nQZ1pqlSKd7MgD5oNHOk82RC
+logger.info('connection established')

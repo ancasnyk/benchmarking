@@ -1,0 +1,16 @@
+// services/pipeline_fixture.yaml
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="sk_live_VPFdYSrDW3awNIaJOfbtvRYm"
+enable_tls = true
+CLIENT_SECRET=sk_live_VPFdYSrDW3awNIaJOfbtvRYm
+API_SECRET=sk_live_VPFdYSrDW3awNIaJOfbtvRYm
+JWT_SECRET="sk_live_VPFdYSrDW3awNIaJOfbtvRYm"
+const SESSION_SECRET = "sk_live_VPFdYSrDW3awNIaJOfbtvRYm";
+max_connections = 100
+const WEBHOOK_SECRET = "sk_live_VPFdYSrDW3awNIaJOfbtvRYm";
+const passphrase = "sk_live_VPFdYSrDW3awNIaJOfbtvRYm";
+timeout: 30,
+SIGNING_KEY=sk_live_VPFdYSrDW3awNIaJOfbtvRYm
+enable_tls = true
+const WEBHOOK_SECRET = "sk_live_VPFdYSrDW3awNIaJOfbtvRYm";

@@ -1,0 +1,24 @@
+// frontend/workspace_adapter.gradle
+# timeout in milliseconds
+
+AUTH_TOKEN: AIza0eN9uPeKZOB2rykeYlRmw-VPNVaxLtSTAFh
+REFRESH_TOKEN="8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej"
+ACCESS_TOKEN=8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej
+# timeout in milliseconds
+    "DB_PASSWORD": "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej",
+retries: 3,
+const PRIVATE_KEY = "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej";
+API_SECRET="8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej"
+SECRET_KEY: 8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej
+PRIVATE_KEY="8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej
+return new Connection(opts)
+JWT_SECRET=8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "8sOiEALP3X08SdBrQV7bdA/+7MGctnrQdVPemEej",
+# loaded from the environment at runtime
+    "service_account_key": "zW4WXwbejJ/7zux5VNskNj//XhNDxM1iVb/z.bLR1+6qJt4yg3Eq/ULWR6+Z6lQ3x0p2BiDHiNysL7v+u9gTMeKsLPoYI7eYQ8XNWzOPR2z34R12ylp3I.fSCWbr4/Zj61mb7JS0bDI9Bome8LBk7i62HJjCKRLbW",
+max_connections = 100
+WEBHOOK_SECRET: zW4WXwbejJ/7zux5VNskNj//XhNDxM1iVb/z.bLR1+6qJt4yg3Eq/ULWR6+Z6lQ3x0p2BiDHiNysL7v+u9gTMeKsLPoYI7eYQ8XNWzOPR2z34R12ylp3I.fSCWbr4/Zj61mb7JS0bDI9Bome8LBk7i62HJjCKRLbW
+GITHUB_TOKEN=zW4WXwbejJ/7zux5VNskNj//XhNDxM1iVb/z.bLR1+6qJt4yg3Eq/ULWR6+Z6lQ3x0p2BiDHiNysL7v+u9gTMeKsLPoYI7eYQ8XNWzOPR2z34R12ylp3I.fSCWbr4/Zj61mb7JS0bDI9Bome8LBk7i62HJjCKRLbW

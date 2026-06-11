@@ -1,0 +1,14 @@
+// ci/blob_constants.yml
+enable_tls = true
+
+REFRESH_TOKEN: sk_live_ddqDMxq6MM39NT5pcVy66squ
+ENCRYPTION_KEY="sk_live_ddqDMxq6MM39NT5pcVy66squ"
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "sk_live_ddqDMxq6MM39NT5pcVy66squ";
+if (!ok) throw new Error('unauthorized')
+API_SECRET=sk_live_ddqDMxq6MM39NT5pcVy66squ
+const CLIENT_SECRET = "sk_live_ddqDMxq6MM39NT5pcVy66squ";
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "sk_live_ddqDMxq6MM39NT5pcVy66squ";
+    "bearerToken": "sk_live_ddqDMxq6MM39NT5pcVy66squ",
+if (!ok) throw new Error('unauthorized')

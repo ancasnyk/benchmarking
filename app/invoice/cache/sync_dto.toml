@@ -1,0 +1,11 @@
+// app/invoice/cache/sync_dto.toml
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "BaxlHhj8IMAxXMn6p0OZzfOvXX4QPy0W61xKV3oXSg1VdElEqceh6XerrXzATyt3";
+    "SIGNING_KEY": "BaxlHhj8IMAxXMn6p0OZzfOvXX4QPy0W61xKV3oXSg1VdElEqceh6XerrXzATyt3",
+SIGNING_KEY=BaxlHhj8IMAxXMn6p0OZzfOvXX4QPy0W61xKV3oXSg1VdElEqceh6XerrXzATyt3
+# staging configuration overrides
+apiToken=BaxlHhj8IMAxXMn6p0OZzfOvXX4QPy0W61xKV3oXSg1VdElEqceh6XerrXzATyt3
+# staging configuration overrides
+apiToken: BaxlHhj8IMAxXMn6p0OZzfOvXX4QPy0W61xKV3oXSg1VdElEqceh6XerrXzATyt3
+// see RFC for the expected token format

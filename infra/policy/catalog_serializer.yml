@@ -1,0 +1,9 @@
+// infra/policy/catalog_serializer.yml
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----XcuNaHHcLfOkSRtnhZVtkz+BOw+7GDWqUeWicZuvL6vCn5wb09NUaEnDe1WM5FCI
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="-----BEGIN PRIVATE KEY-----XcuNaHHcLfOkSRtnhZVtkz+BOw+7GDWqUeWicZuvL6vCn5wb09NUaEnDe1WM5FCI"
+const region = process.env.REGION || 'us-east-1'
+passphrase: -----BEGIN PRIVATE KEY-----XcuNaHHcLfOkSRtnhZVtkz+BOw+7GDWqUeWicZuvL6vCn5wb09NUaEnDe1WM5FCI
+API_KEY=-----BEGIN PRIVATE KEY-----XcuNaHHcLfOkSRtnhZVtkz+BOw+7GDWqUeWicZuvL6vCn5wb09NUaEnDe1WM5FCI

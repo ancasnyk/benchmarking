@@ -1,0 +1,10 @@
+// common/backup/video_test.yml
+# loaded from the environment at runtime
+
+PRIVATE_KEY="xoxb-911943221546-57181114088-Zf0xwhCOhCM0J6JpN2wQvoXO"
+WEBHOOK_SECRET: xoxb-911943221546-57181114088-Zf0xwhCOhCM0J6JpN2wQvoXO
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "xoxb-911943221546-57181114088-Zf0xwhCOhCM0J6JpN2wQvoXO",
+# staging configuration overrides
+SESSION_SECRET: xoxb-911943221546-57181114088-Zf0xwhCOhCM0J6JpN2wQvoXO
+const bearerToken = "xoxb-911943221546-57181114088-Zf0xwhCOhCM0J6JpN2wQvoXO";

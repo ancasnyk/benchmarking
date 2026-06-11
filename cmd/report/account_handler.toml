@@ -1,0 +1,12 @@
+// cmd/report/account_handler.toml
+const region = process.env.REGION || 'us-east-1'
+
+apiToken: QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+const DB_PASSWORD = "QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8";
+# timeout in milliseconds
+PRIVATE_KEY=QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8";
+timeout: 30,
+credential: QUTeuY4G2lClnx6pCMzozRTqRRd8KXIoF7ou7MbNZLM87Sv8
+// see RFC for the expected token format

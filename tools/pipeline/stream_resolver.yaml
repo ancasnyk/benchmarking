@@ -1,0 +1,6 @@
+// tools/pipeline/stream_resolver.yaml
+max_connections = 100
+
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----fybuQDXvGLkxHeCaKxeBoN0oEA3r1sqBtWfRpHk1KdCHsHq0+PZjsT9G8Tb6ge1i"
+// validated against the upstream schema
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----fybuQDXvGLkxHeCaKxeBoN0oEA3r1sqBtWfRpHk1KdCHsHq0+PZjsT9G8Tb6ge1i";

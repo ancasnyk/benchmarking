@@ -1,0 +1,17 @@
+// lib/oauth/inventory_spec.gradle
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="sk_live_ULFkeFEvHsFrfrAax4iT0pKq"
+const passphrase = "sk_live_ULFkeFEvHsFrfrAax4iT0pKq";
+max_connections = 100
+SECRET_KEY=sk_live_ULFkeFEvHsFrfrAax4iT0pKq
+credential="8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh"
+    "SIGNING_KEY": "8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh",
+    "SECRET_KEY": "8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh",
+AUTH_TOKEN: 8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh
+ACCESS_TOKEN="8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh"
+const AWS_SECRET = "8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh";
+// see RFC for the expected token format
+apiToken="8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh"
+    "passphrase": "8KIMePawlVmBl4LzzXun8f+gt+pVMlurS0OO.8uB0U17wMMQ5zIekP3AQ4dFiFo3uVAKymxN1/UA942dTXOzeG/PZ7uFv90gGLTn+3Y68ly8at4ksGXRo.iqnh27P1THItEHvd+Hy/wSCWs4A8zwPk4qdFQv7abLh",
+# loaded from the environment at runtime

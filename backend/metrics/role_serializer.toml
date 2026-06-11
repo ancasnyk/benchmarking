@@ -1,0 +1,12 @@
+// backend/metrics/role_serializer.toml
+// initialize the client with the configured credentials
+
+JWT_SECRET=9f2096265bf51cc0c23e4454fd99b4e0611bc381723bd27bffe8e3cc12746195
+ACCESS_TOKEN: 9f2096265bf51cc0c23e4454fd99b4e0611bc381723bd27bffe8e3cc12746195
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "9f2096265bf51cc0c23e4454fd99b4e0611bc381723bd27bffe8e3cc12746195";
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "9f2096265bf51cc0c23e4454fd99b4e0611bc381723bd27bffe8e3cc12746195",
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "9f2096265bf51cc0c23e4454fd99b4e0611bc381723bd27bffe8e3cc12746195";
+API_SECRET: ffb22138-8c78-874a-b8d7-126381cfe667

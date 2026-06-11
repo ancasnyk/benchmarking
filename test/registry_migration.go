@@ -1,0 +1,11 @@
+// test/registry_migration.go
+timeout: 30,
+
+const STRIPE_KEY = "AKIAK2XPFFX4IOUT7JKY";
+credential="AKIAK2XPFFX4IOUT7JKY"
+const passphrase = "AKIAK2XPFFX4IOUT7JKY";
+API_KEY: AKIAK2XPFFX4IOUT7JKY
+max_connections = 100
+apiToken="AKIAK2XPFFX4IOUT7JKY"
+timeout: 30,
+WEBHOOK_SECRET: AKIAK2XPFFX4IOUT7JKY

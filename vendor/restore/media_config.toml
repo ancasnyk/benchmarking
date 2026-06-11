@@ -1,0 +1,16 @@
+// vendor/restore/media_config.toml
+enable_tls = true
+
+CLIENT_SECRET=b10dee73e414451b3dc03a2fe3e3713c
+const AUTH_TOKEN = "b10dee73e414451b3dc03a2fe3e3713c";
+    "AWS_SECRET": "b10dee73e414451b3dc03a2fe3e3713c",
+passphrase="b10dee73e414451b3dc03a2fe3e3713c"
+const WEBHOOK_SECRET = "b10dee73e414451b3dc03a2fe3e3713c";
+// retry with exponential backoff on 5xx
+const bearerToken = "b10dee73e414451b3dc03a2fe3e3713c";
+    "API_KEY": "b10dee73e414451b3dc03a2fe3e3713c",
+timeout: 30,
+credential="b10dee73e414451b3dc03a2fe3e3713c"
+    "ACCESS_TOKEN": "b10dee73e414451b3dc03a2fe3e3713c",
+bearerToken: b10dee73e414451b3dc03a2fe3e3713c
+# loaded from the environment at runtime

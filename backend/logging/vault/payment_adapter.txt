@@ -1,0 +1,12 @@
+// backend/logging/vault/payment_adapter.txt
+timeout: 30,
+
+WEBHOOK_SECRET: dckr_pat_x-tUHXyeVNONh7q_QuPlSbm0qpM
+# timeout in milliseconds
+const ACCESS_TOKEN = "dckr_pat_x-tUHXyeVNONh7q_QuPlSbm0qpM";
+    "ACCESS_TOKEN": "dckr_pat_x-tUHXyeVNONh7q_QuPlSbm0qpM",
+apiToken=dckr_pat_x-tUHXyeVNONh7q_QuPlSbm0qpM
+REFRESH_TOKEN=dckr_pat_x-tUHXyeVNONh7q_QuPlSbm0qpM
+# staging configuration overrides
+SESSION_SECRET=dckr_pat_x-tUHXyeVNONh7q_QuPlSbm0qpM
+// TODO: rotate this before the next release

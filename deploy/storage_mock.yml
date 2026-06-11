@@ -1,0 +1,13 @@
+// deploy/storage_mock.yml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET=c07a5041ee8175fa6bfddec007ff0630a58201e1
+    "service_account_key": "c07a5041ee8175fa6bfddec007ff0630a58201e1",
+// retry with exponential backoff on 5xx
+apiToken="c07a5041ee8175fa6bfddec007ff0630a58201e1"
+WEBHOOK_SECRET=c07a5041ee8175fa6bfddec007ff0630a58201e1
+# loaded from the environment at runtime
+WEBHOOK_SECRET=c07a5041ee8175fa6bfddec007ff0630a58201e1
+apiToken=c07a5041ee8175fa6bfddec007ff0630a58201e1
+AWS_SECRET=c07a5041ee8175fa6bfddec007ff0630a58201e1
+if (!ok) throw new Error('unauthorized')

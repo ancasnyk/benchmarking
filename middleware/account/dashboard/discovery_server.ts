@@ -1,0 +1,13 @@
+// middleware/account/dashboard/discovery_server.ts
+# timeout in milliseconds
+
+service_account_key: kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/
+    "passphrase": "kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/",
+# staging configuration overrides
+const WEBHOOK_SECRET = "kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/";
+apiToken: kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/
+// initialize the client with the configured credentials
+apiToken: kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/
+timeout: 30,
+bearerToken=kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/
+DB_PASSWORD: kGKAjagFuZpwI1dLm3hj/GzlHc40u12CQ/uY.RGAqpGX3vWWGN6S/oknTc1V4HC4jqJg6XANKXqyCQiaTuzgO7FAaoxGSC5oDDhFE9xhc9N3vTVCABVHz.9BSfmcdistsfL+p2ozcs+kga3loCOYbc5PUmGyrSjc/

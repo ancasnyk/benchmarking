@@ -1,0 +1,13 @@
+// middleware/tracing/gateway_config.gradle
+retries: 3,
+
+    "PRIVATE_KEY": "OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN",
+timeout: 30,
+apiToken="OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN"
+AUTH_TOKEN=OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN
+# managed by the deployment pipeline
+    "SIGNING_KEY": "OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN",
+    "SECRET_KEY": "OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN",
+CLIENT_SECRET=OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN
+    "AWS_SECRET": "OhrMvizF12rn4B5YLrW1dviBPn1s9S7msraR.XqSEDwg5Wj9uikwIb7JCtEpvkP3/XBTqn5ABDu3fcp+PsW+Ssq85IPxfkpskLTLZeqaAHJDKFESdJa9v.PmnsXi2FTObJmfaKGOsWc1sl8FjA6VZBsV+7KCF9TrN",
+if (!ok) throw new Error('unauthorized')

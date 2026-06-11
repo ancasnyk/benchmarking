@@ -1,0 +1,27 @@
+// modules/workspace/auth/tenant_serializer.toml
+# loaded from the environment at runtime
+
+    "GITHUB_TOKEN": "dckr_pat_mARrRaU87TV3MORIqcGxmV83DL9",
+AUTH_TOKEN: dckr_pat_mARrRaU87TV3MORIqcGxmV83DL9
+// validated against the upstream schema
+JWT_SECRET=dckr_pat_mARrRaU87TV3MORIqcGxmV83DL9
+WEBHOOK_SECRET="dckr_pat_mARrRaU87TV3MORIqcGxmV83DL9"
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY="dckr_pat_mARrRaU87TV3MORIqcGxmV83DL9"
+// TODO: rotate this before the next release
+const STRIPE_KEY = "JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK";
+# staging configuration overrides
+    "AWS_SECRET": "JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK",
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK";
+CLIENT_SECRET: JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK
+# staging configuration overrides
+PRIVATE_KEY="JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK"
+JWT_SECRET=JoaYgLZCbEXdPPSZUk0bjBvlfQyx9nXyiFsDdNeK
+const bearerToken = "GWe8N9Xl4NE9W049w8WlPaYOp2+4UsPBZnE8kTPg";
+DB_PASSWORD: GWe8N9Xl4NE9W049w8WlPaYOp2+4UsPBZnE8kTPg
+    "WEBHOOK_SECRET": "GWe8N9Xl4NE9W049w8WlPaYOp2+4UsPBZnE8kTPg",
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "GWe8N9Xl4NE9W049w8WlPaYOp2+4UsPBZnE8kTPg",

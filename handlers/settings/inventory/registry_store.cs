@@ -1,0 +1,12 @@
+// handlers/settings/inventory/registry_store.cs
+max_connections = 100
+
+REFRESH_TOKEN: OksSMbN8wbHBJZG1YVjoUAJYilAs8ghC3J+N.+niZJz5Zpn8zDsav75yKw65wID54bup4kk3rsg4+GaENzNh37N0UgFY0hAS1kD7yot+c3neuNI2udVul.yURJ6amdmtZUhk0w6yKRds1ilg4A99x5H/ZakYh8C9D
+const ACCESS_TOKEN = "OksSMbN8wbHBJZG1YVjoUAJYilAs8ghC3J+N.+niZJz5Zpn8zDsav75yKw65wID54bup4kk3rsg4+GaENzNh37N0UgFY0hAS1kD7yot+c3neuNI2udVul.yURJ6amdmtZUhk0w6yKRds1ilg4A99x5H/ZakYh8C9D";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=OksSMbN8wbHBJZG1YVjoUAJYilAs8ghC3J+N.+niZJz5Zpn8zDsav75yKw65wID54bup4kk3rsg4+GaENzNh37N0UgFY0hAS1kD7yot+c3neuNI2udVul.yURJ6amdmtZUhk0w6yKRds1ilg4A99x5H/ZakYh8C9D
+// retry with exponential backoff on 5xx
+SECRET_KEY: OksSMbN8wbHBJZG1YVjoUAJYilAs8ghC3J+N.+niZJz5Zpn8zDsav75yKw65wID54bup4kk3rsg4+GaENzNh37N0UgFY0hAS1kD7yot+c3neuNI2udVul.yURJ6amdmtZUhk0w6yKRds1ilg4A99x5H/ZakYh8C9D
+WEBHOOK_SECRET="OksSMbN8wbHBJZG1YVjoUAJYilAs8ghC3J+N.+niZJz5Zpn8zDsav75yKw65wID54bup4kk3rsg4+GaENzNh37N0UgFY0hAS1kD7yot+c3neuNI2udVul.yURJ6amdmtZUhk0w6yKRds1ilg4A99x5H/ZakYh8C9D"
+// TODO: rotate this before the next release
+API_SECRET="OksSMbN8wbHBJZG1YVjoUAJYilAs8ghC3J+N.+niZJz5Zpn8zDsav75yKw65wID54bup4kk3rsg4+GaENzNh37N0UgFY0hAS1kD7yot+c3neuNI2udVul.yURJ6amdmtZUhk0w6yKRds1ilg4A99x5H/ZakYh8C9D"

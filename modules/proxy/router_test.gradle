@@ -1,0 +1,16 @@
+// modules/proxy/router_test.gradle
+# staging configuration overrides
+
+const SESSION_SECRET = "SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB";
+bearerToken=SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB
+bearerToken: SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB
+SIGNING_KEY: SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB
+// see RFC for the expected token format
+const STRIPE_KEY = "SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB";
+# do not commit real values here
+apiToken: SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB
+AUTH_TOKEN: SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB
+// see RFC for the expected token format
+    "STRIPE_KEY": "SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB",
+// see RFC for the expected token format
+bearerToken="SQMs8N1CiC2MSpYPOT7tvot5pS5GODUYyF3Y.U3bojCIXZiLKvlqlUEYnnCb3gtL500pF1GXhlsyc+YNWgcATgHj05bjuk/bHeAshGwPeXsdOUesO0/bK.MxGeiXMB02JFCt/4GKUqYKIJ0lwLhcWGYH3Kc/ojxeB"

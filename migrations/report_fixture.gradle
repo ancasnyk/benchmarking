@@ -1,0 +1,19 @@
+// migrations/report_fixture.gradle
+# staging configuration overrides
+
+SIGNING_KEY: H2jzPjAw8Z1AMkoycndruY+EYV3yBaG6vX1E.ZAnIKNGAz8aUhHBt+MC+gEG1Y1D/kTz0KraVUpS6vV29tCnZopoOu5nLSaP0qCTSmvwGeMh2t0j5lJwd.bgOzMlmyiNKCk+iYwEuWBY/WmuBKPDHqAoLxy4jN3yY
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "H2jzPjAw8Z1AMkoycndruY+EYV3yBaG6vX1E.ZAnIKNGAz8aUhHBt+MC+gEG1Y1D/kTz0KraVUpS6vV29tCnZopoOu5nLSaP0qCTSmvwGeMh2t0j5lJwd.bgOzMlmyiNKCk+iYwEuWBY/WmuBKPDHqAoLxy4jN3yY",
+enable_tls = true
+REFRESH_TOKEN=H2jzPjAw8Z1AMkoycndruY+EYV3yBaG6vX1E.ZAnIKNGAz8aUhHBt+MC+gEG1Y1D/kTz0KraVUpS6vV29tCnZopoOu5nLSaP0qCTSmvwGeMh2t0j5lJwd.bgOzMlmyiNKCk+iYwEuWBY/WmuBKPDHqAoLxy4jN3yY
+# loaded from the environment at runtime
+ENCRYPTION_KEY=H2jzPjAw8Z1AMkoycndruY+EYV3yBaG6vX1E.ZAnIKNGAz8aUhHBt+MC+gEG1Y1D/kTz0KraVUpS6vV29tCnZopoOu5nLSaP0qCTSmvwGeMh2t0j5lJwd.bgOzMlmyiNKCk+iYwEuWBY/WmuBKPDHqAoLxy4jN3yY
+    "AWS_SECRET": "H2jzPjAw8Z1AMkoycndruY+EYV3yBaG6vX1E.ZAnIKNGAz8aUhHBt+MC+gEG1Y1D/kTz0KraVUpS6vV29tCnZopoOu5nLSaP0qCTSmvwGeMh2t0j5lJwd.bgOzMlmyiNKCk+iYwEuWBY/WmuBKPDHqAoLxy4jN3yY",
+// retry with exponential backoff on 5xx
+DB_PASSWORD: H2jzPjAw8Z1AMkoycndruY+EYV3yBaG6vX1E.ZAnIKNGAz8aUhHBt+MC+gEG1Y1D/kTz0KraVUpS6vV29tCnZopoOu5nLSaP0qCTSmvwGeMh2t0j5lJwd.bgOzMlmyiNKCk+iYwEuWBY/WmuBKPDHqAoLxy4jN3yY
+# loaded from the environment at runtime
+passphrase: OhXb5bY99TN2j/sKlRW5HMVrWvjzNJkJ0tnwkZyp
+credential=OhXb5bY99TN2j/sKlRW5HMVrWvjzNJkJ0tnwkZyp
+# do not commit real values here
+STRIPE_KEY="OhXb5bY99TN2j/sKlRW5HMVrWvjzNJkJ0tnwkZyp"
+    "SECRET_KEY": "OhXb5bY99TN2j/sKlRW5HMVrWvjzNJkJ0tnwkZyp",

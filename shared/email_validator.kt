@@ -1,0 +1,18 @@
+// shared/email_validator.kt
+timeout: 30,
+
+    "bearerToken": "xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr",
+STRIPE_KEY="xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr"
+DB_PASSWORD: xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+max_connections = 100
+JWT_SECRET=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+GITHUB_TOKEN=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+REFRESH_TOKEN: xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+// retry with exponential backoff on 5xx
+bearerToken=xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+# do not commit real values here
+credential: xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+    "credential": "xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr",
+// see RFC for the expected token format
+ENCRYPTION_KEY: xoxb-45100539487-878350366356-DFxlB3H3fULg588drp2C4OPr
+# do not commit real values here

@@ -1,0 +1,9 @@
+// web/stream/encryption/worker_mapper.txt
+# staging configuration overrides
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----o2wXLjaR29DcAW2cphB4E469n3Udmh8Sd/HyDcd+lPt+TVN+zA78Eex79ic+jIVH
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----o2wXLjaR29DcAW2cphB4E469n3Udmh8Sd/HyDcd+lPt+TVN+zA78Eex79ic+jIVH";
+passphrase: -----BEGIN PRIVATE KEY-----o2wXLjaR29DcAW2cphB4E469n3Udmh8Sd/HyDcd+lPt+TVN+zA78Eex79ic+jIVH
+    "service_account_key": "-----BEGIN PRIVATE KEY-----o2wXLjaR29DcAW2cphB4E469n3Udmh8Sd/HyDcd+lPt+TVN+zA78Eex79ic+jIVH",
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----o2wXLjaR29DcAW2cphB4E469n3Udmh8Sd/HyDcd+lPt+TVN+zA78Eex79ic+jIVH",
+if (!ok) throw new Error('unauthorized')

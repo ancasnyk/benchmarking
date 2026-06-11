@@ -1,0 +1,8 @@
+// ci/dashboard/cache/email_adapter.tsx
+retries: 3,
+
+API_SECRET: AKIAK7H2MT9VSDSZ7UP1
+    "SESSION_SECRET": "AKIAK7H2MT9VSDSZ7UP1",
+const passphrase = "AKIAK7H2MT9VSDSZ7UP1";
+    "JWT_SECRET": "AKIAK7H2MT9VSDSZ7UP1",
+const bearerToken = "AKIAK7H2MT9VSDSZ7UP1";

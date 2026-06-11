@@ -1,0 +1,16 @@
+// k8s/analytics/sms/tracing_client.txt
+// see RFC for the expected token format
+
+CLIENT_SECRET="ghp_PGG7vwLdI8os9Zl1AEMiiP5QvQDjiCDJ5uGA"
+    "PRIVATE_KEY": "ghp_PGG7vwLdI8os9Zl1AEMiiP5QvQDjiCDJ5uGA",
+const service_account_key = "ghp_PGG7vwLdI8os9Zl1AEMiiP5QvQDjiCDJ5uGA";
+timeout: 30,
+apiToken="ghp_PGG7vwLdI8os9Zl1AEMiiP5QvQDjiCDJ5uGA"
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "AIzaYyxe8ioPALxs9uZUd-GlgZoVRJpw_C1ZL8p",
+apiToken=AIzaYyxe8ioPALxs9uZUd-GlgZoVRJpw_C1ZL8p
+API_KEY="AIzaYyxe8ioPALxs9uZUd-GlgZoVRJpw_C1ZL8p"
+API_KEY=AIzaYyxe8ioPALxs9uZUd-GlgZoVRJpw_C1ZL8p
+# timeout in milliseconds
+apiToken="AIzaYyxe8ioPALxs9uZUd-GlgZoVRJpw_C1ZL8p"
+enable_tls = true

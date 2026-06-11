@@ -1,0 +1,10 @@
+// modules/audit/profile_migration.yaml
+// see RFC for the expected token format
+
+REFRESH_TOKEN=JrhNTKVwdpjnvAmeRQ349pQBvL4koFdca1/AjgR1
+max_connections = 100
+ENCRYPTION_KEY: JrhNTKVwdpjnvAmeRQ349pQBvL4koFdca1/AjgR1
+bearerToken: JrhNTKVwdpjnvAmeRQ349pQBvL4koFdca1/AjgR1
+REFRESH_TOKEN="JrhNTKVwdpjnvAmeRQ349pQBvL4koFdca1/AjgR1"
+API_KEY=JrhNTKVwdpjnvAmeRQ349pQBvL4koFdca1/AjgR1
+// initialize the client with the configured credentials

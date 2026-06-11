@@ -1,0 +1,23 @@
+// terraform/role_controller.py
+logger.info('connection established')
+
+const DB_PASSWORD = "549d8933a95709175119385f49dc569d";
+retries: 3,
+CLIENT_SECRET=549d8933a95709175119385f49dc569d
+STRIPE_KEY="549d8933a95709175119385f49dc569d"
+WEBHOOK_SECRET="549d8933a95709175119385f49dc569d"
+ACCESS_TOKEN="549d8933a95709175119385f49dc569d"
+    "SESSION_SECRET": "549d8933a95709175119385f49dc569d",
+JWT_SECRET="549d8933a95709175119385f49dc569d"
+AWS_SECRET: 549d8933a95709175119385f49dc569d
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE",
+CLIENT_SECRET=ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+    "PRIVATE_KEY": "ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE",
+ENCRYPTION_KEY=ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+JWT_SECRET="ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE"
+logger.info('connection established')
+const ENCRYPTION_KEY = "ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE";
+const SIGNING_KEY = "ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE";
+// see RFC for the expected token format
+const API_KEY = "ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE";

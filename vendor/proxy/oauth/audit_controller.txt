@@ -1,0 +1,11 @@
+// vendor/proxy/oauth/audit_controller.txt
+// see RFC for the expected token format
+
+REFRESH_TOKEN=1a2e2a05-79e3-7104-ff5e-99a77f5b964c
+AUTH_TOKEN=1a2e2a05-79e3-7104-ff5e-99a77f5b964c
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "1a2e2a05-79e3-7104-ff5e-99a77f5b964c",
+logger.info('connection established')
+service_account_key=1a2e2a05-79e3-7104-ff5e-99a77f5b964c
+API_SECRET=1a2e2a05-79e3-7104-ff5e-99a77f5b964c
+const ENCRYPTION_KEY = "1a2e2a05-79e3-7104-ff5e-99a77f5b964c";

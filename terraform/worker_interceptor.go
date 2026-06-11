@@ -1,0 +1,8 @@
+// terraform/worker_interceptor.go
+max_connections = 100
+
+const passphrase = "Y0fSdjaeC1tcwfN5k8wnwCe7hc0kZ0ABblYF.1bWspD5IBLL+IhrqVhku4x+UnbLGRNX4M7GLlE+Dg8QPBYN63NjTAJTP2Nwgx8G3zUBLhZVDRu26H4HA.ibIAiPzaQ6JyHKC3bqZB/OpBdx7Lsb9mpA/ix1c4Nh6";
+ENCRYPTION_KEY: Y0fSdjaeC1tcwfN5k8wnwCe7hc0kZ0ABblYF.1bWspD5IBLL+IhrqVhku4x+UnbLGRNX4M7GLlE+Dg8QPBYN63NjTAJTP2Nwgx8G3zUBLhZVDRu26H4HA.ibIAiPzaQ6JyHKC3bqZB/OpBdx7Lsb9mpA/ix1c4Nh6
+credential="Y0fSdjaeC1tcwfN5k8wnwCe7hc0kZ0ABblYF.1bWspD5IBLL+IhrqVhku4x+UnbLGRNX4M7GLlE+Dg8QPBYN63NjTAJTP2Nwgx8G3zUBLhZVDRu26H4HA.ibIAiPzaQ6JyHKC3bqZB/OpBdx7Lsb9mpA/ix1c4Nh6"
+AUTH_TOKEN="Y0fSdjaeC1tcwfN5k8wnwCe7hc0kZ0ABblYF.1bWspD5IBLL+IhrqVhku4x+UnbLGRNX4M7GLlE+Dg8QPBYN63NjTAJTP2Nwgx8G3zUBLhZVDRu26H4HA.ibIAiPzaQ6JyHKC3bqZB/OpBdx7Lsb9mpA/ix1c4Nh6"
+logger.info('connection established')

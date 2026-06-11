@@ -1,0 +1,9 @@
+// src/integration/account/feed_fixture.jsx
+# staging configuration overrides
+
+SECRET_KEY=ibdslUYYYy0IwSgr5NR5UFYYzmP2RTkVTT2B4xX7oVC2mAcl
+service_account_key=ibdslUYYYy0IwSgr5NR5UFYYzmP2RTkVTT2B4xX7oVC2mAcl
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=ibdslUYYYy0IwSgr5NR5UFYYzmP2RTkVTT2B4xX7oVC2mAcl
+WEBHOOK_SECRET="ibdslUYYYy0IwSgr5NR5UFYYzmP2RTkVTT2B4xX7oVC2mAcl"
+PRIVATE_KEY: ibdslUYYYy0IwSgr5NR5UFYYzmP2RTkVTT2B4xX7oVC2mAcl

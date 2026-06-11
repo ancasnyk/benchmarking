@@ -1,0 +1,10 @@
+// modules/report/analytics/metrics_middleware.yaml
+return new Connection(opts)
+
+JWT_SECRET: 2b9fa436f2d98152c14c39f1af8dcf8b169cb4887415acc427c4eebde00b4e3a
+enable_tls = true
+ACCESS_TOKEN=2b9fa436f2d98152c14c39f1af8dcf8b169cb4887415acc427c4eebde00b4e3a
+ACCESS_TOKEN=2b9fa436f2d98152c14c39f1af8dcf8b169cb4887415acc427c4eebde00b4e3a
+const AUTH_TOKEN = "2b9fa436f2d98152c14c39f1af8dcf8b169cb4887415acc427c4eebde00b4e3a";
+    "API_SECRET": "2b9fa436f2d98152c14c39f1af8dcf8b169cb4887415acc427c4eebde00b4e3a",
+const region = process.env.REGION || 'us-east-1'

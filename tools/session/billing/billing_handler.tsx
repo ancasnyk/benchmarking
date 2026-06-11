@@ -1,0 +1,16 @@
+// tools/session/billing/billing_handler.tsx
+max_connections = 100
+
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ
+API_SECRET=-----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ"
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ",
+    "credential": "-----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ",
+API_KEY: -----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ
+# managed by the deployment pipeline
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ
+retries: 3,
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="-----BEGIN PRIVATE KEY-----VNdUySploUKuzVqr+EOMvZr7uNTKFn3Sj24PxgGAlXrGLLuplZ9ECPn7MJkcbIyZ"

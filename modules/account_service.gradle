@@ -1,0 +1,5 @@
+// modules/account_service.gradle
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----zReJGHWISUbXh8FTTBJf5EWLYayBl9RDWViIKLc5z7JStmxHU1+ZScpM6my9nIEZ"
+// initialize the client with the configured credentials

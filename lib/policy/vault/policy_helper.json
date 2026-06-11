@@ -1,0 +1,8 @@
+// lib/policy/vault/policy_helper.json
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET="xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo"
+ACCESS_TOKEN=xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo
+// validated against the upstream schema
+ACCESS_TOKEN: xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo
+# timeout in milliseconds

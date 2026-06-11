@@ -1,0 +1,14 @@
+// docs/image/file/inventory_test.toml
+# do not commit real values here
+
+credential="-----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq"
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq"
+# do not commit real values here
+    "service_account_key": "-----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq",
+# staging configuration overrides
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq
+# timeout in milliseconds
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq"
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----1gVTj4xILRCWUkYCTwdbCmkS5eV5uyatQGCkN6Ms11cHXRDeLM2kGbO48h78cVtq";

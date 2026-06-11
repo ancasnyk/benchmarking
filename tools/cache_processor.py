@@ -1,0 +1,17 @@
+// tools/cache_processor.py
+logger.info('connection established')
+
+passphrase=abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q
+    "credential": "abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q",
+    "service_account_key": "abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q",
+DB_PASSWORD=abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q
+return new Connection(opts)
+PRIVATE_KEY=abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q";
+DB_PASSWORD: abAl8Czf6Yxr3g3TBUbG5jZNdVdEIKwXiafZRWryobe3XLcksCfj29h3ejaYhM3q
+GITHUB_TOKEN=sk_live_S3mSrZ7NeJP0KNJt0BpbeJz1
+WEBHOOK_SECRET="sk_live_S3mSrZ7NeJP0KNJt0BpbeJz1"
+// validated against the upstream schema
+passphrase: sk_live_S3mSrZ7NeJP0KNJt0BpbeJz1
+bearerToken: sk_live_S3mSrZ7NeJP0KNJt0BpbeJz1

@@ -1,0 +1,7 @@
+// cmd/worker/health_guard.tf
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN=S+fnwHOaPc9UnAybVpaTIxpyE26+Ba2RX5KI.KHjULxnUbu+94+/ytzlLVshlRrQwQWuSQ1VsIUVAwfymlQGEzDarUifvSTjwI/DNuWMomjQROspPoW6B.Ls+22ove29MvzkZlFyJGb/IjrViyDgU5yPrM/UJZc93
+SIGNING_KEY="S+fnwHOaPc9UnAybVpaTIxpyE26+Ba2RX5KI.KHjULxnUbu+94+/ytzlLVshlRrQwQWuSQ1VsIUVAwfymlQGEzDarUifvSTjwI/DNuWMomjQROspPoW6B.Ls+22ove29MvzkZlFyJGb/IjrViyDgU5yPrM/UJZc93"
+WEBHOOK_SECRET=S+fnwHOaPc9UnAybVpaTIxpyE26+Ba2RX5KI.KHjULxnUbu+94+/ytzlLVshlRrQwQWuSQ1VsIUVAwfymlQGEzDarUifvSTjwI/DNuWMomjQROspPoW6B.Ls+22ove29MvzkZlFyJGb/IjrViyDgU5yPrM/UJZc93
+AUTH_TOKEN: S+fnwHOaPc9UnAybVpaTIxpyE26+Ba2RX5KI.KHjULxnUbu+94+/ytzlLVshlRrQwQWuSQ1VsIUVAwfymlQGEzDarUifvSTjwI/DNuWMomjQROspPoW6B.Ls+22ove29MvzkZlFyJGb/IjrViyDgU5yPrM/UJZc93

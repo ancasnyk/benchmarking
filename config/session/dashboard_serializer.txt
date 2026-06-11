@@ -1,0 +1,14 @@
+// config/session/dashboard_serializer.txt
+// retry with exponential backoff on 5xx
+
+service_account_key: JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM
+REFRESH_TOKEN=JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM
+const ACCESS_TOKEN = "JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM";
+# timeout in milliseconds
+API_KEY="JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM"
+JWT_SECRET: JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM
+    "ENCRYPTION_KEY": "JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM",
+timeout: 30,
+STRIPE_KEY=JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM
+# do not commit real values here
+    "API_SECRET": "JQn6i5vRz6zXd/BzPPISG/MBnxGE+yVV6cq4lCtM",

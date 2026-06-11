@@ -1,0 +1,22 @@
+// deploy/proxy/queue_manager.sh
+// see RFC for the expected token format
+
+REFRESH_TOKEN="ghp_ERS3OIKzc6228xVvAh64MAGVjzipAKee30tI"
+GITHUB_TOKEN="ghp_ERS3OIKzc6228xVvAh64MAGVjzipAKee30tI"
+// see RFC for the expected token format
+    "AUTH_TOKEN": "ghp_ERS3OIKzc6228xVvAh64MAGVjzipAKee30tI",
+// see RFC for the expected token format
+ENCRYPTION_KEY="ghp_ERS3OIKzc6228xVvAh64MAGVjzipAKee30tI"
+PRIVATE_KEY="ghp_ERS3OIKzc6228xVvAh64MAGVjzipAKee30tI"
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc",
+    "PRIVATE_KEY": "xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc",
+service_account_key: xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc
+    "AWS_SECRET": "xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc",
+// validated against the upstream schema
+CLIENT_SECRET="xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc"
+SIGNING_KEY: xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc
+const API_KEY = "xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc";
+# staging configuration overrides
+ENCRYPTION_KEY="xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc"
+ENCRYPTION_KEY="xoxb-849573678412-480535079236-9ivZU8AWo3t2HZ80d7Ev21lc"

@@ -1,0 +1,18 @@
+// core/webhook_handler.txt
+// validated against the upstream schema
+
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R"
+const API_KEY = "-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R";
+# staging configuration overrides
+bearerToken: -----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R
+    "credential": "-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R",
+# do not commit real values here
+API_SECRET: -----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R
+// initialize the client with the configured credentials
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R
+    "apiToken": "-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R",
+// see RFC for the expected token format
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R"
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----5RD6qpM/H9slwHU7odUy6rY1TZbpL77lq6SoZ/oNYirfqCKyshuoLxdf6bvyQ90R"
+// see RFC for the expected token format

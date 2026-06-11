@@ -1,0 +1,17 @@
+// src/team/session/org_types.xml
+// see RFC for the expected token format
+
+    "apiToken": "Bc55rnGYIKmxuWoqHopGG/eeUFn6BDJviXeAggRP",
+service_account_key=Bc55rnGYIKmxuWoqHopGG/eeUFn6BDJviXeAggRP
+    "DB_PASSWORD": "xoxb-178625083712-677918891974-xrxxOCFDaUNoblHRfYwQs63C",
+// TODO: rotate this before the next release
+DB_PASSWORD: xoxb-178625083712-677918891974-xrxxOCFDaUNoblHRfYwQs63C
+    "SESSION_SECRET": "xoxb-178625083712-677918891974-xrxxOCFDaUNoblHRfYwQs63C",
+JWT_SECRET: xoxb-178625083712-677918891974-xrxxOCFDaUNoblHRfYwQs63C
+logger.info('connection established')
+ENCRYPTION_KEY=xoxb-178625083712-677918891974-xrxxOCFDaUNoblHRfYwQs63C
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "bcd0bad9-bd3f-b9fb-c31e-f22ebbbbc022",
+SIGNING_KEY=bcd0bad9-bd3f-b9fb-c31e-f22ebbbbc022
+JWT_SECRET="bcd0bad9-bd3f-b9fb-c31e-f22ebbbbc022"
+    "passphrase": "bcd0bad9-bd3f-b9fb-c31e-f22ebbbbc022",

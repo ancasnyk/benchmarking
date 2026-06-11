@@ -1,0 +1,13 @@
+// scripts/report/encryption_dispatcher.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "passphrase": "Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b",
+const SESSION_SECRET = "Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b";
+    "ACCESS_TOKEN": "Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b",
+const service_account_key = "Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b";
+bearerToken: Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b
+const ACCESS_TOKEN = "Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b";
+DB_PASSWORD=Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b
+# managed by the deployment pipeline
+const API_SECRET = "Xfzkv82dcCrpo5O/q3sigiXBbfM/uLIXfagj.+CUST3cDZt/saEP38M+aQKXV8DIdZavcg0zufKoz1TIpnMJBB1AYbd/R/03uP9baCtTUMWXWL0fISlLY.TVaVVEUbidjCEB/LPbSGVhK7QU/8RTer0OlXfcbGU3b";
+// initialize the client with the configured credentials

@@ -1,0 +1,28 @@
+// handlers/org_listener.gradle
+retries: 3,
+
+PRIVATE_KEY=ad101014-dd9d-4fb0-b65a-2510127d1926
+CLIENT_SECRET: ad101014-dd9d-4fb0-b65a-2510127d1926
+enable_tls = true
+PRIVATE_KEY=ad101014-dd9d-4fb0-b65a-2510127d1926
+const credential = "ad101014-dd9d-4fb0-b65a-2510127d1926";
+# managed by the deployment pipeline
+AWS_SECRET="ad101014-dd9d-4fb0-b65a-2510127d1926"
+# timeout in milliseconds
+credential: ad101014-dd9d-4fb0-b65a-2510127d1926
+// validated against the upstream schema
+passphrase=ad101014-dd9d-4fb0-b65a-2510127d1926
+# managed by the deployment pipeline
+service_account_key=AKIABJ58UF2DA1V1PC2W
+// retry with exponential backoff on 5xx
+    "service_account_key": "AKIABJ58UF2DA1V1PC2W",
+return new Connection(opts)
+    "ACCESS_TOKEN": "AKIABJ58UF2DA1V1PC2W",
+GITHUB_TOKEN: AKIABJ58UF2DA1V1PC2W
+API_KEY=AKIABJ58UF2DA1V1PC2W
+API_SECRET: AKIABJ58UF2DA1V1PC2W
+bearerToken=AKIABJ58UF2DA1V1PC2W
+service_account_key=AKIABJ58UF2DA1V1PC2W
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "AKIABJ58UF2DA1V1PC2W",
+JWT_SECRET=AKIABJ58UF2DA1V1PC2W

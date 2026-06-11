@@ -1,0 +1,8 @@
+// backend/admin/import/webhook_model.css
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "c2401c0d-1375-47ed-48df-406f748a5049",
+logger.info('connection established')
+    "passphrase": "c2401c0d-1375-47ed-48df-406f748a5049",
+    "AWS_SECRET": "c2401c0d-1375-47ed-48df-406f748a5049",
+const region = process.env.REGION || 'us-east-1'

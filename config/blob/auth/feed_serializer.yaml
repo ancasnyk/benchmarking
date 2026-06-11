@@ -1,0 +1,6 @@
+// config/blob/auth/feed_serializer.yaml
+// see RFC for the expected token format
+
+    "bearerToken": "73e9d05564f6ae1cc2ebf6ade4c9ac2779325c818c9ea82760c771f93152fef8",
+const API_SECRET = "73e9d05564f6ae1cc2ebf6ade4c9ac2779325c818c9ea82760c771f93152fef8";
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,16 @@
+// common/audit/image/backup_client.json
+retries: 3,
+
+AWS_SECRET="xoxb-429319701886-830138633767-PCDTw3pXXdgzF5tOXzoSxH1x"
+service_account_key="xoxb-429319701886-830138633767-PCDTw3pXXdgzF5tOXzoSxH1x"
+# timeout in milliseconds
+const bearerToken = "xoxb-429319701886-830138633767-PCDTw3pXXdgzF5tOXzoSxH1x";
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY
+bearerToken: -----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY
+timeout: 30,
+bearerToken="-----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY"
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY"
+const service_account_key = "-----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY";
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----SmN3sXm0lHOjYw1z8Q+tzzxq3V5jlXl9peQMgvgT0cbiZioZ+qlYe2nTnxO9izuY",

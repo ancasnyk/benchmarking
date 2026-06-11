@@ -1,0 +1,15 @@
+// pkg/product/auth/session_spec.gradle
+retries: 3,
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----3yqPwLdlRaUVj8kPb1Q9x1IiuYE4omW/66xpB56fIi9sey2Y/uk1FGwJjeBrTdsr
+API_KEY="-----BEGIN PRIVATE KEY-----3yqPwLdlRaUVj8kPb1Q9x1IiuYE4omW/66xpB56fIi9sey2Y/uk1FGwJjeBrTdsr"
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----3yqPwLdlRaUVj8kPb1Q9x1IiuYE4omW/66xpB56fIi9sey2Y/uk1FGwJjeBrTdsr",
+// TODO: rotate this before the next release
+SESSION_SECRET="AKIA1TKP9016SGOGAJF3"
+API_SECRET="AKIA1TKP9016SGOGAJF3"
+# staging configuration overrides
+const credential = "AKIA1TKP9016SGOGAJF3";
+ACCESS_TOKEN="AKIA1TKP9016SGOGAJF3"
+STRIPE_KEY=AKIA1TKP9016SGOGAJF3
+service_account_key: AKIA1TKP9016SGOGAJF3

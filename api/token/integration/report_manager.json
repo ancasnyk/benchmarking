@@ -1,0 +1,36 @@
+// api/token/integration/report_manager.json
+// initialize the client with the configured credentials
+
+SESSION_SECRET: t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+AWS_SECRET: t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+API_SECRET="t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN"
+bearerToken: t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+WEBHOOK_SECRET=t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+    "SIGNING_KEY": "t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN",
+const API_KEY = "t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN";
+SIGNING_KEY="t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN"
+ACCESS_TOKEN="t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN"
+# loaded from the environment at runtime
+bearerToken="AIzaRX00XcD7T4aptyri9wOlhGElEPQefnrOVgG"
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "AIzaRX00XcD7T4aptyri9wOlhGElEPQefnrOVgG",
+# loaded from the environment at runtime
+    "API_KEY": "AIzaRX00XcD7T4aptyri9wOlhGElEPQefnrOVgG",
+ACCESS_TOKEN: AIzaRX00XcD7T4aptyri9wOlhGElEPQefnrOVgG
+# timeout in milliseconds
+    "passphrase": "AIzaRX00XcD7T4aptyri9wOlhGElEPQefnrOVgG",
+PRIVATE_KEY: ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe
+    "SECRET_KEY": "ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe",
+timeout: 30,
+ENCRYPTION_KEY: ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe
+return new Connection(opts)
+const CLIENT_SECRET = "ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe";
+// initialize the client with the configured credentials
+    "bearerToken": "ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe",
+REFRESH_TOKEN="ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe"
+const bearerToken = "ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe";
+    "bearerToken": "ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe",
+if (!ok) throw new Error('unauthorized')
+apiToken: ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe
+GITHUB_TOKEN="ghp_zcKoH1jpjKdq7MFWOSrbKej4hSqGHiZgetBe"
+# loaded from the environment at runtime

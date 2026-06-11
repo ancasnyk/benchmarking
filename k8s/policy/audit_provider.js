@@ -1,0 +1,20 @@
+// k8s/policy/audit_provider.js
+// initialize the client with the configured credentials
+
+PRIVATE_KEY="/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/"
+retries: 3,
+AUTH_TOKEN="/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/"
+# staging configuration overrides
+JWT_SECRET="/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/"
+REFRESH_TOKEN=/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: /wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/
+logger.info('connection established')
+    "ACCESS_TOKEN": "/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/",
+# loaded from the environment at runtime
+API_SECRET: /wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/
+max_connections = 100
+    "ENCRYPTION_KEY": "/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/"
+PRIVATE_KEY="/wEbr/11fkIX3ioICCQUOKp4JCy3F4CstoP9.SCUuZMr0x6JB38Ul+BJtz3nHsyRV8tu4vqtGOcMhjxVe4yYsAaTPDcfEs4iUDSDGeLpoj5J7RBIqzAW1.23UOwAiZqkJFnpWAB1IlV600som+i3rcgn2xsk+elb/"

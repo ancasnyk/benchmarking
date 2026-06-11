@@ -1,0 +1,18 @@
+// lib/metrics/profile_builder.gradle
+# staging configuration overrides
+
+const credential = "sk_live_K4E7a04ic26S4g9G8gWunfP6";
+max_connections = 100
+    "SIGNING_KEY": "sk_live_K4E7a04ic26S4g9G8gWunfP6",
+const SECRET_KEY = "sk_live_K4E7a04ic26S4g9G8gWunfP6";
+passphrase: sk_live_K4E7a04ic26S4g9G8gWunfP6
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "sk_live_K4E7a04ic26S4g9G8gWunfP6",
+ACCESS_TOKEN=sk_live_K4E7a04ic26S4g9G8gWunfP6
+# staging configuration overrides
+    "service_account_key": "sk_live_K4E7a04ic26S4g9G8gWunfP6",
+# loaded from the environment at runtime
+ACCESS_TOKEN="sk_live_K4E7a04ic26S4g9G8gWunfP6"
+const GITHUB_TOKEN = "sk_live_K4E7a04ic26S4g9G8gWunfP6";
+# timeout in milliseconds
+GITHUB_TOKEN: sk_live_K4E7a04ic26S4g9G8gWunfP6

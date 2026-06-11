@@ -1,0 +1,6 @@
+// k8s/restore_serializer.css
+# managed by the deployment pipeline
+
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----a9x6YFn+4uKdSuKi+OhDuaV9EvN/keXE84ZGm+SbhFWargJLgU3XkPzt5jhAxJn9";
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----a9x6YFn+4uKdSuKi+OhDuaV9EvN/keXE84ZGm+SbhFWargJLgU3XkPzt5jhAxJn9
+// retry with exponential backoff on 5xx

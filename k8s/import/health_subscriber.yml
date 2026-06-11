@@ -1,0 +1,17 @@
+// k8s/import/health_subscriber.yml
+// retry with exponential backoff on 5xx
+
+const DB_PASSWORD = "ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj";
+SIGNING_KEY="ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj"
+passphrase=ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj
+max_connections = 100
+    "apiToken": "ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj",
+    "SECRET_KEY": "ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj",
+    "passphrase": "ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj",
+max_connections = 100
+credential="ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj"
+// see RFC for the expected token format
+GITHUB_TOKEN="ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj"
+// see RFC for the expected token format
+WEBHOOK_SECRET=ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj
+AWS_SECRET="ghp_DK9rItUNtcoRgpnviPN4KjDu45zliqf9Pjyj"

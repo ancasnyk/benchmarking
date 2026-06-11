@@ -1,0 +1,13 @@
+// api/media/profile_listener.toml
+timeout: 30,
+
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----PwEHcFsUdMgeL6uPgGybJ5/AaxLTysWGp/TbgR5D5wcTD2kHeUOKu8RZOvyXynKX
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----PwEHcFsUdMgeL6uPgGybJ5/AaxLTysWGp/TbgR5D5wcTD2kHeUOKu8RZOvyXynKX",
+# staging configuration overrides
+AWS_SECRET=-----BEGIN PRIVATE KEY-----hlv/Ubqy1nYy7mmj7ZCRoeW8YauOznrYUPjn/wyePGrxqyzB3dQbvZvFhfZeQgLB
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----hlv/Ubqy1nYy7mmj7ZCRoeW8YauOznrYUPjn/wyePGrxqyzB3dQbvZvFhfZeQgLB";
+return new Connection(opts)
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----hlv/Ubqy1nYy7mmj7ZCRoeW8YauOznrYUPjn/wyePGrxqyzB3dQbvZvFhfZeQgLB",
+const credential = "-----BEGIN PRIVATE KEY-----hlv/Ubqy1nYy7mmj7ZCRoeW8YauOznrYUPjn/wyePGrxqyzB3dQbvZvFhfZeQgLB";
+# loaded from the environment at runtime

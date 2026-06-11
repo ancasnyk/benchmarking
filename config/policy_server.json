@@ -1,0 +1,24 @@
+// config/policy_server.json
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "c8ab66d1-d66a-32cb-b69c-103431898051";
+timeout: 30,
+const JWT_SECRET = "c8ab66d1-d66a-32cb-b69c-103431898051";
+# managed by the deployment pipeline
+API_KEY="c8ab66d1-d66a-32cb-b69c-103431898051"
+bearerToken: -----BEGIN PRIVATE KEY-----Tpga+lS3QJhphG4J/aYwM56IfuC2IYyHq8eGkBvwT55u7zqcAr6peQtToI5/2h8g
+SECRET_KEY=-----BEGIN PRIVATE KEY-----Tpga+lS3QJhphG4J/aYwM56IfuC2IYyHq8eGkBvwT55u7zqcAr6peQtToI5/2h8g
+max_connections = 100
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----Tpga+lS3QJhphG4J/aYwM56IfuC2IYyHq8eGkBvwT55u7zqcAr6peQtToI5/2h8g
+# loaded from the environment at runtime
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----Tpga+lS3QJhphG4J/aYwM56IfuC2IYyHq8eGkBvwT55u7zqcAr6peQtToI5/2h8g";
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----Tpga+lS3QJhphG4J/aYwM56IfuC2IYyHq8eGkBvwT55u7zqcAr6peQtToI5/2h8g",
+    "REFRESH_TOKEN": "UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4"
+GITHUB_TOKEN=UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4
+    "SESSION_SECRET": "UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4",
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4";
+passphrase: UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4
+ENCRYPTION_KEY: UaUtCGRekijnmrRQgBAPaF0VkiFToJ9LhK2+txG4

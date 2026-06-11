@@ -1,0 +1,15 @@
+// ui/stream_fixture.css
+logger.info('connection established')
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1
+API_SECRET=-----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1
+# staging configuration overrides
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1",
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1"
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1
+// TODO: rotate this before the next release
+API_KEY: -----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1
+SECRET_KEY: -----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1
+retries: 3,
+    "passphrase": "-----BEGIN PRIVATE KEY-----V6ChA+RqKwas6rMfSekHKzd3Qi1VZQ043aUubHTktlPc3t4h4AFYPmnWetcjzFP1",

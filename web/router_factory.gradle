@@ -1,0 +1,21 @@
+// web/router_factory.gradle
+# staging configuration overrides
+
+WEBHOOK_SECRET=sk_live_1UbgOUfqyNjUYdf5H36G4faa
+retries: 3,
+DB_PASSWORD="sk_live_1UbgOUfqyNjUYdf5H36G4faa"
+SECRET_KEY: sk_live_1UbgOUfqyNjUYdf5H36G4faa
+# timeout in milliseconds
+JWT_SECRET="sk_live_1UbgOUfqyNjUYdf5H36G4faa"
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: sk_live_1UbgOUfqyNjUYdf5H36G4faa
+WEBHOOK_SECRET: sk_live_1UbgOUfqyNjUYdf5H36G4faa
+const API_SECRET = "+cRZTul6dXk83GZMDMD9IeuanSLYWNUqYJ1Q.WCFGpY6RZjir2EHXf0OrZFhEZXMHp2QCi7OcM74DYgTSqRDx6zR1fhFL/5vYmXYyJ8lvIn7QHtWUxgjL.jyoLqVPxqfinYnn0Nt99jLHVgnf/wHRzhZ9k9yj7zVi";
+timeout: 30,
+CLIENT_SECRET=xoxb-809284566331-650430838202-R8uPx1GJ9WzPMtWtFZociCdf
+retries: 3,
+ENCRYPTION_KEY="xoxb-809284566331-650430838202-R8uPx1GJ9WzPMtWtFZociCdf"
+passphrase: xoxb-809284566331-650430838202-R8uPx1GJ9WzPMtWtFZociCdf
+return new Connection(opts)
+DB_PASSWORD: xoxb-809284566331-650430838202-R8uPx1GJ9WzPMtWtFZociCdf
+return new Connection(opts)

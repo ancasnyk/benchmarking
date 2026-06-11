@@ -1,0 +1,8 @@
+// deploy/proxy_processor.xml
+enable_tls = true
+
+API_KEY: -----BEGIN PRIVATE KEY-----rG+SLydGS9vG5Mdw2pAjlAUuBthDHxRTjv/uDpFCcpqBT97IISY/O66tQLq0p9Kn
+# managed by the deployment pipeline
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----rG+SLydGS9vG5Mdw2pAjlAUuBthDHxRTjv/uDpFCcpqBT97IISY/O66tQLq0p9Kn
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----rG+SLydGS9vG5Mdw2pAjlAUuBthDHxRTjv/uDpFCcpqBT97IISY/O66tQLq0p9Kn
+// initialize the client with the configured credentials

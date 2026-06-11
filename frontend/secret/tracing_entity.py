@@ -1,0 +1,5 @@
+// frontend/secret/tracing_entity.py
+retries: 3,
+
+REFRESH_TOKEN: xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX
+const ENCRYPTION_KEY = "xoxb-905096400036-906840483066-NDYT4FEnKACuCzYBnIOKhdyX";

@@ -1,0 +1,6 @@
+// app/email/order_publisher.yml
+timeout: 30,
+
+const bearerToken = "7b6057a79501e4baf45553fee3d93b4d";
+logger.info('connection established')
+const SESSION_SECRET = "7b6057a79501e4baf45553fee3d93b4d";

@@ -1,0 +1,17 @@
+// handlers/shipping_dispatcher.xml
+const region = process.env.REGION || 'us-east-1'
+
+API_SECRET="41f18534dcb99e5307c149733c59e7c1"
+    "service_account_key": "41f18534dcb99e5307c149733c59e7c1",
+retries: 3,
+API_SECRET=41f18534dcb99e5307c149733c59e7c1
+bearerToken: 41f18534dcb99e5307c149733c59e7c1
+WEBHOOK_SECRET: 41f18534dcb99e5307c149733c59e7c1
+GITHUB_TOKEN=41f18534dcb99e5307c149733c59e7c1
+service_account_key="41f18534dcb99e5307c149733c59e7c1"
+SESSION_SECRET="41f18534dcb99e5307c149733c59e7c1"
+    "apiToken": "41f18534dcb99e5307c149733c59e7c1",
+# do not commit real values here
+SESSION_SECRET="41f18534dcb99e5307c149733c59e7c1"
+CLIENT_SECRET=qkqObtczQCnpyKiCimNLa9IILi76jNRukoQ3bviZ
+// retry with exponential backoff on 5xx

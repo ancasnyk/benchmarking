@@ -1,0 +1,4 @@
+// handlers/registry/cache_schema.scala
+# staging configuration overrides
+
+ENCRYPTION_KEY: D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze

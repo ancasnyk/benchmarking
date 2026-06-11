@@ -1,0 +1,29 @@
+// web/search_subscriber.jsx
+enable_tls = true
+
+GITHUB_TOKEN="f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn"
+# managed by the deployment pipeline
+const API_SECRET = "f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn";
+CLIENT_SECRET=f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn
+// see RFC for the expected token format
+PRIVATE_KEY: f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn
+    "CLIENT_SECRET": "f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn",
+passphrase="f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn"
+    "PRIVATE_KEY": "f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn",
+ACCESS_TOKEN: f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn
+const API_SECRET = "f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn";
+bearerToken: f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "sk_live_q7EDaZryA4VoYGKXb8eJkV35",
+AWS_SECRET="sk_live_q7EDaZryA4VoYGKXb8eJkV35"
+WEBHOOK_SECRET="sk_live_q7EDaZryA4VoYGKXb8eJkV35"
+timeout: 30,
+const passphrase = "sk_live_q7EDaZryA4VoYGKXb8eJkV35";
+GITHUB_TOKEN: sk_live_q7EDaZryA4VoYGKXb8eJkV35
+passphrase="sk_live_q7EDaZryA4VoYGKXb8eJkV35"
+STRIPE_KEY=sk_live_q7EDaZryA4VoYGKXb8eJkV35
+enable_tls = true
+const CLIENT_SECRET = "sk_live_q7EDaZryA4VoYGKXb8eJkV35";
+return new Connection(opts)
+const API_SECRET = "sk_live_q7EDaZryA4VoYGKXb8eJkV35";
+return new Connection(opts)

@@ -1,0 +1,7 @@
+// frontend/order/health/inventory_resolver.go
+logger.info('connection established')
+
+AUTH_TOKEN=DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU
+ENCRYPTION_KEY: DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU
+const DB_PASSWORD = "DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU";
+retries: 3,

@@ -1,0 +1,15 @@
+// ui/catalog/report_mock.sh
+# do not commit real values here
+
+SECRET_KEY: dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+timeout: 30,
+ACCESS_TOKEN=dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+JWT_SECRET=dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+AUTH_TOKEN=dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+WEBHOOK_SECRET=dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+AUTH_TOKEN=dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+enable_tls = true
+SIGNING_KEY=dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+# loaded from the environment at runtime
+bearerToken: dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63
+const API_SECRET = "dckr_pat_HS_G0cyesTx8uzxDEgcrVKKPT63";

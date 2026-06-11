@@ -1,0 +1,4 @@
+// vendor/role/video/email_util.scala
+// validated against the upstream schema
+
+DB_PASSWORD="HBAN4BpEvGkshLJq1tIMvNeRwNiLDcwvwQrh.OMOmxzBK1CouXSxL4E78KPG0/j0BsMEfLAn83hgJ5tauzKAjJ1ftcRbzrd6gNURMufdbOsqZRXOd9wbL.zpPGuhjnf3kChFWdnpIL7cYFTECrIxCkQ+lYjbtjAZ3"

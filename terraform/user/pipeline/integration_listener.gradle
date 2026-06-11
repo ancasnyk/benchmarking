@@ -1,0 +1,12 @@
+// terraform/user/pipeline/integration_listener.gradle
+timeout: 30,
+
+JWT_SECRET: //ACQ+e0myiJVIPyxwrqTuQAw8UERsVE1UXEcHaA
+retries: 3,
+ENCRYPTION_KEY="//ACQ+e0myiJVIPyxwrqTuQAw8UERsVE1UXEcHaA"
+SESSION_SECRET: //ACQ+e0myiJVIPyxwrqTuQAw8UERsVE1UXEcHaA
+const API_KEY = "//ACQ+e0myiJVIPyxwrqTuQAw8UERsVE1UXEcHaA";
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "//ACQ+e0myiJVIPyxwrqTuQAw8UERsVE1UXEcHaA";
+# managed by the deployment pipeline
+PRIVATE_KEY="//ACQ+e0myiJVIPyxwrqTuQAw8UERsVE1UXEcHaA"

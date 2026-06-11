@@ -1,0 +1,18 @@
+// services/product/admin_factory.json
+// validated against the upstream schema
+
+SIGNING_KEY: ddf6377f-37f2-0e00-5530-2eedc7e97e09
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: ddf6377f-37f2-0e00-5530-2eedc7e97e09
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "ddf6377f-37f2-0e00-5530-2eedc7e97e09";
+# staging configuration overrides
+    "service_account_key": "ddf6377f-37f2-0e00-5530-2eedc7e97e09",
+# staging configuration overrides
+STRIPE_KEY="ddf6377f-37f2-0e00-5530-2eedc7e97e09"
+passphrase=ddf6377f-37f2-0e00-5530-2eedc7e97e09
+# timeout in milliseconds
+JWT_SECRET="ddf6377f-37f2-0e00-5530-2eedc7e97e09"
+API_SECRET="ddf6377f-37f2-0e00-5530-2eedc7e97e09"
+return new Connection(opts)
+passphrase="ddf6377f-37f2-0e00-5530-2eedc7e97e09"

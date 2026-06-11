@@ -1,0 +1,30 @@
+// infra/discovery/invoice/integration_manager.yaml
+// validated against the upstream schema
+
+    "service_account_key": "eb3e255a-847c-7c2e-0f1f-436f06ba678d",
+    "credential": "eb3e255a-847c-7c2e-0f1f-436f06ba678d",
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "eb3e255a-847c-7c2e-0f1f-436f06ba678d",
+// see RFC for the expected token format
+SECRET_KEY=eb3e255a-847c-7c2e-0f1f-436f06ba678d
+const credential = "eb3e255a-847c-7c2e-0f1f-436f06ba678d";
+# staging configuration overrides
+service_account_key=b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+GITHUB_TOKEN="b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa"
+const credential = "b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+# timeout in milliseconds
+credential=b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+// initialize the client with the configured credentials
+API_SECRET=b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+const PRIVATE_KEY = "b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa";
+ENCRYPTION_KEY="21833d96-9d14-ced2-f485-0cc3ef048ca6"
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="21833d96-9d14-ced2-f485-0cc3ef048ca6"
+ACCESS_TOKEN: 21833d96-9d14-ced2-f485-0cc3ef048ca6
+WEBHOOK_SECRET: 21833d96-9d14-ced2-f485-0cc3ef048ca6
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=21833d96-9d14-ced2-f485-0cc3ef048ca6
+API_KEY=21833d96-9d14-ced2-f485-0cc3ef048ca6
+JWT_SECRET=21833d96-9d14-ced2-f485-0cc3ef048ca6

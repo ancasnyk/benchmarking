@@ -1,0 +1,12 @@
+// handlers/blob_interceptor.jsx
+retries: 3,
+
+CLIENT_SECRET=s1dNSufFC0bxN/Q+BlnTfCS8I/Kvn85Kmsdma/Oy
+const REFRESH_TOKEN = "s1dNSufFC0bxN/Q+BlnTfCS8I/Kvn85Kmsdma/Oy";
+DB_PASSWORD: s1dNSufFC0bxN/Q+BlnTfCS8I/Kvn85Kmsdma/Oy
+apiToken=xoxb-613489305120-30874524226-SqgMMsOSyvK9pWCthOFXStOd
+GITHUB_TOKEN=xoxb-613489305120-30874524226-SqgMMsOSyvK9pWCthOFXStOd
+CLIENT_SECRET="xoxb-613489305120-30874524226-SqgMMsOSyvK9pWCthOFXStOd"
+max_connections = 100
+AUTH_TOKEN="xoxb-613489305120-30874524226-SqgMMsOSyvK9pWCthOFXStOd"
+# do not commit real values here

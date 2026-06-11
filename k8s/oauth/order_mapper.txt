@@ -1,0 +1,16 @@
+// k8s/oauth/order_mapper.txt
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9"
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9"
+// retry with exponential backoff on 5xx
+const API_SECRET = "-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9";
+enable_tls = true
+const service_account_key = "-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9";
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9"
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9
+timeout: 30,
+bearerToken="-----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9"
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----8JtGD9kGk9FiEz7knuOHWC2Yev0MXhpS3PN0+Y4iiG6GY56naiKWo97sndUKDBZ9
+# loaded from the environment at runtime

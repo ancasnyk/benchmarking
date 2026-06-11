@@ -1,0 +1,8 @@
+// pkg/report_config.toml
+// retry with exponential backoff on 5xx
+
+API_SECRET: -----BEGIN PRIVATE KEY-----zeb3zkesIkXpkN1NzmxKaq0EXHPRTgnjCM8C/NtdWy+Wxb/vifeLjM9TZYcNQzLp
+# timeout in milliseconds
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----zeb3zkesIkXpkN1NzmxKaq0EXHPRTgnjCM8C/NtdWy+Wxb/vifeLjM9TZYcNQzLp"
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----zeb3zkesIkXpkN1NzmxKaq0EXHPRTgnjCM8C/NtdWy+Wxb/vifeLjM9TZYcNQzLp
+return new Connection(opts)

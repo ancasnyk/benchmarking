@@ -1,0 +1,11 @@
+// vendor/cache/org/integration_logger.yaml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=AKIA5CKDM2CZIZH7REL4
+REFRESH_TOKEN="AKIA5CKDM2CZIZH7REL4"
+# managed by the deployment pipeline
+    "apiToken": "AKIA5CKDM2CZIZH7REL4",
+    "SIGNING_KEY": "AKIA5CKDM2CZIZH7REL4",
+const service_account_key = "AKIA5CKDM2CZIZH7REL4";
+enable_tls = true
+    "AUTH_TOKEN": "AKIA5CKDM2CZIZH7REL4",

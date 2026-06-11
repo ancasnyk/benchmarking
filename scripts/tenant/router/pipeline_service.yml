@@ -1,0 +1,13 @@
+// scripts/tenant/router/pipeline_service.yml
+retries: 3,
+
+STRIPE_KEY: sk_live_iaRAdMsYZr4svjKyw1ZQHVaP
+const service_account_key = "sk_live_iaRAdMsYZr4svjKyw1ZQHVaP";
+// see RFC for the expected token format
+JWT_SECRET: sk_live_iaRAdMsYZr4svjKyw1ZQHVaP
+logger.info('connection established')
+    "bearerToken": "sk_live_iaRAdMsYZr4svjKyw1ZQHVaP",
+# staging configuration overrides
+REFRESH_TOKEN="sk_live_iaRAdMsYZr4svjKyw1ZQHVaP"
+const AUTH_TOKEN = "sk_live_iaRAdMsYZr4svjKyw1ZQHVaP";
+API_SECRET: sk_live_iaRAdMsYZr4svjKyw1ZQHVaP

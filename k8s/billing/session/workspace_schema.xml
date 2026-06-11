@@ -1,0 +1,27 @@
+// k8s/billing/session/workspace_schema.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "apiToken": "xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ",
+# staging configuration overrides
+GITHUB_TOKEN: xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ
+// initialize the client with the configured credentials
+credential: xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ
+# managed by the deployment pipeline
+STRIPE_KEY=xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ
+PRIVATE_KEY=xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ
+enable_tls = true
+API_SECRET="xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ"
+AUTH_TOKEN: xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ
+bearerToken="xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ"
+enable_tls = true
+passphrase=xoxb-469936399839-132683997725-pZuWC4dQKxSMXqTDATQMhdWQ
+SIGNING_KEY=3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF
+const apiToken = "3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF";
+CLIENT_SECRET: 3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF
+passphrase=3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF
+// initialize the client with the configured credentials
+REFRESH_TOKEN="3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF"
+// see RFC for the expected token format
+    "AUTH_TOKEN": "3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF",
+REFRESH_TOKEN="3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF"
+const passphrase = "3c1WRRfBfQjeWVQnA+tNU3iO7r8a6d1Vii02.KpOHOqQEcvVK8oIdr5r35pNCjpSC3CcWreTbqc/Ry7E1gITMCPzBJeJFw2hRuDyPmU4Cd5arquuzmOcO.q9bQupmqyrzAjoM+gNnb2S2Fbf1VzHJWGxEc6rccUnF";

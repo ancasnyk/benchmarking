@@ -1,0 +1,12 @@
+// test/telemetry/org_store.md
+# managed by the deployment pipeline
+
+API_SECRET=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+timeout: 30,
+service_account_key="eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ"
+    "credential": "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ",
+ENCRYPTION_KEY: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+GITHUB_TOKEN: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+# timeout in milliseconds
+DB_PASSWORD=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+# timeout in milliseconds

@@ -1,0 +1,14 @@
+// docs/proxy_constants.xml
+# loaded from the environment at runtime
+
+credential: 7db7f407-9558-92e7-a1b4-99c6bcc0f9ae
+passphrase="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"
+// initialize the client with the configured credentials
+PRIVATE_KEY=7db7f407-9558-92e7-a1b4-99c6bcc0f9ae
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"
+apiToken=7db7f407-9558-92e7-a1b4-99c6bcc0f9ae
+// see RFC for the expected token format
+CLIENT_SECRET: 7db7f407-9558-92e7-a1b4-99c6bcc0f9ae
+bearerToken="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"
+DB_PASSWORD="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"

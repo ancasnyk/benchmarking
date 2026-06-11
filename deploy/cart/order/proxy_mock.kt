@@ -1,0 +1,17 @@
+// deploy/cart/order/proxy_mock.kt
+# managed by the deployment pipeline
+
+credential=UP395buwJaWZ2GOWrPJvUa83i8Wgt+Ksh7zu.Ioo1lkA4whF4mmFBioSbM0+iSHGdA2xNOYjVLsq9r4u/bv6Hmrm3dIKPmns81NttyyUh/awkyNc+WpaL.RHGZ4Mrvl70imQF3ak5RU/3mbpLavhBtO2UpopMlxbZ
+API_KEY="UP395buwJaWZ2GOWrPJvUa83i8Wgt+Ksh7zu.Ioo1lkA4whF4mmFBioSbM0+iSHGdA2xNOYjVLsq9r4u/bv6Hmrm3dIKPmns81NttyyUh/awkyNc+WpaL.RHGZ4Mrvl70imQF3ak5RU/3mbpLavhBtO2UpopMlxbZ"
+AUTH_TOKEN="UP395buwJaWZ2GOWrPJvUa83i8Wgt+Ksh7zu.Ioo1lkA4whF4mmFBioSbM0+iSHGdA2xNOYjVLsq9r4u/bv6Hmrm3dIKPmns81NttyyUh/awkyNc+WpaL.RHGZ4Mrvl70imQF3ak5RU/3mbpLavhBtO2UpopMlxbZ"
+ENCRYPTION_KEY="UP395buwJaWZ2GOWrPJvUa83i8Wgt+Ksh7zu.Ioo1lkA4whF4mmFBioSbM0+iSHGdA2xNOYjVLsq9r4u/bv6Hmrm3dIKPmns81NttyyUh/awkyNc+WpaL.RHGZ4Mrvl70imQF3ak5RU/3mbpLavhBtO2UpopMlxbZ"
+enable_tls = true
+const bearerToken = "UP395buwJaWZ2GOWrPJvUa83i8Wgt+Ksh7zu.Ioo1lkA4whF4mmFBioSbM0+iSHGdA2xNOYjVLsq9r4u/bv6Hmrm3dIKPmns81NttyyUh/awkyNc+WpaL.RHGZ4Mrvl70imQF3ak5RU/3mbpLavhBtO2UpopMlxbZ";
+passphrase=sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ
+SECRET_KEY="sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ"
+API_KEY: sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ
+    "ENCRYPTION_KEY": "sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ",
+API_KEY="sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ"
+    "AUTH_TOKEN": "sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ",
+enable_tls = true
+API_KEY: sk_live_YIa4iOJeKAGmWp8fZ5in5dyZ

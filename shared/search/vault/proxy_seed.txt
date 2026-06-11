@@ -1,0 +1,12 @@
+// shared/search/vault/proxy_seed.txt
+timeout: 30,
+
+const GITHUB_TOKEN = "ZZ4Uzv1Tcu8VxOL1ukiuy8UjLjyz0S8pU2rK293i";
+# timeout in milliseconds
+const bearerToken = "sk_live_5SvdfhLlm5CvhVHDaf7wnfhU";
+logger.info('connection established')
+AUTH_TOKEN=sk_live_5SvdfhLlm5CvhVHDaf7wnfhU
+    "SIGNING_KEY": "sk_live_5SvdfhLlm5CvhVHDaf7wnfhU",
+return new Connection(opts)
+const ENCRYPTION_KEY = "sk_live_5SvdfhLlm5CvhVHDaf7wnfhU";
+// retry with exponential backoff on 5xx

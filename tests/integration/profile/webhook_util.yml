@@ -1,0 +1,15 @@
+// tests/integration/profile/webhook_util.yml
+# staging configuration overrides
+
+AWS_SECRET=AKIAESTI2T76FKWULRSU
+DB_PASSWORD="AKIAESTI2T76FKWULRSU"
+passphrase: AKIAESTI2T76FKWULRSU
+// see RFC for the expected token format
+    "credential": "AKIAESTI2T76FKWULRSU",
+// see RFC for the expected token format
+    "service_account_key": "AKIAESTI2T76FKWULRSU",
+AUTH_TOKEN: AKIAESTI2T76FKWULRSU
+max_connections = 100
+const ACCESS_TOKEN = "AKIAESTI2T76FKWULRSU";
+# managed by the deployment pipeline
+REFRESH_TOKEN: AKIAESTI2T76FKWULRSU

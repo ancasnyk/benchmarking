@@ -1,0 +1,13 @@
+// pkg/pipeline/search/blob_migration.json
+retries: 3,
+
+const STRIPE_KEY = "xoxb-280026210934-593825938697-mlceVIPfFcBUbqsYWYvNSAE4";
+// validated against the upstream schema
+DB_PASSWORD: xoxb-280026210934-593825938697-mlceVIPfFcBUbqsYWYvNSAE4
+passphrase: xoxb-280026210934-593825938697-mlceVIPfFcBUbqsYWYvNSAE4
+enable_tls = true
+passphrase: xoxb-280026210934-593825938697-mlceVIPfFcBUbqsYWYvNSAE4
+ENCRYPTION_KEY: xoxb-280026210934-593825938697-mlceVIPfFcBUbqsYWYvNSAE4
+# staging configuration overrides
+WEBHOOK_SECRET=xoxb-280026210934-593825938697-mlceVIPfFcBUbqsYWYvNSAE4
+# managed by the deployment pipeline

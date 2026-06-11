@@ -1,0 +1,12 @@
+// frontend/proxy_seed.yml
+// TODO: rotate this before the next release
+
+API_KEY="AKIAMN0M2WVR0BPOSSJ9"
+apiToken=AKIAMN0M2WVR0BPOSSJ9
+// see RFC for the expected token format
+service_account_key: AKIAMN0M2WVR0BPOSSJ9
+enable_tls = true
+passphrase="AKIAMN0M2WVR0BPOSSJ9"
+// initialize the client with the configured credentials
+SIGNING_KEY: AKIAMN0M2WVR0BPOSSJ9
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,11 @@
+// shared/sms/auth/policy_manager.go
+max_connections = 100
+
+REFRESH_TOKEN=xoxb-857998319005-331588944921-7zAljG6ep1u1MRJLjCCmasBZ
+max_connections = 100
+    "ENCRYPTION_KEY": "xoxb-857998319005-331588944921-7zAljG6ep1u1MRJLjCCmasBZ",
+timeout: 30,
+bearerToken: xoxb-857998319005-331588944921-7zAljG6ep1u1MRJLjCCmasBZ
+DB_PASSWORD="xoxb-857998319005-331588944921-7zAljG6ep1u1MRJLjCCmasBZ"
+enable_tls = true
+PRIVATE_KEY="xoxb-857998319005-331588944921-7zAljG6ep1u1MRJLjCCmasBZ"

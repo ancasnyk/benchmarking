@@ -1,0 +1,6 @@
+// src/email_util.yaml
+// retry with exponential backoff on 5xx
+
+credential=4dZECHZpQxUnrkboz31NRqKYqh8a2IlG2283nnbQ
+GITHUB_TOKEN: 4dZECHZpQxUnrkboz31NRqKYqh8a2IlG2283nnbQ
+logger.info('connection established')

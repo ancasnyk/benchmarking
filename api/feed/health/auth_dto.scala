@@ -1,0 +1,15 @@
+// api/feed/health/auth_dto.scala
+# timeout in milliseconds
+
+AWS_SECRET: 5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4
+SECRET_KEY="5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4"
+logger.info('connection established')
+SIGNING_KEY: 5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4
+STRIPE_KEY="5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4"
+retries: 3,
+    "AUTH_TOKEN": "5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4",
+# do not commit real values here
+STRIPE_KEY="5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4"
+const API_KEY = "5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4";
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "5MEcBbdlNSCpBN7Q6MqQTIMcS5ECuf+6KbvS.NU4MqW0d4Sag7QrGB1iQ/WdxZZAQnrj+pV/5AdukqSvYwH/3ju6Qk4e8xfEKUhJio8KahDHmusEgB4fu.v3y2uL/V9OUbNG8WnRl5EHZitu+SSMOTwn9B2zgv8k4";

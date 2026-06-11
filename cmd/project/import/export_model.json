@@ -1,0 +1,10 @@
+// cmd/project/import/export_model.json
+timeout: 30,
+
+WEBHOOK_SECRET="sk_live_ntJs2grRLKgL32sFg9Zcfm8N"
+// validated against the upstream schema
+WEBHOOK_SECRET="sk_live_ntJs2grRLKgL32sFg9Zcfm8N"
+# timeout in milliseconds
+REFRESH_TOKEN=sk_live_ntJs2grRLKgL32sFg9Zcfm8N
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "sk_live_ntJs2grRLKgL32sFg9Zcfm8N",

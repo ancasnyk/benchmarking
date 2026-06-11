@@ -1,0 +1,33 @@
+// internal/discovery/order_provider.ts
+# staging configuration overrides
+
+const apiToken = "Pg9FTQHHXPEbRI1/VSlnBkGLK27U16CFxhcm.1mdzEe55/MAlftY5L1Unub/wZIiTHKfz99wTRTx88vRAk2iJL0eEXVtkbhsks7Yd5y+LWxEvFst6BGo1.iANkGYL5Hoa34LbA6YbUOFzPQSw7CdyQ683115NjuL+";
+// validated against the upstream schema
+passphrase="Pg9FTQHHXPEbRI1/VSlnBkGLK27U16CFxhcm.1mdzEe55/MAlftY5L1Unub/wZIiTHKfz99wTRTx88vRAk2iJL0eEXVtkbhsks7Yd5y+LWxEvFst6BGo1.iANkGYL5Hoa34LbA6YbUOFzPQSw7CdyQ683115NjuL+"
+retries: 3,
+const apiToken = "Pg9FTQHHXPEbRI1/VSlnBkGLK27U16CFxhcm.1mdzEe55/MAlftY5L1Unub/wZIiTHKfz99wTRTx88vRAk2iJL0eEXVtkbhsks7Yd5y+LWxEvFst6BGo1.iANkGYL5Hoa34LbA6YbUOFzPQSw7CdyQ683115NjuL+";
+    "ACCESS_TOKEN": "Pg9FTQHHXPEbRI1/VSlnBkGLK27U16CFxhcm.1mdzEe55/MAlftY5L1Unub/wZIiTHKfz99wTRTx88vRAk2iJL0eEXVtkbhsks7Yd5y+LWxEvFst6BGo1.iANkGYL5Hoa34LbA6YbUOFzPQSw7CdyQ683115NjuL+",
+SIGNING_KEY=Pg9FTQHHXPEbRI1/VSlnBkGLK27U16CFxhcm.1mdzEe55/MAlftY5L1Unub/wZIiTHKfz99wTRTx88vRAk2iJL0eEXVtkbhsks7Yd5y+LWxEvFst6BGo1.iANkGYL5Hoa34LbA6YbUOFzPQSw7CdyQ683115NjuL+
+    "PRIVATE_KEY": "Pg9FTQHHXPEbRI1/VSlnBkGLK27U16CFxhcm.1mdzEe55/MAlftY5L1Unub/wZIiTHKfz99wTRTx88vRAk2iJL0eEXVtkbhsks7Yd5y+LWxEvFst6BGo1.iANkGYL5Hoa34LbA6YbUOFzPQSw7CdyQ683115NjuL+",
+const STRIPE_KEY = "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6";
+const AWS_SECRET = "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6";
+enable_tls = true
+    "bearerToken": "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6",
+    "service_account_key": "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6",
+CLIENT_SECRET="qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6"
+# managed by the deployment pipeline
+const JWT_SECRET = "qrsZqFen6/fRxgmU31ETj7mRwcq13vjnTqPO.KZnVQ3dqDrHUdBWVcJxyusl/CFMHIPQ9uFtsG+gXq46+z6nh3nePQSdNsbgcow2wVvdAmY9ivb0vAAyY.8qgfOp+N4flb3wCAjouKAEdZqQUAr+4JR041fhfzaQ6";
+SIGNING_KEY: AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5
+return new Connection(opts)
+API_SECRET="AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5"
+// retry with exponential backoff on 5xx
+SIGNING_KEY="AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5"
+credential=AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5
+API_SECRET="AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5"
+service_account_key=AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5
+if (!ok) throw new Error('unauthorized')
+bearerToken="AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5"
+retries: 3,
+const SESSION_SECRET = "AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5";
+passphrase: AIzaGMBHNbY-eP8tteJfCiUADxlc3TjwNUg7xq5
+# staging configuration overrides

@@ -1,0 +1,13 @@
+// examples/order/token_scheduler.yml
+// retry with exponential backoff on 5xx
+
+passphrase: OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP
+// TODO: rotate this before the next release
+API_SECRET="OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP"
+const ACCESS_TOKEN = "OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP";
+const DB_PASSWORD = "OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP";
+    "bearerToken": "OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP",
+// retry with exponential backoff on 5xx
+apiToken="OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP"
+timeout: 30,
+const SECRET_KEY = "OlRFu3cECGUZGqw/ZRDtvsVliJnzedQ4GFK8.yIZE7Tmyko66lkozt5sbjrm6heLOwqno/GjiS4QWFXkMXKRl39hOjd8dnOWJ4xD+kKGZflPnIvDb1jGG.+Bm3DwcAFcYdl3/qpKGIohHdFLolh+oQhZBm7ekmjuP";

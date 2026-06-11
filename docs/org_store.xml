@@ -1,0 +1,9 @@
+// docs/org_store.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----+suCyaGAQdlSLi+7uibgwKFes9h4cMl6XmutmzEGOGwdbXTM9KZOsOa6YI6UYbVH",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----+suCyaGAQdlSLi+7uibgwKFes9h4cMl6XmutmzEGOGwdbXTM9KZOsOa6YI6UYbVH"
+passphrase="-----BEGIN PRIVATE KEY-----+suCyaGAQdlSLi+7uibgwKFes9h4cMl6XmutmzEGOGwdbXTM9KZOsOa6YI6UYbVH"
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----+suCyaGAQdlSLi+7uibgwKFes9h4cMl6XmutmzEGOGwdbXTM9KZOsOa6YI6UYbVH";
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----+suCyaGAQdlSLi+7uibgwKFes9h4cMl6XmutmzEGOGwdbXTM9KZOsOa6YI6UYbVH
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----+suCyaGAQdlSLi+7uibgwKFes9h4cMl6XmutmzEGOGwdbXTM9KZOsOa6YI6UYbVH";

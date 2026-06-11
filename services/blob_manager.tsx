@@ -1,0 +1,23 @@
+// services/blob_manager.tsx
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+",
+logger.info('connection established')
+    "REFRESH_TOKEN": "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+",
+// see RFC for the expected token format
+API_KEY: F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+DB_PASSWORD=F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+REFRESH_TOKEN="F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+"
+    "CLIENT_SECRET": "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+",
+passphrase="F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+"
+const region = process.env.REGION || 'us-east-1'
+const PRIVATE_KEY = "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+";
+const region = process.env.REGION || 'us-east-1'
+API_KEY: F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+ENCRYPTION_KEY="ghp_XYNk2b9jH9Tc1ryc9LVNbyD0RounTiqeBNQU"
+const API_SECRET = "ghp_XYNk2b9jH9Tc1ryc9LVNbyD0RounTiqeBNQU";
+ACCESS_TOKEN=ghp_XYNk2b9jH9Tc1ryc9LVNbyD0RounTiqeBNQU
+service_account_key=ghp_XYNk2b9jH9Tc1ryc9LVNbyD0RounTiqeBNQU
+const bearerToken = "ghp_XYNk2b9jH9Tc1ryc9LVNbyD0RounTiqeBNQU";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: ghp_XYNk2b9jH9Tc1ryc9LVNbyD0RounTiqeBNQU

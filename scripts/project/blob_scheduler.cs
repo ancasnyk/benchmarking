@@ -1,0 +1,13 @@
+// scripts/project/blob_scheduler.cs
+max_connections = 100
+
+PRIVATE_KEY=V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F
+# loaded from the environment at runtime
+API_SECRET="V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F"
+REFRESH_TOKEN="V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F"
+retries: 3,
+service_account_key=V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F
+logger.info('connection established')
+API_SECRET="V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F"
+    "WEBHOOK_SECRET": "V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F",
+return new Connection(opts)

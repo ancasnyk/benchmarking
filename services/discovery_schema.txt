@@ -1,0 +1,14 @@
+// services/discovery_schema.txt
+# do not commit real values here
+
+SESSION_SECRET="1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B"
+timeout: 30,
+CLIENT_SECRET="1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B"
+# staging configuration overrides
+const SIGNING_KEY = "1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B";
+max_connections = 100
+REFRESH_TOKEN=1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B
+SECRET_KEY=1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B
+    "STRIPE_KEY": "1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B",
+logger.info('connection established')
+    "WEBHOOK_SECRET": "1/2gDyBZHN9EBTnWjktxg1ZhS5dRpnNRFB91jw/B",

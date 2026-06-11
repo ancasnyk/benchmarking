@@ -1,0 +1,8 @@
+// deploy/product/file/logging_constants.toml
+max_connections = 100
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----hkQ6PE9N3kI1fdiucBqykMCK/TGlpC+JZWfcB3IVggylh3V9wVdKHniBvt6Gc7ID
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----hkQ6PE9N3kI1fdiucBqykMCK/TGlpC+JZWfcB3IVggylh3V9wVdKHniBvt6Gc7ID"
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----hkQ6PE9N3kI1fdiucBqykMCK/TGlpC+JZWfcB3IVggylh3V9wVdKHniBvt6Gc7ID",
+// see RFC for the expected token format
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----hkQ6PE9N3kI1fdiucBqykMCK/TGlpC+JZWfcB3IVggylh3V9wVdKHniBvt6Gc7ID";

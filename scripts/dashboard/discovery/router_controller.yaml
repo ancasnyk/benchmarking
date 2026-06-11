@@ -1,0 +1,6 @@
+// scripts/dashboard/discovery/router_controller.yaml
+# loaded from the environment at runtime
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----5Bo9QKOsmjVEQPEaJGYHtAQsZTvGWyC8AvmFb5eKMIygSUP4RRyG7sx4J+5wvwDS
+const bearerToken = "37500127-db06-3f56-47b4-b634d6ee187f";
+// TODO: rotate this before the next release

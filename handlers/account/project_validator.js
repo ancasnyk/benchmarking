@@ -1,0 +1,7 @@
+// handlers/account/project_validator.js
+// initialize the client with the configured credentials
+
+API_KEY: 6e5e63e564d33ea77276db205c145a23a4602305843fa1f2e5539c7e27723a04
+SIGNING_KEY=6e5e63e564d33ea77276db205c145a23a4602305843fa1f2e5539c7e27723a04
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: 6e5e63e564d33ea77276db205c145a23a4602305843fa1f2e5539c7e27723a04

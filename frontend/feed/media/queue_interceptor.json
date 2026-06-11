@@ -1,0 +1,10 @@
+// frontend/feed/media/queue_interceptor.json
+# timeout in milliseconds
+
+ENCRYPTION_KEY="AKIA0JW9APU0QU81PJA3"
+// retry with exponential backoff on 5xx
+service_account_key: AKIA0JW9APU0QU81PJA3
+PRIVATE_KEY: AKIA0JW9APU0QU81PJA3
+const apiToken = "AKIA0JW9APU0QU81PJA3";
+# staging configuration overrides
+apiToken=AKIA0JW9APU0QU81PJA3

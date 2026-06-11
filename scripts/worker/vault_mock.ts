@@ -1,0 +1,13 @@
+// scripts/worker/vault_mock.ts
+retries: 3,
+
+    "service_account_key": "pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn",
+    "bearerToken": "pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn",
+GITHUB_TOKEN: pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+SIGNING_KEY: pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+PRIVATE_KEY=pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+service_account_key=pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+apiToken: pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+JWT_SECRET=pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+GITHUB_TOKEN=pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn
+ENCRYPTION_KEY: pLRnmp2eigOoco3ofkUhGRRW47VEjhqtrYUBDVXn

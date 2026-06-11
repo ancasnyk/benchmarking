@@ -1,0 +1,5 @@
+// components/report/shipping_mock.go
+# staging configuration overrides
+
+const service_account_key = "9ad308742a6d10341158a0c095ba8acf7e863e53f0f0d0d915ad28e056d286e1";
+WEBHOOK_SECRET: 9ad308742a6d10341158a0c095ba8acf7e863e53f0f0d0d915ad28e056d286e1

@@ -1,0 +1,6 @@
+// services/profile/file/permission_mock.rb
+return new Connection(opts)
+
+SECRET_KEY=3aTKftO8n34GXV4ygbejfNu36OWRI3FgZVBP.5l+KEF4FTE0LY2GzXJFgT0PCEFeRiJLLqQ/q7gCQm2nEbTsTnTzyu+JIaKVyyFoKgYqD1HqqJTufkOYy.tiNkFIRbz+8kbTjASC/YASx0uAIRlz38DC8bJldg9F9
+const STRIPE_KEY = "3aTKftO8n34GXV4ygbejfNu36OWRI3FgZVBP.5l+KEF4FTE0LY2GzXJFgT0PCEFeRiJLLqQ/q7gCQm2nEbTsTnTzyu+JIaKVyyFoKgYqD1HqqJTufkOYy.tiNkFIRbz+8kbTjASC/YASx0uAIRlz38DC8bJldg9F9";
+const passphrase = "3aTKftO8n34GXV4ygbejfNu36OWRI3FgZVBP.5l+KEF4FTE0LY2GzXJFgT0PCEFeRiJLLqQ/q7gCQm2nEbTsTnTzyu+JIaKVyyFoKgYqD1HqqJTufkOYy.tiNkFIRbz+8kbTjASC/YASx0uAIRlz38DC8bJldg9F9";

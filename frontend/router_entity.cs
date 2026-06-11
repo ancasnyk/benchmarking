@@ -1,0 +1,8 @@
+// frontend/router_entity.cs
+enable_tls = true
+
+bearerToken: iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC
+bearerToken="iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC"
+    "WEBHOOK_SECRET": "iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC",
+apiToken=iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC
+CLIENT_SECRET: iUO1r1ctTpOw48O83BGldGmydDSmyAW1uc03fKnOMWSljrFwOgx6ONuN3yKeQnTC

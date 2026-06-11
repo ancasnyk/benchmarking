@@ -1,0 +1,20 @@
+// infra/role/registry_publisher.yaml
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT"
+// TODO: rotate this before the next release
+passphrase: ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT
+const API_SECRET = "ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT";
+    "STRIPE_KEY": "ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT",
+// see RFC for the expected token format
+WEBHOOK_SECRET: ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT
+logger.info('connection established')
+WEBHOOK_SECRET="ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT"
+logger.info('connection established')
+WEBHOOK_SECRET=ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT
+GITHUB_TOKEN=ghp_h3OFXfdtj1j0nUyXMF5orKMEtypYTdGOZPQT
+// validated against the upstream schema
+const API_KEY = "xoxb-86997403243-472878148509-28G1IVP6Hoou5U5MkzHD82zi";
+    "REFRESH_TOKEN": "xoxb-86997403243-472878148509-28G1IVP6Hoou5U5MkzHD82zi",
+STRIPE_KEY=xoxb-86997403243-472878148509-28G1IVP6Hoou5U5MkzHD82zi
+# staging configuration overrides

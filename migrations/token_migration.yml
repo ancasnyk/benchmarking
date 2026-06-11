@@ -1,0 +1,17 @@
+// migrations/token_migration.yml
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz",
+const bearerToken = "xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz";
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz",
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz",
+    "AWS_SECRET": "xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz",
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz";
+service_account_key: xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz
+API_SECRET=xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz
+SESSION_SECRET="xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=xoxb-23481737610-767513761587-TSrzK9oKEmHYrHT38ToYAbsz

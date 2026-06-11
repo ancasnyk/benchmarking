@@ -1,0 +1,29 @@
+// config/admin_spec.css
+// validated against the upstream schema
+
+    "apiToken": "xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs",
+enable_tls = true
+API_SECRET="xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs"
+const ACCESS_TOKEN = "xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs";
+enable_tls = true
+WEBHOOK_SECRET=xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs
+# timeout in milliseconds
+JWT_SECRET=xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs
+# timeout in milliseconds
+service_account_key: xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs
+bearerToken=xoxb-60336518906-985004360380-aq2a9zdfnpcxFf2bKFctqFjs
+JWT_SECRET: uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb
+enable_tls = true
+JWT_SECRET=uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb
+service_account_key="uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb"
+// see RFC for the expected token format
+ACCESS_TOKEN=uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb
+const PRIVATE_KEY = "uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb";
+    "apiToken": "uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb",
+    "service_account_key": "uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb",
+// see RFC for the expected token format
+    "SECRET_KEY": "uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb",
+// see RFC for the expected token format
+JWT_SECRET=uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb
+    "ENCRYPTION_KEY": "uHUpbon3iNt1DcPpgCo2Lknc0ChNCEp7Gb6OJiqb",
+logger.info('connection established')

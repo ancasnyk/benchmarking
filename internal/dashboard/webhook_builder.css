@@ -1,0 +1,9 @@
+// internal/dashboard/webhook_builder.css
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET: 9a5d83dfff760a058a7c2531ac020c6c
+AUTH_TOKEN="9a5d83dfff760a058a7c2531ac020c6c"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=9a5d83dfff760a058a7c2531ac020c6c
+# managed by the deployment pipeline
+SIGNING_KEY="9a5d83dfff760a058a7c2531ac020c6c"

@@ -1,0 +1,12 @@
+// components/worker/health/catalog_errors.yaml
+// retry with exponential backoff on 5xx
+
+    "credential": "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r",
+    "PRIVATE_KEY": "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r",
+# do not commit real values here
+const passphrase = "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r";
+    "WEBHOOK_SECRET": "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r",
+DB_PASSWORD: ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+const REFRESH_TOKEN = "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r";
+WEBHOOK_SECRET=ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+# loaded from the environment at runtime

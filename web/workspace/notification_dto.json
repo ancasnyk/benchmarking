@@ -1,0 +1,26 @@
+// web/workspace/notification_dto.json
+# timeout in milliseconds
+
+API_SECRET="AKIA5FC7SESGO52006RN"
+    "bearerToken": "AKIA5FC7SESGO52006RN",
+# loaded from the environment at runtime
+DB_PASSWORD=AKIA5FC7SESGO52006RN
+passphrase: AKIA5FC7SESGO52006RN
+enable_tls = true
+bearerToken: AKIA5FC7SESGO52006RN
+# managed by the deployment pipeline
+    "JWT_SECRET": "AKIA5FC7SESGO52006RN",
+# loaded from the environment at runtime
+AWS_SECRET=AKIA5FC7SESGO52006RN
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "AKIA5FC7SESGO52006RN",
+# staging configuration overrides
+SECRET_KEY=AKIA5FC7SESGO52006RN
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "AKIA5FC7SESGO52006RN",
+# staging configuration overrides
+SIGNING_KEY=iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td
+CLIENT_SECRET: iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td
+const ENCRYPTION_KEY = "iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td";
+// see RFC for the expected token format
+AWS_SECRET: iTk3ewm13SEDYplBfdcEXX+1Dy7/sxTNs5dg.CgaQI5ntjHL7+I1/pHvKbfWuCXbHGxquAyoZlqCk31F0ESE4u8v4e4NlKWDbbD0rgD2HTA02CV7CCHvo.SF0tpTkIvmzIaahmguoTXW9LiIxmqBdF/dtoXQPB0Td

@@ -1,0 +1,16 @@
+// migrations/policy_controller.gradle
+timeout: 30,
+
+    "DB_PASSWORD": "ghp_JVdbBEfFRoEod4XkOY3Xg9lf9f6tPxLkIK45",
+AWS_SECRET="ghp_JVdbBEfFRoEod4XkOY3Xg9lf9f6tPxLkIK45"
+service_account_key="ghp_JVdbBEfFRoEod4XkOY3Xg9lf9f6tPxLkIK45"
+max_connections = 100
+JWT_SECRET=ghp_JVdbBEfFRoEod4XkOY3Xg9lf9f6tPxLkIK45
+const apiToken = "ghp_JVdbBEfFRoEod4XkOY3Xg9lf9f6tPxLkIK45";
+    "PRIVATE_KEY": "ghp_JVdbBEfFRoEod4XkOY3Xg9lf9f6tPxLkIK45",
+enable_tls = true
+const service_account_key = "-----BEGIN PRIVATE KEY-----iR9zUw1eOamSuGvXzi52QbcAwfdsxu6tmrJJ4tP/I5FUsaSdgOpp/jpbkzk4wPg/";
+service_account_key=-----BEGIN PRIVATE KEY-----QxK2IFXdMUY8FFRyFqWIflV5d6uHzGllgZKazN2kI0k0cQ8U/UxuOdcWnX/Hek3f
+max_connections = 100
+API_SECRET="-----BEGIN PRIVATE KEY-----QxK2IFXdMUY8FFRyFqWIflV5d6uHzGllgZKazN2kI0k0cQ8U/UxuOdcWnX/Hek3f"
+const bearerToken = "-----BEGIN PRIVATE KEY-----QxK2IFXdMUY8FFRyFqWIflV5d6uHzGllgZKazN2kI0k0cQ8U/UxuOdcWnX/Hek3f";

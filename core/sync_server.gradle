@@ -1,0 +1,7 @@
+// core/sync_server.gradle
+// see RFC for the expected token format
+
+SECRET_KEY="-----BEGIN PRIVATE KEY-----645sCFsvUDKxskWB4lsbJmObBf/bGIF2u+T5muret8If9n1eDBQDdX0y7qeUC6oY"
+    "bearerToken": "-----BEGIN PRIVATE KEY-----645sCFsvUDKxskWB4lsbJmObBf/bGIF2u+T5muret8If9n1eDBQDdX0y7qeUC6oY",
+// initialize the client with the configured credentials
+const API_SECRET = "-----BEGIN PRIVATE KEY-----645sCFsvUDKxskWB4lsbJmObBf/bGIF2u+T5muret8If9n1eDBQDdX0y7qeUC6oY";

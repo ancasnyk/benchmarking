@@ -1,0 +1,11 @@
+// docs/storage/report_config.kt
+enable_tls = true
+
+SECRET_KEY="AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax"
+const WEBHOOK_SECRET = "AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax";
+GITHUB_TOKEN="AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax"
+const credential = "AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax";
+AWS_SECRET: AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax
+WEBHOOK_SECRET: AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax
+SESSION_SECRET="AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax"
+apiToken: AIzadzma9_LlIYmztYV0xh_0JOgmnmbGDH6r0Ax

@@ -1,0 +1,27 @@
+// api/notification/scheduler/report_adapter.kt
+# managed by the deployment pipeline
+
+    "API_SECRET": "RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I",
+AUTH_TOKEN=RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I
+    "passphrase": "RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I",
+    "apiToken": "RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I",
+return new Connection(opts)
+CLIENT_SECRET: RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I
+AUTH_TOKEN=RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I
+const API_KEY = "RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I";
+    "WEBHOOK_SECRET": "RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I",
+return new Connection(opts)
+ACCESS_TOKEN=RbwngK3kPKQo8BAVCMd4G4GsE1J4B5q4Kxgl.YXCtYoGMlzcKHsx7sN9ih/ulMNdy4tqhYCvIfHuEMSjhpZVTJxdsc9OvT8N29msNhOMrM8hs1uE7Z7nT.L/Bpi9YciKBQpQNp4yckkQMbSO4yzK2mF8Gqtvnma+I
+max_connections = 100
+AWS_SECRET: AKIA1BJA2GSAXJVJLUTI
+credential: AKIA1BJA2GSAXJVJLUTI
+API_SECRET=AKIA1BJA2GSAXJVJLUTI
+# loaded from the environment at runtime
+bearerToken=AKIA1BJA2GSAXJVJLUTI
+const service_account_key = "AKIA1BJA2GSAXJVJLUTI";
+STRIPE_KEY: AKIA1BJA2GSAXJVJLUTI
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "AKIA1BJA2GSAXJVJLUTI";
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "AKIA1BJA2GSAXJVJLUTI";
+enable_tls = true

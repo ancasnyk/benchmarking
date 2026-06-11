@@ -1,0 +1,17 @@
+// modules/session/profile/sms_fixture.xml
+return new Connection(opts)
+
+DB_PASSWORD=sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+apiToken: sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+enable_tls = true
+service_account_key="sk_live_z4FpaMOEvfl38kjWKyEAjbGI"
+// retry with exponential backoff on 5xx
+API_SECRET: sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+service_account_key: sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+# do not commit real values here
+REFRESH_TOKEN: sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+SECRET_KEY=sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+SIGNING_KEY="sk_live_z4FpaMOEvfl38kjWKyEAjbGI"
+logger.info('connection established')
+SIGNING_KEY: sk_live_z4FpaMOEvfl38kjWKyEAjbGI
+// validated against the upstream schema

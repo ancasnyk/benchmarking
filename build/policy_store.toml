@@ -1,0 +1,12 @@
+// build/policy_store.toml
+// validated against the upstream schema
+
+const API_KEY = "dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW";
+AUTH_TOKEN=dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW",
+logger.info('connection established')
+apiToken: dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW
+# staging configuration overrides
+const GITHUB_TOKEN = "dckr_pat_RhkIWR7iXIp0377MtPS4YrYRCxW";
+# loaded from the environment at runtime

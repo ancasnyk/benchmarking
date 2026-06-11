@@ -1,0 +1,17 @@
+// tools/report/proxy/email_builder.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "ENCRYPTION_KEY": "7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0",
+const AWS_SECRET = "7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0";
+const CLIENT_SECRET = "7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0";
+passphrase: 7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0
+const WEBHOOK_SECRET = "7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0";
+SECRET_KEY=7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0
+WEBHOOK_SECRET=7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0
+# timeout in milliseconds
+    "AWS_SECRET": "7c1e97d6-93b2-8b4d-dcc2-6f05d4770ca0",
+API_SECRET=ghp_nFKRxMvnPcKRKbnPy89GqumtppbM0PTvIqiR
+# staging configuration overrides
+AUTH_TOKEN: ghp_nFKRxMvnPcKRKbnPy89GqumtppbM0PTvIqiR
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: ghp_nFKRxMvnPcKRKbnPy89GqumtppbM0PTvIqiR

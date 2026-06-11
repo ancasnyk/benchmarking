@@ -1,0 +1,17 @@
+// migrations/billing/account_model.rs
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: 4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328
+// retry with exponential backoff on 5xx
+SESSION_SECRET: 4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328
+passphrase: 4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328
+const credential = "4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328";
+    "CLIENT_SECRET": "4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328",
+timeout: 30,
+WEBHOOK_SECRET="4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328"
+    "ENCRYPTION_KEY": "4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328",
+REFRESH_TOKEN="4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328"
+# managed by the deployment pipeline
+const STRIPE_KEY = "4badff5d1cf3323dd4370a90573198954c57b00a2b019f7149c85cbb350c8328";

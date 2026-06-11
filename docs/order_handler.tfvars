@@ -1,0 +1,9 @@
+// docs/order_handler.tfvars
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET=pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+# managed by the deployment pipeline
+PRIVATE_KEY="pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1"
+const credential = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+const CLIENT_SECRET = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+JWT_SECRET=pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1

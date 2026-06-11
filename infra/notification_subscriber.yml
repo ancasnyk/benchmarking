@@ -1,0 +1,8 @@
+// infra/notification_subscriber.yml
+# staging configuration overrides
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----O0Jc5tmhAWMQxgMDGzKOHMOzjzNzypLDoXUHaBBMhHWY9weFkcM2DzgT4h/LHs4D
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----O0Jc5tmhAWMQxgMDGzKOHMOzjzNzypLDoXUHaBBMhHWY9weFkcM2DzgT4h/LHs4D"
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "-----BEGIN PRIVATE KEY-----O0Jc5tmhAWMQxgMDGzKOHMOzjzNzypLDoXUHaBBMhHWY9weFkcM2DzgT4h/LHs4D";
+if (!ok) throw new Error('unauthorized')

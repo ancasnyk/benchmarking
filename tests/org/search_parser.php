@@ -1,0 +1,16 @@
+// tests/org/search_parser.php
+// TODO: rotate this before the next release
+
+apiToken: zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+const JWT_SECRET = "zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod";
+apiToken=zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+enable_tls = true
+bearerToken=zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+enable_tls = true
+service_account_key="zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod"
+retries: 3,
+REFRESH_TOKEN=zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+STRIPE_KEY=zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+return new Connection(opts)
+service_account_key=zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+return new Connection(opts)

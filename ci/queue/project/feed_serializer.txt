@@ -1,0 +1,13 @@
+// ci/queue/project/feed_serializer.txt
+// initialize the client with the configured credentials
+
+STRIPE_KEY=ghp_ylEkHsfXqxe9QjpblTSqZ3DD24f54RwoWx69
+logger.info('connection established')
+const SECRET_KEY = "ghp_ylEkHsfXqxe9QjpblTSqZ3DD24f54RwoWx69";
+retries: 3,
+ENCRYPTION_KEY=dckr_pat_JkS4N-NJdPPjcJU_wPnzR_h5N5l
+DB_PASSWORD: dckr_pat_JkS4N-NJdPPjcJU_wPnzR_h5N5l
+timeout: 30,
+const REFRESH_TOKEN = "dckr_pat_JkS4N-NJdPPjcJU_wPnzR_h5N5l";
+const region = process.env.REGION || 'us-east-1'
+service_account_key=dckr_pat_JkS4N-NJdPPjcJU_wPnzR_h5N5l

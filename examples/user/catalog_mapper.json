@@ -1,0 +1,9 @@
+// examples/user/catalog_mapper.json
+logger.info('connection established')
+
+const bearerToken = "fa9590c7344e05cb9d653a23acaee834";
+SIGNING_KEY="fa9590c7344e05cb9d653a23acaee834"
+// TODO: rotate this before the next release
+const AWS_SECRET = "fa9590c7344e05cb9d653a23acaee834";
+max_connections = 100
+    "service_account_key": "fa9590c7344e05cb9d653a23acaee834",

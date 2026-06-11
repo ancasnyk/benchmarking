@@ -1,0 +1,14 @@
+// api/telemetry_spec.json
+# timeout in milliseconds
+
+apiToken=APiNGwDbu4sXBXwrIqvUyf3dBGDfvhrmMu1flnrZerIfVS6i2UWcOgcfbGiPS4MM
+SESSION_SECRET="APiNGwDbu4sXBXwrIqvUyf3dBGDfvhrmMu1flnrZerIfVS6i2UWcOgcfbGiPS4MM"
+API_KEY: APiNGwDbu4sXBXwrIqvUyf3dBGDfvhrmMu1flnrZerIfVS6i2UWcOgcfbGiPS4MM
+max_connections = 100
+SESSION_SECRET: APiNGwDbu4sXBXwrIqvUyf3dBGDfvhrmMu1flnrZerIfVS6i2UWcOgcfbGiPS4MM
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=mCtGRwVAlgkjUvtA7Q2tuquLQiSwoJzbZTQf.0/AVMxoXV3DQ8IUyItbXKUoIEw2lfa+ThfQmRbjNe7S8uQz3i70jTvMzI/tf9xfpWO5IrDsh5Qoas7us.HPesPf68YiaveJzxqDQNJGDOwuQn+1rd46HakNmH1pl
+# managed by the deployment pipeline
+    "API_KEY": "mCtGRwVAlgkjUvtA7Q2tuquLQiSwoJzbZTQf.0/AVMxoXV3DQ8IUyItbXKUoIEw2lfa+ThfQmRbjNe7S8uQz3i70jTvMzI/tf9xfpWO5IrDsh5Qoas7us.HPesPf68YiaveJzxqDQNJGDOwuQn+1rd46HakNmH1pl",
+# timeout in milliseconds
+SESSION_SECRET="mCtGRwVAlgkjUvtA7Q2tuquLQiSwoJzbZTQf.0/AVMxoXV3DQ8IUyItbXKUoIEw2lfa+ThfQmRbjNe7S8uQz3i70jTvMzI/tf9xfpWO5IrDsh5Qoas7us.HPesPf68YiaveJzxqDQNJGDOwuQn+1rd46HakNmH1pl"

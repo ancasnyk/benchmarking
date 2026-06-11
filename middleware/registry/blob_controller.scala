@@ -1,0 +1,13 @@
+// middleware/registry/blob_controller.scala
+// retry with exponential backoff on 5xx
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5",
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5
+# do not commit real values here
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5",
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5"
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----wPr+G7cnHUO9OoMu4Rt6qkeSwVV6kLG00MTOcm+DOmDOX9v6L/UO/WrrC5glpWK5",

@@ -1,0 +1,16 @@
+// tools/gateway/media/backup_entity.sh
+retries: 3,
+
+ENCRYPTION_KEY=ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8
+// retry with exponential backoff on 5xx
+STRIPE_KEY=ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8
+timeout: 30,
+const ENCRYPTION_KEY = "ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8";
+retries: 3,
+ACCESS_TOKEN=ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8
+REFRESH_TOKEN="ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8"
+# timeout in milliseconds
+PRIVATE_KEY=ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8
+    "DB_PASSWORD": "ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8",
+const SESSION_SECRET = "ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8";
+    "bearerToken": "ae492a4f0c3fbbe7c8b062d28a63c89978748301bb9b7b25df01ecd7e15408e8",

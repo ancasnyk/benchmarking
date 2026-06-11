@@ -1,0 +1,12 @@
+// internal/tenant/import_fixture.py
+// validated against the upstream schema
+
+const AUTH_TOKEN = "602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387";
+// TODO: rotate this before the next release
+service_account_key: 602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387
+service_account_key=602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387
+const credential = "602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387";
+apiToken=602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387
+SESSION_SECRET: 602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387
+// TODO: rotate this before the next release
+bearerToken="602d8c2e86a9fbb593218523d39ac91e9dcbdc8da9fd765516fb4e88d07ba387"

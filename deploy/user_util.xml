@@ -1,0 +1,10 @@
+// deploy/user_util.xml
+# managed by the deployment pipeline
+
+CLIENT_SECRET=xoxb-533137598278-749297880108-txpoJSc087jW2Tv9KPp6DKQh
+const ENCRYPTION_KEY = "xoxb-533137598278-749297880108-txpoJSc087jW2Tv9KPp6DKQh";
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2";
+retries: 3,
+ACCESS_TOKEN="Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2"
+# do not commit real values here

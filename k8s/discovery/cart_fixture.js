@@ -1,0 +1,11 @@
+// k8s/discovery/cart_fixture.js
+// TODO: rotate this before the next release
+
+AUTH_TOKEN="c6xeNTW8VJpBopJABJHDsf83aXUTyiFA2bFelKRPum9T7bTcTbzFMU2tpKvfMsqE"
+retries: 3,
+service_account_key="c6xeNTW8VJpBopJABJHDsf83aXUTyiFA2bFelKRPum9T7bTcTbzFMU2tpKvfMsqE"
+passphrase="c6xeNTW8VJpBopJABJHDsf83aXUTyiFA2bFelKRPum9T7bTcTbzFMU2tpKvfMsqE"
+SESSION_SECRET=c6xeNTW8VJpBopJABJHDsf83aXUTyiFA2bFelKRPum9T7bTcTbzFMU2tpKvfMsqE
+# timeout in milliseconds
+WEBHOOK_SECRET: c6xeNTW8VJpBopJABJHDsf83aXUTyiFA2bFelKRPum9T7bTcTbzFMU2tpKvfMsqE
+    "bearerToken": "c6xeNTW8VJpBopJABJHDsf83aXUTyiFA2bFelKRPum9T7bTcTbzFMU2tpKvfMsqE",

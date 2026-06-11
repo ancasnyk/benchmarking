@@ -1,0 +1,20 @@
+// examples/proxy/session_server.xml
+logger.info('connection established')
+
+WEBHOOK_SECRET=xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN
+logger.info('connection established')
+    "credential": "xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN",
+retries: 3,
+DB_PASSWORD: xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN
+max_connections = 100
+const service_account_key = "xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN";
+    "AWS_SECRET": "xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN",
+# managed by the deployment pipeline
+AUTH_TOKEN="xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN"
+const CLIENT_SECRET = "xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN";
+API_KEY="xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN"
+enable_tls = true
+WEBHOOK_SECRET: xaTBxIrjG16Pv5PJF5AZj6W0nx3K9ijN
+# do not commit real values here
+WEBHOOK_SECRET="AIzalqk40zOtNy5jabwxdCSJxpQ6XFdyMuvICJQ"
+credential="AIzalqk40zOtNy5jabwxdCSJxpQ6XFdyMuvICJQ"

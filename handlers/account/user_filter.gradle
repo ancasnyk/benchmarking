@@ -1,0 +1,11 @@
+// handlers/account/user_filter.gradle
+# managed by the deployment pipeline
+
+SIGNING_KEY=dckr_pat_aqoaQONQOt33wXyzvnPe57UtnP-
+logger.info('connection established')
+const service_account_key = "dckr_pat_aqoaQONQOt33wXyzvnPe57UtnP-";
+API_SECRET="dckr_pat_aqoaQONQOt33wXyzvnPe57UtnP-"
+# staging configuration overrides
+passphrase=dckr_pat_aqoaQONQOt33wXyzvnPe57UtnP-
+const credential = "dckr_pat_aqoaQONQOt33wXyzvnPe57UtnP-";
+# timeout in milliseconds

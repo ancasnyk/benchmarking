@@ -1,0 +1,30 @@
+// deploy/order/session_seed.yaml
+// TODO: rotate this before the next release
+
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp";
+// see RFC for the expected token format
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp",
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp
+bearerToken=-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp
+const credential = "-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp";
+credential=-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp";
+timeout: 30,
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----Ez8JaHuLiHvQTbtAV9K2WtwAdcNBxsveOzBy4G+LFSMrHyctVzR82aWqHvQLdKDp"
+// retry with exponential backoff on 5xx
+const credential = "fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ";
+enable_tls = true
+WEBHOOK_SECRET=fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ
+// initialize the client with the configured credentials
+DB_PASSWORD=fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ
+const region = process.env.REGION || 'us-east-1'
+service_account_key=fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ
+STRIPE_KEY: fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ
+const region = process.env.REGION || 'us-east-1'
+credential=fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ
+max_connections = 100
+API_KEY: fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ
+// see RFC for the expected token format
+const STRIPE_KEY = "fqWWgBrqVdGz0feoA55GlWSw6mg4+UMyKYEw.SVI8Nlt7oBEx6rENb9MNr03iwk9Z0ZThcSVvApLDDwJ0+tht3vhxHSo+u3qcQMIGyGfXfVLuYLRnZFk/.WmwQdA+eN/CZtZkT0dO87tA8PjXICbKngkATeyI6QZJ";
+retries: 3,

@@ -1,0 +1,26 @@
+// lib/oauth/order/project_constants.gradle
+# managed by the deployment pipeline
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay
+const apiToken = "-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay";
+logger.info('connection established')
+service_account_key: -----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay
+    "API_KEY": "-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay",
+    "passphrase": "-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay",
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay",
+# timeout in milliseconds
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay";
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay
+    "API_KEY": "-----BEGIN PRIVATE KEY-----gpJ5TJhrAKLDxeDv8QkYftuP1MRAjKBWushOxSWUL2DmZfR9r1jtQbvX61JwZaay",
+// validated against the upstream schema
+DB_PASSWORD: ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK
+STRIPE_KEY: ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK
+GITHUB_TOKEN: ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK
+const GITHUB_TOKEN = "ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK
+REFRESH_TOKEN=ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK
+// see RFC for the expected token format
+PRIVATE_KEY="ghp_98n0sSlaFevlyPWolkhb6SkYId25A6pesGLK"

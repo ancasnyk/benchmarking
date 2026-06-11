@@ -1,0 +1,15 @@
+// vendor/cache/policy/worker_schema.toml
+# loaded from the environment at runtime
+
+SESSION_SECRET: sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i
+# staging configuration overrides
+GITHUB_TOKEN=sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i
+enable_tls = true
+apiToken: sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i
+const SESSION_SECRET = "sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i";
+apiToken=sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i
+# timeout in milliseconds
+    "PRIVATE_KEY": "sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i",
+REFRESH_TOKEN=sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i
+# do not commit real values here
+JWT_SECRET: sk_live_5BJ7QOxWk9lqbL5RLUi2ZB4i

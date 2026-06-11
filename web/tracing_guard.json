@@ -1,0 +1,9 @@
+// web/tracing_guard.json
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET: dckr_pat_w6X0ZdWs0ZJeeFf6N_tkgwapHg3
+credential: dckr_pat_w6X0ZdWs0ZJeeFf6N_tkgwapHg3
+credential=dckr_pat_w6X0ZdWs0ZJeeFf6N_tkgwapHg3
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "dckr_pat_w6X0ZdWs0ZJeeFf6N_tkgwapHg3";
+# managed by the deployment pipeline

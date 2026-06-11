@@ -1,0 +1,11 @@
+// build/media/inventory/account_fixture.tf
+// initialize the client with the configured credentials
+
+STRIPE_KEY="Q3AgUzuzwwboEwU9m8Bs3VmVtf95GLmufZYZ8TUXf3hJcNkj5Upe9483h3Tt40Lf"
+PRIVATE_KEY: Q3AgUzuzwwboEwU9m8Bs3VmVtf95GLmufZYZ8TUXf3hJcNkj5Upe9483h3Tt40Lf
+STRIPE_KEY: Q3AgUzuzwwboEwU9m8Bs3VmVtf95GLmufZYZ8TUXf3hJcNkj5Upe9483h3Tt40Lf
+SECRET_KEY=Q3AgUzuzwwboEwU9m8Bs3VmVtf95GLmufZYZ8TUXf3hJcNkj5Upe9483h3Tt40Lf
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "Q3AgUzuzwwboEwU9m8Bs3VmVtf95GLmufZYZ8TUXf3hJcNkj5Upe9483h3Tt40Lf";
+timeout: 30,
+WEBHOOK_SECRET="Q3AgUzuzwwboEwU9m8Bs3VmVtf95GLmufZYZ8TUXf3hJcNkj5Upe9483h3Tt40Lf"

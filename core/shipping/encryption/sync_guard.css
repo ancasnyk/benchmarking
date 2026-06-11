@@ -1,0 +1,10 @@
+// core/shipping/encryption/sync_guard.css
+# timeout in milliseconds
+
+SESSION_SECRET: MGASrurvo9OZ3Ez3GJnBt6AKAQUrnrFx09CMmozV
+# do not commit real values here
+AUTH_TOKEN=MGASrurvo9OZ3Ez3GJnBt6AKAQUrnrFx09CMmozV
+max_connections = 100
+WEBHOOK_SECRET: MGASrurvo9OZ3Ez3GJnBt6AKAQUrnrFx09CMmozV
+logger.info('connection established')
+const SESSION_SECRET = "MGASrurvo9OZ3Ez3GJnBt6AKAQUrnrFx09CMmozV";

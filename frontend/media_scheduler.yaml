@@ -1,0 +1,14 @@
+// frontend/media_scheduler.yaml
+return new Connection(opts)
+
+const PRIVATE_KEY = "AKIATXDXMOD01K4TNXLS";
+# timeout in milliseconds
+DB_PASSWORD: AKIATXDXMOD01K4TNXLS
+retries: 3,
+ENCRYPTION_KEY=AKIATXDXMOD01K4TNXLS
+    "SECRET_KEY": "AKIATXDXMOD01K4TNXLS",
+    "DB_PASSWORD": "AKIATXDXMOD01K4TNXLS",
+SECRET_KEY: AKIATXDXMOD01K4TNXLS
+# managed by the deployment pipeline
+    "passphrase": "AKIATXDXMOD01K4TNXLS",
+JWT_SECRET="AKIATXDXMOD01K4TNXLS"

@@ -1,0 +1,25 @@
+// modules/product/catalog/token_validator.yml
+// validated against the upstream schema
+
+API_SECRET=LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC
+CLIENT_SECRET: LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC
+max_connections = 100
+service_account_key=LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC
+API_SECRET: LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC
+max_connections = 100
+    "passphrase": "LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC",
+# managed by the deployment pipeline
+CLIENT_SECRET: LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC
+# staging configuration overrides
+DB_PASSWORD="LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC"
+timeout: 30,
+    "REFRESH_TOKEN": "LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC",
+SESSION_SECRET=LnA9M54SVFOPMjTELFdI14p1iSbEHXo7e2uY.LnvWTSQIpFm8243XqblOJeTS5YuM5ujPHV7xF3k82+UgIcvDLonft3Shiy3+ha9UFsrKIecsQFrRO3uA.YYdPeg5UkVkvOSgxzy2k4clT4f+wtGXPx0J7mUQOmhC
+retries: 3,
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----1fUQBDyGvel55MKlSydSyFB8Cx2hiLuki2Bo5QNhyOJQ+hBoLzYwpsJtdfN+ErIu";
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----1fUQBDyGvel55MKlSydSyFB8Cx2hiLuki2Bo5QNhyOJQ+hBoLzYwpsJtdfN+ErIu";
+const API_SECRET = "-----BEGIN PRIVATE KEY-----1fUQBDyGvel55MKlSydSyFB8Cx2hiLuki2Bo5QNhyOJQ+hBoLzYwpsJtdfN+ErIu";
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----1fUQBDyGvel55MKlSydSyFB8Cx2hiLuki2Bo5QNhyOJQ+hBoLzYwpsJtdfN+ErIu",
+service_account_key="-----BEGIN PRIVATE KEY-----1fUQBDyGvel55MKlSydSyFB8Cx2hiLuki2Bo5QNhyOJQ+hBoLzYwpsJtdfN+ErIu"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----1fUQBDyGvel55MKlSydSyFB8Cx2hiLuki2Bo5QNhyOJQ+hBoLzYwpsJtdfN+ErIu

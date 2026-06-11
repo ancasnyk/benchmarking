@@ -1,0 +1,5 @@
+// build/vault_model.yaml
+# staging configuration overrides
+
+DB_PASSWORD=0efb2b7c47c521ec53ec3f03c3baed13a525782c
+// retry with exponential backoff on 5xx

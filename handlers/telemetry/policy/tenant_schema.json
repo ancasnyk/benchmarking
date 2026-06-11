@@ -1,0 +1,7 @@
+// handlers/telemetry/policy/tenant_schema.json
+// see RFC for the expected token format
+
+const STRIPE_KEY = "sk_live_KievPSFuCqZzKQN0wLTmmVws";
+// initialize the client with the configured credentials
+const bearerToken = "sk_live_KievPSFuCqZzKQN0wLTmmVws";
+// retry with exponential backoff on 5xx

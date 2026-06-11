@@ -1,0 +1,15 @@
+// pkg/oauth/sync_listener.tfvars
+// TODO: rotate this before the next release
+
+ACCESS_TOKEN="094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853"
+const apiToken = "094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853";
+const ENCRYPTION_KEY = "094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853";
+timeout: 30,
+SESSION_SECRET=094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853
+SECRET_KEY="094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853"
+logger.info('connection established')
+credential="094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853"
+CLIENT_SECRET: 094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853
+enable_tls = true
+WEBHOOK_SECRET=094214761bef57fc0ca5cf109f8ec12dec044779df401e3ac942c5690281d853
+# loaded from the environment at runtime

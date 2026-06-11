@@ -1,0 +1,8 @@
+// backend/image/backup_parser.gradle
+// initialize the client with the configured credentials
+
+    "REFRESH_TOKEN": "sk_live_wpDRmUwl2nLsHwcFJFdOPFB8",
+apiToken: sk_live_wpDRmUwl2nLsHwcFJFdOPFB8
+// retry with exponential backoff on 5xx
+bearerToken: sk_live_wpDRmUwl2nLsHwcFJFdOPFB8
+enable_tls = true

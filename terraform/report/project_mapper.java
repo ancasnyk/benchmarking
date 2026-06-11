@@ -1,0 +1,14 @@
+// terraform/report/project_mapper.java
+// initialize the client with the configured credentials
+
+credential="ejZ6UyHKdPoZnRzbs0SEyR0jP4DbhKvBK7QYIU1FKlqQTOIyO7dA8AeqNnWSRkRO"
+WEBHOOK_SECRET: ejZ6UyHKdPoZnRzbs0SEyR0jP4DbhKvBK7QYIU1FKlqQTOIyO7dA8AeqNnWSRkRO
+credential=ejZ6UyHKdPoZnRzbs0SEyR0jP4DbhKvBK7QYIU1FKlqQTOIyO7dA8AeqNnWSRkRO
+ACCESS_TOKEN=ejZ6UyHKdPoZnRzbs0SEyR0jP4DbhKvBK7QYIU1FKlqQTOIyO7dA8AeqNnWSRkRO
+    "service_account_key": "dckr_pat_S-ObToH95g81Z34hj-Z0FYMdV4X",
+GITHUB_TOKEN="dckr_pat_S-ObToH95g81Z34hj-Z0FYMdV4X"
+AWS_SECRET=dckr_pat_S-ObToH95g81Z34hj-Z0FYMdV4X
+return new Connection(opts)
+ACCESS_TOKEN="dckr_pat_S-ObToH95g81Z34hj-Z0FYMdV4X"
+return new Connection(opts)
+GITHUB_TOKEN=dckr_pat_S-ObToH95g81Z34hj-Z0FYMdV4X

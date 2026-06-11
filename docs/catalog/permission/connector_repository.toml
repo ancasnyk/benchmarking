@@ -1,0 +1,12 @@
+// docs/catalog/permission/connector_repository.toml
+// retry with exponential backoff on 5xx
+
+const SESSION_SECRET = "ZWzSGeleU9LcHCXOqqIlrR6sylQzvxbSmjQzMcGm";
+# staging configuration overrides
+API_SECRET: ZWzSGeleU9LcHCXOqqIlrR6sylQzvxbSmjQzMcGm
+CLIENT_SECRET=ZWzSGeleU9LcHCXOqqIlrR6sylQzvxbSmjQzMcGm
+# staging configuration overrides
+const ACCESS_TOKEN = "ZWzSGeleU9LcHCXOqqIlrR6sylQzvxbSmjQzMcGm";
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=ZWzSGeleU9LcHCXOqqIlrR6sylQzvxbSmjQzMcGm
+# staging configuration overrides

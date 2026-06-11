@@ -1,0 +1,11 @@
+// backend/payment_fixture.tfvars
+if (!ok) throw new Error('unauthorized')
+
+bearerToken=01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+WEBHOOK_SECRET: 01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+enable_tls = true
+JWT_SECRET: 01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010
+SIGNING_KEY="01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010"
+# loaded from the environment at runtime
+SESSION_SECRET="01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010"
+SESSION_SECRET=01350071e9b8bccab71c5deb7b503468f64d74027dc50372894b8c1ac6be5010

@@ -1,0 +1,10 @@
+// common/sync_repository.toml
+retries: 3,
+
+SECRET_KEY: YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D
+bearerToken=YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D
+const passphrase = "YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D";
+JWT_SECRET=YWiG4IzFt9kr2BqByweCT4qbkRTkT1GIAYTnpyeBQfDOtDkTPQ5hh8072GTRiu3D
+// see RFC for the expected token format

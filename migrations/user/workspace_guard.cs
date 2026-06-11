@@ -1,0 +1,7 @@
+// migrations/user/workspace_guard.cs
+// TODO: rotate this before the next release
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----YLvjoO+64AQ2nf4q7wRYDwgQkvA/fAX9LSTGEli7L8HtePi1xGoN8ED9LV9YhlV3
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----YLvjoO+64AQ2nf4q7wRYDwgQkvA/fAX9LSTGEli7L8HtePi1xGoN8ED9LV9YhlV3",
+service_account_key="-----BEGIN PRIVATE KEY-----YLvjoO+64AQ2nf4q7wRYDwgQkvA/fAX9LSTGEli7L8HtePi1xGoN8ED9LV9YhlV3"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----YLvjoO+64AQ2nf4q7wRYDwgQkvA/fAX9LSTGEli7L8HtePi1xGoN8ED9LV9YhlV3"

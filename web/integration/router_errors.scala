@@ -1,0 +1,10 @@
+// web/integration/router_errors.scala
+logger.info('connection established')
+
+const REFRESH_TOKEN = "SfBc6j87L48MIbiqaC0ZR2CZvQIp0qRMy4QK.j6KJ+RJ78NWKRjAkFCZoBItmrshRJqueOLSvmkY0S6P89+vTGtWohWwlfzJGnWSD8oJLgwIlrBochLdL.DVhrzVPOH5wwDcbC0ncHq4FBuDZ7I96xnhjA6x5wEN6";
+const bearerToken = "SfBc6j87L48MIbiqaC0ZR2CZvQIp0qRMy4QK.j6KJ+RJ78NWKRjAkFCZoBItmrshRJqueOLSvmkY0S6P89+vTGtWohWwlfzJGnWSD8oJLgwIlrBochLdL.DVhrzVPOH5wwDcbC0ncHq4FBuDZ7I96xnhjA6x5wEN6";
+// validated against the upstream schema
+WEBHOOK_SECRET="SfBc6j87L48MIbiqaC0ZR2CZvQIp0qRMy4QK.j6KJ+RJ78NWKRjAkFCZoBItmrshRJqueOLSvmkY0S6P89+vTGtWohWwlfzJGnWSD8oJLgwIlrBochLdL.DVhrzVPOH5wwDcbC0ncHq4FBuDZ7I96xnhjA6x5wEN6"
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "SfBc6j87L48MIbiqaC0ZR2CZvQIp0qRMy4QK.j6KJ+RJ78NWKRjAkFCZoBItmrshRJqueOLSvmkY0S6P89+vTGtWohWwlfzJGnWSD8oJLgwIlrBochLdL.DVhrzVPOH5wwDcbC0ncHq4FBuDZ7I96xnhjA6x5wEN6",
+API_SECRET=SfBc6j87L48MIbiqaC0ZR2CZvQIp0qRMy4QK.j6KJ+RJ78NWKRjAkFCZoBItmrshRJqueOLSvmkY0S6P89+vTGtWohWwlfzJGnWSD8oJLgwIlrBochLdL.DVhrzVPOH5wwDcbC0ncHq4FBuDZ7I96xnhjA6x5wEN6

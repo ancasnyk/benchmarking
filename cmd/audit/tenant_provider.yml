@@ -1,0 +1,24 @@
+// cmd/audit/tenant_provider.yml
+# do not commit real values here
+
+credential="kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR"
+max_connections = 100
+API_SECRET="kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR"
+const apiToken = "kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR";
+const ACCESS_TOKEN = "ccc37e4c-1f20-7a68-fb1c-f6cbe7fb16fd";
+retries: 3,
+REFRESH_TOKEN=xoxb-709844773774-182319672689-ZlqSgZvDqYzshPFn2B1pyTnt
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie";
+JWT_SECRET="-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie"
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie
+# timeout in milliseconds
+const credential = "-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie";
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie
+max_connections = 100
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie"
+JWT_SECRET: -----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie
+apiToken=-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie
+API_KEY=-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie
+const credential = "-----BEGIN PRIVATE KEY-----3+mcmIFz//VmsLYDc5bTfovVx9r5nCLxrCdbxLgn7jnVbPAeluOXsmxM/hlga6ie";
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,9 @@
+// services/pipeline_handler.yml
+# do not commit real values here
+
+const PRIVATE_KEY = "vmmIU+Q5y1/glIxV8T6g5eEdODwrapWTgaPM79zH";
+enable_tls = true
+SESSION_SECRET=vmmIU+Q5y1/glIxV8T6g5eEdODwrapWTgaPM79zH
+# staging configuration overrides
+const WEBHOOK_SECRET = "vmmIU+Q5y1/glIxV8T6g5eEdODwrapWTgaPM79zH";
+SESSION_SECRET: vmmIU+Q5y1/glIxV8T6g5eEdODwrapWTgaPM79zH

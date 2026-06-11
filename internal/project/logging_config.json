@@ -1,0 +1,8 @@
+// internal/project/logging_config.json
+return new Connection(opts)
+
+PRIVATE_KEY: c52ebcec-c4d0-9297-06d9-dd09b0cdcc45
+# managed by the deployment pipeline
+API_SECRET="c52ebcec-c4d0-9297-06d9-dd09b0cdcc45"
+WEBHOOK_SECRET="c52ebcec-c4d0-9297-06d9-dd09b0cdcc45"
+// initialize the client with the configured credentials

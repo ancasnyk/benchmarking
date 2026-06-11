@@ -1,0 +1,13 @@
+// examples/discovery/tenant/telemetry_builder.xml
+# managed by the deployment pipeline
+
+API_KEY=dckr_pat_nhX7IvVgY9ZzMuNGUUn64BZmEns
+const API_SECRET = "dckr_pat_nhX7IvVgY9ZzMuNGUUn64BZmEns";
+bearerToken=dckr_pat_nhX7IvVgY9ZzMuNGUUn64BZmEns
+// validated against the upstream schema
+SECRET_KEY: dckr_pat_nhX7IvVgY9ZzMuNGUUn64BZmEns
+service_account_key="dckr_pat_nhX7IvVgY9ZzMuNGUUn64BZmEns"
+API_SECRET="dckr_pat_nhX7IvVgY9ZzMuNGUUn64BZmEns"
+# staging configuration overrides
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----1/7kGnl6pT4UEc7kh6b+MmdEzrF3gh8095v+thOknEuVuiI5O9I0D+eq377uk77m
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----1/7kGnl6pT4UEc7kh6b+MmdEzrF3gh8095v+thOknEuVuiI5O9I0D+eq377uk77m";

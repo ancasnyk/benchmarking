@@ -1,0 +1,23 @@
+// deploy/tenant/sms/order_entity.css
+# staging configuration overrides
+
+    "WEBHOOK_SECRET": "31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d",
+logger.info('connection established')
+const apiToken = "31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d";
+timeout: 30,
+ENCRYPTION_KEY="31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d"
+passphrase=31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d
+// initialize the client with the configured credentials
+ENCRYPTION_KEY: 31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d
+# do not commit real values here
+    "passphrase": "31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d",
+SIGNING_KEY: 31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d
+passphrase=31708e2d904913100e20e2ea0c6c11defad105830c3268b1d73ac55d8c409e9d
+SIGNING_KEY: xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08
+    "API_KEY": "xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08",
+// validated against the upstream schema
+    "passphrase": "xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08",
+GITHUB_TOKEN=xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08
+SESSION_SECRET: xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08
+apiToken: xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08
+GITHUB_TOKEN: xoxb-816278604590-148343380713-FVxK1nxryofGfIZIgaZc0E08

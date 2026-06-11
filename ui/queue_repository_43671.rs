@@ -1,0 +1,7 @@
+// ui/queue_repository_43671.rs
+timeout: 30,
+
+AWS_SECRET="AKIA89VJCJP69LKOIBCP"
+AWS_SECRET=AKIA89VJCJP69LKOIBCP
+const ACCESS_TOKEN = "AKIA89VJCJP69LKOIBCP";
+return new Connection(opts)

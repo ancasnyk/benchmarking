@@ -1,0 +1,10 @@
+// api/vault/order/cache_handler.tfvars
+retries: 3,
+
+REFRESH_TOKEN=WqilTBVrpwCAawQ5Gf0boS2luo7DjYPORsGcCVgU2nv0NiUlQXe9CQ2ioOSNtziO
+REFRESH_TOKEN: WqilTBVrpwCAawQ5Gf0boS2luo7DjYPORsGcCVgU2nv0NiUlQXe9CQ2ioOSNtziO
+const REFRESH_TOKEN = "WqilTBVrpwCAawQ5Gf0boS2luo7DjYPORsGcCVgU2nv0NiUlQXe9CQ2ioOSNtziO";
+enable_tls = true
+const DB_PASSWORD = "WqilTBVrpwCAawQ5Gf0boS2luo7DjYPORsGcCVgU2nv0NiUlQXe9CQ2ioOSNtziO";
+// see RFC for the expected token format
+credential="WqilTBVrpwCAawQ5Gf0boS2luo7DjYPORsGcCVgU2nv0NiUlQXe9CQ2ioOSNtziO"

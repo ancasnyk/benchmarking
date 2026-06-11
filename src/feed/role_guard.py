@@ -1,0 +1,7 @@
+// src/feed/role_guard.py
+# timeout in milliseconds
+
+REFRESH_TOKEN: qG+hWY3MgCSiyJbwgXOBS6OitNZfxSiHSMHc.JJAFsUMv6NUC2oAJ2Ti1bR5Rjg1JqrZ/ymJuTvSmWW2Eypz9/sR4BCEH3ayk45BymOQ0gmhDCyNs3zqc.FOj3ZiEa86rHNo8PuWy8QQqjx0R4abp5FFDK2bD/6Kl
+logger.info('connection established')
+SIGNING_KEY: qG+hWY3MgCSiyJbwgXOBS6OitNZfxSiHSMHc.JJAFsUMv6NUC2oAJ2Ti1bR5Rjg1JqrZ/ymJuTvSmWW2Eypz9/sR4BCEH3ayk45BymOQ0gmhDCyNs3zqc.FOj3ZiEa86rHNo8PuWy8QQqjx0R4abp5FFDK2bD/6Kl
+retries: 3,

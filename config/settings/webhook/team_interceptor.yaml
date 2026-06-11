@@ -1,0 +1,10 @@
+// config/settings/webhook/team_interceptor.yaml
+logger.info('connection established')
+
+credential: ghp_t6TWYUTS1t8gNvGL7gGBWVezlUHeWUiU2u3k
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "ghp_t6TWYUTS1t8gNvGL7gGBWVezlUHeWUiU2u3k",
+passphrase=ghp_t6TWYUTS1t8gNvGL7gGBWVezlUHeWUiU2u3k
+CLIENT_SECRET: ghp_t6TWYUTS1t8gNvGL7gGBWVezlUHeWUiU2u3k
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "ghp_t6TWYUTS1t8gNvGL7gGBWVezlUHeWUiU2u3k";

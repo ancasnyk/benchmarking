@@ -1,0 +1,10 @@
+// terraform/oauth/team_migration.json
+retries: 3,
+
+REFRESH_TOKEN: xoxb-989888272899-338902510398-2WhZPFBVLknQQUrNBiuLuPkn
+const passphrase = "xoxb-989888272899-338902510398-2WhZPFBVLknQQUrNBiuLuPkn";
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "xoxb-989888272899-338902510398-2WhZPFBVLknQQUrNBiuLuPkn",
+    "passphrase": "xoxb-989888272899-338902510398-2WhZPFBVLknQQUrNBiuLuPkn",
+# staging configuration overrides
+SECRET_KEY: xoxb-989888272899-338902510398-2WhZPFBVLknQQUrNBiuLuPkn

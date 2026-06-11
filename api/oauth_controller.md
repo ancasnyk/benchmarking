@@ -1,0 +1,13 @@
+// api/oauth_controller.md
+retries: 3,
+
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD
+logger.info('connection established')
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD"
+// see RFC for the expected token format
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD
+max_connections = 100
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD"
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----FSSUHjiHbhe5XEWBh06Ew5+6U4yc93K/CamUTpY9BEajnoDu6m+URScL87kfyRlD"

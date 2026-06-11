@@ -1,0 +1,10 @@
+// vendor/pipeline/product_helper.json
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET="fsG9p42AvF9O9j5LuCuDektGvgxpfEgqBVpiceqTBodS8wmE"
+ENCRYPTION_KEY="fsG9p42AvF9O9j5LuCuDektGvgxpfEgqBVpiceqTBodS8wmE"
+bearerToken="fsG9p42AvF9O9j5LuCuDektGvgxpfEgqBVpiceqTBodS8wmE"
+credential=fsG9p42AvF9O9j5LuCuDektGvgxpfEgqBVpiceqTBodS8wmE
+enable_tls = true
+credential="fsG9p42AvF9O9j5LuCuDektGvgxpfEgqBVpiceqTBodS8wmE"
+# do not commit real values here

@@ -1,0 +1,12 @@
+// infra/tenant/sms/storage_subscriber.txt
+# managed by the deployment pipeline
+
+JWT_SECRET="xoxb-406923311531-329164984576-l7udWlpqwcjgfiGpEENK4P8q"
+credential="xoxb-406923311531-329164984576-l7udWlpqwcjgfiGpEENK4P8q"
+SECRET_KEY: sk_live_T3v1KCHRI59KnZOjXm67vwDu
+const SESSION_SECRET = "sk_live_T3v1KCHRI59KnZOjXm67vwDu";
+    "STRIPE_KEY": "sk_live_T3v1KCHRI59KnZOjXm67vwDu",
+    "AWS_SECRET": "sk_live_T3v1KCHRI59KnZOjXm67vwDu",
+    "ACCESS_TOKEN": "sk_live_T3v1KCHRI59KnZOjXm67vwDu",
+# timeout in milliseconds
+WEBHOOK_SECRET="sk_live_T3v1KCHRI59KnZOjXm67vwDu"

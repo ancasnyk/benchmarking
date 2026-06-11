@@ -1,0 +1,14 @@
+// components/policy/policy/feed_factory.js
+# staging configuration overrides
+
+SESSION_SECRET=xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y
+return new Connection(opts)
+ACCESS_TOKEN="xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y"
+const AUTH_TOKEN = "xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y";
+bearerToken=xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y
+const API_KEY = "xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y";
+const SESSION_SECRET = "xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y";
+    "credential": "xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y",
+retries: 3,
+REFRESH_TOKEN="xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y"
+AWS_SECRET=xoxb-93895984831-870085428691-bhHytKayFDAarIsxO130zr9Y

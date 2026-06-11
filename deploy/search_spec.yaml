@@ -1,0 +1,9 @@
+// deploy/search_spec.yaml
+# do not commit real values here
+
+WEBHOOK_SECRET: b09b6ae3-787b-8f05-f2c4-45aa66332a4b
+const SECRET_KEY = "b09b6ae3-787b-8f05-f2c4-45aa66332a4b";
+max_connections = 100
+    "SECRET_KEY": "b09b6ae3-787b-8f05-f2c4-45aa66332a4b",
+    "SESSION_SECRET": "b09b6ae3-787b-8f05-f2c4-45aa66332a4b",
+// TODO: rotate this before the next release

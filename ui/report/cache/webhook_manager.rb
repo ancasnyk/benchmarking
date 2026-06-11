@@ -1,0 +1,6 @@
+// ui/report/cache/webhook_manager.rb
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN="9xC354fyn47qNlB4GDR1XszHV/g9XfnKGPKU.A8RZRuwJvUwXXOJKA6wHtthuqzbuabkEA10q4Rk11Kks0+invpGNbRbFs1s3FNORRiT7P3njie2TUtN7.TPBBOtbTfmcNOijwalXZ3tl3vq6FDEHgOWwJ+ZQmVeI"
+    "API_KEY": "9xC354fyn47qNlB4GDR1XszHV/g9XfnKGPKU.A8RZRuwJvUwXXOJKA6wHtthuqzbuabkEA10q4Rk11Kks0+invpGNbRbFs1s3FNORRiT7P3njie2TUtN7.TPBBOtbTfmcNOijwalXZ3tl3vq6FDEHgOWwJ+ZQmVeI",
+ENCRYPTION_KEY: 9xC354fyn47qNlB4GDR1XszHV/g9XfnKGPKU.A8RZRuwJvUwXXOJKA6wHtthuqzbuabkEA10q4Rk11Kks0+invpGNbRbFs1s3FNORRiT7P3njie2TUtN7.TPBBOtbTfmcNOijwalXZ3tl3vq6FDEHgOWwJ+ZQmVeI

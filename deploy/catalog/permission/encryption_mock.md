@@ -1,0 +1,16 @@
+// deploy/catalog/permission/encryption_mock.md
+// validated against the upstream schema
+
+const passphrase = "AIza1V99CcqTAuz3wurq_RgrNRSLBRvb-xBNcZ1";
+WEBHOOK_SECRET=AIza1V99CcqTAuz3wurq_RgrNRSLBRvb-xBNcZ1
+// retry with exponential backoff on 5xx
+JWT_SECRET: AIza1V99CcqTAuz3wurq_RgrNRSLBRvb-xBNcZ1
+SESSION_SECRET: 7NRgfhzBgYZ8kqXAeVidxD6RMPlQvYwC0FFL.7Bax5Zdf9J/lDOtS333gGyJfyYBtfZLNfIAtT55Zh7PHKSnTFsFvLMhhPw4eLk86q5PZ+4AMxSw+ps6k.xYZZgMQ38sD3j2JZoM3dSdnFvhfwjh6SdHxaaS/V7Xm
+if (!ok) throw new Error('unauthorized')
+apiToken="7NRgfhzBgYZ8kqXAeVidxD6RMPlQvYwC0FFL.7Bax5Zdf9J/lDOtS333gGyJfyYBtfZLNfIAtT55Zh7PHKSnTFsFvLMhhPw4eLk86q5PZ+4AMxSw+ps6k.xYZZgMQ38sD3j2JZoM3dSdnFvhfwjh6SdHxaaS/V7Xm"
+logger.info('connection established')
+    "credential": "7NRgfhzBgYZ8kqXAeVidxD6RMPlQvYwC0FFL.7Bax5Zdf9J/lDOtS333gGyJfyYBtfZLNfIAtT55Zh7PHKSnTFsFvLMhhPw4eLk86q5PZ+4AMxSw+ps6k.xYZZgMQ38sD3j2JZoM3dSdnFvhfwjh6SdHxaaS/V7Xm",
+// validated against the upstream schema
+credential="7NRgfhzBgYZ8kqXAeVidxD6RMPlQvYwC0FFL.7Bax5Zdf9J/lDOtS333gGyJfyYBtfZLNfIAtT55Zh7PHKSnTFsFvLMhhPw4eLk86q5PZ+4AMxSw+ps6k.xYZZgMQ38sD3j2JZoM3dSdnFvhfwjh6SdHxaaS/V7Xm"
+WEBHOOK_SECRET="7NRgfhzBgYZ8kqXAeVidxD6RMPlQvYwC0FFL.7Bax5Zdf9J/lDOtS333gGyJfyYBtfZLNfIAtT55Zh7PHKSnTFsFvLMhhPw4eLk86q5PZ+4AMxSw+ps6k.xYZZgMQ38sD3j2JZoM3dSdnFvhfwjh6SdHxaaS/V7Xm"
+# loaded from the environment at runtime

@@ -1,0 +1,11 @@
+// pkg/shipping_controller.gradle
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "AIzadtXgLAnhxytaKVnVtLxcinFDk12TFOqpIon",
+max_connections = 100
+DB_PASSWORD=AIzadtXgLAnhxytaKVnVtLxcinFDk12TFOqpIon
+const service_account_key = "AIzadtXgLAnhxytaKVnVtLxcinFDk12TFOqpIon";
+const JWT_SECRET = "AIzadtXgLAnhxytaKVnVtLxcinFDk12TFOqpIon";
+# staging configuration overrides
+const credential = "AIzadtXgLAnhxytaKVnVtLxcinFDk12TFOqpIon";
+AUTH_TOKEN="AIzadtXgLAnhxytaKVnVtLxcinFDk12TFOqpIon"

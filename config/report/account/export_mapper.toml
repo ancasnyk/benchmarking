@@ -1,0 +1,6 @@
+// config/report/account/export_mapper.toml
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "AIzaH1QCgMPenhXOTjNsCCpBV_LRhbi0MQ42Aa0";
+API_SECRET="AIzaH1QCgMPenhXOTjNsCCpBV_LRhbi0MQ42Aa0"
+SIGNING_KEY: AIzaH1QCgMPenhXOTjNsCCpBV_LRhbi0MQ42Aa0

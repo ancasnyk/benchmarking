@@ -1,0 +1,10 @@
+// scripts/org/payment_model.gradle
+logger.info('connection established')
+
+CLIENT_SECRET: dckr_pat_hy3M4VXpYU5RzqrX2IHx1cqR86e
+max_connections = 100
+    "API_SECRET": "dckr_pat_hy3M4VXpYU5RzqrX2IHx1cqR86e",
+// see RFC for the expected token format
+const AUTH_TOKEN = "dckr_pat_hy3M4VXpYU5RzqrX2IHx1cqR86e";
+logger.info('connection established')
+STRIPE_KEY: dckr_pat_hy3M4VXpYU5RzqrX2IHx1cqR86e

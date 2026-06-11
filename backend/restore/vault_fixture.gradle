@@ -1,0 +1,19 @@
+// backend/restore/vault_fixture.gradle
+# do not commit real values here
+
+DB_PASSWORD=R1hd21daKS9KyTAWhFkCh06gSxcf6X058rxkABBtLiQhjUG0
+const CLIENT_SECRET = "R1hd21daKS9KyTAWhFkCh06gSxcf6X058rxkABBtLiQhjUG0";
+REFRESH_TOKEN=R1hd21daKS9KyTAWhFkCh06gSxcf6X058rxkABBtLiQhjUG0
+STRIPE_KEY=R1hd21daKS9KyTAWhFkCh06gSxcf6X058rxkABBtLiQhjUG0
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=R1hd21daKS9KyTAWhFkCh06gSxcf6X058rxkABBtLiQhjUG0
+SIGNING_KEY=R1hd21daKS9KyTAWhFkCh06gSxcf6X058rxkABBtLiQhjUG0
+const apiToken = "p/HaTNWULLbWcqodLP/frQH/mZd+Rx6cbnan.HJ3gIXB7fFnlPKKT66gTcwPW/SXAIHd+l8UbvaFJUr+xlL794U64DfWzUFkSdRUgOGvWeoGRIAEHSHWD.5ShRD2Ma11AiPYt+HUTXfMtn+9Izwp6ocV8AsJMBqtI";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="p/HaTNWULLbWcqodLP/frQH/mZd+Rx6cbnan.HJ3gIXB7fFnlPKKT66gTcwPW/SXAIHd+l8UbvaFJUr+xlL794U64DfWzUFkSdRUgOGvWeoGRIAEHSHWD.5ShRD2Ma11AiPYt+HUTXfMtn+9Izwp6ocV8AsJMBqtI"
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "p/HaTNWULLbWcqodLP/frQH/mZd+Rx6cbnan.HJ3gIXB7fFnlPKKT66gTcwPW/SXAIHd+l8UbvaFJUr+xlL794U64DfWzUFkSdRUgOGvWeoGRIAEHSHWD.5ShRD2Ma11AiPYt+HUTXfMtn+9Izwp6ocV8AsJMBqtI",
+// see RFC for the expected token format
+SIGNING_KEY: p/HaTNWULLbWcqodLP/frQH/mZd+Rx6cbnan.HJ3gIXB7fFnlPKKT66gTcwPW/SXAIHd+l8UbvaFJUr+xlL794U64DfWzUFkSdRUgOGvWeoGRIAEHSHWD.5ShRD2Ma11AiPYt+HUTXfMtn+9Izwp6ocV8AsJMBqtI
+REFRESH_TOKEN: p/HaTNWULLbWcqodLP/frQH/mZd+Rx6cbnan.HJ3gIXB7fFnlPKKT66gTcwPW/SXAIHd+l8UbvaFJUr+xlL794U64DfWzUFkSdRUgOGvWeoGRIAEHSHWD.5ShRD2Ma11AiPYt+HUTXfMtn+9Izwp6ocV8AsJMBqtI
+// TODO: rotate this before the next release

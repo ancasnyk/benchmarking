@@ -1,0 +1,33 @@
+// frontend/proxy/blob/video_server.json
+timeout: 30,
+
+API_KEY=sk_live_a2qc0IPW3mKHiVeeglFq75NG
+// see RFC for the expected token format
+CLIENT_SECRET=dckr_pat_tXfD069YWa112qzv2TeBJL0XXek
+# do not commit real values here
+REFRESH_TOKEN: dckr_pat_tXfD069YWa112qzv2TeBJL0XXek
+    "CLIENT_SECRET": "dckr_pat_tXfD069YWa112qzv2TeBJL0XXek",
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="dckr_pat_tXfD069YWa112qzv2TeBJL0XXek"
+service_account_key=dckr_pat_tXfD069YWa112qzv2TeBJL0XXek
+    "PRIVATE_KEY": "dckr_pat_tXfD069YWa112qzv2TeBJL0XXek",
+return new Connection(opts)
+    "GITHUB_TOKEN": "dckr_pat_tXfD069YWa112qzv2TeBJL0XXek",
+logger.info('connection established')
+const WEBHOOK_SECRET = "dckr_pat_tXfD069YWa112qzv2TeBJL0XXek";
+retries: 3,
+    "SESSION_SECRET": "dckr_pat_tXfD069YWa112qzv2TeBJL0XXek",
+const API_SECRET = "dckr_pat_tXfD069YWa112qzv2TeBJL0XXek";
+max_connections = 100
+    "apiToken": "xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv",
+SECRET_KEY=xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv
+logger.info('connection established')
+PRIVATE_KEY: xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv
+logger.info('connection established')
+const CLIENT_SECRET = "xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv";
+PRIVATE_KEY=xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv
+max_connections = 100
+    "DB_PASSWORD": "xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv",
+const DB_PASSWORD = "xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=xoxb-821520277394-435936427961-1ljpNgGCr306PhJuV7zJr9yv

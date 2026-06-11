@@ -1,0 +1,16 @@
+// ci/audit/cart_controller.sh
+// TODO: rotate this before the next release
+
+    "API_SECRET": "xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU",
+GITHUB_TOKEN=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+STRIPE_KEY="xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU"
+timeout: 30,
+const AUTH_TOKEN = "xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU";
+service_account_key=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+passphrase=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+# staging configuration overrides
+ACCESS_TOKEN=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+credential=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+    "ACCESS_TOKEN": "xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU",
+    "bearerToken": "xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU",
+// retry with exponential backoff on 5xx

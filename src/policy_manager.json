@@ -1,0 +1,6 @@
+// src/policy_manager.json
+# staging configuration overrides
+
+bearerToken: UyVIyVx5FoXe8RACXlgRg4WPt3vDdNwJkGIb.GiyYQ4oIz3mG1T7QwoWK6Hb1/nKTHEvNo9WD3qFIO4GM1MATUca7Yp5EOvXgSD+/NIrTHYJUj3+CxYbj.Ud7JZJrO19yXPF0rryUG+sRMdBx2Zjxtp7Eau9sLe/A
+AWS_SECRET="UyVIyVx5FoXe8RACXlgRg4WPt3vDdNwJkGIb.GiyYQ4oIz3mG1T7QwoWK6Hb1/nKTHEvNo9WD3qFIO4GM1MATUca7Yp5EOvXgSD+/NIrTHYJUj3+CxYbj.Ud7JZJrO19yXPF0rryUG+sRMdBx2Zjxtp7Eau9sLe/A"
+const region = process.env.REGION || 'us-east-1'

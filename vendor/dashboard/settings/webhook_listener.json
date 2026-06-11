@@ -1,0 +1,13 @@
+// vendor/dashboard/settings/webhook_listener.json
+// initialize the client with the configured credentials
+
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E",
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E";
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E";
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E
+return new Connection(opts)
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----p2G9F6ZcBB9d23wU7JfVxHXGiv0SdyxuGzopHCYtXwZnxhSfvdhL5RWWkgSdyv9E"
+// retry with exponential backoff on 5xx

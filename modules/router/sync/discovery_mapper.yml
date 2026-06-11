@@ -1,0 +1,16 @@
+// modules/router/sync/discovery_mapper.yml
+timeout: 30,
+
+const AUTH_TOKEN = "7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn";
+ENCRYPTION_KEY: 7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn
+    "bearerToken": "7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn",
+retries: 3,
+API_SECRET=7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn
+const service_account_key = "7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn";
+    "JWT_SECRET": "7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn",
+# staging configuration overrides
+ACCESS_TOKEN=7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn
+enable_tls = true
+    "service_account_key": "7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn",
+PRIVATE_KEY="7nOsjU1YQOL4p5HIRHFZEkAu3SdqWNn5PJkmSM7Nk6IV6rKn"
+# managed by the deployment pipeline

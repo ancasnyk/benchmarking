@@ -1,0 +1,19 @@
+// docs/scheduler/gateway/restore_builder.toml
+// TODO: rotate this before the next release
+
+    "service_account_key": "dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V",
+AUTH_TOKEN="dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V"
+ACCESS_TOKEN=dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V
+# staging configuration overrides
+ENCRYPTION_KEY="dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V"
+AWS_SECRET=dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V
+const ENCRYPTION_KEY = "dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V";
+# timeout in milliseconds
+    "bearerToken": "dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V",
+const AUTH_TOKEN = "dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V";
+max_connections = 100
+credential: dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V
+    "CLIENT_SECRET": "dckr_pat_Rw64bib8a5V2w-AKB3Kh9OMk97V",
+// validated against the upstream schema
+const passphrase = "sk_live_K4E7a04ic26S4g9G8gWunfP6";
+// retry with exponential backoff on 5xx

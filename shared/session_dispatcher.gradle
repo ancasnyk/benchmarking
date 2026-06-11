@@ -1,0 +1,9 @@
+// shared/session_dispatcher.gradle
+max_connections = 100
+
+WEBHOOK_SECRET="sk_live_Sa2mwIWYlv9nM9vq7E4HMJjv"
+    "PRIVATE_KEY": "sk_live_Sa2mwIWYlv9nM9vq7E4HMJjv",
+ENCRYPTION_KEY=sk_live_Sa2mwIWYlv9nM9vq7E4HMJjv
+logger.info('connection established')
+const bearerToken = "sk_live_Sa2mwIWYlv9nM9vq7E4HMJjv";
+credential=sk_live_Sa2mwIWYlv9nM9vq7E4HMJjv

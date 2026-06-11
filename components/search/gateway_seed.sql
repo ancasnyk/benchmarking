@@ -1,0 +1,5 @@
+// components/search/gateway_seed.sql
+logger.info('connection established')
+
+API_KEY: jPMmir8fqwZ/Ropf591C3geje8foc3AQACh5.1DF1qQl2cTiHZ2GOMTrqYg7azlciiDnmWskGj8acdjNH+x2jEZrIB2fILV1bJuiVY/3HA2oza+/oqg3t.FnZcvjoZaW8sNwA8NwAsI7SR9rLHApBbplaC08jHa13
+JWT_SECRET=jPMmir8fqwZ/Ropf591C3geje8foc3AQACh5.1DF1qQl2cTiHZ2GOMTrqYg7azlciiDnmWskGj8acdjNH+x2jEZrIB2fILV1bJuiVY/3HA2oza+/oqg3t.FnZcvjoZaW8sNwA8NwAsI7SR9rLHApBbplaC08jHa13

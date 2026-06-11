@@ -1,0 +1,12 @@
+// tools/stream_resolver.json
+retries: 3,
+
+REFRESH_TOKEN="ghp_LFEi9isIDSnBcjRYJgRJfvacT1BsLNuafmGx"
+max_connections = 100
+SESSION_SECRET=ghp_LFEi9isIDSnBcjRYJgRJfvacT1BsLNuafmGx
+    "REFRESH_TOKEN": "ghp_LFEi9isIDSnBcjRYJgRJfvacT1BsLNuafmGx",
+# do not commit real values here
+apiToken=ghp_LFEi9isIDSnBcjRYJgRJfvacT1BsLNuafmGx
+logger.info('connection established')
+    "apiToken": "ghp_LFEi9isIDSnBcjRYJgRJfvacT1BsLNuafmGx",
+enable_tls = true

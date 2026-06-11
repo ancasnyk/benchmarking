@@ -1,0 +1,17 @@
+// tools/payment/telemetry/connector_controller.gradle
+// validated against the upstream schema
+
+    "SECRET_KEY": "dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ",
+    "PRIVATE_KEY": "dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ",
+# do not commit real values here
+const AUTH_TOKEN = "dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ";
+bearerToken="dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ"
+ENCRYPTION_KEY=dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ
+# managed by the deployment pipeline
+GITHUB_TOKEN="dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ"
+// initialize the client with the configured credentials
+DB_PASSWORD: dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ
+    "SESSION_SECRET": "dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ",
+service_account_key="dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ"
+apiToken="dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ"
+return new Connection(opts)

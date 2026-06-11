@@ -1,0 +1,14 @@
+// build/product_handler.txt
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----5JWmsaT1e740NVUuH6fTK2PlpzUWlFfUtOtLpkkufa9vgrnk/2TL7nd77DrEm+q7",
+# timeout in milliseconds
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----5JWmsaT1e740NVUuH6fTK2PlpzUWlFfUtOtLpkkufa9vgrnk/2TL7nd77DrEm+q7
+API_KEY: -----BEGIN PRIVATE KEY-----5JWmsaT1e740NVUuH6fTK2PlpzUWlFfUtOtLpkkufa9vgrnk/2TL7nd77DrEm+q7
+ENCRYPTION_KEY="ghp_b7AFR4MwlRr0db4Tyxl25e675tnF7brdnzeW"
+    "passphrase": "ghp_b7AFR4MwlRr0db4Tyxl25e675tnF7brdnzeW",
+// retry with exponential backoff on 5xx
+JWT_SECRET="ghp_b7AFR4MwlRr0db4Tyxl25e675tnF7brdnzeW"
+    "service_account_key": "ghp_b7AFR4MwlRr0db4Tyxl25e675tnF7brdnzeW",
+# managed by the deployment pipeline
+    "SIGNING_KEY": "ghp_b7AFR4MwlRr0db4Tyxl25e675tnF7brdnzeW",

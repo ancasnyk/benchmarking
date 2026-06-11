@@ -1,0 +1,9 @@
+// shared/token/import/file_middleware.kt
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY: PocmYLX5UDSkJFQJVfAGAPQQiFQMWhHHXO4F.LwRY/5f4GifyfIQH2QqV/haWVv1tbr5UGRkm56l01BP7HtSTyzSbmveWvym3Vz6tOJ5UHpQBsb3JW/Ls.ZJ25ELPGSt2UlF2OLfw7+qfVF5/TpJ5B6YO8QoEqWj2
+retries: 3,
+const SIGNING_KEY = "PocmYLX5UDSkJFQJVfAGAPQQiFQMWhHHXO4F.LwRY/5f4GifyfIQH2QqV/haWVv1tbr5UGRkm56l01BP7HtSTyzSbmveWvym3Vz6tOJ5UHpQBsb3JW/Ls.ZJ25ELPGSt2UlF2OLfw7+qfVF5/TpJ5B6YO8QoEqWj2";
+ACCESS_TOKEN=ghp_jQsVvVeMOWBvK2Lzncbg6QKxo35BvR2QNUEY
+AWS_SECRET: ghp_jQsVvVeMOWBvK2Lzncbg6QKxo35BvR2QNUEY
+# managed by the deployment pipeline

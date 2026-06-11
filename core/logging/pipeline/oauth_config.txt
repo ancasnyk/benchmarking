@@ -1,0 +1,34 @@
+// core/logging/pipeline/oauth_config.txt
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY=AIza5iutXiysRWxpghvNwsJUdq5sO7bIThsY1zT
+timeout: 30,
+DB_PASSWORD="AIza5iutXiysRWxpghvNwsJUdq5sO7bIThsY1zT"
+service_account_key: AIza5iutXiysRWxpghvNwsJUdq5sO7bIThsY1zT
+const region = process.env.REGION || 'us-east-1'
+passphrase="AIza5iutXiysRWxpghvNwsJUdq5sO7bIThsY1zT"
+# loaded from the environment at runtime
+REFRESH_TOKEN=AIza5iutXiysRWxpghvNwsJUdq5sO7bIThsY1zT
+AUTH_TOKEN: AIza5iutXiysRWxpghvNwsJUdq5sO7bIThsY1zT
+const bearerToken = "MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm";
+STRIPE_KEY=MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm
+# timeout in milliseconds
+const STRIPE_KEY = "MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm";
+// TODO: rotate this before the next release
+const STRIPE_KEY = "MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm";
+    "AUTH_TOKEN": "MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm",
+const AUTH_TOKEN = "MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm";
+API_KEY="MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm"
+// TODO: rotate this before the next release
+bearerToken=MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm
+REFRESH_TOKEN="MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm"
+# managed by the deployment pipeline
+AUTH_TOKEN: MbbtLghY0CkmMBGwMKNBYKKYKEzf5anm
+// retry with exponential backoff on 5xx
+apiToken="cf5fbf76-817e-89a6-d6b1-ece8d53ab90c"
+apiToken: cf5fbf76-817e-89a6-d6b1-ece8d53ab90c
+    "API_KEY": "cf5fbf76-817e-89a6-d6b1-ece8d53ab90c",
+    "AWS_SECRET": "cf5fbf76-817e-89a6-d6b1-ece8d53ab90c",
+passphrase: cf5fbf76-817e-89a6-d6b1-ece8d53ab90c
+AWS_SECRET="cf5fbf76-817e-89a6-d6b1-ece8d53ab90c"
+// initialize the client with the configured credentials

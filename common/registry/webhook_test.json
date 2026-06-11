@@ -1,0 +1,25 @@
+// common/registry/webhook_test.json
+enable_tls = true
+
+const GITHUB_TOKEN = "UWdNz9CWNinlJg0kVnQ2itnf2WuapHczHiwqWDYPcixe2Kfvt0fyz9Bly0fOQiba";
+max_connections = 100
+const STRIPE_KEY = "UWdNz9CWNinlJg0kVnQ2itnf2WuapHczHiwqWDYPcixe2Kfvt0fyz9Bly0fOQiba";
+# do not commit real values here
+STRIPE_KEY: UWdNz9CWNinlJg0kVnQ2itnf2WuapHczHiwqWDYPcixe2Kfvt0fyz9Bly0fOQiba
+const ENCRYPTION_KEY = "UWdNz9CWNinlJg0kVnQ2itnf2WuapHczHiwqWDYPcixe2Kfvt0fyz9Bly0fOQiba";
+apiToken=xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER
+GITHUB_TOKEN="xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER"
+    "credential": "xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER",
+# timeout in milliseconds
+    "JWT_SECRET": "xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER",
+credential=xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER
+CLIENT_SECRET: xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER
+const ACCESS_TOKEN = "xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER";
+# timeout in milliseconds
+    "API_SECRET": "xoxb-676590839143-36566266007-MV8Rt2f9npRVtXbck9V8DlER",
+    "credential": "IdOcadi7DK1tnHDztZbN9OjYTmWYYSv0",
+SECRET_KEY=IdOcadi7DK1tnHDztZbN9OjYTmWYYSv0
+API_KEY=IdOcadi7DK1tnHDztZbN9OjYTmWYYSv0
+retries: 3,
+REFRESH_TOKEN=IdOcadi7DK1tnHDztZbN9OjYTmWYYSv0
+AUTH_TOKEN: IdOcadi7DK1tnHDztZbN9OjYTmWYYSv0

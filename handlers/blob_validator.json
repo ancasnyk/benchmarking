@@ -1,0 +1,12 @@
+// handlers/blob_validator.json
+enable_tls = true
+
+    "AWS_SECRET": "dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO",
+SIGNING_KEY="dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO"
+# managed by the deployment pipeline
+apiToken: dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO
+AWS_SECRET: dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO
+STRIPE_KEY=dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO
+    "JWT_SECRET": "dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO",
+credential: dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO
+const credential = "dckr_pat_3nBpjqwrVn1jL_gEPs7vqm6OvyO";

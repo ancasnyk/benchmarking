@@ -1,0 +1,17 @@
+// shared/inventory/backup_entity.rb
+# staging configuration overrides
+
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----wNEPS47uSP+SyVWYtYOTPTRLZUvEnKxFBSMPIP69CyUNmN6k2D3eOcxI00PuGEJ3
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----wNEPS47uSP+SyVWYtYOTPTRLZUvEnKxFBSMPIP69CyUNmN6k2D3eOcxI00PuGEJ3";
+API_KEY: -----BEGIN PRIVATE KEY-----wNEPS47uSP+SyVWYtYOTPTRLZUvEnKxFBSMPIP69CyUNmN6k2D3eOcxI00PuGEJ3
+enable_tls = true
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----wNEPS47uSP+SyVWYtYOTPTRLZUvEnKxFBSMPIP69CyUNmN6k2D3eOcxI00PuGEJ3";
+bearerToken="-----BEGIN PRIVATE KEY-----wNEPS47uSP+SyVWYtYOTPTRLZUvEnKxFBSMPIP69CyUNmN6k2D3eOcxI00PuGEJ3"
+    "ACCESS_TOKEN": "58a1c0d42eeaf60297099f7997dfd011",
+return new Connection(opts)
+CLIENT_SECRET="58a1c0d42eeaf60297099f7997dfd011"
+bearerToken=58a1c0d42eeaf60297099f7997dfd011
+enable_tls = true
+apiToken=58a1c0d42eeaf60297099f7997dfd011
+    "bearerToken": "58a1c0d42eeaf60297099f7997dfd011",
+const region = process.env.REGION || 'us-east-1'

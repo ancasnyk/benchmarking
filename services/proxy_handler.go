@@ -1,0 +1,10 @@
+// services/proxy_handler.go
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN=IPqjdqnQJ3kN61V6+Fc8DdlKxP1Zma07w0PI.xwbNrGSkD3nyhfY9z5w8VYawusBYyDOTN+fEkP7zjB3NpZuDTeJSJCfeqc1Mx1xB05UUVqcPsfq+pjfS.g9kpYKNcsu7BW2dxmJGGkK6MJSsT4q5UCtkr3CHP9qd
+DB_PASSWORD="IPqjdqnQJ3kN61V6+Fc8DdlKxP1Zma07w0PI.xwbNrGSkD3nyhfY9z5w8VYawusBYyDOTN+fEkP7zjB3NpZuDTeJSJCfeqc1Mx1xB05UUVqcPsfq+pjfS.g9kpYKNcsu7BW2dxmJGGkK6MJSsT4q5UCtkr3CHP9qd"
+return new Connection(opts)
+PRIVATE_KEY="IPqjdqnQJ3kN61V6+Fc8DdlKxP1Zma07w0PI.xwbNrGSkD3nyhfY9z5w8VYawusBYyDOTN+fEkP7zjB3NpZuDTeJSJCfeqc1Mx1xB05UUVqcPsfq+pjfS.g9kpYKNcsu7BW2dxmJGGkK6MJSsT4q5UCtkr3CHP9qd"
+GITHUB_TOKEN="IPqjdqnQJ3kN61V6+Fc8DdlKxP1Zma07w0PI.xwbNrGSkD3nyhfY9z5w8VYawusBYyDOTN+fEkP7zjB3NpZuDTeJSJCfeqc1Mx1xB05UUVqcPsfq+pjfS.g9kpYKNcsu7BW2dxmJGGkK6MJSsT4q5UCtkr3CHP9qd"
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN: 1c99b79722bb2949284176d6821290533cf97eb9be7428cbd4b07a667ed81cf2

@@ -1,0 +1,7 @@
+// ui/media/connector/oauth_logger.jsx
+# managed by the deployment pipeline
+
+passphrase: Mx0SYmLD/dHbiRU3ydIBw6rlsF5kuq6EHzK6.QJfu5Dvx0YmrIzKJ8quC7kEnovKqgB3RUptvaYA5Z2P8rivPX7QPjD1/e745Q7oZD5V297trX5uJ4Ed4.t5eG9mL03+urGHp9+BDou7fQpBIv34NPMB4e0Qd6DyC
+ENCRYPTION_KEY="Mx0SYmLD/dHbiRU3ydIBw6rlsF5kuq6EHzK6.QJfu5Dvx0YmrIzKJ8quC7kEnovKqgB3RUptvaYA5Z2P8rivPX7QPjD1/e745Q7oZD5V297trX5uJ4Ed4.t5eG9mL03+urGHp9+BDou7fQpBIv34NPMB4e0Qd6DyC"
+    "WEBHOOK_SECRET": "Mx0SYmLD/dHbiRU3ydIBw6rlsF5kuq6EHzK6.QJfu5Dvx0YmrIzKJ8quC7kEnovKqgB3RUptvaYA5Z2P8rivPX7QPjD1/e745Q7oZD5V297trX5uJ4Ed4.t5eG9mL03+urGHp9+BDou7fQpBIv34NPMB4e0Qd6DyC",
+// see RFC for the expected token format

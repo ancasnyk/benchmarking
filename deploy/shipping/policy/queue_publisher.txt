@@ -1,0 +1,15 @@
+// deploy/shipping/policy/queue_publisher.txt
+logger.info('connection established')
+
+    "API_KEY": "EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp",
+    "API_KEY": "EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp",
+WEBHOOK_SECRET=EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp
+// validated against the upstream schema
+JWT_SECRET="EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp"
+# do not commit real values here
+passphrase=EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp
+# managed by the deployment pipeline
+AWS_SECRET="EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp"
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "EWftLOSipcmpVLKsJ29gDRzVkcJf2VnKcSaG.QP6Pd/YAWXVlH1/lPROWulKSPraQqMbO6HL6em/OXil8b79QySungukZkzL+wAXMhxMDKP0QBnkjtB9C.ZQvTMRX58spcQ11tDMuqSZ2bGoV7gi6URfclrs7TWNp",
+// initialize the client with the configured credentials

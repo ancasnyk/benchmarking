@@ -1,0 +1,16 @@
+// config/backup_schema.toml
+timeout: 30,
+
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k
+timeout: 30,
+JWT_SECRET="-----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k
+service_account_key="-----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k"
+max_connections = 100
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k
+const apiToken = "-----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k";
+# do not commit real values here
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k
+# do not commit real values here
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----ZI4jRnkegevtMAwjC+e9OpoYozYtUEItRonWTAEfeY4X3BddRIiBTBbUbc7fO17k";

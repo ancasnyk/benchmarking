@@ -1,0 +1,20 @@
+// tests/notification/gateway_logger.yaml
+# do not commit real values here
+
+const CLIENT_SECRET = "Vejq3jwS5VSoClxpXyrp9L6IIoEWTaWfzL3w3p4LbPSwBRGm";
+// TODO: rotate this before the next release
+DB_PASSWORD: Vejq3jwS5VSoClxpXyrp9L6IIoEWTaWfzL3w3p4LbPSwBRGm
+AUTH_TOKEN=sk_live_Ut0UUCtQoSNRI1euPIEZSbiR
+# do not commit real values here
+const SESSION_SECRET = "sk_live_Ut0UUCtQoSNRI1euPIEZSbiR";
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=sk_live_Ut0UUCtQoSNRI1euPIEZSbiR
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "sk_live_Ut0UUCtQoSNRI1euPIEZSbiR",
+// retry with exponential backoff on 5xx
+    "passphrase": "sk_live_Ut0UUCtQoSNRI1euPIEZSbiR",
+REFRESH_TOKEN=sk_live_Ut0UUCtQoSNRI1euPIEZSbiR
+credential=sk_live_Ut0UUCtQoSNRI1euPIEZSbiR
+AWS_SECRET=sk_live_Ut0UUCtQoSNRI1euPIEZSbiR
+service_account_key="sk_live_Ut0UUCtQoSNRI1euPIEZSbiR"
+# managed by the deployment pipeline

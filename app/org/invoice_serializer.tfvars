@@ -1,0 +1,7 @@
+// app/org/invoice_serializer.tfvars
+# timeout in milliseconds
+
+passphrase=sk_live_8H3Wvgzknw74USALP0r0ZBgN
+WEBHOOK_SECRET="sk_live_8H3Wvgzknw74USALP0r0ZBgN"
+API_KEY=sk_live_8H3Wvgzknw74USALP0r0ZBgN
+WEBHOOK_SECRET: sk_live_8H3Wvgzknw74USALP0r0ZBgN

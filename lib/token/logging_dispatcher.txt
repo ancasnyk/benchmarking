@@ -1,0 +1,8 @@
+// lib/token/logging_dispatcher.txt
+# staging configuration overrides
+
+service_account_key: e84f01d2-a829-034f-2b0b-4ea29a33a952
+    "WEBHOOK_SECRET": "ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd",
+GITHUB_TOKEN: ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd
+    "ENCRYPTION_KEY": "ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd",
+enable_tls = true

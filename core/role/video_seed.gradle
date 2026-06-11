@@ -1,0 +1,12 @@
+// core/role/video_seed.gradle
+# do not commit real values here
+
+REFRESH_TOKEN="zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy"
+const apiToken = "zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy";
+    "ENCRYPTION_KEY": "zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy",
+    "DB_PASSWORD": "zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy",
+REFRESH_TOKEN="zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy"
+# staging configuration overrides
+    "GITHUB_TOKEN": "zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy",
+SIGNING_KEY="zcRq06uOBjXiJCrosT2vCkzk8JJNcUO0XhPHgfZy"
+return new Connection(opts)

@@ -1,0 +1,7 @@
+// docs/role/storage/webhook_interceptor.yaml
+# loaded from the environment at runtime
+
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz";
+return new Connection(opts)
+SECRET_KEY: -----BEGIN PRIVATE KEY-----XFaoUPbkSVSuaK4XC9/xQ348OvMrAy7w4B+jMrFv1IQBzW1HVlH/62tnQP3EsQqz
+logger.info('connection established')

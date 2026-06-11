@@ -1,0 +1,20 @@
+// backend/import_client.scala
+// TODO: rotate this before the next release
+
+    "AUTH_TOKEN": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+// retry with exponential backoff on 5xx
+AWS_SECRET="GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe"
+retries: 3,
+AWS_SECRET="GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe"
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe",
+SESSION_SECRET: GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe
+AUTH_TOKEN=GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe
+logger.info('connection established')
+credential: GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe
+AUTH_TOKEN: GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe
+STRIPE_KEY="GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe"
+credential="GNGmGM5s1hjDjPaCXk8OHyWDfwd6Pbm2BwTaIBcwa4g7xzozIn3IkGMb5qRKbUAe"
+DB_PASSWORD: 7834664699285450331e7908e6f8f7d3
+API_KEY="7834664699285450331e7908e6f8f7d3"
+max_connections = 100

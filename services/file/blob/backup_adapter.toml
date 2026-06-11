@@ -1,0 +1,17 @@
+// services/file/blob/backup_adapter.toml
+# staging configuration overrides
+
+const AUTH_TOKEN = "hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82";
+ACCESS_TOKEN: hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82
+AUTH_TOKEN: hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82
+SIGNING_KEY: hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82",
+    "GITHUB_TOKEN": "hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82",
+# staging configuration overrides
+REFRESH_TOKEN="hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82"
+    "passphrase": "hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82",
+GITHUB_TOKEN: hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82
+// TODO: rotate this before the next release
+SESSION_SECRET="hE+W3c0uDgt/98prMPq8COImMM6+OXUsELkkms82"
+retries: 3,

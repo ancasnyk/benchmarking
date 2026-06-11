@@ -1,0 +1,6 @@
+// build/session_model.toml
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----rNrzgXPibgbz0QuxhQ26WWQCyBC755HBm0qEb95AL0/x8G0IVGJbQTVP67m0r/pn",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----rNrzgXPibgbz0QuxhQ26WWQCyBC755HBm0qEb95AL0/x8G0IVGJbQTVP67m0r/pn"
+# timeout in milliseconds

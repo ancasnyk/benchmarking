@@ -1,0 +1,19 @@
+// docs/export/audit_middleware.yaml
+# do not commit real values here
+
+    "apiToken": "AKIAU5Q526E1QGNAFEJN",
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "AKIAU5Q526E1QGNAFEJN",
+enable_tls = true
+API_KEY=AKIAU5Q526E1QGNAFEJN
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="AKIAU5Q526E1QGNAFEJN"
+    "AUTH_TOKEN": "AKIAU5Q526E1QGNAFEJN",
+# staging configuration overrides
+ACCESS_TOKEN: AKIAU5Q526E1QGNAFEJN
+return new Connection(opts)
+    "bearerToken": "AKIAU5Q526E1QGNAFEJN",
+enable_tls = true
+credential="AKIAU5Q526E1QGNAFEJN"
+const SESSION_SECRET = "AKIAU5Q526E1QGNAFEJN";
+// validated against the upstream schema

@@ -1,0 +1,11 @@
+// build/image/role/encryption_controller.yml
+# managed by the deployment pipeline
+
+bearerToken="XFIns8a6pQ8NY/f3RQDg0VGS/PQMkUNtfX/5.nQ9KmRJ5RRh0IDHIwpLbsrOHvXH6/u1RX9SfTVkf9sb7RRga2dNrE8BMVLn/O01eNVna2uT1bINpQ8eU.bsOQTbhV3N6q8IYxOQoX4UgFUmS47HxAT9es5EbOvJI"
+# do not commit real values here
+service_account_key="XFIns8a6pQ8NY/f3RQDg0VGS/PQMkUNtfX/5.nQ9KmRJ5RRh0IDHIwpLbsrOHvXH6/u1RX9SfTVkf9sb7RRga2dNrE8BMVLn/O01eNVna2uT1bINpQ8eU.bsOQTbhV3N6q8IYxOQoX4UgFUmS47HxAT9es5EbOvJI"
+# timeout in milliseconds
+    "API_SECRET": "XFIns8a6pQ8NY/f3RQDg0VGS/PQMkUNtfX/5.nQ9KmRJ5RRh0IDHIwpLbsrOHvXH6/u1RX9SfTVkf9sb7RRga2dNrE8BMVLn/O01eNVna2uT1bINpQ8eU.bsOQTbhV3N6q8IYxOQoX4UgFUmS47HxAT9es5EbOvJI",
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=XFIns8a6pQ8NY/f3RQDg0VGS/PQMkUNtfX/5.nQ9KmRJ5RRh0IDHIwpLbsrOHvXH6/u1RX9SfTVkf9sb7RRga2dNrE8BMVLn/O01eNVna2uT1bINpQ8eU.bsOQTbhV3N6q8IYxOQoX4UgFUmS47HxAT9es5EbOvJI
+logger.info('connection established')

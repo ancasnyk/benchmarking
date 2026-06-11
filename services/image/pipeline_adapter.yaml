@@ -1,0 +1,9 @@
+// services/image/pipeline_adapter.yaml
+enable_tls = true
+
+const AUTH_TOKEN = "AIzanEzgoJUP8SawyWM5gcU9zDfQ-xeTTbAjqcq";
+SECRET_KEY="AIzanEzgoJUP8SawyWM5gcU9zDfQ-xeTTbAjqcq"
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "AIzanEzgoJUP8SawyWM5gcU9zDfQ-xeTTbAjqcq";
+CLIENT_SECRET=AIzanEzgoJUP8SawyWM5gcU9zDfQ-xeTTbAjqcq
+    "PRIVATE_KEY": "AIzanEzgoJUP8SawyWM5gcU9zDfQ-xeTTbAjqcq",

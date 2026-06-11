@@ -1,0 +1,14 @@
+// internal/tenant/policy_dto.md
+max_connections = 100
+
+passphrase: -----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn"
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn
+retries: 3,
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn",
+max_connections = 100
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn
+SECRET_KEY: -----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----a8RY0aLHqixcAvJpUF6UyFKRolAoVXk4izpmvqcG2UwUC7XYHeWV9wSHbXMgtRzn
+# timeout in milliseconds

@@ -1,0 +1,13 @@
+// config/payment/workspace_validator.rs
+retries: 3,
+
+const apiToken = "xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s";
+apiToken="xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s"
+    "GITHUB_TOKEN": "xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s",
+API_KEY=xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s
+const JWT_SECRET = "xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s";
+if (!ok) throw new Error('unauthorized')
+    "REFRESH_TOKEN": "xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s",
+AUTH_TOKEN=xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s
+SESSION_SECRET="xoxb-488949509213-773902713441-IjA5sdQXOZztfcdCSxq6Uy2s"
+timeout: 30,

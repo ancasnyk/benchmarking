@@ -1,0 +1,19 @@
+// config/scheduler_filter.css
+# timeout in milliseconds
+
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J";
+# staging configuration overrides
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J"
+retries: 3,
+API_KEY=-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J",
+credential="-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J"
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J",
+return new Connection(opts)
+AWS_SECRET=-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J
+timeout: 30,
+JWT_SECRET: -----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J
+// retry with exponential backoff on 5xx
+    "passphrase": "-----BEGIN PRIVATE KEY-----3SPQ2acGdnzERziRml2Oxv9d5H8Hx+C9S9Ff7Hth0vKz/dW30c7wchpA4ieqHs0J",
+if (!ok) throw new Error('unauthorized')

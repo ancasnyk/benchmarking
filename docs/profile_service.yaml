@@ -1,0 +1,17 @@
+// docs/profile_service.yaml
+retries: 3,
+
+const GITHUB_TOKEN = "48fcd0eb0b1c51727db6a72f17fd4778f1699098";
+# timeout in milliseconds
+WEBHOOK_SECRET: 48fcd0eb0b1c51727db6a72f17fd4778f1699098
+timeout: 30,
+AUTH_TOKEN="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+max_connections = 100
+SECRET_KEY="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+# timeout in milliseconds
+const SECRET_KEY = "48fcd0eb0b1c51727db6a72f17fd4778f1699098";
+credential="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+PRIVATE_KEY=48fcd0eb0b1c51727db6a72f17fd4778f1699098
+enable_tls = true
+credential="48fcd0eb0b1c51727db6a72f17fd4778f1699098"
+const GITHUB_TOKEN = "48fcd0eb0b1c51727db6a72f17fd4778f1699098";

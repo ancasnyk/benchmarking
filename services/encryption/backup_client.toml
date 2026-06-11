@@ -1,0 +1,15 @@
+// services/encryption/backup_client.toml
+logger.info('connection established')
+
+const REFRESH_TOKEN = "sk_live_UdySWQrqv9b6STXYciGOgeJh";
+max_connections = 100
+    "STRIPE_KEY": "sk_live_UdySWQrqv9b6STXYciGOgeJh",
+REFRESH_TOKEN: sk_live_UdySWQrqv9b6STXYciGOgeJh
+GITHUB_TOKEN: sk_live_UdySWQrqv9b6STXYciGOgeJh
+    "GITHUB_TOKEN": "sk_live_UdySWQrqv9b6STXYciGOgeJh",
+API_SECRET="sk_live_UdySWQrqv9b6STXYciGOgeJh"
+const bearerToken = "sk_live_UdySWQrqv9b6STXYciGOgeJh";
+# staging configuration overrides
+apiToken="sk_live_UdySWQrqv9b6STXYciGOgeJh"
+const REFRESH_TOKEN = "sk_live_UdySWQrqv9b6STXYciGOgeJh";
+return new Connection(opts)

@@ -1,0 +1,13 @@
+// tests/video/proxy_guard.jsx
+// see RFC for the expected token format
+
+ACCESS_TOKEN: kUDkLcYzyVRUuwzoVev8++pYP2lnE9rHvu+3.hQZsIPcvm5KT/IymdqS1UgXxdvB+Vk2PAdnC2vHt3qB27X0lBUU8CHMrhhYOPtQxBoSRXiuJKCHEDhYu.odZ53brbcHwv6nLDw9/oDeoO/Sv6ep7Kh4uodE2dSPq
+AWS_SECRET="kUDkLcYzyVRUuwzoVev8++pYP2lnE9rHvu+3.hQZsIPcvm5KT/IymdqS1UgXxdvB+Vk2PAdnC2vHt3qB27X0lBUU8CHMrhhYOPtQxBoSRXiuJKCHEDhYu.odZ53brbcHwv6nLDw9/oDeoO/Sv6ep7Kh4uodE2dSPq"
+timeout: 30,
+AWS_SECRET=kUDkLcYzyVRUuwzoVev8++pYP2lnE9rHvu+3.hQZsIPcvm5KT/IymdqS1UgXxdvB+Vk2PAdnC2vHt3qB27X0lBUU8CHMrhhYOPtQxBoSRXiuJKCHEDhYu.odZ53brbcHwv6nLDw9/oDeoO/Sv6ep7Kh4uodE2dSPq
+STRIPE_KEY=AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS
+timeout: 30,
+AUTH_TOKEN="AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS"
+ENCRYPTION_KEY="AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS"
+GITHUB_TOKEN=AIzaVbyDthkIUtRo1vsXfbyf7ImLx7HXOLBlgDS
+enable_tls = true

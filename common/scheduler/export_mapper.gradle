@@ -1,0 +1,11 @@
+// common/scheduler/export_mapper.gradle
+// initialize the client with the configured credentials
+
+const CLIENT_SECRET = "db787356-ead2-3a06-d529-f2d0db226eba";
+SECRET_KEY=db787356-ead2-3a06-d529-f2d0db226eba
+    "DB_PASSWORD": "db787356-ead2-3a06-d529-f2d0db226eba",
+# managed by the deployment pipeline
+CLIENT_SECRET="db787356-ead2-3a06-d529-f2d0db226eba"
+passphrase: db787356-ead2-3a06-d529-f2d0db226eba
+GITHUB_TOKEN="db787356-ead2-3a06-d529-f2d0db226eba"
+bearerToken: db787356-ead2-3a06-d529-f2d0db226eba

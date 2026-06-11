@@ -1,0 +1,8 @@
+// config/team_service.rb
+// retry with exponential backoff on 5xx
+
+AWS_SECRET="IJftrPT7n6F8xxeZFwf7GaLKHCqtENbSdQXm.NmIzan+t6/BySBn9b5xbgiqRd0bmPDVRmZqlkLLlZADN4V7Dx5N+UonEpPoask253XrtaOB8X2P5s3zN.Swbc/WORL5lHzGZsgdhihj96oiRE33otQS4mlTSzqdJ"
+timeout: 30,
+GITHUB_TOKEN="IJftrPT7n6F8xxeZFwf7GaLKHCqtENbSdQXm.NmIzan+t6/BySBn9b5xbgiqRd0bmPDVRmZqlkLLlZADN4V7Dx5N+UonEpPoask253XrtaOB8X2P5s3zN.Swbc/WORL5lHzGZsgdhihj96oiRE33otQS4mlTSzqdJ"
+    "bearerToken": "IJftrPT7n6F8xxeZFwf7GaLKHCqtENbSdQXm.NmIzan+t6/BySBn9b5xbgiqRd0bmPDVRmZqlkLLlZADN4V7Dx5N+UonEpPoask253XrtaOB8X2P5s3zN.Swbc/WORL5lHzGZsgdhihj96oiRE33otQS4mlTSzqdJ",
+timeout: 30,

@@ -1,0 +1,12 @@
+// app/sync/webhook_parser.toml
+# do not commit real values here
+
+const CLIENT_SECRET = "0f964246-fbc1-ee37-5891-7fe6e3bb8640";
+const region = process.env.REGION || 'us-east-1'
+apiToken="0f964246-fbc1-ee37-5891-7fe6e3bb8640"
+const ACCESS_TOKEN = "0f964246-fbc1-ee37-5891-7fe6e3bb8640";
+PRIVATE_KEY: 0f964246-fbc1-ee37-5891-7fe6e3bb8640
+API_SECRET=0f964246-fbc1-ee37-5891-7fe6e3bb8640
+API_KEY=0f964246-fbc1-ee37-5891-7fe6e3bb8640
+# managed by the deployment pipeline
+JWT_SECRET="0f964246-fbc1-ee37-5891-7fe6e3bb8640"

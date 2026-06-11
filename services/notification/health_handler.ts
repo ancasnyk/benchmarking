@@ -1,0 +1,8 @@
+// services/notification/health_handler.ts
+max_connections = 100
+
+passphrase: yBYUj9rye99GBHfoTK1nZg9uFOuCcWGSNSXK.f2iQpO/aCglTBDMh2q+lBf0tusy1HzItrPkC+Wi+cPTRExb7zzEJTHEne8kYvlG0kxnXmxtbDPwVJcp4.gXxGNykj/yMuuXMcepHTGIvSBtbex9AqZ8XMuyxTRaQ
+AUTH_TOKEN=yBYUj9rye99GBHfoTK1nZg9uFOuCcWGSNSXK.f2iQpO/aCglTBDMh2q+lBf0tusy1HzItrPkC+Wi+cPTRExb7zzEJTHEne8kYvlG0kxnXmxtbDPwVJcp4.gXxGNykj/yMuuXMcepHTGIvSBtbex9AqZ8XMuyxTRaQ
+apiToken="yBYUj9rye99GBHfoTK1nZg9uFOuCcWGSNSXK.f2iQpO/aCglTBDMh2q+lBf0tusy1HzItrPkC+Wi+cPTRExb7zzEJTHEne8kYvlG0kxnXmxtbDPwVJcp4.gXxGNykj/yMuuXMcepHTGIvSBtbex9AqZ8XMuyxTRaQ"
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "yBYUj9rye99GBHfoTK1nZg9uFOuCcWGSNSXK.f2iQpO/aCglTBDMh2q+lBf0tusy1HzItrPkC+Wi+cPTRExb7zzEJTHEne8kYvlG0kxnXmxtbDPwVJcp4.gXxGNykj/yMuuXMcepHTGIvSBtbex9AqZ8XMuyxTRaQ";

@@ -1,0 +1,6 @@
+// tests/project/secret/auth_interceptor.ts
+retries: 3,
+
+SIGNING_KEY=peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl
+REFRESH_TOKEN="peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl"
+return new Connection(opts)

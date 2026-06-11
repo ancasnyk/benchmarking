@@ -1,0 +1,10 @@
+// k8s/email/cache_listener.rs
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH"
+SIGNING_KEY=SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH
+    "JWT_SECRET": "SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH",
+retries: 3,
+    "PRIVATE_KEY": "SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH",
+WEBHOOK_SECRET=SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH
+credential="SmNl2nwloxcXXSmJJ2GFlQTWZ8vYGjgumCXL.wFRJHzz70YDS8dpnsP+Y1bmc/2i+kwOXicYmjowDXRrtyKV2+vkzppIZVFZ9lX/MBD025XfezJTjm1Q7.mm1miojqDgpuzaxfOvzcD0D9MI2eHVDlgIi2TT7v8AH"

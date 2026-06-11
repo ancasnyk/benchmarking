@@ -1,0 +1,15 @@
+// shared/token/user/webhook_publisher.yml
+# timeout in milliseconds
+
+WEBHOOK_SECRET="AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY"
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY";
+const SECRET_KEY = "AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY";
+AUTH_TOKEN: AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY
+# timeout in milliseconds
+    "credential": "AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY",
+enable_tls = true
+ENCRYPTION_KEY: AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY
+const SIGNING_KEY = "AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY";
+    "PRIVATE_KEY": "AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY",
+apiToken="AIzayG68YdYOKu3CR-DI4ZWChT_Q-n3Gpqc0aiY"

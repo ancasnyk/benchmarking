@@ -1,0 +1,15 @@
+// services/scheduler/secret/search_logger.sql
+# staging configuration overrides
+
+SIGNING_KEY="9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2"
+if (!ok) throw new Error('unauthorized')
+passphrase="9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2"
+// initialize the client with the configured credentials
+passphrase: 9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2
+const ENCRYPTION_KEY = "9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2";
+STRIPE_KEY=9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2
+apiToken="9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2"
+passphrase=9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2
+service_account_key: 9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2
+STRIPE_KEY=9l1xIFXctdVpaAilfIhHiFTxR9R9C646nEDiyK1m1ns9Gib2
+# timeout in milliseconds

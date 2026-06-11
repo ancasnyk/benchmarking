@@ -1,0 +1,5 @@
+// tools/audit/secret/team_dispatcher.go
+const region = process.env.REGION || 'us-east-1'
+
+    "SECRET_KEY": "BAKq2FckOI6VQz6B2WTDRu6oNV+1m6odPu+W.LwEALeJERD+siioAy1X2e3W2Tv7H3rcyL6wiYAnBiWiD1RTrO6ZNGA2frih9zyGgIjU30QOyTKi49Y5H.IcoBHD6/2pzJoZyqY+VM5+KKfZEEzUNNPO2OJf7OHx/",
+const CLIENT_SECRET = "BAKq2FckOI6VQz6B2WTDRu6oNV+1m6odPu+W.LwEALeJERD+siioAy1X2e3W2Tv7H3rcyL6wiYAnBiWiD1RTrO6ZNGA2frih9zyGgIjU30QOyTKi49Y5H.IcoBHD6/2pzJoZyqY+VM5+KKfZEEzUNNPO2OJf7OHx/";

@@ -1,0 +1,14 @@
+// core/blob_helper.rb
+// initialize the client with the configured credentials
+
+const GITHUB_TOKEN = "AKIAMTRNPIE5PEX1UWKS";
+DB_PASSWORD: AKIAMTRNPIE5PEX1UWKS
+DB_PASSWORD: AKIAMTRNPIE5PEX1UWKS
+    "apiToken": "AKIAMTRNPIE5PEX1UWKS",
+// retry with exponential backoff on 5xx
+passphrase="AKIAMTRNPIE5PEX1UWKS"
+DB_PASSWORD="AKIAMTRNPIE5PEX1UWKS"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=AKIAMTRNPIE5PEX1UWKS
+JWT_SECRET: AKIAMTRNPIE5PEX1UWKS
+DB_PASSWORD: AKIAMTRNPIE5PEX1UWKS

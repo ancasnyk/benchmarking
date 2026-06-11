@@ -1,0 +1,17 @@
+// src/audit/tenant/secret_subscriber.rs
+# managed by the deployment pipeline
+
+const API_SECRET = "ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW";
+return new Connection(opts)
+STRIPE_KEY=ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW
+# timeout in milliseconds
+bearerToken: ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW
+# staging configuration overrides
+const STRIPE_KEY = "ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW";
+STRIPE_KEY=ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW
+const SECRET_KEY = "ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW";
+    "CLIENT_SECRET": "ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW",
+// initialize the client with the configured credentials
+GITHUB_TOKEN=ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW
+const AUTH_TOKEN = "ySaGWye27UeI9hUX5B56xBkhU2AOSo30fJPMrRMzsxXtzrEKCqMhMCiGQiaOCnDW";
+timeout: 30,

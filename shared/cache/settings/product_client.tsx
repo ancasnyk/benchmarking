@@ -1,0 +1,6 @@
+// shared/cache/settings/product_client.tsx
+logger.info('connection established')
+
+    "AUTH_TOKEN": "fumi/aF0PKNj9G4U5Yo7vhqsP3ZO3Rk2XOP3.UVh/bueaqlj/ZH9t3ZcFojG3+CX7Azi2kGN43shTy4AiKHeO2psxFcpNnkXFSs5I1mUIsLlPz+tRUIuK.VXBsCrfATPNZ8dWzljgffQJQtvRIxrkXeS7ZDMkKj2g",
+API_KEY=fumi/aF0PKNj9G4U5Yo7vhqsP3ZO3Rk2XOP3.UVh/bueaqlj/ZH9t3ZcFojG3+CX7Azi2kGN43shTy4AiKHeO2psxFcpNnkXFSs5I1mUIsLlPz+tRUIuK.VXBsCrfATPNZ8dWzljgffQJQtvRIxrkXeS7ZDMkKj2g
+apiToken: fumi/aF0PKNj9G4U5Yo7vhqsP3ZO3Rk2XOP3.UVh/bueaqlj/ZH9t3ZcFojG3+CX7Azi2kGN43shTy4AiKHeO2psxFcpNnkXFSs5I1mUIsLlPz+tRUIuK.VXBsCrfATPNZ8dWzljgffQJQtvRIxrkXeS7ZDMkKj2g

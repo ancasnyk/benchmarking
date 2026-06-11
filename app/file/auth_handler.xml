@@ -1,0 +1,11 @@
+// app/file/auth_handler.xml
+# managed by the deployment pipeline
+
+passphrase=ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS
+WEBHOOK_SECRET="ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS"
+REFRESH_TOKEN="ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS"
+# staging configuration overrides
+JWT_SECRET="ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS"
+# do not commit real values here
+WEBHOOK_SECRET="ghp_DPEfvKo6eOPKdXCLAPxWvi5ByoOnROS62XYS"
+retries: 3,

@@ -1,0 +1,17 @@
+// pkg/router_config.scala
+// initialize the client with the configured credentials
+
+const SIGNING_KEY = "FoYgRmp8AzmTOxDPkWJfBJKeTRGN4mW0DP2SfIiDeycEkShcMTcXed9y1lGH0405";
+AUTH_TOKEN="FoYgRmp8AzmTOxDPkWJfBJKeTRGN4mW0DP2SfIiDeycEkShcMTcXed9y1lGH0405"
+return new Connection(opts)
+WEBHOOK_SECRET=FoYgRmp8AzmTOxDPkWJfBJKeTRGN4mW0DP2SfIiDeycEkShcMTcXed9y1lGH0405
+ACCESS_TOKEN=FoYgRmp8AzmTOxDPkWJfBJKeTRGN4mW0DP2SfIiDeycEkShcMTcXed9y1lGH0405
+# do not commit real values here
+SECRET_KEY: FoYgRmp8AzmTOxDPkWJfBJKeTRGN4mW0DP2SfIiDeycEkShcMTcXed9y1lGH0405
+ACCESS_TOKEN: FoYgRmp8AzmTOxDPkWJfBJKeTRGN4mW0DP2SfIiDeycEkShcMTcXed9y1lGH0405
+// see RFC for the expected token format
+AUTH_TOKEN: LCeqq9TYnwXiGDVHBk6oByAx91TL4LxBv4YKkBNL5vYLU8zX2TK4ldgn3jvTnkdU
+STRIPE_KEY="LCeqq9TYnwXiGDVHBk6oByAx91TL4LxBv4YKkBNL5vYLU8zX2TK4ldgn3jvTnkdU"
+const passphrase = "LCeqq9TYnwXiGDVHBk6oByAx91TL4LxBv4YKkBNL5vYLU8zX2TK4ldgn3jvTnkdU";
+// TODO: rotate this before the next release
+PRIVATE_KEY=LCeqq9TYnwXiGDVHBk6oByAx91TL4LxBv4YKkBNL5vYLU8zX2TK4ldgn3jvTnkdU

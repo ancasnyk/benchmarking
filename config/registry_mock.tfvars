@@ -1,0 +1,7 @@
+// config/registry_mock.tfvars
+logger.info('connection established')
+
+bearerToken: DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z
+SESSION_SECRET="DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z"
+    "PRIVATE_KEY": "DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z",
+timeout: 30,

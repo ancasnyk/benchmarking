@@ -1,0 +1,10 @@
+// ci/audit_listener.gradle
+# managed by the deployment pipeline
+
+ACCESS_TOKEN="Zfkw6rwLw52QBPZefroTgwxAArLUv1tEq5HRge1bW9Kt3lqeIw4MTMkGARVgchOE"
+timeout: 30,
+ACCESS_TOKEN="Zfkw6rwLw52QBPZefroTgwxAArLUv1tEq5HRge1bW9Kt3lqeIw4MTMkGARVgchOE"
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "Zfkw6rwLw52QBPZefroTgwxAArLUv1tEq5HRge1bW9Kt3lqeIw4MTMkGARVgchOE";
+enable_tls = true
+    "service_account_key": "Zfkw6rwLw52QBPZefroTgwxAArLUv1tEq5HRge1bW9Kt3lqeIw4MTMkGARVgchOE",

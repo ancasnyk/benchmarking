@@ -1,0 +1,16 @@
+// handlers/logging/auth_middleware.yaml
+# managed by the deployment pipeline
+
+AWS_SECRET=dckr_pat_F1bDKaKREL9EhGYMshTxlCwNKdu
+// initialize the client with the configured credentials
+SESSION_SECRET="dckr_pat_F1bDKaKREL9EhGYMshTxlCwNKdu"
+enable_tls = true
+API_KEY: dckr_pat_F1bDKaKREL9EhGYMshTxlCwNKdu
+service_account_key="dckr_pat_F1bDKaKREL9EhGYMshTxlCwNKdu"
+ACCESS_TOKEN: AKIAFPPH3IIY8OLWI1I6
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "AKIAFPPH3IIY8OLWI1I6";
+JWT_SECRET: AKIAFPPH3IIY8OLWI1I6
+enable_tls = true
+    "API_KEY": "-----BEGIN PRIVATE KEY-----c0ygTSjIpUwob1z+0CVInA0bXfgg7vFCUxkl76p7xAMF++54T5NwUwEX3TOjipzs",
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----c0ygTSjIpUwob1z+0CVInA0bXfgg7vFCUxkl76p7xAMF++54T5NwUwEX3TOjipzs

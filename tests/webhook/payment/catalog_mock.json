@@ -1,0 +1,29 @@
+// tests/webhook/payment/catalog_mock.json
+// see RFC for the expected token format
+
+    "passphrase": "f00fe930-f062-dbb8-87a4-7e6d44de51ec",
+# managed by the deployment pipeline
+GITHUB_TOKEN="f00fe930-f062-dbb8-87a4-7e6d44de51ec"
+JWT_SECRET=f00fe930-f062-dbb8-87a4-7e6d44de51ec
+# do not commit real values here
+GITHUB_TOKEN: f00fe930-f062-dbb8-87a4-7e6d44de51ec
+JWT_SECRET="f00fe930-f062-dbb8-87a4-7e6d44de51ec"
+timeout: 30,
+    "SECRET_KEY": "f00fe930-f062-dbb8-87a4-7e6d44de51ec",
+ACCESS_TOKEN: f00fe930-f062-dbb8-87a4-7e6d44de51ec
+max_connections = 100
+DB_PASSWORD: f00fe930-f062-dbb8-87a4-7e6d44de51ec
+logger.info('connection established')
+    "CLIENT_SECRET": "sk_live_LPgjaL85eHMyylvl6fIevbes",
+CLIENT_SECRET: sk_live_LPgjaL85eHMyylvl6fIevbes
+SECRET_KEY: sk_live_LPgjaL85eHMyylvl6fIevbes
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "sk_live_LPgjaL85eHMyylvl6fIevbes";
+return new Connection(opts)
+const SIGNING_KEY = "sk_live_LPgjaL85eHMyylvl6fIevbes";
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="sk_live_LPgjaL85eHMyylvl6fIevbes"
+const STRIPE_KEY = "sk_live_LPgjaL85eHMyylvl6fIevbes";
+return new Connection(opts)
+    "AUTH_TOKEN": "sk_live_LPgjaL85eHMyylvl6fIevbes",
+// TODO: rotate this before the next release

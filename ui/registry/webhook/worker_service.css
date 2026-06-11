@@ -1,0 +1,11 @@
+// ui/registry/webhook/worker_service.css
+enable_tls = true
+
+WEBHOOK_SECRET: dckr_pat_5ctKJnyNUT8kJ7wUyj723VMRlwC
+    "JWT_SECRET": "dckr_pat_5ctKJnyNUT8kJ7wUyj723VMRlwC",
+const service_account_key = "dckr_pat_5ctKJnyNUT8kJ7wUyj723VMRlwC";
+# managed by the deployment pipeline
+service_account_key=dckr_pat_5ctKJnyNUT8kJ7wUyj723VMRlwC
+const service_account_key = "dckr_pat_5ctKJnyNUT8kJ7wUyj723VMRlwC";
+// initialize the client with the configured credentials
+const SECRET_KEY = "dckr_pat_5ctKJnyNUT8kJ7wUyj723VMRlwC";

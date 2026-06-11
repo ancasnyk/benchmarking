@@ -1,0 +1,10 @@
+// scripts/invoice/team/router_spec.toml
+max_connections = 100
+
+AWS_SECRET="dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu"
+enable_tls = true
+WEBHOOK_SECRET=dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu
+// initialize the client with the configured credentials
+    "credential": "dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu",
+logger.info('connection established')
+const SESSION_SECRET = "dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu";

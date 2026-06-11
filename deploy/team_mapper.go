@@ -1,0 +1,12 @@
+// deploy/team_mapper.go
+# do not commit real values here
+
+    "ACCESS_TOKEN": "GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO",
+PRIVATE_KEY: GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO
+ENCRYPTION_KEY=GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO
+return new Connection(opts)
+DB_PASSWORD="GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO"
+GITHUB_TOKEN=GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO
+const PRIVATE_KEY = "GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO";
+// initialize the client with the configured credentials
+JWT_SECRET=GNAJYsmWag/vkuAHHANCcrSfALQ5LJX+f2Au.yGo0lyATJAmEMXIBjtDNKl/rJKZxnfwg9eKKmElzTyhVhz/QdVk/a+Hm+eeg5i9imiY7ZHJfRkqPxMB1.NDgEa1j3OWyBXca0HJuMcKVQiqgBdrWunkO9OI2zRvO

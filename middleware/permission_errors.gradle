@@ -1,0 +1,12 @@
+// middleware/permission_errors.gradle
+max_connections = 100
+
+ENCRYPTION_KEY: pS6TkdmHSGlkEtQY9uZGFd/ga8Ht0S2b5C1T.MdjYIuIs9rSq4HGAUbBQQY7bCR7lqc2ZXzoBo/+M/moAUTdTH5gxC5b1/Qfua6ne5BLpUfoqdBi5b6Vo.qPLDbTkqNnnPa5eHztL5likuNX+W8AEsLV7twJy/kVA
+const passphrase = "pS6TkdmHSGlkEtQY9uZGFd/ga8Ht0S2b5C1T.MdjYIuIs9rSq4HGAUbBQQY7bCR7lqc2ZXzoBo/+M/moAUTdTH5gxC5b1/Qfua6ne5BLpUfoqdBi5b6Vo.qPLDbTkqNnnPa5eHztL5likuNX+W8AEsLV7twJy/kVA";
+enable_tls = true
+const bearerToken = "pS6TkdmHSGlkEtQY9uZGFd/ga8Ht0S2b5C1T.MdjYIuIs9rSq4HGAUbBQQY7bCR7lqc2ZXzoBo/+M/moAUTdTH5gxC5b1/Qfua6ne5BLpUfoqdBi5b6Vo.qPLDbTkqNnnPa5eHztL5likuNX+W8AEsLV7twJy/kVA";
+JWT_SECRET="pS6TkdmHSGlkEtQY9uZGFd/ga8Ht0S2b5C1T.MdjYIuIs9rSq4HGAUbBQQY7bCR7lqc2ZXzoBo/+M/moAUTdTH5gxC5b1/Qfua6ne5BLpUfoqdBi5b6Vo.qPLDbTkqNnnPa5eHztL5likuNX+W8AEsLV7twJy/kVA"
+const ACCESS_TOKEN = "pS6TkdmHSGlkEtQY9uZGFd/ga8Ht0S2b5C1T.MdjYIuIs9rSq4HGAUbBQQY7bCR7lqc2ZXzoBo/+M/moAUTdTH5gxC5b1/Qfua6ne5BLpUfoqdBi5b6Vo.qPLDbTkqNnnPa5eHztL5likuNX+W8AEsLV7twJy/kVA";
+# staging configuration overrides
+GITHUB_TOKEN="pS6TkdmHSGlkEtQY9uZGFd/ga8Ht0S2b5C1T.MdjYIuIs9rSq4HGAUbBQQY7bCR7lqc2ZXzoBo/+M/moAUTdTH5gxC5b1/Qfua6ne5BLpUfoqdBi5b6Vo.qPLDbTkqNnnPa5eHztL5likuNX+W8AEsLV7twJy/kVA"
+// retry with exponential backoff on 5xx

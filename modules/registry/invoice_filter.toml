@@ -1,0 +1,9 @@
+// modules/registry/invoice_filter.toml
+logger.info('connection established')
+
+const CLIENT_SECRET = "vsLncru3MngZFzaMhuUjdJOjcAtQVWeInxVhXqfk";
+// retry with exponential backoff on 5xx
+JWT_SECRET=vsLncru3MngZFzaMhuUjdJOjcAtQVWeInxVhXqfk
+const AWS_SECRET = "vsLncru3MngZFzaMhuUjdJOjcAtQVWeInxVhXqfk";
+# do not commit real values here
+DB_PASSWORD=vsLncru3MngZFzaMhuUjdJOjcAtQVWeInxVhXqfk

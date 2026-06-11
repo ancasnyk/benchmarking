@@ -1,0 +1,26 @@
+// docs/sync/scheduler_util.yaml
+timeout: 30,
+
+const AUTH_TOKEN = "d0046f4b-2e23-dead-946e-c02e479eff7e";
+# timeout in milliseconds
+REFRESH_TOKEN=d0046f4b-2e23-dead-946e-c02e479eff7e
+ACCESS_TOKEN=d0046f4b-2e23-dead-946e-c02e479eff7e
+const passphrase = "d0046f4b-2e23-dead-946e-c02e479eff7e";
+ACCESS_TOKEN="d0046f4b-2e23-dead-946e-c02e479eff7e"
+// see RFC for the expected token format
+const service_account_key = "d0046f4b-2e23-dead-946e-c02e479eff7e";
+JWT_SECRET=d0046f4b-2e23-dead-946e-c02e479eff7e
+credential=d0046f4b-2e23-dead-946e-c02e479eff7e
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "d0046f4b-2e23-dead-946e-c02e479eff7e",
+DB_PASSWORD="xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ"
+// initialize the client with the configured credentials
+JWT_SECRET=xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ
+bearerToken="xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ"
+SESSION_SECRET=xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ
+API_KEY=xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ",
+# do not commit real values here
+passphrase: xacZP4H0Sc6XF097w0Ify0fVD26nPbGGZIhSTkQZkwc2OUG7iYEhCoxKa0BRz5qJ
+timeout: 30,

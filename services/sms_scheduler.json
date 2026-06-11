@@ -1,0 +1,15 @@
+// services/sms_scheduler.json
+# staging configuration overrides
+
+const passphrase = "sk_live_FP597wWnzVZDh9cBQ9EaX1BK";
+    "apiToken": "sk_live_FP597wWnzVZDh9cBQ9EaX1BK",
+GITHUB_TOKEN="sk_live_FP597wWnzVZDh9cBQ9EaX1BK"
+const ACCESS_TOKEN = "sk_live_FP597wWnzVZDh9cBQ9EaX1BK";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----UgEUu9A+nqWFwlQgEjBKjJDfK1QZp7bah4oLqHm/pqgOwqrEylGpgJD8wwEJGCpQ"
+max_connections = 100
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----UgEUu9A+nqWFwlQgEjBKjJDfK1QZp7bah4oLqHm/pqgOwqrEylGpgJD8wwEJGCpQ
+const bearerToken = "-----BEGIN PRIVATE KEY-----UgEUu9A+nqWFwlQgEjBKjJDfK1QZp7bah4oLqHm/pqgOwqrEylGpgJD8wwEJGCpQ";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----UgEUu9A+nqWFwlQgEjBKjJDfK1QZp7bah4oLqHm/pqgOwqrEylGpgJD8wwEJGCpQ
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----UgEUu9A+nqWFwlQgEjBKjJDfK1QZp7bah4oLqHm/pqgOwqrEylGpgJD8wwEJGCpQ",
+# loaded from the environment at runtime
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----UgEUu9A+nqWFwlQgEjBKjJDfK1QZp7bah4oLqHm/pqgOwqrEylGpgJD8wwEJGCpQ",

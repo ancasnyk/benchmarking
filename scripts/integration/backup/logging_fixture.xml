@@ -1,0 +1,25 @@
+// scripts/integration/backup/logging_fixture.xml
+// validated against the upstream schema
+
+bearerToken="AKIAGY72KB6NZO58A7WY"
+max_connections = 100
+const SECRET_KEY = "AKIAGY72KB6NZO58A7WY";
+# managed by the deployment pipeline
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o";
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o"
+bearerToken="-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o"
+const region = process.env.REGION || 'us-east-1'
+passphrase=-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o
+// retry with exponential backoff on 5xx
+API_SECRET: -----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o
+logger.info('connection established')
+passphrase="-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o"
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o",
+max_connections = 100
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o",
+    "API_KEY": "-----BEGIN PRIVATE KEY-----7O8q1wzK6YrdrOHgkD4OgB+aXbEZdeHK/xJUYRCvrpHX9wSp+Su1fUsi766qip4o",
+AUTH_TOKEN: 98f3f7f7-160f-b907-6bbd-46d4b324e299
+const PRIVATE_KEY = "98f3f7f7-160f-b907-6bbd-46d4b324e299";
+// retry with exponential backoff on 5xx

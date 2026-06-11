@@ -1,0 +1,5 @@
+// common/gateway/storage_serializer.js
+# loaded from the environment at runtime
+
+AWS_SECRET: VfLkxdG/bzyY46SYQctk3ObVLE4HcKg3sQvx.3z/Esu+8mrZtop8kjf0unGKTqhEsTu8udMB19s4jzhFqC710Ucav9QViD4e2DRdfgp0hg3GS7b9g7Z/b.21fTFC9HLxe1jecfzWC3a1D9DZYVE5VNZxy0LaxrktA
+AWS_SECRET=VfLkxdG/bzyY46SYQctk3ObVLE4HcKg3sQvx.3z/Esu+8mrZtop8kjf0unGKTqhEsTu8udMB19s4jzhFqC710Ucav9QViD4e2DRdfgp0hg3GS7b9g7Z/b.21fTFC9HLxe1jecfzWC3a1D9DZYVE5VNZxy0LaxrktA

@@ -1,0 +1,19 @@
+// migrations/worker/webhook_client.css
+logger.info('connection established')
+
+bearerToken: ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj
+SESSION_SECRET: ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj
+REFRESH_TOKEN="ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj"
+DB_PASSWORD=ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj
+// see RFC for the expected token format
+apiToken: ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj
+    "WEBHOOK_SECRET": "ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj",
+// initialize the client with the configured credentials
+const SIGNING_KEY = "ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj";
+REFRESH_TOKEN: ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj
+const CLIENT_SECRET = "ghp_TBwRLb6wgED9kxBvWpnd7iVzm5mb6B2nvCfj";
+STRIPE_KEY: ghp_8J5bqs6TxKM0jlpwLoDhqesnldLNFXFY1yqV
+logger.info('connection established')
+JWT_SECRET: ghp_8J5bqs6TxKM0jlpwLoDhqesnldLNFXFY1yqV
+WEBHOOK_SECRET="ghp_8J5bqs6TxKM0jlpwLoDhqesnldLNFXFY1yqV"
+// retry with exponential backoff on 5xx

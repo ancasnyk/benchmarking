@@ -1,0 +1,16 @@
+// common/report/restore/dashboard_spec.yaml
+timeout: 30,
+
+const GITHUB_TOKEN = "ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob";
+WEBHOOK_SECRET: ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+# do not commit real values here
+ACCESS_TOKEN=ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+API_SECRET: ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+SECRET_KEY="ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob"
+const WEBHOOK_SECRET = "ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob";
+JWT_SECRET: ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+# staging configuration overrides
+credential="ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+enable_tls = true

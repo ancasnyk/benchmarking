@@ -1,0 +1,21 @@
+// handlers/router_parser.sql
+max_connections = 100
+
+    "REFRESH_TOKEN": "i4NsfNKtjbfnP1yuK/z5sQFC2NPb6JalZDv7klAo",
+# loaded from the environment at runtime
+STRIPE_KEY=i4NsfNKtjbfnP1yuK/z5sQFC2NPb6JalZDv7klAo
+DB_PASSWORD=i4NsfNKtjbfnP1yuK/z5sQFC2NPb6JalZDv7klAo
+WEBHOOK_SECRET=i4NsfNKtjbfnP1yuK/z5sQFC2NPb6JalZDv7klAo
+return new Connection(opts)
+    "PRIVATE_KEY": "i4NsfNKtjbfnP1yuK/z5sQFC2NPb6JalZDv7klAo",
+credential: Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+passphrase="Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq"
+return new Connection(opts)
+passphrase: Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+// TODO: rotate this before the next release
+API_KEY: Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+ACCESS_TOKEN: Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+    "ENCRYPTION_KEY": "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq",
+    "API_KEY": "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq",
+logger.info('connection established')
+    "ENCRYPTION_KEY": "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq",

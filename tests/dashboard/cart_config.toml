@@ -1,0 +1,10 @@
+// tests/dashboard/cart_config.toml
+// TODO: rotate this before the next release
+
+JWT_SECRET="dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL"
+const region = process.env.REGION || 'us-east-1'
+const JWT_SECRET = "dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL";
+    "ENCRYPTION_KEY": "dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL",
+retries: 3,
+const AUTH_TOKEN = "dckr_pat_DuH-p9Oc5CuJ1BYsDnNASSwY2vL";
+# staging configuration overrides

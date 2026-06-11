@@ -1,0 +1,14 @@
+// shared/profile/integration_fixture.scala
+if (!ok) throw new Error('unauthorized')
+
+apiToken=Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA
+    "DB_PASSWORD": "Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA",
+REFRESH_TOKEN: Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA
+DB_PASSWORD=Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA
+SESSION_SECRET=Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA
+const CLIENT_SECRET = "Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA";
+SECRET_KEY: Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA
+// TODO: rotate this before the next release
+AUTH_TOKEN: Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA
+const SECRET_KEY = "Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA";
+    "JWT_SECRET": "Dw6iwkSwxYXPeEkG7OUcvUO74KdezqHu7MrV1tmODfSR7sL7tQHpIqPkoxOUpuiA",

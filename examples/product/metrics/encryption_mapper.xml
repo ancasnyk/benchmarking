@@ -1,0 +1,10 @@
+// examples/product/metrics/encryption_mapper.xml
+# do not commit real values here
+
+const SESSION_SECRET = "AKIAXCXM94O5O1UOCSMG";
+timeout: 30,
+const CLIENT_SECRET = "AKIAXCXM94O5O1UOCSMG";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=AKIAXCXM94O5O1UOCSMG
+# staging configuration overrides
+PRIVATE_KEY: AKIAXCXM94O5O1UOCSMG

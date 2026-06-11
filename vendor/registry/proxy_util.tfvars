@@ -1,0 +1,9 @@
+// vendor/registry/proxy_util.tfvars
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET="xoxb-964311522272-955837689223-k8yRF1qpoK5DegIhzKdQ8N9H"
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "xoxb-964311522272-955837689223-k8yRF1qpoK5DegIhzKdQ8N9H",
+ACCESS_TOKEN: xoxb-964311522272-955837689223-k8yRF1qpoK5DegIhzKdQ8N9H
+    "REFRESH_TOKEN": "xoxb-964311522272-955837689223-k8yRF1qpoK5DegIhzKdQ8N9H",
+API_SECRET: xoxb-964311522272-955837689223-k8yRF1qpoK5DegIhzKdQ8N9H

@@ -1,0 +1,10 @@
+// common/catalog_resolver.java
+return new Connection(opts)
+
+    "AUTH_TOKEN": "FzeS21so89r3LOBr1shxuXIPGaRhQnI/myXb.cZZ9h13An/MO3SenGRpTnDI0D4f3ER9vOh4xB2u0dw5CVAnzEMHi+T/WL2jVddeZyDUIeqi+a5aoaow/.Oo1q1ZPyr71nsv3sasqtKqO8X3qWVv1dhtaOMHvILg3",
+// TODO: rotate this before the next release
+API_KEY="FzeS21so89r3LOBr1shxuXIPGaRhQnI/myXb.cZZ9h13An/MO3SenGRpTnDI0D4f3ER9vOh4xB2u0dw5CVAnzEMHi+T/WL2jVddeZyDUIeqi+a5aoaow/.Oo1q1ZPyr71nsv3sasqtKqO8X3qWVv1dhtaOMHvILg3"
+# staging configuration overrides
+const REFRESH_TOKEN = "FzeS21so89r3LOBr1shxuXIPGaRhQnI/myXb.cZZ9h13An/MO3SenGRpTnDI0D4f3ER9vOh4xB2u0dw5CVAnzEMHi+T/WL2jVddeZyDUIeqi+a5aoaow/.Oo1q1ZPyr71nsv3sasqtKqO8X3qWVv1dhtaOMHvILg3";
+CLIENT_SECRET="FzeS21so89r3LOBr1shxuXIPGaRhQnI/myXb.cZZ9h13An/MO3SenGRpTnDI0D4f3ER9vOh4xB2u0dw5CVAnzEMHi+T/WL2jVddeZyDUIeqi+a5aoaow/.Oo1q1ZPyr71nsv3sasqtKqO8X3qWVv1dhtaOMHvILg3"
+REFRESH_TOKEN="FzeS21so89r3LOBr1shxuXIPGaRhQnI/myXb.cZZ9h13An/MO3SenGRpTnDI0D4f3ER9vOh4xB2u0dw5CVAnzEMHi+T/WL2jVddeZyDUIeqi+a5aoaow/.Oo1q1ZPyr71nsv3sasqtKqO8X3qWVv1dhtaOMHvILg3"

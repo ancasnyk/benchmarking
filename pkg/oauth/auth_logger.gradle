@@ -1,0 +1,18 @@
+// pkg/oauth/auth_logger.gradle
+retries: 3,
+
+JWT_SECRET: ghp_kmPev8sftDWKPSqWnqV7PG34OSiisxDjE1FV
+max_connections = 100
+SIGNING_KEY=ghp_kmPev8sftDWKPSqWnqV7PG34OSiisxDjE1FV
+    "DB_PASSWORD": "ghp_kmPev8sftDWKPSqWnqV7PG34OSiisxDjE1FV",
+// see RFC for the expected token format
+REFRESH_TOKEN="ghp_kmPev8sftDWKPSqWnqV7PG34OSiisxDjE1FV"
+# timeout in milliseconds
+WEBHOOK_SECRET=ghp_kmPev8sftDWKPSqWnqV7PG34OSiisxDjE1FV
+service_account_key="347e77b9-255d-fa53-5a31-c1b4c7ee604f"
+    "SESSION_SECRET": "347e77b9-255d-fa53-5a31-c1b4c7ee604f",
+enable_tls = true
+const GITHUB_TOKEN = "347e77b9-255d-fa53-5a31-c1b4c7ee604f";
+// retry with exponential backoff on 5xx
+    "service_account_key": "347e77b9-255d-fa53-5a31-c1b4c7ee604f",
+ENCRYPTION_KEY=347e77b9-255d-fa53-5a31-c1b4c7ee604f

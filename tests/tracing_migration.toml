@@ -1,0 +1,14 @@
+// tests/tracing_migration.toml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY: CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP
+    "CLIENT_SECRET": "CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP",
+SIGNING_KEY="CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP"
+enable_tls = true
+credential="CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP"
+enable_tls = true
+const apiToken = "CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP";
+GITHUB_TOKEN=CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: CzzrWymaqljx14D9YDJw5YJAPNLqll548o2o0plP
+# timeout in milliseconds

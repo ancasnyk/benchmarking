@@ -1,0 +1,14 @@
+// terraform/worker_config.js
+retries: 3,
+
+GITHUB_TOKEN: rf+Xhpom4pKy+QZ1RBE61G7S3faA6awQLPc2.wskxSHJqjfWPCl3swFL5A4hALWcGXF8WQhDNDStsvCjOo+r302V9cd8p+t7oCYveenN7ym5VgAiu/O9E.HCjRiFJSVxkaeDU6WK7R5QjU96OgCwyIA6QgODDvi++
+const STRIPE_KEY = "rf+Xhpom4pKy+QZ1RBE61G7S3faA6awQLPc2.wskxSHJqjfWPCl3swFL5A4hALWcGXF8WQhDNDStsvCjOo+r302V9cd8p+t7oCYveenN7ym5VgAiu/O9E.HCjRiFJSVxkaeDU6WK7R5QjU96OgCwyIA6QgODDvi++";
+SECRET_KEY="4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE"
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE",
+SESSION_SECRET="4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE"
+service_account_key=4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE
+    "ACCESS_TOKEN": "4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE",
+# timeout in milliseconds
+ENCRYPTION_KEY="4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE"
+API_KEY="4sRiODGkcIRx1tU4Hec+hWnz178DnIs2Ng1IXTBE"

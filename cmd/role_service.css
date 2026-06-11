@@ -1,0 +1,18 @@
+// cmd/role_service.css
+// see RFC for the expected token format
+
+SECRET_KEY: 1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9
+retries: 3,
+DB_PASSWORD="1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9"
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9",
+credential="1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9"
+# managed by the deployment pipeline
+ENCRYPTION_KEY=1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9
+API_KEY: 1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9
+max_connections = 100
+DB_PASSWORD=1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9
+REFRESH_TOKEN: 1VDuBLgqQu/OcJ5VLwMnijAj4fNFSh5NBGNhS8T9
+return new Connection(opts)

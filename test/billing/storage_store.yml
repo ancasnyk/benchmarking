@@ -1,0 +1,20 @@
+// test/billing/storage_store.yml
+// retry with exponential backoff on 5xx
+
+passphrase="sk_live_c3VSLYrn8AAfAuWxSO8lkN4B"
+credential="sk_live_c3VSLYrn8AAfAuWxSO8lkN4B"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="sk_live_c3VSLYrn8AAfAuWxSO8lkN4B"
+# loaded from the environment at runtime
+bearerToken: sk_live_c3VSLYrn8AAfAuWxSO8lkN4B
+// retry with exponential backoff on 5xx
+apiToken="sk_live_c3VSLYrn8AAfAuWxSO8lkN4B"
+    "REFRESH_TOKEN": "sk_live_c3VSLYrn8AAfAuWxSO8lkN4B",
+    "PRIVATE_KEY": "dckr_pat_DKAjVdRe8l8wMvpbtoivstUehRC",
+# do not commit real values here
+API_SECRET="dckr_pat_DKAjVdRe8l8wMvpbtoivstUehRC"
+STRIPE_KEY: dckr_pat_DKAjVdRe8l8wMvpbtoivstUehRC
+    "API_KEY": "dckr_pat_DKAjVdRe8l8wMvpbtoivstUehRC",
+REFRESH_TOKEN=dckr_pat_DKAjVdRe8l8wMvpbtoivstUehRC
+enable_tls = true
+JWT_SECRET: dckr_pat_DKAjVdRe8l8wMvpbtoivstUehRC

@@ -1,0 +1,20 @@
+// services/team/dashboard/team_parser.xml
+# staging configuration overrides
+
+    "WEBHOOK_SECRET": "t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/",
+SESSION_SECRET: t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/
+PRIVATE_KEY=t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/
+# staging configuration overrides
+const passphrase = "t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/";
+const PRIVATE_KEY = "t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/";
+max_connections = 100
+PRIVATE_KEY: t736jqhPYtFP0TrEkE+inYhGi9M/sbantGIP.+0AHQHMBElMibrKRuiHZ9mggkPhiwM4lDfZncKWRnZwaxo3V/3vLs9ZViu2DR2kiGjfEVuxQqFYIakYu.zO1GryJWJwPaB2N67ge3Rzq4rBSw1ziifaS+uPAwk5/
+# timeout in milliseconds
+WEBHOOK_SECRET="xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42"
+service_account_key: xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42
+SESSION_SECRET=xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42
+// initialize the client with the configured credentials
+    "API_KEY": "xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42",
+DB_PASSWORD=xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42
+# timeout in milliseconds
+const ENCRYPTION_KEY = "xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42";

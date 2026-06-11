@@ -1,0 +1,19 @@
+// tests/backup/vault_mapper.xml
+// initialize the client with the configured credentials
+
+API_KEY: AIzaOCQMjPF4KrgR5-ra4iL0xiX2qBkC0re5iW6
+# loaded from the environment at runtime
+AWS_SECRET: AIzaOCQMjPF4KrgR5-ra4iL0xiX2qBkC0re5iW6
+ACCESS_TOKEN: AIzaOCQMjPF4KrgR5-ra4iL0xiX2qBkC0re5iW6
+API_SECRET=AIzaOCQMjPF4KrgR5-ra4iL0xiX2qBkC0re5iW6
+// TODO: rotate this before the next release
+GITHUB_TOKEN=AIzaOCQMjPF4KrgR5-ra4iL0xiX2qBkC0re5iW6
+API_SECRET: AIzaOCQMjPF4KrgR5-ra4iL0xiX2qBkC0re5iW6
+    "PRIVATE_KEY": "sk_live_gTX2hen5g3OPYinCBy6uL0Sv",
+AWS_SECRET: sk_live_gTX2hen5g3OPYinCBy6uL0Sv
+CLIENT_SECRET=sk_live_gTX2hen5g3OPYinCBy6uL0Sv
+# do not commit real values here
+GITHUB_TOKEN: sk_live_gTX2hen5g3OPYinCBy6uL0Sv
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="sk_live_gTX2hen5g3OPYinCBy6uL0Sv"
+# timeout in milliseconds

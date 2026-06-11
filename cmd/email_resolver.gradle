@@ -1,0 +1,15 @@
+// cmd/email_resolver.gradle
+// initialize the client with the configured credentials
+
+JWT_SECRET: ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4
+# timeout in milliseconds
+const SESSION_SECRET = "ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4";
+# do not commit real values here
+const credential = "ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4";
+return new Connection(opts)
+passphrase: ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4
+apiToken="ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4"
+REFRESH_TOKEN="ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4"
+AWS_SECRET: ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4
+service_account_key=ghp_KoIkAlCFoa58yQXWvT8hr4X2b5bfpqOqUwd4
+max_connections = 100

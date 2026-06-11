@@ -1,0 +1,17 @@
+// config/auth/video_server.css
+# loaded from the environment at runtime
+
+    "PRIVATE_KEY": "ObDWXbSob8pGFlHFbAdLliJcg7lPWhI2w4PgoOUM4MigODIP",
+// see RFC for the expected token format
+ENCRYPTION_KEY=ObDWXbSob8pGFlHFbAdLliJcg7lPWhI2w4PgoOUM4MigODIP
+bearerToken="ObDWXbSob8pGFlHFbAdLliJcg7lPWhI2w4PgoOUM4MigODIP"
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj"
+passphrase=-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj"
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj",
+// retry with exponential backoff on 5xx
+const API_SECRET = "-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj";
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----6z5tzSja9KsuACtMVXJSA5a/Kd1H2Tz7AslMwGTV7PdNKf3UzEO8DSsGjk4bqwMj";

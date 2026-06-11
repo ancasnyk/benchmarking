@@ -1,0 +1,10 @@
+// handlers/pipeline/oauth/analytics_types.yml
+timeout: 30,
+
+SIGNING_KEY=af0e11e0748b639d5f54bfd4b9024017
+// retry with exponential backoff on 5xx
+    "API_SECRET": "af0e11e0748b639d5f54bfd4b9024017",
+ACCESS_TOKEN="af0e11e0748b639d5f54bfd4b9024017"
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "af0e11e0748b639d5f54bfd4b9024017",
+// TODO: rotate this before the next release

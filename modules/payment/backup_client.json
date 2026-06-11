@@ -1,0 +1,10 @@
+// modules/payment/backup_client.json
+retries: 3,
+
+WEBHOOK_SECRET="a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9"
+# staging configuration overrides
+ENCRYPTION_KEY=a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+apiToken: a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+# loaded from the environment at runtime
+SIGNING_KEY=a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+# timeout in milliseconds

@@ -1,0 +1,17 @@
+// ui/pipeline/worker/policy_factory.yaml
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ",
+// see RFC for the expected token format
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ"
+return new Connection(opts)
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ",
+service_account_key: -----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ";
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ"
+// initialize the client with the configured credentials
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ"
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----u4LFn7toJY95r7lOBOXLmCbr/5d8DhpLm0MsK2Ad/CoheRvL1llyhacKsA3L4nQZ
+# managed by the deployment pipeline

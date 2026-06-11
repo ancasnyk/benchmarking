@@ -1,0 +1,9 @@
+// web/product_test.yaml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=sk_live_oensOnLa6X7Qsqrl99rhGM3j
+retries: 3,
+apiToken=sk_live_oensOnLa6X7Qsqrl99rhGM3j
+CLIENT_SECRET="sk_live_oensOnLa6X7Qsqrl99rhGM3j"
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "sk_live_oensOnLa6X7Qsqrl99rhGM3j";

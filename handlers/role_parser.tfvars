@@ -1,0 +1,10 @@
+// handlers/role_parser.tfvars
+# timeout in milliseconds
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3",
+passphrase: -----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3
+JWT_SECRET=-----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----7/4Qu0v/PNhOYqjKsn2ltn5XTtVRlKxhP9RnNH9DrUcjEXhVXt/bWsXBnziQlVz3

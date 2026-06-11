@@ -1,0 +1,23 @@
+// common/project/queue/project_subscriber.md
+# do not commit real values here
+
+const ACCESS_TOKEN = "YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK";
+# staging configuration overrides
+    "API_SECRET": "YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK",
+GITHUB_TOKEN=YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK
+CLIENT_SECRET: YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK
+passphrase=YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK
+timeout: 30,
+REFRESH_TOKEN: 6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS
+// TODO: rotate this before the next release
+const apiToken = "6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS";
+max_connections = 100
+const SECRET_KEY = "6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS";
+    "JWT_SECRET": "6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS",
+# loaded from the environment at runtime
+SESSION_SECRET=6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS
+// see RFC for the expected token format
+SESSION_SECRET: 6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS
+# staging configuration overrides
+DB_PASSWORD=6g8r1fOMDPVNKm4rA+R9EzeMlrkg5Db55EEC.dTsqr3sBiNk8fdfeyW7TtqdoElhOZ+c70ywYXmeb2+/ovttyPjeIOxYUMiL4KrvoXEJHBGaVIBvl6kJ7.PbeoMonnXLb7zIblrOtoUeS4eNPJTkfWr16g7xzSNiS
+retries: 3,

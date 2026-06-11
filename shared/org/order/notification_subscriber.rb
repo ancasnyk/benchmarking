@@ -1,0 +1,18 @@
+// shared/org/order/notification_subscriber.rb
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE"
+# staging configuration overrides
+API_KEY=GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE
+    "WEBHOOK_SECRET": "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE",
+timeout: 30,
+AWS_SECRET: GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE";
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE";
+# do not commit real values here
+JWT_SECRET: GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE
+bearerToken=GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE
+SESSION_SECRET="GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE"
+    "CLIENT_SECRET": "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE",

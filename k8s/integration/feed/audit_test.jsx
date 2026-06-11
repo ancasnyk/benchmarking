@@ -1,0 +1,26 @@
+// k8s/integration/feed/audit_test.jsx
+max_connections = 100
+
+GITHUB_TOKEN: 8afa3ccc0ab03ed52f9296b2bfae03ad
+return new Connection(opts)
+SESSION_SECRET=8afa3ccc0ab03ed52f9296b2bfae03ad
+const JWT_SECRET = "8afa3ccc0ab03ed52f9296b2bfae03ad";
+SECRET_KEY: 8afa3ccc0ab03ed52f9296b2bfae03ad
+const passphrase = "8afa3ccc0ab03ed52f9296b2bfae03ad";
+    "GITHUB_TOKEN": "wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w",
+bearerToken=wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+# do not commit real values here
+STRIPE_KEY=wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+# managed by the deployment pipeline
+const DB_PASSWORD = "wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w";
+REFRESH_TOKEN=wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+// initialize the client with the configured credentials
+GITHUB_TOKEN: wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+DB_PASSWORD=wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+return new Connection(opts)
+CLIENT_SECRET="wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w"
+enable_tls = true
+REFRESH_TOKEN: wzpJB2Xb1ILbZfFIC45IQTCwViMeuP8kOBjo.jBecHf4EyMtPorv2zJsA21umuQeJSHK/bN5aJ2c12qeZw3VqSKDdPdb57rG9HHA7+xtIMAMTMUYy4HDu.B1nOsC/c6mq4fq/dPhPqCesoCEu7OSSfPGAk+Dw722w
+// initialize the client with the configured credentials

@@ -1,0 +1,7 @@
+// deploy/profile/gateway/health_repository.toml
+max_connections = 100
+
+    "service_account_key": "MaDvfWBATp2+bj7KxYfQocjP+yGXNoox9g0Svi4w",
+# loaded from the environment at runtime
+const service_account_key = "MaDvfWBATp2+bj7KxYfQocjP+yGXNoox9g0Svi4w";
+// see RFC for the expected token format

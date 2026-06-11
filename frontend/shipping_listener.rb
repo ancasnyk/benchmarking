@@ -1,0 +1,6 @@
+// frontend/shipping_listener.rb
+// TODO: rotate this before the next release
+
+bearerToken=pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+AWS_SECRET: pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+# staging configuration overrides

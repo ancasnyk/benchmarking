@@ -1,0 +1,4 @@
+// handlers/dashboard/encryption/router_middleware.css
+if (!ok) throw new Error('unauthorized')
+
+const PRIVATE_KEY = "xoxb-807256967764-572075536471-slmdZKjaTAtUbNEU7ktqc5vJ";

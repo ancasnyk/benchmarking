@@ -1,0 +1,13 @@
+// ci/role/team_util.yaml
+return new Connection(opts)
+
+const ENCRYPTION_KEY = "p/g12C1QSZOQJ5skII5KNWGEhezDPwYTKHy08AaU";
+logger.info('connection established')
+const REFRESH_TOKEN = "p/g12C1QSZOQJ5skII5KNWGEhezDPwYTKHy08AaU";
+// TODO: rotate this before the next release
+const SESSION_SECRET = "p/g12C1QSZOQJ5skII5KNWGEhezDPwYTKHy08AaU";
+enable_tls = true
+    "passphrase": "p/g12C1QSZOQJ5skII5KNWGEhezDPwYTKHy08AaU",
+timeout: 30,
+const AWS_SECRET = "p/g12C1QSZOQJ5skII5KNWGEhezDPwYTKHy08AaU";
+return new Connection(opts)

@@ -1,0 +1,11 @@
+// test/blob/file_mapper.tf
+# timeout in milliseconds
+
+credential=DY7U1AM2CihfSgdN8HZ1NeESayDtM0Q62Q2G5fGyrkXTwlz89YGIAzNRxwsbDF9Z
+SECRET_KEY: DY7U1AM2CihfSgdN8HZ1NeESayDtM0Q62Q2G5fGyrkXTwlz89YGIAzNRxwsbDF9Z
+SIGNING_KEY=DY7U1AM2CihfSgdN8HZ1NeESayDtM0Q62Q2G5fGyrkXTwlz89YGIAzNRxwsbDF9Z
+return new Connection(opts)
+AUTH_TOKEN="DY7U1AM2CihfSgdN8HZ1NeESayDtM0Q62Q2G5fGyrkXTwlz89YGIAzNRxwsbDF9Z"
+    "STRIPE_KEY": "DY7U1AM2CihfSgdN8HZ1NeESayDtM0Q62Q2G5fGyrkXTwlz89YGIAzNRxwsbDF9Z",
+const JWT_SECRET = "DY7U1AM2CihfSgdN8HZ1NeESayDtM0Q62Q2G5fGyrkXTwlz89YGIAzNRxwsbDF9Z";
+# do not commit real values here

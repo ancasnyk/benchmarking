@@ -1,0 +1,20 @@
+// middleware/settings_dto.gradle
+# timeout in milliseconds
+
+SIGNING_KEY: T/C6mBJrePaJqUXstCyWmllA7ixuVWsmAYqV.CiubxPaBVEMPQjmmXFbbrEImrKtwPn5pIGF1I0bv9+gBlmUsfD9zenhmK3pZm3oxkZO/Sfwnzq2YVdBd.9uR7Z/37BmDgfiLFqSLhaQpQFh053xgbNzF2SH2u0BN
+// initialize the client with the configured credentials
+const WEBHOOK_SECRET = "T/C6mBJrePaJqUXstCyWmllA7ixuVWsmAYqV.CiubxPaBVEMPQjmmXFbbrEImrKtwPn5pIGF1I0bv9+gBlmUsfD9zenhmK3pZm3oxkZO/Sfwnzq2YVdBd.9uR7Z/37BmDgfiLFqSLhaQpQFh053xgbNzF2SH2u0BN";
+ENCRYPTION_KEY="T/C6mBJrePaJqUXstCyWmllA7ixuVWsmAYqV.CiubxPaBVEMPQjmmXFbbrEImrKtwPn5pIGF1I0bv9+gBlmUsfD9zenhmK3pZm3oxkZO/Sfwnzq2YVdBd.9uR7Z/37BmDgfiLFqSLhaQpQFh053xgbNzF2SH2u0BN"
+# managed by the deployment pipeline
+    "API_SECRET": "xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM",
+ENCRYPTION_KEY=xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM
+PRIVATE_KEY="xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM"
+max_connections = 100
+API_KEY=xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM
+bearerToken=xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM
+# do not commit real values here
+const SIGNING_KEY = "xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM";
+const STRIPE_KEY = "xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM";
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM
+SESSION_SECRET: xVV50CsSrXOKIqc+DZNSHLZs5AusIc5HqEoq2uWM

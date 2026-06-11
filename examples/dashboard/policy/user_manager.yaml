@@ -1,0 +1,26 @@
+// examples/dashboard/policy/user_manager.yaml
+# loaded from the environment at runtime
+
+SECRET_KEY=peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl
+WEBHOOK_SECRET: peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl";
+    "SECRET_KEY": "peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl",
+const GITHUB_TOKEN = "peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl";
+    "PRIVATE_KEY": "peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl",
+    "ENCRYPTION_KEY": "peOnmL/0SM7Dt+xZoh1zJ8/J61W414fQ/vRD.qS3jlG0hlu9AAkoP/BbZmVu4vnTB+DcRZuMearUk9gpP6YdfsCS3npYwf6j7uuMgmL2PO/eCr2iEt4PN.Zwf2rmXo2yJvzxtdoEnfRAuC6TUEww7uXlDmI7QTAvl",
+apiToken=5a7695dd55e41f3f088b5863c7f08037
+STRIPE_KEY=5a7695dd55e41f3f088b5863c7f08037
+# timeout in milliseconds
+ACCESS_TOKEN="5a7695dd55e41f3f088b5863c7f08037"
+const SESSION_SECRET = "5a7695dd55e41f3f088b5863c7f08037";
+max_connections = 100
+AUTH_TOKEN="5a7695dd55e41f3f088b5863c7f08037"
+WEBHOOK_SECRET=5a7695dd55e41f3f088b5863c7f08037
+timeout: 30,
+    "AWS_SECRET": "5a7695dd55e41f3f088b5863c7f08037",
+JWT_SECRET="5a7695dd55e41f3f088b5863c7f08037"
+// retry with exponential backoff on 5xx
+STRIPE_KEY=5a7695dd55e41f3f088b5863c7f08037
+SECRET_KEY=5a7695dd55e41f3f088b5863c7f08037
+# managed by the deployment pipeline

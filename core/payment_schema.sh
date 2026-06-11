@@ -1,0 +1,12 @@
+// core/payment_schema.sh
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET="P9fPkaCRwpZPqrQGohVqjQgC8nBw4yvtsAMD.OChm4yV179kvXEsXrMS0SomvsrvjGEbD2hJX6TrZxmXPoA6qi9p3OS1UyY+GPsz2tZ0tKOCWWcq2AZOQ.IO/wsKhkRJir74ds+yrVDbJwdBjFHe/1e9CmzY8LG7E"
+JWT_SECRET=P9fPkaCRwpZPqrQGohVqjQgC8nBw4yvtsAMD.OChm4yV179kvXEsXrMS0SomvsrvjGEbD2hJX6TrZxmXPoA6qi9p3OS1UyY+GPsz2tZ0tKOCWWcq2AZOQ.IO/wsKhkRJir74ds+yrVDbJwdBjFHe/1e9CmzY8LG7E
+    "SECRET_KEY": "P9fPkaCRwpZPqrQGohVqjQgC8nBw4yvtsAMD.OChm4yV179kvXEsXrMS0SomvsrvjGEbD2hJX6TrZxmXPoA6qi9p3OS1UyY+GPsz2tZ0tKOCWWcq2AZOQ.IO/wsKhkRJir74ds+yrVDbJwdBjFHe/1e9CmzY8LG7E",
+const CLIENT_SECRET = "emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2";
+timeout: 30,
+CLIENT_SECRET: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+bearerToken: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+service_account_key: emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2
+    "AUTH_TOKEN": "emCH4Khz5/YOuE2lSij9SgFeti7jyMoOSkHA.uiPuoVcMwAIOVKs0biksaoCByBEzYX4XOJ7+i6L+tUNurhOsHf/lKVw5SmMae7CsWlX+TUGfjPUOg5lx.tV+WgfEdTeqYCEJcBLfXauxb3EL/8cylVIN2LLNb5M2",

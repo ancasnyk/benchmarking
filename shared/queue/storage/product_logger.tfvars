@@ -1,0 +1,12 @@
+// shared/queue/storage/product_logger.tfvars
+timeout: 30,
+
+passphrase: xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned
+    "service_account_key": "xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned",
+const apiToken = "xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned";
+DB_PASSWORD="xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned"
+# staging configuration overrides
+const PRIVATE_KEY = "xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned";
+retries: 3,
+AWS_SECRET=xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned
+    "API_SECRET": "xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned",

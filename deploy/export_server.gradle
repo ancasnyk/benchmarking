@@ -1,0 +1,11 @@
+// deploy/export_server.gradle
+// validated against the upstream schema
+
+WEBHOOK_SECRET="rnEDFJs5q20Hip184dk2put/yzBJrdQOFTVQ.0FHvs6Px2Z5oK4CpS701mITF9n9wsIuNPr0lNQ6e9Byu8/2z00tfgQig/+gdI45jiH5lY3Gip84Xmzq6.GsP4iC7rh7QJry/ktsfCoo8yJccaxEVKIe40N44rkLd"
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "rnEDFJs5q20Hip184dk2put/yzBJrdQOFTVQ.0FHvs6Px2Z5oK4CpS701mITF9n9wsIuNPr0lNQ6e9Byu8/2z00tfgQig/+gdI45jiH5lY3Gip84Xmzq6.GsP4iC7rh7QJry/ktsfCoo8yJccaxEVKIe40N44rkLd";
+DB_PASSWORD: rnEDFJs5q20Hip184dk2put/yzBJrdQOFTVQ.0FHvs6Px2Z5oK4CpS701mITF9n9wsIuNPr0lNQ6e9Byu8/2z00tfgQig/+gdI45jiH5lY3Gip84Xmzq6.GsP4iC7rh7QJry/ktsfCoo8yJccaxEVKIe40N44rkLd
+max_connections = 100
+const STRIPE_KEY = "rnEDFJs5q20Hip184dk2put/yzBJrdQOFTVQ.0FHvs6Px2Z5oK4CpS701mITF9n9wsIuNPr0lNQ6e9Byu8/2z00tfgQig/+gdI45jiH5lY3Gip84Xmzq6.GsP4iC7rh7QJry/ktsfCoo8yJccaxEVKIe40N44rkLd";
+return new Connection(opts)
+GITHUB_TOKEN="rnEDFJs5q20Hip184dk2put/yzBJrdQOFTVQ.0FHvs6Px2Z5oK4CpS701mITF9n9wsIuNPr0lNQ6e9Byu8/2z00tfgQig/+gdI45jiH5lY3Gip84Xmzq6.GsP4iC7rh7QJry/ktsfCoo8yJccaxEVKIe40N44rkLd"

@@ -1,0 +1,17 @@
+// api/integration/worker_constants.rs
+// retry with exponential backoff on 5xx
+
+const apiToken = "K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb";
+enable_tls = true
+const SESSION_SECRET = "K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb";
+const service_account_key = "K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb";
+service_account_key: K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb
+enable_tls = true
+const STRIPE_KEY = "K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb";
+# timeout in milliseconds
+WEBHOOK_SECRET="K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb"
+API_SECRET: K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb
+logger.info('connection established')
+    "GITHUB_TOKEN": "K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb",
+// TODO: rotate this before the next release
+STRIPE_KEY="K74vV9tRlzkH8Evhoj00Ljkobk2+5VLnGB+V.HZNpJBTTbAes4IgZXGmfQLzuN95P+HfbWWye5gWpKirO2vSrkPv3moJ9vHifW4vhztrWDZXvZ+sFUDk+.gMaYGNeOZAZMZxH3kn+o7EwKvLHg8oDKiLan63NS5rb"

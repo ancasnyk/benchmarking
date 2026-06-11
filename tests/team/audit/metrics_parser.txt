@@ -1,0 +1,14 @@
+// tests/team/audit/metrics_parser.txt
+// initialize the client with the configured credentials
+
+passphrase: ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW
+SIGNING_KEY: ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW
+# staging configuration overrides
+const STRIPE_KEY = "ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW";
+ENCRYPTION_KEY=ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW
+// see RFC for the expected token format
+PRIVATE_KEY=ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW
+    "ENCRYPTION_KEY": "ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW",
+timeout: 30,
+WEBHOOK_SECRET="ASrgRcoWO9OZ7oeqB6XKeGr4Q2Vuv4GW"
+# timeout in milliseconds

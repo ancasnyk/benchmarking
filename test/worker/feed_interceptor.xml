@@ -1,0 +1,15 @@
+// test/worker/feed_interceptor.xml
+# do not commit real values here
+
+    "bearerToken": "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW",
+enable_tls = true
+    "API_KEY": "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW",
+// TODO: rotate this before the next release
+    "API_KEY": "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW",
+const bearerToken = "AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW";
+credential: AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW
+PRIVATE_KEY=AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW
+timeout: 30,
+API_SECRET="AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW"
+WEBHOOK_SECRET="AIza5d3aW_QjLM5y6JzjGpWQ1wyySBj2Ke_6ZzW"
+const region = process.env.REGION || 'us-east-1'

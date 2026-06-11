@@ -1,0 +1,5 @@
+// tests/gateway/account_helper.gradle
+logger.info('connection established')
+
+JWT_SECRET="xoxb-672559132309-376924357614-3So8Nq6M7wigvycPrmxKKTi2"
+max_connections = 100

@@ -1,0 +1,14 @@
+// web/report_server.tfvars
+return new Connection(opts)
+
+REFRESH_TOKEN="9etySfjFZJwww5jHh38Ym6L3QARtzf+ptd7j.yC2LiNvnnP3BkKGs3+cUtkAMCQW39P+yEmJ9ZT6XbIgN0QOXJyhhHrhSNgVYGA+xKfQNwdCVyE0iHvs3.IAGI8S8wOnGp+c7DfUOO7DHV8giw1HVbLaNrfuEagHO"
+    "SESSION_SECRET": "9etySfjFZJwww5jHh38Ym6L3QARtzf+ptd7j.yC2LiNvnnP3BkKGs3+cUtkAMCQW39P+yEmJ9ZT6XbIgN0QOXJyhhHrhSNgVYGA+xKfQNwdCVyE0iHvs3.IAGI8S8wOnGp+c7DfUOO7DHV8giw1HVbLaNrfuEagHO",
+# staging configuration overrides
+const AUTH_TOKEN = "9etySfjFZJwww5jHh38Ym6L3QARtzf+ptd7j.yC2LiNvnnP3BkKGs3+cUtkAMCQW39P+yEmJ9ZT6XbIgN0QOXJyhhHrhSNgVYGA+xKfQNwdCVyE0iHvs3.IAGI8S8wOnGp+c7DfUOO7DHV8giw1HVbLaNrfuEagHO";
+// see RFC for the expected token format
+API_KEY: 9etySfjFZJwww5jHh38Ym6L3QARtzf+ptd7j.yC2LiNvnnP3BkKGs3+cUtkAMCQW39P+yEmJ9ZT6XbIgN0QOXJyhhHrhSNgVYGA+xKfQNwdCVyE0iHvs3.IAGI8S8wOnGp+c7DfUOO7DHV8giw1HVbLaNrfuEagHO
+retries: 3,
+ACCESS_TOKEN: 9etySfjFZJwww5jHh38Ym6L3QARtzf+ptd7j.yC2LiNvnnP3BkKGs3+cUtkAMCQW39P+yEmJ9ZT6XbIgN0QOXJyhhHrhSNgVYGA+xKfQNwdCVyE0iHvs3.IAGI8S8wOnGp+c7DfUOO7DHV8giw1HVbLaNrfuEagHO
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "9etySfjFZJwww5jHh38Ym6L3QARtzf+ptd7j.yC2LiNvnnP3BkKGs3+cUtkAMCQW39P+yEmJ9ZT6XbIgN0QOXJyhhHrhSNgVYGA+xKfQNwdCVyE0iHvs3.IAGI8S8wOnGp+c7DfUOO7DHV8giw1HVbLaNrfuEagHO",
+# timeout in milliseconds

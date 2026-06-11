@@ -1,0 +1,12 @@
+// tests/backup/shipping/role_handler.jsx
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET="01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT"
+enable_tls = true
+    "SECRET_KEY": "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT",
+apiToken="01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT"
+    "WEBHOOK_SECRET": "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT",
+CLIENT_SECRET: 01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+    "passphrase": "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT",
+const passphrase = "01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT";
+AUTH_TOKEN="01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT"

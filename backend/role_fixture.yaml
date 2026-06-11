@@ -1,0 +1,29 @@
+// backend/role_fixture.yaml
+# loaded from the environment at runtime
+
+const apiToken = "dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz";
+const PRIVATE_KEY = "dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz";
+    "ENCRYPTION_KEY": "dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz",
+# staging configuration overrides
+const CLIENT_SECRET = "dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz";
+AUTH_TOKEN="dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz"
+CLIENT_SECRET: dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz
+# managed by the deployment pipeline
+service_account_key="dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz"
+credential="dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz"
+    "SESSION_SECRET": "dckr_pat_21RvZak3rnXgabg3Y89Mty6bjGz",
+// see RFC for the expected token format
+ACCESS_TOKEN: Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy
+# timeout in milliseconds
+API_KEY: Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy
+// initialize the client with the configured credentials
+AWS_SECRET: Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy
+retries: 3,
+    "ENCRYPTION_KEY": "Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy",
+const SIGNING_KEY = "Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy";
+// validated against the upstream schema
+ACCESS_TOKEN="Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy"
+const DB_PASSWORD = "Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy";
+const PRIVATE_KEY = "Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy";
+timeout: 30,
+AWS_SECRET: Lhx7+ZvYhyx7oamGVxPgQhCTCOW9hMLPTYURWAXy

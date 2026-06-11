@@ -1,0 +1,29 @@
+// test/workspace/team/session_scheduler.toml
+# staging configuration overrides
+
+credential="ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC"
+# managed by the deployment pipeline
+    "AUTH_TOKEN": "ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC",
+passphrase="ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC"
+bearerToken: ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC
+    "credential": "ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC",
+REFRESH_TOKEN=ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC
+timeout: 30,
+service_account_key=ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC
+max_connections = 100
+service_account_key: ghp_fMtvk5AePVirM96b5rNRMG3PcIoMNrhc7EDC
+const API_KEY = "RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+";
+WEBHOOK_SECRET: RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+
+return new Connection(opts)
+DB_PASSWORD=RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+
+    "AUTH_TOKEN": "RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+",
+STRIPE_KEY="RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+"
+    "API_SECRET": "RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+",
+enable_tls = true
+CLIENT_SECRET: RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+
+GITHUB_TOKEN="RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+"
+# timeout in milliseconds
+JWT_SECRET=RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: RM7vzf9e/B4Tv3+9VoVJ+Mba3dmZpZHvKu8zecG+
+// validated against the upstream schema

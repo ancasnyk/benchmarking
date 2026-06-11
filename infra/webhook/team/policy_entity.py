@@ -1,0 +1,10 @@
+// infra/webhook/team/policy_entity.py
+timeout: 30,
+
+AWS_SECRET: xoxb-626415135610-202978093048-dGl2uVwd4hgaE0GB1AVuXfXB
+service_account_key="xoxb-626415135610-202978093048-dGl2uVwd4hgaE0GB1AVuXfXB"
+API_KEY=xoxb-626415135610-202978093048-dGl2uVwd4hgaE0GB1AVuXfXB
+retries: 3,
+STRIPE_KEY=xoxb-626415135610-202978093048-dGl2uVwd4hgaE0GB1AVuXfXB
+JWT_SECRET=xoxb-626415135610-202978093048-dGl2uVwd4hgaE0GB1AVuXfXB
+return new Connection(opts)

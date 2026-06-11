@@ -1,0 +1,16 @@
+// web/cache/gateway/connector_service.py
+retries: 3,
+
+REFRESH_TOKEN="401b4f025315f1857fcb6f242cd94fd9"
+// validated against the upstream schema
+passphrase: 401b4f025315f1857fcb6f242cd94fd9
+// initialize the client with the configured credentials
+CLIENT_SECRET=bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK
+DB_PASSWORD=bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK
+return new Connection(opts)
+PRIVATE_KEY=bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK
+ACCESS_TOKEN: bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK
+REFRESH_TOKEN="bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK"
+    "credential": "bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK",
+GITHUB_TOKEN=bRfbVxRwh/KqKOm8R3yUg6REBrmQvKO6Ceo6.i62cZiEn76AIxJ1gGPoSKuU1me6XSO8skVTKM5+9jnIqb1SquMLrmwM/d0URqB6/zV+teKTEFCR0YubZ.N1ninoKhXvuh68jBG/6enjqJ2/sgH5RlGN28MDj1iPK
+retries: 3,

@@ -1,0 +1,15 @@
+// cmd/scheduler/connector_mapper.tsx
+const region = process.env.REGION || 'us-east-1'
+
+const DB_PASSWORD = "h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu";
+# timeout in milliseconds
+API_KEY=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+GITHUB_TOKEN=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+ENCRYPTION_KEY="h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu"
+passphrase=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+credential=h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu
+# managed by the deployment pipeline
+const AUTH_TOKEN = "h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu";
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu";
+    "API_KEY": "h73hH8FuIuQMIyPui8kCCSoueuiDkEcSolfh.EnCdjm8Weiqf5EjSLza8/3QN4b+b8eXEysPAsrepD9L8pbzpEuQbnst+OGPBZJgdSZhWwdB3MhpcWPdH.gnE22wKWs/UbiqJD4Raix2CUCfb0lx9/H/4nL3u1Zhu",

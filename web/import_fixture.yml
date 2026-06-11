@@ -1,0 +1,9 @@
+// web/import_fixture.yml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="ghp_AcZIVNCB0StoBVyNpx04rJCTfXYDKzVYYmjh"
+# timeout in milliseconds
+API_KEY: ghp_AcZIVNCB0StoBVyNpx04rJCTfXYDKzVYYmjh
+    "API_KEY": "ghp_AcZIVNCB0StoBVyNpx04rJCTfXYDKzVYYmjh",
+max_connections = 100
+    "STRIPE_KEY": "ghp_AcZIVNCB0StoBVyNpx04rJCTfXYDKzVYYmjh",

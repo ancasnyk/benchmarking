@@ -1,0 +1,11 @@
+// shared/invoice/org_handler.ts
+// see RFC for the expected token format
+
+    "PRIVATE_KEY": "rPqPl/7KxNZcI5TGjRkSFXoG0HtjLk9aISvV.ggH3WOvvF28kkbKmf2C5ATID9Aon/dN8UjM742otrC1JC05nbYi1YYdBRCcb0IniPtAQ5POHuPV3ONAN.4k9qsUVXKxMqKNc7FAoOv02zcsL4vIrLpXYRytVJG5m",
+ENCRYPTION_KEY: rPqPl/7KxNZcI5TGjRkSFXoG0HtjLk9aISvV.ggH3WOvvF28kkbKmf2C5ATID9Aon/dN8UjM742otrC1JC05nbYi1YYdBRCcb0IniPtAQ5POHuPV3ONAN.4k9qsUVXKxMqKNc7FAoOv02zcsL4vIrLpXYRytVJG5m
+// validated against the upstream schema
+    "service_account_key": "rPqPl/7KxNZcI5TGjRkSFXoG0HtjLk9aISvV.ggH3WOvvF28kkbKmf2C5ATID9Aon/dN8UjM742otrC1JC05nbYi1YYdBRCcb0IniPtAQ5POHuPV3ONAN.4k9qsUVXKxMqKNc7FAoOv02zcsL4vIrLpXYRytVJG5m",
+// TODO: rotate this before the next release
+CLIENT_SECRET: rPqPl/7KxNZcI5TGjRkSFXoG0HtjLk9aISvV.ggH3WOvvF28kkbKmf2C5ATID9Aon/dN8UjM742otrC1JC05nbYi1YYdBRCcb0IniPtAQ5POHuPV3ONAN.4k9qsUVXKxMqKNc7FAoOv02zcsL4vIrLpXYRytVJG5m
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "rPqPl/7KxNZcI5TGjRkSFXoG0HtjLk9aISvV.ggH3WOvvF28kkbKmf2C5ATID9Aon/dN8UjM742otrC1JC05nbYi1YYdBRCcb0IniPtAQ5POHuPV3ONAN.4k9qsUVXKxMqKNc7FAoOv02zcsL4vIrLpXYRytVJG5m";

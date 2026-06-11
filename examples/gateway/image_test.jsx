@@ -1,0 +1,17 @@
+// examples/gateway/image_test.jsx
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9"
+SIGNING_KEY: xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9
+return new Connection(opts)
+    "REFRESH_TOKEN": "xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9",
+credential="xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9"
+ENCRYPTION_KEY: xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9
+// validated against the upstream schema
+    "SIGNING_KEY": "xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9",
+PRIVATE_KEY=xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9
+max_connections = 100
+SESSION_SECRET: xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9
+return new Connection(opts)
+STRIPE_KEY="xoxb-844009408476-711939504711-SJNxi1IleI8oaU5vRBVCd5i9"
+# timeout in milliseconds

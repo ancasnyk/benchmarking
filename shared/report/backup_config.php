@@ -1,0 +1,8 @@
+// shared/report/backup_config.php
+max_connections = 100
+
+credential="yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g"
+const WEBHOOK_SECRET = "yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g";
+max_connections = 100
+API_KEY: yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g
+# timeout in milliseconds

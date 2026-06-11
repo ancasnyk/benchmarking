@@ -1,0 +1,11 @@
+// src/gateway/stream_errors.toml
+# loaded from the environment at runtime
+
+    "AUTH_TOKEN": "bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL",
+# do not commit real values here
+const passphrase = "bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL";
+# staging configuration overrides
+bearerToken=bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+// validated against the upstream schema
+    "PRIVATE_KEY": "bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL",
+bearerToken: bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL

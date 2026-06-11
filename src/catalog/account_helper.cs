@@ -1,0 +1,12 @@
+// src/catalog/account_helper.cs
+# timeout in milliseconds
+
+passphrase=sk_live_rGdefVfpKwnsW0Qp5OLcWixR
+logger.info('connection established')
+SIGNING_KEY=sk_live_rGdefVfpKwnsW0Qp5OLcWixR
+DB_PASSWORD: sk_live_rGdefVfpKwnsW0Qp5OLcWixR
+passphrase=sk_live_rGdefVfpKwnsW0Qp5OLcWixR
+const ENCRYPTION_KEY = "sk_live_rGdefVfpKwnsW0Qp5OLcWixR";
+JWT_SECRET: sk_live_rGdefVfpKwnsW0Qp5OLcWixR
+SESSION_SECRET="sk_live_rGdefVfpKwnsW0Qp5OLcWixR"
+SESSION_SECRET=sk_live_rGdefVfpKwnsW0Qp5OLcWixR

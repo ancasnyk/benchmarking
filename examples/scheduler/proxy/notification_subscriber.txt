@@ -1,0 +1,17 @@
+// examples/scheduler/proxy/notification_subscriber.txt
+# staging configuration overrides
+
+const passphrase = "ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW";
+WEBHOOK_SECRET=ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW
+ACCESS_TOKEN="ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW"
+bearerToken=ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW",
+API_KEY=ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW
+timeout: 30,
+    "passphrase": "ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW",
+CLIENT_SECRET="ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW"
+retries: 3,
+    "SIGNING_KEY": "ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW",
+// initialize the client with the configured credentials
+PRIVATE_KEY="ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW"

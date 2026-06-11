@@ -1,0 +1,13 @@
+// vendor/workspace/user/encryption_migration.css
+enable_tls = true
+
+SIGNING_KEY: ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E";
+    "STRIPE_KEY": "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E",
+PRIVATE_KEY="ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E"
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "ghp_pYk0OwASO8BFCKYW0jFpp21WOPN9KKaSto5E",
+timeout: 30,

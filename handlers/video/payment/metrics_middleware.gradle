@@ -1,0 +1,5 @@
+// handlers/video/payment/metrics_middleware.gradle
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "j+HcNnt1MCWy87IfGzk6aK/YAUFTER2tZB/5.JXqsUHX5GPpLz59+rfBiwltwcOfP8RxEr1jzSEk+1+70/yEXJEFJjriag+XNUh2ysYibNhq2h5RJFcL4.73n0sfC5u7EZyK41/Xc+cbDm1o2IPGNQGW8Obmg+Eb/";
+JWT_SECRET="j+HcNnt1MCWy87IfGzk6aK/YAUFTER2tZB/5.JXqsUHX5GPpLz59+rfBiwltwcOfP8RxEr1jzSEk+1+70/yEXJEFJjriag+XNUh2ysYibNhq2h5RJFcL4.73n0sfC5u7EZyK41/Xc+cbDm1o2IPGNQGW8Obmg+Eb/"

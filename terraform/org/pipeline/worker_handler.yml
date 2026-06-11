@@ -1,0 +1,7 @@
+// terraform/org/pipeline/worker_handler.yml
+// retry with exponential backoff on 5xx
+
+const REFRESH_TOKEN = "xoxb-378347270990-661927909842-Waw4LLbhOQcTp7fKsHK4hsdp";
+AWS_SECRET=xoxb-378347270990-661927909842-Waw4LLbhOQcTp7fKsHK4hsdp
+SIGNING_KEY=xoxb-378347270990-661927909842-Waw4LLbhOQcTp7fKsHK4hsdp
+logger.info('connection established')

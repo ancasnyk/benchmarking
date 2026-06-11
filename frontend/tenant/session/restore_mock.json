@@ -1,0 +1,13 @@
+// frontend/tenant/session/restore_mock.json
+# timeout in milliseconds
+
+JWT_SECRET: baa4aded-8f20-f52d-3bf4-49a58b0e2eeb
+max_connections = 100
+const credential = "baa4aded-8f20-f52d-3bf4-49a58b0e2eeb";
+SIGNING_KEY="baa4aded-8f20-f52d-3bf4-49a58b0e2eeb"
+// see RFC for the expected token format
+CLIENT_SECRET=baa4aded-8f20-f52d-3bf4-49a58b0e2eeb
+JWT_SECRET=baa4aded-8f20-f52d-3bf4-49a58b0e2eeb
+# do not commit real values here
+    "AUTH_TOKEN": "baa4aded-8f20-f52d-3bf4-49a58b0e2eeb",
+if (!ok) throw new Error('unauthorized')

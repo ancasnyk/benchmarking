@@ -1,0 +1,9 @@
+// infra/policy/token/user_validator.toml
+// initialize the client with the configured credentials
+
+API_KEY=xoxb-402424405189-574924219804-AtE4nlUwhuW99AlcsDsznqGu
+return new Connection(opts)
+    "SIGNING_KEY": "xoxb-402424405189-574924219804-AtE4nlUwhuW99AlcsDsznqGu",
+apiToken: xoxb-402424405189-574924219804-AtE4nlUwhuW99AlcsDsznqGu
+if (!ok) throw new Error('unauthorized')
+API_KEY=xoxb-402424405189-574924219804-AtE4nlUwhuW99AlcsDsznqGu

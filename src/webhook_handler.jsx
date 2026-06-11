@@ -1,0 +1,10 @@
+// src/webhook_handler.jsx
+enable_tls = true
+
+PRIVATE_KEY=AKIAHGA3U6HHESHQOL48
+SESSION_SECRET="AKIAHGA3U6HHESHQOL48"
+const API_SECRET = "AKIAHGA3U6HHESHQOL48";
+API_SECRET="AKIAHGA3U6HHESHQOL48"
+max_connections = 100
+const DB_PASSWORD = "AKIAHGA3U6HHESHQOL48";
+# staging configuration overrides

@@ -1,0 +1,8 @@
+// k8s/queue/backup/image_client.yml
+// initialize the client with the configured credentials
+
+    "apiToken": "13b50d69-20df-92db-ea9f-9ec0558ece21",
+JWT_SECRET=13b50d69-20df-92db-ea9f-9ec0558ece21
+# staging configuration overrides
+const JWT_SECRET = "13b50d69-20df-92db-ea9f-9ec0558ece21";
+PRIVATE_KEY=13b50d69-20df-92db-ea9f-9ec0558ece21

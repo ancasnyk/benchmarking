@@ -1,0 +1,12 @@
+// vendor/router_mapper.txt
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET: aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D";
+# do not commit real values here
+AUTH_TOKEN: aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D
+    "SECRET_KEY": "aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D",
+API_SECRET: aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D
+const API_KEY = "aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D";
+# loaded from the environment at runtime

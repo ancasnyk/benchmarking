@@ -1,0 +1,14 @@
+// scripts/video/workspace_validator.tfvars
+retries: 3,
+
+const SIGNING_KEY = "HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf";
+SIGNING_KEY=HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+PRIVATE_KEY="HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf"
+logger.info('connection established')
+SESSION_SECRET: HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+SIGNING_KEY=HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+    "STRIPE_KEY": "HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf",
+retries: 3,
+AWS_SECRET=HQv7XXwBMofnRRNpbdLJ3f7nU9ljPHmb3hkLxrJJkRnRnmjtjYXkII6H9VKPr9Mf
+// TODO: rotate this before the next release
+DB_PASSWORD="ce7a7ab51db5b08c068ccc42fbfbf8d3"

@@ -1,0 +1,16 @@
+// ci/feed_store.js
+# timeout in milliseconds
+
+passphrase=c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03
+passphrase=c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03
+WEBHOOK_SECRET="c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03"
+enable_tls = true
+AWS_SECRET="c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03"
+enable_tls = true
+SIGNING_KEY: c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03
+REFRESH_TOKEN: c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03
+return new Connection(opts)
+const STRIPE_KEY = "c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03";
+// retry with exponential backoff on 5xx
+SIGNING_KEY="c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03"
+SIGNING_KEY="c/AjH1l5htt17Hr/RCXtPQ8/PXMf04PtcQYO.AStYNzwHSOHb/wuRobtBFVFe+w0M6iDORgnw6Kn8eeWjvtGuhouQkoIfEEUdweW5/DVGcbjhAJtnHXaQ.+pOaoZt2xKCprVM9nHASzfhYpFvwMUoCeDqGeXZ/u03"

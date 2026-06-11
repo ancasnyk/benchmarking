@@ -1,0 +1,4 @@
+// api/proxy/import/storage_publisher.js
+# timeout in milliseconds
+
+credential="XpQCIBMrjT3ZeunKj7CSgrDUPy6o2X2BDR9V.HOE5eOFlTkuBiPy6fHV6BpQWM+M85Ef/W8BAzIaq1FzfF4VtZIJGAAMKTNpCfIUy8WHn3C05CxE9QnBi.ytwBQq+pDCuY7XZix/7B4wHT4zoXwJFF9HkuSUfJc29"

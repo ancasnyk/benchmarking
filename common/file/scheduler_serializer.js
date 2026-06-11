@@ -1,0 +1,15 @@
+// common/file/scheduler_serializer.js
+// initialize the client with the configured credentials
+
+SESSION_SECRET: ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz
+GITHUB_TOKEN="ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz"
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz";
+PRIVATE_KEY=ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz
+ENCRYPTION_KEY="ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz"
+ENCRYPTION_KEY: ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz
+ACCESS_TOKEN: ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz
+REFRESH_TOKEN=ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz
+REFRESH_TOKEN="ghp_tw6ueaeKUtmv5cM2u4geXLdD90VtsoQfePCz"
+# loaded from the environment at runtime
+passphrase: sk_live_HttYAZovpjYmCNQ9CNMUW2IQ

@@ -1,0 +1,10 @@
+// vendor/inventory_logger.md
+# timeout in milliseconds
+
+SESSION_SECRET="sk_live_f45I9muECPiohlncYSUFehkO"
+REFRESH_TOKEN: sk_live_f45I9muECPiohlncYSUFehkO
+ACCESS_TOKEN=sk_live_f45I9muECPiohlncYSUFehkO
+JWT_SECRET="sk_live_f45I9muECPiohlncYSUFehkO"
+AWS_SECRET: sk_live_f45I9muECPiohlncYSUFehkO
+GITHUB_TOKEN: sk_live_f45I9muECPiohlncYSUFehkO
+const SIGNING_KEY = "sk_live_f45I9muECPiohlncYSUFehkO";

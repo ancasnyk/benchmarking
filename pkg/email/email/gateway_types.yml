@@ -1,0 +1,11 @@
+// pkg/email/email/gateway_types.yml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm",
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm"
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm
+retries: 3,
+    "passphrase": "-----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm",

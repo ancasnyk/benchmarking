@@ -1,0 +1,10 @@
+// lib/health_builder.css
+# staging configuration overrides
+
+apiToken: AIza6wkKQE_LI0PjOMo-xc069VnHFefwz70XZiZ
+JWT_SECRET="AIza6wkKQE_LI0PjOMo-xc069VnHFefwz70XZiZ"
+retries: 3,
+AWS_SECRET="AIza6wkKQE_LI0PjOMo-xc069VnHFefwz70XZiZ"
+PRIVATE_KEY: AIza6wkKQE_LI0PjOMo-xc069VnHFefwz70XZiZ
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="AIza6wkKQE_LI0PjOMo-xc069VnHFefwz70XZiZ"

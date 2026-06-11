@@ -1,0 +1,12 @@
+// core/report/permission/connector_spec.xml
+// retry with exponential backoff on 5xx
+
+bearerToken: xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2
+GITHUB_TOKEN="xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2"
+service_account_key: xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2
+// see RFC for the expected token format
+const DB_PASSWORD = "xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2";
+const API_SECRET = "xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2";
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN="xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2"
+    "bearerToken": "xoxb-401877445787-60956431313-7V0GBZ4SigEnSnYNjprKLEk2",

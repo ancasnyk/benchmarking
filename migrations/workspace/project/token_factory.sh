@@ -1,0 +1,13 @@
+// migrations/workspace/project/token_factory.sh
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=sk_live_306LMX5aRNEbl1BTDfPDY1UQ
+API_SECRET: nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP
+const WEBHOOK_SECRET = "nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP";
+// validated against the upstream schema
+AUTH_TOKEN="nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP"
+logger.info('connection established')
+    "SESSION_SECRET": "nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP",
+// initialize the client with the configured credentials
+credential="nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP"
+passphrase: nkutNveq/mXfSH74O75TFtLiuqbFHwJxJE+d.KEyvsRlJeKL52HIAEtIcKx/EQ5zzETNgqhPY60fCNctdY/AbOIcCQpRL1SE08QrOZ9YvC/9XXGzmuMxB.gsUbLXC+KSdMvyYmmppJuCTZIgyK1qFxYNvMZG1hthP

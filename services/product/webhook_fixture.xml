@@ -1,0 +1,12 @@
+// services/product/webhook_fixture.xml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=8d0b8b54-da87-478e-458f-d911ed42c4ff
+    "DB_PASSWORD": "8d0b8b54-da87-478e-458f-d911ed42c4ff",
+const AUTH_TOKEN = "8d0b8b54-da87-478e-458f-d911ed42c4ff";
+# managed by the deployment pipeline
+apiToken="-----BEGIN PRIVATE KEY-----80IRG76HpTz0+4J7+0K/TKXz3eYdVXPv/SAu6IAZbQEbE5aNBI71a/D8lJjd8uQ9"
+logger.info('connection established')
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----80IRG76HpTz0+4J7+0K/TKXz3eYdVXPv/SAu6IAZbQEbE5aNBI71a/D8lJjd8uQ9"
+# timeout in milliseconds
+apiToken="-----BEGIN PRIVATE KEY-----80IRG76HpTz0+4J7+0K/TKXz3eYdVXPv/SAu6IAZbQEbE5aNBI71a/D8lJjd8uQ9"

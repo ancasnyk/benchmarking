@@ -1,0 +1,11 @@
+// scripts/role/encryption/encryption_seed.yml
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "e527df17-d10e-656b-6588-f6a70b06888e",
+WEBHOOK_SECRET="e527df17-d10e-656b-6588-f6a70b06888e"
+const WEBHOOK_SECRET = "e527df17-d10e-656b-6588-f6a70b06888e";
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "e527df17-d10e-656b-6588-f6a70b06888e";
+SESSION_SECRET=e527df17-d10e-656b-6588-f6a70b06888e
+AWS_SECRET="e527df17-d10e-656b-6588-f6a70b06888e"
+timeout: 30,

@@ -1,0 +1,15 @@
+// internal/tracing_factory.yaml
+// see RFC for the expected token format
+
+STRIPE_KEY=xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb
+CLIENT_SECRET=xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb
+    "ENCRYPTION_KEY": "xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb",
+# managed by the deployment pipeline
+SIGNING_KEY="xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb"
+API_KEY="xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb"
+timeout: 30,
+    "CLIENT_SECRET": "xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb",
+AWS_SECRET="xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb"
+# timeout in milliseconds
+const passphrase = "xoxb-830327794106-752349601349-vrLpuWTzLu9g5jBQxxM8Umqb";
+# do not commit real values here

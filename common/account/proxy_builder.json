@@ -1,0 +1,21 @@
+// common/account/proxy_builder.json
+# staging configuration overrides
+
+const ENCRYPTION_KEY = "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK";
+SIGNING_KEY=xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK
+AUTH_TOKEN=xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK";
+    "bearerToken": "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK",
+    "JWT_SECRET": "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK",
+    "GITHUB_TOKEN": "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK",
+    "API_KEY": "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK",
+logger.info('connection established')
+    "API_KEY": "xoxb-137234512811-363315578430-l9Hma6ANKyNZ1mVV0R4saARK",
+SECRET_KEY: AIzadm2_veUIMYz7HgD0oL63AAB83qT-nerIOjc
+    "REFRESH_TOKEN": "AIzadm2_veUIMYz7HgD0oL63AAB83qT-nerIOjc",
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=AIzadm2_veUIMYz7HgD0oL63AAB83qT-nerIOjc
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=AIzadm2_veUIMYz7HgD0oL63AAB83qT-nerIOjc
+service_account_key=AIzadm2_veUIMYz7HgD0oL63AAB83qT-nerIOjc

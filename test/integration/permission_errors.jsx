@@ -1,0 +1,11 @@
+// test/integration/permission_errors.jsx
+max_connections = 100
+
+JWT_SECRET: La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7
+credential: La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7
+bearerToken: La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7
+const GITHUB_TOKEN = "La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7";
+max_connections = 100
+bearerToken=La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7
+const credential = "La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7";
+const AWS_SECRET = "La8ExFVwSHEpSSZTTX8o3lP9L7kk8vPZY1qnM5SPkMLYRug7";

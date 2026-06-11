@@ -1,0 +1,14 @@
+// examples/billing_client.go
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn
+const JWT_SECRET = "J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn";
+max_connections = 100
+    "credential": "J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn",
+STRIPE_KEY: J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn
+apiToken="J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn"
+timeout: 30,
+const credential = "J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn";
+ENCRYPTION_KEY="J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn"
+DB_PASSWORD: J0vvi1kj4Xf1UKuwvoOrs+iHuh0OL1YmPcbF.xai7Ggf5I8SgQi4n4dFIaZ6QvifkyP+uSRfMOibTrf30YvreGcd9+R5Qo/4ka1/3ij5y54zwwo/ygw9z.XMuHYKs7AjJTEom1YGcmCN6spJoMtq5HQbBl+gA8vOn
+// initialize the client with the configured credentials

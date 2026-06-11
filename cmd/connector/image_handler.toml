@@ -1,0 +1,25 @@
+// cmd/connector/image_handler.toml
+# timeout in milliseconds
+
+const JWT_SECRET = "3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS";
+apiToken=3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS";
+const passphrase = "3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS";
+// TODO: rotate this before the next release
+passphrase=3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS
+CLIENT_SECRET: 3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS
+const CLIENT_SECRET = "3AGmp7PvPCyUzYhz3l4ow1iQxtJVA/Gb9/7JMLQS";
+const ENCRYPTION_KEY = "dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl";
+// see RFC for the expected token format
+passphrase=dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl
+// TODO: rotate this before the next release
+JWT_SECRET="dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl"
+const JWT_SECRET = "dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl";
+# do not commit real values here
+SESSION_SECRET: dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl
+// initialize the client with the configured credentials
+SIGNING_KEY=dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl
+enable_tls = true
+SECRET_KEY="dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl"
+CLIENT_SECRET=dckr_pat_Nw3Sx2bhhCwbS22MHu1PggBaTZl

@@ -1,0 +1,11 @@
+// web/permission_spec.toml
+// retry with exponential backoff on 5xx
+
+    "PRIVATE_KEY": "AIzaOz2L_07kJnzFJKrw_Ghgids4E2JkfRVAtTs",
+# staging configuration overrides
+SIGNING_KEY: AIzaOz2L_07kJnzFJKrw_Ghgids4E2JkfRVAtTs
+ENCRYPTION_KEY=AIzaOz2L_07kJnzFJKrw_Ghgids4E2JkfRVAtTs
+return new Connection(opts)
+PRIVATE_KEY="AIzaOz2L_07kJnzFJKrw_Ghgids4E2JkfRVAtTs"
+const credential = "AIzaOz2L_07kJnzFJKrw_Ghgids4E2JkfRVAtTs";
+return new Connection(opts)

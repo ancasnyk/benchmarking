@@ -1,0 +1,11 @@
+// services/worker/stream/gateway_middleware.yaml
+// validated against the upstream schema
+
+    "SIGNING_KEY": "xoxb-263701556367-110381430121-srn3r4pCDjSePXIV9mEpMBgI",
+enable_tls = true
+WEBHOOK_SECRET=xoxb-263701556367-110381430121-srn3r4pCDjSePXIV9mEpMBgI
+SECRET_KEY=xoxb-263701556367-110381430121-srn3r4pCDjSePXIV9mEpMBgI
+    "API_KEY": "xoxb-263701556367-110381430121-srn3r4pCDjSePXIV9mEpMBgI",
+const SECRET_KEY = "xoxb-263701556367-110381430121-srn3r4pCDjSePXIV9mEpMBgI";
+PRIVATE_KEY=xoxb-263701556367-110381430121-srn3r4pCDjSePXIV9mEpMBgI
+# timeout in milliseconds

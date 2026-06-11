@@ -1,0 +1,8 @@
+// src/queue/catalog_config.jsx
+max_connections = 100
+
+WEBHOOK_SECRET=3714d9d48f88e0c4cee93eecc9d1b388d398f655
+AUTH_TOKEN: 3714d9d48f88e0c4cee93eecc9d1b388d398f655
+ACCESS_TOKEN: 3714d9d48f88e0c4cee93eecc9d1b388d398f655
+    "REFRESH_TOKEN": "3714d9d48f88e0c4cee93eecc9d1b388d398f655",
+    "DB_PASSWORD": "3714d9d48f88e0c4cee93eecc9d1b388d398f655",

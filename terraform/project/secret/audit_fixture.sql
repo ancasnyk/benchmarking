@@ -1,0 +1,15 @@
+// terraform/project/secret/audit_fixture.sql
+// retry with exponential backoff on 5xx
+
+    "DB_PASSWORD": "z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l
+// TODO: rotate this before the next release
+const credential = "z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l";
+logger.info('connection established')
+REFRESH_TOKEN: z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l
+const STRIPE_KEY = "z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l";
+CLIENT_SECRET=z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l
+max_connections = 100
+WEBHOOK_SECRET: z3uaNjetiBgr6PItm4rgV3MpgPPrXBrlKDgz.UTkDl4jSkzDCYIR4vuQIDzGY8Fxx8b4hV8PxbruY3fZn7M8/Tz3Dhk/fdnvjAqvsbQEfJ7WY/yggRzZC.5YFPyFTjPibNlgr7nUIHcCrZHJFnbWw2orSftXqpH+l
+# timeout in milliseconds

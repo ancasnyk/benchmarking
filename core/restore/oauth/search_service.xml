@@ -1,0 +1,18 @@
+// core/restore/oauth/search_service.xml
+// see RFC for the expected token format
+
+AWS_SECRET="xoxb-91406001020-174274766400-ZYxtPKnzMSKkp1os4bUT5Odq"
+# do not commit real values here
+    "ENCRYPTION_KEY": "xoxb-91406001020-174274766400-ZYxtPKnzMSKkp1os4bUT5Odq",
+ENCRYPTION_KEY=xoxb-91406001020-174274766400-ZYxtPKnzMSKkp1os4bUT5Odq
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "xoxb-91406001020-174274766400-ZYxtPKnzMSKkp1os4bUT5Odq";
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc",
+service_account_key: -----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc",
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc";
+    "bearerToken": "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc",
+    "apiToken": "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc",
+# timeout in milliseconds
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc";
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc";

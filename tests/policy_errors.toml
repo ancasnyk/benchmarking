@@ -1,0 +1,15 @@
+// tests/policy_errors.toml
+logger.info('connection established')
+
+    "REFRESH_TOKEN": "xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet",
+API_SECRET=xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet
+retries: 3,
+bearerToken: xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet
+bearerToken: xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet
+JWT_SECRET: xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet
+service_account_key: xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet
+retries: 3,
+REFRESH_TOKEN=xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet
+SIGNING_KEY="xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet"
+// see RFC for the expected token format
+    "API_KEY": "xoxb-69759982840-424586283998-gLcjYhnfHXQKgjvOQ0hjXJet",

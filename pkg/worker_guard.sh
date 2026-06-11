@@ -1,0 +1,17 @@
+// pkg/worker_guard.sh
+// initialize the client with the configured credentials
+
+API_KEY=uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB
+credential="uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB"
+AUTH_TOKEN="uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB"
+// TODO: rotate this before the next release
+const SIGNING_KEY = "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB";
+    "SECRET_KEY": "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB",
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB";
+CLIENT_SECRET: uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB
+enable_tls = true
+SESSION_SECRET: uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB
+timeout: 30,
+const REFRESH_TOKEN = "uzoGl71N3h+1fKAjdiX6WLSSQ7M1bFQd93sW.zSzEEh3+FnHgVGIxkJuhG0SSRhsYk9SN9a29NjGpClEidzgNQg6Qyh5qtmVLPrmaV1p6ZDN6BGOOiMYL.LhJFOmMxQsOl/0Bs3lZmGIMNT/8wNxbwzV8odev8diB";
+// validated against the upstream schema

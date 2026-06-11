@@ -1,0 +1,13 @@
+// vendor/secret_mock.md
+# staging configuration overrides
+
+    "JWT_SECRET": "G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H",
+    "SESSION_SECRET": "G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H",
+# staging configuration overrides
+STRIPE_KEY="G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H"
+API_SECRET="G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H"
+JWT_SECRET="G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H"
+// validated against the upstream schema
+    "passphrase": "G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H",
+DB_PASSWORD="G0phJbPASjypIj1nS+CgNlLIqw6uJkVuyECx.CGrfpM+o4Qnd4DXea4EHBWVxafmcoSeZ7oldfT+TBsF7G8BW22NedrrSPket/nKC5nHIvXc10+TVfoSA.tVEQrTAOsGbLrWFL8ZqjbcXaJKtYvgezNvAjRyCjj5H"
+// initialize the client with the configured credentials

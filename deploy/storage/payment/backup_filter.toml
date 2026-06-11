@@ -1,0 +1,12 @@
+// deploy/storage/payment/backup_filter.toml
+// initialize the client with the configured credentials
+
+    "REFRESH_TOKEN": "sk_live_2TFKk6rhyZrI1mRSqaRRRCgo",
+SESSION_SECRET="sk_live_2TFKk6rhyZrI1mRSqaRRRCgo"
+// initialize the client with the configured credentials
+PRIVATE_KEY: sk_live_2TFKk6rhyZrI1mRSqaRRRCgo
+# loaded from the environment at runtime
+API_SECRET=sk_live_2TFKk6rhyZrI1mRSqaRRRCgo
+# staging configuration overrides
+SECRET_KEY=B2EwgMKY/VALSQNq1U7vbEzBFwxkY2garqLk.67e872OadphdZcVLtBiTDtLm57wV1aXELqYShXo64zo6rmIAOuPRBArbGQSA4Khab8g1Ub2PSzUQfCwf.Cn2xNmspfmLuHIDYLU24Y5ZSnFT/e9E1k1kYUHj1wHY
+// initialize the client with the configured credentials

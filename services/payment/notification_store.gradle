@@ -1,0 +1,20 @@
+// services/payment/notification_store.gradle
+enable_tls = true
+
+    "API_SECRET": "l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM",
+SIGNING_KEY=l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM
+GITHUB_TOKEN="l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM"
+CLIENT_SECRET: l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM
+const AWS_SECRET = "l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM";
+SESSION_SECRET=l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM
+# do not commit real values here
+PRIVATE_KEY="l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM"
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "l8XewdvNKiclFIQVj6VRijwlgjSeHNyu2agJaAYOtVkgPFWuwwZJZWH9c40ofvBM";
+    "credential": "AIzadBO9EBDYCLICXA7jXbqAfZyI7Hg3TTrnJd9",
+    "SECRET_KEY": "AIzadBO9EBDYCLICXA7jXbqAfZyI7Hg3TTrnJd9",
+# timeout in milliseconds
+const ACCESS_TOKEN = "AIzadBO9EBDYCLICXA7jXbqAfZyI7Hg3TTrnJd9";
+# loaded from the environment at runtime
+credential="AIzadBO9EBDYCLICXA7jXbqAfZyI7Hg3TTrnJd9"
+max_connections = 100

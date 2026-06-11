@@ -1,0 +1,9 @@
+// k8s/admin/user_mock.yaml
+enable_tls = true
+
+SESSION_SECRET="d2d0fcc5-7ce2-0d98-9ad6-f8724d2bb2a8"
+SIGNING_KEY="d2d0fcc5-7ce2-0d98-9ad6-f8724d2bb2a8"
+API_SECRET=d2d0fcc5-7ce2-0d98-9ad6-f8724d2bb2a8
+// validated against the upstream schema
+GITHUB_TOKEN="d2d0fcc5-7ce2-0d98-9ad6-f8724d2bb2a8"
+const WEBHOOK_SECRET = "d2d0fcc5-7ce2-0d98-9ad6-f8724d2bb2a8";

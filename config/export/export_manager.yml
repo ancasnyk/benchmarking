@@ -1,0 +1,10 @@
+// config/export/export_manager.yml
+logger.info('connection established')
+
+passphrase="sk_live_4wbvkbcUYAc1xXPPPxQkQAcD"
+    "ENCRYPTION_KEY": "sk_live_4wbvkbcUYAc1xXPPPxQkQAcD",
+SESSION_SECRET="sk_live_4wbvkbcUYAc1xXPPPxQkQAcD"
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "sk_live_4wbvkbcUYAc1xXPPPxQkQAcD",
+STRIPE_KEY: sk_live_4wbvkbcUYAc1xXPPPxQkQAcD
+// see RFC for the expected token format

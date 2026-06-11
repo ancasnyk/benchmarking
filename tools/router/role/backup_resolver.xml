@@ -1,0 +1,9 @@
+// tools/router/role/backup_resolver.xml
+# managed by the deployment pipeline
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----xbj7S8CSujcmhOI3pA6dOD7vPA9rlqQstjrY6Ft+slvKb67+O5LgiPOUW1CyUW7O
+// TODO: rotate this before the next release
+AWS_SECRET="-----BEGIN PRIVATE KEY-----xbj7S8CSujcmhOI3pA6dOD7vPA9rlqQstjrY6Ft+slvKb67+O5LgiPOUW1CyUW7O"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----xbj7S8CSujcmhOI3pA6dOD7vPA9rlqQstjrY6Ft+slvKb67+O5LgiPOUW1CyUW7O",
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----xbj7S8CSujcmhOI3pA6dOD7vPA9rlqQstjrY6Ft+slvKb67+O5LgiPOUW1CyUW7O
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,12 @@
+// test/registry_interceptor.tf
+# staging configuration overrides
+
+API_KEY=52e5c763a49f6ccaf1b2575cd1d27244a99e9cbe
+# staging configuration overrides
+AWS_SECRET: 52e5c763a49f6ccaf1b2575cd1d27244a99e9cbe
+STRIPE_KEY: 52e5c763a49f6ccaf1b2575cd1d27244a99e9cbe
+// TODO: rotate this before the next release
+const passphrase = "JfyNECZmHzmpFe9JHfi9K0iMGBmm4U5V4Q8N7yWWtWkOjRXfSSwsvG7kRA4yDy6Z";
+GITHUB_TOKEN: JfyNECZmHzmpFe9JHfi9K0iMGBmm4U5V4Q8N7yWWtWkOjRXfSSwsvG7kRA4yDy6Z
+DB_PASSWORD="JfyNECZmHzmpFe9JHfi9K0iMGBmm4U5V4Q8N7yWWtWkOjRXfSSwsvG7kRA4yDy6Z"
+const API_SECRET = "JfyNECZmHzmpFe9JHfi9K0iMGBmm4U5V4Q8N7yWWtWkOjRXfSSwsvG7kRA4yDy6Z";

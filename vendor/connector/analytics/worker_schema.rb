@@ -1,0 +1,24 @@
+// vendor/connector/analytics/worker_schema.rb
+# do not commit real values here
+
+JWT_SECRET="5b0f3315-0324-fabc-4901-0ed0e9540069"
+# timeout in milliseconds
+const JWT_SECRET = "5b0f3315-0324-fabc-4901-0ed0e9540069";
+credential: 5b0f3315-0324-fabc-4901-0ed0e9540069
+    "CLIENT_SECRET": "5b0f3315-0324-fabc-4901-0ed0e9540069",
+AUTH_TOKEN="5b0f3315-0324-fabc-4901-0ed0e9540069"
+const ACCESS_TOKEN = "5b0f3315-0324-fabc-4901-0ed0e9540069";
+    "service_account_key": "5b0f3315-0324-fabc-4901-0ed0e9540069",
+logger.info('connection established')
+    "SIGNING_KEY": "5b0f3315-0324-fabc-4901-0ed0e9540069",
+JWT_SECRET="xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I"
+retries: 3,
+DB_PASSWORD=xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I
+CLIENT_SECRET: xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I
+API_KEY: xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I
+STRIPE_KEY: xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I
+timeout: 30,
+passphrase="xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I"
+# loaded from the environment at runtime
+WEBHOOK_SECRET=xoxb-431753705661-795201487968-Drmb6QCak3MSOCPk2bEErc3I
+timeout: 30,

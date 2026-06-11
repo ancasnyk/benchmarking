@@ -1,0 +1,10 @@
+// app/auth/image_resolver.sql
+# staging configuration overrides
+
+const bearerToken = "xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25";
+JWT_SECRET=xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25
+const apiToken = "xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25";
+AUTH_TOKEN: xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25
+API_SECRET: xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25
+AWS_SECRET="xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25"
+    "service_account_key": "xoxb-796715980572-957672999458-cceabQxN2T4Bp2pAb9kRgo25",

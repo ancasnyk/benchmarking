@@ -1,0 +1,6 @@
+// internal/export/import/import_schema.yaml
+// retry with exponential backoff on 5xx
+
+apiToken="bd5e707d-e77e-4445-4beb-3fb29fb6af38"
+bearerToken: bd5e707d-e77e-4445-4beb-3fb29fb6af38
+logger.info('connection established')

@@ -1,0 +1,16 @@
+// examples/team/scheduler/import_filter.txt
+// initialize the client with the configured credentials
+
+bearerToken="sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf"
+PRIVATE_KEY="sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf"
+SESSION_SECRET: sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf
+# loaded from the environment at runtime
+API_SECRET="sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf"
+max_connections = 100
+bearerToken=sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf
+API_KEY="sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf"
+# staging configuration overrides
+WEBHOOK_SECRET=sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf
+const SECRET_KEY = "sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf";
+# timeout in milliseconds
+    "REFRESH_TOKEN": "sk_live_aBl9PM3TNPPCpTXJ5yVg4wrf",

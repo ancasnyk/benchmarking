@@ -1,0 +1,15 @@
+// tests/workspace_constants.json
+// initialize the client with the configured credentials
+
+API_SECRET: dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9
+const service_account_key = "dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9";
+passphrase="dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9"
+# managed by the deployment pipeline
+service_account_key: dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9
+const DB_PASSWORD = "dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9";
+# managed by the deployment pipeline
+credential=dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9
+return new Connection(opts)
+    "STRIPE_KEY": "dckr_pat_anWAJ87CCiBt9dHCFDnZ-OUEkJ9",
+    "SECRET_KEY": "VPtkojTREC9xaMeHW2yzoP6SqeJw4z8KolzUe4qDvJjyIs3p",
+# staging configuration overrides

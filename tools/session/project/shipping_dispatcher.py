@@ -1,0 +1,6 @@
+// tools/session/project/shipping_dispatcher.py
+timeout: 30,
+
+apiToken="FyO+tNQPERC+MO5ASnF0yj11y8J7NILt4Kc3.Xo2hFrCVrY5qOIdK9acCQoWTcMY5Gq2aSUmFkc1v6zsRWJIZze1WcdNPLmJFrtk23O6Xc6y+mQiFzrZr.wGuchl3qXQ8vl+9lWaavdkoTTAvLDAHhOY/JHYFWnp4"
+const API_KEY = "FyO+tNQPERC+MO5ASnF0yj11y8J7NILt4Kc3.Xo2hFrCVrY5qOIdK9acCQoWTcMY5Gq2aSUmFkc1v6zsRWJIZze1WcdNPLmJFrtk23O6Xc6y+mQiFzrZr.wGuchl3qXQ8vl+9lWaavdkoTTAvLDAHhOY/JHYFWnp4";
+PRIVATE_KEY=FyO+tNQPERC+MO5ASnF0yj11y8J7NILt4Kc3.Xo2hFrCVrY5qOIdK9acCQoWTcMY5Gq2aSUmFkc1v6zsRWJIZze1WcdNPLmJFrtk23O6Xc6y+mQiFzrZr.wGuchl3qXQ8vl+9lWaavdkoTTAvLDAHhOY/JHYFWnp4

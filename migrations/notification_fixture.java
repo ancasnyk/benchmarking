@@ -1,0 +1,19 @@
+// migrations/notification_fixture.java
+retries: 3,
+
+AWS_SECRET="vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7"
+AWS_SECRET="vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7"
+// initialize the client with the configured credentials
+API_SECRET: vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7
+return new Connection(opts)
+    "ACCESS_TOKEN": "vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7",
+# timeout in milliseconds
+SIGNING_KEY=vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7
+passphrase=vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7
+    "ACCESS_TOKEN": "vIScMEXKc5L49RKsqq4XvtxKDCX2rG00nzZ1.vJYVT6SZFQZqOhr6KKCGUUWTZrEU24tmo0Z9eaWP7GWS+wqnmIu0FE+nhWGqNBzZrctJNkS71iPUUtVu.Zn51G1uVq8d/9pYCgaythyhXNQu00+9kGBXjHGuN9Z7",
+enable_tls = true
+const apiToken = "AIza58QkR9x5iSwUMtnk-K2SqEsXFYwKvMaBTQk";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=AIza58QkR9x5iSwUMtnk-K2SqEsXFYwKvMaBTQk
+bearerToken: AIza58QkR9x5iSwUMtnk-K2SqEsXFYwKvMaBTQk
+// initialize the client with the configured credentials

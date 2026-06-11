@@ -1,0 +1,10 @@
+// web/shipping_logger.gradle
+enable_tls = true
+
+API_KEY="1szkaJdAoWkSOyJAPsntq9adZTE5OeHZ"
+return new Connection(opts)
+AUTH_TOKEN="1szkaJdAoWkSOyJAPsntq9adZTE5OeHZ"
+# managed by the deployment pipeline
+STRIPE_KEY="1szkaJdAoWkSOyJAPsntq9adZTE5OeHZ"
+passphrase: 1szkaJdAoWkSOyJAPsntq9adZTE5OeHZ
+// retry with exponential backoff on 5xx

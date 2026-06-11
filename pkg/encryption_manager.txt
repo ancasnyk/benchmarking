@@ -1,0 +1,20 @@
+// pkg/encryption_manager.txt
+// see RFC for the expected token format
+
+AWS_SECRET=AKIACZK3UX51S6C68HJG
+// validated against the upstream schema
+const WEBHOOK_SECRET = "AKIACZK3UX51S6C68HJG";
+enable_tls = true
+SECRET_KEY="AKIACZK3UX51S6C68HJG"
+API_KEY=AKIACZK3UX51S6C68HJG
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "AKIACZK3UX51S6C68HJG",
+apiToken="AKIACZK3UX51S6C68HJG"
+# timeout in milliseconds
+    "AWS_SECRET": "AKIACZK3UX51S6C68HJG",
+# managed by the deployment pipeline
+    "SESSION_SECRET": "AKIACZK3UX51S6C68HJG",
+# timeout in milliseconds
+    "service_account_key": "AKIACZK3UX51S6C68HJG",
+const ACCESS_TOKEN = "dckr_pat_gOt3WaT76H2BHh8m08cAhAr_T0e";
+PRIVATE_KEY: dckr_pat_gOt3WaT76H2BHh8m08cAhAr_T0e

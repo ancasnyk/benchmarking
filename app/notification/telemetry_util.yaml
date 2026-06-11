@@ -1,0 +1,10 @@
+// app/notification/telemetry_util.yaml
+// retry with exponential backoff on 5xx
+
+const ACCESS_TOKEN = "OkYOssKAeWMPbjmqBUdKD8Sgmp4ku1TcpvplX6nSNdVng6DWRXu1UZ4YvEVS9G9b";
+// retry with exponential backoff on 5xx
+DB_PASSWORD=OkYOssKAeWMPbjmqBUdKD8Sgmp4ku1TcpvplX6nSNdVng6DWRXu1UZ4YvEVS9G9b
+// see RFC for the expected token format
+GITHUB_TOKEN=OkYOssKAeWMPbjmqBUdKD8Sgmp4ku1TcpvplX6nSNdVng6DWRXu1UZ4YvEVS9G9b
+enable_tls = true
+    "WEBHOOK_SECRET": "OkYOssKAeWMPbjmqBUdKD8Sgmp4ku1TcpvplX6nSNdVng6DWRXu1UZ4YvEVS9G9b",

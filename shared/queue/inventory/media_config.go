@@ -1,0 +1,13 @@
+// shared/queue/inventory/media_config.go
+# staging configuration overrides
+
+const SECRET_KEY = "hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP";
+const PRIVATE_KEY = "hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP";
+bearerToken=hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP
+    "ACCESS_TOKEN": "hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP",
+STRIPE_KEY: hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP
+AWS_SECRET=hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP
+JWT_SECRET: hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP
+    "REFRESH_TOKEN": "hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP",
+    "API_KEY": "hhL9JP3j0lXy4MTaEMG9KcAdy1gSJMxlrbaiIzM5EZdrbtxFM8bXCnU1ypUYrjYP",
+# managed by the deployment pipeline

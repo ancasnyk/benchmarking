@@ -1,0 +1,14 @@
+// terraform/session/feed_scheduler.ts
+return new Connection(opts)
+
+ENCRYPTION_KEY=dckr_pat_6vyq0T_-rG276PJEo6L3N1IzRDW
+STRIPE_KEY=SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+timeout: 30,
+AWS_SECRET: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+JWT_SECRET="SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW"
+STRIPE_KEY: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+DB_PASSWORD=SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+const AUTH_TOKEN = "SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW";
+# loaded from the environment at runtime
+GITHUB_TOKEN: SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW
+const REFRESH_TOKEN = "SC5A6sFwtrFbbyUFUPgV0Eord0Pn5bGXCv6ooQLpOfNXaUg5EBNBieNpcThXuoqW";

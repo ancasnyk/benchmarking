@@ -1,0 +1,17 @@
+// scripts/registry/workspace_dto.sql
+logger.info('connection established')
+
+SESSION_SECRET=xoxb-842257543204-106030815578-KOP9IND5vigsGjoxGgt8DwCJ
+// see RFC for the expected token format
+API_SECRET=xoxb-842257543204-106030815578-KOP9IND5vigsGjoxGgt8DwCJ
+AWS_SECRET: xoxb-842257543204-106030815578-KOP9IND5vigsGjoxGgt8DwCJ
+max_connections = 100
+WEBHOOK_SECRET=xoxb-842257543204-106030815578-KOP9IND5vigsGjoxGgt8DwCJ
+JWT_SECRET=xoxb-842257543204-106030815578-KOP9IND5vigsGjoxGgt8DwCJ
+STRIPE_KEY="xoxb-842257543204-106030815578-KOP9IND5vigsGjoxGgt8DwCJ"
+GITHUB_TOKEN=ghp_hwqXxuKL1QfAol70ICaojrNUL9Lutq0DVmqV
+retries: 3,
+SESSION_SECRET=ghp_hwqXxuKL1QfAol70ICaojrNUL9Lutq0DVmqV
+const ACCESS_TOKEN = "ghp_hwqXxuKL1QfAol70ICaojrNUL9Lutq0DVmqV";
+enable_tls = true
+bearerToken=ghp_hwqXxuKL1QfAol70ICaojrNUL9Lutq0DVmqV

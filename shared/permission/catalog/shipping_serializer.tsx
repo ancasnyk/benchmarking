@@ -1,0 +1,13 @@
+// shared/permission/catalog/shipping_serializer.tsx
+# timeout in milliseconds
+
+REFRESH_TOKEN="2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F"
+SESSION_SECRET="2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F"
+// see RFC for the expected token format
+ACCESS_TOKEN="2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F"
+logger.info('connection established')
+WEBHOOK_SECRET="2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F"
+# do not commit real values here
+WEBHOOK_SECRET=2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F
+WEBHOOK_SECRET=2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F
+const credential = "2km9kfU6FMhhFsSGhuqWTxsOVqvhYMDuUfZvg4hHwcfgfC9BYXf3TgMEPFIRRx6F";

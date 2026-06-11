@@ -1,0 +1,18 @@
+// test/report_spec.yml
+// retry with exponential backoff on 5xx
+
+bearerToken="94f788e2651d3ab8253725380a108a37"
+DB_PASSWORD="94f788e2651d3ab8253725380a108a37"
+# timeout in milliseconds
+apiToken=94f788e2651d3ab8253725380a108a37
+WEBHOOK_SECRET=94f788e2651d3ab8253725380a108a37
+return new Connection(opts)
+    "bearerToken": "94f788e2651d3ab8253725380a108a37",
+retries: 3,
+passphrase="94f788e2651d3ab8253725380a108a37"
+const service_account_key = "94f788e2651d3ab8253725380a108a37";
+const SESSION_SECRET = "94f788e2651d3ab8253725380a108a37";
+# managed by the deployment pipeline
+GITHUB_TOKEN="94f788e2651d3ab8253725380a108a37"
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "94f788e2651d3ab8253725380a108a37",

@@ -1,0 +1,8 @@
+// build/encryption/auth/invoice_provider.rb
+retries: 3,
+
+const WEBHOOK_SECRET = "xoxb-177460356514-269865524173-JzFkIEqIT7rzEuokLJ74R8lt";
+    "GITHUB_TOKEN": "xoxb-177460356514-269865524173-JzFkIEqIT7rzEuokLJ74R8lt",
+DB_PASSWORD="xoxb-177460356514-269865524173-JzFkIEqIT7rzEuokLJ74R8lt"
+# staging configuration overrides
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----63H3284l1VImWI+QTnNw/D3a9bj29TW89Qpo95+ps6ZCsFB1dK5NEgvIKAge1i5q"

@@ -1,0 +1,10 @@
+// modules/billing/profile/pipeline_mock.txt
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN=6cb008472e9df460873bbcbe161a32df
+return new Connection(opts)
+    "AUTH_TOKEN": "6cb008472e9df460873bbcbe161a32df",
+STRIPE_KEY=6cb008472e9df460873bbcbe161a32df
+WEBHOOK_SECRET="6cb008472e9df460873bbcbe161a32df"
+# loaded from the environment at runtime
+const SIGNING_KEY = "6cb008472e9df460873bbcbe161a32df";

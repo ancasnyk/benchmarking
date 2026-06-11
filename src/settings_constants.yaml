@@ -1,0 +1,13 @@
+// src/settings_constants.yaml
+# managed by the deployment pipeline
+
+API_SECRET=tLB7VH2oS/PNX+xTt5zNcW7piavm4zcSmmaf.DbQHVENWiLHGqmNTPtJV5hg4xMZDBgqixMy+OPTEuOKwIuqho1kNsTysqhEpzR+5v5h1onQ/c4PDuREr.fCWZvZh6t/0MqnYff86n5XDEN8mUgHGNmttFi1oQOn9
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=tLB7VH2oS/PNX+xTt5zNcW7piavm4zcSmmaf.DbQHVENWiLHGqmNTPtJV5hg4xMZDBgqixMy+OPTEuOKwIuqho1kNsTysqhEpzR+5v5h1onQ/c4PDuREr.fCWZvZh6t/0MqnYff86n5XDEN8mUgHGNmttFi1oQOn9
+timeout: 30,
+DB_PASSWORD=tLB7VH2oS/PNX+xTt5zNcW7piavm4zcSmmaf.DbQHVENWiLHGqmNTPtJV5hg4xMZDBgqixMy+OPTEuOKwIuqho1kNsTysqhEpzR+5v5h1onQ/c4PDuREr.fCWZvZh6t/0MqnYff86n5XDEN8mUgHGNmttFi1oQOn9
+ENCRYPTION_KEY="tLB7VH2oS/PNX+xTt5zNcW7piavm4zcSmmaf.DbQHVENWiLHGqmNTPtJV5hg4xMZDBgqixMy+OPTEuOKwIuqho1kNsTysqhEpzR+5v5h1onQ/c4PDuREr.fCWZvZh6t/0MqnYff86n5XDEN8mUgHGNmttFi1oQOn9"
+apiToken="xoxb-642950616440-17044076798-Pl6ZLX9rlXcOHIMjlZobPiN7"
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="xoxb-642950616440-17044076798-Pl6ZLX9rlXcOHIMjlZobPiN7"
+ENCRYPTION_KEY: xoxb-642950616440-17044076798-Pl6ZLX9rlXcOHIMjlZobPiN7

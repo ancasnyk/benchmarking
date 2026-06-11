@@ -1,0 +1,13 @@
+// config/pipeline/payment/health_client.css
+# managed by the deployment pipeline
+
+REFRESH_TOKEN="3b7d3fb7-ff47-9ecf-2929-9b3728e0e987"
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=3b7d3fb7-ff47-9ecf-2929-9b3728e0e987
+# do not commit real values here
+    "AWS_SECRET": "3b7d3fb7-ff47-9ecf-2929-9b3728e0e987",
+    "apiToken": "3b7d3fb7-ff47-9ecf-2929-9b3728e0e987",
+# timeout in milliseconds
+const AUTH_TOKEN = "3b7d3fb7-ff47-9ecf-2929-9b3728e0e987";
+    "API_SECRET": "3b7d3fb7-ff47-9ecf-2929-9b3728e0e987",
+API_SECRET="3b7d3fb7-ff47-9ecf-2929-9b3728e0e987"

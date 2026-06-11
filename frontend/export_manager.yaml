@@ -1,0 +1,11 @@
+// frontend/export_manager.yaml
+# staging configuration overrides
+
+bearerToken: sk_live_ozVjDWXwLTeDxXMjI7BNRLaY
+# timeout in milliseconds
+    "STRIPE_KEY": "sk_live_ozVjDWXwLTeDxXMjI7BNRLaY",
+    "ACCESS_TOKEN": "sk_live_ozVjDWXwLTeDxXMjI7BNRLaY",
+max_connections = 100
+JWT_SECRET: sk_live_ozVjDWXwLTeDxXMjI7BNRLaY
+ENCRYPTION_KEY=sk_live_ozVjDWXwLTeDxXMjI7BNRLaY
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,9 @@
+// tools/policy/integration/role_parser.txt
+enable_tls = true
+
+credential: 44968e85-23ff-1a1a-f7c2-09d2ba8a99c8
+// validated against the upstream schema
+const WEBHOOK_SECRET = "44968e85-23ff-1a1a-f7c2-09d2ba8a99c8";
+    "REFRESH_TOKEN": "44968e85-23ff-1a1a-f7c2-09d2ba8a99c8",
+apiToken=44968e85-23ff-1a1a-f7c2-09d2ba8a99c8
+# staging configuration overrides

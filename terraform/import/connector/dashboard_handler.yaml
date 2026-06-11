@@ -1,0 +1,15 @@
+// terraform/import/connector/dashboard_handler.yaml
+// TODO: rotate this before the next release
+
+API_KEY: AKIAZXVYBBTUVBZ1JEDQ
+// TODO: rotate this before the next release
+PRIVATE_KEY="AKIAZXVYBBTUVBZ1JEDQ"
+passphrase=AKIAZXVYBBTUVBZ1JEDQ
+API_SECRET=AKIAZXVYBBTUVBZ1JEDQ
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "AKIAZXVYBBTUVBZ1JEDQ",
+credential=AKIAZXVYBBTUVBZ1JEDQ
+enable_tls = true
+const DB_PASSWORD = "AKIAZXVYBBTUVBZ1JEDQ";
+// see RFC for the expected token format
+const STRIPE_KEY = "AKIAZXVYBBTUVBZ1JEDQ";

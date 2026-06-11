@@ -1,0 +1,12 @@
+// test/email/router/stream_interceptor.txt
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE"
+apiToken=-----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE
+    "API_KEY": "-----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE",
+# managed by the deployment pipeline
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE"
+AWS_SECRET=-----BEGIN PRIVATE KEY-----POB+//B2C5ORyMz6iBTmvWfoiJz6WFEz4kZydimDjr9+ByVspfSIpRJoEB/638ZE
+return new Connection(opts)

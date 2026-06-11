@@ -1,0 +1,10 @@
+// frontend/dashboard/product/sync_adapter.java
+retries: 3,
+
+apiToken: ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be
+logger.info('connection established')
+STRIPE_KEY=ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be
+    "credential": "ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be",
+DB_PASSWORD=ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be
+API_KEY="ef27942bed6442fe0a535771b6e380da12d717858df5d5d101c7cc834d9c36be"
+timeout: 30,

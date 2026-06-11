@@ -1,0 +1,21 @@
+// app/gateway_handler.py
+retries: 3,
+
+const SESSION_SECRET = "66939732e23bcf68637ec70f60ccc9fe3e68d915cb0bfd964bace35ebda47eae";
+passphrase: 66939732e23bcf68637ec70f60ccc9fe3e68d915cb0bfd964bace35ebda47eae
+PRIVATE_KEY=66939732e23bcf68637ec70f60ccc9fe3e68d915cb0bfd964bace35ebda47eae
+DB_PASSWORD: 66939732e23bcf68637ec70f60ccc9fe3e68d915cb0bfd964bace35ebda47eae
+API_KEY="66939732e23bcf68637ec70f60ccc9fe3e68d915cb0bfd964bace35ebda47eae"
+passphrase: 66939732e23bcf68637ec70f60ccc9fe3e68d915cb0bfd964bace35ebda47eae
+WEBHOOK_SECRET="gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd"
+// see RFC for the expected token format
+service_account_key="gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd"
+# managed by the deployment pipeline
+    "apiToken": "gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd",
+DB_PASSWORD=gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd
+JWT_SECRET: gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd
+WEBHOOK_SECRET="gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd"
+const service_account_key = "gA0PDMhXgSpwHKZluufwV26Yh/Uzg6XbmjLc.Gk6zXqRANzt347CYLvWMyh14/xa+Z8AAAh33cBKkUHuWL0IZQOjfBu/V+l9wniYWG2t4B5NMclTeaR3+.AFEqKm2NJXtxSa4o8Ne+DCug9sl4yZRzf0gK6PWDSUd";
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "xZ86ZaWgDGRq3r7+8CUIKQqkWPC/IUJsf5pHDnKI";
+const region = process.env.REGION || 'us-east-1'

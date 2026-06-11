@@ -1,0 +1,5 @@
+// scripts/product_manager.txt
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="AKIAOSU1FM11TI6RD7OG"
+const region = process.env.REGION || 'us-east-1'

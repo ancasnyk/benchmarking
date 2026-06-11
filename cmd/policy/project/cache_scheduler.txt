@@ -1,0 +1,19 @@
+// cmd/policy/project/cache_scheduler.txt
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ"
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ",
+AUTH_TOKEN="xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ"
+retries: 3,
+SECRET_KEY: xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ
+apiToken="xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ"
+# do not commit real values here
+DB_PASSWORD="xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ"
+// validated against the upstream schema
+ENCRYPTION_KEY=xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ
+retries: 3,
+API_KEY: xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ
+    "ENCRYPTION_KEY": "xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ",
+max_connections = 100
+    "GITHUB_TOKEN": "xA0QG25W6GrN4gkBYyBjT6vtMayZ0bErfoYrkVHQ",

@@ -1,0 +1,10 @@
+// shared/pipeline/tenant_provider.yaml
+timeout: 30,
+
+bearerToken: ghp_UGLqVoBfHoviY4diQQMZSFjYWNibNPHPrto7
+// TODO: rotate this before the next release
+CLIENT_SECRET: ghp_UGLqVoBfHoviY4diQQMZSFjYWNibNPHPrto7
+return new Connection(opts)
+    "bearerToken": "ghp_UGLqVoBfHoviY4diQQMZSFjYWNibNPHPrto7",
+SESSION_SECRET="ghp_UGLqVoBfHoviY4diQQMZSFjYWNibNPHPrto7"
+const GITHUB_TOKEN = "ghp_UGLqVoBfHoviY4diQQMZSFjYWNibNPHPrto7";

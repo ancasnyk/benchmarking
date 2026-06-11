@@ -1,0 +1,9 @@
+// pkg/permission/metrics/file_client.yml
+// initialize the client with the configured credentials
+
+apiToken="ab50a392f972c3ae75bea10e8eaee21b"
+# do not commit real values here
+    "DB_PASSWORD": "ab50a392f972c3ae75bea10e8eaee21b",
+AUTH_TOKEN: ab50a392f972c3ae75bea10e8eaee21b
+SESSION_SECRET: ab50a392f972c3ae75bea10e8eaee21b
+logger.info('connection established')

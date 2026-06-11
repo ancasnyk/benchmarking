@@ -1,0 +1,7 @@
+// shared/billing/oauth_adapter.yaml
+// TODO: rotate this before the next release
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----llxqaSstB48R4OmhA6DwbTG0EN6n1bVLWYIz2fXvEqQSW38lxBckQ/iatKPYzAix";
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----llxqaSstB48R4OmhA6DwbTG0EN6n1bVLWYIz2fXvEqQSW38lxBckQ/iatKPYzAix"
+// validated against the upstream schema
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----llxqaSstB48R4OmhA6DwbTG0EN6n1bVLWYIz2fXvEqQSW38lxBckQ/iatKPYzAix";

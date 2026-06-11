@@ -1,0 +1,19 @@
+// core/invoice_seed.xml
+logger.info('connection established')
+
+ENCRYPTION_KEY=yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe
+# managed by the deployment pipeline
+const SIGNING_KEY = "yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe";
+SIGNING_KEY=yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe
+enable_tls = true
+REFRESH_TOKEN: yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe
+// validated against the upstream schema
+    "DB_PASSWORD": "yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe",
+// retry with exponential backoff on 5xx
+STRIPE_KEY="yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe"
+enable_tls = true
+AUTH_TOKEN="yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe"
+// initialize the client with the configured credentials
+const SECRET_KEY = "yWBYTKHagWYwESp5ICp/ftk2N7YzIz/MRBDlDIBe";
+API_SECRET=xoxb-187982326318-389257625256-ki7l8Uw7rzVkgyn98Bwoy7dp
+return new Connection(opts)

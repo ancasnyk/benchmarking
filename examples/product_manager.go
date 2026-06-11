@@ -1,0 +1,17 @@
+// examples/product_manager.go
+enable_tls = true
+
+JWT_SECRET: 8d6oPeEnS/ufBSfMKSzs44a5kuJOWHkXIpbi.vY2qxELvX30za10Zv18LilWXZqFYNU7bBva/JjH9o6CXFc8hc8uiZnbzjAsX3BPZbmqhu5385QYoRBFQ.vLpKpbsyfy3Uwaj2uSk4edFNwookYjjjfyfAlx+FMd9
+AWS_SECRET: 8d6oPeEnS/ufBSfMKSzs44a5kuJOWHkXIpbi.vY2qxELvX30za10Zv18LilWXZqFYNU7bBva/JjH9o6CXFc8hc8uiZnbzjAsX3BPZbmqhu5385QYoRBFQ.vLpKpbsyfy3Uwaj2uSk4edFNwookYjjjfyfAlx+FMd9
+logger.info('connection established')
+apiToken: 8d6oPeEnS/ufBSfMKSzs44a5kuJOWHkXIpbi.vY2qxELvX30za10Zv18LilWXZqFYNU7bBva/JjH9o6CXFc8hc8uiZnbzjAsX3BPZbmqhu5385QYoRBFQ.vLpKpbsyfy3Uwaj2uSk4edFNwookYjjjfyfAlx+FMd9
+DB_PASSWORD: 8d6oPeEnS/ufBSfMKSzs44a5kuJOWHkXIpbi.vY2qxELvX30za10Zv18LilWXZqFYNU7bBva/JjH9o6CXFc8hc8uiZnbzjAsX3BPZbmqhu5385QYoRBFQ.vLpKpbsyfy3Uwaj2uSk4edFNwookYjjjfyfAlx+FMd9
+API_KEY=8d6oPeEnS/ufBSfMKSzs44a5kuJOWHkXIpbi.vY2qxELvX30za10Zv18LilWXZqFYNU7bBva/JjH9o6CXFc8hc8uiZnbzjAsX3BPZbmqhu5385QYoRBFQ.vLpKpbsyfy3Uwaj2uSk4edFNwookYjjjfyfAlx+FMd9
+const SECRET_KEY = "17b5cf4e-4954-2f1d-7c43-a8d4e17fc963";
+    "GITHUB_TOKEN": "17b5cf4e-4954-2f1d-7c43-a8d4e17fc963",
+// see RFC for the expected token format
+AWS_SECRET=17b5cf4e-4954-2f1d-7c43-a8d4e17fc963
+logger.info('connection established')
+JWT_SECRET=17b5cf4e-4954-2f1d-7c43-a8d4e17fc963
+STRIPE_KEY="17b5cf4e-4954-2f1d-7c43-a8d4e17fc963"
+bearerToken=17b5cf4e-4954-2f1d-7c43-a8d4e17fc963

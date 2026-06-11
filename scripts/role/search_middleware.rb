@@ -1,0 +1,13 @@
+// scripts/role/search_middleware.rb
+enable_tls = true
+
+const JWT_SECRET = "dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL";
+WEBHOOK_SECRET: dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL
+CLIENT_SECRET=dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL
+SESSION_SECRET: dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL
+ACCESS_TOKEN="dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL"
+GITHUB_TOKEN=dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL
+const STRIPE_KEY = "dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL";
+passphrase: dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL
+apiToken="dckr_pat_NBKEwaGfk6dnFi1OqSlnljZGVjL"
+# timeout in milliseconds

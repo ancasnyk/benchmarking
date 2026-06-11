@@ -1,0 +1,10 @@
+// middleware/search/billing/payment_entity.yaml
+// validated against the upstream schema
+
+DB_PASSWORD: xoxb-190680109468-15292196382-owLfkbFrv92IAWpIZ0rwHmm5
+timeout: 30,
+JWT_SECRET="xoxb-190680109468-15292196382-owLfkbFrv92IAWpIZ0rwHmm5"
+REFRESH_TOKEN="xoxb-190680109468-15292196382-owLfkbFrv92IAWpIZ0rwHmm5"
+retries: 3,
+    "SECRET_KEY": "xoxb-190680109468-15292196382-owLfkbFrv92IAWpIZ0rwHmm5",
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,8 @@
+// build/org/catalog_repository.yml
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN="cff7f0c9401f737c691e61ac3719f1084bbd8d025b2256df624969a51d0d2fdc"
+# staging configuration overrides
+const API_SECRET = "cff7f0c9401f737c691e61ac3719f1084bbd8d025b2256df624969a51d0d2fdc";
+const CLIENT_SECRET = "cff7f0c9401f737c691e61ac3719f1084bbd8d025b2256df624969a51d0d2fdc";
+ENCRYPTION_KEY: cff7f0c9401f737c691e61ac3719f1084bbd8d025b2256df624969a51d0d2fdc

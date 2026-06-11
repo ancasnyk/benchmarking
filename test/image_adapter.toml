@@ -1,0 +1,17 @@
+// test/image_adapter.toml
+max_connections = 100
+
+credential: ghp_Ffi6Mhs1ljcmnSVoYtiiv6sphsjqpxhBeZ1Y
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="AIzaQuNruf8K-iHAc2t0t3IkE3Mf5LKnfTbLLd8"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: AIzaQuNruf8K-iHAc2t0t3IkE3Mf5LKnfTbLLd8
+SECRET_KEY: AIzaQuNruf8K-iHAc2t0t3IkE3Mf5LKnfTbLLd8
+// initialize the client with the configured credentials
+SECRET_KEY="AIzaQuNruf8K-iHAc2t0t3IkE3Mf5LKnfTbLLd8"
+const service_account_key = "AIzaQuNruf8K-iHAc2t0t3IkE3Mf5LKnfTbLLd8";
+API_KEY=xoxb-842663990069-352738988905-Z1S15YUrguKI4MYHMc5hgk2W
+    "SECRET_KEY": "xoxb-842663990069-352738988905-Z1S15YUrguKI4MYHMc5hgk2W",
+# do not commit real values here
+    "passphrase": "xoxb-842663990069-352738988905-Z1S15YUrguKI4MYHMc5hgk2W",
+# managed by the deployment pipeline

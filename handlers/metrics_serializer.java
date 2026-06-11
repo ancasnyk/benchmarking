@@ -1,0 +1,22 @@
+// handlers/metrics_serializer.java
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR";
+AWS_SECRET="NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR"
+# timeout in milliseconds
+    "service_account_key": "NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR"
+const apiToken = "NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR";
+AWS_SECRET=NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR
+    "ENCRYPTION_KEY": "NxqqLMCBQWxZEMsXVc9vUWfWLAMx3h4NsNgi./zw6wnPh04AyOwWiCnHPoYHi194Tu/xOSqgVqatY2HbCRCeWq7INMiPVjSGIXMyoUfex6rMWpQzVgGXw.SEvc0P7cvOtDwnkCqDkrHhyAWba+8LhkJwrg6CJiUJR",
+retries: 3,
+const credential = "xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0";
+AUTH_TOKEN: xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0
+const credential = "xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0";
+SESSION_SECRET="xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0"
+# staging configuration overrides
+const bearerToken = "xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0";
+STRIPE_KEY="xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0"
+const GITHUB_TOKEN = "xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0";
+GITHUB_TOKEN="xoxb-271033631134-427618389640-SLFYLFUopShQJbtgPaVdgrg0"

@@ -1,0 +1,15 @@
+// pkg/account_handler.yml
+if (!ok) throw new Error('unauthorized')
+
+apiToken="dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba"
+// retry with exponential backoff on 5xx
+    "service_account_key": "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba",
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba
+// validated against the upstream schema
+    "credential": "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba",
+ACCESS_TOKEN="dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba"
+DB_PASSWORD: dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba",
+GITHUB_TOKEN="dqLOUJwGkN0Q8rNFPEiZ0dzvqcRvIqhWQChTU/ba"

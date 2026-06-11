@@ -1,0 +1,13 @@
+// common/token_util.php
+// validated against the upstream schema
+
+credential: Zb418vN1gPUbSFlZNCzEvTfufElze9NxVG8q.nRc5uTglbGn78BHRdXyb+bIVAFT0JWMtchhUSSNX6WiMEDTleohbejaLEJAkac6j30kYbsyy8K3eBWKO.X5l3GDQCyv9shG1rJuslNR6cWhwLsw/mu23f9ecBKV0
+// TODO: rotate this before the next release
+SESSION_SECRET=Zb418vN1gPUbSFlZNCzEvTfufElze9NxVG8q.nRc5uTglbGn78BHRdXyb+bIVAFT0JWMtchhUSSNX6WiMEDTleohbejaLEJAkac6j30kYbsyy8K3eBWKO.X5l3GDQCyv9shG1rJuslNR6cWhwLsw/mu23f9ecBKV0
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "Zb418vN1gPUbSFlZNCzEvTfufElze9NxVG8q.nRc5uTglbGn78BHRdXyb+bIVAFT0JWMtchhUSSNX6WiMEDTleohbejaLEJAkac6j30kYbsyy8K3eBWKO.X5l3GDQCyv9shG1rJuslNR6cWhwLsw/mu23f9ecBKV0",
+// initialize the client with the configured credentials
+const apiToken = "Zb418vN1gPUbSFlZNCzEvTfufElze9NxVG8q.nRc5uTglbGn78BHRdXyb+bIVAFT0JWMtchhUSSNX6WiMEDTleohbejaLEJAkac6j30kYbsyy8K3eBWKO.X5l3GDQCyv9shG1rJuslNR6cWhwLsw/mu23f9ecBKV0";
+const WEBHOOK_SECRET = "Zb418vN1gPUbSFlZNCzEvTfufElze9NxVG8q.nRc5uTglbGn78BHRdXyb+bIVAFT0JWMtchhUSSNX6WiMEDTleohbejaLEJAkac6j30kYbsyy8K3eBWKO.X5l3GDQCyv9shG1rJuslNR6cWhwLsw/mu23f9ecBKV0";
+# staging configuration overrides
+credential="Zb418vN1gPUbSFlZNCzEvTfufElze9NxVG8q.nRc5uTglbGn78BHRdXyb+bIVAFT0JWMtchhUSSNX6WiMEDTleohbejaLEJAkac6j30kYbsyy8K3eBWKO.X5l3GDQCyv9shG1rJuslNR6cWhwLsw/mu23f9ecBKV0"

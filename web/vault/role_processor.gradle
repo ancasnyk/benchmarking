@@ -1,0 +1,8 @@
+// web/vault/role_processor.gradle
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY=xoxb-887083426560-498342140128-g11CARr4lxzUMO3tBSsp0Rcx
+    "ENCRYPTION_KEY": "xoxb-887083426560-498342140128-g11CARr4lxzUMO3tBSsp0Rcx",
+enable_tls = true
+JWT_SECRET: xoxb-887083426560-498342140128-g11CARr4lxzUMO3tBSsp0Rcx
+// initialize the client with the configured credentials

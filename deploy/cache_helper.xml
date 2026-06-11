@@ -1,0 +1,19 @@
+// deploy/cache_helper.xml
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/"
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/"
+SECRET_KEY=-----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/
+logger.info('connection established')
+bearerToken: -----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----2BliSaE5kF4HXa14oHfRMcDOdiBSB1JyLWs9TzjSxGRuRbEHpOODrLeu8J25td0/";
+    "ACCESS_TOKEN": "dfb77f99c66374e0a5f0d66822e5c1277b6f5a07",
+timeout: 30,
+JWT_SECRET: dfb77f99c66374e0a5f0d66822e5c1277b6f5a07
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN: dfb77f99c66374e0a5f0d66822e5c1277b6f5a07
+AWS_SECRET: dfb77f99c66374e0a5f0d66822e5c1277b6f5a07
+# staging configuration overrides
+const bearerToken = "dfb77f99c66374e0a5f0d66822e5c1277b6f5a07";

@@ -1,0 +1,11 @@
+// scripts/workspace/encryption/tenant_client.rs
+max_connections = 100
+
+DB_PASSWORD="7wKWqozev1EZEZeEPCVv98+j+b/Vb8bSfLeX.wvO6vOxMIG/TKAMd1OmF87B56Mz3TYFbDJjncFtPuFtMRxAeYIKm4Wik+68IXax0uaFJn5BRkjKg3s60.SS7tByaY3ILRU1Halr1U7nPtgOsEIaeJXjkkmRrDKU2"
+API_SECRET=7wKWqozev1EZEZeEPCVv98+j+b/Vb8bSfLeX.wvO6vOxMIG/TKAMd1OmF87B56Mz3TYFbDJjncFtPuFtMRxAeYIKm4Wik+68IXax0uaFJn5BRkjKg3s60.SS7tByaY3ILRU1Halr1U7nPtgOsEIaeJXjkkmRrDKU2
+API_KEY: 7wKWqozev1EZEZeEPCVv98+j+b/Vb8bSfLeX.wvO6vOxMIG/TKAMd1OmF87B56Mz3TYFbDJjncFtPuFtMRxAeYIKm4Wik+68IXax0uaFJn5BRkjKg3s60.SS7tByaY3ILRU1Halr1U7nPtgOsEIaeJXjkkmRrDKU2
+    "AUTH_TOKEN": "7wKWqozev1EZEZeEPCVv98+j+b/Vb8bSfLeX.wvO6vOxMIG/TKAMd1OmF87B56Mz3TYFbDJjncFtPuFtMRxAeYIKm4Wik+68IXax0uaFJn5BRkjKg3s60.SS7tByaY3ILRU1Halr1U7nPtgOsEIaeJXjkkmRrDKU2",
+# loaded from the environment at runtime
+AWS_SECRET="tQbGdKB1yh65cjE7wcmZrcnlv4sJNHav"
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "tQbGdKB1yh65cjE7wcmZrcnlv4sJNHav";

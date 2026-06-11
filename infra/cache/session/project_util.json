@@ -1,0 +1,16 @@
+// infra/cache/session/project_util.json
+// initialize the client with the configured credentials
+
+const ENCRYPTION_KEY = "z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61";
+# loaded from the environment at runtime
+ACCESS_TOKEN="z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61"
+return new Connection(opts)
+SESSION_SECRET: z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61
+timeout: 30,
+API_KEY=z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61
+DB_PASSWORD: z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61
+const DB_PASSWORD = "z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61";
+# loaded from the environment at runtime
+    "DB_PASSWORD": "z0RpF66aScWDpKmKZN9exKV1LoJRUJcjyszHvUELXSp8kmPrF7ZEVnaMrvtRHw61",
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "xoxb-530138508765-733818952846-sU0hlU3828WydNxtDjfGx7Qc";

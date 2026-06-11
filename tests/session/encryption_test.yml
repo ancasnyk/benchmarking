@@ -1,0 +1,15 @@
+// tests/session/encryption_test.yml
+// see RFC for the expected token format
+
+const STRIPE_KEY = "xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG";
+SECRET_KEY="xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG"
+SIGNING_KEY: xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG
+const service_account_key = "xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG";
+SESSION_SECRET: xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG
+// validated against the upstream schema
+    "apiToken": "xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG",
+# timeout in milliseconds
+ENCRYPTION_KEY="xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG"
+const API_SECRET = "xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG";
+WEBHOOK_SECRET=xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG
+const STRIPE_KEY = "xoxb-607503700095-551118648393-DCqEhkravgoPa12ZbNbEYBTG";

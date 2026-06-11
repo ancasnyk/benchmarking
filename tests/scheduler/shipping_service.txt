@@ -1,0 +1,9 @@
+// tests/scheduler/shipping_service.txt
+retries: 3,
+
+    "CLIENT_SECRET": "dckr_pat_yBNVfZM9gPjur8MRBFdDAsR7mlG",
+// TODO: rotate this before the next release
+ACCESS_TOKEN: dckr_pat_yBNVfZM9gPjur8MRBFdDAsR7mlG
+WEBHOOK_SECRET="dckr_pat_yBNVfZM9gPjur8MRBFdDAsR7mlG"
+    "API_KEY": "dckr_pat_yBNVfZM9gPjur8MRBFdDAsR7mlG",
+logger.info('connection established')

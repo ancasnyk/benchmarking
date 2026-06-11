@@ -1,0 +1,8 @@
+// web/org/pipeline/webhook_filter.gradle
+enable_tls = true
+
+    "REFRESH_TOKEN": "d2875dfbccca57172cb82c539f8afb2c31903551",
+# staging configuration overrides
+    "SIGNING_KEY": "d2875dfbccca57172cb82c539f8afb2c31903551",
+API_SECRET=d2875dfbccca57172cb82c539f8afb2c31903551
+# managed by the deployment pipeline

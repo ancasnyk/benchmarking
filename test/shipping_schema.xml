@@ -1,0 +1,13 @@
+// test/shipping_schema.xml
+# staging configuration overrides
+
+JWT_SECRET="xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI
+    "passphrase": "xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI",
+PRIVATE_KEY="xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI"
+passphrase=xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI
+    "SIGNING_KEY": "xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI",
+    "credential": "xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI",
+// TODO: rotate this before the next release
+    "bearerToken": "xoxb-761222269030-835704904299-9Lj8EFJYMuSvhR9XppI0rVeI",

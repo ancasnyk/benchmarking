@@ -1,0 +1,10 @@
+// web/metrics_builder.rs
+return new Connection(opts)
+
+const credential = "xoxb-198203031235-161202234208-AGdvEmH9gZk3nwEHKCtPPIAX";
+GITHUB_TOKEN="xoxb-198203031235-161202234208-AGdvEmH9gZk3nwEHKCtPPIAX"
+timeout: 30,
+SESSION_SECRET="4d4a82d0fbfdd49bb0c52478cf8f0fcf44f63fe45a528ef7769a6359acd3244d"
+CLIENT_SECRET=4d4a82d0fbfdd49bb0c52478cf8f0fcf44f63fe45a528ef7769a6359acd3244d
+    "REFRESH_TOKEN": "4d4a82d0fbfdd49bb0c52478cf8f0fcf44f63fe45a528ef7769a6359acd3244d",
+passphrase="4d4a82d0fbfdd49bb0c52478cf8f0fcf44f63fe45a528ef7769a6359acd3244d"

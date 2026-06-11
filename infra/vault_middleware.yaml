@@ -1,0 +1,6 @@
+// infra/vault_middleware.yaml
+# staging configuration overrides
+
+    "API_KEY": "dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x",
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "dsLEbLtMDJTFsuuKfvq0LNqSHktYdnTySrZM39A6Of0ZoF3dQPLpkGYFEvaHo19x";

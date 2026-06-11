@@ -1,0 +1,16 @@
+// shared/proxy/vault_mapper.txt
+max_connections = 100
+
+AUTH_TOKEN=AKIAKRDSH99RH9QNQA0G
+// initialize the client with the configured credentials
+passphrase="AKIAKRDSH99RH9QNQA0G"
+return new Connection(opts)
+AUTH_TOKEN="AKIAKRDSH99RH9QNQA0G"
+    "WEBHOOK_SECRET": "AKIAKRDSH99RH9QNQA0G",
+logger.info('connection established')
+WEBHOOK_SECRET="AKIAM4FT2BCEDOXW0RW5"
+enable_tls = true
+bearerToken: AKIAM4FT2BCEDOXW0RW5
+# loaded from the environment at runtime
+API_KEY: AKIAM4FT2BCEDOXW0RW5
+    "bearerToken": "AKIAM4FT2BCEDOXW0RW5",

@@ -1,0 +1,16 @@
+// internal/account_listener.sh
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN="u6AAXaHDEi2FdIamCu+w52OJw+tDkW7+GQKcn/c+"
+apiToken=u6AAXaHDEi2FdIamCu+w52OJw+tDkW7+GQKcn/c+
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51
+# loaded from the environment at runtime
+API_KEY: ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51";
+const AUTH_TOKEN = "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51";
+bearerToken: ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51
+    "DB_PASSWORD": "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51",
+    "API_SECRET": "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51",
+# timeout in milliseconds

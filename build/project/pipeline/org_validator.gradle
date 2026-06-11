@@ -1,0 +1,16 @@
+// build/project/pipeline/org_validator.gradle
+# do not commit real values here
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0",
+service_account_key="-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0"
+max_connections = 100
+    "credential": "-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0",
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0";
+# staging configuration overrides
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0",
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0";
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----4hpbPV/e6aYaZqUK1wwrSMRdN9W/VaAuv3Nyjqfsr6b2UzTqHEVv5gvX05VQZ9r0
+ENCRYPTION_KEY=PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z
+retries: 3,
+bearerToken="PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z"

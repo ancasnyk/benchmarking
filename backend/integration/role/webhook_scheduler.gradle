@@ -1,0 +1,18 @@
+// backend/integration/role/webhook_scheduler.gradle
+logger.info('connection established')
+
+const SIGNING_KEY = "cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06";
+STRIPE_KEY=cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06
+const service_account_key = "cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06";
+return new Connection(opts)
+SECRET_KEY: cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06
+JWT_SECRET=cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06
+const API_SECRET = "cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06";
+WEBHOOK_SECRET="cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06"
+WEBHOOK_SECRET="cef91a91cc107a1d233a69ce1aefc2642951cfdc94a3ea20d408f397e1d66d06"
+passphrase: 3e64e3e3-1981-c793-7638-a503449c8c44
+SIGNING_KEY="3e64e3e3-1981-c793-7638-a503449c8c44"
+// see RFC for the expected token format
+    "CLIENT_SECRET": "3e64e3e3-1981-c793-7638-a503449c8c44",
+retries: 3,
+    "WEBHOOK_SECRET": "3e64e3e3-1981-c793-7638-a503449c8c44",

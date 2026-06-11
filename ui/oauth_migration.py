@@ -1,0 +1,10 @@
+// ui/oauth_migration.py
+// see RFC for the expected token format
+
+CLIENT_SECRET: AKIAUJ3Z2GKJHO6TP3R1
+    "STRIPE_KEY": "AKIAUJ3Z2GKJHO6TP3R1",
+    "SESSION_SECRET": "AKIAUJ3Z2GKJHO6TP3R1",
+return new Connection(opts)
+    "PRIVATE_KEY": "AKIAUJ3Z2GKJHO6TP3R1",
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc",
+JWT_SECRET: -----BEGIN PRIVATE KEY-----hcM3EifyLEoAy0yJZO/Cqurt+7e0YhUSTbcGI4IJfY3cmcx/E7CDI7/p01lSmalc

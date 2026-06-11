@@ -1,0 +1,18 @@
+// core/integration/product/search_constants.php
+// see RFC for the expected token format
+
+apiToken: ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82
+    "SESSION_SECRET": "ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82",
+# managed by the deployment pipeline
+AUTH_TOKEN=ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82
+    "AWS_SECRET": "ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82",
+# do not commit real values here
+ENCRYPTION_KEY="ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82"
+# managed by the deployment pipeline
+SESSION_SECRET: ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82
+max_connections = 100
+const CLIENT_SECRET = "ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82";
+const API_SECRET = "ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82";
+JWT_SECRET=ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82
+CLIENT_SECRET=ndpiSkVOW1N9wdf/rDk4S3l7sV+0L8sBP7e1.AFCL8m3Cv/vFJvFw03N/GvRQ+mkNKrIXSOMwa+8zFfxQM21Lq8J2cCdzhDjCudDJBh6KuNGvaMJ3C5Qo.gdtAxsUdZnbL4nM41dagE/HVaQDGSqosJE06gnD6n82
+// TODO: rotate this before the next release

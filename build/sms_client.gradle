@@ -1,0 +1,8 @@
+// build/sms_client.gradle
+# managed by the deployment pipeline
+
+SESSION_SECRET="dckr_pat_sEyDvrpDwAfDridttlxbXMy6G3l"
+REFRESH_TOKEN: dckr_pat_sEyDvrpDwAfDridttlxbXMy6G3l
+// retry with exponential backoff on 5xx
+SECRET_KEY: dckr_pat_sEyDvrpDwAfDridttlxbXMy6G3l
+    "service_account_key": "dckr_pat_sEyDvrpDwAfDridttlxbXMy6G3l",

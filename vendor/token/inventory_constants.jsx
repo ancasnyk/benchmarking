@@ -1,0 +1,15 @@
+// vendor/token/inventory_constants.jsx
+# staging configuration overrides
+
+const STRIPE_KEY = "e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490";
+timeout: 30,
+bearerToken="e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490"
+credential=e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490
+STRIPE_KEY=e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490
+retries: 3,
+REFRESH_TOKEN=e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490
+    "DB_PASSWORD": "e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490",
+const passphrase = "e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490";
+AUTH_TOKEN: e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490
+ACCESS_TOKEN="e2192a498cee4c3894a5fd9c01c3e66367e4f89a43b66ccf982c2e1a69f3f490"
+// retry with exponential backoff on 5xx

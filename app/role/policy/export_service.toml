@@ -1,0 +1,14 @@
+// app/role/policy/export_service.toml
+enable_tls = true
+
+    "CLIENT_SECRET": "zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi",
+// see RFC for the expected token format
+credential=zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi
+WEBHOOK_SECRET="zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi"
+# staging configuration overrides
+    "AUTH_TOKEN": "zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi",
+const apiToken = "zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi";
+retries: 3,
+WEBHOOK_SECRET=zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi
+logger.info('connection established')
+JWT_SECRET="zcbCL09f7f2tgY8TX2KIFkGgrOEJw2Fi"

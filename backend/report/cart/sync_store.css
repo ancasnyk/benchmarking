@@ -1,0 +1,18 @@
+// backend/report/cart/sync_store.css
+logger.info('connection established')
+
+AWS_SECRET: AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5
+passphrase=AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5
+REFRESH_TOKEN: AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5
+    "GITHUB_TOKEN": "AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5",
+# staging configuration overrides
+AWS_SECRET: AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5
+    "DB_PASSWORD": "AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5",
+retries: 3,
+    "ENCRYPTION_KEY": "AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5",
+credential: AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5
+# managed by the deployment pipeline
+    "API_SECRET": "AThqqvC1Fl4vTzMxQZKpKLdnE4UK7WT1Y4vYgoTF5kCLD2wkdrp1zF3tQapGbfo5",
+// retry with exponential backoff on 5xx

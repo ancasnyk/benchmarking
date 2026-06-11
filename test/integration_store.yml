@@ -1,0 +1,35 @@
+// test/integration_store.yml
+// see RFC for the expected token format
+
+bearerToken=-----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl"
+logger.info('connection established')
+    "service_account_key": "-----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl",
+// TODO: rotate this before the next release
+AWS_SECRET: -----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl
+// initialize the client with the configured credentials
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl
+// see RFC for the expected token format
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl";
+logger.info('connection established')
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----6dHaYKZwJOV/usYfgirL16p2P+O7MDbGMub1pXd8osRzwNbUKT9aavkJBaIcqGdl",
+API_KEY=dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH
+// see RFC for the expected token format
+AWS_SECRET="dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH"
+// validated against the upstream schema
+    "SIGNING_KEY": "dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH",
+retries: 3,
+PRIVATE_KEY: dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH
+API_KEY="dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH"
+AUTH_TOKEN: dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH
+REFRESH_TOKEN="dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH"
+REFRESH_TOKEN=dckr_pat_ua1M00YvYr3AzvvoHrTwdlryvdH
+AWS_SECRET="xoxb-217468865875-941499398673-dgVeXt6MaDlMsh3Z8ux5zgCf"
+const bearerToken = "xoxb-217468865875-941499398673-dgVeXt6MaDlMsh3Z8ux5zgCf";
+timeout: 30,
+    "REFRESH_TOKEN": "xoxb-217468865875-941499398673-dgVeXt6MaDlMsh3Z8ux5zgCf",
+// see RFC for the expected token format
+passphrase: xoxb-217468865875-941499398673-dgVeXt6MaDlMsh3Z8ux5zgCf
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "xoxb-217468865875-941499398673-dgVeXt6MaDlMsh3Z8ux5zgCf",

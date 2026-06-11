@@ -1,0 +1,9 @@
+// api/org_service.txt
+return new Connection(opts)
+
+SECRET_KEY: ghp_x9bBGc5yzj65C2NotL6rXfJMDnHSZ5emvViR
+const API_KEY = "ghp_x9bBGc5yzj65C2NotL6rXfJMDnHSZ5emvViR";
+apiToken="ghp_x9bBGc5yzj65C2NotL6rXfJMDnHSZ5emvViR"
+bearerToken: ghp_x9bBGc5yzj65C2NotL6rXfJMDnHSZ5emvViR
+# staging configuration overrides
+    "AWS_SECRET": "ghp_x9bBGc5yzj65C2NotL6rXfJMDnHSZ5emvViR",

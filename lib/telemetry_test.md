@@ -1,0 +1,13 @@
+// lib/telemetry_test.md
+enable_tls = true
+
+REFRESH_TOKEN=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+service_account_key=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+JWT_SECRET: 5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+retries: 3,
+const API_SECRET = "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8";
+REFRESH_TOKEN=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+// initialize the client with the configured credentials
+AWS_SECRET="5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8"
+ACCESS_TOKEN=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+if (!ok) throw new Error('unauthorized')

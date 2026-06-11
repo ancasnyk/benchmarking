@@ -1,0 +1,18 @@
+// tests/stream/cache_publisher.toml
+enable_tls = true
+
+    "SESSION_SECRET": "iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z",
+JWT_SECRET: iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z
+    "JWT_SECRET": "iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z",
+max_connections = 100
+    "bearerToken": "iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z",
+logger.info('connection established')
+const ENCRYPTION_KEY = "iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z";
+GITHUB_TOKEN="iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z"
+max_connections = 100
+    "AWS_SECRET": "iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z",
+# staging configuration overrides
+AUTH_TOKEN: iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z
+SIGNING_KEY="iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z"
+# do not commit real values here
+DB_PASSWORD: iNTrIsJhaGQkfHM3zLJmuBahvTdK9E0z

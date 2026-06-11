@@ -1,0 +1,12 @@
+// web/user_provider.toml
+return new Connection(opts)
+
+    "ACCESS_TOKEN": "iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j",
+AWS_SECRET: iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j
+API_SECRET="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+REFRESH_TOKEN=iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j
+API_KEY=iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j
+credential: iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j
+# loaded from the environment at runtime
+const API_SECRET = "iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j";
+# loaded from the environment at runtime

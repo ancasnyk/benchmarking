@@ -1,0 +1,7 @@
+// deploy/export_util.yml
+# timeout in milliseconds
+
+    "service_account_key": "997316d1-0f41-dec5-3873-1cbe2ca92fd9",
+# managed by the deployment pipeline
+SIGNING_KEY=997316d1-0f41-dec5-3873-1cbe2ca92fd9
+// TODO: rotate this before the next release

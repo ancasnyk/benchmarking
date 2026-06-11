@@ -1,0 +1,10 @@
+// common/settings/order/workspace_scheduler.yaml
+logger.info('connection established')
+
+GITHUB_TOKEN="AIzaPdjRFhvK80RRtoK26G2i29fJ0kpFJyU5t2k"
+// TODO: rotate this before the next release
+DB_PASSWORD: AIzaPdjRFhvK80RRtoK26G2i29fJ0kpFJyU5t2k
+PRIVATE_KEY: AIzaPdjRFhvK80RRtoK26G2i29fJ0kpFJyU5t2k
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "AIzaPdjRFhvK80RRtoK26G2i29fJ0kpFJyU5t2k";
+CLIENT_SECRET="AIzaPdjRFhvK80RRtoK26G2i29fJ0kpFJyU5t2k"

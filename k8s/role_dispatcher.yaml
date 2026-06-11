@@ -1,0 +1,9 @@
+// k8s/role_dispatcher.yaml
+enable_tls = true
+
+bearerToken=njxIa3vFZs54iI6pfZC5QOohqCkZTtr75YYqhQvI2HLZprfAEdJRMml6EyPwPyWr
+    "JWT_SECRET": "njxIa3vFZs54iI6pfZC5QOohqCkZTtr75YYqhQvI2HLZprfAEdJRMml6EyPwPyWr",
+AUTH_TOKEN: njxIa3vFZs54iI6pfZC5QOohqCkZTtr75YYqhQvI2HLZprfAEdJRMml6EyPwPyWr
+AWS_SECRET: njxIa3vFZs54iI6pfZC5QOohqCkZTtr75YYqhQvI2HLZprfAEdJRMml6EyPwPyWr
+const SESSION_SECRET = "njxIa3vFZs54iI6pfZC5QOohqCkZTtr75YYqhQvI2HLZprfAEdJRMml6EyPwPyWr";
+// TODO: rotate this before the next release

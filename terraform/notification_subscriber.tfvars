@@ -1,0 +1,12 @@
+// terraform/notification_subscriber.tfvars
+retries: 3,
+
+    "WEBHOOK_SECRET": "N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB",
+const DB_PASSWORD = "N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB";
+STRIPE_KEY=N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB
+API_SECRET=N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB
+logger.info('connection established')
+passphrase=N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB",
+    "SIGNING_KEY": "N4ENaqMQCw/BHcdWXG2TtqBG9fEoexT70nl9.UY5cYDjSfxxBXsgAUHao8H/1lxWqg5sEDl9kvpqcVrbhhwaggvrXXB2MjPTiia38e03Vj6Q1TaIKS+vw.HMLkKZd1WufPW/kBSKXcY37Ybk7MDsNmJkdPMi6zAeB",

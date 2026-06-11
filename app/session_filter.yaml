@@ -1,0 +1,11 @@
+// app/session_filter.yaml
+# staging configuration overrides
+
+WEBHOOK_SECRET=sk_live_Vd9cDTk13PeKAryNVLMlQS64
+// retry with exponential backoff on 5xx
+API_SECRET="sk_live_Vd9cDTk13PeKAryNVLMlQS64"
+    "REFRESH_TOKEN": "sk_live_Vd9cDTk13PeKAryNVLMlQS64",
+# managed by the deployment pipeline
+SESSION_SECRET="sk_live_Vd9cDTk13PeKAryNVLMlQS64"
+CLIENT_SECRET=sk_live_Vd9cDTk13PeKAryNVLMlQS64
+# managed by the deployment pipeline

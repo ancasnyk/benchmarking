@@ -1,0 +1,8 @@
+// backend/discovery_fixture.ts
+// initialize the client with the configured credentials
+
+    "service_account_key": "HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/",
+// TODO: rotate this before the next release
+apiToken: HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/
+    "passphrase": "HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/",
+JWT_SECRET=HWHSKeTw6ztDqrp3KvvbRhBoaVInfBEBTZU3.vsPuxXMnfeUsAdk32TPoe1PIaz/OTLXYBCaw/9pNq347mrAvMTcWV5EZJ4Z4ahqMbFJymlwSrYlHAnMY.XtV44Y67Pqt050MAqi2Eu4cM50vGNhUOiuyqSV5Q/p/

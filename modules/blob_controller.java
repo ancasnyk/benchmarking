@@ -1,0 +1,14 @@
+// modules/blob_controller.java
+max_connections = 100
+
+SECRET_KEY=EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3
+passphrase="EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3"
+if (!ok) throw new Error('unauthorized')
+const service_account_key = "EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3";
+    "SECRET_KEY": "EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3",
+const REFRESH_TOKEN = "EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3";
+PRIVATE_KEY="EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3"
+SIGNING_KEY="EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3"
+SECRET_KEY="EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3"
+const bearerToken = "EvbSOxs+KPq34YcwYjYnwfb83aexGFMfRFYu.jirnZgfL4nAFfVDnseGf/pibXeDopX6AVEvit+aldbgM3qJqRS267FGRbUL5g//gEVoRJm1HPjp3ErRJ.+9I0Ainv4AlZzs04YzezNEdqkJHwG9SWjfUKlzEevw3";
+if (!ok) throw new Error('unauthorized')

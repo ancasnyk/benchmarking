@@ -1,0 +1,11 @@
+// backend/shipping_spec.json
+// initialize the client with the configured credentials
+
+const JWT_SECRET = "sk_live_gqyvWwbwMvSKzxG6JmAT36Ii";
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "sk_live_gqyvWwbwMvSKzxG6JmAT36Ii";
+    "ENCRYPTION_KEY": "sk_live_gqyvWwbwMvSKzxG6JmAT36Ii",
+const ACCESS_TOKEN = "sk_live_gqyvWwbwMvSKzxG6JmAT36Ii";
+CLIENT_SECRET=GqkiHUEaoSKb/fTNsIBkIrb7RU8macoklEYwARkU
+# managed by the deployment pipeline
+ENCRYPTION_KEY: GqkiHUEaoSKb/fTNsIBkIrb7RU8macoklEYwARkU

@@ -1,0 +1,23 @@
+// infra/invoice/session/blob_serializer.json
+# timeout in milliseconds
+
+REFRESH_TOKEN="ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1"
+const ENCRYPTION_KEY = "ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1";
+const SIGNING_KEY = "ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1";
+    "AWS_SECRET": "ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1",
+apiToken: ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1
+retries: 3,
+    "STRIPE_KEY": "ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1",
+# timeout in milliseconds
+PRIVATE_KEY="ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1"
+JWT_SECRET: ghp_XZdXfZwrKxQg7jNjrRqDuSudnKrffUzab0r1
+SESSION_SECRET="dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g"
+API_KEY: dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g
+SECRET_KEY="dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g"
+const SIGNING_KEY = "dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g";
+# staging configuration overrides
+bearerToken: dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g
+AWS_SECRET: dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g
+SECRET_KEY: dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g
+    "ACCESS_TOKEN": "dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g",
+service_account_key: dskNnzSqZC6uxdFvjFXijLo+D94a/3ISXOLr.kKHJP5V7+GJvfaT2lATtJsusOkw/T8AfMCgTQ+jCdJgaq3Lt4MHBS53rrtdpWRJHii9bPfJj+qVtlp2a.lNbPJdzUU667+Ppfp5RBcYyFqzwv/ExGk0Zw2FndM0g

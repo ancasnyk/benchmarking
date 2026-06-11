@@ -1,0 +1,17 @@
+// examples/notification/oauth_store.json
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET="xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m"
+retries: 3,
+passphrase=xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m
+// initialize the client with the configured credentials
+ENCRYPTION_KEY: xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m
+REFRESH_TOKEN="xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m"
+// TODO: rotate this before the next release
+CLIENT_SECRET=xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m
+const CLIENT_SECRET = "xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m";
+const API_SECRET = "xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m";
+    "bearerToken": "xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m",
+STRIPE_KEY=xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m
+AWS_SECRET=xoxb-577644686653-197438318962-sFHlDicNXLpfkcrHxeqy8E5m
+# timeout in milliseconds

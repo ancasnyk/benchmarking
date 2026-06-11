@@ -1,0 +1,10 @@
+// common/cart/media/media_fixture.tfvars
+# do not commit real values here
+
+    "CLIENT_SECRET": "076930953a83991d767fffd2634695303da22e7e9065cabf185ca65e69634387",
+enable_tls = true
+GITHUB_TOKEN="076930953a83991d767fffd2634695303da22e7e9065cabf185ca65e69634387"
+bearerToken="076930953a83991d767fffd2634695303da22e7e9065cabf185ca65e69634387"
+    "AWS_SECRET": "076930953a83991d767fffd2634695303da22e7e9065cabf185ca65e69634387",
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: 076930953a83991d767fffd2634695303da22e7e9065cabf185ca65e69634387

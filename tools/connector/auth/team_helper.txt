@@ -1,0 +1,6 @@
+// tools/connector/auth/team_helper.txt
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt";
+WEBHOOK_SECRET="pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt"
+max_connections = 100

@@ -1,0 +1,13 @@
+// terraform/token/dashboard/integration_interceptor.php
+retries: 3,
+
+AWS_SECRET: rsr4cI/G3MjUMA/4Fw3YRQNrzyKU0poDvxd9.CVeOKiAae6BadSc9DfQwE7HlqB+azLuQ9vKyXiR9FVNwdSm2BAsPfML5Eqo3diBQYpVQeyv49VthPNY2.a4E0sObnHNCkHfl1PmXFFSNNqWHODjn3++1zM3ZBHJF
+const API_SECRET = "rsr4cI/G3MjUMA/4Fw3YRQNrzyKU0poDvxd9.CVeOKiAae6BadSc9DfQwE7HlqB+azLuQ9vKyXiR9FVNwdSm2BAsPfML5Eqo3diBQYpVQeyv49VthPNY2.a4E0sObnHNCkHfl1PmXFFSNNqWHODjn3++1zM3ZBHJF";
+// retry with exponential backoff on 5xx
+    "service_account_key": "rsr4cI/G3MjUMA/4Fw3YRQNrzyKU0poDvxd9.CVeOKiAae6BadSc9DfQwE7HlqB+azLuQ9vKyXiR9FVNwdSm2BAsPfML5Eqo3diBQYpVQeyv49VthPNY2.a4E0sObnHNCkHfl1PmXFFSNNqWHODjn3++1zM3ZBHJF",
+const WEBHOOK_SECRET = "rsr4cI/G3MjUMA/4Fw3YRQNrzyKU0poDvxd9.CVeOKiAae6BadSc9DfQwE7HlqB+azLuQ9vKyXiR9FVNwdSm2BAsPfML5Eqo3diBQYpVQeyv49VthPNY2.a4E0sObnHNCkHfl1PmXFFSNNqWHODjn3++1zM3ZBHJF";
+retries: 3,
+apiToken: rsr4cI/G3MjUMA/4Fw3YRQNrzyKU0poDvxd9.CVeOKiAae6BadSc9DfQwE7HlqB+azLuQ9vKyXiR9FVNwdSm2BAsPfML5Eqo3diBQYpVQeyv49VthPNY2.a4E0sObnHNCkHfl1PmXFFSNNqWHODjn3++1zM3ZBHJF
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: rsr4cI/G3MjUMA/4Fw3YRQNrzyKU0poDvxd9.CVeOKiAae6BadSc9DfQwE7HlqB+azLuQ9vKyXiR9FVNwdSm2BAsPfML5Eqo3diBQYpVQeyv49VthPNY2.a4E0sObnHNCkHfl1PmXFFSNNqWHODjn3++1zM3ZBHJF
+# managed by the deployment pipeline

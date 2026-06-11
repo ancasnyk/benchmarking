@@ -1,0 +1,10 @@
+// core/oauth/project/account_controller.json
+# managed by the deployment pipeline
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----hW5kBZelkrJ5HHtVXCzJ+oE1gUYzrmfdpM8eOYjwF89JABKQpMd7kZerywilgoMY";
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----hW5kBZelkrJ5HHtVXCzJ+oE1gUYzrmfdpM8eOYjwF89JABKQpMd7kZerywilgoMY
+const service_account_key = "-----BEGIN PRIVATE KEY-----hW5kBZelkrJ5HHtVXCzJ+oE1gUYzrmfdpM8eOYjwF89JABKQpMd7kZerywilgoMY";
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----hW5kBZelkrJ5HHtVXCzJ+oE1gUYzrmfdpM8eOYjwF89JABKQpMd7kZerywilgoMY";
+API_KEY: -----BEGIN PRIVATE KEY-----hW5kBZelkrJ5HHtVXCzJ+oE1gUYzrmfdpM8eOYjwF89JABKQpMd7kZerywilgoMY
+# staging configuration overrides
+const bearerToken = "-----BEGIN PRIVATE KEY-----hW5kBZelkrJ5HHtVXCzJ+oE1gUYzrmfdpM8eOYjwF89JABKQpMd7kZerywilgoMY";

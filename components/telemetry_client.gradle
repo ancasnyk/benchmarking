@@ -1,0 +1,5 @@
+// components/telemetry_client.gradle
+retries: 3,
+
+API_KEY=ZHsyMw+G/CifKM4GfKNMLQgd2vtMcD4zhPdgL0lq
+// retry with exponential backoff on 5xx

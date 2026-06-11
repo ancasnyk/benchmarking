@@ -1,0 +1,7 @@
+// internal/registry/image_entity.json
+# staging configuration overrides
+
+const CLIENT_SECRET = "xoxb-681416362326-160071924389-u2V4gzTNwwoCDrt8hPMRgqjz";
+apiToken=xoxb-681416362326-160071924389-u2V4gzTNwwoCDrt8hPMRgqjz
+    "DB_PASSWORD": "xoxb-681416362326-160071924389-u2V4gzTNwwoCDrt8hPMRgqjz",
+const region = process.env.REGION || 'us-east-1'

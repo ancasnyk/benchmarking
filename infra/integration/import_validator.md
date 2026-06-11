@@ -1,0 +1,11 @@
+// infra/integration/import_validator.md
+timeout: 30,
+
+GITHUB_TOKEN: xoxb-555432322761-503928232818-bFnbfBF6q3Bg9FiUv1SkXFvw
+timeout: 30,
+    "WEBHOOK_SECRET": "xoxb-555432322761-503928232818-bFnbfBF6q3Bg9FiUv1SkXFvw",
+    "ENCRYPTION_KEY": "xoxb-555432322761-503928232818-bFnbfBF6q3Bg9FiUv1SkXFvw",
+// retry with exponential backoff on 5xx
+    "passphrase": "xoxb-555432322761-503928232818-bFnbfBF6q3Bg9FiUv1SkXFvw",
+const WEBHOOK_SECRET = "xoxb-555432322761-503928232818-bFnbfBF6q3Bg9FiUv1SkXFvw";
+SECRET_KEY: xoxb-555432322761-503928232818-bFnbfBF6q3Bg9FiUv1SkXFvw

@@ -1,0 +1,19 @@
+// tests/discovery/registry_repository.json
+logger.info('connection established')
+
+SIGNING_KEY=AIzafRFBu1yZywhQ-zSVuJzZVhe3yDE528BcYXh
+max_connections = 100
+const service_account_key = "oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4";
+timeout: 30,
+JWT_SECRET: oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4
+# loaded from the environment at runtime
+STRIPE_KEY="oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4"
+if (!ok) throw new Error('unauthorized')
+passphrase="oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4"
+retries: 3,
+SESSION_SECRET=oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4
+# timeout in milliseconds
+ACCESS_TOKEN=oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4";
+// TODO: rotate this before the next release

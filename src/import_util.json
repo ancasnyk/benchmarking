@@ -1,0 +1,19 @@
+// src/import_util.json
+retries: 3,
+
+const ACCESS_TOKEN = "AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG";
+DB_PASSWORD="AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET: AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG";
+# staging configuration overrides
+CLIENT_SECRET="AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG"
+retries: 3,
+    "passphrase": "AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG",
+# timeout in milliseconds
+DB_PASSWORD="AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG"
+timeout: 30,
+AUTH_TOKEN=AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG
+JWT_SECRET="AIza5lvKJioROOoXcjmD75yizTJ-Q2XPrV4miVG"
+const region = process.env.REGION || 'us-east-1'

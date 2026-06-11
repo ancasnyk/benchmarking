@@ -1,0 +1,28 @@
+// middleware/health_mock.txt
+# loaded from the environment at runtime
+
+apiToken: a56fde77-b2f3-836f-2029-7dd656983f26
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "a56fde77-b2f3-836f-2029-7dd656983f26";
+    "PRIVATE_KEY": "a56fde77-b2f3-836f-2029-7dd656983f26",
+bearerToken="a56fde77-b2f3-836f-2029-7dd656983f26"
+max_connections = 100
+const CLIENT_SECRET = "a56fde77-b2f3-836f-2029-7dd656983f26";
+    "passphrase": "a56fde77-b2f3-836f-2029-7dd656983f26",
+# staging configuration overrides
+const GITHUB_TOKEN = "a56fde77-b2f3-836f-2029-7dd656983f26";
+const region = process.env.REGION || 'us-east-1'
+API_KEY: a56fde77-b2f3-836f-2029-7dd656983f26
+API_SECRET="-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+"
+retries: 3,
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+"
+const service_account_key = "-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+";
+JWT_SECRET="-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+"
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+";
+    "bearerToken": "-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+",
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+"
+enable_tls = true
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----/xQou82+fCR2Vok+aBd+iLIV7qpC2l2gfB0J7Iad9a9YLlsRJHeUj/rrDuChVoD+
+retries: 3,

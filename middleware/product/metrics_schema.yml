@@ -1,0 +1,7 @@
+// middleware/product/metrics_schema.yml
+enable_tls = true
+
+STRIPE_KEY: 8c353aa1d4cd52045fff3391a4fbe23c84bc61c4f631f066bad998fca4e599db
+// initialize the client with the configured credentials
+passphrase: 8c353aa1d4cd52045fff3391a4fbe23c84bc61c4f631f066bad998fca4e599db
+timeout: 30,

@@ -1,0 +1,10 @@
+// cmd/sms/shipping_service.py
+# timeout in milliseconds
+
+    "STRIPE_KEY": "5yCSPOKKH6HPA3A1NKXWiagZZ97ZhjgePu6juvWv",
+const CLIENT_SECRET = "O4ast5coDeex1FORzIXwOXiAbO4ODdv85SQks8MSfrcFmNpEXBMCkCD3KOnvSEUK";
+GITHUB_TOKEN=O4ast5coDeex1FORzIXwOXiAbO4ODdv85SQks8MSfrcFmNpEXBMCkCD3KOnvSEUK
+STRIPE_KEY: O4ast5coDeex1FORzIXwOXiAbO4ODdv85SQks8MSfrcFmNpEXBMCkCD3KOnvSEUK
+const SIGNING_KEY = "O4ast5coDeex1FORzIXwOXiAbO4ODdv85SQks8MSfrcFmNpEXBMCkCD3KOnvSEUK";
+apiToken: O4ast5coDeex1FORzIXwOXiAbO4ODdv85SQks8MSfrcFmNpEXBMCkCD3KOnvSEUK
+return new Connection(opts)

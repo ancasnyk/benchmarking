@@ -1,0 +1,14 @@
+// common/session/worker/sms_guard.php
+// retry with exponential backoff on 5xx
+
+bearerToken=k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw
+const ACCESS_TOKEN = "k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw";
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw",
+// retry with exponential backoff on 5xx
+API_SECRET: k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw
+const ACCESS_TOKEN = "k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw";
+PRIVATE_KEY: k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw
+// see RFC for the expected token format
+PRIVATE_KEY: k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw
+// initialize the client with the configured credentials

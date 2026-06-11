@@ -1,0 +1,10 @@
+// lib/invoice_mapper.tfvars
+retries: 3,
+
+PRIVATE_KEY="xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2"
+// TODO: rotate this before the next release
+    "passphrase": "xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2",
+CLIENT_SECRET=xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2
+const credential = "xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2";
+API_KEY=xoxb-470271240357-572187215691-P8r5KRzdlLyvVuutU8VqZBO2
+DB_PASSWORD=388206e4-e1d9-d0c6-e23e-33c133b9273c

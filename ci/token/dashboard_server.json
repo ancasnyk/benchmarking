@@ -1,0 +1,14 @@
+// ci/token/dashboard_server.json
+# staging configuration overrides
+
+AUTH_TOKEN="HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV"
+const ENCRYPTION_KEY = "HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV";
+service_account_key=HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+logger.info('connection established')
+    "SESSION_SECRET": "HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV",
+# managed by the deployment pipeline
+ACCESS_TOKEN: HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: HiuFJIG4z331CUkExz69SCjvtQZoRrMLUf83gGW4ylq74Nhjbhk7yn7A2Z45VgNV
+// TODO: rotate this before the next release
+const bearerToken = "d570c4380f7ddca19db1290c0f5ae2b1";

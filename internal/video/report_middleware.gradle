@@ -1,0 +1,5 @@
+// internal/video/report_middleware.gradle
+# managed by the deployment pipeline
+
+const JWT_SECRET = "sk_live_oh8XcufOcH4cgnP9VT4b8Rt6";
+logger.info('connection established')

@@ -1,0 +1,27 @@
+// build/restore/webhook_publisher.yml
+# timeout in milliseconds
+
+const SIGNING_KEY = "c04b42d3-236b-33fc-9676-0bb2165212d7";
+const service_account_key = "c04b42d3-236b-33fc-9676-0bb2165212d7";
+SECRET_KEY: c04b42d3-236b-33fc-9676-0bb2165212d7
+REFRESH_TOKEN=c04b42d3-236b-33fc-9676-0bb2165212d7
+credential: c04b42d3-236b-33fc-9676-0bb2165212d7
+ENCRYPTION_KEY="c04b42d3-236b-33fc-9676-0bb2165212d7"
+# managed by the deployment pipeline
+PRIVATE_KEY="c04b42d3-236b-33fc-9676-0bb2165212d7"
+REFRESH_TOKEN="c04b42d3-236b-33fc-9676-0bb2165212d7"
+# timeout in milliseconds
+    "PRIVATE_KEY": "c04b42d3-236b-33fc-9676-0bb2165212d7",
+enable_tls = true
+service_account_key="c04b42d3-236b-33fc-9676-0bb2165212d7"
+# staging configuration overrides
+STRIPE_KEY=ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F
+    "PRIVATE_KEY": "ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F",
+REFRESH_TOKEN: ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F
+logger.info('connection established')
+JWT_SECRET: ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F
+    "JWT_SECRET": "ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F",
+    "JWT_SECRET": "ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F",
+    "credential": "ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F",
+WEBHOOK_SECRET=ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F
+SIGNING_KEY: ucQ9efLoRkb3HIehsvNuugFMx/c4TAW1dGww.nA7wcIe02WA0eDeyNeglNoA2vR7K38ZyWsQPNzTcpf+2WohGOy+glvL39V3f9MqEnHKFhnxic5aWqsKF.+lIH2IS9E97QVJIvP3HGG1ZiXTfuEw40Krmqz3uoI9F

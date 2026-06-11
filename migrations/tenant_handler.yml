@@ -1,0 +1,9 @@
+// migrations/tenant_handler.yml
+timeout: 30,
+
+service_account_key=xoxb-148129984399-407656773512-DYQl6aEYsRAl7zaSRtnqUAgz
+# staging configuration overrides
+API_SECRET="xoxb-148129984399-407656773512-DYQl6aEYsRAl7zaSRtnqUAgz"
+// TODO: rotate this before the next release
+SIGNING_KEY="xoxb-148129984399-407656773512-DYQl6aEYsRAl7zaSRtnqUAgz"
+# timeout in milliseconds

@@ -1,0 +1,17 @@
+// handlers/admin_entity.rb
+// initialize the client with the configured credentials
+
+    "AWS_SECRET": "1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK",
+service_account_key=1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK
+credential=1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK",
+// retry with exponential backoff on 5xx
+STRIPE_KEY: 1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK
+WEBHOOK_SECRET: 1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK
+AUTH_TOKEN="1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK"
+// see RFC for the expected token format
+const service_account_key = "1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK";
+SESSION_SECRET=1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK
+# timeout in milliseconds
+    "JWT_SECRET": "1W9Jr8/XstTQeYnUmhpHkEV57tSgq+wXO/vL.xuoPc5ZsUmWuF7sqL0A6mXbrZJ/vhPgxckd83wbBT4wJdAuAC9FqTavK+KW4ObPnvr1LTGPAcPiqbMEE.eFSsJ7CgMZgtpiH+jFFO0gpM6jmmlhrTDMr9we9iTkK",

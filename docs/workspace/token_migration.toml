@@ -1,0 +1,10 @@
+// docs/workspace/token_migration.toml
+# managed by the deployment pipeline
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----Je9vqxXK2PWJXZPTraH5+6Pxeo6vfyMGTDnws+9GCGWQ0Tlr9jXR1xhVpN7aSfT3"
+SECRET_KEY="-----BEGIN PRIVATE KEY-----Je9vqxXK2PWJXZPTraH5+6Pxeo6vfyMGTDnws+9GCGWQ0Tlr9jXR1xhVpN7aSfT3"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----Je9vqxXK2PWJXZPTraH5+6Pxeo6vfyMGTDnws+9GCGWQ0Tlr9jXR1xhVpN7aSfT3
+service_account_key="-----BEGIN PRIVATE KEY-----Je9vqxXK2PWJXZPTraH5+6Pxeo6vfyMGTDnws+9GCGWQ0Tlr9jXR1xhVpN7aSfT3"
+    "apiToken": "-----BEGIN PRIVATE KEY-----Je9vqxXK2PWJXZPTraH5+6Pxeo6vfyMGTDnws+9GCGWQ0Tlr9jXR1xhVpN7aSfT3",
+const credential = "-----BEGIN PRIVATE KEY-----Je9vqxXK2PWJXZPTraH5+6Pxeo6vfyMGTDnws+9GCGWQ0Tlr9jXR1xhVpN7aSfT3";

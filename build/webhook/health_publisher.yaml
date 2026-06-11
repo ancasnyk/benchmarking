@@ -1,0 +1,15 @@
+// build/webhook/health_publisher.yaml
+# managed by the deployment pipeline
+
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO"
+// TODO: rotate this before the next release
+const API_SECRET = "-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO";
+logger.info('connection established')
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO";
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO",
+API_KEY: -----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO
+enable_tls = true
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO";
+API_SECRET=-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO",
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----lUzcmImXw9b+z0NlZ1VNpA/wWeKA8jHY/e5CrpqWmGWt4aoPVZav5lmdZcEjo5dO";

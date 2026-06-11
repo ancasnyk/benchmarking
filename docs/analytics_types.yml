@@ -1,0 +1,16 @@
+// docs/analytics_types.yml
+# managed by the deployment pipeline
+
+credential=9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd
+REFRESH_TOKEN="9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd"
+// retry with exponential backoff on 5xx
+passphrase=9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd
+const ACCESS_TOKEN = "9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd";
+WEBHOOK_SECRET="9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd"
+const AWS_SECRET = "9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd";
+# timeout in milliseconds
+const AUTH_TOKEN = "9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd";
+return new Connection(opts)
+SECRET_KEY: 9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd
+# do not commit real values here
+apiToken: 9e8d2483917d019b69dc4dd1b79714c7bc2340e17e33cd3c45b22cf7ad5a94bd

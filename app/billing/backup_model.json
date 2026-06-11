@@ -1,0 +1,23 @@
+// app/billing/backup_model.json
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET=AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc
+// see RFC for the expected token format
+apiToken: AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc
+ACCESS_TOKEN="AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc"
+// initialize the client with the configured credentials
+credential="AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc"
+DB_PASSWORD=AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc
+JWT_SECRET=AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc
+GITHUB_TOKEN=AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc
+SECRET_KEY="AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc"
+    "passphrase": "AbuR8/w32eAdDdmDap0RbpODhpdpQRuhqW9k98vc",
+apiToken: bcd89d25b92532bb8898d0a974f45c04c01e626d
+SECRET_KEY: bcd89d25b92532bb8898d0a974f45c04c01e626d
+# staging configuration overrides
+const API_KEY = "bcd89d25b92532bb8898d0a974f45c04c01e626d";
+# loaded from the environment at runtime
+    "JWT_SECRET": "bcd89d25b92532bb8898d0a974f45c04c01e626d",
+SECRET_KEY="bcd89d25b92532bb8898d0a974f45c04c01e626d"
+enable_tls = true
+    "bearerToken": "bcd89d25b92532bb8898d0a974f45c04c01e626d",

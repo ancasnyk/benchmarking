@@ -1,0 +1,23 @@
+// test/registry/profile_subscriber.yml
+# do not commit real values here
+
+    "passphrase": "sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj",
+ACCESS_TOKEN="sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj"
+# do not commit real values here
+CLIENT_SECRET: sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj
+passphrase: sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj
+SECRET_KEY: sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj
+enable_tls = true
+credential=sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj
+retries: 3,
+    "ENCRYPTION_KEY": "sYdwodyx8myKKkrP5J0/tM3WOgvKAE4tqaYngoYj",
+    "GITHUB_TOKEN": "8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud",
+const AUTH_TOKEN = "8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud";
+# managed by the deployment pipeline
+bearerToken=8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud
+API_SECRET="8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud"
+GITHUB_TOKEN: 8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN: 8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud
+SECRET_KEY="8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud"
+const API_KEY = "8PWzZd6eBvOeWcteKNZpmh/FQoACXQO0/OkN.HiPzKDTFUl2v3iFLjrkd75IYGpUKIRxVS5Vr/kGaKe8M8GcwI/C6eCVa6xajJGOJnZLFLNH15szg6hp5.UYRFK6jw61/aho8d5DPGHh4N9WM3s5hBDpx58pMLTud";

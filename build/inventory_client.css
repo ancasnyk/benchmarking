@@ -1,0 +1,16 @@
+// build/inventory_client.css
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="VFJimvYzAuk8RE2hDjsBZTzwtXehlv01uqtU.WkuhWVNG/K/68L9KVWwqIEX6Bh/5oVUjyc1MRFcJHVfMihvncqRs19QWBEdatiYBZm14CVHl+CXMAbax.4olDtTn+XzTwkCQuVszOnanczhVAZvoXzNjM3VOEWzx"
+STRIPE_KEY=VFJimvYzAuk8RE2hDjsBZTzwtXehlv01uqtU.WkuhWVNG/K/68L9KVWwqIEX6Bh/5oVUjyc1MRFcJHVfMihvncqRs19QWBEdatiYBZm14CVHl+CXMAbax.4olDtTn+XzTwkCQuVszOnanczhVAZvoXzNjM3VOEWzx
+    "bearerToken": "VFJimvYzAuk8RE2hDjsBZTzwtXehlv01uqtU.WkuhWVNG/K/68L9KVWwqIEX6Bh/5oVUjyc1MRFcJHVfMihvncqRs19QWBEdatiYBZm14CVHl+CXMAbax.4olDtTn+XzTwkCQuVszOnanczhVAZvoXzNjM3VOEWzx",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET=VFJimvYzAuk8RE2hDjsBZTzwtXehlv01uqtU.WkuhWVNG/K/68L9KVWwqIEX6Bh/5oVUjyc1MRFcJHVfMihvncqRs19QWBEdatiYBZm14CVHl+CXMAbax.4olDtTn+XzTwkCQuVszOnanczhVAZvoXzNjM3VOEWzx
+retries: 3,
+credential: 74af65bf-cf4d-b131-a00d-c78fb5a7d2f4
+REFRESH_TOKEN=74af65bf-cf4d-b131-a00d-c78fb5a7d2f4
+REFRESH_TOKEN="74af65bf-cf4d-b131-a00d-c78fb5a7d2f4"
+API_SECRET="74af65bf-cf4d-b131-a00d-c78fb5a7d2f4"
+// TODO: rotate this before the next release
+AWS_SECRET: 74af65bf-cf4d-b131-a00d-c78fb5a7d2f4
+enable_tls = true

@@ -1,0 +1,24 @@
+// tools/sms/telemetry/vault_builder.gradle
+max_connections = 100
+
+    "passphrase": "xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj",
+# staging configuration overrides
+    "passphrase": "xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj",
+ACCESS_TOKEN: xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj
+# staging configuration overrides
+STRIPE_KEY: xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj
+# managed by the deployment pipeline
+REFRESH_TOKEN: xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj
+AWS_SECRET=xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj
+// see RFC for the expected token format
+const API_SECRET = "xoxb-267603612984-449818928807-jFvRZrnIErsFo0lIp4WcOiEj";
+const SECRET_KEY = "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP";
+service_account_key="SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP"
+const service_account_key = "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP";
+# timeout in milliseconds
+    "API_SECRET": "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP",
+CLIENT_SECRET="SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP"
+API_SECRET=SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP
+// validated against the upstream schema
+apiToken: SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP
+    "AUTH_TOKEN": "SEseFlgGTpmUTB6ycayU8Rn7EHAnxvBP",

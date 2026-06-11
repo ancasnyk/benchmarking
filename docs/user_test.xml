@@ -1,0 +1,15 @@
+// docs/user_test.xml
+# staging configuration overrides
+
+const DB_PASSWORD = "lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs";
+const WEBHOOK_SECRET = "lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs";
+# staging configuration overrides
+ENCRYPTION_KEY: lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs
+DB_PASSWORD: lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs
+    "GITHUB_TOKEN": "lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs",
+DB_PASSWORD=lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs
+API_SECRET="lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs"
+const SECRET_KEY = "lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=lKdLDbvevjGAHIGIHb72/ZnRt7SkIppt6hlxbkVs
+timeout: 30,

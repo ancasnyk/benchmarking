@@ -1,0 +1,14 @@
+// core/account/auth_config.yml
+# staging configuration overrides
+
+JWT_SECRET=mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw
+retries: 3,
+AUTH_TOKEN: mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw
+max_connections = 100
+service_account_key=mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw
+CLIENT_SECRET: mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw
+return new Connection(opts)
+DB_PASSWORD="mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw"
+timeout: 30,
+API_SECRET="mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw"
+const REFRESH_TOKEN = "mxlf7ccLDLzJXBrUNXSPy4kq44gTMyoFYPuhIrE1ydmB3Pjw";

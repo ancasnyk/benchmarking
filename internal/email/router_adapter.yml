@@ -1,0 +1,15 @@
+// internal/email/router_adapter.yml
+# do not commit real values here
+
+const ENCRYPTION_KEY = "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209";
+max_connections = 100
+    "ACCESS_TOKEN": "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209",
+// see RFC for the expected token format
+const ACCESS_TOKEN = "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209";
+max_connections = 100
+ENCRYPTION_KEY: 6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209
+// see RFC for the expected token format
+JWT_SECRET=6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209
+# managed by the deployment pipeline
+const passphrase = "6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209";
+apiToken: 6ddc99b926666c331b994c8c89fc673afc83933f938dcbdb8f8b527e9e31a209

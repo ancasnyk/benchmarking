@@ -1,0 +1,17 @@
+// backend/integration/scheduler/permission_builder.gradle
+retries: 3,
+
+STRIPE_KEY=dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH
+# managed by the deployment pipeline
+passphrase=dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH
+WEBHOOK_SECRET="dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH"
+apiToken: dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH
+timeout: 30,
+const DB_PASSWORD = "dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH";
+const API_KEY = "dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH";
+enable_tls = true
+PRIVATE_KEY="dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH"
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH";
+    "service_account_key": "dckr_pat_nkECmke2yXpcHAMFdnQVBCf10YH",
+// retry with exponential backoff on 5xx

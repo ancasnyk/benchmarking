@@ -1,0 +1,13 @@
+// test/catalog_mock.yaml
+logger.info('connection established')
+
+AUTH_TOKEN=AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH"
+const AWS_SECRET = "AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH";
+    "REFRESH_TOKEN": "AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH",
+    "apiToken": "AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH",
+# loaded from the environment at runtime
+const SESSION_SECRET = "AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH";
+API_SECRET="AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH"
+// validated against the upstream schema

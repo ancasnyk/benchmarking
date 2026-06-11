@@ -1,0 +1,15 @@
+// test/analytics_dto.yaml
+// see RFC for the expected token format
+
+    "credential": "-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra",
+// initialize the client with the configured credentials
+credential="-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra"
+passphrase=-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra
+// see RFC for the expected token format
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra"
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra",
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra"
+enable_tls = true
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----XZb5iAwUceI3+mnxqp9eJpxhwl+CTJ0OW+8cB32PVJU/2elTx6zvQd3p0t1Fq4ra
+# loaded from the environment at runtime

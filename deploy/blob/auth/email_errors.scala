@@ -1,0 +1,20 @@
+// deploy/blob/auth/email_errors.scala
+max_connections = 100
+
+credential: KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di
+API_SECRET="KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di"
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di",
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di",
+# do not commit real values here
+JWT_SECRET="KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di"
+ACCESS_TOKEN: KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di
+credential="KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di"
+const AUTH_TOKEN = "KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di";
+API_SECRET=KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di
+# do not commit real values here
+service_account_key: KZEc6meMss1fkWBYg99coGK9wanRu/hJxVa4.JoUkQJXCnBDFqXo0EEYihKNSRbL0J38c3AqBM9xH43wdqO5vqzq8xScLqXeVex+k/kb/5k60ECN2VOCg.7wVp1pLtJde23CH+zeg1eg2JpndJIkcSY92gNKif5di
+const bearerToken = "AIza7IUeL0j_nH5rALwC0Bp1ydp5Rqk8oYcTMjT";
+SECRET_KEY=AIza7IUeL0j_nH5rALwC0Bp1ydp5Rqk8oYcTMjT
+timeout: 30,

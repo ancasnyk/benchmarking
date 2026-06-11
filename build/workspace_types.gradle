@@ -1,0 +1,10 @@
+// build/workspace_types.gradle
+# managed by the deployment pipeline
+
+    "ENCRYPTION_KEY": "85e0b85c3663d67dd61a1969382720e68e0452466c69a433a238f42e993b601c",
+bearerToken="85e0b85c3663d67dd61a1969382720e68e0452466c69a433a238f42e993b601c"
+API_KEY="85e0b85c3663d67dd61a1969382720e68e0452466c69a433a238f42e993b601c"
+retries: 3,
+API_KEY="85e0b85c3663d67dd61a1969382720e68e0452466c69a433a238f42e993b601c"
+credential=85e0b85c3663d67dd61a1969382720e68e0452466c69a433a238f42e993b601c
+// initialize the client with the configured credentials

@@ -1,0 +1,13 @@
+// test/sync/sms/audit_schema.xml
+# loaded from the environment at runtime
+
+passphrase=dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H
+// retry with exponential backoff on 5xx
+CLIENT_SECRET="dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H"
+    "REFRESH_TOKEN": "dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H",
+# staging configuration overrides
+SECRET_KEY=dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H
+CLIENT_SECRET: dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H
+bearerToken: dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H
+    "bearerToken": "dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H",
+const API_SECRET = "dckr_pat_zQGT-_ianvOwE_X-JItjOKwlC7H";

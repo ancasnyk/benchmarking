@@ -1,0 +1,11 @@
+// src/discovery/payment/oauth_seed.yaml
+enable_tls = true
+
+CLIENT_SECRET=sk_live_Vq8ReHYa8FQHOgsh5lUOeURN
+// retry with exponential backoff on 5xx
+JWT_SECRET=sk_live_Vq8ReHYa8FQHOgsh5lUOeURN
+# timeout in milliseconds
+const apiToken = "sk_live_Vq8ReHYa8FQHOgsh5lUOeURN";
+if (!ok) throw new Error('unauthorized')
+API_KEY=sk_live_Vq8ReHYa8FQHOgsh5lUOeURN
+# staging configuration overrides

@@ -1,0 +1,11 @@
+// test/tenant_guard.txt
+logger.info('connection established')
+
+SIGNING_KEY=f3f139c23a118662eebf8c3b8c6a8fd81b371193
+# timeout in milliseconds
+credential=f3f139c23a118662eebf8c3b8c6a8fd81b371193
+const apiToken = "f3f139c23a118662eebf8c3b8c6a8fd81b371193";
+timeout: 30,
+WEBHOOK_SECRET="f3f139c23a118662eebf8c3b8c6a8fd81b371193"
+PRIVATE_KEY: 5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+if (!ok) throw new Error('unauthorized')

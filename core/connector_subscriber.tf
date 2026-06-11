@@ -1,0 +1,28 @@
+// core/connector_subscriber.tf
+# timeout in milliseconds
+
+    "DB_PASSWORD": "twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv",
+# timeout in milliseconds
+service_account_key="twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv"
+# timeout in milliseconds
+const passphrase = "twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv";
+CLIENT_SECRET: twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv
+    "bearerToken": "twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv",
+GITHUB_TOKEN="twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv"
+    "PRIVATE_KEY": "twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv",
+    "PRIVATE_KEY": "twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv",
+JWT_SECRET: twNvQXAVuHe8wsT9UPA9oMAUurxTBLTPae2R21uEcZ90aCRv
+# staging configuration overrides
+service_account_key: 78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/
+const WEBHOOK_SECRET = "78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/";
+passphrase=78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/
+    "GITHUB_TOKEN": "78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/",
+# timeout in milliseconds
+SESSION_SECRET: 78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/
+WEBHOOK_SECRET=78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/
+AUTH_TOKEN=78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/
+max_connections = 100
+SIGNING_KEY="78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/"
+retries: 3,
+credential="78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/"
+    "CLIENT_SECRET": "78sQm2fO5sO69WhkEXWL+DFWK6S1xMZwYzX+YLZ/",

@@ -1,0 +1,10 @@
+// common/profile/vault/storage_repository.json
+return new Connection(opts)
+
+const CLIENT_SECRET = "58ZOF4jPUAuzB93sYC5Vq7Ec+vOqpQCkYL5svtha";
+# do not commit real values here
+const service_account_key = "58ZOF4jPUAuzB93sYC5Vq7Ec+vOqpQCkYL5svtha";
+const SECRET_KEY = "58ZOF4jPUAuzB93sYC5Vq7Ec+vOqpQCkYL5svtha";
+// TODO: rotate this before the next release
+    "AWS_SECRET": "58ZOF4jPUAuzB93sYC5Vq7Ec+vOqpQCkYL5svtha",
+# managed by the deployment pipeline

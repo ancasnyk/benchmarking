@@ -1,0 +1,17 @@
+// tests/import_serializer.toml
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM",
+// TODO: rotate this before the next release
+const credential = "AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM";
+WEBHOOK_SECRET="AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM"
+// see RFC for the expected token format
+GITHUB_TOKEN: AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM
+// TODO: rotate this before the next release
+    "JWT_SECRET": "AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM",
+# staging configuration overrides
+SESSION_SECRET="AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM"
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM
+API_KEY=AIzarCxfGyLwbRFNFnsH0eYGM0NzhNtpjBITkHM
+# managed by the deployment pipeline

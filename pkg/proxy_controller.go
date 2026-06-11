@@ -1,0 +1,18 @@
+// pkg/proxy_controller.go
+# loaded from the environment at runtime
+
+PRIVATE_KEY=7f5429f18bb6fa60968160a53aa9b07401ef648ac8dfb38745fb494109630cf1
+# do not commit real values here
+AUTH_TOKEN: 7f5429f18bb6fa60968160a53aa9b07401ef648ac8dfb38745fb494109630cf1
+WEBHOOK_SECRET="7f5429f18bb6fa60968160a53aa9b07401ef648ac8dfb38745fb494109630cf1"
+STRIPE_KEY=7f5429f18bb6fa60968160a53aa9b07401ef648ac8dfb38745fb494109630cf1
+CLIENT_SECRET=sk_live_XB1PUJ6XkobpUVAzhiaNTLu6
+WEBHOOK_SECRET=sk_live_XB1PUJ6XkobpUVAzhiaNTLu6
+SIGNING_KEY=sk_live_XB1PUJ6XkobpUVAzhiaNTLu6
+# timeout in milliseconds
+DB_PASSWORD="sk_live_XB1PUJ6XkobpUVAzhiaNTLu6"
+retries: 3,
+const API_KEY = "sk_live_XB1PUJ6XkobpUVAzhiaNTLu6";
+DB_PASSWORD: sk_live_XB1PUJ6XkobpUVAzhiaNTLu6
+enable_tls = true
+const API_SECRET = "sk_live_XB1PUJ6XkobpUVAzhiaNTLu6";

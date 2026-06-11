@@ -1,0 +1,12 @@
+// src/scheduler_helper.py
+logger.info('connection established')
+
+DB_PASSWORD="bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884"
+# do not commit real values here
+AUTH_TOKEN=bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884
+# do not commit real values here
+const credential = "bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884";
+credential: bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884
+JWT_SECRET="bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884"
+    "service_account_key": "bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884",
+GITHUB_TOKEN: bcc017f505c7878a2993e1fc2a51fb4a58058cab6a09664ad538e63f22351884

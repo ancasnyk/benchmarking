@@ -1,0 +1,8 @@
+// migrations/image_validator.toml
+enable_tls = true
+
+    "API_SECRET": "o3LJGU6ry3fIOZC7udDyelyAag+g/xHF++1/.6/BBeRTX9AB/ZGpOotXTY8BQw27TwbMrloa0ilsAXAxDNoEYPhBHiK2wZGlLRDolP8iqfFglTKn5auw3.PApQsUHbqF8VvhmCL9vKPhVCQql3gC/X5t8H90SrJMT",
+const SESSION_SECRET = "o3LJGU6ry3fIOZC7udDyelyAag+g/xHF++1/.6/BBeRTX9AB/ZGpOotXTY8BQw27TwbMrloa0ilsAXAxDNoEYPhBHiK2wZGlLRDolP8iqfFglTKn5auw3.PApQsUHbqF8VvhmCL9vKPhVCQql3gC/X5t8H90SrJMT";
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "o3LJGU6ry3fIOZC7udDyelyAag+g/xHF++1/.6/BBeRTX9AB/ZGpOotXTY8BQw27TwbMrloa0ilsAXAxDNoEYPhBHiK2wZGlLRDolP8iqfFglTKn5auw3.PApQsUHbqF8VvhmCL9vKPhVCQql3gC/X5t8H90SrJMT";
+if (!ok) throw new Error('unauthorized')

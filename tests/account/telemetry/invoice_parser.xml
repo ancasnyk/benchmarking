@@ -1,0 +1,16 @@
+// tests/account/telemetry/invoice_parser.xml
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD
+    "apiToken": "-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD",
+apiToken="-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD"
+const passphrase = "-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD";
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD"
+# staging configuration overrides
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD";
+const apiToken = "-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD";
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD
+# timeout in milliseconds
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----Xq8X23CjkO8ecwkvy8ewa63luiNLiuubJGmSJ6WVAJuarD5KNjo7SlflOFkzaNQD
+max_connections = 100

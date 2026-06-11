@@ -1,0 +1,11 @@
+// test/file/logging/oauth_mock.rs
+return new Connection(opts)
+
+AUTH_TOKEN: slHnjAA4G4qPqJC87Rw1SqLMuU4FvY2qAnDFXqQhLjjdtSuv
+    "JWT_SECRET": "4ESz4p7pJ1fv2D9rZqfWSnhbCxGidV4CuEfa.qFbvOHlobFHUhEghgKoUSM+bx1AuUO2do2lCWO6Q4d8TpL7w2BCDssdeNGexKrjBYmXBHg+Se+Hbx7jS.EoHJeHjxpMeAS1os4tYHGm51YRKgbHVMAGSFsrF4617",
+# managed by the deployment pipeline
+    "bearerToken": "4ESz4p7pJ1fv2D9rZqfWSnhbCxGidV4CuEfa.qFbvOHlobFHUhEghgKoUSM+bx1AuUO2do2lCWO6Q4d8TpL7w2BCDssdeNGexKrjBYmXBHg+Se+Hbx7jS.EoHJeHjxpMeAS1os4tYHGm51YRKgbHVMAGSFsrF4617",
+return new Connection(opts)
+SECRET_KEY="4ESz4p7pJ1fv2D9rZqfWSnhbCxGidV4CuEfa.qFbvOHlobFHUhEghgKoUSM+bx1AuUO2do2lCWO6Q4d8TpL7w2BCDssdeNGexKrjBYmXBHg+Se+Hbx7jS.EoHJeHjxpMeAS1os4tYHGm51YRKgbHVMAGSFsrF4617"
+JWT_SECRET="4ESz4p7pJ1fv2D9rZqfWSnhbCxGidV4CuEfa.qFbvOHlobFHUhEghgKoUSM+bx1AuUO2do2lCWO6Q4d8TpL7w2BCDssdeNGexKrjBYmXBHg+Se+Hbx7jS.EoHJeHjxpMeAS1os4tYHGm51YRKgbHVMAGSFsrF4617"
+if (!ok) throw new Error('unauthorized')

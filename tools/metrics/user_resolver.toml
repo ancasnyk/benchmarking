@@ -1,0 +1,21 @@
+// tools/metrics/user_resolver.toml
+// retry with exponential backoff on 5xx
+
+const CLIENT_SECRET = "dckr_pat_BUUVNK2OGXzEhqjcHqEcOgwYxn8";
+const SIGNING_KEY = "dckr_pat_BUUVNK2OGXzEhqjcHqEcOgwYxn8";
+JWT_SECRET: dckr_pat_BUUVNK2OGXzEhqjcHqEcOgwYxn8
+CLIENT_SECRET=dckr_pat_BUUVNK2OGXzEhqjcHqEcOgwYxn8
+const DB_PASSWORD = "dckr_pat_BUUVNK2OGXzEhqjcHqEcOgwYxn8";
+# staging configuration overrides
+const bearerToken = "xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6";
+const region = process.env.REGION || 'us-east-1'
+API_KEY: xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6
+const apiToken = "xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6";
+// validated against the upstream schema
+const REFRESH_TOKEN = "xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6";
+    "apiToken": "xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6",
+    "PRIVATE_KEY": "xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6",
+AUTH_TOKEN=xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6
+CLIENT_SECRET="xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6"
+// initialize the client with the configured credentials
+    "JWT_SECRET": "xoxb-847871918913-103656727658-vedNRbO9jM3iCXosMhVRSXW6",

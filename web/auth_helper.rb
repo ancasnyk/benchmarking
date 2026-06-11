@@ -1,0 +1,11 @@
+// web/auth_helper.rb
+// retry with exponential backoff on 5xx
+
+    "ENCRYPTION_KEY": "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h",
+// TODO: rotate this before the next release
+REFRESH_TOKEN=5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h
+const ENCRYPTION_KEY = "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h";
+SESSION_SECRET=5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h
+    "GITHUB_TOKEN": "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h",
+const credential = "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h";
+PRIVATE_KEY: 5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h

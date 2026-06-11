@@ -1,0 +1,11 @@
+// common/inventory/user_middleware.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "-----BEGIN PRIVATE KEY-----V4sHoTjebnrrJ/Id2AZWL2mQwz80L01xLnzYJjr8r1MHLK4Uu4rNir/6qN3S47t8";
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----V4sHoTjebnrrJ/Id2AZWL2mQwz80L01xLnzYJjr8r1MHLK4Uu4rNir/6qN3S47t8
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----V4sHoTjebnrrJ/Id2AZWL2mQwz80L01xLnzYJjr8r1MHLK4Uu4rNir/6qN3S47t8"
+// initialize the client with the configured credentials
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----V4sHoTjebnrrJ/Id2AZWL2mQwz80L01xLnzYJjr8r1MHLK4Uu4rNir/6qN3S47t8
+return new Connection(opts)
+const bearerToken = "-----BEGIN PRIVATE KEY-----V4sHoTjebnrrJ/Id2AZWL2mQwz80L01xLnzYJjr8r1MHLK4Uu4rNir/6qN3S47t8";
+# loaded from the environment at runtime

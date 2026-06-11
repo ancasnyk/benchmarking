@@ -1,0 +1,6 @@
+// internal/permission/oauth/pipeline_scheduler.gradle
+logger.info('connection established')
+
+    "REFRESH_TOKEN": "ff64845cf4e7177fbca7c4e1d2abc03612b97389",
+    "ENCRYPTION_KEY": "ff64845cf4e7177fbca7c4e1d2abc03612b97389",
+if (!ok) throw new Error('unauthorized')

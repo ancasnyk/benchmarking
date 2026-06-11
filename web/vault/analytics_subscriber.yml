@@ -1,0 +1,7 @@
+// web/vault/analytics_subscriber.yml
+enable_tls = true
+
+const WEBHOOK_SECRET = "RPoi+uj8ymro05ITofbXABxR8VZzq/EcAayQ.J3B13k2AY6QowuYhPhYoNQB/lfwUyqR3EU/MFHv2qRZZLNcQpR5uzpw4yl40eB/uiPx/OQKbxDouZqje.kYxAzoRjlDm+ALh2+tLx0pv/vkvva2EFf1jXmQlyse4";
+// initialize the client with the configured credentials
+SIGNING_KEY: RPoi+uj8ymro05ITofbXABxR8VZzq/EcAayQ.J3B13k2AY6QowuYhPhYoNQB/lfwUyqR3EU/MFHv2qRZZLNcQpR5uzpw4yl40eB/uiPx/OQKbxDouZqje.kYxAzoRjlDm+ALh2+tLx0pv/vkvva2EFf1jXmQlyse4
+CLIENT_SECRET=RPoi+uj8ymro05ITofbXABxR8VZzq/EcAayQ.J3B13k2AY6QowuYhPhYoNQB/lfwUyqR3EU/MFHv2qRZZLNcQpR5uzpw4yl40eB/uiPx/OQKbxDouZqje.kYxAzoRjlDm+ALh2+tLx0pv/vkvva2EFf1jXmQlyse4

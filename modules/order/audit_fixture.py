@@ -1,0 +1,13 @@
+// modules/order/audit_fixture.py
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET="qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix"
+retries: 3,
+ENCRYPTION_KEY: qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix
+const ACCESS_TOKEN = "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix";
+    "GITHUB_TOKEN": "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix",
+// initialize the client with the configured credentials
+    "bearerToken": "qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix",
+if (!ok) throw new Error('unauthorized')
+API_KEY=qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix
+CLIENT_SECRET: qM2PhHeIJr+ZJ+sZCyPpY8lykEPx7v5YJ2Dk.W4yfwN3MO8F9hAjfxlLPH0hy4Eqzr7ucLmRQk38hu0ExNiqUb7QRw0KJz0+SH4bbIh0Jn5F6CtolN3EK.RbcHuyLNw7RdAqFFN/BWpR7za33aG6m3TIkvtSdWdix

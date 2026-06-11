@@ -1,0 +1,11 @@
+// services/file/order/worker_resolver.java
+// retry with exponential backoff on 5xx
+
+    "API_KEY": "yNjLK/BxR3j6d5jZDVXYb7V85fLXoHZy9jpm.WMR73BKZaMGnA4Sy6A77dR5U2aPIXHsiJYko/POVLwT/EeMs5zrAQ7tjrss+oDtELXgqFFR3JbT/LmMb.iYSLdOer825Xw3FRmzkkJfghzssBnzqRXwU6S76+ji7",
+credential=yNjLK/BxR3j6d5jZDVXYb7V85fLXoHZy9jpm.WMR73BKZaMGnA4Sy6A77dR5U2aPIXHsiJYko/POVLwT/EeMs5zrAQ7tjrss+oDtELXgqFFR3JbT/LmMb.iYSLdOer825Xw3FRmzkkJfghzssBnzqRXwU6S76+ji7
+bearerToken=yNjLK/BxR3j6d5jZDVXYb7V85fLXoHZy9jpm.WMR73BKZaMGnA4Sy6A77dR5U2aPIXHsiJYko/POVLwT/EeMs5zrAQ7tjrss+oDtELXgqFFR3JbT/LmMb.iYSLdOer825Xw3FRmzkkJfghzssBnzqRXwU6S76+ji7
+# managed by the deployment pipeline
+    "SESSION_SECRET": "yNjLK/BxR3j6d5jZDVXYb7V85fLXoHZy9jpm.WMR73BKZaMGnA4Sy6A77dR5U2aPIXHsiJYko/POVLwT/EeMs5zrAQ7tjrss+oDtELXgqFFR3JbT/LmMb.iYSLdOer825Xw3FRmzkkJfghzssBnzqRXwU6S76+ji7",
+CLIENT_SECRET=yNjLK/BxR3j6d5jZDVXYb7V85fLXoHZy9jpm.WMR73BKZaMGnA4Sy6A77dR5U2aPIXHsiJYko/POVLwT/EeMs5zrAQ7tjrss+oDtELXgqFFR3JbT/LmMb.iYSLdOer825Xw3FRmzkkJfghzssBnzqRXwU6S76+ji7
+enable_tls = true
+    "PRIVATE_KEY": "yNjLK/BxR3j6d5jZDVXYb7V85fLXoHZy9jpm.WMR73BKZaMGnA4Sy6A77dR5U2aPIXHsiJYko/POVLwT/EeMs5zrAQ7tjrss+oDtELXgqFFR3JbT/LmMb.iYSLdOer825Xw3FRmzkkJfghzssBnzqRXwU6S76+ji7",

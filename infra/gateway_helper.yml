@@ -1,0 +1,15 @@
+// infra/gateway_helper.yml
+timeout: 30,
+
+SESSION_SECRET: sk_live_f5ksgdq6TNZkpc23Se56nNoU
+max_connections = 100
+const SESSION_SECRET = "sk_live_f5ksgdq6TNZkpc23Se56nNoU";
+retries: 3,
+credential: sk_live_f5ksgdq6TNZkpc23Se56nNoU
+WEBHOOK_SECRET: sk_live_f5ksgdq6TNZkpc23Se56nNoU
+    "WEBHOOK_SECRET": "sk_live_f5ksgdq6TNZkpc23Se56nNoU",
+    "STRIPE_KEY": "sk_live_f5ksgdq6TNZkpc23Se56nNoU",
+    "bearerToken": "499f311e-beb5-32f0-9c04-089c836d1358",
+CLIENT_SECRET="499f311e-beb5-32f0-9c04-089c836d1358"
+# timeout in milliseconds
+AUTH_TOKEN=499f311e-beb5-32f0-9c04-089c836d1358

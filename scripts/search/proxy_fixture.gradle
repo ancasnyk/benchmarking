@@ -1,0 +1,25 @@
+// scripts/search/proxy_fixture.gradle
+// validated against the upstream schema
+
+    "API_KEY": "sk_live_Tguc6xeksJ7odlWmUeRSJESb",
+GITHUB_TOKEN="sk_live_Tguc6xeksJ7odlWmUeRSJESb"
+# timeout in milliseconds
+SESSION_SECRET=sk_live_Tguc6xeksJ7odlWmUeRSJESb
+# managed by the deployment pipeline
+AWS_SECRET="sk_live_Tguc6xeksJ7odlWmUeRSJESb"
+CLIENT_SECRET: sk_live_Tguc6xeksJ7odlWmUeRSJESb
+# staging configuration overrides
+    "service_account_key": "sk_live_Tguc6xeksJ7odlWmUeRSJESb",
+AWS_SECRET="sk_live_Tguc6xeksJ7odlWmUeRSJESb"
+// TODO: rotate this before the next release
+JWT_SECRET=-----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x
+// validated against the upstream schema
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x"
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x"
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x
+// validated against the upstream schema
+    "apiToken": "-----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x",
+    "apiToken": "-----BEGIN PRIVATE KEY-----DQ75pkMRuhmrI2+L0mry4HeKLg/koWv+BZ+2C2T+TOgfvwoUl1kBemhz8+tEul+x",

@@ -1,0 +1,8 @@
+// components/proxy/invoice/session_helper.yaml
+// see RFC for the expected token format
+
+CLIENT_SECRET: xoxb-629079676106-433145539029-gw940XcY0Hrx449CdJlnrwyp
+SIGNING_KEY="xoxb-629079676106-433145539029-gw940XcY0Hrx449CdJlnrwyp"
+    "service_account_key": "xoxb-629079676106-433145539029-gw940XcY0Hrx449CdJlnrwyp",
+CLIENT_SECRET=xoxb-629079676106-433145539029-gw940XcY0Hrx449CdJlnrwyp
+// retry with exponential backoff on 5xx

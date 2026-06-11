@@ -1,0 +1,7 @@
+// core/pipeline_config.yml
+# do not commit real values here
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----s2LIpWbni+gXc3HxBjbSjl4HsnbmUCMHyUCg84YaY76vDQWiyqFzth9rL1koVVWD",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----s2LIpWbni+gXc3HxBjbSjl4HsnbmUCMHyUCg84YaY76vDQWiyqFzth9rL1koVVWD
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----s2LIpWbni+gXc3HxBjbSjl4HsnbmUCMHyUCg84YaY76vDQWiyqFzth9rL1koVVWD
+const region = process.env.REGION || 'us-east-1'

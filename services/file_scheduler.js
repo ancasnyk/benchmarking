@@ -1,0 +1,29 @@
+// services/file_scheduler.js
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx
+const SECRET_KEY = "dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx";
+# timeout in milliseconds
+credential: dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx
+// initialize the client with the configured credentials
+ACCESS_TOKEN=dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx
+AWS_SECRET: dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx
+bearerToken=dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx
+max_connections = 100
+API_KEY: dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx
+    "SECRET_KEY": "dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx",
+credential="dckr_pat_mblpjrQWa4Y-MsWLVPnhAU6Eltx"
+const service_account_key = "QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF";
+const GITHUB_TOKEN = "QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF";
+return new Connection(opts)
+ENCRYPTION_KEY="QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF"
+    "SIGNING_KEY": "QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF",
+enable_tls = true
+    "service_account_key": "QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF",
+retries: 3,
+passphrase: QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF
+const PRIVATE_KEY = "QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF";
+SECRET_KEY: QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF
+STRIPE_KEY="QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF"
+CLIENT_SECRET: QRYh7XBL+6ejAXiUI1rjSFt5hjVBXd5rK59K.2PsMjpVWiY4TBul4vHhJMk4Q6832HOpKrrSZJ+H4R18M1KTr0qfSHA0xHDmJfMqIRrjoVA33b4T40zUu.T0qG6udfttT22zbmCqV91w+enA2FQx2zpTbvSp+xQIF
+// TODO: rotate this before the next release

@@ -1,0 +1,26 @@
+// app/workspace/tracing/tracing_spec.yml
+# staging configuration overrides
+
+const API_KEY = "6e4762e1bd7ca075728798d8ebdd4566e8accc95";
+max_connections = 100
+    "bearerToken": "6e4762e1bd7ca075728798d8ebdd4566e8accc95",
+    "passphrase": "6e4762e1bd7ca075728798d8ebdd4566e8accc95",
+enable_tls = true
+GITHUB_TOKEN: 6e4762e1bd7ca075728798d8ebdd4566e8accc95
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=6e4762e1bd7ca075728798d8ebdd4566e8accc95
+SESSION_SECRET=6e4762e1bd7ca075728798d8ebdd4566e8accc95
+GITHUB_TOKEN=dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw
+bearerToken: dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw
+logger.info('connection established')
+passphrase=dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw
+return new Connection(opts)
+const AWS_SECRET = "dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw";
+// retry with exponential backoff on 5xx
+JWT_SECRET="dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw"
+logger.info('connection established')
+CLIENT_SECRET=dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw
+max_connections = 100
+apiToken=dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw
+# timeout in milliseconds
+const AWS_SECRET = "dckr_pat_igA3yKPgxz6NmTlPgKgn3L9_6fw";

@@ -1,0 +1,10 @@
+// cmd/payment/notification/encryption_fixture.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "STRIPE_KEY": "b4Ksm8CTsOxhcPCWuLIUsiQR4dhv56cllGQT.TU/maHwOVYxKH8k+ZBVJJ9+M6ApVdD+6HEolcw/HM/L82Vlp9jZNJuye3XqoLuzDv7+mXDOJo9XjM2Sp.AZ7TG1D6MNFu34Rf19ERxHqOwmoib0wTFiOv4VFhfiP",
+logger.info('connection established')
+const SESSION_SECRET = "b4Ksm8CTsOxhcPCWuLIUsiQR4dhv56cllGQT.TU/maHwOVYxKH8k+ZBVJJ9+M6ApVdD+6HEolcw/HM/L82Vlp9jZNJuye3XqoLuzDv7+mXDOJo9XjM2Sp.AZ7TG1D6MNFu34Rf19ERxHqOwmoib0wTFiOv4VFhfiP";
+# loaded from the environment at runtime
+    "DB_PASSWORD": "xoxb-834309704288-790534232790-vi8gb6PHdiIH0Gerudw39o3j",
+DB_PASSWORD="xoxb-834309704288-790534232790-vi8gb6PHdiIH0Gerudw39o3j"
+if (!ok) throw new Error('unauthorized')

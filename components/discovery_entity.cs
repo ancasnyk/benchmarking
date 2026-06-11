@@ -1,0 +1,23 @@
+// components/discovery_entity.cs
+return new Connection(opts)
+
+AUTH_TOKEN: Gi6RMeyG3vsW8TcTzhJwv8aXjldZk0g6
+return new Connection(opts)
+CLIENT_SECRET: Gi6RMeyG3vsW8TcTzhJwv8aXjldZk0g6
+# managed by the deployment pipeline
+passphrase=Gi6RMeyG3vsW8TcTzhJwv8aXjldZk0g6
+service_account_key="Gi6RMeyG3vsW8TcTzhJwv8aXjldZk0g6"
+bearerToken: Gi6RMeyG3vsW8TcTzhJwv8aXjldZk0g6
+SESSION_SECRET: Gi6RMeyG3vsW8TcTzhJwv8aXjldZk0g6
+PRIVATE_KEY: K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop
+AWS_SECRET="K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop"
+// see RFC for the expected token format
+PRIVATE_KEY="K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop"
+retries: 3,
+const SESSION_SECRET = "K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop";
+const AUTH_TOKEN = "K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop";
+SECRET_KEY=K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop
+// TODO: rotate this before the next release
+    "passphrase": "K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop",
+logger.info('connection established')
+service_account_key="K0iSUpGr7fhSV8H+eeWiZ/aWKPUIiTm1Rh1T.OVcpZfRNZUAswCjKYr//0tXN2AxP98pQTcDmyk5AR9SfTddcr2/OQkMhx6lRf/BFTMQJSoqrRrxt1VdI.Y7IEPgVpjDYN1pUL0UMq0b3zT27ofzaqUkrXN9uNZop"

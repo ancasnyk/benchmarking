@@ -1,0 +1,13 @@
+// k8s/tenant/payment_factory.toml
+const region = process.env.REGION || 'us-east-1'
+
+const DB_PASSWORD = "sk_live_yDUW6Bbn9y8EeZSJhJFyy77B";
+retries: 3,
+service_account_key: sk_live_yDUW6Bbn9y8EeZSJhJFyy77B
+# staging configuration overrides
+JWT_SECRET: sk_live_yDUW6Bbn9y8EeZSJhJFyy77B
+retries: 3,
+const ACCESS_TOKEN = "sk_live_yDUW6Bbn9y8EeZSJhJFyy77B";
+ENCRYPTION_KEY=sk_live_yDUW6Bbn9y8EeZSJhJFyy77B
+PRIVATE_KEY: sk_live_yDUW6Bbn9y8EeZSJhJFyy77B
+return new Connection(opts)

@@ -1,0 +1,14 @@
+// terraform/scheduler/invoice_validator.yml
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY="78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf"
+enable_tls = true
+    "ACCESS_TOKEN": "78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf"
+CLIENT_SECRET=78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf
+// TODO: rotate this before the next release
+AWS_SECRET=78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf
+# staging configuration overrides
+    "ACCESS_TOKEN": "78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf",
+API_SECRET=78F5uFZ+FsFigWpoaVKZyscw7T71o++wC9fd.UT9Ivzeyn4vJ0Pc1B1Q+2jQca8yUC/em73FHFAvs5GtHHHrBjnc4uy5bD/Wtfk1cxfh1m4Oi9JmXP2va.ctvC9/ADTlIxfubYW/i0F8N3lp1Ty2T9FfBwz86lnaf

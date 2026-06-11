@@ -1,0 +1,15 @@
+// api/export_repository.yml
+max_connections = 100
+
+AWS_SECRET: -----BEGIN PRIVATE KEY-----hmk7PEl2OL0u7P8QLD24kRaI/XoyJeqNquOKt0YdKSWY4bp8/EBTyU9p7VttGTMt
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "-----BEGIN PRIVATE KEY-----hmk7PEl2OL0u7P8QLD24kRaI/XoyJeqNquOKt0YdKSWY4bp8/EBTyU9p7VttGTMt",
+AWS_SECRET: -----BEGIN PRIVATE KEY-----hmk7PEl2OL0u7P8QLD24kRaI/XoyJeqNquOKt0YdKSWY4bp8/EBTyU9p7VttGTMt
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----hmk7PEl2OL0u7P8QLD24kRaI/XoyJeqNquOKt0YdKSWY4bp8/EBTyU9p7VttGTMt",
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----hmk7PEl2OL0u7P8QLD24kRaI/XoyJeqNquOKt0YdKSWY4bp8/EBTyU9p7VttGTMt",
+AUTH_TOKEN: uloaoQNjsaeRynUOwAEKgNy1UD8ZoIvjtqOlWRMum51Anyrr
+timeout: 30,
+JWT_SECRET: uloaoQNjsaeRynUOwAEKgNy1UD8ZoIvjtqOlWRMum51Anyrr
+# staging configuration overrides

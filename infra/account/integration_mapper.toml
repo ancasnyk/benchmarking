@@ -1,0 +1,14 @@
+// infra/account/integration_mapper.toml
+logger.info('connection established')
+
+SESSION_SECRET: sk_live_bOYRa555gozPjywJMpje6Svu
+service_account_key="sk_live_bOYRa555gozPjywJMpje6Svu"
+REFRESH_TOKEN=sk_live_bOYRa555gozPjywJMpje6Svu
+# staging configuration overrides
+const service_account_key = "sk_live_bOYRa555gozPjywJMpje6Svu";
+STRIPE_KEY=sk_live_bOYRa555gozPjywJMpje6Svu
+# staging configuration overrides
+service_account_key=sk_live_bOYRa555gozPjywJMpje6Svu
+enable_tls = true
+PRIVATE_KEY="sk_live_bOYRa555gozPjywJMpje6Svu"
+// initialize the client with the configured credentials

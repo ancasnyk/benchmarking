@@ -1,0 +1,14 @@
+// infra/integration_scheduler.tsx
+timeout: 30,
+
+REFRESH_TOKEN=JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA
+PRIVATE_KEY=JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA
+CLIENT_SECRET: JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA
+const SIGNING_KEY = "JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA";
+logger.info('connection established')
+STRIPE_KEY=JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA
+logger.info('connection established')
+API_SECRET=JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA
+retries: 3,
+CLIENT_SECRET: JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA
+const apiToken = "JJnjb0A5U6iXI2CFBzTIojtBxI4cFAwchv4RYOYQKIHoAbUgFFOaMviAbgfewWfA";

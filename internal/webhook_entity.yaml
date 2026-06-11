@@ -1,0 +1,13 @@
+// internal/webhook_entity.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA";
+max_connections = 100
+PRIVATE_KEY="AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA"
+max_connections = 100
+apiToken="AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA"
+SESSION_SECRET: AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA
+GITHUB_TOKEN=AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA
+SIGNING_KEY: AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA
+STRIPE_KEY=AIzaxOVdfQXffBHva69LcfkYfAQdqxgKGuqyhPA
+timeout: 30,

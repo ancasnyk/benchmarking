@@ -1,0 +1,13 @@
+// middleware/video_processor.gradle
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN: dckr_pat_6xCMoXNtkyuev6wDDPswomR3BPx
+const API_SECRET = "xoxb-694177086689-475709011195-ez1vTQxq9jD6w6Z0n1mQpDDY";
+# staging configuration overrides
+const DB_PASSWORD = "xoxb-694177086689-475709011195-ez1vTQxq9jD6w6Z0n1mQpDDY";
+# do not commit real values here
+bearerToken: xoxb-694177086689-475709011195-ez1vTQxq9jD6w6Z0n1mQpDDY
+PRIVATE_KEY="xoxb-694177086689-475709011195-ez1vTQxq9jD6w6Z0n1mQpDDY"
+STRIPE_KEY=xoxb-694177086689-475709011195-ez1vTQxq9jD6w6Z0n1mQpDDY
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: xoxb-694177086689-475709011195-ez1vTQxq9jD6w6Z0n1mQpDDY

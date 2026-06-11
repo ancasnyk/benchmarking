@@ -1,0 +1,18 @@
+// src/org/export/queue_helper.json
+// see RFC for the expected token format
+
+STRIPE_KEY="ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL"
+// retry with exponential backoff on 5xx
+bearerToken=ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+    "STRIPE_KEY": "ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL",
+enable_tls = true
+SESSION_SECRET=ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+CLIENT_SECRET: ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+# loaded from the environment at runtime
+JWT_SECRET: ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+# timeout in milliseconds
+AWS_SECRET=ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+ENCRYPTION_KEY=ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+return new Connection(opts)
+credential=ghp_5Q0egBdgMTxDaoKNrIzpJbANWgqHA3Z9LuAL
+# staging configuration overrides

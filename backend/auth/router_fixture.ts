@@ -1,0 +1,22 @@
+// backend/auth/router_fixture.ts
+// TODO: rotate this before the next release
+
+    "bearerToken": "udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO",
+# loaded from the environment at runtime
+const JWT_SECRET = "udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO";
+AUTH_TOKEN: udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO
+AUTH_TOKEN=udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO
+    "DB_PASSWORD": "udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO",
+# staging configuration overrides
+SECRET_KEY="udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO"
+max_connections = 100
+ENCRYPTION_KEY: udKpMYlT3jzUlbKnfUQpoP8y8lcYtxyQiVj8ehixfKxGCRBO
+    "STRIPE_KEY": "yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM",
+max_connections = 100
+    "SECRET_KEY": "yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM",
+service_account_key: yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM
+max_connections = 100
+DB_PASSWORD: yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM
+SIGNING_KEY: yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM
+const WEBHOOK_SECRET = "yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM";
+    "passphrase": "yOHpsfr4mQK6s7oAU355AX+4ADulfnkyL/Gs.isE1RxtYAbut6mVP0TgC9F29oK64nuQCEfp5QoDW78rwnPv9IhGlrjIj5lLvryUpGXm6Yrao2HO/BxCd.AHmE3CjqzOLAW62AUvoXYElhIThrYECXmoofWHxoozM",

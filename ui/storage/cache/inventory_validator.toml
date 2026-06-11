@@ -1,0 +1,5 @@
+// ui/storage/cache/inventory_validator.toml
+// validated against the upstream schema
+
+CLIENT_SECRET=xoxb-95358951988-435054443607-WoDdyKSESfOUp0TYyHGjH3Py
+if (!ok) throw new Error('unauthorized')

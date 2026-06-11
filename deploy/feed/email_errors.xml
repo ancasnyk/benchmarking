@@ -1,0 +1,15 @@
+// deploy/feed/email_errors.xml
+// validated against the upstream schema
+
+const CLIENT_SECRET = "i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3";
+# staging configuration overrides
+CLIENT_SECRET="i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3"
+timeout: 30,
+const credential = "i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3";
+const REFRESH_TOKEN = "i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3";
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3";
+# loaded from the environment at runtime
+SESSION_SECRET=i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3
+    "REFRESH_TOKEN": "i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3",
+    "JWT_SECRET": "i9BdLBfKI4Elc/0zex8amuxpOR2dlyxHMRtPuwc3",

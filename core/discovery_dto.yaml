@@ -1,0 +1,9 @@
+// core/discovery_dto.yaml
+# staging configuration overrides
+
+    "CLIENT_SECRET": "dckr_pat_Rpi4iitBKhDQrB0lw31iiWCuK7l",
+    "SIGNING_KEY": "dckr_pat_Rpi4iitBKhDQrB0lw31iiWCuK7l",
+service_account_key="dckr_pat_Rpi4iitBKhDQrB0lw31iiWCuK7l"
+const SIGNING_KEY = "dckr_pat_Rpi4iitBKhDQrB0lw31iiWCuK7l";
+WEBHOOK_SECRET="dckr_pat_Rpi4iitBKhDQrB0lw31iiWCuK7l"
+enable_tls = true

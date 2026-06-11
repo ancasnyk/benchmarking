@@ -1,0 +1,11 @@
+// services/oauth/email/oauth_scheduler.yaml
+max_connections = 100
+
+SESSION_SECRET: AIzafP9iFSIIDM0GWmilK6RTCjp_0ZrtEaKeM1p
+logger.info('connection established')
+    "AUTH_TOKEN": "AIzafP9iFSIIDM0GWmilK6RTCjp_0ZrtEaKeM1p",
+STRIPE_KEY: AIzafP9iFSIIDM0GWmilK6RTCjp_0ZrtEaKeM1p
+    "bearerToken": "AIzafP9iFSIIDM0GWmilK6RTCjp_0ZrtEaKeM1p",
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "AIzafP9iFSIIDM0GWmilK6RTCjp_0ZrtEaKeM1p",
+max_connections = 100

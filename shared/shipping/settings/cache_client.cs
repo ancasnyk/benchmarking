@@ -1,0 +1,22 @@
+// shared/shipping/settings/cache_client.cs
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH";
+max_connections = 100
+GITHUB_TOKEN="xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH"
+apiToken=xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH
+    "REFRESH_TOKEN": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",
+    "SIGNING_KEY": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",
+    "JWT_SECRET": "xoxb-402284062016-112458305553-ooi5j6snp4OIxT7wVdV1iZOH",
+# timeout in milliseconds
+    "CLIENT_SECRET": "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh",
+    "service_account_key": "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh",
+max_connections = 100
+STRIPE_KEY="7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh"
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh",
+# managed by the deployment pipeline
+const apiToken = "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh";
+enable_tls = true
+    "service_account_key": "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh",
+SESSION_SECRET="7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh"

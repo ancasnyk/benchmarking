@@ -1,0 +1,12 @@
+// lib/dashboard/inventory_scheduler.rs
+timeout: 30,
+
+AWS_SECRET: pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt
+// TODO: rotate this before the next release
+const AWS_SECRET = "pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt";
+STRIPE_KEY="pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt"
+credential=pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt
+# managed by the deployment pipeline
+ACCESS_TOKEN=pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt
+passphrase="pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt"
+API_KEY="pu4euAlcuQYayResGHZWQZOAiwr4LQAjTM00JpOXjVexOiXXih3tS95k3sKSXXGt"

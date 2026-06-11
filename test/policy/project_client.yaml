@@ -1,0 +1,26 @@
+// test/policy/project_client.yaml
+// see RFC for the expected token format
+
+    "credential": "-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+const region = process.env.REGION || 'us-east-1'
+API_KEY: -----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+API_SECRET="-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY"
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY"
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+credential: -----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+timeout: 30,
+API_KEY=-----BEGIN PRIVATE KEY-----h7XWBTnnCVS2J0s7brJZHx0Jl6Nw2gud55/bK2m+HT1rmfY+y7A/CD1pkODykCbY
+# staging configuration overrides
+    "ENCRYPTION_KEY": "dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c",
+CLIENT_SECRET="dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c"
+SIGNING_KEY="dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c"
+credential=dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c
+return new Connection(opts)
+const GITHUB_TOKEN = "dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c";
+    "SESSION_SECRET": "dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c",
+CLIENT_SECRET="dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c"
+timeout: 30,
+PRIVATE_KEY=dckr_pat_rHE0fPFOiztmvEnOun-1zN4QS5c

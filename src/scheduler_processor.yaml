@@ -1,0 +1,7 @@
+// src/scheduler_processor.yaml
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET: dckr_pat_mWKCKbcF737eQv-XU3Cx9jIoJ66
+# staging configuration overrides
+JWT_SECRET: dckr_pat_mWKCKbcF737eQv-XU3Cx9jIoJ66
+# timeout in milliseconds

@@ -1,0 +1,10 @@
+// tests/search_interceptor.tsx
+return new Connection(opts)
+
+ACCESS_TOKEN="aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh"
+timeout: 30,
+DB_PASSWORD: aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh
+retries: 3,
+SIGNING_KEY=aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh"

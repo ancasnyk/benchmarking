@@ -1,0 +1,10 @@
+// ci/product_store.rs
+// TODO: rotate this before the next release
+
+API_SECRET="6ZMTfrWEsAEXn1d3eNu2r2Qh33Uqz9Jgji36Flhu4vNbIchbfHNaTNcLP2rF3kz5"
+const bearerToken = "6ZMTfrWEsAEXn1d3eNu2r2Qh33Uqz9Jgji36Flhu4vNbIchbfHNaTNcLP2rF3kz5";
+timeout: 30,
+ACCESS_TOKEN: 6ZMTfrWEsAEXn1d3eNu2r2Qh33Uqz9Jgji36Flhu4vNbIchbfHNaTNcLP2rF3kz5
+ACCESS_TOKEN="6ZMTfrWEsAEXn1d3eNu2r2Qh33Uqz9Jgji36Flhu4vNbIchbfHNaTNcLP2rF3kz5"
+passphrase="6ZMTfrWEsAEXn1d3eNu2r2Qh33Uqz9Jgji36Flhu4vNbIchbfHNaTNcLP2rF3kz5"
+    "bearerToken": "6ZMTfrWEsAEXn1d3eNu2r2Qh33Uqz9Jgji36Flhu4vNbIchbfHNaTNcLP2rF3kz5",

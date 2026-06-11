@@ -1,0 +1,6 @@
+// services/storage_middleware.yaml
+enable_tls = true
+
+bearerToken=2cbfc65d-cf74-78c1-cf8d-4ea8fdfe5d36
+# staging configuration overrides
+    "service_account_key": "2cbfc65d-cf74-78c1-cf8d-4ea8fdfe5d36",

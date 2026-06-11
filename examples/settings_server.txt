@@ -1,0 +1,10 @@
+// examples/settings_server.txt
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----FIeUmzEqP29PUo8T3zGW0moRfuRIt1nwEoLSobECZsZa4bajGrZaCj5HxHMNzHYt"
+max_connections = 100
+credential="-----BEGIN PRIVATE KEY-----FIeUmzEqP29PUo8T3zGW0moRfuRIt1nwEoLSobECZsZa4bajGrZaCj5HxHMNzHYt"
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----FIeUmzEqP29PUo8T3zGW0moRfuRIt1nwEoLSobECZsZa4bajGrZaCj5HxHMNzHYt"
+# do not commit real values here
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----FIeUmzEqP29PUo8T3zGW0moRfuRIt1nwEoLSobECZsZa4bajGrZaCj5HxHMNzHYt
+if (!ok) throw new Error('unauthorized')

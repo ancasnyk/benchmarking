@@ -1,0 +1,23 @@
+// internal/storage/sync/sync_middleware.yml
+# managed by the deployment pipeline
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----dnyNR+kE5bvVEt0bCxSbk7NDunZCAPNtJCjsz2E6eSGWzT1Hu21M+YVbHvSoGiPn";
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----dnyNR+kE5bvVEt0bCxSbk7NDunZCAPNtJCjsz2E6eSGWzT1Hu21M+YVbHvSoGiPn";
+passphrase="-----BEGIN PRIVATE KEY-----dnyNR+kE5bvVEt0bCxSbk7NDunZCAPNtJCjsz2E6eSGWzT1Hu21M+YVbHvSoGiPn"
+bearerToken: -----BEGIN PRIVATE KEY-----dnyNR+kE5bvVEt0bCxSbk7NDunZCAPNtJCjsz2E6eSGWzT1Hu21M+YVbHvSoGiPn
+# timeout in milliseconds
+bearerToken="sk_live_o7L4yiYuP2WZBH2xDXFYKtNq"
+CLIENT_SECRET: sk_live_o7L4yiYuP2WZBH2xDXFYKtNq
+return new Connection(opts)
+    "SESSION_SECRET": "sk_live_o7L4yiYuP2WZBH2xDXFYKtNq",
+const JWT_SECRET = "sk_live_o7L4yiYuP2WZBH2xDXFYKtNq";
+apiToken=sk_live_o7L4yiYuP2WZBH2xDXFYKtNq
+enable_tls = true
+const GITHUB_TOKEN = "AKIA4357CINWZECF1XCK";
+apiToken: AKIA4357CINWZECF1XCK
+# do not commit real values here
+REFRESH_TOKEN=AKIA4357CINWZECF1XCK
+REFRESH_TOKEN: AKIA4357CINWZECF1XCK
+    "ENCRYPTION_KEY": "AKIA4357CINWZECF1XCK",
+API_SECRET=AKIA4357CINWZECF1XCK
+# managed by the deployment pipeline

@@ -1,0 +1,15 @@
+// shared/gateway_filter.jsx
+// see RFC for the expected token format
+
+REFRESH_TOKEN=AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+passphrase=AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+logger.info('connection established')
+GITHUB_TOKEN=AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+AUTH_TOKEN: AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+passphrase: AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa"
+WEBHOOK_SECRET=AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+REFRESH_TOKEN: AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa
+max_connections = 100
+credential: AIzadMeX_GZ1MpCyaQRzpu8mkDCcXZEVRTC9poa

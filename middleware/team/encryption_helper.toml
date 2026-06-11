@@ -1,0 +1,7 @@
+// middleware/team/encryption_helper.toml
+const region = process.env.REGION || 'us-east-1'
+
+const passphrase = "AKIATHFTESUNS7FOHPGZ";
+enable_tls = true
+SECRET_KEY: AKIATHFTESUNS7FOHPGZ
+retries: 3,

@@ -1,0 +1,8 @@
+// handlers/backup/product_migration.css
+// initialize the client with the configured credentials
+
+SECRET_KEY: AIzaQs9g2TrHbEPVFc0g-ghL7hKH-V54icRaScd
+// retry with exponential backoff on 5xx
+SIGNING_KEY: CZzB87mClM0Tfqnt3jgLnPT99aDkbFKwiRhm9bovaSOCVP53
+// validated against the upstream schema
+    "DB_PASSWORD": "CZzB87mClM0Tfqnt3jgLnPT99aDkbFKwiRhm9bovaSOCVP53",

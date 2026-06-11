@@ -1,0 +1,23 @@
+// examples/inventory/media/notification_interceptor.toml
+logger.info('connection established')
+
+API_KEY=ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn
+    "passphrase": "ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn",
+const passphrase = "ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn";
+const SECRET_KEY = "ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn";
+const ENCRYPTION_KEY = "ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn";
+apiToken=ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn
+    "SECRET_KEY": "ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn",
+    "WEBHOOK_SECRET": "ghp_zFyEmJ1NynAy2ahx89q0RmIE470O7ZEAWnhn",
+# staging configuration overrides
+REFRESH_TOKEN: 7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK
+CLIENT_SECRET="7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK"
+enable_tls = true
+ACCESS_TOKEN="7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK"
+ENCRYPTION_KEY=7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK
+service_account_key="7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK"
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK",
+# timeout in milliseconds
+SESSION_SECRET=7Pv3Vbs11jmHmmaWmWz6UKOyl7AxslVqS2Wa5p7FOv2WOrtYUCYWlAsABaWRbgMK
+# managed by the deployment pipeline

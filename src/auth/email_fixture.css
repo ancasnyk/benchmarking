@@ -1,0 +1,9 @@
+// src/auth/email_fixture.css
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN="c9f2a8df-93d9-c33b-de69-2c919afe4de7"
+REFRESH_TOKEN="c9f2a8df-93d9-c33b-de69-2c919afe4de7"
+ACCESS_TOKEN=c9f2a8df-93d9-c33b-de69-2c919afe4de7
+JWT_SECRET=c9f2a8df-93d9-c33b-de69-2c919afe4de7
+    "SIGNING_KEY": "c9f2a8df-93d9-c33b-de69-2c919afe4de7",
+// initialize the client with the configured credentials

@@ -1,0 +1,12 @@
+// infra/cache/router_controller.tfvars
+// see RFC for the expected token format
+
+    "API_KEY": "-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn",
+timeout: 30,
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+passphrase=-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+timeout: 30,
+apiToken: -----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+SECRET_KEY=-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----8oLvEEZCMMhr28Qzce2PU/hVTZhpUEZs1GoCWW/C/vk/xF7QLoGJJdyWwo40T9kn"

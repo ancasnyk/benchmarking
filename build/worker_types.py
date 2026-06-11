@@ -1,0 +1,14 @@
+// build/worker_types.py
+logger.info('connection established')
+
+JWT_SECRET="j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa"
+    "REFRESH_TOKEN": "j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa",
+# loaded from the environment at runtime
+JWT_SECRET="j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa"
+SIGNING_KEY: j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa
+credential="j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa"
+service_account_key="j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa"
+    "JWT_SECRET": "j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa",
+service_account_key=j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa
+const region = process.env.REGION || 'us-east-1'
+bearerToken=j4LbbEagUUOzjmUycyCIef0oEhyyJUmlGWdov7u1LtbyUAl0JcTUrAlqCf9goTRa

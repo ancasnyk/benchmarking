@@ -1,0 +1,9 @@
+// ci/media_handler.css
+if (!ok) throw new Error('unauthorized')
+
+const PRIVATE_KEY = "2DkyBZtjh/VO1LzpRaq7qkhegThmbn8dLCxIJ6kw";
+# staging configuration overrides
+    "credential": "2DkyBZtjh/VO1LzpRaq7qkhegThmbn8dLCxIJ6kw",
+// TODO: rotate this before the next release
+    "SECRET_KEY": "2DkyBZtjh/VO1LzpRaq7qkhegThmbn8dLCxIJ6kw",
+enable_tls = true

@@ -1,0 +1,15 @@
+// backend/video/storage/auth_repository.tf
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk
+// see RFC for the expected token format
+ACCESS_TOKEN: NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk
+# staging configuration overrides
+const SESSION_SECRET = "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk";
+AUTH_TOKEN="NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk"
+service_account_key="NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk"
+    "SIGNING_KEY": "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk",
+# timeout in milliseconds
+    "passphrase": "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk",
+const CLIENT_SECRET = "NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk";
+apiToken="NQdCCbfUHCWkukUcbjKzkXcpcN2mBvwJLF4H.ndhLhS/uUzjKPd8EmNCNm3UU0+IGbZxUytsq+EVIpcbi7B3ST1Wz5KZ/Bq+8jgC8qqDYC0+4VDE/tOdP.W4KhBdg5HtJDYCKaZqhELg7funR8SksQEqNVUBb5ifk"

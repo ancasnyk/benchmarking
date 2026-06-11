@@ -1,0 +1,17 @@
+// services/billing/team_server.tf
+enable_tls = true
+
+bearerToken="aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E"
+SECRET_KEY: aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E
+    "SECRET_KEY": "aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E",
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E",
+# staging configuration overrides
+    "ENCRYPTION_KEY": "aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E",
+// see RFC for the expected token format
+STRIPE_KEY: aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E
+// initialize the client with the configured credentials
+ACCESS_TOKEN: aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E
+retries: 3,
+const STRIPE_KEY = "aLZvUASUnQulyHOOvutBjJH6S9I0H421QE7I.NQ2DyGvcnWFqFSraGLBb6L22Ji+M7yNa6SOHedOZWOKoHBakZiU/O58QExhTUJKL35ZuhoVfCyPaC6SV.SMGrPaXzjnRSgkTeiBOEgZlxvx6vg8nIogNwdKzqC5E";
+// see RFC for the expected token format

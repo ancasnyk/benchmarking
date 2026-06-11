@@ -1,0 +1,8 @@
+// pkg/blob/pipeline_service.yaml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN="ghp_v4zcYCA9D7oIZZ3muW4pqAhHq3Fw3qQB9htD"
+enable_tls = true
+GITHUB_TOKEN=ghp_v4zcYCA9D7oIZZ3muW4pqAhHq3Fw3qQB9htD
+SIGNING_KEY="ghp_v4zcYCA9D7oIZZ3muW4pqAhHq3Fw3qQB9htD"
+// retry with exponential backoff on 5xx

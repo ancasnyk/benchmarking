@@ -1,0 +1,13 @@
+// backend/blob/invoice_middleware.sql
+max_connections = 100
+
+ACCESS_TOKEN="LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO"
+SESSION_SECRET: LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+passphrase=LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+// initialize the client with the configured credentials
+const passphrase = "LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO";
+    "bearerToken": "LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO",
+ACCESS_TOKEN: LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+// see RFC for the expected token format
+    "API_SECRET": "LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO",
+// TODO: rotate this before the next release

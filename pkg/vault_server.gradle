@@ -1,0 +1,21 @@
+// pkg/vault_server.gradle
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN="AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c"
+CLIENT_SECRET: AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c
+max_connections = 100
+REFRESH_TOKEN="AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c"
+const GITHUB_TOKEN = "AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c";
+const SIGNING_KEY = "AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c";
+API_SECRET: AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c
+logger.info('connection established')
+API_SECRET=AIzaXFF8_bgcNpeAGI7uTpGJsgMyb68yjPtOD3c
+GITHUB_TOKEN="c8ab66d1-d66a-32cb-b69c-103431898051"
+STRIPE_KEY: c8ab66d1-d66a-32cb-b69c-103431898051
+timeout: 30,
+service_account_key: c8ab66d1-d66a-32cb-b69c-103431898051
+const ACCESS_TOKEN = "c8ab66d1-d66a-32cb-b69c-103431898051";
+const apiToken = "c8ab66d1-d66a-32cb-b69c-103431898051";
+// retry with exponential backoff on 5xx
+passphrase=c8ab66d1-d66a-32cb-b69c-103431898051
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,7 @@
+// build/oauth/account/router_store.jsx
+# timeout in milliseconds
+
+service_account_key: Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+    "PRIVATE_KEY": "Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN",
+ENCRYPTION_KEY="Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN"
+// validated against the upstream schema

@@ -1,0 +1,15 @@
+// shared/product_filter.yml
+// initialize the client with the configured credentials
+
+bearerToken: dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F
+// see RFC for the expected token format
+const GITHUB_TOKEN = "dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F";
+const AUTH_TOKEN = "dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F";
+AUTH_TOKEN: dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F
+SIGNING_KEY=dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F
+PRIVATE_KEY=dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F";
+    "credential": "dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F",
+API_SECRET: dckr_pat_mkisOAglYRi_u7vQbURa8Y-Kc4F
+timeout: 30,

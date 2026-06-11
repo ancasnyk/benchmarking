@@ -1,0 +1,16 @@
+// components/telemetry/secret/scheduler_filter.tsx
+# do not commit real values here
+
+    "AUTH_TOKEN": "O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm",
+# timeout in milliseconds
+SIGNING_KEY=O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm
+JWT_SECRET="O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm"
+const CLIENT_SECRET = "O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm";
+// validated against the upstream schema
+    "CLIENT_SECRET": "O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm",
+# loaded from the environment at runtime
+    "apiToken": "O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm",
+# staging configuration overrides
+    "SECRET_KEY": "O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm",
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "O4kPpVh3dmSgIGBg1SKzpydqjAB00EN9uMja.e9iDmRxkpPmb5Pn+I28FgZluhdg7VpEnlNPHm7HblKrdSwevqmq3A+wCCiZ9ZtngHzG2oJA1q2begcWy.41mHf5yKwA9kjoBFfeLAG8i2glzok1kYRx5p20+BzOm",

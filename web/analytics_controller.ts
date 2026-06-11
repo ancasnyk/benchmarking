@@ -1,0 +1,16 @@
+// web/analytics_controller.ts
+enable_tls = true
+
+SIGNING_KEY: 8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f
+JWT_SECRET="8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f"
+ACCESS_TOKEN="8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f"
+max_connections = 100
+CLIENT_SECRET="8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f"
+ACCESS_TOKEN="8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f"
+API_SECRET: 8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f
+ENCRYPTION_KEY: 8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f
+    "service_account_key": "8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f",
+enable_tls = true
+bearerToken: 8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f
+// TODO: rotate this before the next release
+    "SECRET_KEY": "8710a5a5e5f90b98dd80ded6e7de663e171f2cbec881be161cb11917a985a74f",

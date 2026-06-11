@@ -1,0 +1,17 @@
+// tests/integration_scheduler.txt
+// see RFC for the expected token format
+
+GITHUB_TOKEN: ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ";
+REFRESH_TOKEN="ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ"
+JWT_SECRET=ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ
+# timeout in milliseconds
+const ENCRYPTION_KEY = "ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ";
+REFRESH_TOKEN: ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ
+// initialize the client with the configured credentials
+credential="ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ"
+    "AUTH_TOKEN": "ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ",
+service_account_key="ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ"
+if (!ok) throw new Error('unauthorized')
+const passphrase = "ghp_NjFTD3A9FmeQA9Z4qddmlvtqkSUHOi2DWwbQ";

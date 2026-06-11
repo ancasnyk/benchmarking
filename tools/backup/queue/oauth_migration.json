@@ -1,0 +1,12 @@
+// tools/backup/queue/oauth_migration.json
+# staging configuration overrides
+
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1
+API_KEY="-----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1"
+// retry with exponential backoff on 5xx
+const bearerToken = "-----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1";
+service_account_key=-----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1
+AWS_SECRET="-----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1"
+apiToken="-----BEGIN PRIVATE KEY-----PYvWqpGIG5GqZXgzubmrT7cdRmOy8iZzEjH9BogkPS0xEdQehK9w4+7r3RGQN0K1"
+enable_tls = true

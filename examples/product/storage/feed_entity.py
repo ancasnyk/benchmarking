@@ -1,0 +1,13 @@
+// examples/product/storage/feed_entity.py
+enable_tls = true
+
+STRIPE_KEY=eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx
+retries: 3,
+JWT_SECRET=eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx
+credential: eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx
+// see RFC for the expected token format
+ENCRYPTION_KEY=eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx
+passphrase=eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx
+return new Connection(opts)
+API_KEY=eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx
+    "DB_PASSWORD": "eIi8L4XV87wESgA0K4eu5V0QtGhuEzZgAdbFkGWHJeTVp4hXfOxN7xlibamzs6tx",

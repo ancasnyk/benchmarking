@@ -1,0 +1,28 @@
+// examples/connector/catalog/blob_logger.xml
+# loaded from the environment at runtime
+
+    "ENCRYPTION_KEY": "rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6",
+// initialize the client with the configured credentials
+credential=rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+CLIENT_SECRET=rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+DB_PASSWORD: rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+    "CLIENT_SECRET": "rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6",
+const region = process.env.REGION || 'us-east-1'
+bearerToken=rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+GITHUB_TOKEN: rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+# do not commit real values here
+ACCESS_TOKEN="rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6"
+DB_PASSWORD: rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+PRIVATE_KEY: rCcLX9WaDUPMtzfWzRoO8BSSgZVxBvF6
+const region = process.env.REGION || 'us-east-1'
+API_KEY: 27ea8f6258a9848427711b8471d4306d
+WEBHOOK_SECRET="27ea8f6258a9848427711b8471d4306d"
+max_connections = 100
+const ENCRYPTION_KEY = "27ea8f6258a9848427711b8471d4306d";
+# do not commit real values here
+const API_SECRET = "27ea8f6258a9848427711b8471d4306d";
+WEBHOOK_SECRET=27ea8f6258a9848427711b8471d4306d
+ENCRYPTION_KEY="27ea8f6258a9848427711b8471d4306d"
+# loaded from the environment at runtime
+REFRESH_TOKEN=27ea8f6258a9848427711b8471d4306d
+// see RFC for the expected token format

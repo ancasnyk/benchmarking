@@ -1,0 +1,14 @@
+// middleware/router_seed.txt
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="AKIA0P26V9802RF28X1K"
+enable_tls = true
+ENCRYPTION_KEY: AKIA0P26V9802RF28X1K
+# timeout in milliseconds
+apiToken="AKIA0P26V9802RF28X1K"
+// see RFC for the expected token format
+    "CLIENT_SECRET": "AKIA0P26V9802RF28X1K",
+const SESSION_SECRET = "AKIA0P26V9802RF28X1K";
+# staging configuration overrides
+    "WEBHOOK_SECRET": "AKIA0P26V9802RF28X1K",
+// see RFC for the expected token format

@@ -1,0 +1,10 @@
+// test/cache/logging_interceptor.md
+return new Connection(opts)
+
+API_SECRET="AIzaqrJfwZAHEJbbEEocSfG4qGpwFlOAiPvBl13"
+STRIPE_KEY="AIzaqrJfwZAHEJbbEEocSfG4qGpwFlOAiPvBl13"
+# staging configuration overrides
+WEBHOOK_SECRET=AIzaqrJfwZAHEJbbEEocSfG4qGpwFlOAiPvBl13
+const AUTH_TOKEN = "AIzaqrJfwZAHEJbbEEocSfG4qGpwFlOAiPvBl13";
+REFRESH_TOKEN=AIzaqrJfwZAHEJbbEEocSfG4qGpwFlOAiPvBl13
+API_SECRET: AIzaqrJfwZAHEJbbEEocSfG4qGpwFlOAiPvBl13

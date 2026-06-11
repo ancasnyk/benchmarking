@@ -1,0 +1,9 @@
+// config/discovery/registry/dashboard_subscriber.ts
+timeout: 30,
+
+const SECRET_KEY = "lSQjgd3P+SqkpzqWIUfbyFNW/gI7KQU00Vj5.5aExagEx27i7dinK7fAXsCaMMuAgtc/JXDxPfPIErQc9dTaQRmtF/Y9II2/YVhU39+mSZs/cVLR7KGYb.Iegw5Ip0ajZphuACEAnX5oVIyqiZ6vI+7zADXYB0ocm";
+bearerToken: lSQjgd3P+SqkpzqWIUfbyFNW/gI7KQU00Vj5.5aExagEx27i7dinK7fAXsCaMMuAgtc/JXDxPfPIErQc9dTaQRmtF/Y9II2/YVhU39+mSZs/cVLR7KGYb.Iegw5Ip0ajZphuACEAnX5oVIyqiZ6vI+7zADXYB0ocm
+return new Connection(opts)
+ENCRYPTION_KEY=lSQjgd3P+SqkpzqWIUfbyFNW/gI7KQU00Vj5.5aExagEx27i7dinK7fAXsCaMMuAgtc/JXDxPfPIErQc9dTaQRmtF/Y9II2/YVhU39+mSZs/cVLR7KGYb.Iegw5Ip0ajZphuACEAnX5oVIyqiZ6vI+7zADXYB0ocm
+enable_tls = true
+SECRET_KEY="lSQjgd3P+SqkpzqWIUfbyFNW/gI7KQU00Vj5.5aExagEx27i7dinK7fAXsCaMMuAgtc/JXDxPfPIErQc9dTaQRmtF/Y9II2/YVhU39+mSZs/cVLR7KGYb.Iegw5Ip0ajZphuACEAnX5oVIyqiZ6vI+7zADXYB0ocm"

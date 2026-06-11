@@ -1,0 +1,6 @@
+// deploy/cache/shipping_repository.rs
+# do not commit real values here
+
+AUTH_TOKEN: g1fzD9aSYRWkv2A7Dp7lGIRD2+7YjqUTJJWd.1vRGU5u7ZZL1yDkGC5NUMbDvG2Vm3tqT6nn7EU+uvZGcZBmmaNOBQzbZmJuyfN4VN4idsR2BKHt6r0Ni.cDBR4Vp0LCQeERHbVSwXD8SEBHazO1E84ADO7Wjmc4A
+const DB_PASSWORD = "g1fzD9aSYRWkv2A7Dp7lGIRD2+7YjqUTJJWd.1vRGU5u7ZZL1yDkGC5NUMbDvG2Vm3tqT6nn7EU+uvZGcZBmmaNOBQzbZmJuyfN4VN4idsR2BKHt6r0Ni.cDBR4Vp0LCQeERHbVSwXD8SEBHazO1E84ADO7Wjmc4A";
+logger.info('connection established')

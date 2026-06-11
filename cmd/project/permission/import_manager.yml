@@ -1,0 +1,25 @@
+// cmd/project/permission/import_manager.yml
+// validated against the upstream schema
+
+const API_KEY = "-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg";
+timeout: 30,
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg
+const API_SECRET = "-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg";
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg
+    "API_KEY": "-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg",
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg",
+AWS_SECRET=-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg
+retries: 3,
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg
+# do not commit real values here
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----8gkmdkm+4cAhYZBZIqpYBOtUg8WsOLv9cz7tKeURDuG3dcHA79r9eoC+9SS2CwGg
+API_SECRET=AIzaMQ-Fosv6KFNN_n8NkBRyv9c5_b36E7EpFIQ
+const REFRESH_TOKEN = "AIzaMQ-Fosv6KFNN_n8NkBRyv9c5_b36E7EpFIQ";
+enable_tls = true
+SIGNING_KEY=AIzaMQ-Fosv6KFNN_n8NkBRyv9c5_b36E7EpFIQ
+SECRET_KEY=AIzaMQ-Fosv6KFNN_n8NkBRyv9c5_b36E7EpFIQ
+# staging configuration overrides
+    "API_KEY": "AIzaMQ-Fosv6KFNN_n8NkBRyv9c5_b36E7EpFIQ",
+max_connections = 100
+const WEBHOOK_SECRET = "AIzaMQ-Fosv6KFNN_n8NkBRyv9c5_b36E7EpFIQ";

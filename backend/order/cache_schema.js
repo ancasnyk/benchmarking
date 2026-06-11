@@ -1,0 +1,11 @@
+// backend/order/cache_schema.js
+# do not commit real values here
+
+WEBHOOK_SECRET="ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB"
+SECRET_KEY: ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB
+STRIPE_KEY: ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB
+    "SESSION_SECRET": "ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB",
+WEBHOOK_SECRET: ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB
+apiToken="ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB"
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY="ZKQG6iXHMnfXAmvpiQsL9mgTktdLPDonZmrIx7X1j0xT7HGARZhkhvoXGGj59qZB"

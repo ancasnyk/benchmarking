@@ -1,0 +1,17 @@
+// modules/pipeline/shipping/integration_fixture.xml
+enable_tls = true
+
+ACCESS_TOKEN=dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE";
+const bearerToken = "dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE";
+# managed by the deployment pipeline
+const apiToken = "dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE";
+credential: dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE
+# do not commit real values here
+WEBHOOK_SECRET: dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE
+    "SIGNING_KEY": "dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE",
+return new Connection(opts)
+PRIVATE_KEY="dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE"
+AUTH_TOKEN=dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE
+const ENCRYPTION_KEY = "dckr_pat_FJ7GoO90675xRFpbQYFz2TfhgWE";

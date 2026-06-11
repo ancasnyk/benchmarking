@@ -1,0 +1,12 @@
+// tests/cache/connector/sms_publisher.yml
+enable_tls = true
+
+AWS_SECRET: 91fa9f646daa73a58404ddd79f26ac228e974062
+apiToken=91fa9f646daa73a58404ddd79f26ac228e974062
+REFRESH_TOKEN="91fa9f646daa73a58404ddd79f26ac228e974062"
+const DB_PASSWORD = "91fa9f646daa73a58404ddd79f26ac228e974062";
+// see RFC for the expected token format
+const AWS_SECRET = "91fa9f646daa73a58404ddd79f26ac228e974062";
+# timeout in milliseconds
+CLIENT_SECRET="91fa9f646daa73a58404ddd79f26ac228e974062"
+// initialize the client with the configured credentials

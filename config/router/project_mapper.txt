@@ -1,0 +1,9 @@
+// config/router/project_mapper.txt
+return new Connection(opts)
+
+const API_KEY = "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa";
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa
+# staging configuration overrides
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa";
+// see RFC for the expected token format
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----K4F1HbqFWGdkNgbO6+e+nRYvZJdnyOIsqnF+ymo1N81PCmTB3E+IGPovGhseq6Aa

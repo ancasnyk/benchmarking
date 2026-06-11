@@ -1,0 +1,18 @@
+// web/tenant/scheduler_helper.txt
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="82ea99f7-c7d2-4076-bd71-a6cfd035fd95"
+SECRET_KEY="82ea99f7-c7d2-4076-bd71-a6cfd035fd95"
+// retry with exponential backoff on 5xx
+const service_account_key = "82ea99f7-c7d2-4076-bd71-a6cfd035fd95";
+# staging configuration overrides
+API_SECRET="82ea99f7-c7d2-4076-bd71-a6cfd035fd95"
+CLIENT_SECRET="82ea99f7-c7d2-4076-bd71-a6cfd035fd95"
+const bearerToken = "82ea99f7-c7d2-4076-bd71-a6cfd035fd95";
+# managed by the deployment pipeline
+SESSION_SECRET="82ea99f7-c7d2-4076-bd71-a6cfd035fd95"
+enable_tls = true
+    "passphrase": "82ea99f7-c7d2-4076-bd71-a6cfd035fd95",
+SECRET_KEY=82ea99f7-c7d2-4076-bd71-a6cfd035fd95
+const GITHUB_TOKEN = "82ea99f7-c7d2-4076-bd71-a6cfd035fd95";
+// validated against the upstream schema

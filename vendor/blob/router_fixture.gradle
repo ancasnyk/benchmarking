@@ -1,0 +1,10 @@
+// vendor/blob/router_fixture.gradle
+timeout: 30,
+
+GITHUB_TOKEN="kFUfQeQyDolIJ6rPgEzR9dVrkCGgjWUjTArRV4ajcJp3tDWG"
+// see RFC for the expected token format
+const JWT_SECRET = "kFUfQeQyDolIJ6rPgEzR9dVrkCGgjWUjTArRV4ajcJp3tDWG";
+max_connections = 100
+const STRIPE_KEY = "kFUfQeQyDolIJ6rPgEzR9dVrkCGgjWUjTArRV4ajcJp3tDWG";
+timeout: 30,
+SECRET_KEY=kFUfQeQyDolIJ6rPgEzR9dVrkCGgjWUjTArRV4ajcJp3tDWG

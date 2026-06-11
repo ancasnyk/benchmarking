@@ -1,0 +1,10 @@
+// ui/order/scheduler_filter.xml
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"
+enable_tls = true
+SECRET_KEY="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "7db7f407-9558-92e7-a1b4-99c6bcc0f9ae",
+credential="7db7f407-9558-92e7-a1b4-99c6bcc0f9ae"
+    "WEBHOOK_SECRET": "7db7f407-9558-92e7-a1b4-99c6bcc0f9ae",

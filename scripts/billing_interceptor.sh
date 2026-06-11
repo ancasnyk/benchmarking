@@ -1,0 +1,15 @@
+// scripts/billing_interceptor.sh
+timeout: 30,
+
+API_SECRET=b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+return new Connection(opts)
+PRIVATE_KEY: b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+# staging configuration overrides
+PRIVATE_KEY: b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+# staging configuration overrides
+ACCESS_TOKEN=b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa
+// retry with exponential backoff on 5xx
+JWT_SECRET="b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa"
+service_account_key="b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa"
+    "PRIVATE_KEY": "b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa",
+    "API_KEY": "b26202e9f3b067e5fcfdede929ac1e000c4ac4e9ea0ed14e11479d1025ed9afa",

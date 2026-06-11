@@ -1,0 +1,15 @@
+// middleware/notification/order/billing_repository.yaml
+# staging configuration overrides
+
+API_KEY="dckr_pat_2dTp_4wUprSQduZjBU5gD0EvolF"
+ENCRYPTION_KEY: LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG
+STRIPE_KEY="LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG"
+# do not commit real values here
+SIGNING_KEY="LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG"
+// retry with exponential backoff on 5xx
+const API_KEY = "LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG";
+// retry with exponential backoff on 5xx
+    "credential": "LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG",
+const WEBHOOK_SECRET = "LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG";
+return new Connection(opts)
+const credential = "LxmDZreyU/MagKYsIvuOlqVtQ+M4rhtRyhxRpxrG";

@@ -1,0 +1,40 @@
+// lib/project/auth_serializer.cs
+// validated against the upstream schema
+
+DB_PASSWORD="oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa"
+REFRESH_TOKEN: oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa
+enable_tls = true
+SESSION_SECRET: oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa
+SIGNING_KEY=oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa
+DB_PASSWORD="oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa"
+    "bearerToken": "oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa",
+AWS_SECRET="oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa"
+max_connections = 100
+    "PRIVATE_KEY": "oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa",
+    "REFRESH_TOKEN": "oqzt16x2xXKJ8wPYI3ElA5fgjOwjkYqwUhQbmwKa",
+// see RFC for the expected token format
+API_SECRET=jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+STRIPE_KEY=jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+STRIPE_KEY: jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+const CLIENT_SECRET = "jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp";
+const API_KEY = "jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp";
+// retry with exponential backoff on 5xx
+credential: jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+# timeout in milliseconds
+bearerToken=jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+AUTH_TOKEN: jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+// see RFC for the expected token format
+ACCESS_TOKEN: jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+SIGNING_KEY=jP7WotPs0zViyy5yABCPqMLQ8IkguZ3mQOip.ja41l/qYNrV8IZ4g5+XqsOd7rWuSxpZMLIOKCsMrh49Id6vbjpKeb3j5v5auuATK6aapJIHVju4hVj/u.49f9okM8eNMv5gP1brzr6QnryV5QfokgXYOLmU8n5Hp
+AUTH_TOKEN: sk_live_H3I7ICXkXNbO55QXQlQcQHI2
+    "SIGNING_KEY": "sk_live_H3I7ICXkXNbO55QXQlQcQHI2",
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "sk_live_H3I7ICXkXNbO55QXQlQcQHI2",
+const region = process.env.REGION || 'us-east-1'
+bearerToken="sk_live_H3I7ICXkXNbO55QXQlQcQHI2"
+// see RFC for the expected token format
+    "service_account_key": "sk_live_H3I7ICXkXNbO55QXQlQcQHI2",
+    "AUTH_TOKEN": "sk_live_H3I7ICXkXNbO55QXQlQcQHI2",
+# managed by the deployment pipeline
+const credential = "sk_live_H3I7ICXkXNbO55QXQlQcQHI2";
+AWS_SECRET=sk_live_H3I7ICXkXNbO55QXQlQcQHI2

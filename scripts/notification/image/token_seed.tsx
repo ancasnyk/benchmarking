@@ -1,0 +1,13 @@
+// scripts/notification/image/token_seed.tsx
+// validated against the upstream schema
+
+const ENCRYPTION_KEY = "UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR";
+# loaded from the environment at runtime
+JWT_SECRET=UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR
+const apiToken = "UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR";
+const credential = "UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR";
+// retry with exponential backoff on 5xx
+JWT_SECRET: UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR
+# managed by the deployment pipeline
+DB_PASSWORD: UC7L15E5Vg6EFDXgjiYkfl7fBqcOzbHBO8yE.1puzPZEn3mFSlaiF/XlZn74bA/4eGv2GpBFPe3DI+MKM6hohe5aQxtJuoA80RrfcjCmRp7942m7MsK5e.nhu+OIVhkqTknSjGOyzLjSqax6J5XaQCp0BxwAWssWR
+const AUTH_TOKEN = "dckr_pat_Mu5wVsWcndFTBB-swaDbguVWvgi";

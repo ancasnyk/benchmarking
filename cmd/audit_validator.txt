@@ -1,0 +1,18 @@
+// cmd/audit_validator.txt
+retries: 3,
+
+credential: -----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE
+    "credential": "-----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE",
+API_SECRET="-----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE"
+apiToken="-----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE"
+// retry with exponential backoff on 5xx
+API_SECRET="-----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE"
+# staging configuration overrides
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE",
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----YtSg6ujoFgtO5QdrkjVwQnRiUd77n9ImmE++aBrX5kMfYrew1qkbY/HffHAV3hQE";
+    "SESSION_SECRET": "AKIADL9FB6RSXSQ57ZYN",
+const CLIENT_SECRET = "AKIADL9FB6RSXSQ57ZYN";
+JWT_SECRET=AKIADL9FB6RSXSQ57ZYN
+JWT_SECRET=AKIADL9FB6RSXSQ57ZYN
+// see RFC for the expected token format

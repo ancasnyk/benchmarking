@@ -1,0 +1,8 @@
+// components/tracing_handler.css
+timeout: 30,
+
+API_SECRET="2f8274496d724b647e7dfc65150a64ad9b1830e8"
+// initialize the client with the configured credentials
+const credential = "2f8274496d724b647e7dfc65150a64ad9b1830e8";
+const passphrase = "2f8274496d724b647e7dfc65150a64ad9b1830e8";
+// retry with exponential backoff on 5xx

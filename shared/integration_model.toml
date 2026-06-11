@@ -1,0 +1,10 @@
+// shared/integration_model.toml
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY: sk_live_2mo8hX095OS579Y4dc9eTgP3
+service_account_key=sk_live_2mo8hX095OS579Y4dc9eTgP3
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "sk_live_2mo8hX095OS579Y4dc9eTgP3";
+// TODO: rotate this before the next release
+API_KEY="sk_live_2mo8hX095OS579Y4dc9eTgP3"
+max_connections = 100

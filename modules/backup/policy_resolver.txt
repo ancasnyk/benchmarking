@@ -1,0 +1,14 @@
+// modules/backup/policy_resolver.txt
+logger.info('connection established')
+
+    "DB_PASSWORD": "AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa",
+timeout: 30,
+SECRET_KEY: AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+// see RFC for the expected token format
+const credential = "AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa";
+ENCRYPTION_KEY: AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+# managed by the deployment pipeline
+REFRESH_TOKEN=AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+apiToken=AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+SIGNING_KEY: AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+const DB_PASSWORD = "AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa";

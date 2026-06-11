@@ -1,0 +1,11 @@
+// modules/settings/catalog/vault_service.gradle
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "sk_live_YO2iTdQ5xE2Li3CRtHlBUgXi",
+const AUTH_TOKEN = "sk_live_YO2iTdQ5xE2Li3CRtHlBUgXi";
+ACCESS_TOKEN: sk_live_YO2iTdQ5xE2Li3CRtHlBUgXi
+// initialize the client with the configured credentials
+passphrase="sk_live_YO2iTdQ5xE2Li3CRtHlBUgXi"
+max_connections = 100
+SESSION_SECRET=sk_live_YO2iTdQ5xE2Li3CRtHlBUgXi
+const API_SECRET = "sk_live_YO2iTdQ5xE2Li3CRtHlBUgXi";

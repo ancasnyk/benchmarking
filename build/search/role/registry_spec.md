@@ -1,0 +1,16 @@
+// build/search/role/registry_spec.md
+// see RFC for the expected token format
+
+GITHUB_TOKEN=H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY
+retries: 3,
+AWS_SECRET="H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY"
+# do not commit real values here
+CLIENT_SECRET="H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY"
+if (!ok) throw new Error('unauthorized')
+bearerToken="H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY"
+// initialize the client with the configured credentials
+const API_SECRET = "H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY";
+// see RFC for the expected token format
+    "CLIENT_SECRET": "H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY",
+const JWT_SECRET = "H0lPlXIlGdgJgVmKQHFVfCzHicvLyF0g0Xql.wWE26rBvsYESPeGRcNyPLxbswuox7hl3xG/MwwaTQGNIcKr+iWOMwXwlP9cMxbKnvrWc5kRPtVwiOkD7.ePUJEvWR1chv3sPZgAiq/HNctc8lRaI3hSQQY1nS2IY";
+enable_tls = true

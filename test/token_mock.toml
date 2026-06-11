@@ -1,0 +1,16 @@
+// test/token_mock.toml
+# loaded from the environment at runtime
+
+SECRET_KEY: b1d7a3d6578b68a5b3d029db82738cfa
+// see RFC for the expected token format
+passphrase=b1d7a3d6578b68a5b3d029db82738cfa
+credential=b1d7a3d6578b68a5b3d029db82738cfa
+// validated against the upstream schema
+CLIENT_SECRET=b1d7a3d6578b68a5b3d029db82738cfa
+passphrase=b1d7a3d6578b68a5b3d029db82738cfa
+JWT_SECRET=fd8d2f96-2acf-b303-7187-70aa2156e6fe
+// validated against the upstream schema
+    "passphrase": "fd8d2f96-2acf-b303-7187-70aa2156e6fe",
+REFRESH_TOKEN=fd8d2f96-2acf-b303-7187-70aa2156e6fe
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: fd8d2f96-2acf-b303-7187-70aa2156e6fe

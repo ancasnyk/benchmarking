@@ -1,0 +1,32 @@
+// src/media/worker/integration_provider.gradle
+# timeout in milliseconds
+
+AUTH_TOKEN=IdnzDGpaHYmVhrTiYc5TyIXWSBGELtmeUUlt09CLQi4LmJuaeYj1sDSyUWlTsScV
+timeout: 30,
+bearerToken: IdnzDGpaHYmVhrTiYc5TyIXWSBGELtmeUUlt09CLQi4LmJuaeYj1sDSyUWlTsScV
+enable_tls = true
+AWS_SECRET: IdnzDGpaHYmVhrTiYc5TyIXWSBGELtmeUUlt09CLQi4LmJuaeYj1sDSyUWlTsScV
+bearerToken: IdnzDGpaHYmVhrTiYc5TyIXWSBGELtmeUUlt09CLQi4LmJuaeYj1sDSyUWlTsScV
+API_KEY=dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+GITHUB_TOKEN="dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY"
+ACCESS_TOKEN: dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+const SIGNING_KEY = "dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY";
+return new Connection(opts)
+SESSION_SECRET=dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+SIGNING_KEY=dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+SESSION_SECRET=dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+// validated against the upstream schema
+CLIENT_SECRET=dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+retries: 3,
+GITHUB_TOKEN=dckr_pat_mtSRkNg05RaRryaaBQRrful1gZY
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC",
+# timeout in milliseconds
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC
+// TODO: rotate this before the next release
+apiToken=-----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC
+retries: 3,
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC
+passphrase="-----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC"
+return new Connection(opts)
+const apiToken = "-----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----ZhB+oe7l1CBvAA/ea9oo6uvjXwwBUjwNorxgJdAtrCMpSoi8i7PrICwp28lXgcmC";

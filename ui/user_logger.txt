@@ -1,0 +1,20 @@
+// ui/user_logger.txt
+retries: 3,
+
+    "ACCESS_TOKEN": "59o3KY4urmZ3o3UG4kIykw3x96yjgfxMV3obrgkxvwzUcTZ6aa8fSecotVp1xOUH",
+CLIENT_SECRET=59o3KY4urmZ3o3UG4kIykw3x96yjgfxMV3obrgkxvwzUcTZ6aa8fSecotVp1xOUH
+const AWS_SECRET = "59o3KY4urmZ3o3UG4kIykw3x96yjgfxMV3obrgkxvwzUcTZ6aa8fSecotVp1xOUH";
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "59o3KY4urmZ3o3UG4kIykw3x96yjgfxMV3obrgkxvwzUcTZ6aa8fSecotVp1xOUH";
+bearerToken="59o3KY4urmZ3o3UG4kIykw3x96yjgfxMV3obrgkxvwzUcTZ6aa8fSecotVp1xOUH"
+retries: 3,
+CLIENT_SECRET: 59o3KY4urmZ3o3UG4kIykw3x96yjgfxMV3obrgkxvwzUcTZ6aa8fSecotVp1xOUH
+# managed by the deployment pipeline
+AUTH_TOKEN="2oZqO1wiCMM8FRsDjow1tLdYZP/cmW9nonT4.nLLSp6+w4GsIY3MRlVdjkHZcOzCKnxNvdqet+3NRc6lciCP3EeIpOXuzoS73MTMD17rDAdNVPPjY5cx8.C3Dx43E+syYWpfPKJHVsD4GU3v57doTjDj4nhl1cWX6"
+DB_PASSWORD=2oZqO1wiCMM8FRsDjow1tLdYZP/cmW9nonT4.nLLSp6+w4GsIY3MRlVdjkHZcOzCKnxNvdqet+3NRc6lciCP3EeIpOXuzoS73MTMD17rDAdNVPPjY5cx8.C3Dx43E+syYWpfPKJHVsD4GU3v57doTjDj4nhl1cWX6
+apiToken: 2oZqO1wiCMM8FRsDjow1tLdYZP/cmW9nonT4.nLLSp6+w4GsIY3MRlVdjkHZcOzCKnxNvdqet+3NRc6lciCP3EeIpOXuzoS73MTMD17rDAdNVPPjY5cx8.C3Dx43E+syYWpfPKJHVsD4GU3v57doTjDj4nhl1cWX6
+const apiToken = "yucIgRbdQqjl4TNYh1FA0OgTV1ecXsFDX3nHEK9y1gCBL5eJwZ6YyQdc53czDXlM";
+logger.info('connection established')
+DB_PASSWORD: yucIgRbdQqjl4TNYh1FA0OgTV1ecXsFDX3nHEK9y1gCBL5eJwZ6YyQdc53czDXlM
+JWT_SECRET: yucIgRbdQqjl4TNYh1FA0OgTV1ecXsFDX3nHEK9y1gCBL5eJwZ6YyQdc53czDXlM
+# managed by the deployment pipeline

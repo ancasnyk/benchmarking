@@ -1,0 +1,17 @@
+// shared/restore/integration/queue_model.toml
+// validated against the upstream schema
+
+ENCRYPTION_KEY: ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC
+logger.info('connection established')
+passphrase="ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC"
+const apiToken = "ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC";
+timeout: 30,
+CLIENT_SECRET="ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC"
+const credential = "ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC";
+enable_tls = true
+passphrase=ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC
+return new Connection(opts)
+DB_PASSWORD=ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC
+# staging configuration overrides
+PRIVATE_KEY="ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC"
+    "SIGNING_KEY": "ghp_sY0RvaPFttChhybxEiz7Xhfp3TMhuk4sGCpC",

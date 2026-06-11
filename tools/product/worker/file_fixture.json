@@ -1,0 +1,26 @@
+// tools/product/worker/file_fixture.json
+retries: 3,
+
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz",
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+if (!ok) throw new Error('unauthorized')
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz";
+max_connections = 100
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz";
+// see RFC for the expected token format
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz";
+retries: 3,
+passphrase=-----BEGIN PRIVATE KEY-----LTu83MJOMQU9jEjLQ0w49OKNHkRTNd+xUiLfiEZ143qyyaAKZm+dqwiUDLz1oSqz
+    "apiToken": "dckr_pat_u6Bcg1ROLdkfm_vy5M6002VwA4Q",
+    "API_SECRET": "dckr_pat_u6Bcg1ROLdkfm_vy5M6002VwA4Q",
+AWS_SECRET=dckr_pat_u6Bcg1ROLdkfm_vy5M6002VwA4Q
+JWT_SECRET: dckr_pat_u6Bcg1ROLdkfm_vy5M6002VwA4Q
+GITHUB_TOKEN: dckr_pat_u6Bcg1ROLdkfm_vy5M6002VwA4Q
+    "ACCESS_TOKEN": "dckr_pat_u6Bcg1ROLdkfm_vy5M6002VwA4Q",

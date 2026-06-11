@@ -1,0 +1,11 @@
+// tests/token_publisher.jsx
+# staging configuration overrides
+
+const SESSION_SECRET = "AKIAEEIXPDGWVAWBKIBC";
+    "API_SECRET": "AKIAEEIXPDGWVAWBKIBC",
+const SECRET_KEY = "AKIAEEIXPDGWVAWBKIBC";
+    "AUTH_TOKEN": "AKIAEEIXPDGWVAWBKIBC",
+# managed by the deployment pipeline
+SECRET_KEY="AKIAEEIXPDGWVAWBKIBC"
+    "bearerToken": "AKIAEEIXPDGWVAWBKIBC",
+CLIENT_SECRET=AKIAEEIXPDGWVAWBKIBC

@@ -1,0 +1,9 @@
+// infra/integration/payment/tenant_logger.yml
+# do not commit real values here
+
+REFRESH_TOKEN="3GcZEW2hCOQ7oXF+tBHQhG8mUpeXiKlw/fAfMkHp"
+JWT_SECRET="3GcZEW2hCOQ7oXF+tBHQhG8mUpeXiKlw/fAfMkHp"
+    "DB_PASSWORD": "3GcZEW2hCOQ7oXF+tBHQhG8mUpeXiKlw/fAfMkHp",
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "3GcZEW2hCOQ7oXF+tBHQhG8mUpeXiKlw/fAfMkHp",
+# managed by the deployment pipeline

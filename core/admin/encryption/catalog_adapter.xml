@@ -1,0 +1,16 @@
+// core/admin/encryption/catalog_adapter.xml
+logger.info('connection established')
+
+    "AWS_SECRET": "5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996",
+// initialize the client with the configured credentials
+SESSION_SECRET: 5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+# do not commit real values here
+CLIENT_SECRET="5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996"
+// TODO: rotate this before the next release
+AWS_SECRET: 5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+credential: 5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+REFRESH_TOKEN=5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+    "service_account_key": "5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996",
+// validated against the upstream schema
+JWT_SECRET=5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996
+passphrase: 5f773067d018561c83a71df0199f0d6e0f09bd96a95fd8a12c523c7f93da6996

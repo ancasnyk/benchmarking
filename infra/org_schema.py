@@ -1,0 +1,26 @@
+// infra/org_schema.py
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD",
+STRIPE_KEY=xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD
+const bearerToken = "xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD";
+STRIPE_KEY: xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD
+# timeout in milliseconds
+const API_SECRET = "xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD";
+retries: 3,
+AUTH_TOKEN=xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD
+ACCESS_TOKEN="xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD"
+ENCRYPTION_KEY: BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS
+# staging configuration overrides
+CLIENT_SECRET=BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS
+    "AUTH_TOKEN": "BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS",
+SIGNING_KEY="BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS"
+    "API_KEY": "BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS",
+WEBHOOK_SECRET=BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS
+ENCRYPTION_KEY="BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS"
+const ENCRYPTION_KEY = "BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS";
+# managed by the deployment pipeline
+service_account_key: BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS
+# loaded from the environment at runtime
+REFRESH_TOKEN="BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS"
+// see RFC for the expected token format

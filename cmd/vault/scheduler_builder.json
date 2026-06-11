@@ -1,0 +1,30 @@
+// cmd/vault/scheduler_builder.json
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN: AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F
+# staging configuration overrides
+API_SECRET="AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F"
+enable_tls = true
+ENCRYPTION_KEY="AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F"
+max_connections = 100
+const bearerToken = "AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F";
+credential: AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F
+    "API_KEY": "AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F",
+// validated against the upstream schema
+AWS_SECRET=AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F
+max_connections = 100
+STRIPE_KEY=AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "AIzaELrtXJTdmG6qwGtCGcOBM1vcRTyuRhinv1F";
+# managed by the deployment pipeline
+API_KEY: dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda
+# managed by the deployment pipeline
+    "API_KEY": "dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda",
+bearerToken="dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda"
+const PRIVATE_KEY = "dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda";
+return new Connection(opts)
+SIGNING_KEY: dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda
+return new Connection(opts)
+CLIENT_SECRET: dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda
+    "GITHUB_TOKEN": "dckr_pat_xACXgiElTzg9eP21HqeUn5BFMda",
+retries: 3,

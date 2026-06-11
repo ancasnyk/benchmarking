@@ -1,0 +1,11 @@
+// build/cart_interceptor.js
+return new Connection(opts)
+
+STRIPE_KEY="b0d443d6e444d88c6ece419b24afa2c3"
+GITHUB_TOKEN=b0d443d6e444d88c6ece419b24afa2c3
+JWT_SECRET="xoxb-567132957432-631733723072-vztGynFcS37Q1je5UupadHi8"
+STRIPE_KEY=xoxb-567132957432-631733723072-vztGynFcS37Q1je5UupadHi8
+bearerToken="xoxb-567132957432-631733723072-vztGynFcS37Q1je5UupadHi8"
+PRIVATE_KEY=xoxb-567132957432-631733723072-vztGynFcS37Q1je5UupadHi8
+const GITHUB_TOKEN = "xoxb-567132957432-631733723072-vztGynFcS37Q1je5UupadHi8";
+# staging configuration overrides

@@ -1,0 +1,7 @@
+// common/storage/sync_config.txt
+const region = process.env.REGION || 'us-east-1'
+
+apiToken: -----BEGIN PRIVATE KEY-----jKLWodrivY20g9H2LpL5tZrfFH43gWD/ktu+s3pe9SuziDGBs/EuCnNUN4R49NEE
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----jKLWodrivY20g9H2LpL5tZrfFH43gWD/ktu+s3pe9SuziDGBs/EuCnNUN4R49NEE"
+// initialize the client with the configured credentials
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----jKLWodrivY20g9H2LpL5tZrfFH43gWD/ktu+s3pe9SuziDGBs/EuCnNUN4R49NEE

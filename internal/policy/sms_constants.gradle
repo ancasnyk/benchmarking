@@ -1,0 +1,17 @@
+// internal/policy/sms_constants.gradle
+# staging configuration overrides
+
+PRIVATE_KEY: c020b124-7608-ca27-7d2d-e964c576f98e
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="c020b124-7608-ca27-7d2d-e964c576f98e"
+SECRET_KEY=c020b124-7608-ca27-7d2d-e964c576f98e
+# timeout in milliseconds
+DB_PASSWORD=c020b124-7608-ca27-7d2d-e964c576f98e
+ENCRYPTION_KEY="c020b124-7608-ca27-7d2d-e964c576f98e"
+return new Connection(opts)
+    "WEBHOOK_SECRET": "c020b124-7608-ca27-7d2d-e964c576f98e",
+SIGNING_KEY="c020b124-7608-ca27-7d2d-e964c576f98e"
+AUTH_TOKEN="c020b124-7608-ca27-7d2d-e964c576f98e"
+max_connections = 100
+    "bearerToken": "c020b124-7608-ca27-7d2d-e964c576f98e",
+# staging configuration overrides

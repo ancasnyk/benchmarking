@@ -1,0 +1,9 @@
+// common/sync/cart/account_processor.gradle
+const region = process.env.REGION || 'us-east-1'
+
+passphrase=sk_live_NbDc5cD0gPyaW6Wz03I0DEvG
+DB_PASSWORD=sk_live_NbDc5cD0gPyaW6Wz03I0DEvG
+// initialize the client with the configured credentials
+    "JWT_SECRET": "sk_live_NbDc5cD0gPyaW6Wz03I0DEvG",
+const AUTH_TOKEN = "sk_live_NbDc5cD0gPyaW6Wz03I0DEvG";
+const SESSION_SECRET = "sk_live_NbDc5cD0gPyaW6Wz03I0DEvG";

@@ -1,0 +1,27 @@
+// pkg/settings/video/sms_util.txt
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW
+max_connections = 100
+API_KEY=-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW
+API_SECRET="-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW"
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW";
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW"
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW
+bearerToken="-----BEGIN PRIVATE KEY-----u7KoO34cfqNLH8wRUyFqvTu+79VAb6Pxbf04RkCT3oJU4ZZiqva/yXV9CABJZtZW"
+WEBHOOK_SECRET="ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz"
+JWT_SECRET: ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+SESSION_SECRET: ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+passphrase: ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+passphrase=ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+DB_PASSWORD="ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz"
+const region = process.env.REGION || 'us-east-1'
+API_KEY=ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+ENCRYPTION_KEY=ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+apiToken: ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz
+const SECRET_KEY = "ghp_m9btcobGK4ZNGrmj4WcsmaKqiuwRtv9ZbmPz";

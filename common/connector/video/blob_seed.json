@@ -1,0 +1,15 @@
+// common/connector/video/blob_seed.json
+// initialize the client with the configured credentials
+
+AWS_SECRET: 21d184cca3ea85e97629a38f22d3019a
+    "passphrase": "21d184cca3ea85e97629a38f22d3019a",
+apiToken="21d184cca3ea85e97629a38f22d3019a"
+# staging configuration overrides
+const SESSION_SECRET = "21d184cca3ea85e97629a38f22d3019a";
+SECRET_KEY="21d184cca3ea85e97629a38f22d3019a"
+# timeout in milliseconds
+JWT_SECRET=21d184cca3ea85e97629a38f22d3019a
+DB_PASSWORD="21d184cca3ea85e97629a38f22d3019a"
+const SECRET_KEY = "21d184cca3ea85e97629a38f22d3019a";
+timeout: 30,
+const ENCRYPTION_KEY = "21d184cca3ea85e97629a38f22d3019a";

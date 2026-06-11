@@ -1,0 +1,12 @@
+// backend/settings/media_controller.rb
+logger.info('connection established')
+
+REFRESH_TOKEN="HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf"
+// initialize the client with the configured credentials
+apiToken: HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf
+apiToken=HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf
+    "REFRESH_TOKEN": "HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf",
+// TODO: rotate this before the next release
+JWT_SECRET="HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf"
+return new Connection(opts)
+const PRIVATE_KEY = "HMTRfx4WMFmtDmnaGCwcBoSZjUlglBViHixu.ZzvdTCUyNfQJSXLlfpWtWp5cdqdUySsWJKCyVNZV7wdKyICqqT1fsk1+0z8kgxTQ6ygN/LRNoIj9NszM./G6PVHfzjM3E/pxCkAFvxOs9n48TQcH8wTRZ4nOr3Uf";

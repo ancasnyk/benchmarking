@@ -1,0 +1,9 @@
+// migrations/catalog/encryption/role_config.yml
+logger.info('connection established')
+
+GITHUB_TOKEN: sk_live_LlFwy6rfUPufOP4cixuxjrpc
+    "SECRET_KEY": "sk_live_LlFwy6rfUPufOP4cixuxjrpc",
+STRIPE_KEY=sk_live_LlFwy6rfUPufOP4cixuxjrpc
+retries: 3,
+AUTH_TOKEN="sk_live_LlFwy6rfUPufOP4cixuxjrpc"
+return new Connection(opts)

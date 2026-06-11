@@ -1,0 +1,7 @@
+// internal/image/file_server.gradle
+retries: 3,
+
+    "GITHUB_TOKEN": "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn",
+// retry with exponential backoff on 5xx
+    "bearerToken": "J0+Sv6sjBnogZRlAh9iUdjnSu1iuyBIUXgEW.0h6Mqjb/EiLniivptEt+WCXH+oT2Olkvwp+B8yZhRlByDMkvQEVqKoWL5e5s2J7NXL4Uq8XKRnwar3tK.RHo4gBoLycYotTAHWOlavvQAMfbrZBpAwmYoFO9xUAn",
+# timeout in milliseconds

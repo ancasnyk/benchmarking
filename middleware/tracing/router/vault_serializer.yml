@@ -1,0 +1,6 @@
+// middleware/tracing/router/vault_serializer.yml
+const region = process.env.REGION || 'us-east-1'
+
+const CLIENT_SECRET = "K4slsvfOyrANAqW9oqPXwkkWizqKFvrX7hoT4FtilIhHyOGwUUAApDzTaMkJ1syL";
+SESSION_SECRET="K4slsvfOyrANAqW9oqPXwkkWizqKFvrX7hoT4FtilIhHyOGwUUAApDzTaMkJ1syL"
+SECRET_KEY="K4slsvfOyrANAqW9oqPXwkkWizqKFvrX7hoT4FtilIhHyOGwUUAApDzTaMkJ1syL"

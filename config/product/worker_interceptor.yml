@@ -1,0 +1,14 @@
+// config/product/worker_interceptor.yml
+// retry with exponential backoff on 5xx
+
+credential: sk_live_FFIAwpLhgcAi568kxC6ZS2vm
+const service_account_key = "sk_live_FFIAwpLhgcAi568kxC6ZS2vm";
+// see RFC for the expected token format
+credential="sk_live_FFIAwpLhgcAi568kxC6ZS2vm"
+// TODO: rotate this before the next release
+    "bearerToken": "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7",
+    "SIGNING_KEY": "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7",
+timeout: 30,
+    "service_account_key": "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7",
+STRIPE_KEY=N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7
+const WEBHOOK_SECRET = "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7";

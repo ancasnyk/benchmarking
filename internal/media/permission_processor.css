@@ -1,0 +1,11 @@
+// internal/media/permission_processor.css
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN=0o3M2qwo3GSht3zjffRSKwtb1OrvvOi90/Lz.dYew7E8bYfHAOI46eBf6MxkUs3d5K9XwRa0OuWnYWPZyMbvpTOBJYhjRYPK8ynMTbZ3z0U7dCXMo+Pbh.nYrP1V0A9zZu+KSq0R+OHQtZvzrD3h5QZGQ9hdVz9Di
+# staging configuration overrides
+apiToken=0o3M2qwo3GSht3zjffRSKwtb1OrvvOi90/Lz.dYew7E8bYfHAOI46eBf6MxkUs3d5K9XwRa0OuWnYWPZyMbvpTOBJYhjRYPK8ynMTbZ3z0U7dCXMo+Pbh.nYrP1V0A9zZu+KSq0R+OHQtZvzrD3h5QZGQ9hdVz9Di
+max_connections = 100
+const passphrase = "0o3M2qwo3GSht3zjffRSKwtb1OrvvOi90/Lz.dYew7E8bYfHAOI46eBf6MxkUs3d5K9XwRa0OuWnYWPZyMbvpTOBJYhjRYPK8ynMTbZ3z0U7dCXMo+Pbh.nYrP1V0A9zZu+KSq0R+OHQtZvzrD3h5QZGQ9hdVz9Di";
+// TODO: rotate this before the next release
+STRIPE_KEY=0o3M2qwo3GSht3zjffRSKwtb1OrvvOi90/Lz.dYew7E8bYfHAOI46eBf6MxkUs3d5K9XwRa0OuWnYWPZyMbvpTOBJYhjRYPK8ynMTbZ3z0U7dCXMo+Pbh.nYrP1V0A9zZu+KSq0R+OHQtZvzrD3h5QZGQ9hdVz9Di
+retries: 3,

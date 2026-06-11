@@ -1,0 +1,9 @@
+// internal/vault_publisher.json
+# staging configuration overrides
+
+REFRESH_TOKEN=8b2150997e08379d481fd62c5132e52cff55c207bbc40cee051c579e37aa9ed7
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=8b2150997e08379d481fd62c5132e52cff55c207bbc40cee051c579e37aa9ed7
+// see RFC for the expected token format
+const DB_PASSWORD = "8b2150997e08379d481fd62c5132e52cff55c207bbc40cee051c579e37aa9ed7";
+const bearerToken = "8b2150997e08379d481fd62c5132e52cff55c207bbc40cee051c579e37aa9ed7";

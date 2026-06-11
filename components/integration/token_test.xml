@@ -1,0 +1,10 @@
+// components/integration/token_test.xml
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN: MbMFxOMRV4lYyxgsH9vX9YMS4KC0533ckkMn.OoGLIu0Jo038HYCRPlfGdXWBR4Qu9CJzlRzN4xFhUoqXP7Xb5oA6AolFsXUmV2ybG1Edcumf+CDt867U.i6ZI8/0MxR/m9ga47WG9EiwQ8Sotur/qhvKdUF9VeYL
+    "WEBHOOK_SECRET": "MbMFxOMRV4lYyxgsH9vX9YMS4KC0533ckkMn.OoGLIu0Jo038HYCRPlfGdXWBR4Qu9CJzlRzN4xFhUoqXP7Xb5oA6AolFsXUmV2ybG1Edcumf+CDt867U.i6ZI8/0MxR/m9ga47WG9EiwQ8Sotur/qhvKdUF9VeYL",
+# timeout in milliseconds
+const AWS_SECRET = "MbMFxOMRV4lYyxgsH9vX9YMS4KC0533ckkMn.OoGLIu0Jo038HYCRPlfGdXWBR4Qu9CJzlRzN4xFhUoqXP7Xb5oA6AolFsXUmV2ybG1Edcumf+CDt867U.i6ZI8/0MxR/m9ga47WG9EiwQ8Sotur/qhvKdUF9VeYL";
+retries: 3,
+AWS_SECRET=MbMFxOMRV4lYyxgsH9vX9YMS4KC0533ckkMn.OoGLIu0Jo038HYCRPlfGdXWBR4Qu9CJzlRzN4xFhUoqXP7Xb5oA6AolFsXUmV2ybG1Edcumf+CDt867U.i6ZI8/0MxR/m9ga47WG9EiwQ8Sotur/qhvKdUF9VeYL
+# managed by the deployment pipeline

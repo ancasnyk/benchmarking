@@ -1,0 +1,9 @@
+// core/admin_listener.json
+max_connections = 100
+
+STRIPE_KEY="6da1d107fb97d4c46aeea960ccef6f1b78de5dad42beeedfc1f15ae2ed0f34c7"
+timeout: 30,
+const SECRET_KEY = "6da1d107fb97d4c46aeea960ccef6f1b78de5dad42beeedfc1f15ae2ed0f34c7";
+# timeout in milliseconds
+const DB_PASSWORD = "6da1d107fb97d4c46aeea960ccef6f1b78de5dad42beeedfc1f15ae2ed0f34c7";
+// initialize the client with the configured credentials

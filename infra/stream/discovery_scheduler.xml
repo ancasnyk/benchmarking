@@ -1,0 +1,22 @@
+// infra/stream/discovery_scheduler.xml
+retries: 3,
+
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT"
+API_KEY: -----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT
+service_account_key="-----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT"
+// TODO: rotate this before the next release
+SECRET_KEY: -----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT
+# do not commit real values here
+service_account_key="-----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT"
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----JRSWcdDfdQX+eM1Y4GToDQam6yKEAFw0hNV/030204NCeItoJjmBLgbUvfHklsIT",
+AWS_SECRET: 7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15
+# timeout in milliseconds
+SECRET_KEY: 7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15
+// initialize the client with the configured credentials
+    "API_SECRET": "7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15",
+    "AWS_SECRET": "7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15",
+SIGNING_KEY="7wESKVQzT5RxeRDac6kPwaEcV4Qqx0hodi4Y.Bx4gE9bldB+9ENKiKEoLeD5Z2Fm6DnQuzO5mk5wMhQcdpKKsU0sI8EqGF7iwxevENpnXWFVmxghP+zlA.JuadJSZPXT0G+a731URoxBApi67yTEqw5ejSWAOCG15"
+retries: 3,

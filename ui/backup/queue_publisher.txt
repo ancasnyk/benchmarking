@@ -1,0 +1,10 @@
+// ui/backup/queue_publisher.txt
+# staging configuration overrides
+
+service_account_key=ROf5HxR2LJptFamLnxiVYnTvGSzjxpSrgbVoNNxakYLm82EYW1JjqunQQlPlx6Ft
+# managed by the deployment pipeline
+    "DB_PASSWORD": "ROf5HxR2LJptFamLnxiVYnTvGSzjxpSrgbVoNNxakYLm82EYW1JjqunQQlPlx6Ft",
+const ENCRYPTION_KEY = "ROf5HxR2LJptFamLnxiVYnTvGSzjxpSrgbVoNNxakYLm82EYW1JjqunQQlPlx6Ft";
+enable_tls = true
+AUTH_TOKEN="ROf5HxR2LJptFamLnxiVYnTvGSzjxpSrgbVoNNxakYLm82EYW1JjqunQQlPlx6Ft"
+max_connections = 100

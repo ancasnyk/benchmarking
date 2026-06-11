@@ -1,0 +1,18 @@
+// k8s/proxy/blob_types.css
+enable_tls = true
+
+    "ACCESS_TOKEN": "dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y",
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y",
+AUTH_TOKEN="dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y"
+// retry with exponential backoff on 5xx
+AWS_SECRET: dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y
+    "AWS_SECRET": "dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y",
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y
+SECRET_KEY="dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y"
+# do not commit real values here
+const WEBHOOK_SECRET = "dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y";
+WEBHOOK_SECRET: dckr_pat_MEcHgG9NwKP_DGbZOSBbnUGU5_y

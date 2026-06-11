@@ -1,0 +1,7 @@
+// ci/encryption/permission_serializer.tsx
+enable_tls = true
+
+const SECRET_KEY = "oDe1JuFIQvCijZDBpLa7iiSpmucvUC70lynjgw5L5uG5H7qh";
+API_KEY: oDe1JuFIQvCijZDBpLa7iiSpmucvUC70lynjgw5L5uG5H7qh
+STRIPE_KEY=oDe1JuFIQvCijZDBpLa7iiSpmucvUC70lynjgw5L5uG5H7qh
+apiToken="oDe1JuFIQvCijZDBpLa7iiSpmucvUC70lynjgw5L5uG5H7qh"

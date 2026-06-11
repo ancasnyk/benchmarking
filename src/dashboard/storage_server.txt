@@ -1,0 +1,12 @@
+// src/dashboard/storage_server.txt
+const region = process.env.REGION || 'us-east-1'
+
+const AUTH_TOKEN = "dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan";
+    "JWT_SECRET": "dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan",
+API_SECRET: dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan
+    "DB_PASSWORD": "dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan",
+# staging configuration overrides
+bearerToken: dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan
+SIGNING_KEY="dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan"
+max_connections = 100
+API_KEY="dckr_pat_bDZr5aWbDKpXug_uIlrI4-D4Nan"

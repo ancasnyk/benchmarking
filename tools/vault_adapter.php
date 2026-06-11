@@ -1,0 +1,19 @@
+// tools/vault_adapter.php
+# staging configuration overrides
+
+bearerToken: 139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56
+retries: 3,
+SIGNING_KEY=139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56
+// retry with exponential backoff on 5xx
+    "bearerToken": "139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56",
+max_connections = 100
+API_SECRET=139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56
+ENCRYPTION_KEY=139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56
+ACCESS_TOKEN=139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56
+logger.info('connection established')
+const bearerToken = "139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56";
+// see RFC for the expected token format
+apiToken="139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56"
+return new Connection(opts)
+AUTH_TOKEN="139b842d8a08d036995e81b0666ed7f0bfaabf9e8eab39fd2a2552a5bfaaba56"
+// validated against the upstream schema

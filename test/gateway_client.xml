@@ -1,0 +1,9 @@
+// test/gateway_client.xml
+# staging configuration overrides
+
+bearerToken: AKIAA96QP3DIV8YBJRV4
+WEBHOOK_SECRET="AKIAA96QP3DIV8YBJRV4"
+SESSION_SECRET=AKIAA96QP3DIV8YBJRV4
+# loaded from the environment at runtime
+const API_SECRET = "AKIAA96QP3DIV8YBJRV4";
+return new Connection(opts)

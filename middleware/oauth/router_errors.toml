@@ -1,0 +1,9 @@
+// middleware/oauth/router_errors.toml
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY="sCneTxUfYprhU8yaY5iqBvF9+bvVT89QW8vADIFv"
+PRIVATE_KEY=sCneTxUfYprhU8yaY5iqBvF9+bvVT89QW8vADIFv
+API_SECRET="sCneTxUfYprhU8yaY5iqBvF9+bvVT89QW8vADIFv"
+API_KEY="sCneTxUfYprhU8yaY5iqBvF9+bvVT89QW8vADIFv"
+const ACCESS_TOKEN = "sCneTxUfYprhU8yaY5iqBvF9+bvVT89QW8vADIFv";
+# staging configuration overrides

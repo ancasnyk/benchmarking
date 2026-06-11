@@ -1,0 +1,21 @@
+// pkg/feed/storage/router_model.xml
+// initialize the client with the configured credentials
+
+SECRET_KEY: s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+timeout: 30,
+service_account_key=s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+    "SESSION_SECRET": "s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J",
+timeout: 30,
+    "JWT_SECRET": "s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J",
+credential=s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+JWT_SECRET="s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J"
+DB_PASSWORD=s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+timeout: 30,
+SIGNING_KEY=s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+CLIENT_SECRET: s4C5yM8yA7ye1Bxbj50BNwSSX3210n3J
+timeout: 30,
+    "SESSION_SECRET": "s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE",
+# loaded from the environment at runtime
+const JWT_SECRET = "s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE";
+max_connections = 100
+API_SECRET: s3hvmAJjrNyyP6jZzZaZZ041QV2gvXAybn8z.hOGHZKThSotOaXiu2H9f+SZ8OoI3NWM5InVMwTLcFEQNWRbjI2anAu5CyGGA3tr36D4QqOhWpZpijVao.eObPY6pNec3LrbWhkQ2FkTHFQWP103pjbUiGvJl6yFE

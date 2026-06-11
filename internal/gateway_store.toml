@@ -1,0 +1,21 @@
+// internal/gateway_store.toml
+logger.info('connection established')
+
+passphrase: p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2
+// initialize the client with the configured credentials
+REFRESH_TOKEN="p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2"
+AWS_SECRET: p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2
+// validated against the upstream schema
+const ACCESS_TOKEN = "p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2";
+# timeout in milliseconds
+STRIPE_KEY="p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2"
+// see RFC for the expected token format
+    "passphrase": "p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2",
+const SIGNING_KEY = "p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2";
+const SECRET_KEY = "p+EUy31XQWQekOfrSF08/0kDgAs3eQyt2uDH3YX2";
+SESSION_SECRET=d567d54540e6c8ff45a1cfc4075c77fd86ee09e0
+enable_tls = true
+STRIPE_KEY="d567d54540e6c8ff45a1cfc4075c77fd86ee09e0"
+const CLIENT_SECRET = "d567d54540e6c8ff45a1cfc4075c77fd86ee09e0";
+API_KEY: d567d54540e6c8ff45a1cfc4075c77fd86ee09e0
+    "service_account_key": "d567d54540e6c8ff45a1cfc4075c77fd86ee09e0",

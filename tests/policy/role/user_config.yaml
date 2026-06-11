@@ -1,0 +1,28 @@
+// tests/policy/role/user_config.yaml
+logger.info('connection established')
+
+CLIENT_SECRET=AKIAEPFDRX8X87IEYGWR
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=AKIAEPFDRX8X87IEYGWR
+DB_PASSWORD: AKIAEPFDRX8X87IEYGWR
+timeout: 30,
+    "credential": "AKIAEPFDRX8X87IEYGWR",
+# loaded from the environment at runtime
+ENCRYPTION_KEY: AKIAEPFDRX8X87IEYGWR
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="AKIAEPFDRX8X87IEYGWR"
+if (!ok) throw new Error('unauthorized')
+apiToken="AKIAEPFDRX8X87IEYGWR"
+const WEBHOOK_SECRET = "AKIAEPFDRX8X87IEYGWR";
+DB_PASSWORD: AKIAEPFDRX8X87IEYGWR
+API_KEY: khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri
+# managed by the deployment pipeline
+CLIENT_SECRET=khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri
+API_SECRET="khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri"
+const GITHUB_TOKEN = "khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri";
+service_account_key="khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri"
+    "ACCESS_TOKEN": "khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri",
+// retry with exponential backoff on 5xx
+SESSION_SECRET=khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri
+GITHUB_TOKEN="khlOanahfkrTeeklbh7ByUMXJAFTABbIjOfwR6Ri"
+const region = process.env.REGION || 'us-east-1'

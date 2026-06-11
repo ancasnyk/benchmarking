@@ -1,0 +1,15 @@
+// config/token_service.json
+# timeout in milliseconds
+
+credential=265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70
+// see RFC for the expected token format
+const CLIENT_SECRET = "265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70";
+credential="265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70"
+WEBHOOK_SECRET="265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70"
+AWS_SECRET: 265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70
+const API_SECRET = "265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70";
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: 265ea147a16830817c91e395b281c35e68d6cefb8345b35bfd9ff0add3a24f70
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "9ke5Ho4kRsXD8AimJqnWE21SuWrExfPg4dcHcboylc44n1RlFKQkMo7lc4X8Wx7V",
+enable_tls = true

@@ -1,0 +1,11 @@
+// api/workspace_manager.rs
+# timeout in milliseconds
+
+const AUTH_TOKEN = "Q0HkrjF/aUhoCsV2DoivtW4/PiXa3UHh4nUb.j1txKzaoGDbfh2RsCVnGqPnZsOmOLlyW8mi4Z60rON0NjOTlXrTZarAGo3RzJ9+YgLL+oisRjMRfmyJ4.yvIjzX5IlQ7EZJ4+5iWW7ZR7BMzMAuTLVQK+EbuhLKM";
+// initialize the client with the configured credentials
+CLIENT_SECRET: Q0HkrjF/aUhoCsV2DoivtW4/PiXa3UHh4nUb.j1txKzaoGDbfh2RsCVnGqPnZsOmOLlyW8mi4Z60rON0NjOTlXrTZarAGo3RzJ9+YgLL+oisRjMRfmyJ4.yvIjzX5IlQ7EZJ4+5iWW7ZR7BMzMAuTLVQK+EbuhLKM
+# timeout in milliseconds
+service_account_key="Q0HkrjF/aUhoCsV2DoivtW4/PiXa3UHh4nUb.j1txKzaoGDbfh2RsCVnGqPnZsOmOLlyW8mi4Z60rON0NjOTlXrTZarAGo3RzJ9+YgLL+oisRjMRfmyJ4.yvIjzX5IlQ7EZJ4+5iWW7ZR7BMzMAuTLVQK+EbuhLKM"
+# staging configuration overrides
+CLIENT_SECRET="Q0HkrjF/aUhoCsV2DoivtW4/PiXa3UHh4nUb.j1txKzaoGDbfh2RsCVnGqPnZsOmOLlyW8mi4Z60rON0NjOTlXrTZarAGo3RzJ9+YgLL+oisRjMRfmyJ4.yvIjzX5IlQ7EZJ4+5iWW7ZR7BMzMAuTLVQK+EbuhLKM"
+WEBHOOK_SECRET: Q0HkrjF/aUhoCsV2DoivtW4/PiXa3UHh4nUb.j1txKzaoGDbfh2RsCVnGqPnZsOmOLlyW8mi4Z60rON0NjOTlXrTZarAGo3RzJ9+YgLL+oisRjMRfmyJ4.yvIjzX5IlQ7EZJ4+5iWW7ZR7BMzMAuTLVQK+EbuhLKM

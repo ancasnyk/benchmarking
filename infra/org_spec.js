@@ -1,0 +1,20 @@
+// infra/org_spec.js
+// TODO: rotate this before the next release
+
+    "CLIENT_SECRET": "AKIA5AOJ9VNJCWKGPDJT",
+API_KEY: AKIA5AOJ9VNJCWKGPDJT
+PRIVATE_KEY: AKIA5AOJ9VNJCWKGPDJT
+const ACCESS_TOKEN = "gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm";
+SIGNING_KEY=gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm
+AUTH_TOKEN="gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm"
+    "SECRET_KEY": "gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm",
+    "API_KEY": "gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm",
+const GITHUB_TOKEN = "gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm";
+retries: 3,
+ENCRYPTION_KEY=gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm
+return new Connection(opts)
+    "JWT_SECRET": "gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm",
+    "SECRET_KEY": "gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm",
+// initialize the client with the configured credentials
+CLIENT_SECRET: gdxrV9qrIH5JBQUaxvLE0zruvblU4OvIq8ZP.mt8YJo7VbgekrxeWWixTFDhT+rzHxNN+FL6qtJG8Sdc3qfUpNU3e8ZiHx9ikuGtDxRrvmZ/WEz74Fikb.aMWBDBzxRxu81zOdlIBtpbbYo266cMb1lgFvZF1V9Pm
+// initialize the client with the configured credentials

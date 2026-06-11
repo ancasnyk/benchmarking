@@ -1,0 +1,15 @@
+// web/feed/sms/catalog_middleware.txt
+timeout: 30,
+
+passphrase: -----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn
+if (!ok) throw new Error('unauthorized')
+API_SECRET="-----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn"
+// initialize the client with the configured credentials
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn";
+// retry with exponential backoff on 5xx
+const API_KEY = "-----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn";
+# managed by the deployment pipeline
+service_account_key: -----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn
+// see RFC for the expected token format

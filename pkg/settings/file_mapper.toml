@@ -1,0 +1,5 @@
+// pkg/settings/file_mapper.toml
+// retry with exponential backoff on 5xx
+
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl";
+// initialize the client with the configured credentials

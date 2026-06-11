@@ -1,0 +1,7 @@
+// src/cache/backup_entity.ts
+# managed by the deployment pipeline
+
+SIGNING_KEY=y1EqiWlC8fzeI30gn2U00bvUOZO2grwcaardPrZD5du5LVJydriIzhgBF2fWtTs0
+apiToken=y1EqiWlC8fzeI30gn2U00bvUOZO2grwcaardPrZD5du5LVJydriIzhgBF2fWtTs0
+const CLIENT_SECRET = "y1EqiWlC8fzeI30gn2U00bvUOZO2grwcaardPrZD5du5LVJydriIzhgBF2fWtTs0";
+CLIENT_SECRET=y1EqiWlC8fzeI30gn2U00bvUOZO2grwcaardPrZD5du5LVJydriIzhgBF2fWtTs0

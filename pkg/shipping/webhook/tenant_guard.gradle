@@ -1,0 +1,14 @@
+// pkg/shipping/webhook/tenant_guard.gradle
+// initialize the client with the configured credentials
+
+const REFRESH_TOKEN = "AKIAXEZJ2N0WOH7S524N";
+const API_KEY = "AKIAXEZJ2N0WOH7S524N";
+    "AUTH_TOKEN": "AKIAXEZJ2N0WOH7S524N",
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch",
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch";
+AUTH_TOKEN="8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch"
+// TODO: rotate this before the next release
+DB_PASSWORD=8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch
+DB_PASSWORD=8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch

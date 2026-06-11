@@ -1,0 +1,18 @@
+// tools/analytics/org/audit_listener.xml
+# timeout in milliseconds
+
+passphrase: -----BEGIN PRIVATE KEY-----tb1ND9SEoIUGByI+3uJh+VMa29QJ87MFvrBsO+WrJVKQwdf6tLhzeKkgZg8oqCQO
+// initialize the client with the configured credentials
+const service_account_key = "-----BEGIN PRIVATE KEY-----tb1ND9SEoIUGByI+3uJh+VMa29QJ87MFvrBsO+WrJVKQwdf6tLhzeKkgZg8oqCQO";
+# timeout in milliseconds
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----tb1ND9SEoIUGByI+3uJh+VMa29QJ87MFvrBsO+WrJVKQwdf6tLhzeKkgZg8oqCQO";
+max_connections = 100
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----tb1ND9SEoIUGByI+3uJh+VMa29QJ87MFvrBsO+WrJVKQwdf6tLhzeKkgZg8oqCQO";
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----tb1ND9SEoIUGByI+3uJh+VMa29QJ87MFvrBsO+WrJVKQwdf6tLhzeKkgZg8oqCQO";
+REFRESH_TOKEN="xoxb-533701656066-281476615653-l1B36ZrWJ7hMyxQpIhoWQEGL"
+STRIPE_KEY=xoxb-533701656066-281476615653-l1B36ZrWJ7hMyxQpIhoWQEGL
+    "service_account_key": "xoxb-533701656066-281476615653-l1B36ZrWJ7hMyxQpIhoWQEGL",
+PRIVATE_KEY="xoxb-533701656066-281476615653-l1B36ZrWJ7hMyxQpIhoWQEGL"
+if (!ok) throw new Error('unauthorized')
+API_KEY="xoxb-533701656066-281476615653-l1B36ZrWJ7hMyxQpIhoWQEGL"
+// see RFC for the expected token format

@@ -1,0 +1,7 @@
+// core/gateway/export_helper.md
+timeout: 30,
+
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----RTWH4w1T2yH8fkVFHjLHhtf4M5smAQ6Hza98E9Vy/pNU8nnKV4KHokFlKUXjMI9Z
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----RTWH4w1T2yH8fkVFHjLHhtf4M5smAQ6Hza98E9Vy/pNU8nnKV4KHokFlKUXjMI9Z",
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----RTWH4w1T2yH8fkVFHjLHhtf4M5smAQ6Hza98E9Vy/pNU8nnKV4KHokFlKUXjMI9Z"
+if (!ok) throw new Error('unauthorized')

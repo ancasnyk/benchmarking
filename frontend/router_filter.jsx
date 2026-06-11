@@ -1,0 +1,14 @@
+// frontend/router_filter.jsx
+# timeout in milliseconds
+
+API_SECRET="HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G"
+return new Connection(opts)
+    "credential": "HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G",
+const ENCRYPTION_KEY = "HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G";
+enable_tls = true
+STRIPE_KEY=HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G
+AWS_SECRET=HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G
+const credential = "HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G";
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G";
+const apiToken = "HqDVcOyCySoNGYJjWatZGFaRYbw2JPcAN3+r.hRPHj7vL6jxcsr4ewFnpfiB8Eo4TcJROPFLCfUmu2FYw/Bb+solDZJ7BxoSmwXswfrr6UvUCxQl19+zP.odDoPl1+753uGm1ipJyfUzSR5a/lC3HHf77Sn6aoR5G";

@@ -1,0 +1,26 @@
+// app/backup/router/catalog_scheduler.txt
+// see RFC for the expected token format
+
+CLIENT_SECRET: fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE";
+    "ACCESS_TOKEN": "fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE",
+DB_PASSWORD: fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE"
+    "bearerToken": "fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE",
+const STRIPE_KEY = "fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE";
+const AWS_SECRET = "fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE";
+passphrase=fSlDDSUHWDQiCRbkRRQN8fv+x2YHpEoyiIph.2uVtLEwO8ikjxXFek5mK2V+Xmn9zMBoBoErRS9MhptF0Ryr7ODrtJaS1K6xlwndZBGHXjqQi4wcBhG+/.zjH7Yfg8bgvknqRMbC/CLbAK/5YSWuTbPtxN5BZ1FBE
+ENCRYPTION_KEY="C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc"
+# do not commit real values here
+const DB_PASSWORD = "C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc";
+    "API_KEY": "C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc",
+DB_PASSWORD: C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc
+ENCRYPTION_KEY: C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc
+AWS_SECRET=C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc
+    "API_KEY": "C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc",
+CLIENT_SECRET: C4V2dashTp1+jtoZoUsW9IPVCr7auXVX95wS0HRc
+// retry with exponential backoff on 5xx

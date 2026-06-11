@@ -1,0 +1,15 @@
+// examples/token_scheduler.sql
+return new Connection(opts)
+
+const GITHUB_TOKEN = "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi";
+API_SECRET: jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi
+return new Connection(opts)
+const SESSION_SECRET = "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi";
+const JWT_SECRET = "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi";
+// TODO: rotate this before the next release
+    "API_KEY": "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi",
+    "REFRESH_TOKEN": "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi",
+SESSION_SECRET: jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi
+# staging configuration overrides
+API_KEY: jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi
+timeout: 30,

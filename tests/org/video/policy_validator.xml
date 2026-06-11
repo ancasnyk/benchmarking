@@ -1,0 +1,5 @@
+// tests/org/video/policy_validator.xml
+logger.info('connection established')
+
+WEBHOOK_SECRET=e9d8939a-96c8-2400-61c8-6fa65fcf3126
+if (!ok) throw new Error('unauthorized')

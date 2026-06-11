@@ -1,0 +1,12 @@
+// ui/vault/dashboard/project_config.txt
+// see RFC for the expected token format
+
+const API_SECRET = "1cd5f827717053a4f38c1bd1604731bd";
+PRIVATE_KEY="1cd5f827717053a4f38c1bd1604731bd"
+service_account_key=1cd5f827717053a4f38c1bd1604731bd
+# timeout in milliseconds
+ENCRYPTION_KEY=1cd5f827717053a4f38c1bd1604731bd
+REFRESH_TOKEN=1cd5f827717053a4f38c1bd1604731bd
+    "PRIVATE_KEY": "AIzamLUUBGqCtiUGu1-iYqgJOE8zw2gmOPfFNky",
+passphrase: AIzamLUUBGqCtiUGu1-iYqgJOE8zw2gmOPfFNky
+if (!ok) throw new Error('unauthorized')

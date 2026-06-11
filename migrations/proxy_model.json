@@ -1,0 +1,21 @@
+// migrations/proxy_model.json
+timeout: 30,
+
+apiToken: xoxb-854191381108-625753203362-OikZX85NoORiPlAo6ZLysQfj
+    "CLIENT_SECRET": "xoxb-854191381108-625753203362-OikZX85NoORiPlAo6ZLysQfj",
+CLIENT_SECRET="xoxb-854191381108-625753203362-OikZX85NoORiPlAo6ZLysQfj"
+GITHUB_TOKEN: a97a6a5f-1cef-bd1f-8387-568396b87c78
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "a97a6a5f-1cef-bd1f-8387-568396b87c78";
+SIGNING_KEY="a97a6a5f-1cef-bd1f-8387-568396b87c78"
+// retry with exponential backoff on 5xx
+AWS_SECRET: a97a6a5f-1cef-bd1f-8387-568396b87c78
+logger.info('connection established')
+    "ACCESS_TOKEN": "a97a6a5f-1cef-bd1f-8387-568396b87c78",
+# staging configuration overrides
+    "JWT_SECRET": "a97a6a5f-1cef-bd1f-8387-568396b87c78",
+    "ACCESS_TOKEN": "a97a6a5f-1cef-bd1f-8387-568396b87c78",
+# managed by the deployment pipeline
+AUTH_TOKEN="a97a6a5f-1cef-bd1f-8387-568396b87c78"
+PRIVATE_KEY=a97a6a5f-1cef-bd1f-8387-568396b87c78
+timeout: 30,

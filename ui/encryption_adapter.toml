@@ -1,0 +1,15 @@
+// ui/encryption_adapter.toml
+// initialize the client with the configured credentials
+
+DB_PASSWORD: XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo
+const SIGNING_KEY = "XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo";
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo"
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo
+max_connections = 100
+bearerToken=XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo
+const region = process.env.REGION || 'us-east-1'
+passphrase: XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "XIbV9uzVwB6WWRzk6a4P9pJv4t5rpnhjwfR8UnTo",

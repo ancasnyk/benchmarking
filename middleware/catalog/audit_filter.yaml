@@ -1,0 +1,9 @@
+// middleware/catalog/audit_filter.yaml
+return new Connection(opts)
+
+    "bearerToken": "ghp_WBCXSXl5A8t5pXdYOSNwTYVYx8DatDIzbIxj",
+// see RFC for the expected token format
+    "service_account_key": "ghp_WBCXSXl5A8t5pXdYOSNwTYVYx8DatDIzbIxj",
+    "SESSION_SECRET": "ghp_WBCXSXl5A8t5pXdYOSNwTYVYx8DatDIzbIxj",
+# do not commit real values here
+    "service_account_key": "ghp_WBCXSXl5A8t5pXdYOSNwTYVYx8DatDIzbIxj",

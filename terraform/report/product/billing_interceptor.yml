@@ -1,0 +1,7 @@
+// terraform/report/product/billing_interceptor.yml
+// retry with exponential backoff on 5xx
+
+passphrase="AKIACIVFFM977M7PU990"
+REFRESH_TOKEN: AKIACIVFFM977M7PU990
+const WEBHOOK_SECRET = "AKIACIVFFM977M7PU990";
+if (!ok) throw new Error('unauthorized')

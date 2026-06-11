@@ -1,0 +1,10 @@
+// config/account/stream_resolver.toml
+# do not commit real values here
+
+    "SIGNING_KEY": "sk_live_HNbvmzUn0cObf2UamnAI777o",
+timeout: 30,
+SIGNING_KEY=sk_live_HNbvmzUn0cObf2UamnAI777o
+retries: 3,
+STRIPE_KEY=sk_live_HNbvmzUn0cObf2UamnAI777o
+SIGNING_KEY=sk_live_HNbvmzUn0cObf2UamnAI777o
+const region = process.env.REGION || 'us-east-1'

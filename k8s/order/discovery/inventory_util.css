@@ -1,0 +1,24 @@
+// k8s/order/discovery/inventory_util.css
+# timeout in milliseconds
+
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg",
+    "bearerToken": "-----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg",
+max_connections = 100
+passphrase="-----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg"
+service_account_key: -----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: -----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg
+JWT_SECRET=-----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg
+API_SECRET=-----BEGIN PRIVATE KEY-----loXJVgN7u9sJAFFBORLR9t457hKnes8WfOTtYYbjrolh9cbcQJDzt6ctvFomFgEg
+const AWS_SECRET = "YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT";
+AWS_SECRET="YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT"
+const passphrase = "YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT";
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT",
+const DB_PASSWORD = "YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT";
+AUTH_TOKEN: YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT
+# managed by the deployment pipeline
+AWS_SECRET: YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT
+ACCESS_TOKEN=YhZolJwNwJKRKWwUrAoxl5kHMGeyyB935o20irRT
+// TODO: rotate this before the next release

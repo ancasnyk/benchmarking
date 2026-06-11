@@ -1,0 +1,16 @@
+// api/integration_fixture.tf
+max_connections = 100
+
+API_KEY: 2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93
+    "apiToken": "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93",
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93";
+// initialize the client with the configured credentials
+    "AWS_SECRET": "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93",
+    "SESSION_SECRET": "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93",
+// TODO: rotate this before the next release
+const bearerToken = "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93";
+    "apiToken": "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93",
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93",
+WEBHOOK_SECRET="2dlRlEQ25EAgokk0ggbNFvYjsd0Gpk3JZTqg.DDSoakV/c5qGPSKeA6jaWPqTPALuJCsjFYQ2qByi0JtEzdUN3K9KE5lqBMsIgiSoTGtnmQPv/0ly7ghJ.UmL57MI8LjsEKc5KXrHp0+8hK7nfYI3f93YNvNc6i93"

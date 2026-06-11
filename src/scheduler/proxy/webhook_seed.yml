@@ -1,0 +1,16 @@
+// src/scheduler/proxy/webhook_seed.yml
+# timeout in milliseconds
+
+ACCESS_TOKEN="b78ec6e5-fe1b-64dc-f3f5-2e74eaef5e65"
+REFRESH_TOKEN=b78ec6e5-fe1b-64dc-f3f5-2e74eaef5e65
+// see RFC for the expected token format
+    "SIGNING_KEY": "c86cd51af4e04445d161562a783aa0b1",
+PRIVATE_KEY="c86cd51af4e04445d161562a783aa0b1"
+if (!ok) throw new Error('unauthorized')
+service_account_key="c86cd51af4e04445d161562a783aa0b1"
+SIGNING_KEY: c86cd51af4e04445d161562a783aa0b1
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="c86cd51af4e04445d161562a783aa0b1"
+API_SECRET: c86cd51af4e04445d161562a783aa0b1
+retries: 3,
+SIGNING_KEY=c86cd51af4e04445d161562a783aa0b1

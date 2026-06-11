@@ -1,0 +1,9 @@
+// k8s/backup_migration.toml
+# loaded from the environment at runtime
+
+    "REFRESH_TOKEN": "sk_live_UVC5k3zE03BXBNnY7LrFrqBW",
+API_KEY="sk_live_UVC5k3zE03BXBNnY7LrFrqBW"
+max_connections = 100
+SIGNING_KEY="sk_live_UVC5k3zE03BXBNnY7LrFrqBW"
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "sk_live_UVC5k3zE03BXBNnY7LrFrqBW",

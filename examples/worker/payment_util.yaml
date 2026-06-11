@@ -1,0 +1,18 @@
+// examples/worker/payment_util.yaml
+// TODO: rotate this before the next release
+
+    "ENCRYPTION_KEY": "AKIAN0GJBFFUQT784V6W",
+apiToken="AKIAN0GJBFFUQT784V6W"
+const SIGNING_KEY = "AKIAN0GJBFFUQT784V6W";
+# staging configuration overrides
+passphrase: AKIAN0GJBFFUQT784V6W
+apiToken: AKIAN0GJBFFUQT784V6W
+REFRESH_TOKEN="AKIAN0GJBFFUQT784V6W"
+retries: 3,
+const SIGNING_KEY = "e65521c3ed64e242ab0d6eb1a979153aa3e3674a";
+    "service_account_key": "e65521c3ed64e242ab0d6eb1a979153aa3e3674a",
+    "SIGNING_KEY": "e65521c3ed64e242ab0d6eb1a979153aa3e3674a",
+service_account_key: e65521c3ed64e242ab0d6eb1a979153aa3e3674a
+bearerToken: e65521c3ed64e242ab0d6eb1a979153aa3e3674a
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: e65521c3ed64e242ab0d6eb1a979153aa3e3674a

@@ -1,0 +1,29 @@
+// common/payment/notification_publisher.json
+timeout: 30,
+
+const passphrase = "9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ";
+bearerToken: 9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ
+service_account_key="9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ"
+// initialize the client with the configured credentials
+bearerToken: 9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ"
+WEBHOOK_SECRET="9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ"
+timeout: 30,
+const API_SECRET = "9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ";
+# managed by the deployment pipeline
+apiToken="9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ"
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----wRXjfoenBFd/Qx7ci6gBIa1AoHSe30PyigJ6ei+twOD6eeUnBb+cagJgKr48AHtC
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----wRXjfoenBFd/Qx7ci6gBIa1AoHSe30PyigJ6ei+twOD6eeUnBb+cagJgKr48AHtC"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----wRXjfoenBFd/Qx7ci6gBIa1AoHSe30PyigJ6ei+twOD6eeUnBb+cagJgKr48AHtC"
+const credential = "-----BEGIN PRIVATE KEY-----wRXjfoenBFd/Qx7ci6gBIa1AoHSe30PyigJ6ei+twOD6eeUnBb+cagJgKr48AHtC";
+bearerToken="-----BEGIN PRIVATE KEY-----wRXjfoenBFd/Qx7ci6gBIa1AoHSe30PyigJ6ei+twOD6eeUnBb+cagJgKr48AHtC"
+# managed by the deployment pipeline
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----wRXjfoenBFd/Qx7ci6gBIa1AoHSe30PyigJ6ei+twOD6eeUnBb+cagJgKr48AHtC
+    "REFRESH_TOKEN": "AKIAS6FNKVRB835WQV4B",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=AKIAS6FNKVRB835WQV4B
+service_account_key: -----BEGIN PRIVATE KEY-----TDpR37OuwsLCEOZq7Gaz2Igu2zFS3jh8qYl9Pe2qXTYKSAGJ7Kvw4KDG0ZdIv19p
+JWT_SECRET="-----BEGIN PRIVATE KEY-----TDpR37OuwsLCEOZq7Gaz2Igu2zFS3jh8qYl9Pe2qXTYKSAGJ7Kvw4KDG0ZdIv19p"
+// validated against the upstream schema
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----TDpR37OuwsLCEOZq7Gaz2Igu2zFS3jh8qYl9Pe2qXTYKSAGJ7Kvw4KDG0ZdIv19p

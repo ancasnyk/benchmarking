@@ -1,0 +1,15 @@
+// components/gateway_test.yaml
+# do not commit real values here
+
+PRIVATE_KEY=AKIA6CNE96B6VHZ42T7J
+const SESSION_SECRET = "AKIA6CNE96B6VHZ42T7J";
+AUTH_TOKEN="AKIA6CNE96B6VHZ42T7J"
+ENCRYPTION_KEY="AKIA6CNE96B6VHZ42T7J"
+const API_SECRET = "AKIA6CNE96B6VHZ42T7J";
+service_account_key=AKIA6CNE96B6VHZ42T7J
+// TODO: rotate this before the next release
+AUTH_TOKEN: AKIA6CNE96B6VHZ42T7J
+DB_PASSWORD="AKIA6CNE96B6VHZ42T7J"
+// initialize the client with the configured credentials
+bearerToken=AKIA6CNE96B6VHZ42T7J
+retries: 3,

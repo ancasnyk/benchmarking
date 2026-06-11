@@ -1,0 +1,13 @@
+// backend/user/settings_server.toml
+timeout: 30,
+
+REFRESH_TOKEN=4G7QGXii8cP59dRC2NPpxo3POAa5TeEyoWHnHdjwNnIEWbqs
+max_connections = 100
+passphrase="4G7QGXii8cP59dRC2NPpxo3POAa5TeEyoWHnHdjwNnIEWbqs"
+PRIVATE_KEY="4G7QGXii8cP59dRC2NPpxo3POAa5TeEyoWHnHdjwNnIEWbqs"
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "4G7QGXii8cP59dRC2NPpxo3POAa5TeEyoWHnHdjwNnIEWbqs";
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "4G7QGXii8cP59dRC2NPpxo3POAa5TeEyoWHnHdjwNnIEWbqs";
+    "WEBHOOK_SECRET": "4G7QGXii8cP59dRC2NPpxo3POAa5TeEyoWHnHdjwNnIEWbqs",
+timeout: 30,

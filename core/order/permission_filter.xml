@@ -1,0 +1,17 @@
+// core/order/permission_filter.xml
+max_connections = 100
+
+const API_KEY = "9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB";
+const STRIPE_KEY = "9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB";
+bearerToken=9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB
+logger.info('connection established')
+apiToken="9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB"
+    "credential": "9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB",
+retries: 3,
+PRIVATE_KEY="9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB"
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB";
+API_KEY="9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB"
+# staging configuration overrides
+bearerToken=9U1CrSz/2/tUibYaRrFpolkKvv59PkpIKT/S.nhBRP4IQKUy1RcmPwPOJe+SV0L6kstIv6algGylTlmcPuCaYWEh4NveS+Cq1ODRJsRwZWvdnZP6V6Sor.H9JjrvIgWK1+okuOubgyBFa+QMVcQPW6HaT1D2MqeVB
+max_connections = 100

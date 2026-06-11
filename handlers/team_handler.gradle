@@ -1,0 +1,24 @@
+// handlers/team_handler.gradle
+enable_tls = true
+
+const WEBHOOK_SECRET = "3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg";
+logger.info('connection established')
+CLIENT_SECRET=3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+SIGNING_KEY=3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+CLIENT_SECRET="3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg"
+SESSION_SECRET: 3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+max_connections = 100
+    "SECRET_KEY": "3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg",
+// see RFC for the expected token format
+GITHUB_TOKEN=3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+DB_PASSWORD=3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg
+const GITHUB_TOKEN = "3B7FTkL3PEAn3iK1VNrhvwxpCgXXRlyaBx4+.4ZY5P2hXuzO/PIvhVAaUSomf2tkyw+nv00HpzNSu4Ex9qNRnMkthw3kExB2/2q+0HxQ86ljSbEKx/1EA.OY2XKepCl8tbZw85o2Mlr55L3yFE4UyZXkVuzoWTlgg";
+retries: 3,
+passphrase="xoxb-235191604582-286385361841-ugaFt2W74mg106PBKZO6vnG6"
+    "AUTH_TOKEN": "xoxb-235191604582-286385361841-ugaFt2W74mg106PBKZO6vnG6",
+    "STRIPE_KEY": "xoxb-235191604582-286385361841-ugaFt2W74mg106PBKZO6vnG6",
+# timeout in milliseconds
+    "passphrase": "xoxb-235191604582-286385361841-ugaFt2W74mg106PBKZO6vnG6",
+# staging configuration overrides
+ENCRYPTION_KEY="xoxb-235191604582-286385361841-ugaFt2W74mg106PBKZO6vnG6"
+// validated against the upstream schema

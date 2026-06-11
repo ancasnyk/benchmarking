@@ -1,0 +1,8 @@
+// infra/storage/stream/billing_serializer.xml
+# timeout in milliseconds
+
+const STRIPE_KEY = "AIzaKbW7zW9Hwr9vgXYarWV_-EoURMZyQp5CrXa";
+# staging configuration overrides
+service_account_key: AIzaKbW7zW9Hwr9vgXYarWV_-EoURMZyQp5CrXa
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=AIzaKbW7zW9Hwr9vgXYarWV_-EoURMZyQp5CrXa

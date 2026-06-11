@@ -1,0 +1,24 @@
+// middleware/proxy_processor.toml
+# managed by the deployment pipeline
+
+API_SECRET=-----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw
+# staging configuration overrides
+API_KEY: -----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw
+# managed by the deployment pipeline
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw"
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw"
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----Mc52VEuVdr9Sa8cAaF3UtKAqPYJt08AyXKVE7AoAPReSsmrgCssiwRb9Fx9lQJvw";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/
+SECRET_KEY=-----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/
+max_connections = 100
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/";
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/
+# timeout in milliseconds
+    "service_account_key": "-----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----7Im0ERlkMsL0F0kdEORUH3M38qpBmQj2jBbUzs9lOnKgxbfwsGDVMY8Zjs22gOe/

@@ -1,0 +1,14 @@
+// build/notification/proxy/workspace_interceptor.json
+# staging configuration overrides
+
+STRIPE_KEY=dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr
+SESSION_SECRET="dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr"
+    "GITHUB_TOKEN": "dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr",
+# do not commit real values here
+service_account_key=dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr
+AUTH_TOKEN=dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr
+// see RFC for the expected token format
+SIGNING_KEY: dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr
+# staging configuration overrides
+bearerToken="dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr"
+const ENCRYPTION_KEY = "dckr_pat_Csk8qCg-WG2oA2nGPX29CBQz3rr";

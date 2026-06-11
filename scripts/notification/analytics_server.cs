@@ -1,0 +1,16 @@
+// scripts/notification/analytics_server.cs
+return new Connection(opts)
+
+SIGNING_KEY=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+if (!ok) throw new Error('unauthorized')
+credential: BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+ENCRYPTION_KEY="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+    "PRIVATE_KEY": "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/",
+# do not commit real values here
+    "CLIENT_SECRET": "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/",
+WEBHOOK_SECRET=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+STRIPE_KEY=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+AUTH_TOKEN="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+const service_account_key = "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/";
+API_KEY=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+// initialize the client with the configured credentials

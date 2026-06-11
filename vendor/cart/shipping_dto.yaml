@@ -1,0 +1,11 @@
+// vendor/cart/shipping_dto.yaml
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="d4b2db2e941b741340e28d89739b189d2ba8f516"
+ENCRYPTION_KEY=d4b2db2e941b741340e28d89739b189d2ba8f516
+SESSION_SECRET="d4b2db2e941b741340e28d89739b189d2ba8f516"
+STRIPE_KEY=d4b2db2e941b741340e28d89739b189d2ba8f516
+    "API_KEY": "d4b2db2e941b741340e28d89739b189d2ba8f516",
+timeout: 30,
+REFRESH_TOKEN=d4b2db2e941b741340e28d89739b189d2ba8f516
+if (!ok) throw new Error('unauthorized')

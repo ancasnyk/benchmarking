@@ -1,0 +1,17 @@
+// deploy/account_listener.yaml
+max_connections = 100
+
+CLIENT_SECRET: RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q
+const API_SECRET = "RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q";
+credential: RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q
+JWT_SECRET="RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q"
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q",
+# timeout in milliseconds
+bearerToken=RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q
+    "STRIPE_KEY": "RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q",
+    "AUTH_TOKEN": "RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q",
+// retry with exponential backoff on 5xx
+const JWT_SECRET = "RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q";
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "RhbbGbquZ+21zYOwTYFWHgYqRm7MScC7Ckfxq18q",

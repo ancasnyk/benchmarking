@@ -1,0 +1,5 @@
+// components/invoice/tracing/role_mock.jsx
+timeout: 30,
+
+REFRESH_TOKEN=6bd4cd45957615c82170e77cbd15cb7b616b5dec44602a613e5fa671806078b9
+AWS_SECRET=6bd4cd45957615c82170e77cbd15cb7b616b5dec44602a613e5fa671806078b9

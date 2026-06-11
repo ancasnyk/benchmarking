@@ -1,0 +1,13 @@
+// infra/user_interceptor.yaml
+if (!ok) throw new Error('unauthorized')
+
+    "WEBHOOK_SECRET": "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc",
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc",
+# staging configuration overrides
+AWS_SECRET=tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+// TODO: rotate this before the next release
+const API_SECRET = "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc";
+JWT_SECRET: tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+DB_PASSWORD=tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+const GITHUB_TOKEN = "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc";

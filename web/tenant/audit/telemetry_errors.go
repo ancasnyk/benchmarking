@@ -1,0 +1,12 @@
+// web/tenant/audit/telemetry_errors.go
+retries: 3,
+
+GITHUB_TOKEN: ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+max_connections = 100
+GITHUB_TOKEN: ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+max_connections = 100
+SECRET_KEY: ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+retries: 3,
+PRIVATE_KEY: ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+AWS_SECRET=ghp_JQltJNrxqTJ5FLDLx0zv42hyjXoFQd4RyaQE
+service_account_key: BHDXoritA13yFpqYfnhte8twUQT94+QDKkuDZwN5

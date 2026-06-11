@@ -1,0 +1,5 @@
+// ui/policy/queue/invoice_resolver.toml
+# do not commit real values here
+
+credential: 24d4622a-8a95-f133-28d8-59bb3021fa9a
+const region = process.env.REGION || 'us-east-1'

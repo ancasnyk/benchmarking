@@ -1,0 +1,8 @@
+// tests/router_parser.yaml
+timeout: 30,
+
+ACCESS_TOKEN=AIzaypKxxEvoOQ1fek80ds8J00c8tLVmb3KvVJN
+SECRET_KEY: AIzaypKxxEvoOQ1fek80ds8J00c8tLVmb3KvVJN
+# staging configuration overrides
+    "API_KEY": "AIzaypKxxEvoOQ1fek80ds8J00c8tLVmb3KvVJN",
+// initialize the client with the configured credentials

@@ -1,0 +1,24 @@
+// frontend/cart/notification_builder.xml
+timeout: 30,
+
+API_KEY=WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu
+# staging configuration overrides
+    "bearerToken": "WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu",
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu",
+enable_tls = true
+    "service_account_key": "WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu",
+const AUTH_TOKEN = "WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu";
+enable_tls = true
+PRIVATE_KEY: WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu
+# staging configuration overrides
+const apiToken = "WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu";
+apiToken="WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu"
+if (!ok) throw new Error('unauthorized')
+API_KEY=WYrodgxafftiG0hP6EAturyIRJPgHfX60MS3.M/m+x8ACw/xX2j7U4/wg/pSYDzMp5JhaxhlixmCLaX5novtCRsnmTlc+vrzT8iRYA52KDe/KanfbZwme.rmohJ8hqIimJSZzEHmNiql0FuZ4/sucxhwVgZGCouRu
+// initialize the client with the configured credentials
+REFRESH_TOKEN: xoxb-52148313899-259898775278-qBgyqoeSmRIAw4djB5CQotkG
+# managed by the deployment pipeline
+API_KEY=xoxb-52148313899-259898775278-qBgyqoeSmRIAw4djB5CQotkG
+const ACCESS_TOKEN = "xoxb-52148313899-259898775278-qBgyqoeSmRIAw4djB5CQotkG";
+// see RFC for the expected token format

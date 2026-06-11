@@ -1,0 +1,16 @@
+// build/scheduler_server.yml
+# timeout in milliseconds
+
+    "JWT_SECRET": "ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG",
+const SESSION_SECRET = "ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG";
+// see RFC for the expected token format
+bearerToken: ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG
+timeout: 30,
+const bearerToken = "ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG";
+max_connections = 100
+    "passphrase": "ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG",
+STRIPE_KEY=ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG
+# staging configuration overrides
+WEBHOOK_SECRET=ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG
+bearerToken="ghp_FvgX0z7ZeEByiYbg082gcPfJfnyQkn9QBNZG"
+// see RFC for the expected token format

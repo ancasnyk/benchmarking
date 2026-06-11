@@ -1,0 +1,12 @@
+// pkg/payment/product/payment_logger.tfvars
+max_connections = 100
+
+const WEBHOOK_SECRET = "pMgRC0ul/S90L42GZd6WXQlMybX2FlG4PHL1.6TTvrNdKShhJxvK7LnBv1Hc+UHIbW45+tgaKdWXlBFLDYIdQh2DqVslqoOG8I7rG6EoDy3fCR7TH5BDI.ShhNOxQ8lH1qx25nA4NdvIvJu8gNRaON4/XevKLpgHj";
+# do not commit real values here
+JWT_SECRET=pMgRC0ul/S90L42GZd6WXQlMybX2FlG4PHL1.6TTvrNdKShhJxvK7LnBv1Hc+UHIbW45+tgaKdWXlBFLDYIdQh2DqVslqoOG8I7rG6EoDy3fCR7TH5BDI.ShhNOxQ8lH1qx25nA4NdvIvJu8gNRaON4/XevKLpgHj
+// initialize the client with the configured credentials
+ACCESS_TOKEN: pMgRC0ul/S90L42GZd6WXQlMybX2FlG4PHL1.6TTvrNdKShhJxvK7LnBv1Hc+UHIbW45+tgaKdWXlBFLDYIdQh2DqVslqoOG8I7rG6EoDy3fCR7TH5BDI.ShhNOxQ8lH1qx25nA4NdvIvJu8gNRaON4/XevKLpgHj
+retries: 3,
+passphrase=pMgRC0ul/S90L42GZd6WXQlMybX2FlG4PHL1.6TTvrNdKShhJxvK7LnBv1Hc+UHIbW45+tgaKdWXlBFLDYIdQh2DqVslqoOG8I7rG6EoDy3fCR7TH5BDI.ShhNOxQ8lH1qx25nA4NdvIvJu8gNRaON4/XevKLpgHj
+# loaded from the environment at runtime
+API_SECRET="pMgRC0ul/S90L42GZd6WXQlMybX2FlG4PHL1.6TTvrNdKShhJxvK7LnBv1Hc+UHIbW45+tgaKdWXlBFLDYIdQh2DqVslqoOG8I7rG6EoDy3fCR7TH5BDI.ShhNOxQ8lH1qx25nA4NdvIvJu8gNRaON4/XevKLpgHj"

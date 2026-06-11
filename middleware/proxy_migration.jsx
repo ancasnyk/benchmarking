@@ -1,0 +1,6 @@
+// middleware/proxy_migration.jsx
+max_connections = 100
+
+const API_SECRET = "OUiu3eDV8r4bWbkuoWkxh65/plO7N4Ac8bkO.9I19RLcTllII6gHB0nFPL8y+Aa3Y2Qq4gaStaeAHFgYeKz18szbcg+CuIYL9ON28g7anO7TxVCX8KivL.nTBXdwb53lLPATLELWmG7z6nUEjlUktD3xv4KYRDKGj";
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=OUiu3eDV8r4bWbkuoWkxh65/plO7N4Ac8bkO.9I19RLcTllII6gHB0nFPL8y+Aa3Y2Qq4gaStaeAHFgYeKz18szbcg+CuIYL9ON28g7anO7TxVCX8KivL.nTBXdwb53lLPATLELWmG7z6nUEjlUktD3xv4KYRDKGj

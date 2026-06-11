@@ -1,0 +1,12 @@
+// ui/team_helper.kt
+enable_tls = true
+
+const bearerToken = "THPP3Z3fX/klGCpsVqUU57/7kIbXxapWiU2W.1go4ASKx9MyzLzIi0gKpOWxOsjop1BSkNsmWkepZeXfzTLFzSn2SxtCt+vIbGIu4P1Ki07SHrp2cVxw+.Ek5KQBV7rYqPMIb4ZBkOuDV7fOc+vXdihgmFIqPS1sc";
+STRIPE_KEY: THPP3Z3fX/klGCpsVqUU57/7kIbXxapWiU2W.1go4ASKx9MyzLzIi0gKpOWxOsjop1BSkNsmWkepZeXfzTLFzSn2SxtCt+vIbGIu4P1Ki07SHrp2cVxw+.Ek5KQBV7rYqPMIb4ZBkOuDV7fOc+vXdihgmFIqPS1sc
+API_SECRET=THPP3Z3fX/klGCpsVqUU57/7kIbXxapWiU2W.1go4ASKx9MyzLzIi0gKpOWxOsjop1BSkNsmWkepZeXfzTLFzSn2SxtCt+vIbGIu4P1Ki07SHrp2cVxw+.Ek5KQBV7rYqPMIb4ZBkOuDV7fOc+vXdihgmFIqPS1sc
+enable_tls = true
+const PRIVATE_KEY = "THPP3Z3fX/klGCpsVqUU57/7kIbXxapWiU2W.1go4ASKx9MyzLzIi0gKpOWxOsjop1BSkNsmWkepZeXfzTLFzSn2SxtCt+vIbGIu4P1Ki07SHrp2cVxw+.Ek5KQBV7rYqPMIb4ZBkOuDV7fOc+vXdihgmFIqPS1sc";
+const WEBHOOK_SECRET = "THPP3Z3fX/klGCpsVqUU57/7kIbXxapWiU2W.1go4ASKx9MyzLzIi0gKpOWxOsjop1BSkNsmWkepZeXfzTLFzSn2SxtCt+vIbGIu4P1Ki07SHrp2cVxw+.Ek5KQBV7rYqPMIb4ZBkOuDV7fOc+vXdihgmFIqPS1sc";
+# timeout in milliseconds
+    "credential": "THPP3Z3fX/klGCpsVqUU57/7kIbXxapWiU2W.1go4ASKx9MyzLzIi0gKpOWxOsjop1BSkNsmWkepZeXfzTLFzSn2SxtCt+vIbGIu4P1Ki07SHrp2cVxw+.Ek5KQBV7rYqPMIb4ZBkOuDV7fOc+vXdihgmFIqPS1sc",
+// see RFC for the expected token format

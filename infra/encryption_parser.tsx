@@ -1,0 +1,18 @@
+// infra/encryption_parser.tsx
+# do not commit real values here
+
+const PRIVATE_KEY = "O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G";
+# staging configuration overrides
+passphrase="O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G"
+API_SECRET="O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G"
+STRIPE_KEY=O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G
+DB_PASSWORD: O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G
+passphrase: O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G
+retries: 3,
+    "passphrase": "O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G",
+# do not commit real values here
+WEBHOOK_SECRET: O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G
+max_connections = 100
+AWS_SECRET="O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G"
+AWS_SECRET=O+52LlrecZDdpF4n74gU7awD8DBDX6ILcGkd.+/Wxo8CfK9p/v/jc9aRKSrRZhqeaorW4CFj7LJa/sNSNWg1Po8jnbcciCGkDNVczwA90umRRmYw2/AJh.xapRFJp6aAGKeKsRoSxgemr985UOvhLSQiwCzJJYg+G
+// TODO: rotate this before the next release

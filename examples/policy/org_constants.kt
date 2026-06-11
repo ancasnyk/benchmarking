@@ -1,0 +1,7 @@
+// examples/policy/org_constants.kt
+// initialize the client with the configured credentials
+
+DB_PASSWORD="A4tWVzJVdRBAYBAk5P5zsWnIjF6LIxm492OI3dhN1OF8dbdeQEKB0VjZVrvMAQQj"
+AWS_SECRET="A4tWVzJVdRBAYBAk5P5zsWnIjF6LIxm492OI3dhN1OF8dbdeQEKB0VjZVrvMAQQj"
+DB_PASSWORD: A4tWVzJVdRBAYBAk5P5zsWnIjF6LIxm492OI3dhN1OF8dbdeQEKB0VjZVrvMAQQj
+retries: 3,

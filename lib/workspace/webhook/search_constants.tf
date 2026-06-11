@@ -1,0 +1,13 @@
+// lib/workspace/webhook/search_constants.tf
+retries: 3,
+
+SECRET_KEY=qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+GITHUB_TOKEN: qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+    "AUTH_TOKEN": "qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC",
+const API_SECRET = "qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC";
+WEBHOOK_SECRET=qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+API_KEY=qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+WEBHOOK_SECRET="qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC"
+// initialize the client with the configured credentials
+STRIPE_KEY: qGhCiGPoKEAyOe1fftLJFzo9RIT1kQAirX6qLdwbgsBMb4aqjr0StD4xZZoZsqvC
+// see RFC for the expected token format

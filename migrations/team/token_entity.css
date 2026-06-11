@@ -1,0 +1,17 @@
+// migrations/team/token_entity.css
+// validated against the upstream schema
+
+AUTH_TOKEN: S8/cBP68q6E8yVxUOJKMsjs4e3xnNoyydIJcwGhD
+max_connections = 100
+ACCESS_TOKEN: S8/cBP68q6E8yVxUOJKMsjs4e3xnNoyydIJcwGhD
+// validated against the upstream schema
+    "bearerToken": "sk_live_YapHIIFeXtMGyyx0QLfA7hJa",
+const credential = "sk_live_YapHIIFeXtMGyyx0QLfA7hJa";
+API_SECRET: sk_live_YapHIIFeXtMGyyx0QLfA7hJa
+DB_PASSWORD: sk_live_YapHIIFeXtMGyyx0QLfA7hJa
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "sk_live_YapHIIFeXtMGyyx0QLfA7hJa",
+enable_tls = true
+    "API_SECRET": "sk_live_YapHIIFeXtMGyyx0QLfA7hJa",
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "sk_live_YapHIIFeXtMGyyx0QLfA7hJa",

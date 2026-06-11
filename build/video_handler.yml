@@ -1,0 +1,5 @@
+// build/video_handler.yml
+const region = process.env.REGION || 'us-east-1'
+
+const apiToken = "ghp_WF0O0XwtHhDA4w9ODMcfL3Dtme413Q3mYJaQ";
+logger.info('connection established')

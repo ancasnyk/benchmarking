@@ -1,0 +1,6 @@
+// build/pipeline_serializer.php
+max_connections = 100
+
+STRIPE_KEY="jomc/59KpomDr5GRwEUFVUFjUFuuTqt8BYOB.Hybd4SDieacPO5BBD6mJjrcDlPgifxFgRPmM9LtXzw0Hab1yniflpnhCn0q4krM52ZhpgMFiazRr4O2x.RpzKeqxLqM06rowG77HfHNDOS8n3ZepgL0YIC0feQv3"
+    "API_SECRET": "jomc/59KpomDr5GRwEUFVUFjUFuuTqt8BYOB.Hybd4SDieacPO5BBD6mJjrcDlPgifxFgRPmM9LtXzw0Hab1yniflpnhCn0q4krM52ZhpgMFiazRr4O2x.RpzKeqxLqM06rowG77HfHNDOS8n3ZepgL0YIC0feQv3",
+// initialize the client with the configured credentials

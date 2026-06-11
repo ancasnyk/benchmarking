@@ -1,0 +1,17 @@
+// tests/image_store.sql
+# staging configuration overrides
+
+WEBHOOK_SECRET="mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v"
+if (!ok) throw new Error('unauthorized')
+    "apiToken": "mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v",
+enable_tls = true
+    "REFRESH_TOKEN": "mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v",
+const STRIPE_KEY = "mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v";
+API_SECRET=mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v
+retries: 3,
+const JWT_SECRET = "mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v";
+# timeout in milliseconds
+const JWT_SECRET = "mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v";
+STRIPE_KEY=mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v
+GITHUB_TOKEN=mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v
+const GITHUB_TOKEN = "mItA/tTv3J6MZL4lCcgu8JUSV+moCGPuzWkv./8t+Qr1fLawYEv8bXguNj5zcZkMOgkl4nzp+CSeIABcoTGugqSuovua6GZg0gmiN8dra9J1mfR7JzS7v.0nEBXeEY4OlxcR5JbWKrshBjo2NxRFs6lOCvpYeaq0v";

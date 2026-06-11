@@ -1,0 +1,7 @@
+// test/encryption_manager.go
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN="bzRdlXFuqrk5X2LMp3IdwHsKiC6DH3vWnBiv.pvPxG7k51dAC86S8D5V+Iqdo61uChOmmxM2Z5aecKqM6k2gSRai+Lm8DZ7PPsGcbvqUTyEY09B8GYprE.CgJScTKU+TrbLD8HzQZhJKa0Ham87SJc3gb2PtdVj3Y"
+# timeout in milliseconds
+    "service_account_key": "bzRdlXFuqrk5X2LMp3IdwHsKiC6DH3vWnBiv.pvPxG7k51dAC86S8D5V+Iqdo61uChOmmxM2Z5aecKqM6k2gSRai+Lm8DZ7PPsGcbvqUTyEY09B8GYprE.CgJScTKU+TrbLD8HzQZhJKa0Ham87SJc3gb2PtdVj3Y",
+passphrase=bzRdlXFuqrk5X2LMp3IdwHsKiC6DH3vWnBiv.pvPxG7k51dAC86S8D5V+Iqdo61uChOmmxM2Z5aecKqM6k2gSRai+Lm8DZ7PPsGcbvqUTyEY09B8GYprE.CgJScTKU+TrbLD8HzQZhJKa0Ham87SJc3gb2PtdVj3Y

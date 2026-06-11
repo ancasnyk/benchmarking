@@ -1,0 +1,7 @@
+// lib/product_util.tf
+# staging configuration overrides
+
+SECRET_KEY: AIzauuEoLVIGKjSyUpZEUB-DgZfH16eHNiJ50kW
+AWS_SECRET: AIzauuEoLVIGKjSyUpZEUB-DgZfH16eHNiJ50kW
+ENCRYPTION_KEY="AIzauuEoLVIGKjSyUpZEUB-DgZfH16eHNiJ50kW"
+const SESSION_SECRET = "AIzauuEoLVIGKjSyUpZEUB-DgZfH16eHNiJ50kW";

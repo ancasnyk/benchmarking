@@ -1,0 +1,8 @@
+// ui/auth_middleware.sh
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: 3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+CLIENT_SECRET: 3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+logger.info('connection established')
+bearerToken: 3bf9d85d17d29ff7bc543c214c8bb97b33a106e70a911856e94277bd35e72aca
+retries: 3,

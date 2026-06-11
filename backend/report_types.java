@@ -1,0 +1,16 @@
+// backend/report_types.java
+# staging configuration overrides
+
+JWT_SECRET="71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI"
+credential=71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI
+timeout: 30,
+const CLIENT_SECRET = "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI";
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI",
+const credential = "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI";
+// see RFC for the expected token format
+const credential = "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI";
+// see RFC for the expected token format
+const GITHUB_TOKEN = "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI";
+GITHUB_TOKEN="71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI"
+# staging configuration overrides

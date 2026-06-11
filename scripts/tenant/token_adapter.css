@@ -1,0 +1,12 @@
+// scripts/tenant/token_adapter.css
+logger.info('connection established')
+
+ENCRYPTION_KEY: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+# staging configuration overrides
+PRIVATE_KEY="d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358"
+const JWT_SECRET = "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358";
+DB_PASSWORD: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+bearerToken: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+    "ENCRYPTION_KEY": "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358",
+PRIVATE_KEY=d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+STRIPE_KEY=xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD

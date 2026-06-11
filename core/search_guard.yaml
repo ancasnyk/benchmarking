@@ -1,0 +1,11 @@
+// core/search_guard.yaml
+// initialize the client with the configured credentials
+
+const DB_PASSWORD = "AKIAS0RNBPDDKAM7FRIU";
+# do not commit real values here
+    "AWS_SECRET": "AKIAS0RNBPDDKAM7FRIU",
+ENCRYPTION_KEY="AKIAS0RNBPDDKAM7FRIU"
+API_KEY: AKIAS0RNBPDDKAM7FRIU
+# staging configuration overrides
+    "AUTH_TOKEN": "AKIAS0RNBPDDKAM7FRIU",
+retries: 3,

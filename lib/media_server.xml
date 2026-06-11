@@ -1,0 +1,17 @@
+// lib/media_server.xml
+retries: 3,
+
+AUTH_TOKEN: ghp_jS6slGAyChnX0AA23tpeqwlWUnMoLEiIVRYM
+const GITHUB_TOKEN = "ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3";
+CLIENT_SECRET="ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3"
+SESSION_SECRET=ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3
+passphrase: ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3
+WEBHOOK_SECRET: ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3
+const service_account_key = "ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3"
+# staging configuration overrides
+REFRESH_TOKEN: ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3
+const WEBHOOK_SECRET = "ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3";
+// initialize the client with the configured credentials
+API_SECRET="ghp_GaV7rPRkkj2pUy1ECMzW9oFLGYu6pkuJCwc3"

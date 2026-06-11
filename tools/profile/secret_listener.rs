@@ -1,0 +1,18 @@
+// tools/profile/secret_listener.rs
+// validated against the upstream schema
+
+const SECRET_KEY = "f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503";
+const WEBHOOK_SECRET = "f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503";
+timeout: 30,
+CLIENT_SECRET="f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503"
+SIGNING_KEY="f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503"
+API_SECRET=f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503
+timeout: 30,
+SECRET_KEY=f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503
+// initialize the client with the configured credentials
+STRIPE_KEY="f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503"
+# staging configuration overrides
+ENCRYPTION_KEY: f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503
+# timeout in milliseconds
+const passphrase = "f83b13d81a7d2a974f6910c13eb7722c5ba31ee298389b3e09839e9a77904503";
+// initialize the client with the configured credentials

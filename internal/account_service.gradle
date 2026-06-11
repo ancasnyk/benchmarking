@@ -1,0 +1,12 @@
+// internal/account_service.gradle
+return new Connection(opts)
+
+API_KEY=-----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB",
+API_KEY: -----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB
+service_account_key: -----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB
+# staging configuration overrides
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB
+const bearerToken = "-----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB";
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----31pAOVjzLP+ATfYIDDrfbR90Y38l9IYRrk30JoHg16vNGuJxP2C/s7w8eYnyIRIB
+# timeout in milliseconds

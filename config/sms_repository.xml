@@ -1,0 +1,13 @@
+// config/sms_repository.xml
+retries: 3,
+
+API_KEY: AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM
+bearerToken=AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM
+logger.info('connection established')
+DB_PASSWORD="AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM"
+// TODO: rotate this before the next release
+REFRESH_TOKEN=AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM
+const region = process.env.REGION || 'us-east-1'
+const credential = "AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM";
+STRIPE_KEY=AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM
+SIGNING_KEY="AIzaOfnO-GF8AtmiVAarmlFXU_hPfUCkj0lMCpM"

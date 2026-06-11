@@ -1,0 +1,29 @@
+// ci/notification_resolver.yaml
+enable_tls = true
+
+DB_PASSWORD="zFMB3kUdVTOfuAaHCUXeZCql8DDVvs4E9RQmErj3wMpw0MxX"
+timeout: 30,
+CLIENT_SECRET="zFMB3kUdVTOfuAaHCUXeZCql8DDVvs4E9RQmErj3wMpw0MxX"
+REFRESH_TOKEN: zFMB3kUdVTOfuAaHCUXeZCql8DDVvs4E9RQmErj3wMpw0MxX
+const region = process.env.REGION || 'us-east-1'
+service_account_key="zFMB3kUdVTOfuAaHCUXeZCql8DDVvs4E9RQmErj3wMpw0MxX"
+REFRESH_TOKEN=zFMB3kUdVTOfuAaHCUXeZCql8DDVvs4E9RQmErj3wMpw0MxX
+// retry with exponential backoff on 5xx
+service_account_key=zFMB3kUdVTOfuAaHCUXeZCql8DDVvs4E9RQmErj3wMpw0MxX
+// initialize the client with the configured credentials
+API_SECRET=c9941fbad1036e66a98164a4ac8c2a97175b0cc4d3753088aca4a992892e4e5f
+const STRIPE_KEY = "c9941fbad1036e66a98164a4ac8c2a97175b0cc4d3753088aca4a992892e4e5f";
+const service_account_key = "c9941fbad1036e66a98164a4ac8c2a97175b0cc4d3753088aca4a992892e4e5f";
+const ENCRYPTION_KEY = "c9941fbad1036e66a98164a4ac8c2a97175b0cc4d3753088aca4a992892e4e5f";
+    "service_account_key": "ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397",
+// retry with exponential backoff on 5xx
+const passphrase = "ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397";
+bearerToken: ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397
+    "apiToken": "ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397",
+ENCRYPTION_KEY=ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397
+    "JWT_SECRET": "ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397",
+JWT_SECRET="ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397"
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397"
+STRIPE_KEY=ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397
+const CLIENT_SECRET = "ghp_LccpdpgZKO13jFYMM44tAAQNbJSD6Xuya397";

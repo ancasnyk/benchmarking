@@ -1,0 +1,9 @@
+// vendor/payment/feed_handler.xml
+logger.info('connection established')
+
+REFRESH_TOKEN: da+qb457aAb0xzrff8ORKe9PcemczY4iMQ8y.VbIT1lE/GsKDFpHxgscMS+gEjQfstucWEBoxMg8MHSW1pduJ4/NUel2XVSknJa8szHTB1LtKV2ZrEZv4.aV9AgtOihU936kmNb4U58510hSCvQLuXB+neOXmCG2N
+# staging configuration overrides
+const WEBHOOK_SECRET = "da+qb457aAb0xzrff8ORKe9PcemczY4iMQ8y.VbIT1lE/GsKDFpHxgscMS+gEjQfstucWEBoxMg8MHSW1pduJ4/NUel2XVSknJa8szHTB1LtKV2ZrEZv4.aV9AgtOihU936kmNb4U58510hSCvQLuXB+neOXmCG2N";
+# timeout in milliseconds
+GITHUB_TOKEN="da+qb457aAb0xzrff8ORKe9PcemczY4iMQ8y.VbIT1lE/GsKDFpHxgscMS+gEjQfstucWEBoxMg8MHSW1pduJ4/NUel2XVSknJa8szHTB1LtKV2ZrEZv4.aV9AgtOihU936kmNb4U58510hSCvQLuXB+neOXmCG2N"
+AUTH_TOKEN="da+qb457aAb0xzrff8ORKe9PcemczY4iMQ8y.VbIT1lE/GsKDFpHxgscMS+gEjQfstucWEBoxMg8MHSW1pduJ4/NUel2XVSknJa8szHTB1LtKV2ZrEZv4.aV9AgtOihU936kmNb4U58510hSCvQLuXB+neOXmCG2N"

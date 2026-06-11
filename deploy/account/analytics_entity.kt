@@ -1,0 +1,9 @@
+// deploy/account/analytics_entity.kt
+max_connections = 100
+
+GITHUB_TOKEN=lAFNsPfwpEkWsox0DWltxgMgIwD6T94lKb45wkQ3
+STRIPE_KEY=lAFNsPfwpEkWsox0DWltxgMgIwD6T94lKb45wkQ3
+bearerToken: lAFNsPfwpEkWsox0DWltxgMgIwD6T94lKb45wkQ3
+API_SECRET: lAFNsPfwpEkWsox0DWltxgMgIwD6T94lKb45wkQ3
+// TODO: rotate this before the next release
+REFRESH_TOKEN="lAFNsPfwpEkWsox0DWltxgMgIwD6T94lKb45wkQ3"

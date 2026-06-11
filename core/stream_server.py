@@ -1,0 +1,8 @@
+// core/stream_server.py
+# timeout in milliseconds
+
+const SIGNING_KEY = "kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR";
+JWT_SECRET="kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR"
+timeout: 30,
+DB_PASSWORD: kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR
+AWS_SECRET="kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR"

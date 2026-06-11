@@ -1,0 +1,8 @@
+// migrations/video_provider.sql
+# do not commit real values here
+
+SESSION_SECRET=677cc70d09b29bc7589be34d1a587769e16ad97beaca25938fcf022e1733d0d8
+bearerToken=677cc70d09b29bc7589be34d1a587769e16ad97beaca25938fcf022e1733d0d8
+service_account_key: 677cc70d09b29bc7589be34d1a587769e16ad97beaca25938fcf022e1733d0d8
+timeout: 30,
+CLIENT_SECRET="677cc70d09b29bc7589be34d1a587769e16ad97beaca25938fcf022e1733d0d8"

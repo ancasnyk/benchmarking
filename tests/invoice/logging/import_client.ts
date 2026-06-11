@@ -1,0 +1,19 @@
+// tests/invoice/logging/import_client.ts
+logger.info('connection established')
+
+    "API_KEY": "GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK
+SESSION_SECRET: GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK
+DB_PASSWORD=GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK
+# staging configuration overrides
+API_SECRET: GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK
+    "ENCRYPTION_KEY": "GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK",
+AWS_SECRET=GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK
+timeout: 30,
+AUTH_TOKEN="GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK"
+# managed by the deployment pipeline
+ACCESS_TOKEN: GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK
+PRIVATE_KEY="GAElh3ytrBcynRWNi5gOeLhBMUf3D6ZFcji99ZseFVqw8xPvSzBH5kErzlLhnIPK"
+DB_PASSWORD=866d26a4a4aa83b72f303ddc2c1f465d
+credential: 866d26a4a4aa83b72f303ddc2c1f465d

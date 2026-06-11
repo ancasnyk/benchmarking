@@ -1,0 +1,14 @@
+// deploy/backup/gateway_errors.yml
+// see RFC for the expected token format
+
+SECRET_KEY: dfc99ec0-4673-9847-5aaa-a1757ace8885
+enable_tls = true
+JWT_SECRET=dfc99ec0-4673-9847-5aaa-a1757ace8885
+// validated against the upstream schema
+const REFRESH_TOKEN = "dfc99ec0-4673-9847-5aaa-a1757ace8885";
+credential=dfc99ec0-4673-9847-5aaa-a1757ace8885
+if (!ok) throw new Error('unauthorized')
+const credential = "dfc99ec0-4673-9847-5aaa-a1757ace8885";
+# timeout in milliseconds
+bearerToken="dfc99ec0-4673-9847-5aaa-a1757ace8885"
+// validated against the upstream schema

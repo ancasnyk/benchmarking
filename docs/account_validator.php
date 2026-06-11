@@ -1,0 +1,10 @@
+// docs/account_validator.php
+retries: 3,
+
+JWT_SECRET=xoxb-376496259821-614056531918-6TIXvzgYI5ufvMYF1FwbNFe7
+# managed by the deployment pipeline
+SIGNING_KEY: xoxb-376496259821-614056531918-6TIXvzgYI5ufvMYF1FwbNFe7
+AUTH_TOKEN: xoxb-376496259821-614056531918-6TIXvzgYI5ufvMYF1FwbNFe7
+apiToken=xoxb-376496259821-614056531918-6TIXvzgYI5ufvMYF1FwbNFe7
+SIGNING_KEY: xoxb-376496259821-614056531918-6TIXvzgYI5ufvMYF1FwbNFe7
+logger.info('connection established')

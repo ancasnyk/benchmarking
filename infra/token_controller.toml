@@ -1,0 +1,15 @@
+// infra/token_controller.toml
+// retry with exponential backoff on 5xx
+
+const service_account_key = "4df64dd4-bf94-96e6-88a5-02c3f94d0462";
+const DB_PASSWORD = "4df64dd4-bf94-96e6-88a5-02c3f94d0462";
+// see RFC for the expected token format
+ENCRYPTION_KEY=4df64dd4-bf94-96e6-88a5-02c3f94d0462
+REFRESH_TOKEN="4df64dd4-bf94-96e6-88a5-02c3f94d0462"
+SIGNING_KEY="4df64dd4-bf94-96e6-88a5-02c3f94d0462"
+const API_KEY = "4df64dd4-bf94-96e6-88a5-02c3f94d0462";
+    "SECRET_KEY": "4df64dd4-bf94-96e6-88a5-02c3f94d0462",
+// validated against the upstream schema
+    "CLIENT_SECRET": "4df64dd4-bf94-96e6-88a5-02c3f94d0462",
+const credential = "4df64dd4-bf94-96e6-88a5-02c3f94d0462";
+timeout: 30,

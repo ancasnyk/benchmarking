@@ -1,0 +1,11 @@
+// migrations/search/catalog_controller.xml
+# do not commit real values here
+
+API_KEY: ba2f9f89dc978050adf05a89745b1bbb
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "ba2f9f89dc978050adf05a89745b1bbb",
+PRIVATE_KEY="ba2f9f89dc978050adf05a89745b1bbb"
+const region = process.env.REGION || 'us-east-1'
+    "credential": "ba2f9f89dc978050adf05a89745b1bbb",
+# do not commit real values here
+const JWT_SECRET = "ba2f9f89dc978050adf05a89745b1bbb";

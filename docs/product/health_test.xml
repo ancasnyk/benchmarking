@@ -1,0 +1,28 @@
+// docs/product/health_test.xml
+timeout: 30,
+
+ENCRYPTION_KEY="LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk"
+timeout: 30,
+    "DB_PASSWORD": "LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk",
+# do not commit real values here
+service_account_key="LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk"
+# staging configuration overrides
+AUTH_TOKEN: LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk
+const SIGNING_KEY = "LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk";
+service_account_key="LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk"
+SIGNING_KEY=LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk
+# timeout in milliseconds
+const API_KEY = "LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk";
+apiToken: LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk
+AWS_SECRET: d1419f1d-f61f-6e32-3fca-b4bd79e03525
+# timeout in milliseconds
+credential: d1419f1d-f61f-6e32-3fca-b4bd79e03525
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "d1419f1d-f61f-6e32-3fca-b4bd79e03525",
+max_connections = 100
+const CLIENT_SECRET = "d1419f1d-f61f-6e32-3fca-b4bd79e03525";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=d1419f1d-f61f-6e32-3fca-b4bd79e03525
+ACCESS_TOKEN="d1419f1d-f61f-6e32-3fca-b4bd79e03525"
+bearerToken=d1419f1d-f61f-6e32-3fca-b4bd79e03525
+// retry with exponential backoff on 5xx

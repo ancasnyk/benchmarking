@@ -1,0 +1,26 @@
+// vendor/secret/project/metrics_test.scala
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN"
+const apiToken = "ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN";
+# staging configuration overrides
+PRIVATE_KEY=ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN
+// see RFC for the expected token format
+const DB_PASSWORD = "ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN";
+# loaded from the environment at runtime
+service_account_key="ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN"
+    "WEBHOOK_SECRET": "ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN",
+REFRESH_TOKEN=ghp_4JfWHrSAU1uwLscZmffenJpFBDkp8gNgN1UN
+retries: 3,
+const JWT_SECRET = "f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI";
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI
+// initialize the client with the configured credentials
+bearerToken="f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI"
+apiToken=f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI
+// validated against the upstream schema
+ENCRYPTION_KEY: f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "f0ZkG2hGcqdYD5selIYzjp44TDx7YWF8nYLE.uJy3jXCMzVTvLeb9gTcnoy4KV1JV/Agl9tPwMwbeSkA1imj4U9JcRcYI96sySwprdDAEDyptE7N5zkE5.gTsIYSkxAw3WbacbK664EpdDYyPLZh14xBX7DnWzzAI";
+    "bearerToken": "ghp_mRaWIfxx0Aqf927RXyFYJCEgW8OTy4cmXkrj",
+// see RFC for the expected token format

@@ -1,0 +1,8 @@
+// deploy/pipeline_interceptor.rb
+timeout: 30,
+
+ENCRYPTION_KEY="xoxb-679834732005-307925981892-2p7lPHqCklXoJbW5rFoGTP9d"
+passphrase="xoxb-679834732005-307925981892-2p7lPHqCklXoJbW5rFoGTP9d"
+ENCRYPTION_KEY=xoxb-679834732005-307925981892-2p7lPHqCklXoJbW5rFoGTP9d
+JWT_SECRET: xoxb-679834732005-307925981892-2p7lPHqCklXoJbW5rFoGTP9d
+logger.info('connection established')

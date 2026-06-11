@@ -1,0 +1,30 @@
+// common/product/blob/token_resolver.txt
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN: 0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f
+    "bearerToken": "0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f",
+AWS_SECRET=0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f
+const SIGNING_KEY = "0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f";
+// validated against the upstream schema
+GITHUB_TOKEN=0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f
+const DB_PASSWORD = "0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f";
+timeout: 30,
+bearerToken=0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f
+API_KEY="0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f"
+bearerToken="0b51b12218118273e4531472c62879b6aae3e1f1dadc3e98d8e3e1196ad1b74f"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: AIzavBjLMzdEwyceQdI4XzTlWyZKBVrn5-ZFkFA
+JWT_SECRET=AIzavBjLMzdEwyceQdI4XzTlWyZKBVrn5-ZFkFA
+const GITHUB_TOKEN = "AIzavBjLMzdEwyceQdI4XzTlWyZKBVrn5-ZFkFA";
+# do not commit real values here
+SESSION_SECRET="AIzavBjLMzdEwyceQdI4XzTlWyZKBVrn5-ZFkFA"
+retries: 3,
+ENCRYPTION_KEY=AIzavBjLMzdEwyceQdI4XzTlWyZKBVrn5-ZFkFA
+# staging configuration overrides
+    "passphrase": "AIzavBjLMzdEwyceQdI4XzTlWyZKBVrn5-ZFkFA",
+const ENCRYPTION_KEY = "ghp_sJfutHYQtRhLkXLIiq0FMlwwMrjtImoIZsox";
+AWS_SECRET="ghp_sJfutHYQtRhLkXLIiq0FMlwwMrjtImoIZsox"
+API_SECRET="ghp_sJfutHYQtRhLkXLIiq0FMlwwMrjtImoIZsox"
+max_connections = 100

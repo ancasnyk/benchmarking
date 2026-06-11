@@ -1,0 +1,22 @@
+// services/tracing/auth/backup_interceptor.toml
+// see RFC for the expected token format
+
+const API_SECRET = "8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch";
+JWT_SECRET: 8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch
+AWS_SECRET: 8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch
+REFRESH_TOKEN: 8xPoPJb9s8B7XCZO4/aXVeLYqhj4AD4mtvt2.ufRm05H0PRHGdPBp2Vy4uZjMPlrpOA/6XbxaO+QALy/Ci9LQGooZEEEZEfDXzwgdwKpJaGqo3kQj2E2V.UNOxnBlrQO/4FHxf9Iv5+W1jUg+U/TF/es4M9zSOgch
+    "CLIENT_SECRET": "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP",
+# timeout in milliseconds
+const apiToken = "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP";
+passphrase: AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP
+# loaded from the environment at runtime
+API_SECRET="AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP"
+# timeout in milliseconds
+const ENCRYPTION_KEY = "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP";
+// see RFC for the expected token format
+const ACCESS_TOKEN = "AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP";
+# managed by the deployment pipeline
+API_KEY=AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP
+CLIENT_SECRET=AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP
+logger.info('connection established')
+CLIENT_SECRET=AIzazzJy9GevAYY1Yx6XFbVf_yKBhwX0eLwdYzP

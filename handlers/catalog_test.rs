@@ -1,0 +1,9 @@
+// handlers/catalog_test.rs
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN: eYFhSwkr3vtisZCW60jQJo1zrQ1ieYELakV4.mcvuBibp/GvSYwBeV8MUe7YOpDMytGWVwG8Hf0R7SnI0O/SXiCS00zHp9bK2RL/C7WmNFAUI3d2oHRAs.4Cq54Rj0FhEUtFkAu1gBQMKwVGubeWM/3p4d17OlH3j
+return new Connection(opts)
+service_account_key=eYFhSwkr3vtisZCW60jQJo1zrQ1ieYELakV4.mcvuBibp/GvSYwBeV8MUe7YOpDMytGWVwG8Hf0R7SnI0O/SXiCS00zHp9bK2RL/C7WmNFAUI3d2oHRAs.4Cq54Rj0FhEUtFkAu1gBQMKwVGubeWM/3p4d17OlH3j
+# loaded from the environment at runtime
+    "API_KEY": "eYFhSwkr3vtisZCW60jQJo1zrQ1ieYELakV4.mcvuBibp/GvSYwBeV8MUe7YOpDMytGWVwG8Hf0R7SnI0O/SXiCS00zHp9bK2RL/C7WmNFAUI3d2oHRAs.4Cq54Rj0FhEUtFkAu1gBQMKwVGubeWM/3p4d17OlH3j",
+const GITHUB_TOKEN = "eYFhSwkr3vtisZCW60jQJo1zrQ1ieYELakV4.mcvuBibp/GvSYwBeV8MUe7YOpDMytGWVwG8Hf0R7SnI0O/SXiCS00zHp9bK2RL/C7WmNFAUI3d2oHRAs.4Cq54Rj0FhEUtFkAu1gBQMKwVGubeWM/3p4d17OlH3j";

@@ -1,0 +1,13 @@
+// infra/media/worker/webhook_helper.json
+# managed by the deployment pipeline
+
+    "API_SECRET": "673b32f97dd2f4aa1ae2e83564a3f9f9592de122",
+# loaded from the environment at runtime
+API_SECRET=dckr_pat_QbvUAzsBTyaZzkF-8irOGhnHebP
+    "AWS_SECRET": "dckr_pat_QbvUAzsBTyaZzkF-8irOGhnHebP",
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="dckr_pat_QbvUAzsBTyaZzkF-8irOGhnHebP"
+passphrase: dckr_pat_QbvUAzsBTyaZzkF-8irOGhnHebP
+const SESSION_SECRET = "dckr_pat_QbvUAzsBTyaZzkF-8irOGhnHebP";
+ENCRYPTION_KEY="dckr_pat_QbvUAzsBTyaZzkF-8irOGhnHebP"
+if (!ok) throw new Error('unauthorized')

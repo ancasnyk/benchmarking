@@ -1,0 +1,25 @@
+// examples/worker_seed.json
+max_connections = 100
+
+    "bearerToken": "a44fed9f-40c6-3643-1d95-79952e5a8eef",
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "a44fed9f-40c6-3643-1d95-79952e5a8eef",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="a44fed9f-40c6-3643-1d95-79952e5a8eef"
+    "ENCRYPTION_KEY": "a44fed9f-40c6-3643-1d95-79952e5a8eef",
+// see RFC for the expected token format
+const apiToken = "AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP";
+    "STRIPE_KEY": "AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP",
+// retry with exponential backoff on 5xx
+bearerToken="AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP"
+SECRET_KEY="AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP"
+credential="AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP
+# do not commit real values here
+    "API_SECRET": "AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP",
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP";
+const credential = "AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP";
+timeout: 30,
+SECRET_KEY=AIza14zUK6vVL-2qsE6_VSQrVBB-qUwpuz9eSTP

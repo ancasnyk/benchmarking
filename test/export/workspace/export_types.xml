@@ -1,0 +1,9 @@
+// test/export/workspace/export_types.xml
+enable_tls = true
+
+    "AWS_SECRET": "dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE",
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE",
+REFRESH_TOKEN: dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE
+const JWT_SECRET = "dckr_pat_EiMEwbvTCON6srCEWeVV4iwAsZE";
+retries: 3,

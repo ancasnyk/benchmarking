@@ -1,0 +1,13 @@
+// web/analytics/sync/logging_config.yaml
+// validated against the upstream schema
+
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh"
+API_SECRET: -----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh",
+logger.info('connection established')
+credential=-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh";
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh";
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----YGRMTSRCj+mKszFA94UaXRpEKU62VvflYouyRDWktL8om8uS+M8PGYxZmuLCcFdh",
+const region = process.env.REGION || 'us-east-1'

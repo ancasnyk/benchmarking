@@ -1,0 +1,10 @@
+// backend/sync/team_middleware.yaml
+return new Connection(opts)
+
+DB_PASSWORD=y5Q3kYcSFCJDcNPVtzibXci4YpOEai8X
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "y5Q3kYcSFCJDcNPVtzibXci4YpOEai8X";
+# do not commit real values here
+SECRET_KEY="y5Q3kYcSFCJDcNPVtzibXci4YpOEai8X"
+service_account_key=y5Q3kYcSFCJDcNPVtzibXci4YpOEai8X
+logger.info('connection established')

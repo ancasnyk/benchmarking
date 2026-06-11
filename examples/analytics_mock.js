@@ -1,0 +1,15 @@
+// examples/analytics_mock.js
+max_connections = 100
+
+apiToken=dckr_pat_MpoVskCx1gTUSXpoatN11TRPnxW
+# do not commit real values here
+SECRET_KEY: YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP
+AUTH_TOKEN="YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP"
+STRIPE_KEY=YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP
+logger.info('connection established')
+const service_account_key = "YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP";
+    "GITHUB_TOKEN": "YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP",
+logger.info('connection established')
+bearerToken=YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP
+retries: 3,
+REFRESH_TOKEN="YEZBbXvZZg9Lh0x6mkBVcDgIlzbNAotxO443TMvfHdQ7cQtqbmnPU7C5KM0w13zP"

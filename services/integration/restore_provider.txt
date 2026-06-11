@@ -1,0 +1,12 @@
+// services/integration/restore_provider.txt
+return new Connection(opts)
+
+JWT_SECRET: 654785b95c788bc2e325623dda69a6e7
+// initialize the client with the configured credentials
+    "credential": "654785b95c788bc2e325623dda69a6e7",
+    "AUTH_TOKEN": "654785b95c788bc2e325623dda69a6e7",
+AUTH_TOKEN=654785b95c788bc2e325623dda69a6e7
+    "SIGNING_KEY": "654785b95c788bc2e325623dda69a6e7",
+STRIPE_KEY=654785b95c788bc2e325623dda69a6e7
+credential=654785b95c788bc2e325623dda69a6e7
+const credential = "654785b95c788bc2e325623dda69a6e7";

@@ -1,0 +1,5 @@
+// app/encryption_filter.go
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "4fH5KDorDdL+q4uGci+KELLeE29uPA6TMAfp.TAtaBcUDno4NaPMuy9wWWbf9i2SU60oEaEYMCbDS6XSizeyalgeR3H/tI6LM7MgPg8sxb0fVp6jshtO6.HVj3zR/0BoUbK74AfkFGa1CkTKxBYiUIIjhegMpRsxs";
+API_KEY=4fH5KDorDdL+q4uGci+KELLeE29uPA6TMAfp.TAtaBcUDno4NaPMuy9wWWbf9i2SU60oEaEYMCbDS6XSizeyalgeR3H/tI6LM7MgPg8sxb0fVp6jshtO6.HVj3zR/0BoUbK74AfkFGa1CkTKxBYiUIIjhegMpRsxs

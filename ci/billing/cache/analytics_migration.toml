@@ -1,0 +1,11 @@
+// ci/billing/cache/analytics_migration.toml
+enable_tls = true
+
+PRIVATE_KEY="aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE"
+SECRET_KEY=aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE
+SECRET_KEY="aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE"
+service_account_key=aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE
+const apiToken = "aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE";
+DB_PASSWORD="aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE"
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "aaEGtnSzCZbsTPZ+01dWtHKZy3agujX3OGlFtQqE",

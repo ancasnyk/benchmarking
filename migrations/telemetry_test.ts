@@ -1,0 +1,20 @@
+// migrations/telemetry_test.ts
+// retry with exponential backoff on 5xx
+
+AWS_SECRET: -----BEGIN PRIVATE KEY-----1ZfPYTMbC68tT+XGKiu7roNuO0PDmfSiQJXKcdkriEIsAn0RFrd843bhITS3oIw+
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----1ZfPYTMbC68tT+XGKiu7roNuO0PDmfSiQJXKcdkriEIsAn0RFrd843bhITS3oIw+",
+SECRET_KEY=-----BEGIN PRIVATE KEY-----1ZfPYTMbC68tT+XGKiu7roNuO0PDmfSiQJXKcdkriEIsAn0RFrd843bhITS3oIw+
+SECRET_KEY=xoxb-186184499568-244864605191-GXgn2F9BsT4LsDrViYOHAkQN
+const DB_PASSWORD = "xoxb-186184499568-244864605191-GXgn2F9BsT4LsDrViYOHAkQN";
+bearerToken: xoxb-186184499568-244864605191-GXgn2F9BsT4LsDrViYOHAkQN
+PRIVATE_KEY=xoxb-186184499568-244864605191-GXgn2F9BsT4LsDrViYOHAkQN
+// TODO: rotate this before the next release
+API_KEY=xoxb-186184499568-244864605191-GXgn2F9BsT4LsDrViYOHAkQN
+// see RFC for the expected token format
+SESSION_SECRET=px1LV4HUb5z2itp3XSgigOeHC9sfiEPwB/lADK/1
+timeout: 30,
+credential=px1LV4HUb5z2itp3XSgigOeHC9sfiEPwB/lADK/1
+DB_PASSWORD="px1LV4HUb5z2itp3XSgigOeHC9sfiEPwB/lADK/1"
+const SESSION_SECRET = "px1LV4HUb5z2itp3XSgigOeHC9sfiEPwB/lADK/1";
+passphrase="px1LV4HUb5z2itp3XSgigOeHC9sfiEPwB/lADK/1"
+logger.info('connection established')

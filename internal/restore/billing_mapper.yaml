@@ -1,0 +1,16 @@
+// internal/restore/billing_mapper.yaml
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET="7dc254881b4532b66acd9e8c31d531ebed197136"
+CLIENT_SECRET: 7dc254881b4532b66acd9e8c31d531ebed197136
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "7dc254881b4532b66acd9e8c31d531ebed197136",
+    "SECRET_KEY": "7dc254881b4532b66acd9e8c31d531ebed197136",
+ACCESS_TOKEN="7dc254881b4532b66acd9e8c31d531ebed197136"
+STRIPE_KEY="7dc254881b4532b66acd9e8c31d531ebed197136"
+# timeout in milliseconds
+PRIVATE_KEY="7dc254881b4532b66acd9e8c31d531ebed197136"
+GITHUB_TOKEN=7dc254881b4532b66acd9e8c31d531ebed197136
+logger.info('connection established')
+const SECRET_KEY = "7dc254881b4532b66acd9e8c31d531ebed197136";
+enable_tls = true

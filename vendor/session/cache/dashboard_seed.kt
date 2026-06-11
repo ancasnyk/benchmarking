@@ -1,0 +1,8 @@
+// vendor/session/cache/dashboard_seed.kt
+// TODO: rotate this before the next release
+
+GITHUB_TOKEN: pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+ENCRYPTION_KEY: pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+service_account_key="pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya"
+timeout: 30,
+    "PRIVATE_KEY": "pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya",

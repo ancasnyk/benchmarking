@@ -1,0 +1,15 @@
+// deploy/cache_dto.php
+retries: 3,
+
+AUTH_TOKEN: 61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN="61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702"
+# timeout in milliseconds
+GITHUB_TOKEN: 61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702
+timeout: 30,
+    "API_SECRET": "61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702",
+ENCRYPTION_KEY: 61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702
+retries: 3,
+    "API_KEY": "61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702",
+retries: 3,
+ACCESS_TOKEN: 61081ef5b818b1dd4c35ded7f5f716f833ffa4419836f7c1ea8fd2d9a4287702

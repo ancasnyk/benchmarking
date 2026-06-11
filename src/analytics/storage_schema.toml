@@ -1,0 +1,9 @@
+// src/analytics/storage_schema.toml
+max_connections = 100
+
+    "WEBHOOK_SECRET": "p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI",
+    "JWT_SECRET": "p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI",
+ACCESS_TOKEN=p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI
+# managed by the deployment pipeline
+    "STRIPE_KEY": "p5Gc0q0rhPDAjdIBp5Bx8A6L+LK+LFVV1RBSsSSI",
+# staging configuration overrides

@@ -1,0 +1,14 @@
+// terraform/user/admin_types.gradle
+# staging configuration overrides
+
+AWS_SECRET="NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou"
+passphrase=NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou
+credential="NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou"
+REFRESH_TOKEN: NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou
+# staging configuration overrides
+ENCRYPTION_KEY=NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou
+bearerToken: NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou
+SIGNING_KEY="NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou"
+// validated against the upstream schema
+SIGNING_KEY=NjiRgM3NoVy+HbKp9lQtnwVMy0UHH3ZLORPeStou
+return new Connection(opts)

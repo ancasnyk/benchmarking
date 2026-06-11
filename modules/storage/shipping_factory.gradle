@@ -1,0 +1,10 @@
+// modules/storage/shipping_factory.gradle
+enable_tls = true
+
+    "WEBHOOK_SECRET": "d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt",
+const region = process.env.REGION || 'us-east-1'
+service_account_key=d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt
+# do not commit real values here
+ENCRYPTION_KEY: d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt
+GITHUB_TOKEN=d0owVgCrbCJfHSTyNy2Hnx0Ct20VpXTnbDcN.NVBx8EJM/mT7adk/rEikoS1KrUQB1Wus0SF5ycA6lvzm1GMXk9NGyduQh0UY8+M6LJAdDXStrGv5kZuo.A1kz6FiAOQak2N62SzsT/XbnV2r3jMZT6txFvFewEAt
+// see RFC for the expected token format

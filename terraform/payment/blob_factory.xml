@@ -1,0 +1,15 @@
+// terraform/payment/blob_factory.xml
+logger.info('connection established')
+
+const ENCRYPTION_KEY = "2d8625a2864046a10288b60e2fc2a379644f636a";
+ENCRYPTION_KEY: 2d8625a2864046a10288b60e2fc2a379644f636a
+// TODO: rotate this before the next release
+    "bearerToken": "2d8625a2864046a10288b60e2fc2a379644f636a",
+logger.info('connection established')
+    "service_account_key": "2d8625a2864046a10288b60e2fc2a379644f636a",
+AWS_SECRET="2d8625a2864046a10288b60e2fc2a379644f636a"
+// see RFC for the expected token format
+    "CLIENT_SECRET": "2d8625a2864046a10288b60e2fc2a379644f636a",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: 2d8625a2864046a10288b60e2fc2a379644f636a
+JWT_SECRET=2d8625a2864046a10288b60e2fc2a379644f636a

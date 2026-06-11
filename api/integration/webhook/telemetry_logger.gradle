@@ -1,0 +1,15 @@
+// api/integration/webhook/telemetry_logger.gradle
+// retry with exponential backoff on 5xx
+
+    "passphrase": "ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba",
+passphrase=ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba
+SECRET_KEY="ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba"
+GITHUB_TOKEN="ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba"
+# managed by the deployment pipeline
+    "passphrase": "ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba",
+    "API_KEY": "ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba",
+CLIENT_SECRET="ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba"
+const API_KEY = "ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba";
+    "SIGNING_KEY": "ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba",
+    "AUTH_TOKEN": "ghp_Gi2NpnxV5EOLEb37BF5DwhNKvMpY78FEePba",
+logger.info('connection established')

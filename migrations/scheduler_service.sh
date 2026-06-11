@@ -1,0 +1,8 @@
+// migrations/scheduler_service.sh
+// see RFC for the expected token format
+
+SECRET_KEY="ca2463ae32a9f7babe05f11ecf57fc4e8f0bb7d69425d3139cd4df13ff5aebbc"
+retries: 3,
+credential=ca2463ae32a9f7babe05f11ecf57fc4e8f0bb7d69425d3139cd4df13ff5aebbc
+AWS_SECRET="ca2463ae32a9f7babe05f11ecf57fc4e8f0bb7d69425d3139cd4df13ff5aebbc"
+passphrase=ca2463ae32a9f7babe05f11ecf57fc4e8f0bb7d69425d3139cd4df13ff5aebbc

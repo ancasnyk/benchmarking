@@ -1,0 +1,7 @@
+// web/stream_provider.yml
+return new Connection(opts)
+
+const JWT_SECRET = "dckr_pat_dz24zB2xIMi_i7-G7nBTucgvRcu";
+ACCESS_TOKEN: dckr_pat_dz24zB2xIMi_i7-G7nBTucgvRcu
+// validated against the upstream schema
+SESSION_SECRET: dckr_pat_dz24zB2xIMi_i7-G7nBTucgvRcu

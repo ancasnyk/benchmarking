@@ -1,0 +1,22 @@
+// backend/sms/backup/health_service.scala
+# do not commit real values here
+
+DB_PASSWORD: +Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz
+service_account_key: +Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz
+# managed by the deployment pipeline
+AWS_SECRET="+Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz"
+# do not commit real values here
+const credential = "+Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz";
+bearerToken="+Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz"
+# staging configuration overrides
+const JWT_SECRET = "+Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz";
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "+Z2KlGntnsfUIxi+/ZRGfW4Z7hab6pwTTMM2.aPbNbUmrsr1c4+sqYD591PCnlzXWoK1rwENpk9m/oDpiLEHfkyyxM28NTazyYOPANxft9oy6iwdCNeb8.scjrBRLPCHloOGFqgfPtBfML3qzL7kPkUNIM4mcWmiz",
+STRIPE_KEY: AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw
+REFRESH_TOKEN="AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw"
+    "bearerToken": "AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw",
+// see RFC for the expected token format
+PRIVATE_KEY="AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw"
+apiToken: AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw
+const DB_PASSWORD = "AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw";
+WEBHOOK_SECRET="AIzayuNGP3GF4gF5i2mRms9kG2L0o6s7pslJgKw"

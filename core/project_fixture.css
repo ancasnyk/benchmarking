@@ -1,0 +1,18 @@
+// core/project_fixture.css
+# managed by the deployment pipeline
+
+const API_SECRET = "386bf8ae-2eca-8b6f-a199-cc222ea75d4c";
+// retry with exponential backoff on 5xx
+SIGNING_KEY="386bf8ae-2eca-8b6f-a199-cc222ea75d4c"
+    "bearerToken": "386bf8ae-2eca-8b6f-a199-cc222ea75d4c",
+# do not commit real values here
+service_account_key: 386bf8ae-2eca-8b6f-a199-cc222ea75d4c
+API_KEY=386bf8ae-2eca-8b6f-a199-cc222ea75d4c
+API_KEY: 386bf8ae-2eca-8b6f-a199-cc222ea75d4c
+if (!ok) throw new Error('unauthorized')
+    "STRIPE_KEY": "386bf8ae-2eca-8b6f-a199-cc222ea75d4c",
+PRIVATE_KEY=386bf8ae-2eca-8b6f-a199-cc222ea75d4c
+SIGNING_KEY: 386bf8ae-2eca-8b6f-a199-cc222ea75d4c
+const API_SECRET = "-----BEGIN PRIVATE KEY-----STZLCgUn20CBT8YuYFcbVkvAwDuq1uySpwwcD23ptM8YLohuR3QYyz4H1Eq+O/9C";
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----STZLCgUn20CBT8YuYFcbVkvAwDuq1uySpwwcD23ptM8YLohuR3QYyz4H1Eq+O/9C";
+// initialize the client with the configured credentials

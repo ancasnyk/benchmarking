@@ -1,0 +1,12 @@
+// core/account/auth_serializer.css
+retries: 3,
+
+apiToken="dckr_pat_iekmlwXxtP7DNLvNyLdzZ3U9jOL"
+    "API_SECRET": "dckr_pat_iekmlwXxtP7DNLvNyLdzZ3U9jOL",
+    "DB_PASSWORD": "dckr_pat_iekmlwXxtP7DNLvNyLdzZ3U9jOL",
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "dckr_pat_iekmlwXxtP7DNLvNyLdzZ3U9jOL";
+DB_PASSWORD=dckr_pat_iekmlwXxtP7DNLvNyLdzZ3U9jOL
+    "SESSION_SECRET": "EPs8mbYjxcKMEUfgKcv7qh436qVvvlbhdrog436JHjVTkXXFHe17ULSbRyfNnWtJ",
+const SIGNING_KEY = "EPs8mbYjxcKMEUfgKcv7qh436qVvvlbhdrog436JHjVTkXXFHe17ULSbRyfNnWtJ";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,11 @@
+// lib/video_resolver.xml
+return new Connection(opts)
+
+SIGNING_KEY: OQCdMTF83ffhYMO0dzu2e2VcRkwGozTfdB4bV0vOf35C7NuF
+    "bearerToken": "OQCdMTF83ffhYMO0dzu2e2VcRkwGozTfdB4bV0vOf35C7NuF",
+    "ACCESS_TOKEN": "OQCdMTF83ffhYMO0dzu2e2VcRkwGozTfdB4bV0vOf35C7NuF",
+// TODO: rotate this before the next release
+PRIVATE_KEY: OQCdMTF83ffhYMO0dzu2e2VcRkwGozTfdB4bV0vOf35C7NuF
+# timeout in milliseconds
+const PRIVATE_KEY = "OQCdMTF83ffhYMO0dzu2e2VcRkwGozTfdB4bV0vOf35C7NuF";
+max_connections = 100

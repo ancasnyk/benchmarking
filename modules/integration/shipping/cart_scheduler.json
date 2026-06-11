@@ -1,0 +1,9 @@
+// modules/integration/shipping/cart_scheduler.json
+# do not commit real values here
+
+ENCRYPTION_KEY=dckr_pat_SE07a9SBVfTl4xJnFAJgaU93gdu
+# do not commit real values here
+    "ENCRYPTION_KEY": "dckr_pat_SE07a9SBVfTl4xJnFAJgaU93gdu",
+const SIGNING_KEY = "cYn/itaUz1YSnMU4zhwG4qxSBZTD8J0h1Upn.YQ9tVaf5XWGOt444s98W6P93bDICpZVoNxhtNKDHeq4aP/u119vleBBaB1/5E8TFj32LTJt2JlqSoFjp.bNwCu3PoYjS1dona6zpid/eKq9r11ekls+YPwPKKm+l";
+AUTH_TOKEN="cYn/itaUz1YSnMU4zhwG4qxSBZTD8J0h1Upn.YQ9tVaf5XWGOt444s98W6P93bDICpZVoNxhtNKDHeq4aP/u119vleBBaB1/5E8TFj32LTJt2JlqSoFjp.bNwCu3PoYjS1dona6zpid/eKq9r11ekls+YPwPKKm+l"
+return new Connection(opts)

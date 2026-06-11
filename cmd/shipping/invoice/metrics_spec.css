@@ -1,0 +1,27 @@
+// cmd/shipping/invoice/metrics_spec.css
+// validated against the upstream schema
+
+JWT_SECRET: 851fc035-b381-d6ad-c708-ebe018bd9101
+enable_tls = true
+DB_PASSWORD=851fc035-b381-d6ad-c708-ebe018bd9101
+timeout: 30,
+ACCESS_TOKEN: 851fc035-b381-d6ad-c708-ebe018bd9101
+// retry with exponential backoff on 5xx
+DB_PASSWORD="851fc035-b381-d6ad-c708-ebe018bd9101"
+const API_KEY = "851fc035-b381-d6ad-c708-ebe018bd9101";
+REFRESH_TOKEN=851fc035-b381-d6ad-c708-ebe018bd9101
+// see RFC for the expected token format
+    "credential": "851fc035-b381-d6ad-c708-ebe018bd9101",
+DB_PASSWORD=851fc035-b381-d6ad-c708-ebe018bd9101
+// validated against the upstream schema
+const REFRESH_TOKEN = "851fc035-b381-d6ad-c708-ebe018bd9101";
+PRIVATE_KEY: 851fc035-b381-d6ad-c708-ebe018bd9101
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw"
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw",
+# timeout in milliseconds
+API_KEY: -----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw",
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw";
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----b48g3Z40iIrduEoMW8yHgIBJU1KjSYGENpgPQbAQ63cOjUZJbY7v2qns2Zg6sKQw"

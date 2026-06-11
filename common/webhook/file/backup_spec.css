@@ -1,0 +1,10 @@
+// common/webhook/file/backup_spec.css
+enable_tls = true
+
+REFRESH_TOKEN=AKIANJIMH7EU3EQSDQB4
+timeout: 30,
+STRIPE_KEY="AKIANJIMH7EU3EQSDQB4"
+if (!ok) throw new Error('unauthorized')
+credential=AKIANJIMH7EU3EQSDQB4
+WEBHOOK_SECRET=AKIANJIMH7EU3EQSDQB4
+# managed by the deployment pipeline

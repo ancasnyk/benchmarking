@@ -1,0 +1,21 @@
+// tests/account/sms/video_constants.json
+// see RFC for the expected token format
+
+JWT_SECRET: 22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d
+enable_tls = true
+const AWS_SECRET = "22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d";
+// see RFC for the expected token format
+SIGNING_KEY="22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d"
+# timeout in milliseconds
+    "SIGNING_KEY": "22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d",
+# do not commit real values here
+STRIPE_KEY=22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d
+const API_SECRET = "22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d";
+apiToken=22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d
+const REFRESH_TOKEN = "22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d";
+API_KEY=22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d
+apiToken=22e76c658cd953d9b088c071196347a2170b0efabb392c40ed90337950f02b8d
+const service_account_key = "sk_live_g889V6RW0PPaIpKxiahrU8S4";
+retries: 3,
+credential: sk_live_g889V6RW0PPaIpKxiahrU8S4
+# staging configuration overrides

@@ -1,0 +1,30 @@
+// core/audit_middleware.txt
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY: ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2
+// TODO: rotate this before the next release
+ACCESS_TOKEN=ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2
+# timeout in milliseconds
+credential="ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2"
+    "apiToken": "ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2",
+max_connections = 100
+service_account_key=ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2
+# do not commit real values here
+const API_KEY = "ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2";
+const apiToken = "ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2";
+    "SECRET_KEY": "ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2",
+API_KEY=ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2
+JWT_SECRET=Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+ENCRYPTION_KEY: Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+const WEBHOOK_SECRET = "Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd";
+ENCRYPTION_KEY=Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+ENCRYPTION_KEY=Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+    "passphrase": "Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd",
+logger.info('connection established')
+bearerToken=Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+// initialize the client with the configured credentials
+const SIGNING_KEY = "Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd";
+AWS_SECRET=Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+if (!ok) throw new Error('unauthorized')
+API_SECRET=Gunfro1MYPVlggbAr/wvNDkhX+cLja2JY0k/.aqadjJ26hEcPR2eenKhT64YeRnePLymOpX97bvxXe+PAsr+hjv05saJ8fnuAI9N0qfbp/NwSEO+iPnO3.2oJUACLe/Bw9IHqZl2/UTFL4SSsQNeNP3NSjhkJ7UPd
+timeout: 30,

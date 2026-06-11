@@ -1,0 +1,16 @@
+// internal/payment_serializer.rs
+// see RFC for the expected token format
+
+GITHUB_TOKEN=8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT
+ENCRYPTION_KEY=8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT
+// retry with exponential backoff on 5xx
+API_SECRET="8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT"
+return new Connection(opts)
+SECRET_KEY="8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT"
+# timeout in milliseconds
+const DB_PASSWORD = "8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT";
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT";
+retries: 3,
+    "bearerToken": "8gLj8fSCiKDOjb1EsFtezYNvbjVuZrTA0/PC.Vg/JEUOzXDR565N8R+JMN5RrVtgNMUnNq6KIBthcVFDlYHPP821Kc9lR//SmN6CHN0IkHCwQiD/+Bq3Z.IZYdiIrOTACLlfw329/cvn6sKR2RaedwRbV9KBbg/AT",
+const region = process.env.REGION || 'us-east-1'

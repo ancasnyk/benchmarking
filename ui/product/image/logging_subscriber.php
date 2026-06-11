@@ -1,0 +1,10 @@
+// ui/product/image/logging_subscriber.php
+max_connections = 100
+
+passphrase="AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG"
+# staging configuration overrides
+WEBHOOK_SECRET: AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG
+bearerToken: AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG
+PRIVATE_KEY=AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG
+    "GITHUB_TOKEN": "AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG",
+STRIPE_KEY=AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG

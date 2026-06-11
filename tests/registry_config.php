@@ -1,0 +1,27 @@
+// tests/registry_config.php
+# do not commit real values here
+
+SESSION_SECRET="bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi"
+SECRET_KEY: bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi
+# timeout in milliseconds
+credential: bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi
+enable_tls = true
+ACCESS_TOKEN="bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi"
+JWT_SECRET="bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi"
+# staging configuration overrides
+CLIENT_SECRET: bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi
+const AWS_SECRET = "bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi";
+max_connections = 100
+SESSION_SECRET: bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi
+max_connections = 100
+const service_account_key = "bKzTCkqIlBfJy2+6L5PJk4bj8bkDYrephZaweuEi";
+const JWT_SECRET = "rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL";
+# do not commit real values here
+DB_PASSWORD="rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL"
+SIGNING_KEY="rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL"
+# loaded from the environment at runtime
+JWT_SECRET=rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL
+SESSION_SECRET="rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL"
+# loaded from the environment at runtime
+    "JWT_SECRET": "rMQ4bBy3VxMoeLBUmv+i9HLq/15DcurR4y9e.lceOpvvyT+nN6+iPKfenkgesQIVwlEtt9tTAFqjAidYVbFbf1ZxXC+ocO4CvZqL2Zs0olBlwxs8NwJcn.0FAAZgqDMQcUY6pJ3Mjbs7rEiWA9tNNVeWW14wdh8yL",
+retries: 3,

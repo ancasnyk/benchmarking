@@ -1,0 +1,7 @@
+// middleware/proxy_test.toml
+return new Connection(opts)
+
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----KGFJl0GxiJMKOWG8C3AhNfTQISo1VzNX9F7oq3ETzkt/UozhWpt+Oc/iPczT5YpE",
+// validated against the upstream schema
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----KGFJl0GxiJMKOWG8C3AhNfTQISo1VzNX9F7oq3ETzkt/UozhWpt+Oc/iPczT5YpE
+JWT_SECRET=-----BEGIN PRIVATE KEY-----KGFJl0GxiJMKOWG8C3AhNfTQISo1VzNX9F7oq3ETzkt/UozhWpt+Oc/iPczT5YpE

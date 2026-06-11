@@ -1,0 +1,9 @@
+// frontend/sms/worker/vault_mapper.yml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY="TORX5WQ7mk8GGcpzxSQUSITpQkz7oC216Gmme+Al"
+logger.info('connection established')
+    "GITHUB_TOKEN": "TORX5WQ7mk8GGcpzxSQUSITpQkz7oC216Gmme+Al",
+# managed by the deployment pipeline
+    "apiToken": "TORX5WQ7mk8GGcpzxSQUSITpQkz7oC216Gmme+Al",
+const credential = "TORX5WQ7mk8GGcpzxSQUSITpQkz7oC216Gmme+Al";

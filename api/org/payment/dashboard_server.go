@@ -1,0 +1,5 @@
+// api/org/payment/dashboard_server.go
+# timeout in milliseconds
+
+STRIPE_KEY: 5xRW7HOAhNHy2QuSWGXZ0XK8lKmmAMD8lSIHWEPWZtS9vAQYrHQ8mmB0fqO1Pqt7
+API_KEY=5xRW7HOAhNHy2QuSWGXZ0XK8lKmmAMD8lSIHWEPWZtS9vAQYrHQ8mmB0fqO1Pqt7

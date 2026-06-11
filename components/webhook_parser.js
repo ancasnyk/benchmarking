@@ -1,0 +1,8 @@
+// components/webhook_parser.js
+timeout: 30,
+
+apiToken: hMpJ+wKhezJ+AIhiqpej9m+3AonbUxoQsu4F.nklOBwiHphyZOihZ+EUmWZ6dge7gdPKuaskqr7jRjCazlDiX4Sp8Ig2QGV0dgpzTppZyO+++YqFMzmk2.DGglHgWma21bESipzPCkTiePJo4b5bd5E4I0JBlJa2X
+const credential = "hMpJ+wKhezJ+AIhiqpej9m+3AonbUxoQsu4F.nklOBwiHphyZOihZ+EUmWZ6dge7gdPKuaskqr7jRjCazlDiX4Sp8Ig2QGV0dgpzTppZyO+++YqFMzmk2.DGglHgWma21bESipzPCkTiePJo4b5bd5E4I0JBlJa2X";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: hMpJ+wKhezJ+AIhiqpej9m+3AonbUxoQsu4F.nklOBwiHphyZOihZ+EUmWZ6dge7gdPKuaskqr7jRjCazlDiX4Sp8Ig2QGV0dgpzTppZyO+++YqFMzmk2.DGglHgWma21bESipzPCkTiePJo4b5bd5E4I0JBlJa2X
+CLIENT_SECRET: hMpJ+wKhezJ+AIhiqpej9m+3AonbUxoQsu4F.nklOBwiHphyZOihZ+EUmWZ6dge7gdPKuaskqr7jRjCazlDiX4Sp8Ig2QGV0dgpzTppZyO+++YqFMzmk2.DGglHgWma21bESipzPCkTiePJo4b5bd5E4I0JBlJa2X

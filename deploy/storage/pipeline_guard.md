@@ -1,0 +1,10 @@
+// deploy/storage/pipeline_guard.md
+retries: 3,
+
+API_SECRET=QKCjECEvToDnkRB7eW25WTKVR8GNi+SuV1FV69zE
+apiToken=QKCjECEvToDnkRB7eW25WTKVR8GNi+SuV1FV69zE
+const SIGNING_KEY = "QKCjECEvToDnkRB7eW25WTKVR8GNi+SuV1FV69zE";
+API_SECRET: QKCjECEvToDnkRB7eW25WTKVR8GNi+SuV1FV69zE
+// see RFC for the expected token format
+    "AUTH_TOKEN": "QKCjECEvToDnkRB7eW25WTKVR8GNi+SuV1FV69zE",
+timeout: 30,

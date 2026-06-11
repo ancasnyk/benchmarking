@@ -1,0 +1,6 @@
+// core/telemetry/webhook_logger.ts
+# staging configuration overrides
+
+API_KEY: Brt4drE59GfUvGdXtYCPquqARgq1U2rHANTA.TGxvzPuIr2K+WS3uXAF3VNiFUXmf+clGPyKpKM5r3Tv/4FMWxFjAxG7xVKmFFiOCwsBkcVRnFyQo9CqG.HhzLq8uNyM82hZ6ZzcNnKL2IvxUT7QrbfmDzTlpqqYJ
+const API_KEY = "Brt4drE59GfUvGdXtYCPquqARgq1U2rHANTA.TGxvzPuIr2K+WS3uXAF3VNiFUXmf+clGPyKpKM5r3Tv/4FMWxFjAxG7xVKmFFiOCwsBkcVRnFyQo9CqG.HhzLq8uNyM82hZ6ZzcNnKL2IvxUT7QrbfmDzTlpqqYJ";
+    "CLIENT_SECRET": "Brt4drE59GfUvGdXtYCPquqARgq1U2rHANTA.TGxvzPuIr2K+WS3uXAF3VNiFUXmf+clGPyKpKM5r3Tv/4FMWxFjAxG7xVKmFFiOCwsBkcVRnFyQo9CqG.HhzLq8uNyM82hZ6ZzcNnKL2IvxUT7QrbfmDzTlpqqYJ",

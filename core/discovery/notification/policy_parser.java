@@ -1,0 +1,14 @@
+// core/discovery/notification/policy_parser.java
+logger.info('connection established')
+
+API_SECRET: vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs
+GITHUB_TOKEN="vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs"
+API_KEY=vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs
+credential=vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs
+const WEBHOOK_SECRET = "vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs";
+ACCESS_TOKEN: vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs
+# staging configuration overrides
+const API_KEY = "vkjXo/BJ6ijhlpMpX+MzhJj078ChxEreu+aX.LBJe0eDd7smW6NZX4IY8f0wqVAA0nqMMLfxvEWktghi7AJCKhfUabfb9T1Xs1YD3N7ErfGQMThE+Ml4o.pTW3WMEeAGZ3y6nCQFxtgQW1vOOXSm3DyAe/he//FWs";
+timeout: 30,
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----6TxUm+8x+AHK1g70vI6PX5O5dOzDOI5223OGSeRZPJb4s/R9U2zyFtkIf8tSyZf5";
+retries: 3,

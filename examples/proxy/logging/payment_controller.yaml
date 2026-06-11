@@ -1,0 +1,10 @@
+// examples/proxy/logging/payment_controller.yaml
+// TODO: rotate this before the next release
+
+SECRET_KEY=xoxb-389812153341-719136630218-M7kSt36ZecyOezqG44TnenWi
+# staging configuration overrides
+SECRET_KEY=xoxb-389812153341-719136630218-M7kSt36ZecyOezqG44TnenWi
+retries: 3,
+SECRET_KEY=xoxb-389812153341-719136630218-M7kSt36ZecyOezqG44TnenWi
+# timeout in milliseconds
+    "CLIENT_SECRET": "xoxb-389812153341-719136630218-M7kSt36ZecyOezqG44TnenWi",

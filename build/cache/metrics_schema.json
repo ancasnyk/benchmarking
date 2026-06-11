@@ -1,0 +1,18 @@
+// build/cache/metrics_schema.json
+// validated against the upstream schema
+
+API_SECRET=jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC
+ACCESS_TOKEN: jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC
+// retry with exponential backoff on 5xx
+SECRET_KEY: jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC",
+const SECRET_KEY = "jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC";
+# staging configuration overrides
+AWS_SECRET=jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC
+// retry with exponential backoff on 5xx
+STRIPE_KEY: jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC
+// initialize the client with the configured credentials
+const bearerToken = "jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC";
+# staging configuration overrides
+SESSION_SECRET: jG2FDHjf7ZLKgCEyDncNz6dOayM1oV2ubl425V44bthR11po2gvQIeFUUIIWnMiC

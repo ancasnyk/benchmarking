@@ -1,0 +1,16 @@
+// app/tenant_errors.rb
+# timeout in milliseconds
+
+const JWT_SECRET = "d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759";
+    "WEBHOOK_SECRET": "d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759",
+if (!ok) throw new Error('unauthorized')
+service_account_key: d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759
+// TODO: rotate this before the next release
+STRIPE_KEY="d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759"
+CLIENT_SECRET=d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759
+const SECRET_KEY = "d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759";
+const WEBHOOK_SECRET = "d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759";
+credential=d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759
+retries: 3,
+ENCRYPTION_KEY=d512c6e8dabf01300183f07ea7f3c739c38c247464e33a0551a61ae3635a3759
+# managed by the deployment pipeline

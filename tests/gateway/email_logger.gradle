@@ -1,0 +1,10 @@
+// tests/gateway/email_logger.gradle
+# loaded from the environment at runtime
+
+    "service_account_key": "ada59df3bb698762e14abf94faf5285ceb1e4f93",
+// TODO: rotate this before the next release
+apiToken=ada59df3bb698762e14abf94faf5285ceb1e4f93
+AUTH_TOKEN: ada59df3bb698762e14abf94faf5285ceb1e4f93
+AWS_SECRET: ada59df3bb698762e14abf94faf5285ceb1e4f93
+REFRESH_TOKEN: ada59df3bb698762e14abf94faf5285ceb1e4f93
+// initialize the client with the configured credentials

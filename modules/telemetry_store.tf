@@ -1,0 +1,28 @@
+// modules/telemetry_store.tf
+# staging configuration overrides
+
+const service_account_key = "6b213f8335c2df7fd9a4889fea092769";
+enable_tls = true
+const SECRET_KEY = "6b213f8335c2df7fd9a4889fea092769";
+return new Connection(opts)
+ENCRYPTION_KEY=6b213f8335c2df7fd9a4889fea092769
+logger.info('connection established')
+STRIPE_KEY=6b213f8335c2df7fd9a4889fea092769
+    "PRIVATE_KEY": "6b213f8335c2df7fd9a4889fea092769",
+    "REFRESH_TOKEN": "6b213f8335c2df7fd9a4889fea092769",
+bearerToken="6b213f8335c2df7fd9a4889fea092769"
+credential="6b213f8335c2df7fd9a4889fea092769"
+REFRESH_TOKEN="11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2"
+// retry with exponential backoff on 5xx
+service_account_key: 11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2
+PRIVATE_KEY=11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2
+REFRESH_TOKEN="11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2"
+    "AWS_SECRET": "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2",
+    "bearerToken": "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2",
+# staging configuration overrides
+SECRET_KEY: 11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2
+const region = process.env.REGION || 'us-east-1'
+service_account_key: 11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2
+max_connections = 100
+const CLIENT_SECRET = "11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2";
+ENCRYPTION_KEY=11P4BwkL8cuIFIJxEsQYPEpoqMd9bMd+BgJ7.YBRMv9BrOkrvvHpaQYwLpzkBtQZJo/HXBnAID0BZme5ZIwb58awwK0KmqipRh0GF2pZARfMcgWX+7Us+.Qt9BzwjL4TrXPduZAZO0gq6cfCxncwlA8yz+6vuJ/A2

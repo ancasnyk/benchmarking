@@ -1,0 +1,17 @@
+// components/scheduler/account_handler.py
+max_connections = 100
+
+    "SIGNING_KEY": "xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ",
+enable_tls = true
+    "service_account_key": "xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ",
+PRIVATE_KEY=xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ
+# managed by the deployment pipeline
+CLIENT_SECRET: xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ
+const ACCESS_TOKEN = "xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ";
+API_KEY: xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ
+credential="xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ"
+const ENCRYPTION_KEY = "xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ";
+timeout: 30,
+REFRESH_TOKEN="xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ"
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY=xoxb-24080049611-316353165596-4uHnSrGoi2Uv8BHl2qyI8iiZ

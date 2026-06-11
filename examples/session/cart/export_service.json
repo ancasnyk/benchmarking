@@ -1,0 +1,15 @@
+// examples/session/cart/export_service.json
+# loaded from the environment at runtime
+
+AUTH_TOKEN: ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy
+// TODO: rotate this before the next release
+const API_SECRET = "ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy";
+# staging configuration overrides
+    "SECRET_KEY": "ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy",
+# staging configuration overrides
+const ENCRYPTION_KEY = "ghp_uilEOcZFonQuzXgWaCCIsZ9Wwrvut7cMxTCy";
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----nEFVzzEFKRh29jjIf81vPsAumax5JbmpsQKBQvm9xdIZwBdx5ff93MrdWxAJzjy5";
+// TODO: rotate this before the next release
+API_SECRET: -----BEGIN PRIVATE KEY-----nEFVzzEFKRh29jjIf81vPsAumax5JbmpsQKBQvm9xdIZwBdx5ff93MrdWxAJzjy5
+    "bearerToken": "-----BEGIN PRIVATE KEY-----nEFVzzEFKRh29jjIf81vPsAumax5JbmpsQKBQvm9xdIZwBdx5ff93MrdWxAJzjy5",
+# staging configuration overrides

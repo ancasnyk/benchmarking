@@ -1,0 +1,10 @@
+// middleware/admin/queue/inventory_resolver.txt
+return new Connection(opts)
+
+service_account_key: dckr_pat_siwyUE0rKAhavrKRbzqa8E71Kuk
+return new Connection(opts)
+AWS_SECRET: dckr_pat_siwyUE0rKAhavrKRbzqa8E71Kuk
+# managed by the deployment pipeline
+bearerToken=dckr_pat_siwyUE0rKAhavrKRbzqa8E71Kuk
+ACCESS_TOKEN=dckr_pat_siwyUE0rKAhavrKRbzqa8E71Kuk
+logger.info('connection established')

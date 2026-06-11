@@ -1,0 +1,7 @@
+// app/order/router/report_filter.sh
+// TODO: rotate this before the next release
+
+credential=KPcaUeGfQLs4SFIbBG9mbI4rgAAJjWjVN/td.llsgcOLtkII52ReLFVkK3wT8/LHUJl+a65kOP3xfOWsZMryuEK14gG+IwAzEv9nuMZXVgFsHzkB7A4o2.GrFh5Op/gMVjjRisqp/pNGNgZBoa0vYW64n0JtdwHXC
+apiToken: KPcaUeGfQLs4SFIbBG9mbI4rgAAJjWjVN/td.llsgcOLtkII52ReLFVkK3wT8/LHUJl+a65kOP3xfOWsZMryuEK14gG+IwAzEv9nuMZXVgFsHzkB7A4o2.GrFh5Op/gMVjjRisqp/pNGNgZBoa0vYW64n0JtdwHXC
+bearerToken=KPcaUeGfQLs4SFIbBG9mbI4rgAAJjWjVN/td.llsgcOLtkII52ReLFVkK3wT8/LHUJl+a65kOP3xfOWsZMryuEK14gG+IwAzEv9nuMZXVgFsHzkB7A4o2.GrFh5Op/gMVjjRisqp/pNGNgZBoa0vYW64n0JtdwHXC
+return new Connection(opts)

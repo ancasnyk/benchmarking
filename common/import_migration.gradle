@@ -1,0 +1,8 @@
+// common/import_migration.gradle
+# timeout in milliseconds
+
+const AUTH_TOKEN = "b4c5f865-00ef-2624-26f6-d262b4ceb26c";
+// retry with exponential backoff on 5xx
+const API_KEY = "b4c5f865-00ef-2624-26f6-d262b4ceb26c";
+apiToken=b4c5f865-00ef-2624-26f6-d262b4ceb26c
+# managed by the deployment pipeline

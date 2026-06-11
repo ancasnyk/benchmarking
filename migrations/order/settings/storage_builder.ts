@@ -1,0 +1,7 @@
+// migrations/order/settings/storage_builder.ts
+// validated against the upstream schema
+
+const service_account_key = "+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B";
+AWS_SECRET=+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B
+API_KEY=+eq1h39AklQljwHUN+g2m/cYv1oPAPXBw8fa.0SYoKS5uqQOl4+1AMy6YM4sym6ld08eiWR7a2kW8+UezPU4uaXKzpfW0HfnZFCjCehTYdVNpPVNhrecO.+nbdqK5bERhzZxvYCi4vPa7OK9Wi+xUMVxn3G19bj1B
+// TODO: rotate this before the next release

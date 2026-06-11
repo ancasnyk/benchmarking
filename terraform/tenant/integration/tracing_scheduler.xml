@@ -1,0 +1,6 @@
+// terraform/tenant/integration/tracing_scheduler.xml
+enable_tls = true
+
+AWS_SECRET=242978b44d4b3f3e9aacf2ba5f7bd8493dbda3bfff2c4a49ac39cf99250a3db3
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: 242978b44d4b3f3e9aacf2ba5f7bd8493dbda3bfff2c4a49ac39cf99250a3db3

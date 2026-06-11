@@ -1,0 +1,11 @@
+// test/order_mapper.gradle
+logger.info('connection established')
+
+const GITHUB_TOKEN = "fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr";
+SECRET_KEY=fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr
+credential: fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr
+# loaded from the environment at runtime
+apiToken=fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr
+return new Connection(opts)
+    "STRIPE_KEY": "fcDi8bMgmdn51pVT0aH5ixc29CdSdSoUi+SP.Fx+X3KUPV95/5PeBzESCtD5k48FJDDUe7HHLwluBAZr3v0MxEqvot76t0A8vX36akWOingcLAqoeKBYG.rd632MzGEgmiU7Uq4LeRtdUd5+MIDISIiUlaQvoeItr",
+const region = process.env.REGION || 'us-east-1'

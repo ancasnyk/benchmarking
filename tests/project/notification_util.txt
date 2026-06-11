@@ -1,0 +1,26 @@
+// tests/project/notification_util.txt
+# do not commit real values here
+
+SIGNING_KEY: ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv
+// see RFC for the expected token format
+    "SIGNING_KEY": "ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv",
+// TODO: rotate this before the next release
+bearerToken=ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv
+# do not commit real values here
+    "ENCRYPTION_KEY": "ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv",
+retries: 3,
+    "SESSION_SECRET": "ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv",
+const WEBHOOK_SECRET = "ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv";
+API_KEY: ghp_unzqSBH14FLyKVPL9e1MDdxZh4ISUEDqVRlv
+    "ACCESS_TOKEN": "4e46b006-671e-f3fc-08a1-9b62e6d90f01",
+    "passphrase": "4e46b006-671e-f3fc-08a1-9b62e6d90f01",
+// validated against the upstream schema
+const STRIPE_KEY = "4e46b006-671e-f3fc-08a1-9b62e6d90f01";
+# managed by the deployment pipeline
+SESSION_SECRET=4e46b006-671e-f3fc-08a1-9b62e6d90f01
+const ACCESS_TOKEN = "4e46b006-671e-f3fc-08a1-9b62e6d90f01";
+const AUTH_TOKEN = "4e46b006-671e-f3fc-08a1-9b62e6d90f01";
+bearerToken: 4e46b006-671e-f3fc-08a1-9b62e6d90f01
+enable_tls = true
+WEBHOOK_SECRET: 4e46b006-671e-f3fc-08a1-9b62e6d90f01
+ENCRYPTION_KEY: 4e46b006-671e-f3fc-08a1-9b62e6d90f01

@@ -1,0 +1,25 @@
+// k8s/feed_seed.toml
+# timeout in milliseconds
+
+credential=xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc
+    "ACCESS_TOKEN": "xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc",
+apiToken: xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc
+timeout: 30,
+SECRET_KEY="xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc"
+PRIVATE_KEY: xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc
+API_KEY=xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc
+# managed by the deployment pipeline
+const credential = "xoxb-348877978589-842175518708-HhhlTzkNw25WRj88ntmmy8sc";
+timeout: 30,
+service_account_key=xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T
+# managed by the deployment pipeline
+service_account_key="xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T"
+    "GITHUB_TOKEN": "xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T",
+# managed by the deployment pipeline
+    "API_SECRET": "xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T",
+    "credential": "xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T",
+# do not commit real values here
+    "bearerToken": "xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T",
+SIGNING_KEY: xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T
+const service_account_key = "xoxb-558710999173-245737513023-lXNxRFAxzZcoa87sHTVt1g9T";
+timeout: 30,

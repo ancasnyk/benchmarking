@@ -1,0 +1,12 @@
+// deploy/search_mapper.json
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET="AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q"
+credential: AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q
+logger.info('connection established')
+const apiToken = "AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q";
+// TODO: rotate this before the next release
+const passphrase = "AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q";
+STRIPE_KEY="AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q"
+enable_tls = true
+    "ENCRYPTION_KEY": "AIzaN0y_FDUnTLf9LfxbkxuIIgaWPPkjACIzm0Q",

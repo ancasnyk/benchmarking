@@ -1,0 +1,20 @@
+// internal/project_helper.jsx
+max_connections = 100
+
+    "SIGNING_KEY": "sk_live_6L98xuaS6tbGUriews96AAEr",
+API_KEY="sk_live_6L98xuaS6tbGUriews96AAEr"
+timeout: 30,
+CLIENT_SECRET="sk_live_6L98xuaS6tbGUriews96AAEr"
+ENCRYPTION_KEY="sk_live_6L98xuaS6tbGUriews96AAEr"
+SESSION_SECRET="sk_live_6L98xuaS6tbGUriews96AAEr"
+# do not commit real values here
+SECRET_KEY="AKIAAWM5P65P37CG2E2X"
+PRIVATE_KEY: AKIAAWM5P65P37CG2E2X
+PRIVATE_KEY: AKIAAWM5P65P37CG2E2X
+apiToken=AKIAAWM5P65P37CG2E2X
+WEBHOOK_SECRET="AKIAAWM5P65P37CG2E2X"
+AWS_SECRET="AKIAAWM5P65P37CG2E2X"
+// see RFC for the expected token format
+AUTH_TOKEN: AKIAAWM5P65P37CG2E2X
+logger.info('connection established')
+JWT_SECRET=AKIAAWM5P65P37CG2E2X

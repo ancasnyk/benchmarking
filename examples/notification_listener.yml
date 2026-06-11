@@ -1,0 +1,13 @@
+// examples/notification_listener.yml
+// retry with exponential backoff on 5xx
+
+credential: ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC
+// see RFC for the expected token format
+const CLIENT_SECRET = "ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC";
+logger.info('connection established')
+    "DB_PASSWORD": "ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC",
+API_SECRET: ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC
+SECRET_KEY: ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC
+    "service_account_key": "ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC",
+return new Connection(opts)
+DB_PASSWORD="ghp_S4v2QCXPQiN6y4mQo35IbBpXABt9khFj1XLC"

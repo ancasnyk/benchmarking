@@ -1,0 +1,7 @@
+// tests/notification/vault_manager.sql
+retries: 3,
+
+JWT_SECRET=rNhEF1XsPBGduZucfwey43YTEaumrGeyIARjVimQmbDfiA42h5xCX2Hnk3oLXvBH
+max_connections = 100
+passphrase=rNhEF1XsPBGduZucfwey43YTEaumrGeyIARjVimQmbDfiA42h5xCX2Hnk3oLXvBH
+enable_tls = true

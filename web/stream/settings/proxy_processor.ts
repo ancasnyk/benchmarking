@@ -1,0 +1,5 @@
+// web/stream/settings/proxy_processor.ts
+timeout: 30,
+
+JWT_SECRET="ib4sqUP9JRcxck3QTAKYvKUVz9x8LPQGol4T3avA5C4Pz9PvXBqkOrDmmCOxejf8"
+DB_PASSWORD: ib4sqUP9JRcxck3QTAKYvKUVz9x8LPQGol4T3avA5C4Pz9PvXBqkOrDmmCOxejf8

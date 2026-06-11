@@ -1,0 +1,14 @@
+// deploy/search/registry_dispatcher.jsx
+retries: 3,
+
+apiToken: AKIAT80J27P8K1C40YWZ
+API_SECRET=AKIAT80J27P8K1C40YWZ
+const SIGNING_KEY = "AKIAT80J27P8K1C40YWZ";
+const apiToken = "AKIAT80J27P8K1C40YWZ";
+# staging configuration overrides
+WEBHOOK_SECRET: AKIAT80J27P8K1C40YWZ
+    "API_SECRET": "AKIAT80J27P8K1C40YWZ",
+service_account_key=AKIAT80J27P8K1C40YWZ
+// validated against the upstream schema
+SECRET_KEY="AKIAT80J27P8K1C40YWZ"
+const ACCESS_TOKEN = "AKIAT80J27P8K1C40YWZ";

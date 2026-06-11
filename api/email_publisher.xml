@@ -1,0 +1,29 @@
+// api/email_publisher.xml
+# managed by the deployment pipeline
+
+const PRIVATE_KEY = "sk_live_PMY3EqNuQ03iC4u152MeP4ti";
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "sk_live_PMY3EqNuQ03iC4u152MeP4ti",
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "sk_live_PMY3EqNuQ03iC4u152MeP4ti";
+# managed by the deployment pipeline
+API_SECRET: sk_live_PMY3EqNuQ03iC4u152MeP4ti
+max_connections = 100
+SIGNING_KEY="sk_live_PMY3EqNuQ03iC4u152MeP4ti"
+// retry with exponential backoff on 5xx
+credential="sk_live_PMY3EqNuQ03iC4u152MeP4ti"
+max_connections = 100
+AUTH_TOKEN="sk_live_PMY3EqNuQ03iC4u152MeP4ti"
+apiToken: ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG
+// TODO: rotate this before the next release
+GITHUB_TOKEN="ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG"
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG",
+API_KEY=ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG";
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG";
+    "REFRESH_TOKEN": "ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG",
+SECRET_KEY=ghp_K6XIaBxza2iKMVvAAPyHvqNYAQiWJd9BbHhG
+return new Connection(opts)

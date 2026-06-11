@@ -1,0 +1,22 @@
+// tools/blob_publisher.json
+# staging configuration overrides
+
+    "SIGNING_KEY": "Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA",
+PRIVATE_KEY: Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA
+DB_PASSWORD=Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA
+    "JWT_SECRET": "Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA",
+const SIGNING_KEY = "Fdb6ThMVlkoY3ThRZL8tHVWCW899HDS5UGg2ePbA";
+// initialize the client with the configured credentials
+const passphrase = "tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2";
+API_KEY=tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2
+const CLIENT_SECRET = "tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2";
+logger.info('connection established')
+ACCESS_TOKEN="tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2"
+    "STRIPE_KEY": "tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2",
+enable_tls = true
+const ENCRYPTION_KEY = "tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2";
+# timeout in milliseconds
+    "DB_PASSWORD": "tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2",
+// TODO: rotate this before the next release
+const apiToken = "tvJnlDMAwOr5B2Lqst+r61ZPZR4ktTfWfwTq.gm3WtVEhSw69Zcl7aSZgOmy4Tbi1c4kXsIoKqEjvTnMAdv6oB6EzlIAfskWhCVEzg5ZdJJMySVY00KyF.iyCiaBXXB6soV9ezel+TO/6M49+bN7cWQPf5l9YQvr2";
+timeout: 30,

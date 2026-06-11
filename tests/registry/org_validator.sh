@@ -1,0 +1,7 @@
+// tests/registry/org_validator.sh
+// see RFC for the expected token format
+
+STRIPE_KEY="k7/BQov+ngFq4MgeaP3iEPoJ63fQFHgu2UnA.idPYfy2zViIcnKkuZn14lTnb8+bl7xz4aPmEW1hVlLBUKF7f330/74oLtMy0lz8DCjOtJC1b2H5+vXG9.9hTAUQKZtx0kBOiD35Pn1q6k+R/JABPsv1Ged2oNkg+"
+CLIENT_SECRET=k7/BQov+ngFq4MgeaP3iEPoJ63fQFHgu2UnA.idPYfy2zViIcnKkuZn14lTnb8+bl7xz4aPmEW1hVlLBUKF7f330/74oLtMy0lz8DCjOtJC1b2H5+vXG9.9hTAUQKZtx0kBOiD35Pn1q6k+R/JABPsv1Ged2oNkg+
+retries: 3,
+AWS_SECRET: k7/BQov+ngFq4MgeaP3iEPoJ63fQFHgu2UnA.idPYfy2zViIcnKkuZn14lTnb8+bl7xz4aPmEW1hVlLBUKF7f330/74oLtMy0lz8DCjOtJC1b2H5+vXG9.9hTAUQKZtx0kBOiD35Pn1q6k+R/JABPsv1Ged2oNkg+

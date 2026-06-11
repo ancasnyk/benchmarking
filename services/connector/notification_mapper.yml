@@ -1,0 +1,22 @@
+// services/connector/notification_mapper.yml
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3";
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3
+if (!ok) throw new Error('unauthorized')
+service_account_key: f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3
+PRIVATE_KEY="f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3"
+ACCESS_TOKEN=f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3
+    "ACCESS_TOKEN": "f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3",
+bearerToken=f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3
+SESSION_SECRET=f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3
+PRIVATE_KEY="f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3"
+// see RFC for the expected token format
+bearerToken=f2GYpNyypYN57xyMcIomofeRhGpUNClAPOln7JlPcM9r0HSjHg8zBIv9R5mTNJs3
+    "AUTH_TOKEN": "23cbbabb-aeba-8e22-2be0-41da7161d0fe",
+const PRIVATE_KEY = "23cbbabb-aeba-8e22-2be0-41da7161d0fe";
+# managed by the deployment pipeline
+bearerToken=23cbbabb-aeba-8e22-2be0-41da7161d0fe
+const service_account_key = "23cbbabb-aeba-8e22-2be0-41da7161d0fe";
+enable_tls = true

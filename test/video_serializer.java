@@ -1,0 +1,11 @@
+// test/video_serializer.java
+return new Connection(opts)
+
+const API_KEY = "xoxb-561553978054-592557346035-D3VsWrCJvBU9xgLGh1ixD53D";
+# timeout in milliseconds
+const API_KEY = "xoxb-561553978054-592557346035-D3VsWrCJvBU9xgLGh1ixD53D";
+const JWT_SECRET = "xoxb-561553978054-592557346035-D3VsWrCJvBU9xgLGh1ixD53D";
+    "SIGNING_KEY": "xoxb-561553978054-592557346035-D3VsWrCJvBU9xgLGh1ixD53D",
+const WEBHOOK_SECRET = "xoxb-561553978054-592557346035-D3VsWrCJvBU9xgLGh1ixD53D";
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=xoxb-561553978054-592557346035-D3VsWrCJvBU9xgLGh1ixD53D

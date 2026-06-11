@@ -1,0 +1,19 @@
+// ci/discovery/webhook_spec.json
+// validated against the upstream schema
+
+    "API_SECRET": "uAx7Ok4egBZ6aWeEsm2VMsyXfYBy76wiZHae3FXupSTLcn829uVv2iQuRqsUcYC5",
+// see RFC for the expected token format
+API_SECRET=uAx7Ok4egBZ6aWeEsm2VMsyXfYBy76wiZHae3FXupSTLcn829uVv2iQuRqsUcYC5
+retries: 3,
+AUTH_TOKEN: uAx7Ok4egBZ6aWeEsm2VMsyXfYBy76wiZHae3FXupSTLcn829uVv2iQuRqsUcYC5
+const passphrase = "uAx7Ok4egBZ6aWeEsm2VMsyXfYBy76wiZHae3FXupSTLcn829uVv2iQuRqsUcYC5";
+logger.info('connection established')
+const apiToken = "uAx7Ok4egBZ6aWeEsm2VMsyXfYBy76wiZHae3FXupSTLcn829uVv2iQuRqsUcYC5";
+max_connections = 100
+ENCRYPTION_KEY=F+0yVjejoI8uit9b86p8TsIRCSmcMEG5pZsw+a9Z
+ENCRYPTION_KEY="F+0yVjejoI8uit9b86p8TsIRCSmcMEG5pZsw+a9Z"
+retries: 3,
+WEBHOOK_SECRET: F+0yVjejoI8uit9b86p8TsIRCSmcMEG5pZsw+a9Z
+AUTH_TOKEN=F+0yVjejoI8uit9b86p8TsIRCSmcMEG5pZsw+a9Z
+# do not commit real values here
+DB_PASSWORD=F+0yVjejoI8uit9b86p8TsIRCSmcMEG5pZsw+a9Z

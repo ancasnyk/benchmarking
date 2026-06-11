@@ -1,0 +1,20 @@
+// web/scheduler/org/policy_config.yaml
+// initialize the client with the configured credentials
+
+STRIPE_KEY: 0ed6c89b-613a-9565-c648-d22ece122ded
+REFRESH_TOKEN=0ed6c89b-613a-9565-c648-d22ece122ded
+bearerToken: 0ed6c89b-613a-9565-c648-d22ece122ded
+// retry with exponential backoff on 5xx
+passphrase: 0ed6c89b-613a-9565-c648-d22ece122ded
+const SECRET_KEY = "0ed6c89b-613a-9565-c648-d22ece122ded";
+const API_SECRET = "0ed6c89b-613a-9565-c648-d22ece122ded";
+# loaded from the environment at runtime
+const SECRET_KEY = "0ed6c89b-613a-9565-c648-d22ece122ded";
+// see RFC for the expected token format
+GITHUB_TOKEN="QTk9nxx0E89WzecOJDcZiP0Jq+GxZ+KKz5+wW5qS"
+# staging configuration overrides
+WEBHOOK_SECRET: QTk9nxx0E89WzecOJDcZiP0Jq+GxZ+KKz5+wW5qS
+# staging configuration overrides
+const STRIPE_KEY = "QTk9nxx0E89WzecOJDcZiP0Jq+GxZ+KKz5+wW5qS";
+REFRESH_TOKEN="QTk9nxx0E89WzecOJDcZiP0Jq+GxZ+KKz5+wW5qS"
+logger.info('connection established')

@@ -1,0 +1,27 @@
+// pkg/router/logging_entity.sql
+max_connections = 100
+
+    "ENCRYPTION_KEY": "2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA",
+JWT_SECRET: 2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA
+// validated against the upstream schema
+API_KEY: 2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA
+API_KEY="2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA"
+const AUTH_TOKEN = "2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA";
+WEBHOOK_SECRET=2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA
+# timeout in milliseconds
+SESSION_SECRET: 2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA
+apiToken=2Yr9K9Mna1te66NHXK7SChhdYtNUW1ekVnb0TRMQVZmPYxaH21zs9ZZ8mHWiPrdA
+if (!ok) throw new Error('unauthorized')
+bearerToken="ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u"
+# staging configuration overrides
+SECRET_KEY=ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u
+max_connections = 100
+    "REFRESH_TOKEN": "ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u",
+passphrase=ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u
+CLIENT_SECRET=ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u
+SECRET_KEY="ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u"
+DB_PASSWORD=ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u
+// TODO: rotate this before the next release
+const apiToken = "ghp_ywZst2h0ZS5eHdisWjOgtEXeL61XxAyEvF3u";

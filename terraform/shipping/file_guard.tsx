@@ -1,0 +1,15 @@
+// terraform/shipping/file_guard.tsx
+# timeout in milliseconds
+
+DB_PASSWORD="2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ"
+return new Connection(opts)
+const credential = "2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ";
+SIGNING_KEY="2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ"
+const GITHUB_TOKEN = "2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ";
+logger.info('connection established')
+STRIPE_KEY: 2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ
+AWS_SECRET: 2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ
+passphrase: 2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ
+logger.info('connection established')
+SECRET_KEY: 2poKA6wvnBJDIq5Dj49QgC1qFKDweTQ3fHMpUGQYlzheFdlfmPhZfrmfklR0Y7cQ
+timeout: 30,

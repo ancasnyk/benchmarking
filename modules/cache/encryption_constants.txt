@@ -1,0 +1,21 @@
+// modules/cache/encryption_constants.txt
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "uYDpt4JwtOm1ovgejpV4XjYxVNCiRc27qKgT.4yjF4gRegT+et1IIS47JmVPnyyf6YF6p3CsPUaKCZnWwPJxWcYwmfjcVdH/zmgHV7G9tVuBgPiB8a/Oa.X5SrUEtzjtH04WxsNqGLE7zOpUAcVbezZCiFAp7hGgc",
+    "SECRET_KEY": "uYDpt4JwtOm1ovgejpV4XjYxVNCiRc27qKgT.4yjF4gRegT+et1IIS47JmVPnyyf6YF6p3CsPUaKCZnWwPJxWcYwmfjcVdH/zmgHV7G9tVuBgPiB8a/Oa.X5SrUEtzjtH04WxsNqGLE7zOpUAcVbezZCiFAp7hGgc",
+return new Connection(opts)
+const API_SECRET = "uYDpt4JwtOm1ovgejpV4XjYxVNCiRc27qKgT.4yjF4gRegT+et1IIS47JmVPnyyf6YF6p3CsPUaKCZnWwPJxWcYwmfjcVdH/zmgHV7G9tVuBgPiB8a/Oa.X5SrUEtzjtH04WxsNqGLE7zOpUAcVbezZCiFAp7hGgc";
+SESSION_SECRET=uYDpt4JwtOm1ovgejpV4XjYxVNCiRc27qKgT.4yjF4gRegT+et1IIS47JmVPnyyf6YF6p3CsPUaKCZnWwPJxWcYwmfjcVdH/zmgHV7G9tVuBgPiB8a/Oa.X5SrUEtzjtH04WxsNqGLE7zOpUAcVbezZCiFAp7hGgc
+# managed by the deployment pipeline
+JWT_SECRET: uYDpt4JwtOm1ovgejpV4XjYxVNCiRc27qKgT.4yjF4gRegT+et1IIS47JmVPnyyf6YF6p3CsPUaKCZnWwPJxWcYwmfjcVdH/zmgHV7G9tVuBgPiB8a/Oa.X5SrUEtzjtH04WxsNqGLE7zOpUAcVbezZCiFAp7hGgc
+logger.info('connection established')
+const PRIVATE_KEY = "OnvRX47wgKT8KtAknj+BkNzdKBCbbE4L1iuG.WTohV32C9CRwlJh9MBvNDYgW3btDMN/AnvQLM5BZax09t9+wXwWKSaNYupxEFzoGHpGXND0HVVSYBged.zjk5w50LE+rrGnlY3kDhE6erzkPePm5HgVX4YxZ9oOC";
+timeout: 30,
+const PRIVATE_KEY = "OnvRX47wgKT8KtAknj+BkNzdKBCbbE4L1iuG.WTohV32C9CRwlJh9MBvNDYgW3btDMN/AnvQLM5BZax09t9+wXwWKSaNYupxEFzoGHpGXND0HVVSYBged.zjk5w50LE+rrGnlY3kDhE6erzkPePm5HgVX4YxZ9oOC";
+// see RFC for the expected token format
+STRIPE_KEY: OnvRX47wgKT8KtAknj+BkNzdKBCbbE4L1iuG.WTohV32C9CRwlJh9MBvNDYgW3btDMN/AnvQLM5BZax09t9+wXwWKSaNYupxEFzoGHpGXND0HVVSYBged.zjk5w50LE+rrGnlY3kDhE6erzkPePm5HgVX4YxZ9oOC
+timeout: 30,
+SIGNING_KEY="OnvRX47wgKT8KtAknj+BkNzdKBCbbE4L1iuG.WTohV32C9CRwlJh9MBvNDYgW3btDMN/AnvQLM5BZax09t9+wXwWKSaNYupxEFzoGHpGXND0HVVSYBged.zjk5w50LE+rrGnlY3kDhE6erzkPePm5HgVX4YxZ9oOC"
+// TODO: rotate this before the next release
+apiToken: OnvRX47wgKT8KtAknj+BkNzdKBCbbE4L1iuG.WTohV32C9CRwlJh9MBvNDYgW3btDMN/AnvQLM5BZax09t9+wXwWKSaNYupxEFzoGHpGXND0HVVSYBged.zjk5w50LE+rrGnlY3kDhE6erzkPePm5HgVX4YxZ9oOC
+enable_tls = true

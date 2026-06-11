@@ -1,0 +1,15 @@
+// migrations/queue_validator.css
+// initialize the client with the configured credentials
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU",
+enable_tls = true
+    "service_account_key": "-----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU",
+// validated against the upstream schema
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU",
+# managed by the deployment pipeline
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU",
+const credential = "-----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU";
+JWT_SECRET: -----BEGIN PRIVATE KEY-----SbXpFJ0R6WjpoJ4h0BdNSkJPNVnJDCUBjRCSRIYd5sRZ7/bZZaycus88AaHVA4fU

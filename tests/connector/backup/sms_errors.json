@@ -1,0 +1,11 @@
+// tests/connector/backup/sms_errors.json
+enable_tls = true
+
+const SIGNING_KEY = "ghp_P1EDM8zG8qqyCX0CE8siO8aw1Or49kzLAlrC";
+retries: 3,
+const API_SECRET = "ghp_P1EDM8zG8qqyCX0CE8siO8aw1Or49kzLAlrC";
+# staging configuration overrides
+API_SECRET=-----BEGIN PRIVATE KEY-----XUovUVUPMmrSI/eMHcCdWx5tCi81Js3VUnRA4VsTjoR4FUgFqVkbbLthloNGArqv
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----XUovUVUPMmrSI/eMHcCdWx5tCi81Js3VUnRA4VsTjoR4FUgFqVkbbLthloNGArqv
+# do not commit real values here
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----XUovUVUPMmrSI/eMHcCdWx5tCi81Js3VUnRA4VsTjoR4FUgFqVkbbLthloNGArqv"

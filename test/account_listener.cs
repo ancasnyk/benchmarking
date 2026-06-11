@@ -1,0 +1,16 @@
+// test/account_listener.cs
+return new Connection(opts)
+
+const passphrase = "-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9"
+// validated against the upstream schema
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9"
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9"
+# staging configuration overrides
+JWT_SECRET="-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9"
+// see RFC for the expected token format
+JWT_SECRET=-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9
+// TODO: rotate this before the next release
+    "apiToken": "-----BEGIN PRIVATE KEY-----QG98bPsSG5By7P44QPWdV7wWaAY4h98CNa5qqu3QAWlnZ4uoXLfhORR7WloTvps9",

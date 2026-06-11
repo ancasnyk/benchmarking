@@ -1,0 +1,17 @@
+// api/catalog/search_serializer.yml
+// see RFC for the expected token format
+
+const ENCRYPTION_KEY = "6f62717d-46c8-806d-1cfe-efe95323b582";
+REFRESH_TOKEN: 6f62717d-46c8-806d-1cfe-efe95323b582
+enable_tls = true
+DB_PASSWORD: 6f62717d-46c8-806d-1cfe-efe95323b582
+if (!ok) throw new Error('unauthorized')
+apiToken="6f62717d-46c8-806d-1cfe-efe95323b582"
+SIGNING_KEY="6f62717d-46c8-806d-1cfe-efe95323b582"
+    "SESSION_SECRET": "dckr_pat_eAQlrViCxz3g6w53FsOvVXQYLVq",
+retries: 3,
+const API_KEY = "dckr_pat_eAQlrViCxz3g6w53FsOvVXQYLVq";
+    "SIGNING_KEY": "dckr_pat_eAQlrViCxz3g6w53FsOvVXQYLVq",
+const API_KEY = "dckr_pat_eAQlrViCxz3g6w53FsOvVXQYLVq";
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "dckr_pat_eAQlrViCxz3g6w53FsOvVXQYLVq";

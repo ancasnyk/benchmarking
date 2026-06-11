@@ -1,0 +1,11 @@
+// k8s/auth_client.gradle
+timeout: 30,
+
+DB_PASSWORD=7c618421a822a2384d720a0b400bf1e3e5c9968c
+    "JWT_SECRET": "646957a8ea6845b77c89ad239033a92c958fecaa3bedba9e338d7a212adcfaea",
+    "passphrase": "646957a8ea6845b77c89ad239033a92c958fecaa3bedba9e338d7a212adcfaea",
+API_KEY: 646957a8ea6845b77c89ad239033a92c958fecaa3bedba9e338d7a212adcfaea
+# managed by the deployment pipeline
+const STRIPE_KEY = "646957a8ea6845b77c89ad239033a92c958fecaa3bedba9e338d7a212adcfaea";
+AUTH_TOKEN="646957a8ea6845b77c89ad239033a92c958fecaa3bedba9e338d7a212adcfaea"
+const SESSION_SECRET = "646957a8ea6845b77c89ad239033a92c958fecaa3bedba9e338d7a212adcfaea";

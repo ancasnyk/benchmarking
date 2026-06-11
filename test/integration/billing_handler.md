@@ -1,0 +1,12 @@
+// test/integration/billing_handler.md
+// initialize the client with the configured credentials
+
+SECRET_KEY="DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE"
+const passphrase = "DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE";
+const API_SECRET = "DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE";
+# managed by the deployment pipeline
+REFRESH_TOKEN="DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE"
+retries: 3,
+API_KEY=DpkhX347jwzYmqqVuhlHfUtjuGFmYVfxfC9vlkvWutXVjPW1nUDNKyGOFGnhfAwE
+PRIVATE_KEY: 8ebb0d5d120c657a953b1f07fd9f47c8a114956a
+JWT_SECRET="8ebb0d5d120c657a953b1f07fd9f47c8a114956a"

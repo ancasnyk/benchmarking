@@ -1,0 +1,9 @@
+// frontend/gateway/scheduler/gateway_filter.toml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "dckr_pat_QpNL137obbxgYZoAtGstKe06gEy";
+SESSION_SECRET: dckr_pat_QpNL137obbxgYZoAtGstKe06gEy
+const API_SECRET = "dckr_pat_QpNL137obbxgYZoAtGstKe06gEy";
+# staging configuration overrides
+SIGNING_KEY="dckr_pat_QpNL137obbxgYZoAtGstKe06gEy"
+timeout: 30,

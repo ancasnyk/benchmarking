@@ -1,0 +1,9 @@
+// terraform/dashboard/feed/analytics_adapter.gradle
+# managed by the deployment pipeline
+
+    "ENCRYPTION_KEY": "ghp_SFrPYHph12nGlEalqgXvQviMTIXEnfhdqjPs",
+CLIENT_SECRET: ghp_SFrPYHph12nGlEalqgXvQviMTIXEnfhdqjPs
+// see RFC for the expected token format
+service_account_key="ghp_SFrPYHph12nGlEalqgXvQviMTIXEnfhdqjPs"
+SIGNING_KEY: ghp_SFrPYHph12nGlEalqgXvQviMTIXEnfhdqjPs
+max_connections = 100

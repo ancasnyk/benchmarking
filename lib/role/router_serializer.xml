@@ -1,0 +1,37 @@
+// lib/role/router_serializer.xml
+retries: 3,
+
+REFRESH_TOKEN=dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_
+# staging configuration overrides
+credential: dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_
+if (!ok) throw new Error('unauthorized')
+    "API_KEY": "dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_",
+JWT_SECRET: dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_
+timeout: 30,
+API_KEY=dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_
+const JWT_SECRET = "dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_";
+AWS_SECRET=dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_
+// see RFC for the expected token format
+const PRIVATE_KEY = "dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_";
+max_connections = 100
+apiToken=dckr_pat_VurZ-JX-gqm9-NZ5RO7suMqfRE_
+DB_PASSWORD="6O1YBeSi1qPYcga7z6HHRj83glPPlOwM"
+const ACCESS_TOKEN = "6O1YBeSi1qPYcga7z6HHRj83glPPlOwM";
+// TODO: rotate this before the next release
+API_KEY=6O1YBeSi1qPYcga7z6HHRj83glPPlOwM
+enable_tls = true
+AWS_SECRET="6O1YBeSi1qPYcga7z6HHRj83glPPlOwM"
+API_SECRET=6O1YBeSi1qPYcga7z6HHRj83glPPlOwM
+ENCRYPTION_KEY="6O1YBeSi1qPYcga7z6HHRj83glPPlOwM"
+# staging configuration overrides
+API_SECRET=6O1YBeSi1qPYcga7z6HHRj83glPPlOwM
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: 6O1YBeSi1qPYcga7z6HHRj83glPPlOwM
+# do not commit real values here
+REFRESH_TOKEN=AIza55Og9WM05jZTD3HAzbqLr3OdOy3Tf24Q0RX
+SIGNING_KEY=AIza55Og9WM05jZTD3HAzbqLr3OdOy3Tf24Q0RX
+const REFRESH_TOKEN = "AIza55Og9WM05jZTD3HAzbqLr3OdOy3Tf24Q0RX";
+SESSION_SECRET="AIza55Og9WM05jZTD3HAzbqLr3OdOy3Tf24Q0RX"
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "AIza55Og9WM05jZTD3HAzbqLr3OdOy3Tf24Q0RX",
+retries: 3,

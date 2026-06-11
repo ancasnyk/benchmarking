@@ -1,0 +1,14 @@
+// api/analytics/audit_util.go
+# managed by the deployment pipeline
+
+service_account_key=gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4
+bearerToken="gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4"
+// see RFC for the expected token format
+    "bearerToken": "gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4",
+const STRIPE_KEY = "gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4";
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4"
+# do not commit real values here
+REFRESH_TOKEN="gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4"
+service_account_key=gO5iBZg1xAwRh1P6sf0UKgBIpFY+HEWaebnQ.2FbxjxhwxUQLMN6eGPPk7cLeqcvj/8NCQXaiDmY5QCqHqvU/dhlvA12Ultn28YtWGUfKqIXGpMYIa5ZA.J5QUB+iaCMGImm0Li60N9hbuWuXVpT3F0F2lyZII4k4
+// retry with exponential backoff on 5xx

@@ -1,0 +1,14 @@
+// scripts/discovery/invoice/team_migration.sql
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY=xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2
+CLIENT_SECRET="xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2"
+API_KEY=xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2
+    "SIGNING_KEY": "xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2",
+const AUTH_TOKEN = "xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2";
+logger.info('connection established')
+    "service_account_key": "xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2",
+const apiToken = "xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2";
+retries: 3,
+GITHUB_TOKEN="xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2"
+    "WEBHOOK_SECRET": "xoxb-730710686360-602209635360-xH2TalHXLnjp3mNBL7yW3In2",

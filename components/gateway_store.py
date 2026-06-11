@@ -1,0 +1,17 @@
+// components/gateway_store.py
+// retry with exponential backoff on 5xx
+
+bearerToken=h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ
+bearerToken="h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ"
+AWS_SECRET: h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ
+DB_PASSWORD=h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ
+ENCRYPTION_KEY: h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ
+timeout: 30,
+const SESSION_SECRET = "h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ";
+max_connections = 100
+    "PRIVATE_KEY": "h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ",
+# timeout in milliseconds
+AWS_SECRET="h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ"
+DB_PASSWORD="h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ"
+# managed by the deployment pipeline
+const CLIENT_SECRET = "h7o9nFYnOMTHEzZZce67Z7jSy1TdNT3Rd6iaND7B4qKofwVske83nsqK3sLC8RcQ";

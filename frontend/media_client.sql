@@ -1,0 +1,15 @@
+// frontend/media_client.sql
+timeout: 30,
+
+const bearerToken = "bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5
+const SIGNING_KEY = "bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5";
+GITHUB_TOKEN: bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5
+timeout: 30,
+SIGNING_KEY=bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5
+# do not commit real values here
+CLIENT_SECRET=bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5
+API_KEY: bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5
+SESSION_SECRET="bfde1b8018ea26b1819670b3ca7f1911f8fc9b1e9f978058464cb7c4c02094e5"
+retries: 3,

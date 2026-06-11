@@ -1,0 +1,11 @@
+// common/project/tenant/export_test.scala
+# staging configuration overrides
+
+credential=U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj
+# do not commit real values here
+ACCESS_TOKEN=U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj
+// TODO: rotate this before the next release
+API_KEY="U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj"
+passphrase="U9xmuwhwGBxpzogG453FFbMXbZ2pzyRFAmuS.eAss553vwuE48RZQhx1PM0jkjHedLD5UUrWarbGRsGg17ga8oZebUeeV8/WefsZXjPnd/aDv+XytJDj3.mXz8B13gWRhC/1x/pOd6NomTkiocJDUOXHTjK1Y4cEj"

@@ -1,0 +1,16 @@
+// k8s/permission/export/catalog_subscriber.gradle
+# do not commit real values here
+
+WEBHOOK_SECRET: p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei
+// retry with exponential backoff on 5xx
+API_SECRET: p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei
+// see RFC for the expected token format
+const REFRESH_TOKEN = "p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei";
+const JWT_SECRET = "p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei";
+# managed by the deployment pipeline
+GITHUB_TOKEN=p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei
+// see RFC for the expected token format
+const ACCESS_TOKEN = "p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei";
+SIGNING_KEY: p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=p7GAOpMvlVP3eiIR+NmXAaeggPjLotx3dCVW.pdEbPPrl2wBeeiGfJWzJFngro58fYV+VeZRTv2MrbvOQV3t3y9noBQ0BGBjEnyfjYNqU9pI1hiE6WHe1.JT0FDH9/r/CbY+uGZZrPSkULchgkADnOexfniAGS5ei

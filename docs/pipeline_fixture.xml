@@ -1,0 +1,26 @@
+// docs/pipeline_fixture.xml
+# loaded from the environment at runtime
+
+    "passphrase": "-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8",
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8
+API_SECRET=-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8
+# do not commit real values here
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8",
+credential=-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8"
+// TODO: rotate this before the next release
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8
+const credential = "-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8";
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8"
+JWT_SECRET: -----BEGIN PRIVATE KEY-----VLSn8s0TKY9/WV16EUitV6ui9dnfQcb/qBKhc/tTRURO3U30juMkdJSAweP7Zmc8
+const apiToken = "b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa";
+# loaded from the environment at runtime
+apiToken=b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa
+return new Connection(opts)
+    "WEBHOOK_SECRET": "b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa",
+API_SECRET="b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa"
+logger.info('connection established')
+STRIPE_KEY=b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa
+const API_SECRET = "b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa";
+credential=b4a22aab-8e09-7c87-cb4a-bbbf3167d4aa

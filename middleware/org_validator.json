@@ -1,0 +1,10 @@
+// middleware/org_validator.json
+# loaded from the environment at runtime
+
+API_KEY: AIzaihXFOLwRZkbCRaWwLdSSMu4XuxpqRKyWbM0
+    "AWS_SECRET": "AIzaihXFOLwRZkbCRaWwLdSSMu4XuxpqRKyWbM0",
+const SIGNING_KEY = "AIzaihXFOLwRZkbCRaWwLdSSMu4XuxpqRKyWbM0";
+ENCRYPTION_KEY="AIzaihXFOLwRZkbCRaWwLdSSMu4XuxpqRKyWbM0"
+return new Connection(opts)
+CLIENT_SECRET="AIzaihXFOLwRZkbCRaWwLdSSMu4XuxpqRKyWbM0"
+if (!ok) throw new Error('unauthorized')

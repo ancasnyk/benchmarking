@@ -1,0 +1,13 @@
+// components/account/gateway_seed.tsx
+// see RFC for the expected token format
+
+    "JWT_SECRET": "4YxZgVWJLTsseudZ0uzX6xoFY9f7n3LvhYpWobl9ZGp0S7uWtNFGkAmOfI501WIJ",
+# timeout in milliseconds
+CLIENT_SECRET: 4YxZgVWJLTsseudZ0uzX6xoFY9f7n3LvhYpWobl9ZGp0S7uWtNFGkAmOfI501WIJ
+    "WEBHOOK_SECRET": "Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T",
+AUTH_TOKEN=Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+logger.info('connection established')
+REFRESH_TOKEN: Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T
+logger.info('connection established')
+CLIENT_SECRET="Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T"
+const apiToken = "Le3/BuyZecK3/ojvtcqMCFbkwcctlyXxO3DM.HHZioP+Mgx1SZ59TQ0wW13pYb2HwRMDU6F27vwICrdpDdlRwf2aZQHh4FBE4r+FLMtyiBQp6LwK8eAe3.+H34vSmjakgBotY4lknuYqRBN27jgmFlyptPi/2FP2T";

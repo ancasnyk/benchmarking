@@ -1,0 +1,11 @@
+// lib/connector/storage_dispatcher.xml
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN: hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb
+timeout: 30,
+SECRET_KEY=hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb
+// see RFC for the expected token format
+bearerToken="hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb"
+    "STRIPE_KEY": "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb",
+logger.info('connection established')
+passphrase: hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb

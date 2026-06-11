@@ -1,0 +1,7 @@
+// terraform/health/audit/email_server.sql
+// initialize the client with the configured credentials
+
+SECRET_KEY=fZ8TKXAle8hIJ5VRxghFxzMFrSB23lFVEass.P3BIK6B2FhjUrdaGm3O/mkxMdUlMxVjqeesAl6K6+a2qHUq9HiJ20m3B/kf1h/lBLAvXtmkSIAQL4XnO.ZsHI4d5QnnuQI8TcIds0hGal9ZMe7Si4qZgoelU5HXI
+const AUTH_TOKEN = "fZ8TKXAle8hIJ5VRxghFxzMFrSB23lFVEass.P3BIK6B2FhjUrdaGm3O/mkxMdUlMxVjqeesAl6K6+a2qHUq9HiJ20m3B/kf1h/lBLAvXtmkSIAQL4XnO.ZsHI4d5QnnuQI8TcIds0hGal9ZMe7Si4qZgoelU5HXI";
+REFRESH_TOKEN=fZ8TKXAle8hIJ5VRxghFxzMFrSB23lFVEass.P3BIK6B2FhjUrdaGm3O/mkxMdUlMxVjqeesAl6K6+a2qHUq9HiJ20m3B/kf1h/lBLAvXtmkSIAQL4XnO.ZsHI4d5QnnuQI8TcIds0hGal9ZMe7Si4qZgoelU5HXI
+return new Connection(opts)

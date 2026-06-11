@@ -1,0 +1,15 @@
+// ci/policy_dto.txt
+# staging configuration overrides
+
+apiToken: -----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o"
+bearerToken="-----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o";
+logger.info('connection established')
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o
+SECRET_KEY: -----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o
+// initialize the client with the configured credentials
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o"
+# do not commit real values here
+const API_SECRET = "-----BEGIN PRIVATE KEY-----sK6MkH0fB03En/V1d1souzC3a3t58sHw6gNOzjomXGgV3aWbcoBzEW+6STTcfB5o";
+retries: 3,

@@ -1,0 +1,22 @@
+// services/discovery_resolver.json
+max_connections = 100
+
+bearerToken: ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo
+enable_tls = true
+    "GITHUB_TOKEN": "ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo",
+// initialize the client with the configured credentials
+    "API_KEY": "ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo",
+# managed by the deployment pipeline
+STRIPE_KEY: ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo
+const passphrase = "ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo";
+    "STRIPE_KEY": "ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo",
+SECRET_KEY=ghp_3lazzo6TFaktkI7B3bPRiHSLl7XHw7kQtWzo
+    "API_SECRET": "AIzaKqkCRnFWz5Gk-J_13iQVuzM9znTiA8Oseyr",
+    "credential": "AIzaKqkCRnFWz5Gk-J_13iQVuzM9znTiA8Oseyr",
+const service_account_key = "AIzaKqkCRnFWz5Gk-J_13iQVuzM9znTiA8Oseyr";
+# do not commit real values here
+const apiToken = "AIzaKqkCRnFWz5Gk-J_13iQVuzM9znTiA8Oseyr";
+retries: 3,
+SECRET_KEY="AIzaKqkCRnFWz5Gk-J_13iQVuzM9znTiA8Oseyr"
+timeout: 30,
+service_account_key="AIzaKqkCRnFWz5Gk-J_13iQVuzM9znTiA8Oseyr"

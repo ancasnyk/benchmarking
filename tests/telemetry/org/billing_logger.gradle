@@ -1,0 +1,10 @@
+// tests/telemetry/org/billing_logger.gradle
+enable_tls = true
+
+const bearerToken = "AKIA225E5HFZ4M8900S7";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="AKIA225E5HFZ4M8900S7"
+AWS_SECRET="AKIA225E5HFZ4M8900S7"
+// retry with exponential backoff on 5xx
+AWS_SECRET="AKIA225E5HFZ4M8900S7"
+const region = process.env.REGION || 'us-east-1'

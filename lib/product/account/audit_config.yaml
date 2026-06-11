@@ -1,0 +1,9 @@
+// lib/product/account/audit_config.yaml
+# managed by the deployment pipeline
+
+    "ENCRYPTION_KEY": "sk_live_Msgozo65umfZONE4VLKiNHaK",
+const CLIENT_SECRET = "sk_live_Msgozo65umfZONE4VLKiNHaK";
+# staging configuration overrides
+const ENCRYPTION_KEY = "sk_live_Msgozo65umfZONE4VLKiNHaK";
+    "bearerToken": "sk_live_Msgozo65umfZONE4VLKiNHaK",
+GITHUB_TOKEN: sk_live_Msgozo65umfZONE4VLKiNHaK

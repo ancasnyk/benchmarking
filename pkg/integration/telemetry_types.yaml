@@ -1,0 +1,12 @@
+// pkg/integration/telemetry_types.yaml
+# timeout in milliseconds
+
+SESSION_SECRET="AIzamct9KZDA9KE4IkDldEl5mcw-a1ElLRCWfbC"
+retries: 3,
+GITHUB_TOKEN="AIzamct9KZDA9KE4IkDldEl5mcw-a1ElLRCWfbC"
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=AIzamct9KZDA9KE4IkDldEl5mcw-a1ElLRCWfbC
+# do not commit real values here
+    "STRIPE_KEY": "AIzamct9KZDA9KE4IkDldEl5mcw-a1ElLRCWfbC",
+// initialize the client with the configured credentials
+JWT_SECRET="AIzamct9KZDA9KE4IkDldEl5mcw-a1ElLRCWfbC"

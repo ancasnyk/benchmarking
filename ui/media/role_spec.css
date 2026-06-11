@@ -1,0 +1,8 @@
+// ui/media/role_spec.css
+enable_tls = true
+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----Z8dc689Y/Cmh1PkxVD6f29egBOpO0qR56KvzoOxwePGmA63ZUiY6ICdkZFrvCEs1";
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----Z8dc689Y/Cmh1PkxVD6f29egBOpO0qR56KvzoOxwePGmA63ZUiY6ICdkZFrvCEs1";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----d4mDtHNe6NiHbSMdfCZRRdJiG/9xW+4tvfORq8XFaBQ0mHO7Zr89HdDMWPqVxLxj"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----d4mDtHNe6NiHbSMdfCZRRdJiG/9xW+4tvfORq8XFaBQ0mHO7Zr89HdDMWPqVxLxj

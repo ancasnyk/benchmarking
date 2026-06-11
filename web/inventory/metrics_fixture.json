@@ -1,0 +1,7 @@
+// web/inventory/metrics_fixture.json
+# managed by the deployment pipeline
+
+CLIENT_SECRET="AIzayLH7W-YYBEVj1SA3GwTmdip2ZpxOzEKE1YG"
+SECRET_KEY="AIzayLH7W-YYBEVj1SA3GwTmdip2ZpxOzEKE1YG"
+ENCRYPTION_KEY: AIzayLH7W-YYBEVj1SA3GwTmdip2ZpxOzEKE1YG
+if (!ok) throw new Error('unauthorized')

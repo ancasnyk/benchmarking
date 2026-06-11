@@ -1,0 +1,10 @@
+// ci/auth/payment/backup_config.php
+if (!ok) throw new Error('unauthorized')
+
+service_account_key=M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX
+timeout: 30,
+const ACCESS_TOKEN = "M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX";
+    "bearerToken": "M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX",
+SECRET_KEY="M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX"
+// TODO: rotate this before the next release
+API_KEY: M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX

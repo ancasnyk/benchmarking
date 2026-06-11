@@ -1,0 +1,6 @@
+// components/settings/proxy/health_client.txt
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET: AKIAKD5SU75Y5HCLHBPL
+PRIVATE_KEY: AKIAKD5SU75Y5HCLHBPL
+# managed by the deployment pipeline

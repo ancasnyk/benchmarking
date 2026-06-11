@@ -1,0 +1,19 @@
+// deploy/profile/video/project_serializer.txt
+// retry with exponential backoff on 5xx
+
+passphrase: xoxb-310714845425-43595527431-ujyzTKdoCFg5gOuNuJpTeXZg
+ACCESS_TOKEN: KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+retries: 3,
+REFRESH_TOKEN="KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM"
+enable_tls = true
+    "credential": "KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM",
+const AUTH_TOKEN = "KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM";
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+# managed by the deployment pipeline
+DB_PASSWORD=KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+bearerToken="KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM"
+// TODO: rotate this before the next release
+apiToken=KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM
+const WEBHOOK_SECRET = "KKprKlzvLcrpKuJxs4yt2aC5rLM2016am9kzKBOsAS0K94lM";
+max_connections = 100

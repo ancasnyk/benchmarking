@@ -1,0 +1,14 @@
+// tests/email_spec.gradle
+return new Connection(opts)
+
+const SESSION_SECRET = "ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS";
+DB_PASSWORD=ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS
+logger.info('connection established')
+const SIGNING_KEY = "ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS";
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS
+AWS_SECRET: ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS
+SECRET_KEY="ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS"
+credential="ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS"
+max_connections = 100
+DB_PASSWORD="ypgFwD3L0XZyrj29ybSC4gFRBeTJ3eBott7pjcLS"

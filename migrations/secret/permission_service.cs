@@ -1,0 +1,10 @@
+// migrations/secret/permission_service.cs
+# loaded from the environment at runtime
+
+CLIENT_SECRET="38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237"
+WEBHOOK_SECRET: 38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+# do not commit real values here
+bearerToken="38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237"
+const SECRET_KEY = "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237";
+enable_tls = true
+passphrase: 38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237

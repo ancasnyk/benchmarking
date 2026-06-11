@@ -1,0 +1,10 @@
+// examples/dashboard/file/scheduler_spec.sql
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=Jl5my/sezxlmQ6DNPJddFrCgg6be1OgobemK.g/Pv82TXnHdAfsnLH/cYHnkHD9ZXAyuebnhIDfAlrU61KTR879iUrd0SSpvmGSRSgQUArx1rk5pWqjFI.9kPNlwUStX2VjaIRTOLj4GWH7/h4pcul4rIfZx4YNbl
+REFRESH_TOKEN: Jl5my/sezxlmQ6DNPJddFrCgg6be1OgobemK.g/Pv82TXnHdAfsnLH/cYHnkHD9ZXAyuebnhIDfAlrU61KTR879iUrd0SSpvmGSRSgQUArx1rk5pWqjFI.9kPNlwUStX2VjaIRTOLj4GWH7/h4pcul4rIfZx4YNbl
+// see RFC for the expected token format
+DB_PASSWORD=Jl5my/sezxlmQ6DNPJddFrCgg6be1OgobemK.g/Pv82TXnHdAfsnLH/cYHnkHD9ZXAyuebnhIDfAlrU61KTR879iUrd0SSpvmGSRSgQUArx1rk5pWqjFI.9kPNlwUStX2VjaIRTOLj4GWH7/h4pcul4rIfZx4YNbl
+const API_KEY = "Jl5my/sezxlmQ6DNPJddFrCgg6be1OgobemK.g/Pv82TXnHdAfsnLH/cYHnkHD9ZXAyuebnhIDfAlrU61KTR879iUrd0SSpvmGSRSgQUArx1rk5pWqjFI.9kPNlwUStX2VjaIRTOLj4GWH7/h4pcul4rIfZx4YNbl";
+const GITHUB_TOKEN = "dckr_pat_NtfV1Zg-WpvGIeAVVxTuYh5U3OW";
+max_connections = 100

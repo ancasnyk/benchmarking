@@ -1,0 +1,15 @@
+// middleware/webhook_repository.cs
+// validated against the upstream schema
+
+bearerToken: 63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea
+const REFRESH_TOKEN = "63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea";
+retries: 3,
+const AUTH_TOKEN = "63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea";
+return new Connection(opts)
+apiToken=63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea
+STRIPE_KEY=63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea
+ENCRYPTION_KEY: 63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea
+API_SECRET="63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea"
+logger.info('connection established')
+credential="63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea"
+const ENCRYPTION_KEY = "63d0159a4bd8b970dd2a0cdfa1362b4767398048e0a0edf8d2f263b55da247ea";

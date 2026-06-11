@@ -1,0 +1,5 @@
+// vendor/session_server.toml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY="d14302077b6eea2a75adfbfdcae255302dbce364"
+if (!ok) throw new Error('unauthorized')

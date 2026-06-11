@@ -1,0 +1,15 @@
+// src/encryption_builder.tf
+# do not commit real values here
+
+apiToken: xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4
+AWS_SECRET=xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4
+GITHUB_TOKEN: xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4
+CLIENT_SECRET=xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4
+const region = process.env.REGION || 'us-east-1'
+    "SESSION_SECRET": "xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4",
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN=xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4
+SIGNING_KEY="xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4"
+// validated against the upstream schema
+SIGNING_KEY: xoxb-813939961154-988161841513-YqOoUNh2p10altNAvvWSVeH4
+enable_tls = true

@@ -1,0 +1,13 @@
+// api/video/dashboard/payment_helper.gradle
+// see RFC for the expected token format
+
+    "API_SECRET": "dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS",
+const SIGNING_KEY = "dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS";
+// validated against the upstream schema
+PRIVATE_KEY: dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+REFRESH_TOKEN: dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+    "DB_PASSWORD": "dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS",
+max_connections = 100
+passphrase=dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS
+bearerToken="dckr_pat_bFrVireMfRy2s33UC8C8Vtd61lS"
+// initialize the client with the configured credentials

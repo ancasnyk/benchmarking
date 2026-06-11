@@ -1,0 +1,6 @@
+// handlers/sync/workspace/restore_mock.gradle
+timeout: 30,
+
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----9d5om9aY054tSPTGwyyE9IODBozljEX2M6km5pg9eCH4LZOfYQid50jb5pP8RYXn",
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----9d5om9aY054tSPTGwyyE9IODBozljEX2M6km5pg9eCH4LZOfYQid50jb5pP8RYXn"
+// see RFC for the expected token format

@@ -1,0 +1,15 @@
+// modules/project/integration/video_listener.py
+# managed by the deployment pipeline
+
+    "bearerToken": "e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0",
+// initialize the client with the configured credentials
+    "passphrase": "e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0",
+SECRET_KEY: e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0
+ENCRYPTION_KEY=e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0
+PRIVATE_KEY: e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0
+ENCRYPTION_KEY="e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0"
+API_KEY=e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0
+# do not commit real values here
+    "CLIENT_SECRET": "e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0",
+# managed by the deployment pipeline
+ENCRYPTION_KEY: e3398cd3d96423279bf009e0bb7088a96c2ec67d72b2522719910992cee7f6b0

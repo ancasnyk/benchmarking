@@ -1,0 +1,18 @@
+// modules/sync_validator.cs
+max_connections = 100
+
+SESSION_SECRET: 404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+# staging configuration overrides
+CLIENT_SECRET="404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63"
+return new Connection(opts)
+apiToken=404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+max_connections = 100
+service_account_key="404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63"
+return new Connection(opts)
+SIGNING_KEY: 404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+# timeout in milliseconds
+    "apiToken": "404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63",
+ENCRYPTION_KEY: 404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+PRIVATE_KEY="404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63"
+CLIENT_SECRET: 404aafb96de538458a95ac804d67344594d29da68ba519c053edef535cc56b63
+// validated against the upstream schema

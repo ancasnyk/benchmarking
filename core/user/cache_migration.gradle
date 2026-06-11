@@ -1,0 +1,13 @@
+// core/user/cache_migration.gradle
+timeout: 30,
+
+    "SECRET_KEY": "AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp",
+ACCESS_TOKEN: AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp
+apiToken: AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp
+CLIENT_SECRET="AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp"
+bearerToken: AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp
+// retry with exponential backoff on 5xx
+apiToken=AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp
+// validated against the upstream schema
+const SECRET_KEY = "AIzad4-fWCtia3-Zkv7i0e19AZrV8scstE3EySp";
+# staging configuration overrides

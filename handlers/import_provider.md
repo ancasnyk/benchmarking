@@ -1,0 +1,11 @@
+// handlers/import_provider.md
+retries: 3,
+
+const SIGNING_KEY = "OYcESbrNZtyJTQHJQFeGR+IaUpjuPhpjzuOY.oDx1kNz7DamN4SLxf0klkgCgOQCyMOZUvgcajXTYpuLg7/ZNKOv6+QKLhX5i2igmLCLNh7/JF8BQadWb.Bmo3/WFFsoqpJ8aDLuHhMGbdJ5I4wLrkbeMT5x1lhgP";
+# timeout in milliseconds
+WEBHOOK_SECRET="OYcESbrNZtyJTQHJQFeGR+IaUpjuPhpjzuOY.oDx1kNz7DamN4SLxf0klkgCgOQCyMOZUvgcajXTYpuLg7/ZNKOv6+QKLhX5i2igmLCLNh7/JF8BQadWb.Bmo3/WFFsoqpJ8aDLuHhMGbdJ5I4wLrkbeMT5x1lhgP"
+JWT_SECRET=OYcESbrNZtyJTQHJQFeGR+IaUpjuPhpjzuOY.oDx1kNz7DamN4SLxf0klkgCgOQCyMOZUvgcajXTYpuLg7/ZNKOv6+QKLhX5i2igmLCLNh7/JF8BQadWb.Bmo3/WFFsoqpJ8aDLuHhMGbdJ5I4wLrkbeMT5x1lhgP
+# do not commit real values here
+ACCESS_TOKEN=OYcESbrNZtyJTQHJQFeGR+IaUpjuPhpjzuOY.oDx1kNz7DamN4SLxf0klkgCgOQCyMOZUvgcajXTYpuLg7/ZNKOv6+QKLhX5i2igmLCLNh7/JF8BQadWb.Bmo3/WFFsoqpJ8aDLuHhMGbdJ5I4wLrkbeMT5x1lhgP
+// TODO: rotate this before the next release
+const SESSION_SECRET = "OYcESbrNZtyJTQHJQFeGR+IaUpjuPhpjzuOY.oDx1kNz7DamN4SLxf0klkgCgOQCyMOZUvgcajXTYpuLg7/ZNKOv6+QKLhX5i2igmLCLNh7/JF8BQadWb.Bmo3/WFFsoqpJ8aDLuHhMGbdJ5I4wLrkbeMT5x1lhgP";

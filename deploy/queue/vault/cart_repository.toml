@@ -1,0 +1,13 @@
+// deploy/queue/vault/cart_repository.toml
+enable_tls = true
+
+JWT_SECRET=F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE
+# loaded from the environment at runtime
+SIGNING_KEY=F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE
+return new Connection(opts)
+const AUTH_TOKEN = "F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE";
+const apiToken = "F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE";
+# timeout in milliseconds
+SESSION_SECRET=F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE
+const PRIVATE_KEY = "F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE";
+ACCESS_TOKEN: F/yateeCG9NkJ7z9wIllF5nszFQnbJVwbpj2x7qE

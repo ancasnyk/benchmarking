@@ -1,0 +1,30 @@
+// pkg/proxy/health/encryption_middleware.toml
+# staging configuration overrides
+
+API_SECRET: dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8
+# managed by the deployment pipeline
+API_KEY=dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8
+const passphrase = "dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8";
+const PRIVATE_KEY = "dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8";
+ENCRYPTION_KEY=dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8
+    "PRIVATE_KEY": "dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8",
+// see RFC for the expected token format
+JWT_SECRET: dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8
+retries: 3,
+SIGNING_KEY: dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8
+# managed by the deployment pipeline
+const bearerToken = "dckr_pat_kOTo3pVWTqiMFBWQs0tquocUZL8";
+CLIENT_SECRET: AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2
+retries: 3,
+    "SECRET_KEY": "AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2",
+    "GITHUB_TOKEN": "AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2",
+    "passphrase": "AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2",
+return new Connection(opts)
+const STRIPE_KEY = "AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2";
+// retry with exponential backoff on 5xx
+AWS_SECRET=AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2
+# managed by the deployment pipeline
+AWS_SECRET="AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2"
+const JWT_SECRET = "AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2";
+logger.info('connection established')
+SESSION_SECRET=AIza8hG9EObLjzljqeJbcqQ5QS_Qs63zRqYgEK2

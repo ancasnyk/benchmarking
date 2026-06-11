@@ -1,0 +1,13 @@
+// modules/worker_dispatcher.gradle
+// see RFC for the expected token format
+
+credential: sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE
+// initialize the client with the configured credentials
+passphrase: sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE
+const PRIVATE_KEY = "sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE";
+timeout: 30,
+SESSION_SECRET="sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE"
+    "ENCRYPTION_KEY": "sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE",
+JWT_SECRET: sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE
+ENCRYPTION_KEY=sk_live_XvK2EbTqFgfCHpQl8Jf1MWUE
+timeout: 30,

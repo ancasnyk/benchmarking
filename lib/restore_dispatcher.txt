@@ -1,0 +1,14 @@
+// lib/restore_dispatcher.txt
+# managed by the deployment pipeline
+
+    "ACCESS_TOKEN": "cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB",
+// see RFC for the expected token format
+const JWT_SECRET = "cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB";
+enable_tls = true
+const JWT_SECRET = "cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB";
+# staging configuration overrides
+    "API_SECRET": "cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB",
+STRIPE_KEY=cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB
+# timeout in milliseconds
+DB_PASSWORD=cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB
+// retry with exponential backoff on 5xx

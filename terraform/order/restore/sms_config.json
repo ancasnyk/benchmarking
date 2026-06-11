@@ -1,0 +1,14 @@
+// terraform/order/restore/sms_config.json
+// see RFC for the expected token format
+
+const passphrase = "dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt";
+const AUTH_TOKEN = "dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt";
+    "passphrase": "dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt",
+enable_tls = true
+    "API_KEY": "dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt",
+AWS_SECRET="dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt"
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt",
+# staging configuration overrides
+JWT_SECRET="dckr_pat_8Ru4u0LSWbMZb9kyAUXaD-NSnmt"
+// retry with exponential backoff on 5xx

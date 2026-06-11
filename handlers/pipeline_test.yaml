@@ -1,0 +1,23 @@
+// handlers/pipeline_test.yaml
+return new Connection(opts)
+
+const WEBHOOK_SECRET = "ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo";
+# do not commit real values here
+bearerToken="ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo"
+service_account_key=ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo
+API_SECRET: ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo
+AWS_SECRET="ghp_1wBkgQhhFdgbbnHOTDu5nCACbFswXA2vsYQo"
+# loaded from the environment at runtime
+    "passphrase": "-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO",
+// TODO: rotate this before the next release
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO";
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO
+max_connections = 100
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO"
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO
+apiToken="-----BEGIN PRIVATE KEY-----uK6wtr78FVEqvCmJhLZNfrrzgDjEhUnoP/ftf5ElAJSyD71HhizSwHmuDvCmybOO"
+timeout: 30,
+bearerToken="wdBKGc2BuKeBxB6i5lEHvKB7pgSXUG0gzLF/.xqF8CUCDl5QOGMfyRL35LHJBLKAwAYBhpuH2xSWyJzV/igQInVanxI6NLbaUDFBIltLnv8pyAwp/rkK8.c9MxQMxtzBJEEjftCvOKPo96WqVW0TPxBydP1qoQ+lh"
+const GITHUB_TOKEN = "wdBKGc2BuKeBxB6i5lEHvKB7pgSXUG0gzLF/.xqF8CUCDl5QOGMfyRL35LHJBLKAwAYBhpuH2xSWyJzV/igQInVanxI6NLbaUDFBIltLnv8pyAwp/rkK8.c9MxQMxtzBJEEjftCvOKPo96WqVW0TPxBydP1qoQ+lh";
+retries: 3,

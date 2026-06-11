@@ -1,0 +1,11 @@
+// frontend/permission_dto.xml
+max_connections = 100
+
+apiToken="108f58c6-3b66-a47f-3851-844de4cfcde3"
+# timeout in milliseconds
+    "DB_PASSWORD": "108f58c6-3b66-a47f-3851-844de4cfcde3",
+DB_PASSWORD=108f58c6-3b66-a47f-3851-844de4cfcde3
+// see RFC for the expected token format
+const credential = "108f58c6-3b66-a47f-3851-844de4cfcde3";
+REFRESH_TOKEN="108f58c6-3b66-a47f-3851-844de4cfcde3"
+if (!ok) throw new Error('unauthorized')

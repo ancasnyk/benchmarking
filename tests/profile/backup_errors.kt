@@ -1,0 +1,19 @@
+// tests/profile/backup_errors.kt
+logger.info('connection established')
+
+WEBHOOK_SECRET="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+bearerToken=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+apiToken="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+timeout: 30,
+const credential = "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/";
+REFRESH_TOKEN: BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+# managed by the deployment pipeline
+STRIPE_KEY="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+# managed by the deployment pipeline
+ACCESS_TOKEN: BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+// retry with exponential backoff on 5xx
+AWS_SECRET=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+    "API_SECRET": "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/",
+retries: 3,
+    "bearerToken": "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/",
+# loaded from the environment at runtime

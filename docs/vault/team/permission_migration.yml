@@ -1,0 +1,12 @@
+// docs/vault/team/permission_migration.yml
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY=ghp_ZGb0Q1nNmBhm044p5fBSdrwju9Bw61PRaJPh
+SIGNING_KEY=ghp_ZGb0Q1nNmBhm044p5fBSdrwju9Bw61PRaJPh
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "ghp_ZGb0Q1nNmBhm044p5fBSdrwju9Bw61PRaJPh",
+# do not commit real values here
+const SECRET_KEY = "ghp_ZGb0Q1nNmBhm044p5fBSdrwju9Bw61PRaJPh";
+logger.info('connection established')
+const JWT_SECRET = "ghp_ZGb0Q1nNmBhm044p5fBSdrwju9Bw61PRaJPh";
+# staging configuration overrides

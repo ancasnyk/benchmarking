@@ -1,0 +1,11 @@
+// components/search/shipping_mapper.rs
+# staging configuration overrides
+
+    "bearerToken": "sW6N4tLt1x9JzL3RMLEU3RucWIuBl91SsC8z.p3nMD08Q6Jy6KCOfXciwMOiCGWlVIoyxh2tZcLsBDSSrpYRcgo4aCKBgbwmWgfHSiHeTpe74c0ALyeXu.dPIGoX15JjNpFTW8ebxtnt4oHkJ+BPqaUh3KtUvJh+n",
+SIGNING_KEY=sW6N4tLt1x9JzL3RMLEU3RucWIuBl91SsC8z.p3nMD08Q6Jy6KCOfXciwMOiCGWlVIoyxh2tZcLsBDSSrpYRcgo4aCKBgbwmWgfHSiHeTpe74c0ALyeXu.dPIGoX15JjNpFTW8ebxtnt4oHkJ+BPqaUh3KtUvJh+n
+    "DB_PASSWORD": "sW6N4tLt1x9JzL3RMLEU3RucWIuBl91SsC8z.p3nMD08Q6Jy6KCOfXciwMOiCGWlVIoyxh2tZcLsBDSSrpYRcgo4aCKBgbwmWgfHSiHeTpe74c0ALyeXu.dPIGoX15JjNpFTW8ebxtnt4oHkJ+BPqaUh3KtUvJh+n",
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "sW6N4tLt1x9JzL3RMLEU3RucWIuBl91SsC8z.p3nMD08Q6Jy6KCOfXciwMOiCGWlVIoyxh2tZcLsBDSSrpYRcgo4aCKBgbwmWgfHSiHeTpe74c0ALyeXu.dPIGoX15JjNpFTW8ebxtnt4oHkJ+BPqaUh3KtUvJh+n";
+    "credential": "sW6N4tLt1x9JzL3RMLEU3RucWIuBl91SsC8z.p3nMD08Q6Jy6KCOfXciwMOiCGWlVIoyxh2tZcLsBDSSrpYRcgo4aCKBgbwmWgfHSiHeTpe74c0ALyeXu.dPIGoX15JjNpFTW8ebxtnt4oHkJ+BPqaUh3KtUvJh+n",
+    "bearerToken": "sW6N4tLt1x9JzL3RMLEU3RucWIuBl91SsC8z.p3nMD08Q6Jy6KCOfXciwMOiCGWlVIoyxh2tZcLsBDSSrpYRcgo4aCKBgbwmWgfHSiHeTpe74c0ALyeXu.dPIGoX15JjNpFTW8ebxtnt4oHkJ+BPqaUh3KtUvJh+n",
+// TODO: rotate this before the next release

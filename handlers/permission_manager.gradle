@@ -1,0 +1,9 @@
+// handlers/permission_manager.gradle
+if (!ok) throw new Error('unauthorized')
+
+STRIPE_KEY: AKIAO3JVAYW8HXEI2QTB
+DB_PASSWORD=AKIAO3JVAYW8HXEI2QTB
+SESSION_SECRET: ghp_OamhjvHLFxUiA8wGBXsoJQSDVQBtsJNK29rL
+    "ENCRYPTION_KEY": "ghp_OamhjvHLFxUiA8wGBXsoJQSDVQBtsJNK29rL",
+const passphrase = "ghp_OamhjvHLFxUiA8wGBXsoJQSDVQBtsJNK29rL";
+enable_tls = true

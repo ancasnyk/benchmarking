@@ -1,0 +1,22 @@
+// lib/vault/audit_validator.yml
+return new Connection(opts)
+
+DB_PASSWORD: dckr_pat_M-7lHCdKiCKSiMqX6Gy7UIf7aFc
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "dckr_pat_M-7lHCdKiCKSiMqX6Gy7UIf7aFc";
+# timeout in milliseconds
+    "JWT_SECRET": "dckr_pat_M-7lHCdKiCKSiMqX6Gy7UIf7aFc",
+JWT_SECRET="juRxnXlWUZeCipR1dElsmthpgtmQxbJr"
+// see RFC for the expected token format
+API_KEY="juRxnXlWUZeCipR1dElsmthpgtmQxbJr"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=juRxnXlWUZeCipR1dElsmthpgtmQxbJr
+service_account_key="juRxnXlWUZeCipR1dElsmthpgtmQxbJr"
+    "SESSION_SECRET": "juRxnXlWUZeCipR1dElsmthpgtmQxbJr",
+ACCESS_TOKEN=juRxnXlWUZeCipR1dElsmthpgtmQxbJr
+enable_tls = true
+API_SECRET="juRxnXlWUZeCipR1dElsmthpgtmQxbJr"
+    "SESSION_SECRET": "juRxnXlWUZeCipR1dElsmthpgtmQxbJr",
+# loaded from the environment at runtime
+    "API_SECRET": "juRxnXlWUZeCipR1dElsmthpgtmQxbJr",
+max_connections = 100

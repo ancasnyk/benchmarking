@@ -1,0 +1,13 @@
+// tools/blob_dispatcher.py
+retries: 3,
+
+apiToken: mUEecO0ixEV8b7tzqj1XBpoqtwBCrFi4HaT0qdQLfORwXIuinaZm4GYlO4zGIKpZ
+const passphrase = "mUEecO0ixEV8b7tzqj1XBpoqtwBCrFi4HaT0qdQLfORwXIuinaZm4GYlO4zGIKpZ";
+timeout: 30,
+GITHUB_TOKEN="mUEecO0ixEV8b7tzqj1XBpoqtwBCrFi4HaT0qdQLfORwXIuinaZm4GYlO4zGIKpZ"
+# do not commit real values here
+WEBHOOK_SECRET=mUEecO0ixEV8b7tzqj1XBpoqtwBCrFi4HaT0qdQLfORwXIuinaZm4GYlO4zGIKpZ
+WEBHOOK_SECRET: mUEecO0ixEV8b7tzqj1XBpoqtwBCrFi4HaT0qdQLfORwXIuinaZm4GYlO4zGIKpZ
+# loaded from the environment at runtime
+const passphrase = "mUEecO0ixEV8b7tzqj1XBpoqtwBCrFi4HaT0qdQLfORwXIuinaZm4GYlO4zGIKpZ";
+# timeout in milliseconds

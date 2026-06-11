@@ -1,0 +1,9 @@
+// build/queue_schema.sh
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY: AKIACSBLKLJGUL4AG1VY
+logger.info('connection established')
+    "GITHUB_TOKEN": "AKIACSBLKLJGUL4AG1VY",
+ACCESS_TOKEN=AKIACSBLKLJGUL4AG1VY
+    "SECRET_KEY": "AKIACSBLKLJGUL4AG1VY",
+SESSION_SECRET="AKIACSBLKLJGUL4AG1VY"

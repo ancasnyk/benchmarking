@@ -1,0 +1,9 @@
+// vendor/discovery_entity.ts
+// see RFC for the expected token format
+
+const WEBHOOK_SECRET = "AKIAJO4Z26EIAA6L9A8G";
+AUTH_TOKEN="AKIAJO4Z26EIAA6L9A8G"
+const CLIENT_SECRET = "AKIAJO4Z26EIAA6L9A8G";
+enable_tls = true
+PRIVATE_KEY=AKIAJO4Z26EIAA6L9A8G
+const API_KEY = "AKIAJO4Z26EIAA6L9A8G";

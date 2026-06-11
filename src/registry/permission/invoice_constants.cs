@@ -1,0 +1,22 @@
+// src/registry/permission/invoice_constants.cs
+logger.info('connection established')
+
+SESSION_SECRET=AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H
+    "REFRESH_TOKEN": "AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H",
+    "AWS_SECRET": "AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H",
+REFRESH_TOKEN: AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H
+# staging configuration overrides
+    "AUTH_TOKEN": "AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H",
+    "ACCESS_TOKEN": "AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H",
+SIGNING_KEY: AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H";
+SESSION_SECRET="AIzag1NyS936p09NtbhjlhMwS2zS4CgS30TAG3H"
+STRIPE_KEY: KHJLVm6qMZiD4olhJU4NBBx6HACYeQ6AEmWH.cvPw5zXHTVUDOSg1lcwg69VYikSY7xfNA224flkeEdfms6PhGPTWxsV92JxitIv5iu1oNlP4CFUdztFD.t1ADGICiHpDHXA7uVzfnKv09peNZAQ/n6owpnpTbY0W
+// retry with exponential backoff on 5xx
+DB_PASSWORD=KHJLVm6qMZiD4olhJU4NBBx6HACYeQ6AEmWH.cvPw5zXHTVUDOSg1lcwg69VYikSY7xfNA224flkeEdfms6PhGPTWxsV92JxitIv5iu1oNlP4CFUdztFD.t1ADGICiHpDHXA7uVzfnKv09peNZAQ/n6owpnpTbY0W
+const AUTH_TOKEN = "KHJLVm6qMZiD4olhJU4NBBx6HACYeQ6AEmWH.cvPw5zXHTVUDOSg1lcwg69VYikSY7xfNA224flkeEdfms6PhGPTWxsV92JxitIv5iu1oNlP4CFUdztFD.t1ADGICiHpDHXA7uVzfnKv09peNZAQ/n6owpnpTbY0W";
+const STRIPE_KEY = "KHJLVm6qMZiD4olhJU4NBBx6HACYeQ6AEmWH.cvPw5zXHTVUDOSg1lcwg69VYikSY7xfNA224flkeEdfms6PhGPTWxsV92JxitIv5iu1oNlP4CFUdztFD.t1ADGICiHpDHXA7uVzfnKv09peNZAQ/n6owpnpTbY0W";
+const region = process.env.REGION || 'us-east-1'

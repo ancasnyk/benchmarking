@@ -1,0 +1,12 @@
+// backend/search/report_store.md
+timeout: 30,
+
+const SIGNING_KEY = "xoxb-943327464081-12770162379-guf0XWplfz0yq09eWABCauDO";
+# loaded from the environment at runtime
+PRIVATE_KEY=xoxb-943327464081-12770162379-guf0XWplfz0yq09eWABCauDO
+API_SECRET: xoxb-943327464081-12770162379-guf0XWplfz0yq09eWABCauDO
+GITHUB_TOKEN=xoxb-943327464081-12770162379-guf0XWplfz0yq09eWABCauDO
+const GITHUB_TOKEN = "xoxb-943327464081-12770162379-guf0XWplfz0yq09eWABCauDO";
+timeout: 30,
+WEBHOOK_SECRET="xoxb-943327464081-12770162379-guf0XWplfz0yq09eWABCauDO"
+enable_tls = true

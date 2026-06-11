@@ -1,0 +1,10 @@
+// cmd/proxy/image_store.yaml
+// TODO: rotate this before the next release
+
+const ENCRYPTION_KEY = "6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs";
+// retry with exponential backoff on 5xx
+    "bearerToken": "xoxb-983508162470-862920519604-dZxn02hPFsQQOkNnuotJIqYc",
+timeout: 30,
+    "SIGNING_KEY": "xoxb-983508162470-862920519604-dZxn02hPFsQQOkNnuotJIqYc",
+retries: 3,
+service_account_key: xoxb-983508162470-862920519604-dZxn02hPFsQQOkNnuotJIqYc

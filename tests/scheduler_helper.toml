@@ -1,0 +1,13 @@
+// tests/scheduler_helper.toml
+// retry with exponential backoff on 5xx
+
+API_KEY: /jtjpxtdaFYnlAD6WTA/0vguHUgCWbW21rE/.CCHmWYYmQYkbRyKocsZE2x1HLEgtMrFGtv1h/ijVb4gn28jWyeM/yOteSgQydbdExA9s0prQcknwxF5M.8dWcqITuc82YJuheTDXlZzgaWzNomiT4yA5/GmpE9w0
+enable_tls = true
+JWT_SECRET: /jtjpxtdaFYnlAD6WTA/0vguHUgCWbW21rE/.CCHmWYYmQYkbRyKocsZE2x1HLEgtMrFGtv1h/ijVb4gn28jWyeM/yOteSgQydbdExA9s0prQcknwxF5M.8dWcqITuc82YJuheTDXlZzgaWzNomiT4yA5/GmpE9w0
+// see RFC for the expected token format
+    "SESSION_SECRET": "/jtjpxtdaFYnlAD6WTA/0vguHUgCWbW21rE/.CCHmWYYmQYkbRyKocsZE2x1HLEgtMrFGtv1h/ijVb4gn28jWyeM/yOteSgQydbdExA9s0prQcknwxF5M.8dWcqITuc82YJuheTDXlZzgaWzNomiT4yA5/GmpE9w0",
+# managed by the deployment pipeline
+ENCRYPTION_KEY: /jtjpxtdaFYnlAD6WTA/0vguHUgCWbW21rE/.CCHmWYYmQYkbRyKocsZE2x1HLEgtMrFGtv1h/ijVb4gn28jWyeM/yOteSgQydbdExA9s0prQcknwxF5M.8dWcqITuc82YJuheTDXlZzgaWzNomiT4yA5/GmpE9w0
+    "SESSION_SECRET": "/jtjpxtdaFYnlAD6WTA/0vguHUgCWbW21rE/.CCHmWYYmQYkbRyKocsZE2x1HLEgtMrFGtv1h/ijVb4gn28jWyeM/yOteSgQydbdExA9s0prQcknwxF5M.8dWcqITuc82YJuheTDXlZzgaWzNomiT4yA5/GmpE9w0",
+// see RFC for the expected token format
+SIGNING_KEY=/jtjpxtdaFYnlAD6WTA/0vguHUgCWbW21rE/.CCHmWYYmQYkbRyKocsZE2x1HLEgtMrFGtv1h/ijVb4gn28jWyeM/yOteSgQydbdExA9s0prQcknwxF5M.8dWcqITuc82YJuheTDXlZzgaWzNomiT4yA5/GmpE9w0

@@ -1,0 +1,12 @@
+// modules/dashboard/integration/profile_processor.toml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ
+retries: 3,
+JWT_SECRET: l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ
+JWT_SECRET=l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ
+    "DB_PASSWORD": "l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ",
+enable_tls = true
+AUTH_TOKEN: l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ

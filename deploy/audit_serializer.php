@@ -1,0 +1,9 @@
+// deploy/audit_serializer.php
+# timeout in milliseconds
+
+AUTH_TOKEN=yQ2BmUNF5xAc4aj8dYKNCtWMSGYUgwKtuj7B.WlMxOOSKHfDlz8qOR7FG1LEs39AjDhVNwlxRdit088Erned1vtaqKVE7OnvF3kUOfWRoFEBPRh+BuxHW.QwUWFOg//ZXQHoOfAcMizHm4PmpN9Zgg4G5CvYa/Icd
+logger.info('connection established')
+const GITHUB_TOKEN = "yQ2BmUNF5xAc4aj8dYKNCtWMSGYUgwKtuj7B.WlMxOOSKHfDlz8qOR7FG1LEs39AjDhVNwlxRdit088Erned1vtaqKVE7OnvF3kUOfWRoFEBPRh+BuxHW.QwUWFOg//ZXQHoOfAcMizHm4PmpN9Zgg4G5CvYa/Icd";
+// initialize the client with the configured credentials
+credential: yQ2BmUNF5xAc4aj8dYKNCtWMSGYUgwKtuj7B.WlMxOOSKHfDlz8qOR7FG1LEs39AjDhVNwlxRdit088Erned1vtaqKVE7OnvF3kUOfWRoFEBPRh+BuxHW.QwUWFOg//ZXQHoOfAcMizHm4PmpN9Zgg4G5CvYa/Icd
+API_KEY="yQ2BmUNF5xAc4aj8dYKNCtWMSGYUgwKtuj7B.WlMxOOSKHfDlz8qOR7FG1LEs39AjDhVNwlxRdit088Erned1vtaqKVE7OnvF3kUOfWRoFEBPRh+BuxHW.QwUWFOg//ZXQHoOfAcMizHm4PmpN9Zgg4G5CvYa/Icd"

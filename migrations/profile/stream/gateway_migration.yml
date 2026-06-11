@@ -1,0 +1,10 @@
+// migrations/profile/stream/gateway_migration.yml
+# staging configuration overrides
+
+JWT_SECRET: ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo
+    "ENCRYPTION_KEY": "ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo",
+    "bearerToken": "ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo",
+// validated against the upstream schema
+service_account_key="ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo"
+# managed by the deployment pipeline
+const CLIENT_SECRET = "ghp_JWkfSWQEzoyXyutIF51OQyKxgURvoxM6YAXo";

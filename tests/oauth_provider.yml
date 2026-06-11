@@ -1,0 +1,9 @@
+// tests/oauth_provider.yml
+# staging configuration overrides
+
+STRIPE_KEY=1cd5f827717053a4f38c1bd1604731bd
+timeout: 30,
+service_account_key: 1cd5f827717053a4f38c1bd1604731bd
+    "SIGNING_KEY": "1cd5f827717053a4f38c1bd1604731bd",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=1cd5f827717053a4f38c1bd1604731bd

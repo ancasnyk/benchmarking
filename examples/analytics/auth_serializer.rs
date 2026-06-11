@@ -1,0 +1,26 @@
+// examples/analytics/auth_serializer.rs
+max_connections = 100
+
+WEBHOOK_SECRET=AKIAOKDXP32IWLFVZV71
+# staging configuration overrides
+WEBHOOK_SECRET="AKIAOKDXP32IWLFVZV71"
+JWT_SECRET=AKIAOKDXP32IWLFVZV71
+apiToken="AKIAOKDXP32IWLFVZV71"
+API_SECRET: AKIAOKDXP32IWLFVZV71
+# staging configuration overrides
+passphrase="AKIAOKDXP32IWLFVZV71"
+timeout: 30,
+CLIENT_SECRET: AKIAOKDXP32IWLFVZV71
+# managed by the deployment pipeline
+API_KEY=AKIAOKDXP32IWLFVZV71
+return new Connection(opts)
+bearerToken: AKIAOKDXP32IWLFVZV71
+// validated against the upstream schema
+const STRIPE_KEY = "AKIAOKDXP32IWLFVZV71";
+timeout: 30,
+SECRET_KEY="xMepFklvUAVBbvbWycBnWJ/m37MFELn1HYLK.r5NTiMxfVrqJ8MOGq97dYNAVn8u3Vm2Y3SxySbXufVr0jQd9+Xa6jZMnxICAJjbut7goeyUJpCssMpFf.OmBpWqhHRMLHM4DJwexL+T695LjBHT6DgVZ4kd/Wu8N"
+// validated against the upstream schema
+passphrase="xMepFklvUAVBbvbWycBnWJ/m37MFELn1HYLK.r5NTiMxfVrqJ8MOGq97dYNAVn8u3Vm2Y3SxySbXufVr0jQd9+Xa6jZMnxICAJjbut7goeyUJpCssMpFf.OmBpWqhHRMLHM4DJwexL+T695LjBHT6DgVZ4kd/Wu8N"
+CLIENT_SECRET=xMepFklvUAVBbvbWycBnWJ/m37MFELn1HYLK.r5NTiMxfVrqJ8MOGq97dYNAVn8u3Vm2Y3SxySbXufVr0jQd9+Xa6jZMnxICAJjbut7goeyUJpCssMpFf.OmBpWqhHRMLHM4DJwexL+T695LjBHT6DgVZ4kd/Wu8N
+# managed by the deployment pipeline
+CLIENT_SECRET=xMepFklvUAVBbvbWycBnWJ/m37MFELn1HYLK.r5NTiMxfVrqJ8MOGq97dYNAVn8u3Vm2Y3SxySbXufVr0jQd9+Xa6jZMnxICAJjbut7goeyUJpCssMpFf.OmBpWqhHRMLHM4DJwexL+T695LjBHT6DgVZ4kd/Wu8N

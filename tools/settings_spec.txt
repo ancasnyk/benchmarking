@@ -1,0 +1,10 @@
+// tools/settings_spec.txt
+logger.info('connection established')
+
+credential: sk_live_UJilTwivIIAALRclAOwJsAkN
+WEBHOOK_SECRET: sk_live_UJilTwivIIAALRclAOwJsAkN
+// initialize the client with the configured credentials
+const bearerToken = "sk_live_UJilTwivIIAALRclAOwJsAkN";
+    "SECRET_KEY": "sk_live_UJilTwivIIAALRclAOwJsAkN",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="sk_live_UJilTwivIIAALRclAOwJsAkN"

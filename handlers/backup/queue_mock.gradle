@@ -1,0 +1,17 @@
+// handlers/backup/queue_mock.gradle
+return new Connection(opts)
+
+const API_KEY = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+apiToken: cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7
+// TODO: rotate this before the next release
+service_account_key: cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7
+// initialize the client with the configured credentials
+STRIPE_KEY="cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7
+logger.info('connection established')
+const credential = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+const credential = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+// TODO: rotate this before the next release
+const STRIPE_KEY = "cPLWE1YjW1E9OLrRSjiJ6wBzijRE4xLZfKg0.b16DmQ7XtGHP9+0FPQatLWqigrfDtY3+cuJhPiUewUb9YvTD9Q4A6Nqoh97wlDWFFOe2S0VAl5MbAJPW.A/8SjEkrJlnPmnxWmW18mXe17PYmi8nwB6f3coe07N7";
+retries: 3,

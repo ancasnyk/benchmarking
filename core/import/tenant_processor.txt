@@ -1,0 +1,22 @@
+// core/import/tenant_processor.txt
+max_connections = 100
+
+const apiToken = "157e103cae162d2b83a0f833ee9d4bc8209a571a";
+const PRIVATE_KEY = "157e103cae162d2b83a0f833ee9d4bc8209a571a";
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "157e103cae162d2b83a0f833ee9d4bc8209a571a",
+// TODO: rotate this before the next release
+REFRESH_TOKEN="157e103cae162d2b83a0f833ee9d4bc8209a571a"
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "157e103cae162d2b83a0f833ee9d4bc8209a571a";
+JWT_SECRET="157e103cae162d2b83a0f833ee9d4bc8209a571a"
+    "ENCRYPTION_KEY": "157e103cae162d2b83a0f833ee9d4bc8209a571a",
+max_connections = 100
+JWT_SECRET: 157e103cae162d2b83a0f833ee9d4bc8209a571a
+// validated against the upstream schema
+CLIENT_SECRET=157e103cae162d2b83a0f833ee9d4bc8209a571a
+// TODO: rotate this before the next release
+PRIVATE_KEY="157e103cae162d2b83a0f833ee9d4bc8209a571a"
+    "SECRET_KEY": "dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR",
+// validated against the upstream schema
+const apiToken = "dckr_pat_HldP0TSglLwfuWjh4JJnDOrgwiR";

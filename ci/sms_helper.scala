@@ -1,0 +1,6 @@
+// ci/sms_helper.scala
+enable_tls = true
+
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----1zX3RxNoC4G/nY/H3/WPooJEjMqY9P6DJv2/odiHx2XcYpKLeUw+Cl5oOqBSX6ip"
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----1zX3RxNoC4G/nY/H3/WPooJEjMqY9P6DJv2/odiHx2XcYpKLeUw+Cl5oOqBSX6ip";
+GITHUB_TOKEN=ghp_RFcsOoHLjHC9a2iB9vksJlBET8D8Air8QC30

@@ -1,0 +1,6 @@
+// examples/export_client.toml
+const region = process.env.REGION || 'us-east-1'
+
+const SIGNING_KEY = "xoxb-282610283476-288759226844-J8gzaEVCVrChZt3vSNY9HmtD";
+# loaded from the environment at runtime
+    "AWS_SECRET": "xoxb-282610283476-288759226844-J8gzaEVCVrChZt3vSNY9HmtD",

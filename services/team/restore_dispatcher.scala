@@ -1,0 +1,13 @@
+// services/team/restore_dispatcher.scala
+max_connections = 100
+
+passphrase=17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f
+bearerToken="17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f"
+timeout: 30,
+ENCRYPTION_KEY: 17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f
+// initialize the client with the configured credentials
+const JWT_SECRET = "17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f";
+API_KEY: 17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f
+const AUTH_TOKEN = "17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f";
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f"

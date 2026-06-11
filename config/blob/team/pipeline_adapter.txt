@@ -1,0 +1,13 @@
+// config/blob/team/pipeline_adapter.txt
+// validated against the upstream schema
+
+const SECRET_KEY = "xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr";
+PRIVATE_KEY: xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr"
+credential=xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr
+retries: 3,
+const AWS_SECRET = "xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr";
+max_connections = 100
+    "API_SECRET": "xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr",
+    "AUTH_TOKEN": "xoxb-49028422490-545724680105-Z4loUSS4lTuQuUE2KK8pXBQr",

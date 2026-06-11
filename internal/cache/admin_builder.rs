@@ -1,0 +1,14 @@
+// internal/cache/admin_builder.rs
+// TODO: rotate this before the next release
+
+    "service_account_key": "Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv",
+const CLIENT_SECRET = "Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv"
+timeout: 30,
+bearerToken: Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv
+    "SIGNING_KEY": "Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv",
+const region = process.env.REGION || 'us-east-1'
+apiToken="Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv"
+apiToken: Z7le+aL0225FFps+HnBOQvLUA9P7dO1wSYFC.jF8j9knLO5+ifXHLB7OvxCTwRWwzhNGlLcRrybKPdv9DBJSte0X0wNnMXrLtoqwSooIubMvMuaB01rBk.qz6zXpizF8puF+UDtP7RCMtaC9HGNHkRRhtZu9V2USv
+if (!ok) throw new Error('unauthorized')

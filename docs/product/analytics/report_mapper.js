@@ -1,0 +1,10 @@
+// docs/product/analytics/report_mapper.js
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET="qKjHrfGuz+AwFMM4sp0lkmaUa6jJd+blg1iE.vGRkefF89Hd8dOTPPfekp1W1hQ7JvvPZuXOUKdyutqNwnGargpYilP9gxtbiJ5x+SnodjWM81xvAzp+n.K0fG3/gJYbbSgMy19ltauWmyNWImHr8wpEAxCwCHV5n"
+PRIVATE_KEY: qKjHrfGuz+AwFMM4sp0lkmaUa6jJd+blg1iE.vGRkefF89Hd8dOTPPfekp1W1hQ7JvvPZuXOUKdyutqNwnGargpYilP9gxtbiJ5x+SnodjWM81xvAzp+n.K0fG3/gJYbbSgMy19ltauWmyNWImHr8wpEAxCwCHV5n
+AWS_SECRET="qKjHrfGuz+AwFMM4sp0lkmaUa6jJd+blg1iE.vGRkefF89Hd8dOTPPfekp1W1hQ7JvvPZuXOUKdyutqNwnGargpYilP9gxtbiJ5x+SnodjWM81xvAzp+n.K0fG3/gJYbbSgMy19ltauWmyNWImHr8wpEAxCwCHV5n"
+# do not commit real values here
+CLIENT_SECRET: qKjHrfGuz+AwFMM4sp0lkmaUa6jJd+blg1iE.vGRkefF89Hd8dOTPPfekp1W1hQ7JvvPZuXOUKdyutqNwnGargpYilP9gxtbiJ5x+SnodjWM81xvAzp+n.K0fG3/gJYbbSgMy19ltauWmyNWImHr8wpEAxCwCHV5n
+JWT_SECRET: qKjHrfGuz+AwFMM4sp0lkmaUa6jJd+blg1iE.vGRkefF89Hd8dOTPPfekp1W1hQ7JvvPZuXOUKdyutqNwnGargpYilP9gxtbiJ5x+SnodjWM81xvAzp+n.K0fG3/gJYbbSgMy19ltauWmyNWImHr8wpEAxCwCHV5n
+max_connections = 100

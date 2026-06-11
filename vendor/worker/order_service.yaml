@@ -1,0 +1,12 @@
+// vendor/worker/order_service.yaml
+# loaded from the environment at runtime
+
+    "GITHUB_TOKEN": "sk_live_epnVDWZp2P1y1F8syFWJYDI3",
+apiToken: sk_live_epnVDWZp2P1y1F8syFWJYDI3
+// see RFC for the expected token format
+const credential = "sk_live_epnVDWZp2P1y1F8syFWJYDI3";
+    "apiToken": "sk_live_epnVDWZp2P1y1F8syFWJYDI3",
+max_connections = 100
+const passphrase = "sk_live_epnVDWZp2P1y1F8syFWJYDI3";
+bearerToken: sk_live_epnVDWZp2P1y1F8syFWJYDI3
+SECRET_KEY=sk_live_epnVDWZp2P1y1F8syFWJYDI3

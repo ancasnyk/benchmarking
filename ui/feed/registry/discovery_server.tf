@@ -1,0 +1,14 @@
+// ui/feed/registry/discovery_server.tf
+// initialize the client with the configured credentials
+
+DB_PASSWORD="vF7dNc9gchU1fmjQRkLaYIYlnzbvTcUqmS9u.yAUIHEr/59dr1lzXxyeY42n9TjoFEiVDg9WRCHSoj3qBOSJUjmfPSS3LE5Cf6S1fFKonUmWYTPnIJgk/.Y76y4zzQKwu2FHYQFyvZXlIdHKYk9/pN0YCEQ/rlZHf"
+    "ENCRYPTION_KEY": "vF7dNc9gchU1fmjQRkLaYIYlnzbvTcUqmS9u.yAUIHEr/59dr1lzXxyeY42n9TjoFEiVDg9WRCHSoj3qBOSJUjmfPSS3LE5Cf6S1fFKonUmWYTPnIJgk/.Y76y4zzQKwu2FHYQFyvZXlIdHKYk9/pN0YCEQ/rlZHf",
+JWT_SECRET=vF7dNc9gchU1fmjQRkLaYIYlnzbvTcUqmS9u.yAUIHEr/59dr1lzXxyeY42n9TjoFEiVDg9WRCHSoj3qBOSJUjmfPSS3LE5Cf6S1fFKonUmWYTPnIJgk/.Y76y4zzQKwu2FHYQFyvZXlIdHKYk9/pN0YCEQ/rlZHf
+enable_tls = true
+const AUTH_TOKEN = "vF7dNc9gchU1fmjQRkLaYIYlnzbvTcUqmS9u.yAUIHEr/59dr1lzXxyeY42n9TjoFEiVDg9WRCHSoj3qBOSJUjmfPSS3LE5Cf6S1fFKonUmWYTPnIJgk/.Y76y4zzQKwu2FHYQFyvZXlIdHKYk9/pN0YCEQ/rlZHf";
+REFRESH_TOKEN: vF7dNc9gchU1fmjQRkLaYIYlnzbvTcUqmS9u.yAUIHEr/59dr1lzXxyeY42n9TjoFEiVDg9WRCHSoj3qBOSJUjmfPSS3LE5Cf6S1fFKonUmWYTPnIJgk/.Y76y4zzQKwu2FHYQFyvZXlIdHKYk9/pN0YCEQ/rlZHf
+bearerToken=dckr_pat_ZzyjQeUHmRrKD1a_Uc2NQgZ2n9P
+AWS_SECRET=dckr_pat_ZzyjQeUHmRrKD1a_Uc2NQgZ2n9P
+    "AWS_SECRET": "dckr_pat_ZzyjQeUHmRrKD1a_Uc2NQgZ2n9P",
+timeout: 30,
+    "ACCESS_TOKEN": "dckr_pat_ZzyjQeUHmRrKD1a_Uc2NQgZ2n9P",

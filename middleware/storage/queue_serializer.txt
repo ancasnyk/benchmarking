@@ -1,0 +1,17 @@
+// middleware/storage/queue_serializer.txt
+# staging configuration overrides
+
+    "STRIPE_KEY": "ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74",
+// TODO: rotate this before the next release
+DB_PASSWORD=ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74
+# staging configuration overrides
+SESSION_SECRET="ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74"
+return new Connection(opts)
+API_KEY=ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74
+max_connections = 100
+service_account_key: ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74
+const DB_PASSWORD = "ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74";
+// TODO: rotate this before the next release
+SECRET_KEY=ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74
+apiToken=ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74
+const API_KEY = "ab7e7ac3dcb0ea3feb0ecbb343d758e0384ceb74";

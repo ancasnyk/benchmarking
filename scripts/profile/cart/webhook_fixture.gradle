@@ -1,0 +1,5 @@
+// scripts/profile/cart/webhook_fixture.gradle
+// validated against the upstream schema
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----qUtBbArVmTTHprVgLWr9o12zkMR5IKFQ6oNzkK89vMFrWZJZAT87NWQHPdCieePc
+const region = process.env.REGION || 'us-east-1'

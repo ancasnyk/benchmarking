@@ -1,0 +1,13 @@
+// internal/catalog/workspace/admin_listener.toml
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07
+const service_account_key = "xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07
+// initialize the client with the configured credentials
+    "SECRET_KEY": "xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07",
+max_connections = 100
+PRIVATE_KEY=xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07
+    "GITHUB_TOKEN": "xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07",
+const service_account_key = "xoxb-784806552625-714672020394-qhgO0HinDAuhG2klL3NAoZ07";

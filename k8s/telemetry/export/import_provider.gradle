@@ -1,0 +1,8 @@
+// k8s/telemetry/export/import_provider.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "CLIENT_SECRET": "dckr_pat_TngyYyBaMULptSMdEyFcSysDe1c",
+// see RFC for the expected token format
+    "JWT_SECRET": "dckr_pat_TngyYyBaMULptSMdEyFcSysDe1c",
+const STRIPE_KEY = "dckr_pat_TngyYyBaMULptSMdEyFcSysDe1c";
+// retry with exponential backoff on 5xx

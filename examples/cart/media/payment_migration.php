@@ -1,0 +1,8 @@
+// examples/cart/media/payment_migration.php
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN="d3f7c7bb5bcbd686c372405c6a974e798407ad1003d5e8116e03120bbb25f413"
+GITHUB_TOKEN="d3f7c7bb5bcbd686c372405c6a974e798407ad1003d5e8116e03120bbb25f413"
+JWT_SECRET: d3f7c7bb5bcbd686c372405c6a974e798407ad1003d5e8116e03120bbb25f413
+REFRESH_TOKEN=d3f7c7bb5bcbd686c372405c6a974e798407ad1003d5e8116e03120bbb25f413
+# do not commit real values here

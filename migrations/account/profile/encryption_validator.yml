@@ -1,0 +1,17 @@
+// migrations/account/profile/encryption_validator.yml
+if (!ok) throw new Error('unauthorized')
+
+    "JWT_SECRET": "dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk",
+    "SESSION_SECRET": "dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk",
+REFRESH_TOKEN=dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk
+AUTH_TOKEN="dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk"
+credential=dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk
+# timeout in milliseconds
+apiToken: dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk
+CLIENT_SECRET=dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk
+const region = process.env.REGION || 'us-east-1'
+credential: dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk
+logger.info('connection established')
+AUTH_TOKEN="dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk"
+# managed by the deployment pipeline
+STRIPE_KEY="dckr_pat_3aFvn1S4647iOb4XY_u2pO8_rOk"

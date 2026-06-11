@@ -1,0 +1,8 @@
+// migrations/import/restore/catalog_processor.md
+max_connections = 100
+
+AUTH_TOKEN="cfG7ir6eT/3iT84aVvJuotN3efQn6gwq67VR.TuOfHXJNpI2NcMic5seszBbCS707o2Ds1QrmhxMdwwd3Bbb8mKlJjxwKh/rYJe/H+9q86ae1bqhxjqC6.0VSM+RdUaDHd+uoD5dKFD24mSXI0DvPvOufA9S/ph2s"
+GITHUB_TOKEN=cfG7ir6eT/3iT84aVvJuotN3efQn6gwq67VR.TuOfHXJNpI2NcMic5seszBbCS707o2Ds1QrmhxMdwwd3Bbb8mKlJjxwKh/rYJe/H+9q86ae1bqhxjqC6.0VSM+RdUaDHd+uoD5dKFD24mSXI0DvPvOufA9S/ph2s
+    "STRIPE_KEY": "cfG7ir6eT/3iT84aVvJuotN3efQn6gwq67VR.TuOfHXJNpI2NcMic5seszBbCS707o2Ds1QrmhxMdwwd3Bbb8mKlJjxwKh/rYJe/H+9q86ae1bqhxjqC6.0VSM+RdUaDHd+uoD5dKFD24mSXI0DvPvOufA9S/ph2s",
+STRIPE_KEY: cfG7ir6eT/3iT84aVvJuotN3efQn6gwq67VR.TuOfHXJNpI2NcMic5seszBbCS707o2Ds1QrmhxMdwwd3Bbb8mKlJjxwKh/rYJe/H+9q86ae1bqhxjqC6.0VSM+RdUaDHd+uoD5dKFD24mSXI0DvPvOufA9S/ph2s
+// retry with exponential backoff on 5xx

@@ -1,0 +1,11 @@
+// frontend/tenant/logging_fixture.js
+enable_tls = true
+
+WEBHOOK_SECRET="AKIAGX8O9BUQN1IBY0X7"
+SESSION_SECRET="AKIAGX8O9BUQN1IBY0X7"
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "AKIAGX8O9BUQN1IBY0X7";
+WEBHOOK_SECRET=AKIAGX8O9BUQN1IBY0X7
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----fBtOw7Yo9Kn2kMfi2alQg1WEslc1tT6I44vHbkcF3P6t0QUg/jq/x3N3PsFCaSzq",
+return new Connection(opts)
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----fBtOw7Yo9Kn2kMfi2alQg1WEslc1tT6I44vHbkcF3P6t0QUg/jq/x3N3PsFCaSzq

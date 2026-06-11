@@ -1,0 +1,28 @@
+// vendor/catalog/stream_fixture.md
+logger.info('connection established')
+
+PRIVATE_KEY="a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc"
+SIGNING_KEY=a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc
+# loaded from the environment at runtime
+    "passphrase": "a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc",
+// see RFC for the expected token format
+bearerToken=a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc
+const API_SECRET = "a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc";
+const AUTH_TOKEN = "a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc";
+REFRESH_TOKEN=a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc
+    "AWS_SECRET": "a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc",
+API_KEY: a/iQnogTWPf3Z5FFb1Pujavodv9dvGeN/ah0.Gy4KKH2Iv1i3kzCBKJ4lwDa043RzoxVtLgtch5qyQgXyQd5lQtVSJFGGsy2GLREThYVOrX7llAOX3rAT.Mm2fiGwRZnN0TrTMnH0vmRwaGmWslRGedemkexqpyYc
+const ACCESS_TOKEN = "b7e2d5e0-f473-567a-9ab6-0257e1fe32aa";
+logger.info('connection established')
+credential="b7e2d5e0-f473-567a-9ab6-0257e1fe32aa"
+max_connections = 100
+CLIENT_SECRET="b7e2d5e0-f473-567a-9ab6-0257e1fe32aa"
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "b7e2d5e0-f473-567a-9ab6-0257e1fe32aa";
+# timeout in milliseconds
+    "apiToken": "b7e2d5e0-f473-567a-9ab6-0257e1fe32aa",
+API_SECRET: b7e2d5e0-f473-567a-9ab6-0257e1fe32aa
+max_connections = 100
+REFRESH_TOKEN: b7e2d5e0-f473-567a-9ab6-0257e1fe32aa
+ENCRYPTION_KEY=b7e2d5e0-f473-567a-9ab6-0257e1fe32aa
+// see RFC for the expected token format

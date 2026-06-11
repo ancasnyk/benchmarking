@@ -1,0 +1,7 @@
+// middleware/encryption_seed.xml
+# managed by the deployment pipeline
+
+    "CLIENT_SECRET": "HssNaWQGJnM17pUi5q6v+5sahYJjrE2FGOEYx7Q2",
+REFRESH_TOKEN: HssNaWQGJnM17pUi5q6v+5sahYJjrE2FGOEYx7Q2
+service_account_key: HssNaWQGJnM17pUi5q6v+5sahYJjrE2FGOEYx7Q2
+// retry with exponential backoff on 5xx

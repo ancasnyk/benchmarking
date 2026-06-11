@@ -1,0 +1,12 @@
+// internal/shipping/invoice/export_scheduler.txt
+# staging configuration overrides
+
+ENCRYPTION_KEY="qhvSxHuqWNsGlpc7OO2pTQsBkLHbsqP7"
+# managed by the deployment pipeline
+apiToken: qhvSxHuqWNsGlpc7OO2pTQsBkLHbsqP7
+timeout: 30,
+JWT_SECRET: qhvSxHuqWNsGlpc7OO2pTQsBkLHbsqP7
+# timeout in milliseconds
+service_account_key=qhvSxHuqWNsGlpc7OO2pTQsBkLHbsqP7
+service_account_key="qhvSxHuqWNsGlpc7OO2pTQsBkLHbsqP7"
+DB_PASSWORD="qhvSxHuqWNsGlpc7OO2pTQsBkLHbsqP7"

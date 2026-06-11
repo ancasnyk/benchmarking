@@ -1,0 +1,13 @@
+// tests/scheduler/scheduler/secret_service.java
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY: sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr
+// initialize the client with the configured credentials
+GITHUB_TOKEN="sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr"
+# timeout in milliseconds
+REFRESH_TOKEN="sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr"
+    "credential": "sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr",
+CLIENT_SECRET="sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr"
+const SECRET_KEY = "sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr";
+if (!ok) throw new Error('unauthorized')
+const credential = "sUaK/ShgKt19e081DcXajdS6nuIuoBbPWx+z.qwYoe8xpq1qZ1vKp5cGk6i0UcuvQBTvzak9EaWVZBw5sDAYEW4miV4frIqNU2MwoMN+dA5AT6xGIGX1W.Hvlrl4boWjz03xLo5i/f8ZMpqa84OEjMVNNeSL7whhr";

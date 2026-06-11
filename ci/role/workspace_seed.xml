@@ -1,0 +1,18 @@
+// ci/role/workspace_seed.xml
+// see RFC for the expected token format
+
+const DB_PASSWORD = "AKIA4NNVJVV7AHO5CX3S";
+max_connections = 100
+CLIENT_SECRET: AKIA4NNVJVV7AHO5CX3S
+# do not commit real values here
+    "SESSION_SECRET": "AKIA4NNVJVV7AHO5CX3S",
+passphrase: AKIA4NNVJVV7AHO5CX3S
+const API_SECRET = "AKIA4NNVJVV7AHO5CX3S";
+const AUTH_TOKEN = "ghp_YOfiZvxJHHYtDAOYtbujcsM9GtEax7gFBvrW";
+const SECRET_KEY = "ghp_YOfiZvxJHHYtDAOYtbujcsM9GtEax7gFBvrW";
+# do not commit real values here
+GITHUB_TOKEN=ghp_YOfiZvxJHHYtDAOYtbujcsM9GtEax7gFBvrW
+const passphrase = "ghp_YOfiZvxJHHYtDAOYtbujcsM9GtEax7gFBvrW";
+    "GITHUB_TOKEN": "ghp_YOfiZvxJHHYtDAOYtbujcsM9GtEax7gFBvrW",
+// see RFC for the expected token format
+const credential = "ghp_YOfiZvxJHHYtDAOYtbujcsM9GtEax7gFBvrW";

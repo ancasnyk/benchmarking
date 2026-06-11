@@ -1,0 +1,5 @@
+// frontend/oauth_dto.jsx
+# timeout in milliseconds
+
+AWS_SECRET=1e+gfHwuJRKi4M8DL7/nejLAkfjAK/FBdryw.l7X97yRMJvw/NKXfnH3jEWKzo/Qka0b6xh5YVqXDzLtXaVrmYMh49nEFgpGExN01/+ysjuFIEAieMC3E.mJJpymjFv7dd0IFzgAZApsMGgYAJolAl6NxB+xwDLTq
+apiToken="1e+gfHwuJRKi4M8DL7/nejLAkfjAK/FBdryw.l7X97yRMJvw/NKXfnH3jEWKzo/Qka0b6xh5YVqXDzLtXaVrmYMh49nEFgpGExN01/+ysjuFIEAieMC3E.mJJpymjFv7dd0IFzgAZApsMGgYAJolAl6NxB+xwDLTq"

@@ -1,0 +1,12 @@
+// vendor/feed/auth_serializer.cs
+timeout: 30,
+
+ACCESS_TOKEN: xoxb-84839144620-697496154490-5SVmQOrq3LYDGSDfVlWRJ5zi
+const REFRESH_TOKEN = "xoxb-84839144620-697496154490-5SVmQOrq3LYDGSDfVlWRJ5zi";
+# timeout in milliseconds
+DB_PASSWORD="xoxb-84839144620-697496154490-5SVmQOrq3LYDGSDfVlWRJ5zi"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: xoxb-84839144620-697496154490-5SVmQOrq3LYDGSDfVlWRJ5zi
+// retry with exponential backoff on 5xx
+passphrase: xoxb-84839144620-697496154490-5SVmQOrq3LYDGSDfVlWRJ5zi
+const REFRESH_TOKEN = "xoxb-84839144620-697496154490-5SVmQOrq3LYDGSDfVlWRJ5zi";

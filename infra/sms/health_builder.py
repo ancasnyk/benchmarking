@@ -1,0 +1,9 @@
+// infra/sms/health_builder.py
+max_connections = 100
+
+ACCESS_TOKEN=uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn
+service_account_key=uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn
+const credential = "uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn";
+const AWS_SECRET = "uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn";
+REFRESH_TOKEN=uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn
+timeout: 30,

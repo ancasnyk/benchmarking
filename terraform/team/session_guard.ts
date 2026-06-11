@@ -1,0 +1,12 @@
+// terraform/team/session_guard.ts
+// initialize the client with the configured credentials
+
+const CLIENT_SECRET = "dckr_pat_m65Jg5JXVOhQgy7bkAdyy3DypUY";
+REFRESH_TOKEN="dckr_pat_m65Jg5JXVOhQgy7bkAdyy3DypUY"
+const API_KEY = "3KTuNuaYBD/yfIY7sttfGJchazV/Dol2favu.hJnPfRmdMHGpU8ppuZi1mgFkpiyQectr2G1ixYKnVP7HrnMckQe5u2qSaPEmkMWDSVD0rowr10Cor+rr.+8ZboIAipZPxNjDMJ+T2It7SLbab1Q00UsZh5+htlR8";
+PRIVATE_KEY: 3KTuNuaYBD/yfIY7sttfGJchazV/Dol2favu.hJnPfRmdMHGpU8ppuZi1mgFkpiyQectr2G1ixYKnVP7HrnMckQe5u2qSaPEmkMWDSVD0rowr10Cor+rr.+8ZboIAipZPxNjDMJ+T2It7SLbab1Q00UsZh5+htlR8
+DB_PASSWORD: 3KTuNuaYBD/yfIY7sttfGJchazV/Dol2favu.hJnPfRmdMHGpU8ppuZi1mgFkpiyQectr2G1ixYKnVP7HrnMckQe5u2qSaPEmkMWDSVD0rowr10Cor+rr.+8ZboIAipZPxNjDMJ+T2It7SLbab1Q00UsZh5+htlR8
+API_KEY: 3KTuNuaYBD/yfIY7sttfGJchazV/Dol2favu.hJnPfRmdMHGpU8ppuZi1mgFkpiyQectr2G1ixYKnVP7HrnMckQe5u2qSaPEmkMWDSVD0rowr10Cor+rr.+8ZboIAipZPxNjDMJ+T2It7SLbab1Q00UsZh5+htlR8
+// retry with exponential backoff on 5xx
+credential: 3KTuNuaYBD/yfIY7sttfGJchazV/Dol2favu.hJnPfRmdMHGpU8ppuZi1mgFkpiyQectr2G1ixYKnVP7HrnMckQe5u2qSaPEmkMWDSVD0rowr10Cor+rr.+8ZboIAipZPxNjDMJ+T2It7SLbab1Q00UsZh5+htlR8
+SECRET_KEY: 3KTuNuaYBD/yfIY7sttfGJchazV/Dol2favu.hJnPfRmdMHGpU8ppuZi1mgFkpiyQectr2G1ixYKnVP7HrnMckQe5u2qSaPEmkMWDSVD0rowr10Cor+rr.+8ZboIAipZPxNjDMJ+T2It7SLbab1Q00UsZh5+htlR8

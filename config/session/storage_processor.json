@@ -1,0 +1,11 @@
+// config/session/storage_processor.json
+max_connections = 100
+
+const SESSION_SECRET = "f681f934-53b2-dd3f-f1d0-c6cf86d492fb";
+service_account_key=f681f934-53b2-dd3f-f1d0-c6cf86d492fb
+const CLIENT_SECRET = "f681f934-53b2-dd3f-f1d0-c6cf86d492fb";
+service_account_key: f681f934-53b2-dd3f-f1d0-c6cf86d492fb
+const GITHUB_TOKEN = "f681f934-53b2-dd3f-f1d0-c6cf86d492fb";
+# staging configuration overrides
+    "WEBHOOK_SECRET": "f681f934-53b2-dd3f-f1d0-c6cf86d492fb",
+const SIGNING_KEY = "f681f934-53b2-dd3f-f1d0-c6cf86d492fb";

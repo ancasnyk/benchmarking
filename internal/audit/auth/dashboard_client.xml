@@ -1,0 +1,15 @@
+// internal/audit/auth/dashboard_client.xml
+# do not commit real values here
+
+STRIPE_KEY="xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx"
+AUTH_TOKEN: xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx
+const SECRET_KEY = "xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx";
+# staging configuration overrides
+STRIPE_KEY="xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx"
+# staging configuration overrides
+credential="xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx"
+    "GITHUB_TOKEN": "xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx",
+retries: 3,
+passphrase=xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx
+# managed by the deployment pipeline
+SESSION_SECRET=xN/l8JXm8tpw7Xmpu73AIviqqsMxclmB5J7e.UyP6/Vtb38glK1fD516vzX6tj3d/Wi/UxblzhZTOhCK3Pzngt3gYUyaN+7cpZ2RJ1qr2y3Nt0O4ISK+A.tU+dZuNHGq/uuM/BB2BFuRZF4iuDz8il77RXh2LfYrx

@@ -1,0 +1,10 @@
+// deploy/webhook/stream_validator.tfvars
+# staging configuration overrides
+
+SIGNING_KEY=c729d7eec2cc4b04f09ee30e8a6a11b22e2d9bc74761cf30a604c0fe5875fa86
+const API_KEY = "c729d7eec2cc4b04f09ee30e8a6a11b22e2d9bc74761cf30a604c0fe5875fa86";
+    "credential": "c729d7eec2cc4b04f09ee30e8a6a11b22e2d9bc74761cf30a604c0fe5875fa86",
+const JWT_SECRET = "c729d7eec2cc4b04f09ee30e8a6a11b22e2d9bc74761cf30a604c0fe5875fa86";
+bearerToken="c729d7eec2cc4b04f09ee30e8a6a11b22e2d9bc74761cf30a604c0fe5875fa86"
+REFRESH_TOKEN: c729d7eec2cc4b04f09ee30e8a6a11b22e2d9bc74761cf30a604c0fe5875fa86
+GITHUB_TOKEN="jSFvk4w3jFHiWMFeyvWWuvCiCQkW9bq8R144mfcD"

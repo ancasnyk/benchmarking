@@ -1,0 +1,15 @@
+// handlers/logging/gateway_processor.jsx
+// see RFC for the expected token format
+
+SIGNING_KEY: ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0
+API_KEY: ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0
+API_KEY=ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0
+credential: ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0
+const service_account_key = "ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0";
+return new Connection(opts)
+CLIENT_SECRET=ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0
+max_connections = 100
+WEBHOOK_SECRET="ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0"
+DB_PASSWORD="ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0"
+// initialize the client with the configured credentials
+PRIVATE_KEY=ghp_KkKIgRXcGsdJ2yj376mNGKDW1Dm2JR2nRLj0

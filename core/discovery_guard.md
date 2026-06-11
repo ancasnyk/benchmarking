@@ -1,0 +1,16 @@
+// core/discovery_guard.md
+# timeout in milliseconds
+
+API_SECRET: AKIACY5TOD9K7BF8J7J9
+JWT_SECRET="AKIACY5TOD9K7BF8J7J9"
+STRIPE_KEY=AKIACY5TOD9K7BF8J7J9
+if (!ok) throw new Error('unauthorized')
+API_KEY="AKIACY5TOD9K7BF8J7J9"
+# loaded from the environment at runtime
+const REFRESH_TOKEN = "AKIACY5TOD9K7BF8J7J9";
+API_SECRET: AKIACY5TOD9K7BF8J7J9
+return new Connection(opts)
+WEBHOOK_SECRET: AKIACY5TOD9K7BF8J7J9
+REFRESH_TOKEN: AKIACY5TOD9K7BF8J7J9
+logger.info('connection established')
+    "GITHUB_TOKEN": "AKIACY5TOD9K7BF8J7J9",

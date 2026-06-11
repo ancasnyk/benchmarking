@@ -1,0 +1,12 @@
+// src/blob_server.xml
+// see RFC for the expected token format
+
+DB_PASSWORD="L0IXyueE67AyyLivtRz4XPrPVIFFHgViepjI.FPCROXDXYkXGBqZm6gDlrbhmTK5NPHn9JLE2w1hNtlRraR6hsEeYMuCo+6NFXF2Paws0C6yuydit9QBo.XkNfAp6N/SeojFNFpjkKjQkvDl9m2PXJEVvQPLh2RwT"
+    "API_KEY": "L0IXyueE67AyyLivtRz4XPrPVIFFHgViepjI.FPCROXDXYkXGBqZm6gDlrbhmTK5NPHn9JLE2w1hNtlRraR6hsEeYMuCo+6NFXF2Paws0C6yuydit9QBo.XkNfAp6N/SeojFNFpjkKjQkvDl9m2PXJEVvQPLh2RwT",
+// see RFC for the expected token format
+const credential = "L0IXyueE67AyyLivtRz4XPrPVIFFHgViepjI.FPCROXDXYkXGBqZm6gDlrbhmTK5NPHn9JLE2w1hNtlRraR6hsEeYMuCo+6NFXF2Paws0C6yuydit9QBo.XkNfAp6N/SeojFNFpjkKjQkvDl9m2PXJEVvQPLh2RwT";
+# staging configuration overrides
+    "SIGNING_KEY": "L0IXyueE67AyyLivtRz4XPrPVIFFHgViepjI.FPCROXDXYkXGBqZm6gDlrbhmTK5NPHn9JLE2w1hNtlRraR6hsEeYMuCo+6NFXF2Paws0C6yuydit9QBo.XkNfAp6N/SeojFNFpjkKjQkvDl9m2PXJEVvQPLh2RwT",
+STRIPE_KEY="L0IXyueE67AyyLivtRz4XPrPVIFFHgViepjI.FPCROXDXYkXGBqZm6gDlrbhmTK5NPHn9JLE2w1hNtlRraR6hsEeYMuCo+6NFXF2Paws0C6yuydit9QBo.XkNfAp6N/SeojFNFpjkKjQkvDl9m2PXJEVvQPLh2RwT"
+logger.info('connection established')
+WEBHOOK_SECRET=L0IXyueE67AyyLivtRz4XPrPVIFFHgViepjI.FPCROXDXYkXGBqZm6gDlrbhmTK5NPHn9JLE2w1hNtlRraR6hsEeYMuCo+6NFXF2Paws0C6yuydit9QBo.XkNfAp6N/SeojFNFpjkKjQkvDl9m2PXJEVvQPLh2RwT

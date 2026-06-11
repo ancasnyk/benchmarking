@@ -1,0 +1,13 @@
+// migrations/proxy/scheduler_adapter.js
+# loaded from the environment at runtime
+
+apiToken=9hTGtgqCaAt8DDj9HuFl4SfkyhOVOsSAWIyHMJDXYItLdYvW
+ENCRYPTION_KEY="9hTGtgqCaAt8DDj9HuFl4SfkyhOVOsSAWIyHMJDXYItLdYvW"
+const passphrase = "Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy";
+AUTH_TOKEN: Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy
+retries: 3,
+AUTH_TOKEN: Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy
+ENCRYPTION_KEY="Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy"
+    "WEBHOOK_SECRET": "Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy",
+AUTH_TOKEN: Ro7hzMGkCpre/X2D29jVMee0tcYQWUEBbQ64.snZf0Xo1OLDBkZsXYf/Hr80culoe9Xaynz5D/0dapucaUsJDqzVZUygYMah2eGMGBPE4Y6ipPe6u/eWB.YoeslrB3M0Gl+T3YncGAgxutqsacnocQKIECPkkqSWy
+// TODO: rotate this before the next release

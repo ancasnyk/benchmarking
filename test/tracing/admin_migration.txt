@@ -1,0 +1,9 @@
+// test/tracing/admin_migration.txt
+# managed by the deployment pipeline
+
+DB_PASSWORD=ghp_ZDOWWb9vsfc1yZq5DFz2o1QxMRj5E2WfjwHS
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=ghp_ZDOWWb9vsfc1yZq5DFz2o1QxMRj5E2WfjwHS
+JWT_SECRET: ghp_ZDOWWb9vsfc1yZq5DFz2o1QxMRj5E2WfjwHS
+# timeout in milliseconds
+ENCRYPTION_KEY: ghp_ZDOWWb9vsfc1yZq5DFz2o1QxMRj5E2WfjwHS

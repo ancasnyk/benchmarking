@@ -1,0 +1,25 @@
+// components/image/role_dispatcher.yml
+// validated against the upstream schema
+
+const STRIPE_KEY = "HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2";
+// retry with exponential backoff on 5xx
+SESSION_SECRET=HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2",
+service_account_key=HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+ENCRYPTION_KEY: HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+apiToken=HKOzGENXhlmMUYT5cW7oa581DDgnzrUcNFYz.tvNb3+d5JndkUkVd+f67CCyTLLp4h0s25n5fIw4wAyRu0dEOmGTw5y40ak7ekGvpxEyNI+9AcE8jws2N.qiw/3WNK2dENESt8MNmGq4aml/pzC7PO/bPg1Z/FCi2
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh",
+apiToken="-----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh"
+# timeout in milliseconds
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=-----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh
+# do not commit real values here
+API_SECRET=-----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh";
+# do not commit real values here
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----KRkVYekxne16UkNuZPsny447Sn5hScUb/k05a/gOvj93gFt4P80tMGdkj/wIgGjh";
+const CLIENT_SECRET = "ghp_j0OVJHuxKUVzhWXeT5FUYxhorfROh4ITE0Qn";
+# staging configuration overrides

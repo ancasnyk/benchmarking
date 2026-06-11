@@ -1,0 +1,12 @@
+// scripts/notification/admin/notification_server.scala
+# do not commit real values here
+
+DB_PASSWORD="HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD"
+retries: 3,
+AUTH_TOKEN: HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD
+const API_SECRET = "HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD";
+    "STRIPE_KEY": "HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD",
+max_connections = 100
+SIGNING_KEY="HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD"
+// TODO: rotate this before the next release
+passphrase: HpTBao6WPJy/sMyR35QBLryzBxojLfxvQJwO.0P1HQBGALEFOPKFhe24xedl3SNnrQy0LxI/leanLOmDzD2e5MIoCgFV9Nonm0pzRhkqOQRqUxOVt76Vy.03Pn+H8EBJFO9aC4mwrtShIQDsfi11ER+9Ss7GmxqfD

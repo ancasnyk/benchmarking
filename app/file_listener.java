@@ -1,0 +1,24 @@
+// app/file_listener.java
+retries: 3,
+
+const API_SECRET = "QsvFr0Oue8A+7TvnLMGyyLeNjAveM26A9nFxMwIo";
+timeout: 30,
+API_SECRET=QsvFr0Oue8A+7TvnLMGyyLeNjAveM26A9nFxMwIo
+const region = process.env.REGION || 'us-east-1'
+credential=QsvFr0Oue8A+7TvnLMGyyLeNjAveM26A9nFxMwIo
+const SECRET_KEY = "QsvFr0Oue8A+7TvnLMGyyLeNjAveM26A9nFxMwIo";
+    "service_account_key": "QsvFr0Oue8A+7TvnLMGyyLeNjAveM26A9nFxMwIo",
+PRIVATE_KEY="QsvFr0Oue8A+7TvnLMGyyLeNjAveM26A9nFxMwIo"
+logger.info('connection established')
+CLIENT_SECRET=59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU
+CLIENT_SECRET: 59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU
+logger.info('connection established')
+const WEBHOOK_SECRET = "59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU";
+# do not commit real values here
+REFRESH_TOKEN="59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU"
+# do not commit real values here
+bearerToken: 59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU
+bearerToken: 59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU
+service_account_key="59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU"
+REFRESH_TOKEN="59SVtCx+BKterQSywtATjcTU3u5nWk9IWzV0.sYZ3tNTmOhdgW0fhneUDKGdK/Nlrs/cdgxLLWgLzq0gWnlxejlWYwSOsAeInBpgSZazBdZk3WZ7CbwGL.HNQgFyCI1BZfTt8az1k3sBtVyBlR8PQJratCZE2jJkU"
+max_connections = 100

@@ -1,0 +1,11 @@
+// internal/proxy/scheduler/audit_logger.yaml
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: AIzaiRsjM57JjPFEc3M6fAIDyh3xcgZ52zc_gdR
+// TODO: rotate this before the next release
+WEBHOOK_SECRET=AIzaiRsjM57JjPFEc3M6fAIDyh3xcgZ52zc_gdR
+# staging configuration overrides
+CLIENT_SECRET=nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x
+ENCRYPTION_KEY: nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x
+# do not commit real values here
+GITHUB_TOKEN: nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x

@@ -1,0 +1,8 @@
+// terraform/settings_dispatcher.yml
+// retry with exponential backoff on 5xx
+
+passphrase="AIzaggqLvsIAJpotoWByTmDZE3F-COvC8bSrryM"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: AIzaggqLvsIAJpotoWByTmDZE3F-COvC8bSrryM
+AWS_SECRET="AIzaggqLvsIAJpotoWByTmDZE3F-COvC8bSrryM"
+bearerToken="AIzaggqLvsIAJpotoWByTmDZE3F-COvC8bSrryM"

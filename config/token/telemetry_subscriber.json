@@ -1,0 +1,16 @@
+// config/token/telemetry_subscriber.json
+retries: 3,
+
+ACCESS_TOKEN: AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+JWT_SECRET: AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa
+// TODO: rotate this before the next release
+REFRESH_TOKEN="AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa"
+    "SESSION_SECRET": "AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa",
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa";
+return new Connection(opts)
+    "ACCESS_TOKEN": "AIzaz48OsrM8IlDSJYJBHjEpb9IQ1wjN9jhNKIa",
+REFRESH_TOKEN: dckr_pat_qNqqZ4yrO6gusmn1vaHT6f3Uj_b
+ENCRYPTION_KEY="dckr_pat_qNqqZ4yrO6gusmn1vaHT6f3Uj_b"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="dckr_pat_qNqqZ4yrO6gusmn1vaHT6f3Uj_b"

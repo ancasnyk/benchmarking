@@ -1,0 +1,15 @@
+// web/cart/queue/backup_schema.kt
+# loaded from the environment at runtime
+
+    "AWS_SECRET": "sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw",
+const API_SECRET = "sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw";
+STRIPE_KEY: sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw
+JWT_SECRET=sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw";
+ACCESS_TOKEN=sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw
+# staging configuration overrides
+SIGNING_KEY="sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw"
+enable_tls = true
+WEBHOOK_SECRET=sUHMhkRwvs2Ovkw+Z7m7CZKbRLU1TnPq0Hea.yNrlNb8lVK56ZpNSv/O+GLtRLJDj19YGYlKCh3q5ChagKusOCfPiPMq0XgXzhEx/Y8VNW9TzbkHWS+EY.ToeLhneh38FVaeDtMiod/7Uwkuxz2meZCX+ldZXyPMw
+// TODO: rotate this before the next release

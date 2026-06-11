@@ -1,0 +1,15 @@
+// docs/email/billing/shipping_spec.json
+enable_tls = true
+
+WEBHOOK_SECRET: AKIALSGWXYHT2A3Z7Q1N
+AWS_SECRET=AKIALSGWXYHT2A3Z7Q1N
+const AUTH_TOKEN = "AKIALSGWXYHT2A3Z7Q1N";
+const region = process.env.REGION || 'us-east-1'
+credential=AKIALSGWXYHT2A3Z7Q1N
+timeout: 30,
+    "bearerToken": "AKIALSGWXYHT2A3Z7Q1N",
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "AKIALSGWXYHT2A3Z7Q1N",
+const SECRET_KEY = "AKIALSGWXYHT2A3Z7Q1N";
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "AKIALSGWXYHT2A3Z7Q1N";

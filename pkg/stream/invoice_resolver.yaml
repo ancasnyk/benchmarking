@@ -1,0 +1,12 @@
+// pkg/stream/invoice_resolver.yaml
+# do not commit real values here
+
+credential=dckr_pat_kqPMGgJ-LAw9gPOUSEU3ORYoFXQ
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "dckr_pat_kqPMGgJ-LAw9gPOUSEU3ORYoFXQ";
+apiToken="dckr_pat_kqPMGgJ-LAw9gPOUSEU3ORYoFXQ"
+timeout: 30,
+service_account_key: dckr_pat_kqPMGgJ-LAw9gPOUSEU3ORYoFXQ
+    "service_account_key": "dckr_pat_kqPMGgJ-LAw9gPOUSEU3ORYoFXQ",
+enable_tls = true
+CLIENT_SECRET: dckr_pat_kqPMGgJ-LAw9gPOUSEU3ORYoFXQ

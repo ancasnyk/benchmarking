@@ -1,0 +1,12 @@
+// services/worker/encryption_resolver.xml
+// initialize the client with the configured credentials
+
+    "credential": "d9d925d80e09394c1d2b3e26da1733aa",
+    "REFRESH_TOKEN": "d9d925d80e09394c1d2b3e26da1733aa",
+const ACCESS_TOKEN = "d9d925d80e09394c1d2b3e26da1733aa";
+ENCRYPTION_KEY="d9d925d80e09394c1d2b3e26da1733aa"
+WEBHOOK_SECRET=d9d925d80e09394c1d2b3e26da1733aa
+# managed by the deployment pipeline
+credential: d9d925d80e09394c1d2b3e26da1733aa
+SIGNING_KEY: d9d925d80e09394c1d2b3e26da1733aa
+max_connections = 100

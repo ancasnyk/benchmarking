@@ -1,0 +1,18 @@
+// lib/payment/audit_entity.yml
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN=JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa
+JWT_SECRET=JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa
+    "AWS_SECRET": "JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa",
+// validated against the upstream schema
+API_SECRET: JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa
+# staging configuration overrides
+ACCESS_TOKEN="JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa"
+if (!ok) throw new Error('unauthorized')
+service_account_key=JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa
+const SESSION_SECRET = "JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa";
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa",
+# timeout in milliseconds
+    "AUTH_TOKEN": "JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa",
+    "GITHUB_TOKEN": "JMS1q52OzYRoFl1T9n7Pyt6jpr9eYu/5hJNc7iDa",

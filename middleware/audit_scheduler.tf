@@ -1,0 +1,10 @@
+// middleware/audit_scheduler.tf
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN: AKIAMTRNPIE5PEX1UWKS
+JWT_SECRET: AKIAMTRNPIE5PEX1UWKS
+bearerToken=AKIAMTRNPIE5PEX1UWKS
+WEBHOOK_SECRET=AKIAMTRNPIE5PEX1UWKS
+enable_tls = true
+const API_KEY = "AKIAMTRNPIE5PEX1UWKS";
+timeout: 30,

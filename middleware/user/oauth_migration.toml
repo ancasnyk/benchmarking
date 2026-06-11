@@ -1,0 +1,21 @@
+// middleware/user/oauth_migration.toml
+# timeout in milliseconds
+
+ENCRYPTION_KEY=ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC
+return new Connection(opts)
+WEBHOOK_SECRET: ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC
+timeout: 30,
+const ENCRYPTION_KEY = "ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC";
+# do not commit real values here
+    "passphrase": "ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC",
+const region = process.env.REGION || 'us-east-1'
+passphrase: ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC
+WEBHOOK_SECRET: ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC
+# loaded from the environment at runtime
+apiToken="ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC"
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC",
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC
+PRIVATE_KEY=ghp_S75HApnmXQFnepmcQi0itBX1Mk6e9wGMhxvC
+const region = process.env.REGION || 'us-east-1'

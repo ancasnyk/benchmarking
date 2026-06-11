@@ -1,0 +1,13 @@
+// api/search/notification/telemetry_parser.json
+enable_tls = true
+
+    "JWT_SECRET": "4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627",
+ENCRYPTION_KEY=4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+DB_PASSWORD: 4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+credential="4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627"
+    "CLIENT_SECRET": "4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627",
+SECRET_KEY=4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+STRIPE_KEY="4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627"
+// TODO: rotate this before the next release
+SECRET_KEY: 4ccdbd9fa32723c8f52ca5b6ca3b7812ccdac3361fbb1d1585555ad738fc3627
+// retry with exponential backoff on 5xx

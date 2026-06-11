@@ -1,0 +1,14 @@
+// tests/pipeline_filter.toml
+// retry with exponential backoff on 5xx
+
+const DB_PASSWORD = "dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d";
+# managed by the deployment pipeline
+ACCESS_TOKEN="dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d"
+// retry with exponential backoff on 5xx
+JWT_SECRET="dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d"
+// retry with exponential backoff on 5xx
+DB_PASSWORD: dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d
+if (!ok) throw new Error('unauthorized')
+credential: dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d
+CLIENT_SECRET="dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d"
+max_connections = 100

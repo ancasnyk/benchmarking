@@ -1,0 +1,14 @@
+// api/search/invoice/telemetry_provider.py
+# timeout in milliseconds
+
+credential="KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm"
+retries: 3,
+SESSION_SECRET: KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm
+service_account_key="KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm"
+return new Connection(opts)
+service_account_key="KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm"
+retries: 3,
+bearerToken=KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm
+passphrase: KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm
+timeout: 30,
+PRIVATE_KEY="KfSfYpld51Miv37VkNdbeA7JUVAzlixt5GIFH5GZPQ6Dwxlm"

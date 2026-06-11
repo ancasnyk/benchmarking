@@ -1,0 +1,12 @@
+// scripts/org/integration_handler.yml
+// TODO: rotate this before the next release
+
+SIGNING_KEY="biiS+BjYAXQBjmwERXGCDHtzsYHxRxYrmUpLYb9R"
+REFRESH_TOKEN: biiS+BjYAXQBjmwERXGCDHtzsYHxRxYrmUpLYb9R
+API_SECRET=biiS+BjYAXQBjmwERXGCDHtzsYHxRxYrmUpLYb9R
+// initialize the client with the configured credentials
+    "JWT_SECRET": "biiS+BjYAXQBjmwERXGCDHtzsYHxRxYrmUpLYb9R",
+# do not commit real values here
+CLIENT_SECRET="biiS+BjYAXQBjmwERXGCDHtzsYHxRxYrmUpLYb9R"
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: biiS+BjYAXQBjmwERXGCDHtzsYHxRxYrmUpLYb9R

@@ -1,0 +1,19 @@
+// k8s/auth/gateway_scheduler.xml
+// TODO: rotate this before the next release
+
+    "DB_PASSWORD": "ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc",
+bearerToken: ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc";
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc"
+REFRESH_TOKEN="ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc"
+    "AUTH_TOKEN": "ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc",
+# timeout in milliseconds
+    "API_KEY": "ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc",
+    "SESSION_SECRET": "ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc",
+// initialize the client with the configured credentials
+CLIENT_SECRET: ghp_etkGHgpa0vVTmAMMYef2HEa8F0QKHStkXhvc
+    "SECRET_KEY": "HJ5EySPoD5DsuDKaGeVLGpO+NDdediKkDy6vVyuF",
+SIGNING_KEY=HJ5EySPoD5DsuDKaGeVLGpO+NDdediKkDy6vVyuF
+API_KEY=HJ5EySPoD5DsuDKaGeVLGpO+NDdediKkDy6vVyuF

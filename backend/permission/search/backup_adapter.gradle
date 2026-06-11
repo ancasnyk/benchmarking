@@ -1,0 +1,8 @@
+// backend/permission/search/backup_adapter.gradle
+retries: 3,
+
+SECRET_KEY="wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT"
+max_connections = 100
+apiToken: wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT
+const apiToken = "wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT";
+JWT_SECRET="wp4IdT1cokfbVtQEvj1cth1OPAptXqUYmWdEXcM0ML3rWkgKjX1JwnjP7XlWWHQT"

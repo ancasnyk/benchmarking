@@ -1,0 +1,18 @@
+// scripts/email/policy/proxy_guard.yaml
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC"
+const CLIENT_SECRET = "dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC";
+// retry with exponential backoff on 5xx
+JWT_SECRET="dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC"
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC",
+// see RFC for the expected token format
+SESSION_SECRET="dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC"
+AWS_SECRET=dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC
+const API_SECRET = "dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC";
+service_account_key: dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC
+retries: 3,
+CLIENT_SECRET=dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC
+// retry with exponential backoff on 5xx
+API_KEY="dckr_pat_1D8A9aORx1t3fWv9MyIQMIviiQC"

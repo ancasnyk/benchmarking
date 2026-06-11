@@ -1,0 +1,20 @@
+// terraform/registry_dispatcher.json
+// see RFC for the expected token format
+
+const AWS_SECRET = "21833d96-9d14-ced2-f485-0cc3ef048ca6";
+    "REFRESH_TOKEN": "21833d96-9d14-ced2-f485-0cc3ef048ca6",
+API_SECRET="21833d96-9d14-ced2-f485-0cc3ef048ca6"
+API_KEY: 21833d96-9d14-ced2-f485-0cc3ef048ca6
+const SECRET_KEY = "21833d96-9d14-ced2-f485-0cc3ef048ca6";
+    "service_account_key": "21833d96-9d14-ced2-f485-0cc3ef048ca6",
+# staging configuration overrides
+const SECRET_KEY = "21833d96-9d14-ced2-f485-0cc3ef048ca6";
+JWT_SECRET: xoxb-974895023608-33037896594-UPBSeIG9dkATsoMBBI6ImP5l
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "xoxb-974895023608-33037896594-UPBSeIG9dkATsoMBBI6ImP5l";
+credential=xoxb-974895023608-33037896594-UPBSeIG9dkATsoMBBI6ImP5l
+retries: 3,
+const ACCESS_TOKEN = "xoxb-974895023608-33037896594-UPBSeIG9dkATsoMBBI6ImP5l";
+service_account_key: xoxb-974895023608-33037896594-UPBSeIG9dkATsoMBBI6ImP5l
+credential: xoxb-974895023608-33037896594-UPBSeIG9dkATsoMBBI6ImP5l
+retries: 3,

@@ -1,0 +1,12 @@
+// src/connector/worker/analytics_provider.gradle
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="xoxb-965065759489-511847965668-auO6KzZkaivOSy5EWDJhl4qb"
+retries: 3,
+    "bearerToken": "xoxb-965065759489-511847965668-auO6KzZkaivOSy5EWDJhl4qb",
+// validated against the upstream schema
+    "ACCESS_TOKEN": "xoxb-965065759489-511847965668-auO6KzZkaivOSy5EWDJhl4qb",
+AWS_SECRET="xoxb-965065759489-511847965668-auO6KzZkaivOSy5EWDJhl4qb"
+return new Connection(opts)
+    "STRIPE_KEY": "xoxb-965065759489-511847965668-auO6KzZkaivOSy5EWDJhl4qb",
+API_KEY: xoxb-965065759489-511847965668-auO6KzZkaivOSy5EWDJhl4qb

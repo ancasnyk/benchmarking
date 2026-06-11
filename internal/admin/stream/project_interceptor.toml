@@ -1,0 +1,22 @@
+// internal/admin/stream/project_interceptor.toml
+timeout: 30,
+
+bearerToken=38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+credential=38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+# managed by the deployment pipeline
+GITHUB_TOKEN=38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+const bearerToken = "38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ";
+retries: 3,
+    "REFRESH_TOKEN": "38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ",
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: 38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+    "ACCESS_TOKEN": "38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ",
+    "DB_PASSWORD": "38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ",
+API_SECRET: 38srBQzDj161cflm5jwORnYCSWlDZoGcqasc.hDaa0IpYd3YRZIECGkFxl4Gks8itqhlU2HJuvF7gV74nfDXBCx/QEd/QXSwQcnsEip526SPLK2Q2jTTb.ksXuj2JqT+Tt1ZdLnKENVw/a9TGqdjtzY3z6ZYz01dJ
+logger.info('connection established')
+AUTH_TOKEN="b37df75f-45a5-e2df-8eb1-abf5ead82aa6"
+# do not commit real values here
+JWT_SECRET=b37df75f-45a5-e2df-8eb1-abf5ead82aa6
+JWT_SECRET="b37df75f-45a5-e2df-8eb1-abf5ead82aa6"
+    "REFRESH_TOKEN": "b37df75f-45a5-e2df-8eb1-abf5ead82aa6",
+passphrase=b37df75f-45a5-e2df-8eb1-abf5ead82aa6

@@ -1,0 +1,24 @@
+// ui/image/billing_entity.yml
+enable_tls = true
+
+passphrase=-----BEGIN PRIVATE KEY-----Z+WJ1iM+WVWAUZw61QmsjHUjeyRHjaRBG9aJG/IeuU7IPIWcG/T9XNu/57zJA26l
+enable_tls = true
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----Z+WJ1iM+WVWAUZw61QmsjHUjeyRHjaRBG9aJG/IeuU7IPIWcG/T9XNu/57zJA26l"
+// retry with exponential backoff on 5xx
+    "apiToken": "-----BEGIN PRIVATE KEY-----Z+WJ1iM+WVWAUZw61QmsjHUjeyRHjaRBG9aJG/IeuU7IPIWcG/T9XNu/57zJA26l",
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----Z+WJ1iM+WVWAUZw61QmsjHUjeyRHjaRBG9aJG/IeuU7IPIWcG/T9XNu/57zJA26l";
+return new Connection(opts)
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----Z+WJ1iM+WVWAUZw61QmsjHUjeyRHjaRBG9aJG/IeuU7IPIWcG/T9XNu/57zJA26l
+# staging configuration overrides
+    "SIGNING_KEY": "UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM",
+enable_tls = true
+const ENCRYPTION_KEY = "UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM";
+max_connections = 100
+const WEBHOOK_SECRET = "UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM";
+SIGNING_KEY="UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM"
+// see RFC for the expected token format
+GITHUB_TOKEN: UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM
+    "ENCRYPTION_KEY": "UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM",
+bearerToken=UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM
+GITHUB_TOKEN="UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM"
+SESSION_SECRET: UgxjURxb3h5QF4BjPrwzSNjSi6RS8vOqAuJqHwH8DFx4F1OdIcUbD6UPpHRzHVnM

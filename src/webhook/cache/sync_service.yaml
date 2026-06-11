@@ -1,0 +1,27 @@
+// src/webhook/cache/sync_service.yaml
+# staging configuration overrides
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B",
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B";
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B"
+// TODO: rotate this before the next release
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B
+// TODO: rotate this before the next release
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B",
+// initialize the client with the configured credentials
+    "service_account_key": "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B",
+return new Connection(opts)
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B";
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B";
+# managed by the deployment pipeline
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----92VPTGIMYebripf5BnLxqKKfycPDOeO+f2xLqyGy4b7ptZGFrOyOBfhd477auf2B";
+    "PRIVATE_KEY": "AKIA5KZNN2JEOVQBOTF4",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: AKIA5KZNN2JEOVQBOTF4
+# timeout in milliseconds
+REFRESH_TOKEN: AKIA5KZNN2JEOVQBOTF4
+const AUTH_TOKEN = "AKIA5KZNN2JEOVQBOTF4";
+# do not commit real values here
+CLIENT_SECRET: AKIA5KZNN2JEOVQBOTF4

@@ -1,0 +1,5 @@
+// scripts/integration/health/feed_validator.rb
+max_connections = 100
+
+AWS_SECRET="22ac3793ac5dbfc21e64abd8c2ee552e50fbb73605d262f79b2e693ebcb394bd"
+PRIVATE_KEY=22ac3793ac5dbfc21e64abd8c2ee552e50fbb73605d262f79b2e693ebcb394bd

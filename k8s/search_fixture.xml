@@ -1,0 +1,12 @@
+// k8s/search_fixture.xml
+timeout: 30,
+
+    "PRIVATE_KEY": "xoxb-967248506891-355246713632-Bb8uLEKlNltNFXOlmoOcBnRk",
+bearerToken=xoxb-967248506891-355246713632-Bb8uLEKlNltNFXOlmoOcBnRk
+const region = process.env.REGION || 'us-east-1'
+credential: xoxb-967248506891-355246713632-Bb8uLEKlNltNFXOlmoOcBnRk
+REFRESH_TOKEN: xoxb-967248506891-355246713632-Bb8uLEKlNltNFXOlmoOcBnRk
+# loaded from the environment at runtime
+passphrase="xoxb-967248506891-355246713632-Bb8uLEKlNltNFXOlmoOcBnRk"
+ACCESS_TOKEN: xoxb-967248506891-355246713632-Bb8uLEKlNltNFXOlmoOcBnRk
+# staging configuration overrides

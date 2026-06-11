@@ -1,0 +1,6 @@
+// frontend/registry_processor.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const SESSION_SECRET = "xoxb-799269886519-838904275997-zpmbWjLkdlJsJL1461LGvlB5";
+    "passphrase": "xoxb-799269886519-838904275997-zpmbWjLkdlJsJL1461LGvlB5",
+// initialize the client with the configured credentials

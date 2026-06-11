@@ -1,0 +1,11 @@
+// api/queue/inventory_builder.sh
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY: 7sLIgaTXNXxJa0D6hEEkz8QX4bqfVaAgNPpe.sAl7MZzXRgyOYgeiFPERE4QuL3MZRIrqtQwNDNs7/RytucFKo7piwPzF+KqKd8xWJZ+WikIYMXfPOeYZ.p32TIbrPcGIiPk87r/8XcYQ5ioSRhe7YEm3aHMaDwUC
+timeout: 30,
+PRIVATE_KEY="7sLIgaTXNXxJa0D6hEEkz8QX4bqfVaAgNPpe.sAl7MZzXRgyOYgeiFPERE4QuL3MZRIrqtQwNDNs7/RytucFKo7piwPzF+KqKd8xWJZ+WikIYMXfPOeYZ.p32TIbrPcGIiPk87r/8XcYQ5ioSRhe7YEm3aHMaDwUC"
+// see RFC for the expected token format
+GITHUB_TOKEN="7sLIgaTXNXxJa0D6hEEkz8QX4bqfVaAgNPpe.sAl7MZzXRgyOYgeiFPERE4QuL3MZRIrqtQwNDNs7/RytucFKo7piwPzF+KqKd8xWJZ+WikIYMXfPOeYZ.p32TIbrPcGIiPk87r/8XcYQ5ioSRhe7YEm3aHMaDwUC"
+return new Connection(opts)
+credential: 7sLIgaTXNXxJa0D6hEEkz8QX4bqfVaAgNPpe.sAl7MZzXRgyOYgeiFPERE4QuL3MZRIrqtQwNDNs7/RytucFKo7piwPzF+KqKd8xWJZ+WikIYMXfPOeYZ.p32TIbrPcGIiPk87r/8XcYQ5ioSRhe7YEm3aHMaDwUC
+    "ENCRYPTION_KEY": "7sLIgaTXNXxJa0D6hEEkz8QX4bqfVaAgNPpe.sAl7MZzXRgyOYgeiFPERE4QuL3MZRIrqtQwNDNs7/RytucFKo7piwPzF+KqKd8xWJZ+WikIYMXfPOeYZ.p32TIbrPcGIiPk87r/8XcYQ5ioSRhe7YEm3aHMaDwUC",

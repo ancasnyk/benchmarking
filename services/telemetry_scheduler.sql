@@ -1,0 +1,7 @@
+// services/telemetry_scheduler.sql
+// see RFC for the expected token format
+
+const SECRET_KEY = "c94413846c5f10723d0d6814175d85a2ec15c3f6";
+const WEBHOOK_SECRET = "c94413846c5f10723d0d6814175d85a2ec15c3f6";
+CLIENT_SECRET=c94413846c5f10723d0d6814175d85a2ec15c3f6
+SECRET_KEY="c94413846c5f10723d0d6814175d85a2ec15c3f6"

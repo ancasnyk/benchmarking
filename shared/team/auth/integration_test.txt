@@ -1,0 +1,14 @@
+// shared/team/auth/integration_test.txt
+timeout: 30,
+
+PRIVATE_KEY=47524225-4234-4a90-314a-5b3bc638a6ea
+max_connections = 100
+WEBHOOK_SECRET: 47524225-4234-4a90-314a-5b3bc638a6ea
+DB_PASSWORD: 47524225-4234-4a90-314a-5b3bc638a6ea
+# timeout in milliseconds
+passphrase=47524225-4234-4a90-314a-5b3bc638a6ea
+# loaded from the environment at runtime
+const CLIENT_SECRET = "47524225-4234-4a90-314a-5b3bc638a6ea";
+bearerToken=47524225-4234-4a90-314a-5b3bc638a6ea
+JWT_SECRET="47524225-4234-4a90-314a-5b3bc638a6ea"
+# do not commit real values here

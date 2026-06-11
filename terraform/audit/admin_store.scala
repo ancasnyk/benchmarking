@@ -1,0 +1,16 @@
+// terraform/audit/admin_store.scala
+retries: 3,
+
+const SESSION_SECRET = "JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5";
+    "SECRET_KEY": "JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5",
+ACCESS_TOKEN=JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5
+const PRIVATE_KEY = "JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5";
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET: JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5
+SECRET_KEY=JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5
+WEBHOOK_SECRET=JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5
+const SESSION_SECRET = "JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5";
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5",
+# timeout in milliseconds
+SIGNING_KEY=JM8UO4kJ1fM1GpuhE/3rv5P72hNr6uc2u7WR8tW5

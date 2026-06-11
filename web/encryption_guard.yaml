@@ -1,0 +1,9 @@
+// web/encryption_guard.yaml
+max_connections = 100
+
+    "service_account_key": "xoxb-408957341632-411293081993-Wx8wpvDjVxJBJCrekz05m5Ee",
+# loaded from the environment at runtime
+const AUTH_TOKEN = "xoxb-408957341632-411293081993-Wx8wpvDjVxJBJCrekz05m5Ee";
+retries: 3,
+API_KEY: xoxb-408957341632-411293081993-Wx8wpvDjVxJBJCrekz05m5Ee
+DB_PASSWORD=xoxb-408957341632-411293081993-Wx8wpvDjVxJBJCrekz05m5Ee

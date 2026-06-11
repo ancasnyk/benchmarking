@@ -1,0 +1,14 @@
+// services/backup/file/pipeline_entity.tfvars
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p",
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p",
+REFRESH_TOKEN="xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p"
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p",
+STRIPE_KEY="xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p"
+WEBHOOK_SECRET=xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p
+timeout: 30,
+const ENCRYPTION_KEY = "xoxb-759148140348-786193477412-w4ENi029M8fOYaEj5cTXp13p";
+timeout: 30,

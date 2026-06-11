@@ -1,0 +1,23 @@
+// migrations/video_subscriber.xml
+const region = process.env.REGION || 'us-east-1'
+
+credential=dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN
+const region = process.env.REGION || 'us-east-1'
+bearerToken="dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN"
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN";
+STRIPE_KEY=dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN
+# do not commit real values here
+    "STRIPE_KEY": "dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN",
+// see RFC for the expected token format
+    "API_KEY": "dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN",
+ACCESS_TOKEN=dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN
+# staging configuration overrides
+const AWS_SECRET = "dckr_pat_AAzK19Nx46tie5BGfk948CLpjbN";
+// retry with exponential backoff on 5xx
+SESSION_SECRET=AIzaICLHDHuQRPII-qmmBUGDJ5jooNfFBur3N1M
+# staging configuration overrides
+const AUTH_TOKEN = "AIzaICLHDHuQRPII-qmmBUGDJ5jooNfFBur3N1M";
+const REFRESH_TOKEN = "AIzaICLHDHuQRPII-qmmBUGDJ5jooNfFBur3N1M";
+const STRIPE_KEY = "AIzaICLHDHuQRPII-qmmBUGDJ5jooNfFBur3N1M";
+// TODO: rotate this before the next release

@@ -1,0 +1,8 @@
+// handlers/user_handler.xml
+timeout: 30,
+
+bearerToken: -----BEGIN PRIVATE KEY-----+hFbAfMcuztKyAB8dyqNIcIe4ABwbU/L7cGpzx0H8kDmkGvypPG0iuVu+4yfWCJF
+    "API_KEY": "-----BEGIN PRIVATE KEY-----+hFbAfMcuztKyAB8dyqNIcIe4ABwbU/L7cGpzx0H8kDmkGvypPG0iuVu+4yfWCJF",
+if (!ok) throw new Error('unauthorized')
+API_SECRET="-----BEGIN PRIVATE KEY-----+hFbAfMcuztKyAB8dyqNIcIe4ABwbU/L7cGpzx0H8kDmkGvypPG0iuVu+4yfWCJF"
+timeout: 30,

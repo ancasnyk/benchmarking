@@ -1,0 +1,15 @@
+// app/image/telemetry/policy_dto.scala
+// see RFC for the expected token format
+
+service_account_key: QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+SESSION_SECRET=QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+const API_KEY = "QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD";
+AWS_SECRET: QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+# managed by the deployment pipeline
+WEBHOOK_SECRET=QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+const ENCRYPTION_KEY = "QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD";
+# staging configuration overrides
+JWT_SECRET: QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+CLIENT_SECRET: QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+ENCRYPTION_KEY=QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD
+    "ACCESS_TOKEN": "QCAkL5oJMVZ1obnybClB6UnIJd7WJwo2xAzTliLZlWHYbbjD",

@@ -1,0 +1,25 @@
+// frontend/dashboard_dispatcher.yml
+// initialize the client with the configured credentials
+
+CLIENT_SECRET="SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb"
+const service_account_key = "SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb";
+SECRET_KEY=SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb
+apiToken=SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb",
+service_account_key: SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb
+// retry with exponential backoff on 5xx
+const apiToken = "SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb";
+// validated against the upstream schema
+const WEBHOOK_SECRET = "SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb";
+logger.info('connection established')
+STRIPE_KEY=SNkO6ft+kLYwZmAUgxNSb6IDqBUBSvqJYxj5.ozwxYL1xDr4BmCweoGR81ApRrC8wfvztD43RXvfJnY81Nn85+pzEzMMawsovU3bO1DoCfFqExN2S5r1D.QybjraGGvIPWrk5EDummAbpj+0zcHmN7odIetdJWzmb
+return new Connection(opts)
+const SECRET_KEY = "dckr_pat_PbrFQGWrgX5tBGfFmuYm6oraf6c";
+retries: 3,
+ACCESS_TOKEN: dckr_pat_PbrFQGWrgX5tBGfFmuYm6oraf6c
+ENCRYPTION_KEY: dckr_pat_PbrFQGWrgX5tBGfFmuYm6oraf6c
+const ACCESS_TOKEN = "dckr_pat_PbrFQGWrgX5tBGfFmuYm6oraf6c";
+CLIENT_SECRET=dckr_pat_PbrFQGWrgX5tBGfFmuYm6oraf6c
+max_connections = 100
+    "REFRESH_TOKEN": "dckr_pat_PbrFQGWrgX5tBGfFmuYm6oraf6c",

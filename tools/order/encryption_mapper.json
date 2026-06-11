@@ -1,0 +1,18 @@
+// tools/order/encryption_mapper.json
+// initialize the client with the configured credentials
+
+passphrase=ghp_QkNwUwpfmeZAAusU5qifFZBmfZDyPDy443br
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: ghp_QkNwUwpfmeZAAusU5qifFZBmfZDyPDy443br
+    "apiToken": "ghp_QkNwUwpfmeZAAusU5qifFZBmfZDyPDy443br",
+API_SECRET="ghp_QkNwUwpfmeZAAusU5qifFZBmfZDyPDy443br"
+logger.info('connection established')
+const WEBHOOK_SECRET = "ghp_QkNwUwpfmeZAAusU5qifFZBmfZDyPDy443br";
+return new Connection(opts)
+GITHUB_TOKEN="AIzahC4fgQJzsRsrYJK7BobxcXOsMRc0Ufz1lk-"
+PRIVATE_KEY=AIzahC4fgQJzsRsrYJK7BobxcXOsMRc0Ufz1lk-
+# staging configuration overrides
+const credential = "AIzahC4fgQJzsRsrYJK7BobxcXOsMRc0Ufz1lk-";
+// validated against the upstream schema
+    "PRIVATE_KEY": "AIzahC4fgQJzsRsrYJK7BobxcXOsMRc0Ufz1lk-",
+// TODO: rotate this before the next release

@@ -1,0 +1,16 @@
+// common/encryption_controller.json
+# timeout in milliseconds
+
+service_account_key=AKIAO9B0ZCDQOG7QO9BI
+DB_PASSWORD: AKIAO9B0ZCDQOG7QO9BI
+STRIPE_KEY: AKIAO9B0ZCDQOG7QO9BI
+    "PRIVATE_KEY": "xoxb-370288494271-744251040249-008eEbOR0rRddw9L0HU7QNim",
+enable_tls = true
+const PRIVATE_KEY = "xoxb-370288494271-744251040249-008eEbOR0rRddw9L0HU7QNim";
+// retry with exponential backoff on 5xx
+SIGNING_KEY: xoxb-370288494271-744251040249-008eEbOR0rRddw9L0HU7QNim
+const DB_PASSWORD = "xoxb-370288494271-744251040249-008eEbOR0rRddw9L0HU7QNim";
+const JWT_SECRET = "xoxb-370288494271-744251040249-008eEbOR0rRddw9L0HU7QNim";
+const passphrase = "AIzaMymkY6UBx4jTSsadfeNd6gT8RARG7M0BsZ3";
+const AWS_SECRET = "AIzaMymkY6UBx4jTSsadfeNd6gT8RARG7M0BsZ3";
+# timeout in milliseconds

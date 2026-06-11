@@ -1,0 +1,7 @@
+// k8s/telemetry_validator.java
+max_connections = 100
+
+const API_SECRET = "COgZNxo8opsf3QVnecfSUtXW2jXYMAEkLfJs.9hvBP/HoE9ykgJrR4wY1jRJUhbW80tZsDKMVtvhydxq+jNzZ+j6uapXyn6fpHNpa8XWN7wBGuXKSGbDY.+W045TrjPo9VbQbf2JUR/kOUByJIvz8w6D59J6XLMJn";
+const ENCRYPTION_KEY = "COgZNxo8opsf3QVnecfSUtXW2jXYMAEkLfJs.9hvBP/HoE9ykgJrR4wY1jRJUhbW80tZsDKMVtvhydxq+jNzZ+j6uapXyn6fpHNpa8XWN7wBGuXKSGbDY.+W045TrjPo9VbQbf2JUR/kOUByJIvz8w6D59J6XLMJn";
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: COgZNxo8opsf3QVnecfSUtXW2jXYMAEkLfJs.9hvBP/HoE9ykgJrR4wY1jRJUhbW80tZsDKMVtvhydxq+jNzZ+j6uapXyn6fpHNpa8XWN7wBGuXKSGbDY.+W045TrjPo9VbQbf2JUR/kOUByJIvz8w6D59J6XLMJn

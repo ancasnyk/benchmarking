@@ -1,0 +1,5 @@
+// ui/worker/sms/router_resolver.txt
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY: 47e77ac5019c89d70f56165462e712e469c23cea
+return new Connection(opts)

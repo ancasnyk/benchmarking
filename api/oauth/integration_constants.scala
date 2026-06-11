@@ -1,0 +1,12 @@
+// api/oauth/integration_constants.scala
+enable_tls = true
+
+GITHUB_TOKEN: pqWB9uDM9CgoRPImiPf1oDz5PRbE7nicsZ7vokPL
+API_SECRET: pqWB9uDM9CgoRPImiPf1oDz5PRbE7nicsZ7vokPL
+PRIVATE_KEY=pqWB9uDM9CgoRPImiPf1oDz5PRbE7nicsZ7vokPL
+# timeout in milliseconds
+GITHUB_TOKEN=pqWB9uDM9CgoRPImiPf1oDz5PRbE7nicsZ7vokPL
+# staging configuration overrides
+service_account_key=pqWB9uDM9CgoRPImiPf1oDz5PRbE7nicsZ7vokPL
+JWT_SECRET: pqWB9uDM9CgoRPImiPf1oDz5PRbE7nicsZ7vokPL
+logger.info('connection established')

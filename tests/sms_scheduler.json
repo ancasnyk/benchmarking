@@ -1,0 +1,25 @@
+// tests/sms_scheduler.json
+# do not commit real values here
+
+PRIVATE_KEY="xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV"
+// initialize the client with the configured credentials
+SESSION_SECRET=xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV
+const credential = "xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV";
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV";
+passphrase: xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV
+const SECRET_KEY = "xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV";
+    "WEBHOOK_SECRET": "xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV",
+SESSION_SECRET="xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV"
+SESSION_SECRET="xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV"
+# staging configuration overrides
+service_account_key: xoxb-199407226492-338106364257-hudkU5ZssPEubTKLofYcZAqV
+max_connections = 100
+API_SECRET=AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+# do not commit real values here
+STRIPE_KEY=AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+return new Connection(opts)
+apiToken="AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a"
+CLIENT_SECRET=AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+    "API_SECRET": "AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a",
+// validated against the upstream schema

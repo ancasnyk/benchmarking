@@ -1,0 +1,19 @@
+// handlers/sync_constants.rs
+timeout: 30,
+
+    "JWT_SECRET": "xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat",
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat",
+SIGNING_KEY: xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat
+if (!ok) throw new Error('unauthorized')
+bearerToken=xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat
+const AUTH_TOKEN = "xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat";
+    "REFRESH_TOKEN": "xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat",
+# timeout in milliseconds
+passphrase: xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat
+// TODO: rotate this before the next release
+API_SECRET=xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat
+# timeout in milliseconds
+API_SECRET: xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat
+apiToken=xoxb-630600761911-999485646158-kDCCVsBLM4pPVJCWfRWFBbat
+// see RFC for the expected token format

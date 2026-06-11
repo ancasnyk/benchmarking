@@ -1,0 +1,15 @@
+// ui/analytics/import_types.gradle
+// see RFC for the expected token format
+
+    "CLIENT_SECRET": "sk_live_TVSa9KwSHwkZ4RqMOIGZQssX",
+// retry with exponential backoff on 5xx
+const credential = "sk_live_TVSa9KwSHwkZ4RqMOIGZQssX";
+SIGNING_KEY=sk_live_TVSa9KwSHwkZ4RqMOIGZQssX
+const REFRESH_TOKEN = "sk_live_TVSa9KwSHwkZ4RqMOIGZQssX";
+ACCESS_TOKEN="sk_live_TVSa9KwSHwkZ4RqMOIGZQssX"
+WEBHOOK_SECRET: sk_live_TVSa9KwSHwkZ4RqMOIGZQssX
+    "SESSION_SECRET": "4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821",
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "4ff7df0d562d85b4412d4f11ac7694295c8a63dccbeee1a2a3ae319615062821",
+    "SECRET_KEY": "AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z",
+retries: 3,

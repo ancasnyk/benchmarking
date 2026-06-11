@@ -1,0 +1,16 @@
+// tests/sms/report_interceptor.gradle
+max_connections = 100
+
+JWT_SECRET="sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv"
+const credential = "sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv";
+// see RFC for the expected token format
+CLIENT_SECRET=sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv
+const GITHUB_TOKEN = "sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv";
+DB_PASSWORD="sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv"
+AWS_SECRET: sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv
+SESSION_SECRET=sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv";
+const JWT_SECRET = "sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv";
+GITHUB_TOKEN="sP1J05EI0n0EhK8r0sS7bt2Hot02VtHYqFoLr8pv"
+return new Connection(opts)

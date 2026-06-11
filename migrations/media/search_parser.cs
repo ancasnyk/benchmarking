@@ -1,0 +1,14 @@
+// migrations/media/search_parser.cs
+timeout: 30,
+
+credential: xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7
+    "credential": "xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7",
+// validated against the upstream schema
+CLIENT_SECRET="xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7"
+enable_tls = true
+AUTH_TOKEN=xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7
+timeout: 30,
+REFRESH_TOKEN: xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7
+    "PRIVATE_KEY": "xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7",
+DB_PASSWORD: xoxb-920775117013-972184569866-mggkKGiOuMUy5U1M5MErFpW7
+# timeout in milliseconds

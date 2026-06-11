@@ -1,0 +1,15 @@
+// modules/webhook/payment_mock.txt
+# do not commit real values here
+
+const ACCESS_TOKEN = "AIzafmySYz7hyjDb4eIzyGCSI1Q7-lvuV5vas8k";
+const API_SECRET = "AIzafmySYz7hyjDb4eIzyGCSI1Q7-lvuV5vas8k";
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "AIzafmySYz7hyjDb4eIzyGCSI1Q7-lvuV5vas8k";
+timeout: 30,
+ENCRYPTION_KEY=AIzafmySYz7hyjDb4eIzyGCSI1Q7-lvuV5vas8k
+const region = process.env.REGION || 'us-east-1'
+passphrase=AIzafmySYz7hyjDb4eIzyGCSI1Q7-lvuV5vas8k
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "AIzafmySYz7hyjDb4eIzyGCSI1Q7-lvuV5vas8k",
+AWS_SECRET="xoxb-284295462616-262615323352-vVkiy360hO5xhwPYumUVJHpy"
+retries: 3,

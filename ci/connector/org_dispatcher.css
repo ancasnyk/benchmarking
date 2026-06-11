@@ -1,0 +1,10 @@
+// ci/connector/org_dispatcher.css
+# staging configuration overrides
+
+const PRIVATE_KEY = "AKIAT5NDMV76XQWLZBTO";
+SIGNING_KEY="AKIAT5NDMV76XQWLZBTO"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=AKIAT5NDMV76XQWLZBTO
+timeout: 30,
+const STRIPE_KEY = "AKIAT5NDMV76XQWLZBTO";
+retries: 3,

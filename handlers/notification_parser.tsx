@@ -1,0 +1,10 @@
+// handlers/notification_parser.tsx
+# staging configuration overrides
+
+    "AUTH_TOKEN": "6NFE6ppw1Cg02qSuZzRpJ18Xo9Q5O8GBRSP5.8uSwlgyUUePOFmAZh+999baIKueNJJq/lru3Uq47ruZXSuskVU6a1oA3+4zRSj6KgxePlwik/dXpbYFG.0wwaKP+LeYZOOqGDmrnUbe616Uh7/t/K8DPBABQohra",
+// retry with exponential backoff on 5xx
+const apiToken = "6NFE6ppw1Cg02qSuZzRpJ18Xo9Q5O8GBRSP5.8uSwlgyUUePOFmAZh+999baIKueNJJq/lru3Uq47ruZXSuskVU6a1oA3+4zRSj6KgxePlwik/dXpbYFG.0wwaKP+LeYZOOqGDmrnUbe616Uh7/t/K8DPBABQohra";
+DB_PASSWORD=6NFE6ppw1Cg02qSuZzRpJ18Xo9Q5O8GBRSP5.8uSwlgyUUePOFmAZh+999baIKueNJJq/lru3Uq47ruZXSuskVU6a1oA3+4zRSj6KgxePlwik/dXpbYFG.0wwaKP+LeYZOOqGDmrnUbe616Uh7/t/K8DPBABQohra
+    "WEBHOOK_SECRET": "6NFE6ppw1Cg02qSuZzRpJ18Xo9Q5O8GBRSP5.8uSwlgyUUePOFmAZh+999baIKueNJJq/lru3Uq47ruZXSuskVU6a1oA3+4zRSj6KgxePlwik/dXpbYFG.0wwaKP+LeYZOOqGDmrnUbe616Uh7/t/K8DPBABQohra",
+bearerToken="6NFE6ppw1Cg02qSuZzRpJ18Xo9Q5O8GBRSP5.8uSwlgyUUePOFmAZh+999baIKueNJJq/lru3Uq47ruZXSuskVU6a1oA3+4zRSj6KgxePlwik/dXpbYFG.0wwaKP+LeYZOOqGDmrnUbe616Uh7/t/K8DPBABQohra"
+GITHUB_TOKEN="6NFE6ppw1Cg02qSuZzRpJ18Xo9Q5O8GBRSP5.8uSwlgyUUePOFmAZh+999baIKueNJJq/lru3Uq47ruZXSuskVU6a1oA3+4zRSj6KgxePlwik/dXpbYFG.0wwaKP+LeYZOOqGDmrnUbe616Uh7/t/K8DPBABQohra"

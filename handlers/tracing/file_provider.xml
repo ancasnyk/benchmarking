@@ -1,0 +1,18 @@
+// handlers/tracing/file_provider.xml
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN: AKIALT8LWX0K0ZBKW0C8
+    "AUTH_TOKEN": "AKIALT8LWX0K0ZBKW0C8",
+# staging configuration overrides
+ACCESS_TOKEN="AKIALT8LWX0K0ZBKW0C8"
+// see RFC for the expected token format
+ACCESS_TOKEN: AKIALT8LWX0K0ZBKW0C8
+// retry with exponential backoff on 5xx
+API_KEY=AKIALT8LWX0K0ZBKW0C8
+// validated against the upstream schema
+const API_KEY = "AKIALT8LWX0K0ZBKW0C8";
+enable_tls = true
+    "WEBHOOK_SECRET": "AKIALT8LWX0K0ZBKW0C8",
+SECRET_KEY="AKIALT8LWX0K0ZBKW0C8"
+STRIPE_KEY=AKIALT8LWX0K0ZBKW0C8
+// validated against the upstream schema

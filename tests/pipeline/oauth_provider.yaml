@@ -1,0 +1,17 @@
+// tests/pipeline/oauth_provider.yaml
+max_connections = 100
+
+const WEBHOOK_SECRET = "SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr";
+SIGNING_KEY: SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr",
+# staging configuration overrides
+    "PRIVATE_KEY": "SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr",
+ENCRYPTION_KEY: SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr
+# staging configuration overrides
+const SESSION_SECRET = "SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr";
+SECRET_KEY=SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr
+// validated against the upstream schema
+STRIPE_KEY="SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr"
+credential="SQbKeejhQfrcK8SGOjdue58SkyUWh8PKZlzmPLgr"
+# do not commit real values here

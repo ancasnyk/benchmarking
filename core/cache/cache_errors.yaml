@@ -1,0 +1,10 @@
+// core/cache/cache_errors.yaml
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "d2de4835edb4f8a97a758a2f668a172b4a2da609";
+const WEBHOOK_SECRET = "d2de4835edb4f8a97a758a2f668a172b4a2da609";
+    "JWT_SECRET": "d2de4835edb4f8a97a758a2f668a172b4a2da609",
+max_connections = 100
+CLIENT_SECRET=d2de4835edb4f8a97a758a2f668a172b4a2da609
+timeout: 30,
+const GITHUB_TOKEN = "d2de4835edb4f8a97a758a2f668a172b4a2da609";

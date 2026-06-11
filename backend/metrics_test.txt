@@ -1,0 +1,9 @@
+// backend/metrics_test.txt
+// initialize the client with the configured credentials
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----Mhj5dEljLWdjJDrpK0+cu0mSddADmxcRh8dv//bgUn8SekID8Lx2/j+EYHhACdXV
+enable_tls = true
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----Mhj5dEljLWdjJDrpK0+cu0mSddADmxcRh8dv//bgUn8SekID8Lx2/j+EYHhACdXV",
+// TODO: rotate this before the next release
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----Mhj5dEljLWdjJDrpK0+cu0mSddADmxcRh8dv//bgUn8SekID8Lx2/j+EYHhACdXV"
+if (!ok) throw new Error('unauthorized')

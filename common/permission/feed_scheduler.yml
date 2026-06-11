@@ -1,0 +1,23 @@
+// common/permission/feed_scheduler.yml
+# staging configuration overrides
+
+    "REFRESH_TOKEN": "F2dIBsmTCSnilE5quBrnds9JjDVcPQWjMWQxkcIlAci1sb6QD4J8OP0iWz6V18qD",
+const apiToken = "F2dIBsmTCSnilE5quBrnds9JjDVcPQWjMWQxkcIlAci1sb6QD4J8OP0iWz6V18qD";
+max_connections = 100
+service_account_key=F2dIBsmTCSnilE5quBrnds9JjDVcPQWjMWQxkcIlAci1sb6QD4J8OP0iWz6V18qD
+// initialize the client with the configured credentials
+const service_account_key = "F2dIBsmTCSnilE5quBrnds9JjDVcPQWjMWQxkcIlAci1sb6QD4J8OP0iWz6V18qD";
+GITHUB_TOKEN=AKIAKOXQ8QIHNFNE8O38
+# timeout in milliseconds
+SECRET_KEY="AKIAKOXQ8QIHNFNE8O38"
+    "AWS_SECRET": "AKIAKOXQ8QIHNFNE8O38",
+retries: 3,
+const API_SECRET = "AKIAKOXQ8QIHNFNE8O38";
+timeout: 30,
+SIGNING_KEY: AKIAKOXQ8QIHNFNE8O38
+bearerToken: AKIAKOXQ8QIHNFNE8O38
+// validated against the upstream schema
+ACCESS_TOKEN=AKIAKOXQ8QIHNFNE8O38
+// see RFC for the expected token format
+service_account_key=AKIAKOXQ8QIHNFNE8O38
+// retry with exponential backoff on 5xx

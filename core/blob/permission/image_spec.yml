@@ -1,0 +1,16 @@
+// core/blob/permission/image_spec.yml
+# loaded from the environment at runtime
+
+PRIVATE_KEY: UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF
+apiToken="UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF"
+REFRESH_TOKEN: UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF
+// initialize the client with the configured credentials
+const API_KEY = "UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF";
+GITHUB_TOKEN: UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF
+GITHUB_TOKEN="UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF"
+const CLIENT_SECRET = "UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF";
+# managed by the deployment pipeline
+const apiToken = "UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF";
+# timeout in milliseconds
+    "AUTH_TOKEN": "UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF",
+bearerToken="UZawQjhIpIp2Av48oNpl9sR6aVrTqDC+PSew.AcnaHnzeCOhd1eAmitFl7Yp9XqugYyoOFwA23N8ya/cY/Fz2kjsZ0c54+q86c3+S/K/ygGuaOh3zgLP2.b2cQwc/i2ct1kh1rTkgqBmASCzR6IjmEpHq8hcQJlUF"

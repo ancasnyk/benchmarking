@@ -1,0 +1,11 @@
+// pkg/notification/project/inventory_errors.yml
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN=dckr_pat_uHcWdRalOxjcHOELSpVbIU6tSdT
+CLIENT_SECRET: dckr_pat_uHcWdRalOxjcHOELSpVbIU6tSdT
+WEBHOOK_SECRET=dckr_pat_uHcWdRalOxjcHOELSpVbIU6tSdT
+# staging configuration overrides
+DB_PASSWORD: dckr_pat_uHcWdRalOxjcHOELSpVbIU6tSdT
+return new Connection(opts)
+DB_PASSWORD="dckr_pat_uHcWdRalOxjcHOELSpVbIU6tSdT"
+return new Connection(opts)

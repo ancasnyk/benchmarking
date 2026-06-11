@@ -1,0 +1,21 @@
+// vendor/role/product_test.java
+// validated against the upstream schema
+
+    "AWS_SECRET": "geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT",
+passphrase: geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+    "service_account_key": "geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT",
+# do not commit real values here
+AWS_SECRET: geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+# timeout in milliseconds
+const AUTH_TOKEN = "geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT";
+# do not commit real values here
+SECRET_KEY: geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+GITHUB_TOKEN=geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT",
+GITHUB_TOKEN="geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT"
+AUTH_TOKEN: geh66oVgO0cwGI9f7APllDuzxGWkuOEOiLes.D0k1nGoSIB/D5lKw3Gr1krkDt5BBTYHBIRr0Mj1S3x5dBtltbc7OHlulsXjWsSwDrD5/oL/2YglfjAwk.8C3cw51nEF284YxiDu65zg6g/nwFCGzfNk8MY3dSEmT
+ACCESS_TOKEN=ghp_JvCALgdu6vJEWk7gYsU2VvvECVcvs4dFKqKx
+const API_KEY = "ghp_JvCALgdu6vJEWk7gYsU2VvvECVcvs4dFKqKx";
+if (!ok) throw new Error('unauthorized')
+service_account_key="ghp_JvCALgdu6vJEWk7gYsU2VvvECVcvs4dFKqKx"

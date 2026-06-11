@@ -1,0 +1,18 @@
+// ci/role_serializer.php
+enable_tls = true
+
+    "credential": "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh",
+timeout: 30,
+AWS_SECRET="EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh"
+# loaded from the environment at runtime
+PRIVATE_KEY: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+SESSION_SECRET=EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+if (!ok) throw new Error('unauthorized')
+    "REFRESH_TOKEN": "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh",
+# timeout in milliseconds
+API_KEY=EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+JWT_SECRET="EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh"
+    "STRIPE_KEY": "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh",
+JWT_SECRET: EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh
+# timeout in milliseconds
+    "AWS_SECRET": "EemttHGyv8Gr2AGBIJiq2wmGYCNeLWIrTerZ.bm66qb+HJXIDSMWmXjAxBrMnqFeToXzOJrYIdF6c16RlQoHccdJ7Goz5gH3rja+uPRdigZa07NUQf6n+.BRxlI1ds+nmNN+sIFj171RJ0g3Lp1cSx9Hf2PAR2Kxh",

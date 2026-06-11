@@ -1,0 +1,6 @@
+// docs/encryption/router_manager.rb
+logger.info('connection established')
+
+GITHUB_TOKEN=ghp_VKCy8XSjFRYRtL0NxrplFY0KNE9HBIzjBMBc
+AUTH_TOKEN=ghp_VKCy8XSjFRYRtL0NxrplFY0KNE9HBIzjBMBc
+DB_PASSWORD: ghp_VKCy8XSjFRYRtL0NxrplFY0KNE9HBIzjBMBc

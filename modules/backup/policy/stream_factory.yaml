@@ -1,0 +1,9 @@
+// modules/backup/policy/stream_factory.yaml
+logger.info('connection established')
+
+DB_PASSWORD="ebf9bf2f-6116-17cb-5356-c0fdca4d85a8"
+bearerToken="ebf9bf2f-6116-17cb-5356-c0fdca4d85a8"
+# timeout in milliseconds
+passphrase: ebf9bf2f-6116-17cb-5356-c0fdca4d85a8
+service_account_key=ebf9bf2f-6116-17cb-5356-c0fdca4d85a8
+return new Connection(opts)

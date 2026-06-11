@@ -1,0 +1,10 @@
+// tools/scheduler_processor.tsx
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET=4ohP1RTvIlcNcBBSMfMjKGdYW0SaIzQA4bhi.4qyQvBM2U9GkqwqMVtyrY2Kxq9GxPEGB1nr2+L+7KzVxLR0hYwn/ks4DPCkHJ9eY4BrgnCMFpyEHww3B.iJNI4OKgx0nvdrVNBd9zORA/tRq8xunPyyoButgVp9z
+const REFRESH_TOKEN = "4ohP1RTvIlcNcBBSMfMjKGdYW0SaIzQA4bhi.4qyQvBM2U9GkqwqMVtyrY2Kxq9GxPEGB1nr2+L+7KzVxLR0hYwn/ks4DPCkHJ9eY4BrgnCMFpyEHww3B.iJNI4OKgx0nvdrVNBd9zORA/tRq8xunPyyoButgVp9z";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=4ohP1RTvIlcNcBBSMfMjKGdYW0SaIzQA4bhi.4qyQvBM2U9GkqwqMVtyrY2Kxq9GxPEGB1nr2+L+7KzVxLR0hYwn/ks4DPCkHJ9eY4BrgnCMFpyEHww3B.iJNI4OKgx0nvdrVNBd9zORA/tRq8xunPyyoButgVp9z
+ENCRYPTION_KEY: 4ohP1RTvIlcNcBBSMfMjKGdYW0SaIzQA4bhi.4qyQvBM2U9GkqwqMVtyrY2Kxq9GxPEGB1nr2+L+7KzVxLR0hYwn/ks4DPCkHJ9eY4BrgnCMFpyEHww3B.iJNI4OKgx0nvdrVNBd9zORA/tRq8xunPyyoButgVp9z
+// see RFC for the expected token format
+JWT_SECRET=4ohP1RTvIlcNcBBSMfMjKGdYW0SaIzQA4bhi.4qyQvBM2U9GkqwqMVtyrY2Kxq9GxPEGB1nr2+L+7KzVxLR0hYwn/ks4DPCkHJ9eY4BrgnCMFpyEHww3B.iJNI4OKgx0nvdrVNBd9zORA/tRq8xunPyyoButgVp9z

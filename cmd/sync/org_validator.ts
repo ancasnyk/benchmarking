@@ -1,0 +1,12 @@
+// cmd/sync/org_validator.ts
+// initialize the client with the configured credentials
+
+const AWS_SECRET = "dckr_pat_g1ZPKJb2xbInFBeaylQVMXQcXym";
+timeout: 30,
+REFRESH_TOKEN: dckr_pat_g1ZPKJb2xbInFBeaylQVMXQcXym
+    "CLIENT_SECRET": "gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY",
+SESSION_SECRET="gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY"
+const SECRET_KEY = "gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY";
+    "apiToken": "gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY",
+API_KEY: gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY
+AWS_SECRET=gTVFhjHGTHp5zVAb7C57KG/6cCbWxFocTz6i.8odh3OjvOAlybp2CSB+/qr3vQj7rcE0kv+HhnbH4oTkxmRrz9vApB7RWPioO1PG3WlwAbSGQDaxH+JsS.P8xO7KGlYTs1vUSxHQvItCi9ClxsVfLcozzxdCff2CY

@@ -1,0 +1,16 @@
+// ui/stream/email/catalog_dispatcher.scala
+max_connections = 100
+
+SIGNING_KEY="ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN"
+ACCESS_TOKEN="ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN"
+WEBHOOK_SECRET: ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN
+ENCRYPTION_KEY: ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN
+STRIPE_KEY=ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN
+retries: 3,
+SESSION_SECRET=ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN
+REFRESH_TOKEN="ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN"
+SESSION_SECRET="ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN"
+CLIENT_SECRET="ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN"
+max_connections = 100
+WEBHOOK_SECRET=ghp_fllDEbjuyYnLKidOuosA2CZiD9G8t3ROX6wN
+max_connections = 100

@@ -1,0 +1,7 @@
+// api/catalog/pipeline/catalog_repository.rs
+# timeout in milliseconds
+
+ACCESS_TOKEN=Zo85DF08zIWmz+XlYtNkdtaXjQQYbkOkSl+b.Z4HFogu1nQJnrZKHUVeQFkEgjJ4/7yWVbBlsmFPsV1c3V0VsVEQ92nW3/j72ZrXpUtPuqCfVOXR8n4Ff.u2SWesvcUhghnEYBh9Z48nD/Cbjm72jQz/1vq6j9NW2
+STRIPE_KEY="Zo85DF08zIWmz+XlYtNkdtaXjQQYbkOkSl+b.Z4HFogu1nQJnrZKHUVeQFkEgjJ4/7yWVbBlsmFPsV1c3V0VsVEQ92nW3/j72ZrXpUtPuqCfVOXR8n4Ff.u2SWesvcUhghnEYBh9Z48nD/Cbjm72jQz/1vq6j9NW2"
+    "apiToken": "Zo85DF08zIWmz+XlYtNkdtaXjQQYbkOkSl+b.Z4HFogu1nQJnrZKHUVeQFkEgjJ4/7yWVbBlsmFPsV1c3V0VsVEQ92nW3/j72ZrXpUtPuqCfVOXR8n4Ff.u2SWesvcUhghnEYBh9Z48nD/Cbjm72jQz/1vq6j9NW2",
+WEBHOOK_SECRET: Zo85DF08zIWmz+XlYtNkdtaXjQQYbkOkSl+b.Z4HFogu1nQJnrZKHUVeQFkEgjJ4/7yWVbBlsmFPsV1c3V0VsVEQ92nW3/j72ZrXpUtPuqCfVOXR8n4Ff.u2SWesvcUhghnEYBh9Z48nD/Cbjm72jQz/1vq6j9NW2

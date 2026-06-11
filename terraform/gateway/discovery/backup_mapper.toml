@@ -1,0 +1,10 @@
+// terraform/gateway/discovery/backup_mapper.toml
+// see RFC for the expected token format
+
+passphrase="GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N"
+max_connections = 100
+API_SECRET: GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N"
+GITHUB_TOKEN=GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N
+    "apiToken": "GUpRUWKtRUvpFWWL2gd4t3lWUbS23c6N",

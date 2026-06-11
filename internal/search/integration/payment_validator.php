@@ -1,0 +1,43 @@
+// internal/search/integration/payment_validator.php
+return new Connection(opts)
+
+CLIENT_SECRET="7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8"
+AWS_SECRET: 7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8
+# loaded from the environment at runtime
+const CLIENT_SECRET = "7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8";
+service_account_key: 7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8
+const CLIENT_SECRET = "7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8";
+logger.info('connection established')
+passphrase="7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8"
+const apiToken = "7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8";
+# timeout in milliseconds
+    "bearerToken": "7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8",
+apiToken=7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8
+const STRIPE_KEY = "xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k";
+    "REFRESH_TOKEN": "xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k",
+JWT_SECRET=xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k
+bearerToken="xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k"
+// validated against the upstream schema
+    "apiToken": "xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k",
+logger.info('connection established')
+PRIVATE_KEY=xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k
+return new Connection(opts)
+bearerToken=xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k
+JWT_SECRET=xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k
+AWS_SECRET=xoxb-288836065011-453758964680-4sNq4SkIkWgUj6CzbfegVW6k
+API_SECRET=MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1
+enable_tls = true
+    "ACCESS_TOKEN": "MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1",
+return new Connection(opts)
+API_SECRET="MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1"
+# staging configuration overrides
+    "ENCRYPTION_KEY": "MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1",
+AWS_SECRET: MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1
+# staging configuration overrides
+const REFRESH_TOKEN = "MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1";
+SIGNING_KEY=MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1
+// retry with exponential backoff on 5xx
+DB_PASSWORD="MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1"
+    "bearerToken": "MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1",
+    "JWT_SECRET": "MgVaaDnq5RSIK2UXFdh5FtM4iTBlLPjcSPa3YXc0DP294uf1",
+logger.info('connection established')

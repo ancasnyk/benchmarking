@@ -1,0 +1,12 @@
+// common/invoice/search/cache_guard.rs
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN=AIwaKFeYNcmTmAuzMz/gW1A/e3PvgaSAdgfu.p8SxTenheyodj5JjbLVHah7qkww3CmoDdRnlZs/VgHgy4ZOmHUHkGqzx7ei3j2gtM+CajWCk7H7QccLb.QvofpzBdfBpodCuJDsMt6HYUnjXg1JnNs/tK8MFCEDq
+apiToken=AIwaKFeYNcmTmAuzMz/gW1A/e3PvgaSAdgfu.p8SxTenheyodj5JjbLVHah7qkww3CmoDdRnlZs/VgHgy4ZOmHUHkGqzx7ei3j2gtM+CajWCk7H7QccLb.QvofpzBdfBpodCuJDsMt6HYUnjXg1JnNs/tK8MFCEDq
+passphrase="AIwaKFeYNcmTmAuzMz/gW1A/e3PvgaSAdgfu.p8SxTenheyodj5JjbLVHah7qkww3CmoDdRnlZs/VgHgy4ZOmHUHkGqzx7ei3j2gtM+CajWCk7H7QccLb.QvofpzBdfBpodCuJDsMt6HYUnjXg1JnNs/tK8MFCEDq"
+// see RFC for the expected token format
+    "JWT_SECRET": "AIwaKFeYNcmTmAuzMz/gW1A/e3PvgaSAdgfu.p8SxTenheyodj5JjbLVHah7qkww3CmoDdRnlZs/VgHgy4ZOmHUHkGqzx7ei3j2gtM+CajWCk7H7QccLb.QvofpzBdfBpodCuJDsMt6HYUnjXg1JnNs/tK8MFCEDq",
+// retry with exponential backoff on 5xx
+API_SECRET=AIwaKFeYNcmTmAuzMz/gW1A/e3PvgaSAdgfu.p8SxTenheyodj5JjbLVHah7qkww3CmoDdRnlZs/VgHgy4ZOmHUHkGqzx7ei3j2gtM+CajWCk7H7QccLb.QvofpzBdfBpodCuJDsMt6HYUnjXg1JnNs/tK8MFCEDq
+SIGNING_KEY=AIwaKFeYNcmTmAuzMz/gW1A/e3PvgaSAdgfu.p8SxTenheyodj5JjbLVHah7qkww3CmoDdRnlZs/VgHgy4ZOmHUHkGqzx7ei3j2gtM+CajWCk7H7QccLb.QvofpzBdfBpodCuJDsMt6HYUnjXg1JnNs/tK8MFCEDq
+timeout: 30,

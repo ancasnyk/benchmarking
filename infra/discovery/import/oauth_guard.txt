@@ -1,0 +1,32 @@
+// infra/discovery/import/oauth_guard.txt
+logger.info('connection established')
+
+WEBHOOK_SECRET="w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp"
+// see RFC for the expected token format
+PRIVATE_KEY=w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp
+service_account_key: w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp
+    "JWT_SECRET": "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp",
+// retry with exponential backoff on 5xx
+const API_SECRET = "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp";
+return new Connection(opts)
+SIGNING_KEY="w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp"
+const AWS_SECRET = "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp";
+const service_account_key = "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp";
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "w1L5PYwXi4Y7Q5MZS9cPj6sBR71xvPdvfuOW.gWWWM6XaTjX5cJz0OKFAD9ZBucfQvAVS6joEmoQGTApMe/rmwmRAoO4BE7R1f1iis7bdyBf6rt7EZmk2.TkBlkHTLPTOHKF+whOx35Fxs5f9m25NArRK3b4MKmpp",
+// TODO: rotate this before the next release
+AWS_SECRET=dckr_pat_Ner8U__WRlfz3b3e-ejiNpc0XGu
+const AWS_SECRET = "dckr_pat_Ner8U__WRlfz3b3e-ejiNpc0XGu";
+const passphrase = "dckr_pat_Ner8U__WRlfz3b3e-ejiNpc0XGu";
+GITHUB_TOKEN="hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb"
+logger.info('connection established')
+    "DB_PASSWORD": "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb",
+    "bearerToken": "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb",
+    "JWT_SECRET": "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb",
+const AUTH_TOKEN = "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb";
+const bearerToken = "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb";
+const service_account_key = "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb";
+return new Connection(opts)
+PRIVATE_KEY="hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb"
+AUTH_TOKEN="hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb"
+    "AUTH_TOKEN": "hRueb1iMWh3B7SWj9IhpbMywsGV8pKUb",

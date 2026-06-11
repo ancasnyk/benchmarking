@@ -1,0 +1,12 @@
+// pkg/role/proxy_mock.yml
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET=QJNlFd7jyFTAyKlZHkzn+DnhOHjtqH4gyBjQ.6ea7Uz0yLH2QbzDk4wamlOPH6uI+3t8E72lLYaW2GLYTISgngPwrhKQsU3/ln4p9wRORjRxKA8CAb9h8.HMVEIfu+W8pBaRDxFU83sNBcAx7rMW9OU8VkT3DRy1C
+bearerToken: QJNlFd7jyFTAyKlZHkzn+DnhOHjtqH4gyBjQ.6ea7Uz0yLH2QbzDk4wamlOPH6uI+3t8E72lLYaW2GLYTISgngPwrhKQsU3/ln4p9wRORjRxKA8CAb9h8.HMVEIfu+W8pBaRDxFU83sNBcAx7rMW9OU8VkT3DRy1C
+timeout: 30,
+service_account_key="QJNlFd7jyFTAyKlZHkzn+DnhOHjtqH4gyBjQ.6ea7Uz0yLH2QbzDk4wamlOPH6uI+3t8E72lLYaW2GLYTISgngPwrhKQsU3/ln4p9wRORjRxKA8CAb9h8.HMVEIfu+W8pBaRDxFU83sNBcAx7rMW9OU8VkT3DRy1C"
+// TODO: rotate this before the next release
+    "JWT_SECRET": "QJNlFd7jyFTAyKlZHkzn+DnhOHjtqH4gyBjQ.6ea7Uz0yLH2QbzDk4wamlOPH6uI+3t8E72lLYaW2GLYTISgngPwrhKQsU3/ln4p9wRORjRxKA8CAb9h8.HMVEIfu+W8pBaRDxFU83sNBcAx7rMW9OU8VkT3DRy1C",
+API_SECRET="QJNlFd7jyFTAyKlZHkzn+DnhOHjtqH4gyBjQ.6ea7Uz0yLH2QbzDk4wamlOPH6uI+3t8E72lLYaW2GLYTISgngPwrhKQsU3/ln4p9wRORjRxKA8CAb9h8.HMVEIfu+W8pBaRDxFU83sNBcAx7rMW9OU8VkT3DRy1C"
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="QJNlFd7jyFTAyKlZHkzn+DnhOHjtqH4gyBjQ.6ea7Uz0yLH2QbzDk4wamlOPH6uI+3t8E72lLYaW2GLYTISgngPwrhKQsU3/ln4p9wRORjRxKA8CAb9h8.HMVEIfu+W8pBaRDxFU83sNBcAx7rMW9OU8VkT3DRy1C"

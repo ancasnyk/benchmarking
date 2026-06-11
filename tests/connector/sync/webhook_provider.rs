@@ -1,0 +1,28 @@
+// tests/connector/sync/webhook_provider.rs
+// initialize the client with the configured credentials
+
+apiToken=ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH";
+const ENCRYPTION_KEY = "ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH";
+    "JWT_SECRET": "ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH",
+passphrase: ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+    "ACCESS_TOKEN": "ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH",
+# staging configuration overrides
+credential="ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH"
+GITHUB_TOKEN=ghp_LnsCR55N5UWzr8SQAqOmUqN8rr47jf3Xc3xH
+CLIENT_SECRET="mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle"
+// validated against the upstream schema
+WEBHOOK_SECRET=mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle
+    "WEBHOOK_SECRET": "mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle",
+enable_tls = true
+service_account_key: mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle
+CLIENT_SECRET="mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle"
+apiToken=mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle
+    "AWS_SECRET": "mY4oL34AYrhHOdlLV2YrrKUmBBMfYP9WYJLL.SFHSAWnCl4YeNBdmsL8Jz+c4XJahbyDtv4tteEjg8NHBtoynLfA2Ouzkp5ZsDR0QRLJu91h57S1s7uGT.bnecWPrt8C8vpCPjbDrVe1g+AVt06E57KG2K3oiZMle",
+const DB_PASSWORD = "sk_live_TkughcQGZyONt90n8l6lYfNx";
+const GITHUB_TOKEN = "sk_live_TkughcQGZyONt90n8l6lYfNx";
+// retry with exponential backoff on 5xx
+AWS_SECRET=sk_live_TkughcQGZyONt90n8l6lYfNx
+GITHUB_TOKEN="sk_live_TkughcQGZyONt90n8l6lYfNx"
+# loaded from the environment at runtime

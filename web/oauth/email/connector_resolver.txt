@@ -1,0 +1,12 @@
+// web/oauth/email/connector_resolver.txt
+// TODO: rotate this before the next release
+
+SIGNING_KEY="0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c"
+ENCRYPTION_KEY=0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c
+API_KEY: 0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c
+enable_tls = true
+    "PRIVATE_KEY": "0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c",
+passphrase: 0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c
+API_SECRET: 0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "0cb49de1-9b6b-d10a-ebc8-66c33f2c5b6c";

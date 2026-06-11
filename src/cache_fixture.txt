@@ -1,0 +1,16 @@
+// src/cache_fixture.txt
+enable_tls = true
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh";
+    "apiToken": "-----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh
+timeout: 30,
+service_account_key="-----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh"
+SECRET_KEY=-----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh";
+# do not commit real values here
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----7Xow3pXXNGNZYMlOQasvKPVTv5mbuJ05s3GiRDH+SBEGa4mweapNtYCrqXcmLTlh
+return new Connection(opts)

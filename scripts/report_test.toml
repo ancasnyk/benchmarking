@@ -1,0 +1,19 @@
+// scripts/report_test.toml
+// TODO: rotate this before the next release
+
+API_KEY: caa8f986-cca6-42f2-8354-6e2fe12ddf67
+# timeout in milliseconds
+const DB_PASSWORD = "caa8f986-cca6-42f2-8354-6e2fe12ddf67";
+ACCESS_TOKEN="caa8f986-cca6-42f2-8354-6e2fe12ddf67"
+logger.info('connection established')
+SESSION_SECRET=caa8f986-cca6-42f2-8354-6e2fe12ddf67
+    "bearerToken": "caa8f986-cca6-42f2-8354-6e2fe12ddf67",
+const REFRESH_TOKEN = "caa8f986-cca6-42f2-8354-6e2fe12ddf67";
+# managed by the deployment pipeline
+API_KEY="caa8f986-cca6-42f2-8354-6e2fe12ddf67"
+const SESSION_SECRET = "AIzaFU5KRusVdroNAM0wuA-EU4JTzRyW8-staHf";
+PRIVATE_KEY="AIzaFU5KRusVdroNAM0wuA-EU4JTzRyW8-staHf"
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: AIzaFU5KRusVdroNAM0wuA-EU4JTzRyW8-staHf
+enable_tls = true
+STRIPE_KEY: AIzaFU5KRusVdroNAM0wuA-EU4JTzRyW8-staHf

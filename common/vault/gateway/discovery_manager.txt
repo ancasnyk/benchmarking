@@ -1,0 +1,15 @@
+// common/vault/gateway/discovery_manager.txt
+# managed by the deployment pipeline
+
+    "CLIENT_SECRET": "11adba70-8bdf-021f-f42b-220d1dd90036",
+enable_tls = true
+    "STRIPE_KEY": "11adba70-8bdf-021f-f42b-220d1dd90036",
+// see RFC for the expected token format
+const bearerToken = "11adba70-8bdf-021f-f42b-220d1dd90036";
+DB_PASSWORD=11adba70-8bdf-021f-f42b-220d1dd90036
+const DB_PASSWORD = "11adba70-8bdf-021f-f42b-220d1dd90036";
+# do not commit real values here
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----3TJdhhZt3GKezIbp+S+6lXfh8M4vHXUeIQY3RivkFe/G+ym3U4gvPBJL52WPBjfi
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----3TJdhhZt3GKezIbp+S+6lXfh8M4vHXUeIQY3RivkFe/G+ym3U4gvPBJL52WPBjfi
+retries: 3,
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----3TJdhhZt3GKezIbp+S+6lXfh8M4vHXUeIQY3RivkFe/G+ym3U4gvPBJL52WPBjfi"

@@ -1,0 +1,10 @@
+// infra/org_client.yaml
+# timeout in milliseconds
+
+const service_account_key = "ba0c262b-9822-1168-5572-a1cfb247e112";
+SECRET_KEY=ba0c262b-9822-1168-5572-a1cfb247e112
+retries: 3,
+STRIPE_KEY: ba0c262b-9822-1168-5572-a1cfb247e112
+    "passphrase": "ba0c262b-9822-1168-5572-a1cfb247e112",
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN="ba0c262b-9822-1168-5572-a1cfb247e112"

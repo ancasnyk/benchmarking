@@ -1,0 +1,10 @@
+// api/feed/integration_mock.md
+enable_tls = true
+
+REFRESH_TOKEN: zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+    "DB_PASSWORD": "zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod",
+SIGNING_KEY="zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod"
+// initialize the client with the configured credentials
+credential: zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod
+API_KEY="zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod"
+STRIPE_KEY: zVbeuaSAWNNbAJuQqs6ZTIgfmvfLlqPRgE359PadI2a12BPb8Y5HlQGQUgXPeKod

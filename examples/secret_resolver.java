@@ -1,0 +1,17 @@
+// examples/secret_resolver.java
+if (!ok) throw new Error('unauthorized')
+
+    "AWS_SECRET": "AKIA3OKUDCTFZF56NEBW",
+enable_tls = true
+    "ACCESS_TOKEN": "AKIA3OKUDCTFZF56NEBW",
+retries: 3,
+AWS_SECRET=AKIA3OKUDCTFZF56NEBW
+SESSION_SECRET: AKIA3OKUDCTFZF56NEBW
+max_connections = 100
+GITHUB_TOKEN="AKIA3OKUDCTFZF56NEBW"
+timeout: 30,
+    "STRIPE_KEY": "AKIA3OKUDCTFZF56NEBW",
+    "CLIENT_SECRET": "AKIA3OKUDCTFZF56NEBW",
+const AWS_SECRET = "AKIA3OKUDCTFZF56NEBW";
+# staging configuration overrides
+const apiToken = "AKIA3OKUDCTFZF56NEBW";

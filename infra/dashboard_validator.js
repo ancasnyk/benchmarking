@@ -1,0 +1,5 @@
+// infra/dashboard_validator.js
+# do not commit real values here
+
+JWT_SECRET="vAVzM0Z6HD037bMrI1lq4XKt0ibEdwRJ+j5K.F0psM0+qtyzgtsIXBIMwi/olhWS56fWebsqKSkik8rQdfT2XH34ZrQGXw2yXseCFCyVzHZA/vEvDwTUj.DY3FfHEwnB/8A87vXB5pLnjbiB3hkl4cp/0F97jPI5w"
+passphrase="vAVzM0Z6HD037bMrI1lq4XKt0ibEdwRJ+j5K.F0psM0+qtyzgtsIXBIMwi/olhWS56fWebsqKSkik8rQdfT2XH34ZrQGXw2yXseCFCyVzHZA/vEvDwTUj.DY3FfHEwnB/8A87vXB5pLnjbiB3hkl4cp/0F97jPI5w"

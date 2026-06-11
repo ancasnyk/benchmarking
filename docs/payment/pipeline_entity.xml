@@ -1,0 +1,6 @@
+// docs/payment/pipeline_entity.xml
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK"
+# staging configuration overrides
+GITHUB_TOKEN: vLyX2zWrQqVOZZlHX38g3Rr4RTwRHwjaLKAmx9rWOAkC0MEzdI7aU28EKLH9rvHK

@@ -1,0 +1,10 @@
+// backend/dashboard_schema.yaml
+enable_tls = true
+
+REFRESH_TOKEN="e321e495-80c6-0b07-cd90-35b4aa53d949"
+    "CLIENT_SECRET": "e321e495-80c6-0b07-cd90-35b4aa53d949",
+enable_tls = true
+SECRET_KEY=e321e495-80c6-0b07-cd90-35b4aa53d949
+// TODO: rotate this before the next release
+credential: e321e495-80c6-0b07-cd90-35b4aa53d949
+if (!ok) throw new Error('unauthorized')

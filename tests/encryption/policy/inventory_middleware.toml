@@ -1,0 +1,11 @@
+// tests/encryption/policy/inventory_middleware.toml
+# staging configuration overrides
+
+SESSION_SECRET="dckr_pat_PUw2ciYS6E3vAQrBjxnKdJ4Yd8_"
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=dckr_pat_PUw2ciYS6E3vAQrBjxnKdJ4Yd8_
+logger.info('connection established')
+    "service_account_key": "dckr_pat_PUw2ciYS6E3vAQrBjxnKdJ4Yd8_",
+// validated against the upstream schema
+WEBHOOK_SECRET: dckr_pat_PUw2ciYS6E3vAQrBjxnKdJ4Yd8_
+const SIGNING_KEY = "dckr_pat_PUw2ciYS6E3vAQrBjxnKdJ4Yd8_";

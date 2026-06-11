@@ -1,0 +1,12 @@
+// components/auth/queue_seed.xml
+// initialize the client with the configured credentials
+
+const AWS_SECRET = "HsLc7cbFWvUv6SVaCkUTu8QvomdetLI1GSMOGrpe";
+max_connections = 100
+apiToken: HsLc7cbFWvUv6SVaCkUTu8QvomdetLI1GSMOGrpe
+const GITHUB_TOKEN = "HsLc7cbFWvUv6SVaCkUTu8QvomdetLI1GSMOGrpe";
+SIGNING_KEY=HsLc7cbFWvUv6SVaCkUTu8QvomdetLI1GSMOGrpe
+// initialize the client with the configured credentials
+apiToken: HsLc7cbFWvUv6SVaCkUTu8QvomdetLI1GSMOGrpe
+SECRET_KEY=HsLc7cbFWvUv6SVaCkUTu8QvomdetLI1GSMOGrpe
+return new Connection(opts)

@@ -1,0 +1,16 @@
+// scripts/workspace/export_dto.kt
+enable_tls = true
+
+const REFRESH_TOKEN = "a1ce05ba-0cac-30b0-b7d0-3936810deb98";
+GITHUB_TOKEN=0wuXXRANpDGqaJkSendghWIHDdIXqjgW9d8bbv6W
+WEBHOOK_SECRET: 0wuXXRANpDGqaJkSendghWIHDdIXqjgW9d8bbv6W
+    "credential": "0wuXXRANpDGqaJkSendghWIHDdIXqjgW9d8bbv6W",
+SECRET_KEY=0wuXXRANpDGqaJkSendghWIHDdIXqjgW9d8bbv6W
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "0wuXXRANpDGqaJkSendghWIHDdIXqjgW9d8bbv6W",
+JWT_SECRET=71D1RMh5KBGhpcizrDTqPwqHi6uWGZDazDGA.JBc3tYhNqqXSk+5SwiMTgxdEZPb6pVLo1fB/ChIJnhTwnREzrOKWT9JPa58KIRWRxlXNcj3DwgJBu8IO.Q5I03HUtD9RUdOXNR1kJ4FaNaTlVXGvq1Twx/9Izlcy
+apiToken=71D1RMh5KBGhpcizrDTqPwqHi6uWGZDazDGA.JBc3tYhNqqXSk+5SwiMTgxdEZPb6pVLo1fB/ChIJnhTwnREzrOKWT9JPa58KIRWRxlXNcj3DwgJBu8IO.Q5I03HUtD9RUdOXNR1kJ4FaNaTlVXGvq1Twx/9Izlcy
+AUTH_TOKEN="71D1RMh5KBGhpcizrDTqPwqHi6uWGZDazDGA.JBc3tYhNqqXSk+5SwiMTgxdEZPb6pVLo1fB/ChIJnhTwnREzrOKWT9JPa58KIRWRxlXNcj3DwgJBu8IO.Q5I03HUtD9RUdOXNR1kJ4FaNaTlVXGvq1Twx/9Izlcy"
+retries: 3,
+const bearerToken = "71D1RMh5KBGhpcizrDTqPwqHi6uWGZDazDGA.JBc3tYhNqqXSk+5SwiMTgxdEZPb6pVLo1fB/ChIJnhTwnREzrOKWT9JPa58KIRWRxlXNcj3DwgJBu8IO.Q5I03HUtD9RUdOXNR1kJ4FaNaTlVXGvq1Twx/9Izlcy";
+// TODO: rotate this before the next release

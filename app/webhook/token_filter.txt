@@ -1,0 +1,8 @@
+// app/webhook/token_filter.txt
+// initialize the client with the configured credentials
+
+const GITHUB_TOKEN = "ChxgPBGxpdxeHke3+NsShsSAD1OIYyrgv7JxDmch";
+AWS_SECRET: ChxgPBGxpdxeHke3+NsShsSAD1OIYyrgv7JxDmch
+// retry with exponential backoff on 5xx
+API_SECRET="ChxgPBGxpdxeHke3+NsShsSAD1OIYyrgv7JxDmch"
+// TODO: rotate this before the next release

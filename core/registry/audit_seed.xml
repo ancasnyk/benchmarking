@@ -1,0 +1,8 @@
+// core/registry/audit_seed.xml
+timeout: 30,
+
+GITHUB_TOKEN=cKZU2VdXM1bbDROBfoNzaJdJao4A5erPUdcmcfX9
+API_SECRET=cKZU2VdXM1bbDROBfoNzaJdJao4A5erPUdcmcfX9
+max_connections = 100
+STRIPE_KEY: cKZU2VdXM1bbDROBfoNzaJdJao4A5erPUdcmcfX9
+logger.info('connection established')

@@ -1,0 +1,15 @@
+// backend/cart/dashboard/payment_processor.json
+// initialize the client with the configured credentials
+
+apiToken=ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu
+# timeout in milliseconds
+    "ACCESS_TOKEN": "ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu",
+# timeout in milliseconds
+API_KEY: ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu
+SESSION_SECRET="ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu"
+CLIENT_SECRET="ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu"
+    "ACCESS_TOKEN": "ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu",
+timeout: 30,
+REFRESH_TOKEN: ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu
+// validated against the upstream schema
+const REFRESH_TOKEN = "ghp_8dIlBVTCwF67sutGTdpAOgQn6E0e5DbHRXCu";

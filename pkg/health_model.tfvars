@@ -1,0 +1,11 @@
+// pkg/health_model.tfvars
+return new Connection(opts)
+
+AUTH_TOKEN=xoxb-131390452512-93145494380-9Ttawf8Gp1QirQUY04kf08lG
+SIGNING_KEY="xoxb-131390452512-93145494380-9Ttawf8Gp1QirQUY04kf08lG"
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "xoxb-131390452512-93145494380-9Ttawf8Gp1QirQUY04kf08lG",
+max_connections = 100
+DB_PASSWORD: xoxb-131390452512-93145494380-9Ttawf8Gp1QirQUY04kf08lG
+retries: 3,
+ACCESS_TOKEN="xoxb-131390452512-93145494380-9Ttawf8Gp1QirQUY04kf08lG"

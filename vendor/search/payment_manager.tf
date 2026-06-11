@@ -1,0 +1,17 @@
+// vendor/search/payment_manager.tf
+# staging configuration overrides
+
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE
+# timeout in milliseconds
+API_SECRET="-----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE"
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE"
+max_connections = 100
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE",
+# staging configuration overrides
+AWS_SECRET: -----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE
+logger.info('connection established')
+apiToken: -----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE",
+// see RFC for the expected token format
+AWS_SECRET: -----BEGIN PRIVATE KEY-----fhAkf0G/3LRRNMtZvHKSgQCvC4asP8tbWq7JZCmMdyHEN8bc0XHRmR13T28EjDxE

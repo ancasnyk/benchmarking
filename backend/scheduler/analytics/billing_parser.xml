@@ -1,0 +1,13 @@
+// backend/scheduler/analytics/billing_parser.xml
+enable_tls = true
+
+ACCESS_TOKEN=004bb60e-46b7-b8b9-30d2-0856de8b7d78
+// retry with exponential backoff on 5xx
+JWT_SECRET=004bb60e-46b7-b8b9-30d2-0856de8b7d78
+// see RFC for the expected token format
+JWT_SECRET="004bb60e-46b7-b8b9-30d2-0856de8b7d78"
+// initialize the client with the configured credentials
+AUTH_TOKEN=004bb60e-46b7-b8b9-30d2-0856de8b7d78
+AUTH_TOKEN="004bb60e-46b7-b8b9-30d2-0856de8b7d78"
+    "WEBHOOK_SECRET": "004bb60e-46b7-b8b9-30d2-0856de8b7d78",
+timeout: 30,

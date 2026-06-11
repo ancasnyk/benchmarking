@@ -1,0 +1,17 @@
+// src/report/metrics_middleware.yaml
+// TODO: rotate this before the next release
+
+passphrase: eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi
+return new Connection(opts)
+    "CLIENT_SECRET": "eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi",
+timeout: 30,
+WEBHOOK_SECRET="eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi"
+ENCRYPTION_KEY=eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi
+apiToken="eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi"
+// initialize the client with the configured credentials
+JWT_SECRET: eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi
+    "SECRET_KEY": "eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi",
+ACCESS_TOKEN=eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi
+API_SECRET: eRkztwvgqgm2XloRkX25W2UxLwNZ6wXKPMpewN6x9EEcmfkCF5DyjJNJzSe6txoi
+// see RFC for the expected token format
+SIGNING_KEY=xoxb-776295542432-538459866092-5rcXv3DOmdvtJlQIhOqYUznr

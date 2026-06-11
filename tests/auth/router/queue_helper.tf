@@ -1,0 +1,15 @@
+// tests/auth/router/queue_helper.tf
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy
+GITHUB_TOKEN="RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy"
+AUTH_TOKEN: RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy
+const SECRET_KEY = "RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy";
+ENCRYPTION_KEY=RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy
+const SIGNING_KEY = "RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy";
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy",
+    "STRIPE_KEY": "RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy",
+    "CLIENT_SECRET": "RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy",
+AUTH_TOKEN="RG58P91DTLcNjFW1o7Hw7EIVXjoKxZmy"
+# staging configuration overrides

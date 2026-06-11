@@ -1,0 +1,18 @@
+// examples/audit/import/payment_adapter.ts
+# do not commit real values here
+
+GITHUB_TOKEN=sk_live_HUiLbwPFYDAaNZOJhHX5G9uw
+const SECRET_KEY = "qfxboAQw+faINN0Yj2rwCEQMhJZRYveDalbw.4onvTlKzEaJ9SflBtRViScr/k72F+Q4+EBHCW+lExDEQ+Bary64IcZVZvaug/083X52iQZUDDevxbFVt.nwcGx7+UZd2oPQiRslLOxmuNKzevWzRWAhwMqn3bKwn";
+// TODO: rotate this before the next release
+AUTH_TOKEN="qfxboAQw+faINN0Yj2rwCEQMhJZRYveDalbw.4onvTlKzEaJ9SflBtRViScr/k72F+Q4+EBHCW+lExDEQ+Bary64IcZVZvaug/083X52iQZUDDevxbFVt.nwcGx7+UZd2oPQiRslLOxmuNKzevWzRWAhwMqn3bKwn"
+const SESSION_SECRET = "qfxboAQw+faINN0Yj2rwCEQMhJZRYveDalbw.4onvTlKzEaJ9SflBtRViScr/k72F+Q4+EBHCW+lExDEQ+Bary64IcZVZvaug/083X52iQZUDDevxbFVt.nwcGx7+UZd2oPQiRslLOxmuNKzevWzRWAhwMqn3bKwn";
+WEBHOOK_SECRET: qfxboAQw+faINN0Yj2rwCEQMhJZRYveDalbw.4onvTlKzEaJ9SflBtRViScr/k72F+Q4+EBHCW+lExDEQ+Bary64IcZVZvaug/083X52iQZUDDevxbFVt.nwcGx7+UZd2oPQiRslLOxmuNKzevWzRWAhwMqn3bKwn
+const SIGNING_KEY = "qfxboAQw+faINN0Yj2rwCEQMhJZRYveDalbw.4onvTlKzEaJ9SflBtRViScr/k72F+Q4+EBHCW+lExDEQ+Bary64IcZVZvaug/083X52iQZUDDevxbFVt.nwcGx7+UZd2oPQiRslLOxmuNKzevWzRWAhwMqn3bKwn";
+PRIVATE_KEY: dA9MQEOpospxAVxt7BLqZ6agS348bgNFgqZ12qZ3meh9N0tbqf2x9ED6uHx9B6jr
+const API_KEY = "dA9MQEOpospxAVxt7BLqZ6agS348bgNFgqZ12qZ3meh9N0tbqf2x9ED6uHx9B6jr";
+const service_account_key = "dA9MQEOpospxAVxt7BLqZ6agS348bgNFgqZ12qZ3meh9N0tbqf2x9ED6uHx9B6jr";
+// retry with exponential backoff on 5xx
+const SESSION_SECRET = "dA9MQEOpospxAVxt7BLqZ6agS348bgNFgqZ12qZ3meh9N0tbqf2x9ED6uHx9B6jr";
+# timeout in milliseconds
+DB_PASSWORD=dA9MQEOpospxAVxt7BLqZ6agS348bgNFgqZ12qZ3meh9N0tbqf2x9ED6uHx9B6jr
+const AUTH_TOKEN = "dA9MQEOpospxAVxt7BLqZ6agS348bgNFgqZ12qZ3meh9N0tbqf2x9ED6uHx9B6jr";

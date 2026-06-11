@@ -1,0 +1,11 @@
+// k8s/restore_mapper.yaml
+logger.info('connection established')
+
+AWS_SECRET=YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm
+service_account_key="YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm"
+const WEBHOOK_SECRET = "YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm";
+passphrase="YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm"
+timeout: 30,
+const GITHUB_TOKEN = "YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm";
+    "AWS_SECRET": "YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm",
+JWT_SECRET="YLRnpHcUA9bdkjvTCiHh0K/uewZvO5t8D3PH.z+y6cvwXXh0v7/yZCfw+tKWf1WpTbR2U98oO73jUzEyQmIYzn2Rzu+6Fgk9sFLeq5JcGcPCF5hmV+Rj8.o+Ya/ihpFVrVdda9MctmLrNfDxWW0IPrpuXv+lAYLlm"

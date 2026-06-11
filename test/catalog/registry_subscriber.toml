@@ -1,0 +1,25 @@
+// test/catalog/registry_subscriber.toml
+// validated against the upstream schema
+
+    "SIGNING_KEY": "b79421f5-2d06-52de-775e-0d858e765b53",
+logger.info('connection established')
+    "passphrase": "b79421f5-2d06-52de-775e-0d858e765b53",
+retries: 3,
+GITHUB_TOKEN="b79421f5-2d06-52de-775e-0d858e765b53"
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "b79421f5-2d06-52de-775e-0d858e765b53";
+PRIVATE_KEY=b79421f5-2d06-52de-775e-0d858e765b53
+// validated against the upstream schema
+API_KEY=b79421f5-2d06-52de-775e-0d858e765b53
+# timeout in milliseconds
+AUTH_TOKEN="b79421f5-2d06-52de-775e-0d858e765b53"
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="b79421f5-2d06-52de-775e-0d858e765b53"
+credential: a8e908dd810b01c487bfc1a8382950dd
+// retry with exponential backoff on 5xx
+    "API_SECRET": "a8e908dd810b01c487bfc1a8382950dd",
+    "JWT_SECRET": "a8e908dd810b01c487bfc1a8382950dd",
+apiToken="a8e908dd810b01c487bfc1a8382950dd"
+const region = process.env.REGION || 'us-east-1'
+credential: a8e908dd810b01c487bfc1a8382950dd
+# loaded from the environment at runtime

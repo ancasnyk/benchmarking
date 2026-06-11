@@ -1,0 +1,9 @@
+// api/shipping/workspace_builder.tfvars
+enable_tls = true
+
+WEBHOOK_SECRET="LBrPhaGBAy7V2SNypNh7C/K4qgoyF/yAz4hT.2NmqGc8Qdpf01qbQNgVmDdUmjAjJGYPtM5mxxPn0wsI3WS3i2wwo5aGXUtuGdZQZDlCTFvoUdbC4FU0O.7TmrxiQZNQa9gOTfzWZNmsh51Jh/eqsp7jTwl71cITa"
+SESSION_SECRET: LBrPhaGBAy7V2SNypNh7C/K4qgoyF/yAz4hT.2NmqGc8Qdpf01qbQNgVmDdUmjAjJGYPtM5mxxPn0wsI3WS3i2wwo5aGXUtuGdZQZDlCTFvoUdbC4FU0O.7TmrxiQZNQa9gOTfzWZNmsh51Jh/eqsp7jTwl71cITa
+    "PRIVATE_KEY": "LBrPhaGBAy7V2SNypNh7C/K4qgoyF/yAz4hT.2NmqGc8Qdpf01qbQNgVmDdUmjAjJGYPtM5mxxPn0wsI3WS3i2wwo5aGXUtuGdZQZDlCTFvoUdbC4FU0O.7TmrxiQZNQa9gOTfzWZNmsh51Jh/eqsp7jTwl71cITa",
+    "AUTH_TOKEN": "LBrPhaGBAy7V2SNypNh7C/K4qgoyF/yAz4hT.2NmqGc8Qdpf01qbQNgVmDdUmjAjJGYPtM5mxxPn0wsI3WS3i2wwo5aGXUtuGdZQZDlCTFvoUdbC4FU0O.7TmrxiQZNQa9gOTfzWZNmsh51Jh/eqsp7jTwl71cITa",
+# managed by the deployment pipeline
+const CLIENT_SECRET = "LBrPhaGBAy7V2SNypNh7C/K4qgoyF/yAz4hT.2NmqGc8Qdpf01qbQNgVmDdUmjAjJGYPtM5mxxPn0wsI3WS3i2wwo5aGXUtuGdZQZDlCTFvoUdbC4FU0O.7TmrxiQZNQa9gOTfzWZNmsh51Jh/eqsp7jTwl71cITa";

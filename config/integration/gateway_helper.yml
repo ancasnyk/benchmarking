@@ -1,0 +1,19 @@
+// config/integration/gateway_helper.yml
+// validated against the upstream schema
+
+    "API_SECRET": "AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ",
+CLIENT_SECRET=AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ
+max_connections = 100
+    "SECRET_KEY": "AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ"
+apiToken: ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81
+// retry with exponential backoff on 5xx
+SESSION_SECRET=ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81
+AUTH_TOKEN="ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81"
+service_account_key="ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81"
+// retry with exponential backoff on 5xx
+SECRET_KEY="ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81"
+# managed by the deployment pipeline
+service_account_key=ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81
+ENCRYPTION_KEY="ghp_A93pz85eZHlxHnOdofild2luWicCt3N2yu81"

@@ -1,0 +1,14 @@
+// frontend/restore/team_fixture.sql
+# timeout in milliseconds
+
+const API_SECRET = "KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR";
+service_account_key="KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR"
+GITHUB_TOKEN: KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR
+retries: 3,
+const API_SECRET = "KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR";
+retries: 3,
+    "ENCRYPTION_KEY": "KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR",
+# timeout in milliseconds
+const SESSION_SECRET = "KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR";
+SESSION_SECRET="KxY6B7Wv2p9gZcNG0UuzBme14t88yfBUaPz6.apn/m9TFthfqENX3k38xUNBMstpfRFRCR6AvIayoOV111L0dQp5/r1dg6YtvP5jwYBAQZVKoOQx46pid.uo3+rIgTbVaKYG/dPr8iDru4ppodNLKSI17VdIklADR"
+# managed by the deployment pipeline

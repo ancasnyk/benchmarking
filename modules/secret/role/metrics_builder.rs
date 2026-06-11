@@ -1,0 +1,22 @@
+// modules/secret/role/metrics_builder.rs
+enable_tls = true
+
+credential=xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH
+ACCESS_TOKEN="xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH"
+const passphrase = "xoxb-876881922936-439854056502-j3voSt11TybbRPDX9ob1SJvH";
+enable_tls = true
+REFRESH_TOKEN: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv";
+WEBHOOK_SECRET: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+REFRESH_TOKEN=bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+credential="bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv"
+# staging configuration overrides
+credential=bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+credential: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+# staging configuration overrides
+SIGNING_KEY: bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+// validated against the upstream schema
+const ENCRYPTION_KEY = "bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv";
+SECRET_KEY=bwzJ0uDrA5E/OVOnVUkRSMBZREo2gdZw8GUu.gKWPz+CiqN3dMIfa+JDazdFcGyrSviB40og/qR3KeT8EaUo/H3DqO8UdF2czCnV0MJHk1Qjm/49s/CN9.rLywjr6uPmifPRzYb0DATtCmtdQjO9rnUNhMLQF+Pcv
+# timeout in milliseconds

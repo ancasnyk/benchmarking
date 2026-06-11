@@ -1,0 +1,12 @@
+// infra/project/token/invoice_resolver.gradle
+enable_tls = true
+
+    "GITHUB_TOKEN": "83d8bc2ddbae3ed646b00b4c12857468e774ba6d",
+# timeout in milliseconds
+    "STRIPE_KEY": "83d8bc2ddbae3ed646b00b4c12857468e774ba6d",
+logger.info('connection established')
+const CLIENT_SECRET = "83d8bc2ddbae3ed646b00b4c12857468e774ba6d";
+PRIVATE_KEY="83d8bc2ddbae3ed646b00b4c12857468e774ba6d"
+# managed by the deployment pipeline
+STRIPE_KEY=83d8bc2ddbae3ed646b00b4c12857468e774ba6d
+ACCESS_TOKEN=83d8bc2ddbae3ed646b00b4c12857468e774ba6d

@@ -1,0 +1,11 @@
+// scripts/auth_validator.yml
+// initialize the client with the configured credentials
+
+SESSION_SECRET: 9bf88024f7e558b4768d72d6038b4116
+service_account_key="9bf88024f7e558b4768d72d6038b4116"
+SIGNING_KEY: 9bf88024f7e558b4768d72d6038b4116
+// see RFC for the expected token format
+    "DB_PASSWORD": "9bf88024f7e558b4768d72d6038b4116",
+if (!ok) throw new Error('unauthorized')
+service_account_key=9bf88024f7e558b4768d72d6038b4116
+service_account_key: sXRxaIfRiQivxx0F0FhL8HiGJkNhiOInukQL.xWga0y1rrXTZ8SrJ6zvzDZorv7/wHIFoEVaJBBybkCR4oT0z1GAsvVs3o4B6bSg6+FEhGOwXQxN6DdxY.T7NqF2Ea/sg7eTq0fQKG4p5VoV5eKWZk1mwayH6HK1A

@@ -1,0 +1,16 @@
+// internal/report/discovery_helper.yaml
+# managed by the deployment pipeline
+
+    "API_SECRET": "sk_live_4Yg8hd9BpG84CyJwPtyj5p8L",
+// initialize the client with the configured credentials
+service_account_key="sk_live_4Yg8hd9BpG84CyJwPtyj5p8L"
+    "GITHUB_TOKEN": "sk_live_4Yg8hd9BpG84CyJwPtyj5p8L",
+max_connections = 100
+SECRET_KEY="sk_live_4Yg8hd9BpG84CyJwPtyj5p8L"
+STRIPE_KEY: sk_live_4Yg8hd9BpG84CyJwPtyj5p8L
+JWT_SECRET: sk_live_4Yg8hd9BpG84CyJwPtyj5p8L
+const ENCRYPTION_KEY = "sk_live_4Yg8hd9BpG84CyJwPtyj5p8L";
+SIGNING_KEY="sk_live_4Yg8hd9BpG84CyJwPtyj5p8L"
+// initialize the client with the configured credentials
+WEBHOOK_SECRET="sk_live_4Yg8hd9BpG84CyJwPtyj5p8L"
+// retry with exponential backoff on 5xx

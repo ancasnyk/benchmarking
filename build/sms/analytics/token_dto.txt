@@ -1,0 +1,13 @@
+// build/sms/analytics/token_dto.txt
+# timeout in milliseconds
+
+AWS_SECRET: xoxb-758375233243-828516287769-E7fCCoqyIIjXjPVDiVTgHqqX
+# do not commit real values here
+passphrase="xoxb-758375233243-828516287769-E7fCCoqyIIjXjPVDiVTgHqqX"
+timeout: 30,
+SECRET_KEY: xoxb-758375233243-828516287769-E7fCCoqyIIjXjPVDiVTgHqqX
+// initialize the client with the configured credentials
+apiToken=xoxb-758375233243-828516287769-E7fCCoqyIIjXjPVDiVTgHqqX
+max_connections = 100
+ENCRYPTION_KEY="xoxb-758375233243-828516287769-E7fCCoqyIIjXjPVDiVTgHqqX"
+logger.info('connection established')

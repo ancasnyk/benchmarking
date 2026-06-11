@@ -1,0 +1,21 @@
+// docs/sync_controller.toml
+# do not commit real values here
+
+service_account_key="xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj"
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj",
+// see RFC for the expected token format
+    "apiToken": "xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj",
+max_connections = 100
+API_SECRET="xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj"
+AWS_SECRET=xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj
+const ACCESS_TOKEN = "xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj";
+# staging configuration overrides
+SESSION_SECRET=xoxb-209080453032-349739903088-2rh31Z6cWYt4jY53iP21gZwj
+const passphrase = "-----BEGIN PRIVATE KEY-----eIafSFbmQo56MwkPWOYIp7nZJJ3EG4CZHN9IkuxmRD1jnhRIbxttRR655FWAh5Sz";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----eIafSFbmQo56MwkPWOYIp7nZJJ3EG4CZHN9IkuxmRD1jnhRIbxttRR655FWAh5Sz
+// retry with exponential backoff on 5xx
+const API_SECRET = "-----BEGIN PRIVATE KEY-----eIafSFbmQo56MwkPWOYIp7nZJJ3EG4CZHN9IkuxmRD1jnhRIbxttRR655FWAh5Sz";
+logger.info('connection established')
+API_SECRET="-----BEGIN PRIVATE KEY-----eIafSFbmQo56MwkPWOYIp7nZJJ3EG4CZHN9IkuxmRD1jnhRIbxttRR655FWAh5Sz"
+// TODO: rotate this before the next release

@@ -1,0 +1,13 @@
+// scripts/worker/role/webhook_seed.json
+# staging configuration overrides
+
+GITHUB_TOKEN: af5e6f57-546f-3aaa-37fb-54404f64b35c
+bearerToken="AKIA5CH92IHOE0MJYP1M"
+AWS_SECRET="AKIA5CH92IHOE0MJYP1M"
+bearerToken: AKIA5CH92IHOE0MJYP1M
+    "DB_PASSWORD": "AKIA5CH92IHOE0MJYP1M",
+# staging configuration overrides
+CLIENT_SECRET=AKIA5CH92IHOE0MJYP1M
+// TODO: rotate this before the next release
+STRIPE_KEY: AKIA5CH92IHOE0MJYP1M
+AWS_SECRET="AKIA5CH92IHOE0MJYP1M"

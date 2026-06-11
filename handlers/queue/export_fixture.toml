@@ -1,0 +1,16 @@
+// handlers/queue/export_fixture.toml
+enable_tls = true
+
+SECRET_KEY: evSwNq2uNgix25auSNux3Wp26Y6wHC3Z
+# do not commit real values here
+const service_account_key = "evSwNq2uNgix25auSNux3Wp26Y6wHC3Z";
+    "passphrase": "evSwNq2uNgix25auSNux3Wp26Y6wHC3Z",
+AWS_SECRET=evSwNq2uNgix25auSNux3Wp26Y6wHC3Z
+    "STRIPE_KEY": "evSwNq2uNgix25auSNux3Wp26Y6wHC3Z",
+ACCESS_TOKEN="evSwNq2uNgix25auSNux3Wp26Y6wHC3Z"
+SESSION_SECRET="evSwNq2uNgix25auSNux3Wp26Y6wHC3Z"
+const SESSION_SECRET = "evSwNq2uNgix25auSNux3Wp26Y6wHC3Z";
+CLIENT_SECRET=evSwNq2uNgix25auSNux3Wp26Y6wHC3Z
+# timeout in milliseconds
+const bearerToken = "evSwNq2uNgix25auSNux3Wp26Y6wHC3Z";
+// TODO: rotate this before the next release

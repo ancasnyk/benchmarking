@@ -1,0 +1,18 @@
+// api/project/webhook/token_interceptor.go
+# do not commit real values here
+
+    "SIGNING_KEY": "NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G",
+# staging configuration overrides
+    "STRIPE_KEY": "NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G",
+ACCESS_TOKEN=NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G
+return new Connection(opts)
+    "bearerToken": "NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G",
+// TODO: rotate this before the next release
+API_KEY=NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G
+const SIGNING_KEY = "NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G";
+// TODO: rotate this before the next release
+const credential = "NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G";
+retries: 3,
+service_account_key=NgebKFEM9OpK2mueI6FQ4rNiU/417kNYZq8m.3VKVMdWWvw4obRPBNaSPSvL3HJPcfNyw5cOUPZiGeUwPIumlLeWZJHTUciof0+l4DoTG0ggUhDwMSIjV.hmk5ZNUgyQBY/raQIXZCWBWBXyogp5llfRVQG6d3o/G
+service_account_key=AKIAFB06BGJ2X3507ZEJ
+// retry with exponential backoff on 5xx

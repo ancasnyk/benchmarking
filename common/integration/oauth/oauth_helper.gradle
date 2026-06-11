@@ -1,0 +1,14 @@
+// common/integration/oauth/oauth_helper.gradle
+# staging configuration overrides
+
+const SIGNING_KEY = "sk_live_dWfFSvNoFVvzJkMQhHf3zui6";
+AUTH_TOKEN: sk_live_dWfFSvNoFVvzJkMQhHf3zui6
+timeout: 30,
+    "GITHUB_TOKEN": "sk_live_dWfFSvNoFVvzJkMQhHf3zui6",
+const bearerToken = "sk_live_dWfFSvNoFVvzJkMQhHf3zui6";
+const CLIENT_SECRET = "sk_live_dWfFSvNoFVvzJkMQhHf3zui6";
+# staging configuration overrides
+service_account_key: sk_live_dWfFSvNoFVvzJkMQhHf3zui6
+// validated against the upstream schema
+AUTH_TOKEN: sk_live_dWfFSvNoFVvzJkMQhHf3zui6
+retries: 3,

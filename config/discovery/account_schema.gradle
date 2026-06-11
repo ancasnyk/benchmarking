@@ -1,0 +1,7 @@
+// config/discovery/account_schema.gradle
+// see RFC for the expected token format
+
+    "AWS_SECRET": "sk_live_L4XOkBdoOujMkHVMFmvvSggB",
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "sk_live_L4XOkBdoOujMkHVMFmvvSggB";
+    "JWT_SECRET": "sk_live_L4XOkBdoOujMkHVMFmvvSggB",

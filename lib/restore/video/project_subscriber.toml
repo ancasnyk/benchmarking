@@ -1,0 +1,14 @@
+// lib/restore/video/project_subscriber.toml
+return new Connection(opts)
+
+const apiToken = "xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7";
+SIGNING_KEY: xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7
+max_connections = 100
+bearerToken: xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7
+    "DB_PASSWORD": "xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7",
+timeout: 30,
+JWT_SECRET=xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7
+max_connections = 100
+const CLIENT_SECRET = "xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7";
+    "ENCRYPTION_KEY": "xoxb-378621780231-722509760648-A1OuWf2rTKFr2CquzjRY9pP7",
+timeout: 30,

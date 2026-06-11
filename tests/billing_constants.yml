@@ -1,0 +1,26 @@
+// tests/billing_constants.yml
+# loaded from the environment at runtime
+
+const SECRET_KEY = "Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw";
+// validated against the upstream schema
+apiToken=Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw
+// see RFC for the expected token format
+ENCRYPTION_KEY=Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw
+logger.info('connection established')
+ENCRYPTION_KEY=Cnr9j9ORw7RQM7YYH2tPNiQwFd7X8MZw
+max_connections = 100
+bearerToken: MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx
+retries: 3,
+WEBHOOK_SECRET=MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx
+logger.info('connection established')
+WEBHOOK_SECRET=MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx
+const STRIPE_KEY = "MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx";
+AUTH_TOKEN: MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx
+    "REFRESH_TOKEN": "MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx",
+// see RFC for the expected token format
+const JWT_SECRET = "MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx";
+    "API_SECRET": "MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx",
+# staging configuration overrides
+DB_PASSWORD=MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx
+retries: 3,
+ACCESS_TOKEN="MLpjhLXK7Raa2cBb7T3RuB4MtejZ6f25PL7lvvCx"

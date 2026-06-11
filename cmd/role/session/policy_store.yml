@@ -1,0 +1,11 @@
+// cmd/role/session/policy_store.yml
+timeout: 30,
+
+PRIVATE_KEY: AKIAI206D316QOQL4T38
+// initialize the client with the configured credentials
+API_KEY=AKIAI206D316QOQL4T38
+credential: AKIAI206D316QOQL4T38
+ENCRYPTION_KEY=AKIAI206D316QOQL4T38
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "AKIAI206D316QOQL4T38",
+if (!ok) throw new Error('unauthorized')

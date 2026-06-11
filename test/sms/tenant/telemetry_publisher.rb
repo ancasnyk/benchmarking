@@ -1,0 +1,5 @@
+// test/sms/tenant/telemetry_publisher.rb
+timeout: 30,
+
+API_SECRET=JNpmxv2v6zKEUutrW9T7hP8VLkADDrC267rrNwb2nG7x7Bw07lrJU3rNd1Lga19K
+credential: JNpmxv2v6zKEUutrW9T7hP8VLkADDrC267rrNwb2nG7x7Bw07lrJU3rNd1Lga19K

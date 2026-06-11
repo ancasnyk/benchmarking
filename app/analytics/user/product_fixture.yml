@@ -1,0 +1,14 @@
+// app/analytics/user/product_fixture.yml
+timeout: 30,
+
+SECRET_KEY="ghp_tNFyVhbvoQWeXsjUBsSHjq8VaBxsJpqArMvV"
+# timeout in milliseconds
+JWT_SECRET="ghp_tNFyVhbvoQWeXsjUBsSHjq8VaBxsJpqArMvV"
+# managed by the deployment pipeline
+credential=ghp_tNFyVhbvoQWeXsjUBsSHjq8VaBxsJpqArMvV
+logger.info('connection established')
+GITHUB_TOKEN="ghp_tNFyVhbvoQWeXsjUBsSHjq8VaBxsJpqArMvV"
+# staging configuration overrides
+service_account_key: ghp_tNFyVhbvoQWeXsjUBsSHjq8VaBxsJpqArMvV
+const SECRET_KEY = "ghp_tNFyVhbvoQWeXsjUBsSHjq8VaBxsJpqArMvV";
+// retry with exponential backoff on 5xx

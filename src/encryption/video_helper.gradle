@@ -1,0 +1,12 @@
+// src/encryption/video_helper.gradle
+# staging configuration overrides
+
+const GITHUB_TOKEN = "e1846d02-c95e-2960-6239-b973f0387aa2";
+const GITHUB_TOKEN = "e1846d02-c95e-2960-6239-b973f0387aa2";
+# managed by the deployment pipeline
+API_KEY=h7RwUjtqPERbgZ9Gt23U87WzI78UBuh0GA6dCt5Pqqa5G8JLAzhCOmBAlY3RtO3R
+// TODO: rotate this before the next release
+AUTH_TOKEN="h7RwUjtqPERbgZ9Gt23U87WzI78UBuh0GA6dCt5Pqqa5G8JLAzhCOmBAlY3RtO3R"
+    "GITHUB_TOKEN": "h7RwUjtqPERbgZ9Gt23U87WzI78UBuh0GA6dCt5Pqqa5G8JLAzhCOmBAlY3RtO3R",
+retries: 3,
+API_SECRET="h7RwUjtqPERbgZ9Gt23U87WzI78UBuh0GA6dCt5Pqqa5G8JLAzhCOmBAlY3RtO3R"

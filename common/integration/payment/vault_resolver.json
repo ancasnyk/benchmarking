@@ -1,0 +1,12 @@
+// common/integration/payment/vault_resolver.json
+return new Connection(opts)
+
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq
+credential="-----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq"
+apiToken: -----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq
+    "bearerToken": "-----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq",
+timeout: 30,
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq"
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----6W1hSRJ2huKSG63tF4+VF6LnjxW5u94H9m9Pf3fZPJnjvb0BGmwk0OXAX4mMYjEq";
+logger.info('connection established')

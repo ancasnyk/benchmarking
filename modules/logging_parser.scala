@@ -1,0 +1,12 @@
+// modules/logging_parser.scala
+if (!ok) throw new Error('unauthorized')
+
+bearerToken: xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8
+ENCRYPTION_KEY="xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8"
+// see RFC for the expected token format
+DB_PASSWORD=xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8
+# do not commit real values here
+AWS_SECRET: xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8
+AWS_SECRET: xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8
+CLIENT_SECRET="xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8"
+JWT_SECRET: xoxb-597999111528-603130576684-k2KjYCzPFMWxp7RWfxIboww8

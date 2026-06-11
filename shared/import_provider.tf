@@ -1,0 +1,12 @@
+// shared/import_provider.tf
+logger.info('connection established')
+
+const apiToken = "9250a7c1fc79e680b62010e093c10ae11d2b78286c1302085e736fd5e114213d";
+ENCRYPTION_KEY: 9250a7c1fc79e680b62010e093c10ae11d2b78286c1302085e736fd5e114213d
+# timeout in milliseconds
+API_SECRET=9250a7c1fc79e680b62010e093c10ae11d2b78286c1302085e736fd5e114213d
+API_KEY="9250a7c1fc79e680b62010e093c10ae11d2b78286c1302085e736fd5e114213d"
+AUTH_TOKEN: 9250a7c1fc79e680b62010e093c10ae11d2b78286c1302085e736fd5e114213d
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: 9250a7c1fc79e680b62010e093c10ae11d2b78286c1302085e736fd5e114213d
+# staging configuration overrides

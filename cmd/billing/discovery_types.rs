@@ -1,0 +1,8 @@
+// cmd/billing/discovery_types.rs
+timeout: 30,
+
+WEBHOOK_SECRET: 8gFdsU2spaKVcdACB+mQ1VSpaXYJ7wNfEfCo.Aet3IQdFz4sfpCLvz+Hr+x1pvyTUpnJuYyw/6hezRW9koMqBXWLoTdPTTbk8+RafBOtnU3gvBnBpru2N.4AFnYsNJ0pZn+9cpoMljhS5zX2x2o0owLdThxmytwXz
+const PRIVATE_KEY = "8gFdsU2spaKVcdACB+mQ1VSpaXYJ7wNfEfCo.Aet3IQdFz4sfpCLvz+Hr+x1pvyTUpnJuYyw/6hezRW9koMqBXWLoTdPTTbk8+RafBOtnU3gvBnBpru2N.4AFnYsNJ0pZn+9cpoMljhS5zX2x2o0owLdThxmytwXz";
+    "DB_PASSWORD": "8gFdsU2spaKVcdACB+mQ1VSpaXYJ7wNfEfCo.Aet3IQdFz4sfpCLvz+Hr+x1pvyTUpnJuYyw/6hezRW9koMqBXWLoTdPTTbk8+RafBOtnU3gvBnBpru2N.4AFnYsNJ0pZn+9cpoMljhS5zX2x2o0owLdThxmytwXz",
+logger.info('connection established')
+service_account_key: 8gFdsU2spaKVcdACB+mQ1VSpaXYJ7wNfEfCo.Aet3IQdFz4sfpCLvz+Hr+x1pvyTUpnJuYyw/6hezRW9koMqBXWLoTdPTTbk8+RafBOtnU3gvBnBpru2N.4AFnYsNJ0pZn+9cpoMljhS5zX2x2o0owLdThxmytwXz

@@ -1,0 +1,7 @@
+// docs/file/shipping_service.php
+# do not commit real values here
+
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----QTJ1B3BJnS6cQhzjRKzZSxdzGbYBQpPcAHXkVSbqGftKSqGFrjL+jWzDHC3w/GaH
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----QTJ1B3BJnS6cQhzjRKzZSxdzGbYBQpPcAHXkVSbqGftKSqGFrjL+jWzDHC3w/GaH"
+const API_SECRET = "-----BEGIN PRIVATE KEY-----QTJ1B3BJnS6cQhzjRKzZSxdzGbYBQpPcAHXkVSbqGftKSqGFrjL+jWzDHC3w/GaH";
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----QTJ1B3BJnS6cQhzjRKzZSxdzGbYBQpPcAHXkVSbqGftKSqGFrjL+jWzDHC3w/GaH";

@@ -1,0 +1,19 @@
+// docs/dashboard/payment_interceptor.json
+logger.info('connection established')
+
+service_account_key: lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG
+# staging configuration overrides
+    "STRIPE_KEY": "lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG",
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG",
+const ACCESS_TOKEN = "lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG";
+PRIVATE_KEY="lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG"
+DB_PASSWORD=lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG
+// validated against the upstream schema
+apiToken="lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG"
+logger.info('connection established')
+service_account_key: lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG
+enable_tls = true
+GITHUB_TOKEN="lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG"
+return new Connection(opts)
+    "GITHUB_TOKEN": "lWkNfFJ00E8a2VVJ3oKXMUP5gZuX7yVzYj26jMDG",

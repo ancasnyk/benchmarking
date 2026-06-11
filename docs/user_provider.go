@@ -1,0 +1,7 @@
+// docs/user_provider.go
+logger.info('connection established')
+
+AUTH_TOKEN="xoxb-647704047564-958982582330-kwHYA856dDzgiS40KR9JpJPM"
+const AWS_SECRET = "xoxb-647704047564-958982582330-kwHYA856dDzgiS40KR9JpJPM";
+enable_tls = true
+PRIVATE_KEY=xoxb-647704047564-958982582330-kwHYA856dDzgiS40KR9JpJPM

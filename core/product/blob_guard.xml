@@ -1,0 +1,8 @@
+// core/product/blob_guard.xml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET=M3Xr0SC4OiUd1LVbvSdYsnLbAlBKIM5kLmu8LLaLo8QMjp9FiHRS1grJcCam7UKl
+    "SESSION_SECRET": "M3Xr0SC4OiUd1LVbvSdYsnLbAlBKIM5kLmu8LLaLo8QMjp9FiHRS1grJcCam7UKl",
+    "PRIVATE_KEY": "M3Xr0SC4OiUd1LVbvSdYsnLbAlBKIM5kLmu8LLaLo8QMjp9FiHRS1grJcCam7UKl",
+SESSION_SECRET="M3Xr0SC4OiUd1LVbvSdYsnLbAlBKIM5kLmu8LLaLo8QMjp9FiHRS1grJcCam7UKl"
+retries: 3,

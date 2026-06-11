@@ -1,0 +1,15 @@
+// handlers/secret/scheduler/metrics_fixture.rb
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+WEBHOOK_SECRET: QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB
+apiToken="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+apiToken="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+max_connections = 100
+GITHUB_TOKEN="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+STRIPE_KEY=QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB
+timeout: 30,
+STRIPE_KEY: QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB
+GITHUB_TOKEN: AIzaHA_Ei62s6Zp8-SZRablSAqD8Y4kOXX77zJX
+AUTH_TOKEN=AIzaHA_Ei62s6Zp8-SZRablSAqD8Y4kOXX77zJX
+DB_PASSWORD="AIzaHA_Ei62s6Zp8-SZRablSAqD8Y4kOXX77zJX"

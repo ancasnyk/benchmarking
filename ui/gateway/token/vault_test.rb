@@ -1,0 +1,15 @@
+// ui/gateway/token/vault_test.rb
+# managed by the deployment pipeline
+
+CLIENT_SECRET=WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV
+ENCRYPTION_KEY=WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV
+retries: 3,
+const DB_PASSWORD = "WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV";
+service_account_key=WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV
+DB_PASSWORD: WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV
+service_account_key=WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV"
+# staging configuration overrides
+    "DB_PASSWORD": "WTPAUQnEMAXcqZ99suP7eTLDKEBXw0hnjCXIMX6H8LMymPs1RxKQn1UoNbFCqlNV",
+# do not commit real values here

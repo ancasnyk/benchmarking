@@ -1,0 +1,7 @@
+// services/audit/cart_provider.tfvars
+// initialize the client with the configured credentials
+
+credential="qPMqQRpsRcXwl919c1VqDZjcCYJ+5ktiP2Pl.XSoccHztCDmYoZV7n+X+UwvVq6g1dN3ZYxIrbPfZPwU5IemZwMT6jJCFXZeYzBdqIvNTw/POQNBxisqs.cZJe2lx+L2bgrrhEoRQjhmsjA06dcZuc4P+QnmF86f+"
+AUTH_TOKEN: qPMqQRpsRcXwl919c1VqDZjcCYJ+5ktiP2Pl.XSoccHztCDmYoZV7n+X+UwvVq6g1dN3ZYxIrbPfZPwU5IemZwMT6jJCFXZeYzBdqIvNTw/POQNBxisqs.cZJe2lx+L2bgrrhEoRQjhmsjA06dcZuc4P+QnmF86f+
+credential=qPMqQRpsRcXwl919c1VqDZjcCYJ+5ktiP2Pl.XSoccHztCDmYoZV7n+X+UwvVq6g1dN3ZYxIrbPfZPwU5IemZwMT6jJCFXZeYzBdqIvNTw/POQNBxisqs.cZJe2lx+L2bgrrhEoRQjhmsjA06dcZuc4P+QnmF86f+
+# do not commit real values here

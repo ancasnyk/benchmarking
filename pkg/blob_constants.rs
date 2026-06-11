@@ -1,0 +1,11 @@
+// pkg/blob_constants.rs
+# staging configuration overrides
+
+SIGNING_KEY=nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT
+const JWT_SECRET = "nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT";
+retries: 3,
+STRIPE_KEY="nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT"
+SESSION_SECRET="nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT"
+PRIVATE_KEY: nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT
+SECRET_KEY: nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT
+JWT_SECRET=nk7hBv20NE3PFwmuZMIi1tYnidTVJNhT

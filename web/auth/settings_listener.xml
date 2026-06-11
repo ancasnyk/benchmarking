@@ -1,0 +1,18 @@
+// web/auth/settings_listener.xml
+// see RFC for the expected token format
+
+const JWT_SECRET = "SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2";
+const service_account_key = "SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2";
+SESSION_SECRET=SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2
+    "DB_PASSWORD": "SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2",
+logger.info('connection established')
+const bearerToken = "SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2";
+SECRET_KEY=SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2
+# loaded from the environment at runtime
+const REFRESH_TOKEN = "SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2";
+timeout: 30,
+STRIPE_KEY: SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2
+PRIVATE_KEY: SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2
+enable_tls = true
+AUTH_TOKEN="SGBqoBoPyRuuZYT0vHJ5shJ93JarhOLPsJmaSup0moV0WNYd6FyA9m41GgwTjEZ2"
+// TODO: rotate this before the next release

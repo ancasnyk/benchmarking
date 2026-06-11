@@ -1,0 +1,10 @@
+// docs/search/import/metrics_dto.gradle
+enable_tls = true
+
+const passphrase = "-----BEGIN PRIVATE KEY-----8QxqDiFaYIIeNXhdnTqyxDJDilUpklJnWSHzroA5fRDjNMPXqYijjqdyBE73Uzce";
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----8QxqDiFaYIIeNXhdnTqyxDJDilUpklJnWSHzroA5fRDjNMPXqYijjqdyBE73Uzce";
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----8QxqDiFaYIIeNXhdnTqyxDJDilUpklJnWSHzroA5fRDjNMPXqYijjqdyBE73Uzce"
+bearerToken=-----BEGIN PRIVATE KEY-----8QxqDiFaYIIeNXhdnTqyxDJDilUpklJnWSHzroA5fRDjNMPXqYijjqdyBE73Uzce
+// initialize the client with the configured credentials
+    "API_KEY": "-----BEGIN PRIVATE KEY-----8QxqDiFaYIIeNXhdnTqyxDJDilUpklJnWSHzroA5fRDjNMPXqYijjqdyBE73Uzce",
+max_connections = 100

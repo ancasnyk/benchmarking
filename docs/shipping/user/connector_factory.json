@@ -1,0 +1,22 @@
+// docs/shipping/user/connector_factory.json
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=jR6JBYOtH/irfrx2JmISlz5pfqmxKM2H6EcpkEVN
+DB_PASSWORD="jR6JBYOtH/irfrx2JmISlz5pfqmxKM2H6EcpkEVN"
+// TODO: rotate this before the next release
+    "API_SECRET": "tcD1qECAatgMvqNU8Lk0NoHLXkpGUfX4rIw30ocGC4nU8oQKOO6gtZh8W6F7mHQ9",
+# timeout in milliseconds
+JWT_SECRET="tcD1qECAatgMvqNU8Lk0NoHLXkpGUfX4rIw30ocGC4nU8oQKOO6gtZh8W6F7mHQ9"
+    "ENCRYPTION_KEY": "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa",
+WEBHOOK_SECRET="xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa"
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa
+const service_account_key = "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa";
+AWS_SECRET: xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa";
+const CLIENT_SECRET = "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa";
+REFRESH_TOKEN: xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa
+# loaded from the environment at runtime
+PRIVATE_KEY="xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa"
+JWT_SECRET="xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa"

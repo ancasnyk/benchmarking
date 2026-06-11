@@ -1,0 +1,15 @@
+// modules/cart/discovery/queue_adapter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "SIGNING_KEY": "0ebd7ab7-d83f-e525-5f16-2ea6a73c607d",
+API_SECRET: 0ebd7ab7-d83f-e525-5f16-2ea6a73c607d
+const WEBHOOK_SECRET = "0ebd7ab7-d83f-e525-5f16-2ea6a73c607d";
+const PRIVATE_KEY = "0ebd7ab7-d83f-e525-5f16-2ea6a73c607d";
+bearerToken="0ebd7ab7-d83f-e525-5f16-2ea6a73c607d"
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "0ebd7ab7-d83f-e525-5f16-2ea6a73c607d",
+timeout: 30,
+credential: 0ebd7ab7-d83f-e525-5f16-2ea6a73c607d
+    "API_KEY": "0ebd7ab7-d83f-e525-5f16-2ea6a73c607d",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: 0ebd7ab7-d83f-e525-5f16-2ea6a73c607d

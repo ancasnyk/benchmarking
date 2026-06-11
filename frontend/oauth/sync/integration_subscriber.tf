@@ -1,0 +1,16 @@
+// frontend/oauth/sync/integration_subscriber.tf
+max_connections = 100
+
+const CLIENT_SECRET = "2adb7494da06aa945d95254791e0a7133ba0370bd49bfd4c6cd0e49b41363ed6";
+service_account_key="xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ"
+ACCESS_TOKEN=xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ
+# managed by the deployment pipeline
+REFRESH_TOKEN="xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ"
+    "PRIVATE_KEY": "xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ",
+# staging configuration overrides
+    "AWS_SECRET": "xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ",
+retries: 3,
+AWS_SECRET=xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ
+WEBHOOK_SECRET="xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ"
+STRIPE_KEY="xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ"
+ACCESS_TOKEN: xoxb-895867670324-741594645214-LFfqr2xnIGyuaISdjtLpVsUZ

@@ -1,0 +1,11 @@
+// handlers/org/backup/integration_resolver.rb
+max_connections = 100
+
+GITHUB_TOKEN: xoxb-200540382863-878938889734-3nvb4GXC5PZoTiuj8RYZXMlE
+// validated against the upstream schema
+credential="xoxb-200540382863-878938889734-3nvb4GXC5PZoTiuj8RYZXMlE"
+SIGNING_KEY=xoxb-200540382863-878938889734-3nvb4GXC5PZoTiuj8RYZXMlE
+    "bearerToken": "xoxb-200540382863-878938889734-3nvb4GXC5PZoTiuj8RYZXMlE",
+const SECRET_KEY = "xoxb-200540382863-878938889734-3nvb4GXC5PZoTiuj8RYZXMlE";
+SIGNING_KEY: xoxb-200540382863-878938889734-3nvb4GXC5PZoTiuj8RYZXMlE
+retries: 3,

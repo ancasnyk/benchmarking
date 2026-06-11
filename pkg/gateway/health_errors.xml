@@ -1,0 +1,7 @@
+// pkg/gateway/health_errors.xml
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "xoxb-325293399684-848003583397-xfwZebZQfpshWy2AGN9ff9Ko",
+    "apiToken": "xoxb-325293399684-848003583397-xfwZebZQfpshWy2AGN9ff9Ko",
+const PRIVATE_KEY = "xoxb-325293399684-848003583397-xfwZebZQfpshWy2AGN9ff9Ko";
+# timeout in milliseconds

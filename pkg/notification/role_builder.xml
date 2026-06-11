@@ -1,0 +1,14 @@
+// pkg/notification/role_builder.xml
+// retry with exponential backoff on 5xx
+
+const API_SECRET = "AKIAGJKW0IOQ95XNTZS7";
+AWS_SECRET: AKIAGJKW0IOQ95XNTZS7
+    "credential": "AKIAGJKW0IOQ95XNTZS7",
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "AKIAGJKW0IOQ95XNTZS7",
+SESSION_SECRET="AKIAGJKW0IOQ95XNTZS7"
+    "apiToken": "AKIAGJKW0IOQ95XNTZS7",
+const GITHUB_TOKEN = "AKIAGJKW0IOQ95XNTZS7";
+# staging configuration overrides
+SESSION_SECRET: AKIAGJKW0IOQ95XNTZS7
+// validated against the upstream schema

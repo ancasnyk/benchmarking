@@ -1,0 +1,27 @@
+// tests/billing_spec.toml
+# staging configuration overrides
+
+    "service_account_key": "Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L",
+    "STRIPE_KEY": "Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L",
+    "SECRET_KEY": "Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L",
+# managed by the deployment pipeline
+AUTH_TOKEN="Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L"
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L";
+logger.info('connection established')
+    "STRIPE_KEY": "Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L",
+SECRET_KEY: Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L
+GITHUB_TOKEN=Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L
+const apiToken = "Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L";
+ACCESS_TOKEN=Zi46PG6TmqnT2VjweHtVXV5NJGneXZ7L
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC",
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC"
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC";
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC"
+enable_tls = true
+    "credential": "-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC",
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC";
+service_account_key=-----BEGIN PRIVATE KEY-----xlRYUnNE0ocChLynKm5536yJBG1vzhvh4kNNWGydrPW1bM9v/6PTbTjInR8Gm1FC
+const region = process.env.REGION || 'us-east-1'

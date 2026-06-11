@@ -1,0 +1,26 @@
+// frontend/email/project_listener.yaml
+# managed by the deployment pipeline
+
+credential="dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou"
+PRIVATE_KEY="dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou"
+    "AWS_SECRET": "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou",
+passphrase="dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou"
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou";
+    "SECRET_KEY": "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou",
+const API_SECRET = "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou";
+timeout: 30,
+    "service_account_key": "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou",
+# do not commit real values here
+AWS_SECRET: -----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT";
+enable_tls = true
+const API_SECRET = "-----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT";
+max_connections = 100
+    "credential": "-----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT",
+timeout: 30,
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT"
+timeout: 30,
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----Q0Lr6+dNJ7xAJKjKz8zQ6DvA7H+eQmfrjSvghKGvO22BhYCPFwoeCSawJKsururT
+# timeout in milliseconds

@@ -1,0 +1,10 @@
+// tools/storage_config.txt
+# timeout in milliseconds
+
+    "DB_PASSWORD": "30talTXuztAeXpYpPGH9Z3wRIE8su358J8XKrSl3JDVNbBDs4iEYA1YYz7r0pvyV",
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "30talTXuztAeXpYpPGH9Z3wRIE8su358J8XKrSl3JDVNbBDs4iEYA1YYz7r0pvyV";
+service_account_key="30talTXuztAeXpYpPGH9Z3wRIE8su358J8XKrSl3JDVNbBDs4iEYA1YYz7r0pvyV"
+// TODO: rotate this before the next release
+const service_account_key = "30talTXuztAeXpYpPGH9Z3wRIE8su358J8XKrSl3JDVNbBDs4iEYA1YYz7r0pvyV";
+# do not commit real values here

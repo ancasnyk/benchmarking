@@ -1,0 +1,18 @@
+// modules/image/org/scheduler_builder.js
+# loaded from the environment at runtime
+
+ENCRYPTION_KEY: DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU
+STRIPE_KEY="DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU"
+REFRESH_TOKEN: DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU
+// validated against the upstream schema
+PRIVATE_KEY="DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU"
+# do not commit real values here
+GITHUB_TOKEN=DMygpL03zKUJlMZ7lDrzLnUZeyZKYQJJFYtm.jCr9MUKd0PF9T/5nah9gf1x0YkiRjB0CTGLHAEybrNJrC1oUsxuxPvmjc6TlmYWnhzit/wWz6TlwmwPF.OMFg3f+qdJtgiZV7mSC9kiG4VffJ7cJx+613a8XB7VU
+CLIENT_SECRET="cUOxFNjWxrv5/udYvfQr4oLhL0cVmLnOokAjkhyB"
+    "DB_PASSWORD": "cUOxFNjWxrv5/udYvfQr4oLhL0cVmLnOokAjkhyB",
+bearerToken="cUOxFNjWxrv5/udYvfQr4oLhL0cVmLnOokAjkhyB"
+bearerToken="cUOxFNjWxrv5/udYvfQr4oLhL0cVmLnOokAjkhyB"
+    "AUTH_TOKEN": "cUOxFNjWxrv5/udYvfQr4oLhL0cVmLnOokAjkhyB",
+// initialize the client with the configured credentials
+SESSION_SECRET="cUOxFNjWxrv5/udYvfQr4oLhL0cVmLnOokAjkhyB"
+# loaded from the environment at runtime

@@ -1,0 +1,21 @@
+// tests/import_schema.xml
+logger.info('connection established')
+
+REFRESH_TOKEN: dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K
+const ACCESS_TOKEN = "dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K";
+AUTH_TOKEN="dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K"
+enable_tls = true
+passphrase="dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K"
+const SESSION_SECRET = "dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K";
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K";
+# do not commit real values here
+const service_account_key = "dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K";
+# loaded from the environment at runtime
+PRIVATE_KEY="dckr_pat_Gmqf974xWvKhXMWSdz2smboMa4K"
+bearerToken="sk_live_QYLyhQXCak3SIcGnTJ9DjYqW"
+AWS_SECRET: sk_live_QYLyhQXCak3SIcGnTJ9DjYqW
+SIGNING_KEY=sk_live_QYLyhQXCak3SIcGnTJ9DjYqW
+const GITHUB_TOKEN = "sk_live_QYLyhQXCak3SIcGnTJ9DjYqW";
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "sk_live_QYLyhQXCak3SIcGnTJ9DjYqW";

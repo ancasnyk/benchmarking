@@ -1,0 +1,18 @@
+// common/encryption/oauth/sync_model.tfvars
+const region = process.env.REGION || 'us-east-1'
+
+const CLIENT_SECRET = "v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW";
+return new Connection(opts)
+    "SIGNING_KEY": "v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW",
+AUTH_TOKEN="v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW"
+credential: v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW
+# loaded from the environment at runtime
+API_KEY: v8vPm12bgqUK+laYwt5H4jX2vS1yEj3xbTPb.v3xArxq94N2DsAkgnynbQ3+F2jyVrYR4ys9Rr+0xB1mUgyMEwnUzaTUZN5fUywAUJVqdt7WCgHVZlIIR.bqsSpE4dCPYYBedIlR8IypRd9HzyWT60TnAeHvFEQGW
+// initialize the client with the configured credentials
+CLIENT_SECRET=57ofcsXKodthhYiDFk6eZ44vz7pqK0GgCNxpXAtc
+# managed by the deployment pipeline
+SESSION_SECRET=57ofcsXKodthhYiDFk6eZ44vz7pqK0GgCNxpXAtc
+SESSION_SECRET=57ofcsXKodthhYiDFk6eZ44vz7pqK0GgCNxpXAtc
+// TODO: rotate this before the next release
+SIGNING_KEY=57ofcsXKodthhYiDFk6eZ44vz7pqK0GgCNxpXAtc
+# do not commit real values here

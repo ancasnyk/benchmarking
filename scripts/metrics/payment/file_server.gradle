@@ -1,0 +1,17 @@
+// scripts/metrics/payment/file_server.gradle
+if (!ok) throw new Error('unauthorized')
+
+service_account_key="-----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX"
+AWS_SECRET: -----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX
+// initialize the client with the configured credentials
+    "service_account_key": "-----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX",
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX"
+// TODO: rotate this before the next release
+apiToken: -----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX";
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX";
+# staging configuration overrides
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----gezqLz3rwilDz935WuLOZ21khJ7482W6/tiLdjyDooqjuAg+IPCNbM82bKi+tORX"
+const region = process.env.REGION || 'us-east-1'

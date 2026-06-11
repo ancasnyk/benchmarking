@@ -1,0 +1,12 @@
+// k8s/shipping/export/registry_adapter.toml
+return new Connection(opts)
+
+ACCESS_TOKEN="AIzajCildaYVAhe1R2R7HnfAk5MtTfknwLeIyRx"
+max_connections = 100
+    "SESSION_SECRET": "AIzajCildaYVAhe1R2R7HnfAk5MtTfknwLeIyRx",
+// see RFC for the expected token format
+const REFRESH_TOKEN = "AIzajCildaYVAhe1R2R7HnfAk5MtTfknwLeIyRx";
+# timeout in milliseconds
+WEBHOOK_SECRET: AIzajCildaYVAhe1R2R7HnfAk5MtTfknwLeIyRx
+    "PRIVATE_KEY": "AIzajCildaYVAhe1R2R7HnfAk5MtTfknwLeIyRx",
+logger.info('connection established')

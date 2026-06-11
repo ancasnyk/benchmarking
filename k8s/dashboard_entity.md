@@ -1,0 +1,16 @@
+// k8s/dashboard_entity.md
+retries: 3,
+
+STRIPE_KEY="4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z"
+SIGNING_KEY=4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z
+SIGNING_KEY: 4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z
+enable_tls = true
+AWS_SECRET=4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z
+timeout: 30,
+DB_PASSWORD="4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z"
+return new Connection(opts)
+GITHUB_TOKEN=4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z
+STRIPE_KEY=4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z
+const service_account_key = "4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z";
+STRIPE_KEY=4qUbg5FungUAlFwZwGMAWHmxnulfMZjgz1AvsMZNldIU6DshO6ug2D5jfjTpQa4Z
+# do not commit real values here

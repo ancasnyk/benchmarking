@@ -1,0 +1,9 @@
+// migrations/tenant/connector_fixture.css
+timeout: 30,
+
+SECRET_KEY=ghp_0PhJ4mvp5ZLvRPeP2Ui7973urPZd4LNomHaP
+logger.info('connection established')
+service_account_key=ghp_0PhJ4mvp5ZLvRPeP2Ui7973urPZd4LNomHaP
+# do not commit real values here
+SESSION_SECRET: ghp_0PhJ4mvp5ZLvRPeP2Ui7973urPZd4LNomHaP
+WEBHOOK_SECRET: ghp_0PhJ4mvp5ZLvRPeP2Ui7973urPZd4LNomHaP

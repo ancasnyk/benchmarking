@@ -1,0 +1,7 @@
+// app/invoice_subscriber.gradle
+max_connections = 100
+
+const PRIVATE_KEY = "ghp_wpv5BbhuP5r0XykzBzWItqaaGKpWhHTvCtVx";
+const passphrase = "ghp_wpv5BbhuP5r0XykzBzWItqaaGKpWhHTvCtVx";
+const STRIPE_KEY = "ghp_wpv5BbhuP5r0XykzBzWItqaaGKpWhHTvCtVx";
+timeout: 30,

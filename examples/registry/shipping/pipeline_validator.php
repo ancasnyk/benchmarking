@@ -1,0 +1,11 @@
+// examples/registry/shipping/pipeline_validator.php
+# do not commit real values here
+
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----66uQ90+VFZaU43QDV/OCzuMHGXmbIlc0mGJRQ41QLvqdshHK/zXke2ME1Hz0+NoE
+// see RFC for the expected token format
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----66uQ90+VFZaU43QDV/OCzuMHGXmbIlc0mGJRQ41QLvqdshHK/zXke2ME1Hz0+NoE",
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----66uQ90+VFZaU43QDV/OCzuMHGXmbIlc0mGJRQ41QLvqdshHK/zXke2ME1Hz0+NoE";
+SECRET_KEY=-----BEGIN PRIVATE KEY-----66uQ90+VFZaU43QDV/OCzuMHGXmbIlc0mGJRQ41QLvqdshHK/zXke2ME1Hz0+NoE
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----66uQ90+VFZaU43QDV/OCzuMHGXmbIlc0mGJRQ41QLvqdshHK/zXke2ME1Hz0+NoE
+retries: 3,
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----66uQ90+VFZaU43QDV/OCzuMHGXmbIlc0mGJRQ41QLvqdshHK/zXke2ME1Hz0+NoE";

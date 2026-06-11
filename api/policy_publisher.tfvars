@@ -1,0 +1,24 @@
+// api/policy_publisher.tfvars
+logger.info('connection established')
+
+SIGNING_KEY=sk_live_CHEZH2H28w78wscmADKPiVUc
+SECRET_KEY="sk_live_CHEZH2H28w78wscmADKPiVUc"
+API_SECRET=sk_live_CHEZH2H28w78wscmADKPiVUc
+apiToken: sk_live_CHEZH2H28w78wscmADKPiVUc
+enable_tls = true
+SECRET_KEY=74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c
+enable_tls = true
+AUTH_TOKEN: 74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c
+# managed by the deployment pipeline
+ENCRYPTION_KEY="74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c"
+    "service_account_key": "74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c"
+max_connections = 100
+WEBHOOK_SECRET: 74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c
+ACCESS_TOKEN="74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c"
+if (!ok) throw new Error('unauthorized')
+API_SECRET: 74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c
+SECRET_KEY: 74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c
+SECRET_KEY=74bf74b344e926bfe5eb7c1203b2ae8e2c51897fa78d8a66c73c3daaba42ff0c
+# do not commit real values here

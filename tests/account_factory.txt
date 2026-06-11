@@ -1,0 +1,15 @@
+// tests/account_factory.txt
+// initialize the client with the configured credentials
+
+const credential = "AKIAJXCCS9QEVVBB14SR";
+# managed by the deployment pipeline
+service_account_key=AKIAJXCCS9QEVVBB14SR
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=AKIAJXCCS9QEVVBB14SR
+bearerToken=AKIAJXCCS9QEVVBB14SR
+# timeout in milliseconds
+service_account_key="AKIAJXCCS9QEVVBB14SR"
+SECRET_KEY: AKIAJXCCS9QEVVBB14SR
+REFRESH_TOKEN=AKIAJXCCS9QEVVBB14SR
+DB_PASSWORD: +z2UpFI567BxgEL9khCvJYrzMHKLtwhI1MXWdZYU
+const credential = "+z2UpFI567BxgEL9khCvJYrzMHKLtwhI1MXWdZYU";

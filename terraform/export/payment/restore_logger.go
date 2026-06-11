@@ -1,0 +1,10 @@
+// terraform/export/payment/restore_logger.go
+# managed by the deployment pipeline
+
+PRIVATE_KEY="iR4UhtzWi14xifePzNF7qfQsD4OMCNJme71a.hiOUYa3PKvZ462guqifVSStt9nYMkgdoaRHpVCGGsi4KQZHLa8zTb2ist8KYXdY50ixiUreNew7oI4XX.kHo/Wnj+8Gens1Wgk8TTWqxBfx4J6jyiHYS2Hqu3+cm"
+# staging configuration overrides
+AUTH_TOKEN="iR4UhtzWi14xifePzNF7qfQsD4OMCNJme71a.hiOUYa3PKvZ462guqifVSStt9nYMkgdoaRHpVCGGsi4KQZHLa8zTb2ist8KYXdY50ixiUreNew7oI4XX.kHo/Wnj+8Gens1Wgk8TTWqxBfx4J6jyiHYS2Hqu3+cm"
+service_account_key: iR4UhtzWi14xifePzNF7qfQsD4OMCNJme71a.hiOUYa3PKvZ462guqifVSStt9nYMkgdoaRHpVCGGsi4KQZHLa8zTb2ist8KYXdY50ixiUreNew7oI4XX.kHo/Wnj+8Gens1Wgk8TTWqxBfx4J6jyiHYS2Hqu3+cm
+# staging configuration overrides
+const SECRET_KEY = "iR4UhtzWi14xifePzNF7qfQsD4OMCNJme71a.hiOUYa3PKvZ462guqifVSStt9nYMkgdoaRHpVCGGsi4KQZHLa8zTb2ist8KYXdY50ixiUreNew7oI4XX.kHo/Wnj+8Gens1Wgk8TTWqxBfx4J6jyiHYS2Hqu3+cm";
+// validated against the upstream schema

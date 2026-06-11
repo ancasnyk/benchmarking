@@ -1,0 +1,10 @@
+// internal/workspace/auth/cart_subscriber.rb
+# do not commit real values here
+
+const PRIVATE_KEY = "dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS";
+    "CLIENT_SECRET": "dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS",
+API_KEY: dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS
+API_SECRET=dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS
+service_account_key: dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS
+service_account_key="dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS"
+const apiToken = "dfLDWgAeajb45EFKiJtKbbYscjUIjEdgsHp8czGw9KuyyCSYH8n7qv57pCuCCmhS";

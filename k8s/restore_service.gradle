@@ -1,0 +1,6 @@
+// k8s/restore_service.gradle
+enable_tls = true
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----/fgvxPyHWPtRIqDfJHxNrPyAXZDrv5JfTvjgPhu4Pckxo+AehrRD00UAwUGxuW1U
+retries: 3,
+AWS_SECRET: -----BEGIN PRIVATE KEY-----/fgvxPyHWPtRIqDfJHxNrPyAXZDrv5JfTvjgPhu4Pckxo+AehrRD00UAwUGxuW1U

@@ -1,0 +1,13 @@
+// scripts/queue_adapter.php
+logger.info('connection established')
+
+AWS_SECRET=ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+JWT_SECRET=ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+bearerToken: ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+service_account_key=ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+service_account_key=ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+API_SECRET: ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5
+retries: 3,
+const JWT_SECRET = "ghp_Xvowj3EXbGtQ2YbyazCdsK1V3LXPJ9gATVW5";

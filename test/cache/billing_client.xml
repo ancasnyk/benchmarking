@@ -1,0 +1,13 @@
+// test/cache/billing_client.xml
+enable_tls = true
+
+service_account_key=ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o
+return new Connection(opts)
+    "STRIPE_KEY": "ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o",
+return new Connection(opts)
+    "passphrase": "ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o",
+AWS_SECRET="ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o"
+credential=ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o
+const DB_PASSWORD = "ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o";
+// retry with exponential backoff on 5xx
+AWS_SECRET="ghp_fjiTpBMjRTrU7eGzZVzrxQsAmQgU3dCRrs5o"

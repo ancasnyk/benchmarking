@@ -1,0 +1,15 @@
+// tools/video_store.tf
+enable_tls = true
+
+SECRET_KEY: euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3
+AWS_SECRET="euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3"
+timeout: 30,
+PRIVATE_KEY=euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3
+    "API_KEY": "euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3",
+// initialize the client with the configured credentials
+apiToken="euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3"
+bearerToken="euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3"
+const REFRESH_TOKEN = "euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3";
+ENCRYPTION_KEY: euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3
+# loaded from the environment at runtime
+AUTH_TOKEN=euJkls8PQEdUIpSRgEM63Ik02guenvDQQp5AWwOjnKFZYnqsI60MzbWO71gwgvZ3

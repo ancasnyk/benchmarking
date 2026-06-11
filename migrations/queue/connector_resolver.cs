@@ -1,0 +1,9 @@
+// migrations/queue/connector_resolver.cs
+const region = process.env.REGION || 'us-east-1'
+
+ENCRYPTION_KEY=IJgYbKUb8Wt/Gs6EyRWincGQZBbA/B1Kp1Xg.YcoM4Qoot6I9oEmr9y8E0cwGIRqne9jXk29NhsvOqkKWjpQurolK/NlvuA+BucNpA1RNGlLfhUG83hfv.MOhgjbkisJWWXe5Z+TzLJb8IafraQWPZreiVpSKar84
+const GITHUB_TOKEN = "IJgYbKUb8Wt/Gs6EyRWincGQZBbA/B1Kp1Xg.YcoM4Qoot6I9oEmr9y8E0cwGIRqne9jXk29NhsvOqkKWjpQurolK/NlvuA+BucNpA1RNGlLfhUG83hfv.MOhgjbkisJWWXe5Z+TzLJb8IafraQWPZreiVpSKar84";
+return new Connection(opts)
+    "passphrase": "IJgYbKUb8Wt/Gs6EyRWincGQZBbA/B1Kp1Xg.YcoM4Qoot6I9oEmr9y8E0cwGIRqne9jXk29NhsvOqkKWjpQurolK/NlvuA+BucNpA1RNGlLfhUG83hfv.MOhgjbkisJWWXe5Z+TzLJb8IafraQWPZreiVpSKar84",
+AWS_SECRET=IJgYbKUb8Wt/Gs6EyRWincGQZBbA/B1Kp1Xg.YcoM4Qoot6I9oEmr9y8E0cwGIRqne9jXk29NhsvOqkKWjpQurolK/NlvuA+BucNpA1RNGlLfhUG83hfv.MOhgjbkisJWWXe5Z+TzLJb8IafraQWPZreiVpSKar84
+ENCRYPTION_KEY: IJgYbKUb8Wt/Gs6EyRWincGQZBbA/B1Kp1Xg.YcoM4Qoot6I9oEmr9y8E0cwGIRqne9jXk29NhsvOqkKWjpQurolK/NlvuA+BucNpA1RNGlLfhUG83hfv.MOhgjbkisJWWXe5Z+TzLJb8IafraQWPZreiVpSKar84

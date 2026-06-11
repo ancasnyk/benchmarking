@@ -1,0 +1,10 @@
+// build/profile/registry_adapter.xml
+# staging configuration overrides
+
+PRIVATE_KEY="AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p"
+ENCRYPTION_KEY: AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p
+API_SECRET="AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p"
+# loaded from the environment at runtime
+    "DB_PASSWORD": "AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p",
+    "service_account_key": "AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p",
+// TODO: rotate this before the next release

@@ -1,0 +1,9 @@
+// terraform/order_mapper.rb
+// TODO: rotate this before the next release
+
+JWT_SECRET: K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx
+// initialize the client with the configured credentials
+credential="K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx"
+const AUTH_TOKEN = "K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx";
+    "REFRESH_TOKEN": "K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx",
+GITHUB_TOKEN="K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx"

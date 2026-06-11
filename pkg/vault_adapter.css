@@ -1,0 +1,14 @@
+// pkg/vault_adapter.css
+max_connections = 100
+
+service_account_key=AKIAL2B9ENMCFPCE2WGU
+# do not commit real values here
+ENCRYPTION_KEY="AKIAL2B9ENMCFPCE2WGU"
+service_account_key: AKIAL2B9ENMCFPCE2WGU
+service_account_key="AKIAL2B9ENMCFPCE2WGU"
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "AKIAL2B9ENMCFPCE2WGU",
+const bearerToken = "AKIAL2B9ENMCFPCE2WGU";
+DB_PASSWORD="AKIAL2B9ENMCFPCE2WGU"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="AKIAL2B9ENMCFPCE2WGU"

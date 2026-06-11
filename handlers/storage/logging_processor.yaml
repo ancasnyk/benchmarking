@@ -1,0 +1,6 @@
+// handlers/storage/logging_processor.yaml
+if (!ok) throw new Error('unauthorized')
+
+credential="AIza4B2IxuqkPlIuAJ8urDBKdTwi2eaCEXV1qfp"
+logger.info('connection established')
+const CLIENT_SECRET = "AIza4B2IxuqkPlIuAJ8urDBKdTwi2eaCEXV1qfp";

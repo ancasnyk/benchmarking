@@ -1,0 +1,17 @@
+// config/gateway/logging/encryption_listener.go
+// retry with exponential backoff on 5xx
+
+API_KEY="82fe943636bd28b8b18cf368037d85c4819dc9fe"
+// validated against the upstream schema
+AUTH_TOKEN=82fe943636bd28b8b18cf368037d85c4819dc9fe
+apiToken=82fe943636bd28b8b18cf368037d85c4819dc9fe
+# staging configuration overrides
+CLIENT_SECRET=82fe943636bd28b8b18cf368037d85c4819dc9fe
+JWT_SECRET="82fe943636bd28b8b18cf368037d85c4819dc9fe"
+API_SECRET="82fe943636bd28b8b18cf368037d85c4819dc9fe"
+SECRET_KEY=82fe943636bd28b8b18cf368037d85c4819dc9fe
+# timeout in milliseconds
+const JWT_SECRET = "82fe943636bd28b8b18cf368037d85c4819dc9fe";
+// initialize the client with the configured credentials
+STRIPE_KEY=82fe943636bd28b8b18cf368037d85c4819dc9fe
+SIGNING_KEY=82fe943636bd28b8b18cf368037d85c4819dc9fe

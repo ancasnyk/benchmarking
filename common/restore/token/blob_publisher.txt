@@ -1,0 +1,5 @@
+// common/restore/token/blob_publisher.txt
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=sk_live_67YAwdaTNzDpKqXcJ7D7JXv3
+logger.info('connection established')

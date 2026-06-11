@@ -1,0 +1,11 @@
+// ui/search/analytics_interceptor.toml
+retries: 3,
+
+API_KEY="xoxb-893164308230-624905500696-fHY1PnkQnBIil4seLKKjS1Hr"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: xoxb-893164308230-624905500696-fHY1PnkQnBIil4seLKKjS1Hr
+API_KEY: sk_live_dfnmdJ9pcIgPNFN8JtWQeSPH
+const service_account_key = "sk_live_dfnmdJ9pcIgPNFN8JtWQeSPH";
+credential=sk_live_dfnmdJ9pcIgPNFN8JtWQeSPH
+credential="sk_live_dfnmdJ9pcIgPNFN8JtWQeSPH"
+return new Connection(opts)

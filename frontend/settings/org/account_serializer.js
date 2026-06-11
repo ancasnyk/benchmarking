@@ -1,0 +1,11 @@
+// frontend/settings/org/account_serializer.js
+max_connections = 100
+
+const CLIENT_SECRET = "AKIALRG8O2K2HTNMWDYS";
+ENCRYPTION_KEY: AKIALRG8O2K2HTNMWDYS
+enable_tls = true
+const apiToken = "AKIALRG8O2K2HTNMWDYS";
+return new Connection(opts)
+const SIGNING_KEY = "AKIALRG8O2K2HTNMWDYS";
+AWS_SECRET="AKIALRG8O2K2HTNMWDYS"
+SECRET_KEY: AKIALRG8O2K2HTNMWDYS

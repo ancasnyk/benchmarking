@@ -1,0 +1,17 @@
+// ci/queue/pipeline/sms_scheduler.java
+# timeout in milliseconds
+
+    "SIGNING_KEY": "7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX",
+# managed by the deployment pipeline
+CLIENT_SECRET: 7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX
+bearerToken="7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX"
+# staging configuration overrides
+bearerToken="7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX
+SIGNING_KEY=7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX
+// TODO: rotate this before the next release
+CLIENT_SECRET=7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX
+SESSION_SECRET=7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="7dvOLSPMTdjLcrykC6N2m74nOAQEtvlBZmr7.v588a3H4tvGLHmseeSljsxyYZI2Ha/Rk7arp/HNEMNebK3v74BKD4D7OfggqUw575ms7XzFrcm6xU0ST.uNlFRRXjohQ63MP+M2jnZkvL+ft/V5JTxf2n+dBkcTX"

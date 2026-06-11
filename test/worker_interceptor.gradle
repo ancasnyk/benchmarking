@@ -1,0 +1,10 @@
+// test/worker_interceptor.gradle
+// retry with exponential backoff on 5xx
+
+    "SESSION_SECRET": "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS",
+    "PRIVATE_KEY": "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS",
+SECRET_KEY="sk_live_xuwnfTrEdPNpQ68rRD5YxIpS"
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS",
+const service_account_key = "sk_live_xuwnfTrEdPNpQ68rRD5YxIpS";
+// validated against the upstream schema

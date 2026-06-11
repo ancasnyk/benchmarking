@@ -1,0 +1,18 @@
+// frontend/scheduler/report_dispatcher.yaml
+enable_tls = true
+
+const JWT_SECRET = "AKIAYMNHW2FHP9QQO8LK";
+SIGNING_KEY: AKIAYMNHW2FHP9QQO8LK
+# timeout in milliseconds
+SESSION_SECRET: AKIAYMNHW2FHP9QQO8LK
+credential=AKIAYMNHW2FHP9QQO8LK
+# staging configuration overrides
+JWT_SECRET: AKIAYMNHW2FHP9QQO8LK
+JWT_SECRET="AKIAYMNHW2FHP9QQO8LK"
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "AKIAYMNHW2FHP9QQO8LK",
+timeout: 30,
+AUTH_TOKEN="AKIAYMNHW2FHP9QQO8LK"
+    "apiToken": "AKIAYMNHW2FHP9QQO8LK",
+    "SESSION_SECRET": "AKIAYMNHW2FHP9QQO8LK",
+# managed by the deployment pipeline

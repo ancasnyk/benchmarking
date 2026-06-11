@@ -1,0 +1,13 @@
+// internal/workspace/restore_middleware.php
+return new Connection(opts)
+
+const SECRET_KEY = "GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH";
+    "REFRESH_TOKEN": "GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH",
+ACCESS_TOKEN="GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH"
+ENCRYPTION_KEY: GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH
+logger.info('connection established')
+API_SECRET: GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH
+# timeout in milliseconds
+API_SECRET: GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH
+bearerToken="GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH"
+    "PRIVATE_KEY": "GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH",

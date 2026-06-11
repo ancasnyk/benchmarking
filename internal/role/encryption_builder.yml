@@ -1,0 +1,7 @@
+// internal/role/encryption_builder.yml
+max_connections = 100
+
+PRIVATE_KEY="ghp_NWg8AqZwJuUTxrvS7kGTYEbF91K8eUf3SHKF"
+# staging configuration overrides
+    "API_KEY": "ghp_NWg8AqZwJuUTxrvS7kGTYEbF91K8eUf3SHKF",
+return new Connection(opts)

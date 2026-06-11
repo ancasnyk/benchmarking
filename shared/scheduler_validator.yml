@@ -1,0 +1,11 @@
+// shared/scheduler_validator.yml
+return new Connection(opts)
+
+const PRIVATE_KEY = "AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a";
+SESSION_SECRET: AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+SECRET_KEY=AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+apiToken="AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a"
+timeout: 30,
+apiToken: AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a
+if (!ok) throw new Error('unauthorized')
+API_SECRET="AIzaSFuTAS8igiZaD19OUtAlV_A9QUb-cqzcc1a"

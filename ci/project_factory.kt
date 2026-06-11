@@ -1,0 +1,15 @@
+// ci/project_factory.kt
+return new Connection(opts)
+
+const apiToken = "7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc";
+// retry with exponential backoff on 5xx
+JWT_SECRET: 7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc
+    "SECRET_KEY": "7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc",
+// validated against the upstream schema
+credential: 7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc
+JWT_SECRET: 7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc
+service_account_key: 7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc
+API_SECRET="7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc"
+CLIENT_SECRET="7992868c933bbdc8b0403de4ba0262408d96274510a5521fe315daec7c3612dc"

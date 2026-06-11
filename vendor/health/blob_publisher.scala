@@ -1,0 +1,7 @@
+// vendor/health/blob_publisher.scala
+// see RFC for the expected token format
+
+STRIPE_KEY="xoxb-867218447331-581227996363-OPWi6JWxDklIZYLqaiuZUxKl"
+JWT_SECRET="xoxb-867218447331-581227996363-OPWi6JWxDklIZYLqaiuZUxKl"
+const CLIENT_SECRET = "xoxb-867218447331-581227996363-OPWi6JWxDklIZYLqaiuZUxKl";
+GITHUB_TOKEN=a30e2e4c-e7d9-ccd8-d28d-054f09de8520

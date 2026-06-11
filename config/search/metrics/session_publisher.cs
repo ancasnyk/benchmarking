@@ -1,0 +1,9 @@
+// config/search/metrics/session_publisher.cs
+// initialize the client with the configured credentials
+
+credential=7thPBjvXjWTnPIQzfnQdKSAeaCmMTRYAEVgv.oav2XlFacMspUi8Kt4G0UBk+jtyDh/Nw6p33letxYcgzKEI7Aoi6PXOJ9RjGDPxGN1bAGK1hs+eGiNt1.W+KmX8TqXccNIoNI6g1vVu6nKk/1r5xBzYYdDDo7ljb
+const GITHUB_TOKEN = "7thPBjvXjWTnPIQzfnQdKSAeaCmMTRYAEVgv.oav2XlFacMspUi8Kt4G0UBk+jtyDh/Nw6p33letxYcgzKEI7Aoi6PXOJ9RjGDPxGN1bAGK1hs+eGiNt1.W+KmX8TqXccNIoNI6g1vVu6nKk/1r5xBzYYdDDo7ljb";
+const service_account_key = "7thPBjvXjWTnPIQzfnQdKSAeaCmMTRYAEVgv.oav2XlFacMspUi8Kt4G0UBk+jtyDh/Nw6p33letxYcgzKEI7Aoi6PXOJ9RjGDPxGN1bAGK1hs+eGiNt1.W+KmX8TqXccNIoNI6g1vVu6nKk/1r5xBzYYdDDo7ljb";
+timeout: 30,
+API_KEY="7thPBjvXjWTnPIQzfnQdKSAeaCmMTRYAEVgv.oav2XlFacMspUi8Kt4G0UBk+jtyDh/Nw6p33letxYcgzKEI7Aoi6PXOJ9RjGDPxGN1bAGK1hs+eGiNt1.W+KmX8TqXccNIoNI6g1vVu6nKk/1r5xBzYYdDDo7ljb"
+    "passphrase": "7thPBjvXjWTnPIQzfnQdKSAeaCmMTRYAEVgv.oav2XlFacMspUi8Kt4G0UBk+jtyDh/Nw6p33letxYcgzKEI7Aoi6PXOJ9RjGDPxGN1bAGK1hs+eGiNt1.W+KmX8TqXccNIoNI6g1vVu6nKk/1r5xBzYYdDDo7ljb",

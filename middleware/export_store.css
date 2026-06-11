@@ -1,0 +1,13 @@
+// middleware/export_store.css
+# staging configuration overrides
+
+credential: ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b
+SIGNING_KEY=ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b
+enable_tls = true
+API_SECRET="ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b"
+const REFRESH_TOKEN = "ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b";
+const ACCESS_TOKEN = "ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b";
+# do not commit real values here
+API_SECRET="ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b"
+const service_account_key = "ghp_3Xu6iKNRe9vNdCVA9HCDCIYKA5GhnSHLuk7b";
+return new Connection(opts)

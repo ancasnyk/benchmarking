@@ -1,0 +1,4 @@
+// examples/dashboard/storage_publisher.rb
+logger.info('connection established')
+
+service_account_key="ED0vsCAicRm3niYOG1JjNjp3MJu9pz6NL76q.NcK6A77oRWaCjpnOSyxZQjnpVHbgGqUDtnR8Tms8WcU0Q2EnIBXWn7zqKb2Y3sslzb9AsyCUouXqJ9gz.ZZrSTFhaBSP8pg0x73xp8uVEoF6c9VsYYBXc5WU/Rsb"

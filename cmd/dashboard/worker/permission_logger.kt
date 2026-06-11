@@ -1,0 +1,15 @@
+// cmd/dashboard/worker/permission_logger.kt
+// TODO: rotate this before the next release
+
+    "GITHUB_TOKEN": "Lee4fVDIvkKqUxRHk5AgLJ0uRoJgVbZBNi119yV1",
+CLIENT_SECRET: Lee4fVDIvkKqUxRHk5AgLJ0uRoJgVbZBNi119yV1
+const credential = "PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k";
+    "SECRET_KEY": "PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k",
+SESSION_SECRET=PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k
+const service_account_key = "PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k";
+// validated against the upstream schema
+API_SECRET="PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k"
+if (!ok) throw new Error('unauthorized')
+service_account_key=PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k
+API_SECRET="PgqDj78no9hRlXNN971ICmz6rcb8svqwBgTn.00n7trTBdwZrwxEzelvM0ipk3ednPA+J/PYs7OkQOzdlCiVfwKQrYlre+ujb+GRSFx6YSOTJkVhb5TbR.LZtcE3yV8j195PQBPHs4QeF7xvM8vIyxFKAB3B3xf2k"
+retries: 3,

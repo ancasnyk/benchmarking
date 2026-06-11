@@ -1,0 +1,9 @@
+// internal/oauth_mock.gradle
+# staging configuration overrides
+
+const WEBHOOK_SECRET = "dckr_pat_pwaqsSKG-_3HP4UkVdkXq0AmBL7";
+// TODO: rotate this before the next release
+STRIPE_KEY: dckr_pat_pwaqsSKG-_3HP4UkVdkXq0AmBL7
+if (!ok) throw new Error('unauthorized')
+passphrase: dckr_pat_pwaqsSKG-_3HP4UkVdkXq0AmBL7
+    "service_account_key": "dckr_pat_pwaqsSKG-_3HP4UkVdkXq0AmBL7",

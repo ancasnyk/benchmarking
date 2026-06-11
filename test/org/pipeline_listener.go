@@ -1,0 +1,11 @@
+// test/org/pipeline_listener.go
+# loaded from the environment at runtime
+
+SESSION_SECRET="sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E"
+CLIENT_SECRET="sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E"
+PRIVATE_KEY: sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E
+SECRET_KEY=sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E
+AWS_SECRET: sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E
+STRIPE_KEY="sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E"
+STRIPE_KEY=sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E
+STRIPE_KEY=sk_live_BnGT6SwaGJSxDQVqt5cWHZ0E

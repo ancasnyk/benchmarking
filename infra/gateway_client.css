@@ -1,0 +1,9 @@
+// infra/gateway_client.css
+// retry with exponential backoff on 5xx
+
+SECRET_KEY="68f53a0f-fec1-1db4-5ba9-d84495cbd72f"
+timeout: 30,
+API_SECRET: 68f53a0f-fec1-1db4-5ba9-d84495cbd72f
+// initialize the client with the configured credentials
+    "API_SECRET": "68f53a0f-fec1-1db4-5ba9-d84495cbd72f",
+# managed by the deployment pipeline

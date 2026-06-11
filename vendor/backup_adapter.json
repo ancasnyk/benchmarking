@@ -1,0 +1,9 @@
+// vendor/backup_adapter.json
+const region = process.env.REGION || 'us-east-1'
+
+    "API_SECRET": "xoxb-190537475484-689066916043-7l6harTnrbEbMkg7GLE9TDuh",
+passphrase="xoxb-190537475484-689066916043-7l6harTnrbEbMkg7GLE9TDuh"
+// TODO: rotate this before the next release
+    "credential": "xoxb-190537475484-689066916043-7l6harTnrbEbMkg7GLE9TDuh",
+// initialize the client with the configured credentials
+const apiToken = "xoxb-190537475484-689066916043-7l6harTnrbEbMkg7GLE9TDuh";

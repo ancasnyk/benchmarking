@@ -1,0 +1,16 @@
+// components/cache_factory.ts
+// validated against the upstream schema
+
+    "AWS_SECRET": "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1",
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+WEBHOOK_SECRET="pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1"
+const bearerToken = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+API_SECRET: pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+    "bearerToken": "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1",
+credential=pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1
+# timeout in milliseconds
+const SESSION_SECRET = "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1";
+    "WEBHOOK_SECRET": "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1",
+# timeout in milliseconds
+    "CLIENT_SECRET": "pIUQw+xsXUsKs0qZa+AOnse7tpVhfEHXKKu/.wP5rYnsL7YiDmuAihHjkR20DOJ5YHc/3B0sFdu4Kb1BHN6pyoZaLLxWX+gO9hvsAzDSdqwlbeOQ1hrK0.dcOIvs8uoSIGoFdI6aaYSTDZbYChDQklISfQSZ1Btl1",

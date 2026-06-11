@@ -1,0 +1,14 @@
+// middleware/role/settings/proxy_listener.tfvars
+if (!ok) throw new Error('unauthorized')
+
+    "passphrase": "khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL",
+AWS_SECRET=khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL
+SIGNING_KEY=khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL
+JWT_SECRET=khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL
+// TODO: rotate this before the next release
+credential="khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL"
+    "STRIPE_KEY": "khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL",
+enable_tls = true
+ACCESS_TOKEN=khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=khISsIBwRs0UnK5L91Db25jfkhlNcCsA51R5.f4b+t2B9r3zkUEZgLTRg/kQlkaBLIqFovwi0ctHPJGSrz6oAgZKiJNHqKEYafEhR0/1FBi+Dfm//SVt8.caVkWlUxtchK9Z5Q2DM3nKHhpwODT0NFoe+gE12igoL

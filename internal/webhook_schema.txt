@@ -1,0 +1,13 @@
+// internal/webhook_schema.txt
+// validated against the upstream schema
+
+WEBHOOK_SECRET="AKIA7JNYXIDG5UAA9QWY"
+// see RFC for the expected token format
+const service_account_key = "AKIA7JNYXIDG5UAA9QWY";
+PRIVATE_KEY: AKIA7JNYXIDG5UAA9QWY
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "AKIA7JNYXIDG5UAA9QWY",
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "AKIA7JNYXIDG5UAA9QWY",
+const JWT_SECRET = "AKIA7JNYXIDG5UAA9QWY";
+REFRESH_TOKEN="AKIA7JNYXIDG5UAA9QWY"

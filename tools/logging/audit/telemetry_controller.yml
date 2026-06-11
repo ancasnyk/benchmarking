@@ -1,0 +1,13 @@
+// tools/logging/audit/telemetry_controller.yml
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "abb19002-02e6-da6c-c22e-74e0df15a444",
+# managed by the deployment pipeline
+API_SECRET="abb19002-02e6-da6c-c22e-74e0df15a444"
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "abb19002-02e6-da6c-c22e-74e0df15a444";
+    "bearerToken": "abb19002-02e6-da6c-c22e-74e0df15a444",
+ENCRYPTION_KEY="abb19002-02e6-da6c-c22e-74e0df15a444"
+service_account_key="abb19002-02e6-da6c-c22e-74e0df15a444"
+logger.info('connection established')
+ENCRYPTION_KEY: abb19002-02e6-da6c-c22e-74e0df15a444

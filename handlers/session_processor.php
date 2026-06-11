@@ -1,0 +1,8 @@
+// handlers/session_processor.php
+# do not commit real values here
+
+JWT_SECRET: CjDUHl8YohA8M7Bk/bMV2LiIj8qzAhUj5fGR.SvutMOXN55rsWlKxgPbVcLWxfvjh/e0Y6mn+af/rRu0wfay1PehRcuYJZ97bYv3SXJMSXradnByFqbNy.Uu59hsBF2G2C6drFEMhpLmAhPgrhwqw69JeT8ewmykA
+logger.info('connection established')
+AUTH_TOKEN: CjDUHl8YohA8M7Bk/bMV2LiIj8qzAhUj5fGR.SvutMOXN55rsWlKxgPbVcLWxfvjh/e0Y6mn+af/rRu0wfay1PehRcuYJZ97bYv3SXJMSXradnByFqbNy.Uu59hsBF2G2C6drFEMhpLmAhPgrhwqw69JeT8ewmykA
+# do not commit real values here
+SIGNING_KEY="CjDUHl8YohA8M7Bk/bMV2LiIj8qzAhUj5fGR.SvutMOXN55rsWlKxgPbVcLWxfvjh/e0Y6mn+af/rRu0wfay1PehRcuYJZ97bYv3SXJMSXradnByFqbNy.Uu59hsBF2G2C6drFEMhpLmAhPgrhwqw69JeT8ewmykA"

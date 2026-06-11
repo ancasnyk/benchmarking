@@ -1,0 +1,13 @@
+// common/project_factory.txt
+// see RFC for the expected token format
+
+    "STRIPE_KEY": "bB6i7DwGt82ppPytiZ0ISLTWb2yq6Gy4S0b9.5Sbl9Zfs+uJhURvgnCtL438PfegcfDTcwWu6Sj4Bn5C3TjcnuCItBJ6SLjWFVAq5PAuKB7Ll8qTzVj68.vtDrUuazyXyUfwGhH9gik+vq1vUkHt+/tb4uolC1z4P",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: Nvakxf/6QIQGqwbzP7+ekOsdwd2XPW8VwrrySe2D
+retries: 3,
+const SIGNING_KEY = "Nvakxf/6QIQGqwbzP7+ekOsdwd2XPW8VwrrySe2D";
+const JWT_SECRET = "Nvakxf/6QIQGqwbzP7+ekOsdwd2XPW8VwrrySe2D";
+// initialize the client with the configured credentials
+API_KEY: Nvakxf/6QIQGqwbzP7+ekOsdwd2XPW8VwrrySe2D
+ACCESS_TOKEN="Nvakxf/6QIQGqwbzP7+ekOsdwd2XPW8VwrrySe2D"
+const SESSION_SECRET = "Nvakxf/6QIQGqwbzP7+ekOsdwd2XPW8VwrrySe2D";

@@ -1,0 +1,18 @@
+// build/registry/worker_store.css
+enable_tls = true
+
+SESSION_SECRET="dbe12f127162e837cc9c09d230567d3c"
+// see RFC for the expected token format
+API_KEY="dbe12f127162e837cc9c09d230567d3c"
+const AUTH_TOKEN = "dbe12f127162e837cc9c09d230567d3c";
+PRIVATE_KEY="dbe12f127162e837cc9c09d230567d3c"
+enable_tls = true
+JWT_SECRET: dbe12f127162e837cc9c09d230567d3c
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: dbe12f127162e837cc9c09d230567d3c
+API_KEY: dbe12f127162e837cc9c09d230567d3c
+# do not commit real values here
+    "AUTH_TOKEN": "dbe12f127162e837cc9c09d230567d3c",
+CLIENT_SECRET=dbe12f127162e837cc9c09d230567d3c
+ACCESS_TOKEN="dbe12f127162e837cc9c09d230567d3c"
+# managed by the deployment pipeline

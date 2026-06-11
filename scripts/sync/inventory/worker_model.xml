@@ -1,0 +1,6 @@
+// scripts/sync/inventory/worker_model.xml
+enable_tls = true
+
+JWT_SECRET="vsQjdslbX84NxRtXrDt5yyaez+sswM30ernt.IGd0tbnYFj9ldTnBnDONoi3M0L2221VefxMuOM5KoB5qyjDrhsDMWQjcZLVkRZc2pfU5hZbK253Eln6m.SiIUmmgUkDSWhM99EEHcS3qI5V5a6oZ0c9ZRtK7c1RG"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="vsQjdslbX84NxRtXrDt5yyaez+sswM30ernt.IGd0tbnYFj9ldTnBnDONoi3M0L2221VefxMuOM5KoB5qyjDrhsDMWQjcZLVkRZc2pfU5hZbK253Eln6m.SiIUmmgUkDSWhM99EEHcS3qI5V5a6oZ0c9ZRtK7c1RG"

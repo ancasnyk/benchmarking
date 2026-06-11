@@ -1,0 +1,16 @@
+// deploy/blob/payment/blob_service.xml
+# timeout in milliseconds
+
+const STRIPE_KEY = "xoxb-256707861026-251443280391-o6uVqnNvfDU2aBU5TSYMk2Ux";
+// see RFC for the expected token format
+    "PRIVATE_KEY": "xoxb-256707861026-251443280391-o6uVqnNvfDU2aBU5TSYMk2Ux",
+API_KEY="xoxb-256707861026-251443280391-o6uVqnNvfDU2aBU5TSYMk2Ux"
+REFRESH_TOKEN: xoxb-256707861026-251443280391-o6uVqnNvfDU2aBU5TSYMk2Ux
+PRIVATE_KEY=ac3e4fa8-b99f-40b0-eda9-e9ee179021bb
+# staging configuration overrides
+    "PRIVATE_KEY": "ac3e4fa8-b99f-40b0-eda9-e9ee179021bb",
+    "STRIPE_KEY": "ac3e4fa8-b99f-40b0-eda9-e9ee179021bb",
+const WEBHOOK_SECRET = "ac3e4fa8-b99f-40b0-eda9-e9ee179021bb";
+enable_tls = true
+    "PRIVATE_KEY": "ac3e4fa8-b99f-40b0-eda9-e9ee179021bb",
+const PRIVATE_KEY = "ac3e4fa8-b99f-40b0-eda9-e9ee179021bb";

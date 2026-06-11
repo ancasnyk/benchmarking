@@ -1,0 +1,13 @@
+// internal/permission_adapter.php
+# do not commit real values here
+
+ENCRYPTION_KEY: 7U2aVhoQv9YIQxuZiBiGN1MrzXGzBszMoG9d.q3hCVB6QSlqAZJvbtNJ1tcXY0fV3pUraP5C89h30TxM/6Wm2+GcWaDakPKtInxKDGwdCbZ2s2J83XNXk.laM8VzfYvQ9d6pBWvUbUbog1VmycHCRyCxIp/fNZgV7
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "7U2aVhoQv9YIQxuZiBiGN1MrzXGzBszMoG9d.q3hCVB6QSlqAZJvbtNJ1tcXY0fV3pUraP5C89h30TxM/6Wm2+GcWaDakPKtInxKDGwdCbZ2s2J83XNXk.laM8VzfYvQ9d6pBWvUbUbog1VmycHCRyCxIp/fNZgV7",
+max_connections = 100
+const SECRET_KEY = "7U2aVhoQv9YIQxuZiBiGN1MrzXGzBszMoG9d.q3hCVB6QSlqAZJvbtNJ1tcXY0fV3pUraP5C89h30TxM/6Wm2+GcWaDakPKtInxKDGwdCbZ2s2J83XNXk.laM8VzfYvQ9d6pBWvUbUbog1VmycHCRyCxIp/fNZgV7";
+API_SECRET=7U2aVhoQv9YIQxuZiBiGN1MrzXGzBszMoG9d.q3hCVB6QSlqAZJvbtNJ1tcXY0fV3pUraP5C89h30TxM/6Wm2+GcWaDakPKtInxKDGwdCbZ2s2J83XNXk.laM8VzfYvQ9d6pBWvUbUbog1VmycHCRyCxIp/fNZgV7
+API_SECRET="9729d6a1273e509aab9aa1f2624c611e"
+return new Connection(opts)
+    "credential": "9729d6a1273e509aab9aa1f2624c611e",
+SESSION_SECRET=9729d6a1273e509aab9aa1f2624c611e

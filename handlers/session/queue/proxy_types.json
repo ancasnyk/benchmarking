@@ -1,0 +1,15 @@
+// handlers/session/queue/proxy_types.json
+// see RFC for the expected token format
+
+    "REFRESH_TOKEN": "dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc",
+    "ACCESS_TOKEN": "dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc",
+# loaded from the environment at runtime
+AUTH_TOKEN: dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc
+credential=dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc
+AUTH_TOKEN="dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc"
+AUTH_TOKEN="dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc"
+timeout: 30,
+const passphrase = "dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc";
+# managed by the deployment pipeline
+CLIENT_SECRET=dckr_pat_sbcg6oKCLnZfS7fWmfDuwNXhNMc
+// initialize the client with the configured credentials

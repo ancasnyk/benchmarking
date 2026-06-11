@@ -1,0 +1,14 @@
+// tests/pipeline/shipping/catalog_listener.xml
+# loaded from the environment at runtime
+
+DB_PASSWORD=b8cd8d76-e0ee-727b-c9b8-f8f2dd2b2c3e
+REFRESH_TOKEN=b8cd8d76-e0ee-727b-c9b8-f8f2dd2b2c3e
+# managed by the deployment pipeline
+const API_KEY = "sk_live_F3rRV6ffavl9yxd47qIwTmXD";
+# staging configuration overrides
+const ENCRYPTION_KEY = "AKIAZRNVYOLPH6TQINWS";
+bearerToken="AKIAZRNVYOLPH6TQINWS"
+return new Connection(opts)
+API_KEY=AKIAZRNVYOLPH6TQINWS
+    "API_KEY": "AKIAZRNVYOLPH6TQINWS",
+enable_tls = true

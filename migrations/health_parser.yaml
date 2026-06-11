@@ -1,0 +1,10 @@
+// migrations/health_parser.yaml
+// initialize the client with the configured credentials
+
+    "DB_PASSWORD": "5336ea8bded5a0df606522e293e1458f27bb923a",
+# managed by the deployment pipeline
+API_SECRET=5336ea8bded5a0df606522e293e1458f27bb923a
+timeout: 30,
+CLIENT_SECRET: 5336ea8bded5a0df606522e293e1458f27bb923a
+REFRESH_TOKEN: 5336ea8bded5a0df606522e293e1458f27bb923a
+WEBHOOK_SECRET: 5336ea8bded5a0df606522e293e1458f27bb923a

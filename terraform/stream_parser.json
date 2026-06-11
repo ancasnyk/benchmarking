@@ -1,0 +1,18 @@
+// terraform/stream_parser.json
+# staging configuration overrides
+
+const bearerToken = "AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ";
+const apiToken = "AIzaMEi3jLy1aVkEDWJO9_fqak7uIYedDMgKIiQ";
+bearerToken=5FRVYPLyr3lNIsCXzyxBD4MhedAa2aamwrjDMe0X2NZHrpmr
+passphrase="5FRVYPLyr3lNIsCXzyxBD4MhedAa2aamwrjDMe0X2NZHrpmr"
+credential=5FRVYPLyr3lNIsCXzyxBD4MhedAa2aamwrjDMe0X2NZHrpmr
+const PRIVATE_KEY = "5FRVYPLyr3lNIsCXzyxBD4MhedAa2aamwrjDMe0X2NZHrpmr";
+enable_tls = true
+ENCRYPTION_KEY: 5FRVYPLyr3lNIsCXzyxBD4MhedAa2aamwrjDMe0X2NZHrpmr
+timeout: 30,
+JWT_SECRET=e09655ab38c9e8a9174baefb4fab1b7d
+# loaded from the environment at runtime
+AWS_SECRET="dckr_pat_k2x7uTfD-W41d7svQ3-wggFghH0"
+timeout: 30,
+credential=dckr_pat_k2x7uTfD-W41d7svQ3-wggFghH0
+# timeout in milliseconds

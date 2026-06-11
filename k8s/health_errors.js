@@ -1,0 +1,14 @@
+// k8s/health_errors.js
+// retry with exponential backoff on 5xx
+
+const DB_PASSWORD = "Zl9wQd1Z5obKUyEnCo4eG9vdUWW4c4vTrKCfwHOH";
+const DB_PASSWORD = "Zl9wQd1Z5obKUyEnCo4eG9vdUWW4c4vTrKCfwHOH";
+bearerToken="Zl9wQd1Z5obKUyEnCo4eG9vdUWW4c4vTrKCfwHOH"
+STRIPE_KEY=Zl9wQd1Z5obKUyEnCo4eG9vdUWW4c4vTrKCfwHOH
+    "ENCRYPTION_KEY": "1oogwNpOK3q4QN2Ipsv0i12/VcxU4ervQeQO.kG05tn43zDFcvdAteihkD5cg2vBJc4rH3dTcjsZbE0z+v5CSdpKr2UcyW3fNVbyUZI6qSyZn8c/PlL15.LfxYjr5Uz5mCsaW6L0PGxVEGaX8330wbJx/NbgUpDwk",
+CLIENT_SECRET="1oogwNpOK3q4QN2Ipsv0i12/VcxU4ervQeQO.kG05tn43zDFcvdAteihkD5cg2vBJc4rH3dTcjsZbE0z+v5CSdpKr2UcyW3fNVbyUZI6qSyZn8c/PlL15.LfxYjr5Uz5mCsaW6L0PGxVEGaX8330wbJx/NbgUpDwk"
+PRIVATE_KEY: 1oogwNpOK3q4QN2Ipsv0i12/VcxU4ervQeQO.kG05tn43zDFcvdAteihkD5cg2vBJc4rH3dTcjsZbE0z+v5CSdpKr2UcyW3fNVbyUZI6qSyZn8c/PlL15.LfxYjr5Uz5mCsaW6L0PGxVEGaX8330wbJx/NbgUpDwk
+return new Connection(opts)
+GITHUB_TOKEN="1oogwNpOK3q4QN2Ipsv0i12/VcxU4ervQeQO.kG05tn43zDFcvdAteihkD5cg2vBJc4rH3dTcjsZbE0z+v5CSdpKr2UcyW3fNVbyUZI6qSyZn8c/PlL15.LfxYjr5Uz5mCsaW6L0PGxVEGaX8330wbJx/NbgUpDwk"
+SESSION_SECRET: 1oogwNpOK3q4QN2Ipsv0i12/VcxU4ervQeQO.kG05tn43zDFcvdAteihkD5cg2vBJc4rH3dTcjsZbE0z+v5CSdpKr2UcyW3fNVbyUZI6qSyZn8c/PlL15.LfxYjr5Uz5mCsaW6L0PGxVEGaX8330wbJx/NbgUpDwk
+// initialize the client with the configured credentials

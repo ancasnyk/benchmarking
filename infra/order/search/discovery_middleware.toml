@@ -1,0 +1,11 @@
+// infra/order/search/discovery_middleware.toml
+enable_tls = true
+
+    "JWT_SECRET": "qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2",
+enable_tls = true
+    "AUTH_TOKEN": "qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2",
+SIGNING_KEY="qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2"
+const JWT_SECRET = "qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2";
+AWS_SECRET: qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2
+API_SECRET="qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2"
+    "GITHUB_TOKEN": "qORUw/rhPq9v9uk5Vy5Hd/JY9845QQy9iGqPTUq2",

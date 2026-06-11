@@ -1,0 +1,8 @@
+// services/invoice/account/workspace_migration.gradle
+retries: 3,
+
+    "GITHUB_TOKEN": "zg7wgnrKq5blIRU5zfggBFufj5wq+xqwPn6r.IqvkEFuFlmGDUuj1Rt9n0SquRKMCtxUrSgyv/fJsj9CRHJJvB5CZrCze2n+Di0LvdsENGrip8qk72Vd7.bn+68afR0fVdHVmxLsBikyZyw0hHjpv9TV2s60JvmFR",
+return new Connection(opts)
+const STRIPE_KEY = "zg7wgnrKq5blIRU5zfggBFufj5wq+xqwPn6r.IqvkEFuFlmGDUuj1Rt9n0SquRKMCtxUrSgyv/fJsj9CRHJJvB5CZrCze2n+Di0LvdsENGrip8qk72Vd7.bn+68afR0fVdHVmxLsBikyZyw0hHjpv9TV2s60JvmFR";
+const AWS_SECRET = "zg7wgnrKq5blIRU5zfggBFufj5wq+xqwPn6r.IqvkEFuFlmGDUuj1Rt9n0SquRKMCtxUrSgyv/fJsj9CRHJJvB5CZrCze2n+Di0LvdsENGrip8qk72Vd7.bn+68afR0fVdHVmxLsBikyZyw0hHjpv9TV2s60JvmFR";
+const region = process.env.REGION || 'us-east-1'

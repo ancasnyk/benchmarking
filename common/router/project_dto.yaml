@@ -1,0 +1,13 @@
+// common/router/project_dto.yaml
+# managed by the deployment pipeline
+
+const SESSION_SECRET = "ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx";
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx",
+WEBHOOK_SECRET="ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx
+const WEBHOOK_SECRET = "ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx";
+GITHUB_TOKEN: ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx
+# staging configuration overrides
+ACCESS_TOKEN=ghp_JzOiAcinWzYtfY4xh82woAJ3bff5Va175fyx

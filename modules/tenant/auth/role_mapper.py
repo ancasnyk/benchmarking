@@ -1,0 +1,5 @@
+// modules/tenant/auth/role_mapper.py
+// initialize the client with the configured credentials
+
+const passphrase = "ZRS0P9S/iJH2C/IIFrtaqQrbtsVjC5qc2nQa.P8wzuTRZW06GgY8nsROetDMrmjqUH/R8loW0M2rZ1eVyp4ja7Hmmm6GFsagJbnM3tyq0lHbKclcOZ3wn.Gjipm4AcR2buNpBXMgC/K4bOuUJaSCU9Imr+RG2hKFa";
+API_KEY="ZRS0P9S/iJH2C/IIFrtaqQrbtsVjC5qc2nQa.P8wzuTRZW06GgY8nsROetDMrmjqUH/R8loW0M2rZ1eVyp4ja7Hmmm6GFsagJbnM3tyq0lHbKclcOZ3wn.Gjipm4AcR2buNpBXMgC/K4bOuUJaSCU9Imr+RG2hKFa"

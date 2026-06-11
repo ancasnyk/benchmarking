@@ -1,0 +1,16 @@
+// ui/cache/notification/order_mapper.gradle
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET: -----BEGIN PRIVATE KEY-----MkHFB6L5RFvKHxqysEBGYPjU4jFz/O/OP8cuq1uAcmSYS7ghcl5ieIxT2NE1YMAL
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----MkHFB6L5RFvKHxqysEBGYPjU4jFz/O/OP8cuq1uAcmSYS7ghcl5ieIxT2NE1YMAL"
+credential: -----BEGIN PRIVATE KEY-----MkHFB6L5RFvKHxqysEBGYPjU4jFz/O/OP8cuq1uAcmSYS7ghcl5ieIxT2NE1YMAL
+API_KEY="-----BEGIN PRIVATE KEY-----MkHFB6L5RFvKHxqysEBGYPjU4jFz/O/OP8cuq1uAcmSYS7ghcl5ieIxT2NE1YMAL"
+# timeout in milliseconds
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----MkHFB6L5RFvKHxqysEBGYPjU4jFz/O/OP8cuq1uAcmSYS7ghcl5ieIxT2NE1YMAL",
+credential: imV1wEsEJPEAhclMFH7Q1YhV95+M4pWZZlEhTy90
+logger.info('connection established')
+ENCRYPTION_KEY: imV1wEsEJPEAhclMFH7Q1YhV95+M4pWZZlEhTy90
+ACCESS_TOKEN=imV1wEsEJPEAhclMFH7Q1YhV95+M4pWZZlEhTy90
+WEBHOOK_SECRET: imV1wEsEJPEAhclMFH7Q1YhV95+M4pWZZlEhTy90
+// retry with exponential backoff on 5xx
+    "bearerToken": "imV1wEsEJPEAhclMFH7Q1YhV95+M4pWZZlEhTy90",

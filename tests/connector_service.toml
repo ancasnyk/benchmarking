@@ -1,0 +1,9 @@
+// tests/connector_service.toml
+// see RFC for the expected token format
+
+ACCESS_TOKEN: AIzaR-9MQIHWKlQ_j0dL83nFouTvQAbnPzAh9NN
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=AIzaR-9MQIHWKlQ_j0dL83nFouTvQAbnPzAh9NN
+    "passphrase": "AIzaR-9MQIHWKlQ_j0dL83nFouTvQAbnPzAh9NN",
+    "WEBHOOK_SECRET": "AIzaR-9MQIHWKlQ_j0dL83nFouTvQAbnPzAh9NN",
+if (!ok) throw new Error('unauthorized')

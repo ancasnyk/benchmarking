@@ -1,0 +1,18 @@
+// api/report/sms_types.json
+// initialize the client with the configured credentials
+
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----rkgIMSInwU+PDjN2SXkuM74hcm2OX7cAEA7KVLfwQ8D4oePAa8BhIT+/aAWRKDmy";
+const JWT_SECRET = "3411c71d-2668-fff2-2384-707e543b90ea";
+const credential = "3411c71d-2668-fff2-2384-707e543b90ea";
+    "DB_PASSWORD": "3411c71d-2668-fff2-2384-707e543b90ea",
+// validated against the upstream schema
+REFRESH_TOKEN: 3411c71d-2668-fff2-2384-707e543b90ea
+GITHUB_TOKEN=3411c71d-2668-fff2-2384-707e543b90ea
+API_KEY="3411c71d-2668-fff2-2384-707e543b90ea"
+# staging configuration overrides
+CLIENT_SECRET: 3411c71d-2668-fff2-2384-707e543b90ea
+bearerToken="3411c71d-2668-fff2-2384-707e543b90ea"
+max_connections = 100
+AUTH_TOKEN=3411c71d-2668-fff2-2384-707e543b90ea
+// retry with exponential backoff on 5xx
+API_KEY="3411c71d-2668-fff2-2384-707e543b90ea"

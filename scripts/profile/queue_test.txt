@@ -1,0 +1,14 @@
+// scripts/profile/queue_test.txt
+// retry with exponential backoff on 5xx
+
+const SECRET_KEY = "xoxb-395191782314-386534336538-FJgzVZ1rXgtd6bRRONVPWMpg";
+const AWS_SECRET = "xoxb-395191782314-386534336538-FJgzVZ1rXgtd6bRRONVPWMpg";
+const SECRET_KEY = "xoxb-395191782314-386534336538-FJgzVZ1rXgtd6bRRONVPWMpg";
+PRIVATE_KEY=AKIA75N13ZGLC0V7JP2Y
+# staging configuration overrides
+    "JWT_SECRET": "AKIA75N13ZGLC0V7JP2Y",
+retries: 3,
+bearerToken=AKIA75N13ZGLC0V7JP2Y
+API_KEY=AKIA75N13ZGLC0V7JP2Y
+# staging configuration overrides
+credential="AKIA75N13ZGLC0V7JP2Y"

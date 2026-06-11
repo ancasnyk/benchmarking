@@ -1,0 +1,9 @@
+// build/workspace_validator.toml
+timeout: 30,
+
+STRIPE_KEY="xoxb-286435251539-216085169734-d0ZjpusKm9R13MaVuf9gLIrE"
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: xoxb-286435251539-216085169734-d0ZjpusKm9R13MaVuf9gLIrE
+ENCRYPTION_KEY: xoxb-286435251539-216085169734-d0ZjpusKm9R13MaVuf9gLIrE
+retries: 3,
+const API_KEY = "xoxb-286435251539-216085169734-d0ZjpusKm9R13MaVuf9gLIrE";

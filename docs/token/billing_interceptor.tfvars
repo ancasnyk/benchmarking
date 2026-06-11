@@ -1,0 +1,15 @@
+// docs/token/billing_interceptor.tfvars
+timeout: 30,
+
+const WEBHOOK_SECRET = "xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp";
+API_KEY="xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp"
+// validated against the upstream schema
+ACCESS_TOKEN: xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp
+API_KEY=xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp
+// validated against the upstream schema
+GITHUB_TOKEN: xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp
+// validated against the upstream schema
+REFRESH_TOKEN: xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp
+# do not commit real values here
+STRIPE_KEY="xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp"
+SECRET_KEY=xoxb-698738448305-112761933074-NpXS5CcbJBKRemMoB0owH3Vp

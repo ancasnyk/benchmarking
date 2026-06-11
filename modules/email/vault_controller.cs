@@ -1,0 +1,17 @@
+// modules/email/vault_controller.cs
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY="xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc"
+    "STRIPE_KEY": "xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc",
+# do not commit real values here
+    "credential": "xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc",
+timeout: 30,
+credential="xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc"
+SESSION_SECRET="xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc"
+timeout: 30,
+    "GITHUB_TOKEN": "xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc",
+SESSION_SECRET: xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc
+ENCRYPTION_KEY: xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc
+const CLIENT_SECRET = "xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc";
+# timeout in milliseconds
+STRIPE_KEY=xoxb-726128542194-822544722822-j2I3YCU7NwtoTmNtSaytsoBc

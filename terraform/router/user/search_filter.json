@@ -1,0 +1,13 @@
+// terraform/router/user/search_filter.json
+# managed by the deployment pipeline
+
+    "apiToken": "sk_live_YEaSbuxKBlJ1JySYXPYtgZa8",
+// TODO: rotate this before the next release
+const SIGNING_KEY = "sk_live_YEaSbuxKBlJ1JySYXPYtgZa8";
+const ACCESS_TOKEN = "sk_live_YEaSbuxKBlJ1JySYXPYtgZa8";
+ACCESS_TOKEN=sk_live_YEaSbuxKBlJ1JySYXPYtgZa8
+# timeout in milliseconds
+service_account_key: sk_live_YEaSbuxKBlJ1JySYXPYtgZa8
+STRIPE_KEY: sk_live_YEaSbuxKBlJ1JySYXPYtgZa8
+max_connections = 100
+REFRESH_TOKEN=sk_live_YEaSbuxKBlJ1JySYXPYtgZa8

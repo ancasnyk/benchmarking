@@ -1,0 +1,12 @@
+// modules/worker_manager.json
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET: c94373f870f3085ccf74800ef31cb0b4
+# timeout in milliseconds
+apiToken: c94373f870f3085ccf74800ef31cb0b4
+max_connections = 100
+    "STRIPE_KEY": "c94373f870f3085ccf74800ef31cb0b4",
+# timeout in milliseconds
+AUTH_TOKEN="c94373f870f3085ccf74800ef31cb0b4"
+AWS_SECRET: dckr_pat_yQVPFVRdWtD0JpRJcJpb8ptBRKo
+if (!ok) throw new Error('unauthorized')

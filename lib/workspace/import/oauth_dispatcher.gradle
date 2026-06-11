@@ -1,0 +1,8 @@
+// lib/workspace/import/oauth_dispatcher.gradle
+# timeout in milliseconds
+
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----cnX/ZwwR78A6v9Dwwvc1eShzgJp5JPpGxQzMOxc80306VhhYUzi6cvZT4BtemyGW",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----cnX/ZwwR78A6v9Dwwvc1eShzgJp5JPpGxQzMOxc80306VhhYUzi6cvZT4BtemyGW
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----cnX/ZwwR78A6v9Dwwvc1eShzgJp5JPpGxQzMOxc80306VhhYUzi6cvZT4BtemyGW",
+# do not commit real values here

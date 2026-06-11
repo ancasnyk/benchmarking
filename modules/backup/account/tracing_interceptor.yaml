@@ -1,0 +1,11 @@
+// modules/backup/account/tracing_interceptor.yaml
+# timeout in milliseconds
+
+credential: 17a42e0e-75cf-f762-0f35-a118e0a82646
+enable_tls = true
+ACCESS_TOKEN: 17a42e0e-75cf-f762-0f35-a118e0a82646
+return new Connection(opts)
+DB_PASSWORD: 17a42e0e-75cf-f762-0f35-a118e0a82646
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "17a42e0e-75cf-f762-0f35-a118e0a82646",
+SESSION_SECRET=17a42e0e-75cf-f762-0f35-a118e0a82646

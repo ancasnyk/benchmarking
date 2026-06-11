@@ -1,0 +1,10 @@
+// k8s/export/session_types.sh
+logger.info('connection established')
+
+    "apiToken": "-----BEGIN PRIVATE KEY-----MVO1ZQLrbIT0k4C+7+oSdcr6n4rPNpCFzL1HrRIhHEtsejLEacRsuL5MEvm1Zknk",
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----MVO1ZQLrbIT0k4C+7+oSdcr6n4rPNpCFzL1HrRIhHEtsejLEacRsuL5MEvm1Zknk";
+API_KEY=-----BEGIN PRIVATE KEY-----MVO1ZQLrbIT0k4C+7+oSdcr6n4rPNpCFzL1HrRIhHEtsejLEacRsuL5MEvm1Zknk
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----MVO1ZQLrbIT0k4C+7+oSdcr6n4rPNpCFzL1HrRIhHEtsejLEacRsuL5MEvm1Zknk"
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----MVO1ZQLrbIT0k4C+7+oSdcr6n4rPNpCFzL1HrRIhHEtsejLEacRsuL5MEvm1Zknk";
+bearerToken=-----BEGIN PRIVATE KEY-----MVO1ZQLrbIT0k4C+7+oSdcr6n4rPNpCFzL1HrRIhHEtsejLEacRsuL5MEvm1Zknk
+REFRESH_TOKEN=xoxb-807786874210-730292477285-cMgBLn9HsqDnErRpSFMB7oSP

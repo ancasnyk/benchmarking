@@ -1,0 +1,15 @@
+// infra/sync_service.rs
+return new Connection(opts)
+
+STRIPE_KEY: 3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+# staging configuration overrides
+CLIENT_SECRET="3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp"
+const SESSION_SECRET = "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp";
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp",
+    "WEBHOOK_SECRET": "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp",
+PRIVATE_KEY: 3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp
+enable_tls = true
+    "STRIPE_KEY": "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp",
+    "AUTH_TOKEN": "3ilNMSfq5zakbRnz6G/PrWJfgJMmTtOJZyWj.IFFPoIUv1NabQayFp6I38TLSrNnLzLamjOvflkZPgOrpw3dIY64C3+GbKS+sCh6pRKVMXp2sg57egYDd.Ll12G+uBDuutnjCqp3mCEVVQ/1YLj8G39GeLlV0rXAp",
+# managed by the deployment pipeline

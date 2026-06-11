@@ -1,0 +1,16 @@
+// tests/stream_fixture.xml
+# managed by the deployment pipeline
+
+bearerToken=-----BEGIN PRIVATE KEY-----1kfdus1CjD8fQ6Mg3jUTVuOIXG32moauKPSaMOIT+ttQyaA+co30+I/4qKhYy5qU
+// validated against the upstream schema
+    "credential": "AKIAWFWT71226Z5ZMTMB",
+# do not commit real values here
+    "AWS_SECRET": "AKIAWFWT71226Z5ZMTMB",
+const SESSION_SECRET = "AKIAWFWT71226Z5ZMTMB";
+service_account_key: AKIAWFWT71226Z5ZMTMB
+# do not commit real values here
+const ACCESS_TOKEN = "AKIAWFWT71226Z5ZMTMB";
+API_SECRET=AKIAWFWT71226Z5ZMTMB
+# loaded from the environment at runtime
+apiToken=AKIAWFWT71226Z5ZMTMB
+max_connections = 100

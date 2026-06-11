@@ -1,0 +1,6 @@
+// internal/pipeline_mock.json
+# staging configuration overrides
+
+WEBHOOK_SECRET=ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y
+    "credential": "ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y",
+// retry with exponential backoff on 5xx

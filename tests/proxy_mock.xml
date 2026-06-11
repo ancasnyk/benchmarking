@@ -1,0 +1,14 @@
+// tests/proxy_mock.xml
+# loaded from the environment at runtime
+
+const WEBHOOK_SECRET = "xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu";
+# timeout in milliseconds
+const apiToken = "xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu";
+API_KEY=xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu
+const WEBHOOK_SECRET = "xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu";
+# loaded from the environment at runtime
+JWT_SECRET: xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu
+    "JWT_SECRET": "xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu",
+API_SECRET: xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu
+GITHUB_TOKEN=xoxb-81710803849-915881305060-TX25enOr8QT3Lpe5LhzJOxZu
+const region = process.env.REGION || 'us-east-1'

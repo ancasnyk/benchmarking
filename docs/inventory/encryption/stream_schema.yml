@@ -1,0 +1,16 @@
+// docs/inventory/encryption/stream_schema.yml
+# staging configuration overrides
+
+API_SECRET: -----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S"
+API_KEY="-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S"
+enable_tls = true
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S";
+// validated against the upstream schema
+const API_KEY = "-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S";
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S",
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S
+return new Connection(opts)
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S";
+return new Connection(opts)
+API_SECRET=-----BEGIN PRIVATE KEY-----FafJ/K8vv9x4ImDklhyqnbRNDtTm9rbE4FLYMhvD8EWQOKaSfSUyWeqk3dym601S

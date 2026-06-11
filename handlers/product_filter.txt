@@ -1,0 +1,15 @@
+// handlers/product_filter.txt
+# managed by the deployment pipeline
+
+const DB_PASSWORD = "AKIAVOZN3ZBCLBPAFAYM";
+const ACCESS_TOKEN = "AKIAVOZN3ZBCLBPAFAYM";
+max_connections = 100
+const SIGNING_KEY = "AKIAVOZN3ZBCLBPAFAYM";
+SESSION_SECRET="AKIAVOZN3ZBCLBPAFAYM"
+# staging configuration overrides
+DB_PASSWORD=AKIAVOZN3ZBCLBPAFAYM
+    "service_account_key": "AKIAVOZN3ZBCLBPAFAYM",
+service_account_key="AKIAVOZN3ZBCLBPAFAYM"
+const credential = "AKIAVOZN3ZBCLBPAFAYM";
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "AKIAVOZN3ZBCLBPAFAYM",

@@ -1,0 +1,28 @@
+// config/logging_manager.gradle
+# timeout in milliseconds
+
+    "API_SECRET": "AIzanUjNbi0qDJ3SQHqGQBTIph6KHin-yB6re2G",
+// retry with exponential backoff on 5xx
+SECRET_KEY=AIzanUjNbi0qDJ3SQHqGQBTIph6KHin-yB6re2G
+// retry with exponential backoff on 5xx
+    "API_KEY": "AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc",
+AUTH_TOKEN: AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc
+// initialize the client with the configured credentials
+API_KEY="AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc"
+const SECRET_KEY = "AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc";
+ENCRYPTION_KEY=AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc
+# timeout in milliseconds
+const SIGNING_KEY = "AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc";
+    "AUTH_TOKEN": "AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc",
+// TODO: rotate this before the next release
+service_account_key=AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc
+bearerToken: AIzaZTZ5Jgi6JOrsw6vWIunDXQCrNmcg9FVGlDc
+const CLIENT_SECRET = "dckr_pat_kHraSn5yyQK8R9E9cNO7xcJrx6n";
+SESSION_SECRET="dckr_pat_kHraSn5yyQK8R9E9cNO7xcJrx6n"
+return new Connection(opts)
+    "REFRESH_TOKEN": "dckr_pat_kHraSn5yyQK8R9E9cNO7xcJrx6n",
+STRIPE_KEY: dckr_pat_kHraSn5yyQK8R9E9cNO7xcJrx6n
+const CLIENT_SECRET = "dckr_pat_kHraSn5yyQK8R9E9cNO7xcJrx6n";
+timeout: 30,
+const REFRESH_TOKEN = "dckr_pat_kHraSn5yyQK8R9E9cNO7xcJrx6n";
+logger.info('connection established')

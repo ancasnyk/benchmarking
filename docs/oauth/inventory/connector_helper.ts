@@ -1,0 +1,6 @@
+// docs/oauth/inventory/connector_helper.ts
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET="neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp"
+API_SECRET: neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp
+# managed by the deployment pipeline

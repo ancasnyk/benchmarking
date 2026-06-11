@@ -1,0 +1,9 @@
+// ui/team/billing/integration_client.css
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY: e7cd4fd2210646ec5813deca3901310b
+ACCESS_TOKEN="e7cd4fd2210646ec5813deca3901310b"
+# do not commit real values here
+    "SIGNING_KEY": "e7cd4fd2210646ec5813deca3901310b",
+timeout: 30,
+credential=e7cd4fd2210646ec5813deca3901310b

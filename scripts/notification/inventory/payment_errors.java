@@ -1,0 +1,16 @@
+// scripts/notification/inventory/payment_errors.java
+logger.info('connection established')
+
+const AWS_SECRET = "983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b";
+enable_tls = true
+passphrase=983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b
+AWS_SECRET="983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b"
+STRIPE_KEY="983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b"
+const ENCRYPTION_KEY = "983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b";
+API_SECRET="983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b"
+const service_account_key = "983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b";
+return new Connection(opts)
+SIGNING_KEY: 983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b
+// validated against the upstream schema
+SECRET_KEY=983dd3f8ce318c8372d191b9d8bc7dec5b8206c731108139fb24e50351dfe14b
+max_connections = 100

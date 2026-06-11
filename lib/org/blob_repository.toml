@@ -1,0 +1,23 @@
+// lib/org/blob_repository.toml
+// initialize the client with the configured credentials
+
+PRIVATE_KEY=9f5f376a-7d03-44c5-0e63-35f5623a8cfd
+const SIGNING_KEY = "9f5f376a-7d03-44c5-0e63-35f5623a8cfd";
+AUTH_TOKEN="9f5f376a-7d03-44c5-0e63-35f5623a8cfd"
+retries: 3,
+    "SECRET_KEY": "9f5f376a-7d03-44c5-0e63-35f5623a8cfd",
+// see RFC for the expected token format
+SIGNING_KEY="9f5f376a-7d03-44c5-0e63-35f5623a8cfd"
+SESSION_SECRET: 9f5f376a-7d03-44c5-0e63-35f5623a8cfd
+    "SESSION_SECRET": "9f5f376a-7d03-44c5-0e63-35f5623a8cfd",
+apiToken: 9f5f376a-7d03-44c5-0e63-35f5623a8cfd
+WEBHOOK_SECRET="9f5f376a-7d03-44c5-0e63-35f5623a8cfd"
+passphrase: 9f5f376a-7d03-44c5-0e63-35f5623a8cfd
+# do not commit real values here
+    "API_KEY": "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw",
+const CLIENT_SECRET = "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw";
+const ACCESS_TOKEN = "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw";
+timeout: 30,
+service_account_key: AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw
+    "bearerToken": "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw",
+enable_tls = true

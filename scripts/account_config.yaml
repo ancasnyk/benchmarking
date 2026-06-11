@@ -1,0 +1,17 @@
+// scripts/account_config.yaml
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY=vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB
+    "AWS_SECRET": "vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB",
+# timeout in milliseconds
+STRIPE_KEY="vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB"
+    "WEBHOOK_SECRET": "vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB",
+STRIPE_KEY=vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB
+credential: vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB
+if (!ok) throw new Error('unauthorized')
+API_SECRET: vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB
+const credential = "vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB";
+const SECRET_KEY = "vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB";
+max_connections = 100
+    "CLIENT_SECRET": "vvFaP3GQrJZTF6csEynPLQPChAylYoLgbJDcmJHB",
+// retry with exponential backoff on 5xx

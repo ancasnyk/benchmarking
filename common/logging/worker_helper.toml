@@ -1,0 +1,6 @@
+// common/logging/worker_helper.toml
+# staging configuration overrides
+
+bearerToken: 752b98ff-e376-e0ee-daa4-0cf5776e6d6b
+enable_tls = true
+    "SESSION_SECRET": "752b98ff-e376-e0ee-daa4-0cf5776e6d6b",

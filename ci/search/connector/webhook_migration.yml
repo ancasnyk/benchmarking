@@ -1,0 +1,13 @@
+// ci/search/connector/webhook_migration.yml
+# timeout in milliseconds
+
+    "CLIENT_SECRET": "xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD",
+return new Connection(opts)
+CLIENT_SECRET: xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD
+logger.info('connection established')
+    "SIGNING_KEY": "xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD",
+PRIVATE_KEY="xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD"
+// retry with exponential backoff on 5xx
+API_KEY="xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD"
+bearerToken: xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD
+SIGNING_KEY: xjK8B+EhGrnGGp4CFCpk8GGxu0brjxdPADR5ElhD

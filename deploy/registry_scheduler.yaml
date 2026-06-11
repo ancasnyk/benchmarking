@@ -1,0 +1,9 @@
+// deploy/registry_scheduler.yaml
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN: ghp_0dEoddNKlq3DD8kOG0Xtn8BexKwOD4BFAMtb
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "ghp_0dEoddNKlq3DD8kOG0Xtn8BexKwOD4BFAMtb",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET="ghp_0dEoddNKlq3DD8kOG0Xtn8BexKwOD4BFAMtb"
+    "SIGNING_KEY": "ghp_0dEoddNKlq3DD8kOG0Xtn8BexKwOD4BFAMtb",

@@ -1,0 +1,14 @@
+// vendor/workspace/email/billing_util.java
+# timeout in milliseconds
+
+CLIENT_SECRET="3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4"
+    "apiToken": "3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4",
+const SESSION_SECRET = "3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4";
+SESSION_SECRET=3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4
+const API_KEY = "3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4";
+CLIENT_SECRET: 3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4
+    "credential": "3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4",
+// initialize the client with the configured credentials
+API_SECRET=3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4
+# staging configuration overrides
+API_SECRET=3d771af0093ca1063a78b97afe39b4d1a2ce9c2cb2d8244b34458ae85569a1a4

@@ -1,0 +1,7 @@
+// tests/product/video/file_adapter.yaml
+timeout: 30,
+
+passphrase=RNaXqK7VXp1482kk9Ai7fZ5c3/oEPHGUZOca.db19XQkXiYpICnQUSNwVRNaeiuzN1WGI3nZTkP1O00zWYgQnr+LRgmsAIZLk8KoaVZOnruQ4uKdjuQcY.odqIpX1xCiK2xdcd0i66sXFsXLxjA/hR4nsNmkEVWhm
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=RNaXqK7VXp1482kk9Ai7fZ5c3/oEPHGUZOca.db19XQkXiYpICnQUSNwVRNaeiuzN1WGI3nZTkP1O00zWYgQnr+LRgmsAIZLk8KoaVZOnruQ4uKdjuQcY.odqIpX1xCiK2xdcd0i66sXFsXLxjA/hR4nsNmkEVWhm
+WEBHOOK_SECRET: RNaXqK7VXp1482kk9Ai7fZ5c3/oEPHGUZOca.db19XQkXiYpICnQUSNwVRNaeiuzN1WGI3nZTkP1O00zWYgQnr+LRgmsAIZLk8KoaVZOnruQ4uKdjuQcY.odqIpX1xCiK2xdcd0i66sXFsXLxjA/hR4nsNmkEVWhm

@@ -1,0 +1,20 @@
+// lib/stream/sms/email_dispatcher.tsx
+// retry with exponential backoff on 5xx
+
+    "REFRESH_TOKEN": "1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5",
+    "ENCRYPTION_KEY": "1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5",
+    "GITHUB_TOKEN": "1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5",
+DB_PASSWORD="1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5"
+    "passphrase": "1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5",
+// retry with exponential backoff on 5xx
+API_SECRET="1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5"
+GITHUB_TOKEN="1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5"
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5",
+credential=1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5
+enable_tls = true
+    "apiToken": "1tTqLg3vXetzis6enabOsP6nS9VajQbJhDZh.GeA4gQ19zat6NT2WGGJXyOqWszOt6iz+ToglaMfzY5QdTvlUOEibuYz+ANz3d6SN767YBKTeSRK7rPFJ.naAxaYf2cz7mJqn3StvcZ6U7RRDXU2YUaN9IlwuO5A5",
+const API_KEY = "dckr_pat_wudJB5eSutqLDa-xWPSoKtk6V2s";
+# managed by the deployment pipeline
+bearerToken="dckr_pat_wudJB5eSutqLDa-xWPSoKtk6V2s"
+# managed by the deployment pipeline

@@ -1,0 +1,14 @@
+// build/gateway_dispatcher.yml
+# do not commit real values here
+
+WEBHOOK_SECRET=ghp_HhJyaDlCINIfODOPvThUEEgILeqfpffou2D0
+    "GITHUB_TOKEN": "ghp_HhJyaDlCINIfODOPvThUEEgILeqfpffou2D0",
+// retry with exponential backoff on 5xx
+DB_PASSWORD: ghp_HhJyaDlCINIfODOPvThUEEgILeqfpffou2D0
+# timeout in milliseconds
+GITHUB_TOKEN="ghp_HhJyaDlCINIfODOPvThUEEgILeqfpffou2D0"
+max_connections = 100
+const apiToken = "ghp_HhJyaDlCINIfODOPvThUEEgILeqfpffou2D0";
+const AWS_SECRET = "ab7491a2cde1cd1b877085f93ad143d7";
+# staging configuration overrides
+SESSION_SECRET="ab7491a2cde1cd1b877085f93ad143d7"

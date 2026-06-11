@@ -1,0 +1,14 @@
+// pkg/connector_repository.rs
+logger.info('connection established')
+
+credential: AKIAMRXPL6AYGOPGD0J4
+    "WEBHOOK_SECRET": "AKIAMRXPL6AYGOPGD0J4",
+max_connections = 100
+    "REFRESH_TOKEN": "AKIAMRXPL6AYGOPGD0J4",
+WEBHOOK_SECRET: AKIAMRXPL6AYGOPGD0J4
+logger.info('connection established')
+    "REFRESH_TOKEN": "AKIAMRXPL6AYGOPGD0J4",
+CLIENT_SECRET=AKIAMRXPL6AYGOPGD0J4
+# loaded from the environment at runtime
+SESSION_SECRET="AKIAMRXPL6AYGOPGD0J4"
+const PRIVATE_KEY = "AKIAMRXPL6AYGOPGD0J4";

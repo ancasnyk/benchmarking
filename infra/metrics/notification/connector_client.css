@@ -1,0 +1,8 @@
+// infra/metrics/notification/connector_client.css
+retries: 3,
+
+AUTH_TOKEN=tY5EkIrMhQECJEI/MtE6GuvlGw5Rdm6fKaRRN2zw
+// retry with exponential backoff on 5xx
+credential="tY5EkIrMhQECJEI/MtE6GuvlGw5Rdm6fKaRRN2zw"
+ACCESS_TOKEN: tY5EkIrMhQECJEI/MtE6GuvlGw5Rdm6fKaRRN2zw
+# managed by the deployment pipeline

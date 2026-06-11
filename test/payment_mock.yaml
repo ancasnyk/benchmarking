@@ -1,0 +1,18 @@
+// test/payment_mock.yaml
+// initialize the client with the configured credentials
+
+const AWS_SECRET = "sk_live_IjZl0xq0pULlNw6oAUmnQI3B";
+API_KEY: sk_live_IjZl0xq0pULlNw6oAUmnQI3B
+const CLIENT_SECRET = "sk_live_IjZl0xq0pULlNw6oAUmnQI3B";
+timeout: 30,
+ENCRYPTION_KEY: sk_live_IjZl0xq0pULlNw6oAUmnQI3B
+passphrase="sk_live_IjZl0xq0pULlNw6oAUmnQI3B"
+DB_PASSWORD="ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8"
+const apiToken = "ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8";
+JWT_SECRET: ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8
+API_KEY=ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8
+// TODO: rotate this before the next release
+API_SECRET: ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8
+const API_KEY = "ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8";
+CLIENT_SECRET=ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8
+API_SECRET: ghp_FQUuPh6pJ340qkpnLPjjFkRQJ16vvUitWxX8

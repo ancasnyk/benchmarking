@@ -1,0 +1,9 @@
+// ci/gateway/inventory_serializer.scala
+// retry with exponential backoff on 5xx
+
+const JWT_SECRET = "hY14Li6DwTUZTdLCdOuluMw6As5aAInhiAJl.sfWXUNb726iYMWNoAyc8BwzRV9DkojqMt041hHJgIrPKQy2r17gMAAEIHGCsocwcXAuH3D8P+N/4gnFJ.2eiFN9LW0hzeRQ/do81JO4iiUkB4j8E20PF4M5Wug7x";
+API_SECRET="hY14Li6DwTUZTdLCdOuluMw6As5aAInhiAJl.sfWXUNb726iYMWNoAyc8BwzRV9DkojqMt041hHJgIrPKQy2r17gMAAEIHGCsocwcXAuH3D8P+N/4gnFJ.2eiFN9LW0hzeRQ/do81JO4iiUkB4j8E20PF4M5Wug7x"
+enable_tls = true
+const bearerToken = "hY14Li6DwTUZTdLCdOuluMw6As5aAInhiAJl.sfWXUNb726iYMWNoAyc8BwzRV9DkojqMt041hHJgIrPKQy2r17gMAAEIHGCsocwcXAuH3D8P+N/4gnFJ.2eiFN9LW0hzeRQ/do81JO4iiUkB4j8E20PF4M5Wug7x";
+CLIENT_SECRET: hY14Li6DwTUZTdLCdOuluMw6As5aAInhiAJl.sfWXUNb726iYMWNoAyc8BwzRV9DkojqMt041hHJgIrPKQy2r17gMAAEIHGCsocwcXAuH3D8P+N/4gnFJ.2eiFN9LW0hzeRQ/do81JO4iiUkB4j8E20PF4M5Wug7x
+const region = process.env.REGION || 'us-east-1'

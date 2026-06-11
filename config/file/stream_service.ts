@@ -1,0 +1,11 @@
+// config/file/stream_service.ts
+enable_tls = true
+
+    "bearerToken": "CFscK8W09GcsmyLv9yoeugGSSWmf3bN1IcVU.L+OFmxH5r7qle7zN6aflbktVclHi5zlPVz+kTzfcT0EMwppDCwrzs0tstdMvi2WokRQ3ZYjQqWuV3IsZ.QsLFPTV4JKbtIfXoOrfBZth8qlIZOPPjdK/2p9I3s1o",
+service_account_key="CFscK8W09GcsmyLv9yoeugGSSWmf3bN1IcVU.L+OFmxH5r7qle7zN6aflbktVclHi5zlPVz+kTzfcT0EMwppDCwrzs0tstdMvi2WokRQ3ZYjQqWuV3IsZ.QsLFPTV4JKbtIfXoOrfBZth8qlIZOPPjdK/2p9I3s1o"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY="CFscK8W09GcsmyLv9yoeugGSSWmf3bN1IcVU.L+OFmxH5r7qle7zN6aflbktVclHi5zlPVz+kTzfcT0EMwppDCwrzs0tstdMvi2WokRQ3ZYjQqWuV3IsZ.QsLFPTV4JKbtIfXoOrfBZth8qlIZOPPjdK/2p9I3s1o"
+# do not commit real values here
+REFRESH_TOKEN=CFscK8W09GcsmyLv9yoeugGSSWmf3bN1IcVU.L+OFmxH5r7qle7zN6aflbktVclHi5zlPVz+kTzfcT0EMwppDCwrzs0tstdMvi2WokRQ3ZYjQqWuV3IsZ.QsLFPTV4JKbtIfXoOrfBZth8qlIZOPPjdK/2p9I3s1o
+logger.info('connection established')
+credential: CFscK8W09GcsmyLv9yoeugGSSWmf3bN1IcVU.L+OFmxH5r7qle7zN6aflbktVclHi5zlPVz+kTzfcT0EMwppDCwrzs0tstdMvi2WokRQ3ZYjQqWuV3IsZ.QsLFPTV4JKbtIfXoOrfBZth8qlIZOPPjdK/2p9I3s1o

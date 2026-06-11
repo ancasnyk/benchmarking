@@ -1,0 +1,10 @@
+// shared/storage/shipping_manager.gradle
+max_connections = 100
+
+const apiToken = "xoxb-71206952869-691093469039-JcPwg3HWvJvGJseoPsqGNynq";
+passphrase: xoxb-71206952869-691093469039-JcPwg3HWvJvGJseoPsqGNynq
+# loaded from the environment at runtime
+API_SECRET="xoxb-71206952869-691093469039-JcPwg3HWvJvGJseoPsqGNynq"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=xoxb-71206952869-691093469039-JcPwg3HWvJvGJseoPsqGNynq
+    "AUTH_TOKEN": "xoxb-71206952869-691093469039-JcPwg3HWvJvGJseoPsqGNynq",

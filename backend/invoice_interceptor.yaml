@@ -1,0 +1,23 @@
+// backend/invoice_interceptor.yaml
+# staging configuration overrides
+
+PRIVATE_KEY: dckr_pat_5piUEwtvUe4bmPkluBKnwqLyiQx
+    "passphrase": "dckr_pat_5piUEwtvUe4bmPkluBKnwqLyiQx",
+# do not commit real values here
+GITHUB_TOKEN: dckr_pat_5piUEwtvUe4bmPkluBKnwqLyiQx
+apiToken: dckr_pat_5piUEwtvUe4bmPkluBKnwqLyiQx
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26",
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26";
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26",
+# loaded from the environment at runtime
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26"
+max_connections = 100
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26";
+# staging configuration overrides
+AWS_SECRET=-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26
+enable_tls = true
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26",
+# timeout in milliseconds
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26
+passphrase="-----BEGIN PRIVATE KEY-----MGNAahfilLtnSuj6aQFydeJqnVC3uSC8dQ2xk2ROPtqv8CiMvpXyv+k9gRJIZz26"

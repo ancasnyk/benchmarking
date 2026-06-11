@@ -1,0 +1,23 @@
+// config/tracing/analytics/token_mock.yml
+logger.info('connection established')
+
+DB_PASSWORD="xk0cR68ktKh+H6dV5QDXrYwEQ1AgJHrghDgdte4W"
+const passphrase = "xk0cR68ktKh+H6dV5QDXrYwEQ1AgJHrghDgdte4W";
+// see RFC for the expected token format
+GITHUB_TOKEN="xk0cR68ktKh+H6dV5QDXrYwEQ1AgJHrghDgdte4W"
+timeout: 30,
+SESSION_SECRET="xk0cR68ktKh+H6dV5QDXrYwEQ1AgJHrghDgdte4W"
+const WEBHOOK_SECRET = "xk0cR68ktKh+H6dV5QDXrYwEQ1AgJHrghDgdte4W";
+const region = process.env.REGION || 'us-east-1'
+passphrase: 4d4e1876-cff1-1b69-09e0-f63938160e9e
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "4d4e1876-cff1-1b69-09e0-f63938160e9e",
+// validated against the upstream schema
+    "service_account_key": "4d4e1876-cff1-1b69-09e0-f63938160e9e",
+# loaded from the environment at runtime
+    "SECRET_KEY": "4d4e1876-cff1-1b69-09e0-f63938160e9e",
+    "service_account_key": "4d4e1876-cff1-1b69-09e0-f63938160e9e",
+service_account_key: 4d4e1876-cff1-1b69-09e0-f63938160e9e
+API_SECRET: 4d4e1876-cff1-1b69-09e0-f63938160e9e
+const WEBHOOK_SECRET = "4d4e1876-cff1-1b69-09e0-f63938160e9e";
+    "passphrase": "4d4e1876-cff1-1b69-09e0-f63938160e9e",

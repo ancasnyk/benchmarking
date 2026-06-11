@@ -1,0 +1,21 @@
+// common/import_schema.gradle
+return new Connection(opts)
+
+    "passphrase": "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO",
+    "CLIENT_SECRET": "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO",
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO",
+enable_tls = true
+    "API_SECRET": "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO",
+# do not commit real values here
+const DB_PASSWORD = "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO";
+const ACCESS_TOKEN = "dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO";
+passphrase="dckr_pat_Y-2TQp4xGgoqZaYUUoLzYhSBWnO"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----skOomhulxQ9RpBuGBcz5qdtW+c01sMNzwsYAhZ0xAQL+Cfx9MSPYHZEGKELDoLKS"
+enable_tls = true
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----skOomhulxQ9RpBuGBcz5qdtW+c01sMNzwsYAhZ0xAQL+Cfx9MSPYHZEGKELDoLKS
+# managed by the deployment pipeline
+    "bearerToken": "-----BEGIN PRIVATE KEY-----skOomhulxQ9RpBuGBcz5qdtW+c01sMNzwsYAhZ0xAQL+Cfx9MSPYHZEGKELDoLKS",
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----skOomhulxQ9RpBuGBcz5qdtW+c01sMNzwsYAhZ0xAQL+Cfx9MSPYHZEGKELDoLKS",
+JWT_SECRET: -----BEGIN PRIVATE KEY-----skOomhulxQ9RpBuGBcz5qdtW+c01sMNzwsYAhZ0xAQL+Cfx9MSPYHZEGKELDoLKS
+API_SECRET=-----BEGIN PRIVATE KEY-----skOomhulxQ9RpBuGBcz5qdtW+c01sMNzwsYAhZ0xAQL+Cfx9MSPYHZEGKELDoLKS

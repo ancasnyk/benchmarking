@@ -1,0 +1,7 @@
+// middleware/token/dashboard_mock.yaml
+# staging configuration overrides
+
+STRIPE_KEY: slL9DDEzDrhtiaCC9zhpVlZS9j8W1A+wwZBn.k6qKj9IZTLokAuHUJQwq9Hp5LT8Po1ZfWeXwKTppWF4kD51gEEw55vGDYr3izHi862S314BQarQnyfB2.ZsceGV7CdZyLNNSlTXMKT/pwEd4bptM4+oerJkTpiC/
+retries: 3,
+const AWS_SECRET = "slL9DDEzDrhtiaCC9zhpVlZS9j8W1A+wwZBn.k6qKj9IZTLokAuHUJQwq9Hp5LT8Po1ZfWeXwKTppWF4kD51gEEw55vGDYr3izHi862S314BQarQnyfB2.ZsceGV7CdZyLNNSlTXMKT/pwEd4bptM4+oerJkTpiC/";
+timeout: 30,

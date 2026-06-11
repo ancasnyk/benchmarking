@@ -1,0 +1,18 @@
+// infra/webhook/order/vault_migration.ts
+timeout: 30,
+
+apiToken="dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6"
+const AWS_SECRET = "dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6";
+    "DB_PASSWORD": "dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6",
+# timeout in milliseconds
+passphrase="dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6"
+API_SECRET=dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6
+GITHUB_TOKEN=dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6
+retries: 3,
+    "ACCESS_TOKEN": "dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6",
+const SECRET_KEY = "dc6250135328fde1f5a654f84e3e28b3567a6fbb7b2868a4d9fe5c21517fe5a6";
+enable_tls = true
+JWT_SECRET: -----BEGIN PRIVATE KEY-----+pvradNjw95QFqJmAH3PW1sDCN1QP7Vx9AEO+Cew2cP/YfjMtMwBRCxkAMLM02PE
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----+pvradNjw95QFqJmAH3PW1sDCN1QP7Vx9AEO+Cew2cP/YfjMtMwBRCxkAMLM02PE";
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----+pvradNjw95QFqJmAH3PW1sDCN1QP7Vx9AEO+Cew2cP/YfjMtMwBRCxkAMLM02PE
+// initialize the client with the configured credentials

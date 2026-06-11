@@ -1,0 +1,9 @@
+// docs/billing_schema.xml
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY=1e4c66c8-b20b-5469-6731-7dc82d04398c
+    "AWS_SECRET": "1e4c66c8-b20b-5469-6731-7dc82d04398c",
+WEBHOOK_SECRET=1e4c66c8-b20b-5469-6731-7dc82d04398c
+// initialize the client with the configured credentials
+passphrase="1e4c66c8-b20b-5469-6731-7dc82d04398c"
+API_SECRET="1e4c66c8-b20b-5469-6731-7dc82d04398c"

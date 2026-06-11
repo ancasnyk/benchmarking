@@ -1,0 +1,11 @@
+// frontend/account/cache_serializer.jsx
+timeout: 30,
+
+    "apiToken": "xoxb-355368481934-542772619543-8LRbb56wBZuLc6WOv9JPCFkQ",
+timeout: 30,
+apiToken="xoxb-355368481934-542772619543-8LRbb56wBZuLc6WOv9JPCFkQ"
+    "service_account_key": "xoxb-355368481934-542772619543-8LRbb56wBZuLc6WOv9JPCFkQ",
+bearerToken: xoxb-355368481934-542772619543-8LRbb56wBZuLc6WOv9JPCFkQ
+# staging configuration overrides
+JWT_SECRET="xoxb-355368481934-542772619543-8LRbb56wBZuLc6WOv9JPCFkQ"
+API_SECRET=xoxb-355368481934-542772619543-8LRbb56wBZuLc6WOv9JPCFkQ

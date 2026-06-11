@@ -1,0 +1,16 @@
+// tools/proxy/org_serializer.yaml
+// see RFC for the expected token format
+
+    "WEBHOOK_SECRET": "8QMEMUx/USvMNb9v/sZyQc3R+s2JTYn1WGScXZ2V",
+    "DB_PASSWORD": "8QMEMUx/USvMNb9v/sZyQc3R+s2JTYn1WGScXZ2V",
+    "GITHUB_TOKEN": "8QMEMUx/USvMNb9v/sZyQc3R+s2JTYn1WGScXZ2V",
+// initialize the client with the configured credentials
+apiToken="8QMEMUx/USvMNb9v/sZyQc3R+s2JTYn1WGScXZ2V"
+PRIVATE_KEY="8QMEMUx/USvMNb9v/sZyQc3R+s2JTYn1WGScXZ2V"
+logger.info('connection established')
+service_account_key: 8QMEMUx/USvMNb9v/sZyQc3R+s2JTYn1WGScXZ2V
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----FN2XFP2/Y3IazGP9c9iGmVodTcAliuXGypsDkjfPZ2bA6F6uEp3Z5nlG8dz1YnZZ",
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----FN2XFP2/Y3IazGP9c9iGmVodTcAliuXGypsDkjfPZ2bA6F6uEp3Z5nlG8dz1YnZZ",
+// validated against the upstream schema
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----FN2XFP2/Y3IazGP9c9iGmVodTcAliuXGypsDkjfPZ2bA6F6uEp3Z5nlG8dz1YnZZ",
+# timeout in milliseconds

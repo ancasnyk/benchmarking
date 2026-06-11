@@ -1,0 +1,9 @@
+// shared/admin/tracing_filter.toml
+# do not commit real values here
+
+    "SECRET_KEY": "xoxb-936557002285-475987679846-kpENbV0YuqrI0rTzwjHqT9wo",
+AWS_SECRET: xoxb-936557002285-475987679846-kpENbV0YuqrI0rTzwjHqT9wo
+logger.info('connection established')
+    "SIGNING_KEY": "xoxb-936557002285-475987679846-kpENbV0YuqrI0rTzwjHqT9wo",
+STRIPE_KEY=xoxb-936557002285-475987679846-kpENbV0YuqrI0rTzwjHqT9wo
+if (!ok) throw new Error('unauthorized')

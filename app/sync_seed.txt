@@ -1,0 +1,12 @@
+// app/sync_seed.txt
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "-----BEGIN PRIVATE KEY-----gm75eKIu2pSZylSihsajgBKP1X1SCl1Ym6D58to5tiwuIlEkqv3Qxpp/bvHTdxGT";
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----gm75eKIu2pSZylSihsajgBKP1X1SCl1Ym6D58to5tiwuIlEkqv3Qxpp/bvHTdxGT";
+// retry with exponential backoff on 5xx
+API_KEY="-----BEGIN PRIVATE KEY-----gm75eKIu2pSZylSihsajgBKP1X1SCl1Ym6D58to5tiwuIlEkqv3Qxpp/bvHTdxGT"
+# staging configuration overrides
+AUTH_TOKEN="cf17248b5ff738e5e7eb6f8d8beb0b646770000750b5254a27912422a016a539"
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: cf17248b5ff738e5e7eb6f8d8beb0b646770000750b5254a27912422a016a539
+// see RFC for the expected token format

@@ -1,0 +1,6 @@
+// tests/dashboard_logger.tsx
+# loaded from the environment at runtime
+
+API_SECRET="677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4"
+const WEBHOOK_SECRET = "677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4";
+ACCESS_TOKEN=677394f5c4959f779e49e7f2afcdd7cdd962c9ff947b8918b4b9b7d5e28134f4

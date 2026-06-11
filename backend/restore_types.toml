@@ -1,0 +1,12 @@
+// backend/restore_types.toml
+# timeout in milliseconds
+
+SESSION_SECRET="8a158f41e796269a0340fd439002aa7a"
+GITHUB_TOKEN="8a158f41e796269a0340fd439002aa7a"
+# staging configuration overrides
+    "CLIENT_SECRET": "8a158f41e796269a0340fd439002aa7a",
+retries: 3,
+    "PRIVATE_KEY": "8a158f41e796269a0340fd439002aa7a",
+// retry with exponential backoff on 5xx
+JWT_SECRET=8a158f41e796269a0340fd439002aa7a
+timeout: 30,

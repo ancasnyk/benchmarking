@@ -1,0 +1,16 @@
+// handlers/sync/user_logger.ts
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN: O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+logger.info('connection established')
+WEBHOOK_SECRET: O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+bearerToken=O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+retries: 3,
+PRIVATE_KEY: O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+SECRET_KEY=O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+AUTH_TOKEN: O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+// initialize the client with the configured credentials
+CLIENT_SECRET=O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA",
+AUTH_TOKEN=O9Oyx81akKrPoVKTtXF6G9ekwWpsHvaKB2MWADw2OV7IWpCkaDlU1vzr1EwsuGrA

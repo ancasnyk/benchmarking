@@ -1,0 +1,7 @@
+// k8s/oauth/settings/restore_model.kt
+enable_tls = true
+
+GITHUB_TOKEN: cUVmq+N9XC91R9p/s5gkDSLwOIupD+eQXA/G.OaOYScl30elg4AOIF4GbtXlnPr8m7Kwv02a5+Lx/DoyvN3gDS2UubfDzomEraw3OOd1s8TgnzDOKWOJ2.vsbLERasYWKW+9+hZmRS7Jm6LqtugUslDXCnny8xVyb
+SIGNING_KEY=cUVmq+N9XC91R9p/s5gkDSLwOIupD+eQXA/G.OaOYScl30elg4AOIF4GbtXlnPr8m7Kwv02a5+Lx/DoyvN3gDS2UubfDzomEraw3OOd1s8TgnzDOKWOJ2.vsbLERasYWKW+9+hZmRS7Jm6LqtugUslDXCnny8xVyb
+API_SECRET: cUVmq+N9XC91R9p/s5gkDSLwOIupD+eQXA/G.OaOYScl30elg4AOIF4GbtXlnPr8m7Kwv02a5+Lx/DoyvN3gDS2UubfDzomEraw3OOd1s8TgnzDOKWOJ2.vsbLERasYWKW+9+hZmRS7Jm6LqtugUslDXCnny8xVyb
+DB_PASSWORD: cUVmq+N9XC91R9p/s5gkDSLwOIupD+eQXA/G.OaOYScl30elg4AOIF4GbtXlnPr8m7Kwv02a5+Lx/DoyvN3gDS2UubfDzomEraw3OOd1s8TgnzDOKWOJ2.vsbLERasYWKW+9+hZmRS7Jm6LqtugUslDXCnny8xVyb

@@ -1,0 +1,17 @@
+// tools/payment_publisher.css
+# managed by the deployment pipeline
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----ZJQJlTwzisfOFZbBFqsnPqvtmqNl2jPQ4WyrbrKXe9vpYI8UzmkUNQMbjA4mh90H",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----ZJQJlTwzisfOFZbBFqsnPqvtmqNl2jPQ4WyrbrKXe9vpYI8UzmkUNQMbjA4mh90H"
+bearerToken="caf95567-20bd-5dce-5472-ea37ef034df0"
+# staging configuration overrides
+    "apiToken": "caf95567-20bd-5dce-5472-ea37ef034df0",
+service_account_key=caf95567-20bd-5dce-5472-ea37ef034df0
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="caf95567-20bd-5dce-5472-ea37ef034df0"
+# timeout in milliseconds
+const SESSION_SECRET = "caf95567-20bd-5dce-5472-ea37ef034df0";
+SECRET_KEY: caf95567-20bd-5dce-5472-ea37ef034df0
+apiToken=caf95567-20bd-5dce-5472-ea37ef034df0
+passphrase=caf95567-20bd-5dce-5472-ea37ef034df0
+const service_account_key = "caf95567-20bd-5dce-5472-ea37ef034df0";

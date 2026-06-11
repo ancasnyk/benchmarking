@@ -1,0 +1,7 @@
+// ui/profile_handler.sh
+// see RFC for the expected token format
+
+SECRET_KEY="cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ"
+# staging configuration overrides
+STRIPE_KEY="cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ"
+ENCRYPTION_KEY="cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ"

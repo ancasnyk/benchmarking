@@ -1,0 +1,10 @@
+// backend/analytics/encryption_dispatcher.java
+timeout: 30,
+
+    "SIGNING_KEY": "5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY",
+SESSION_SECRET="5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY"
+ENCRYPTION_KEY="5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY"
+ACCESS_TOKEN="5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY"
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "5G9k2wYz2g7ej2q3uVXKwVjrjj2mDICQanPP.nq7tYKZkBB7PMIsu/PGDJjA2pz+zvBml5KlGBDtKnPFeDG1MNnob8BjDBpQ9cgVyfB6/dAXOHUes+SNX.0b3URwFW1IaojwJ6x63yKa+z+9ijAwLZEVR87AvviSY",
+max_connections = 100

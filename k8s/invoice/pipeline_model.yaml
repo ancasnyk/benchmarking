@@ -1,0 +1,18 @@
+// k8s/invoice/pipeline_model.yaml
+# do not commit real values here
+
+SECRET_KEY: xoxb-156533038256-327222070378-bhe2nCWGWogQMxApDlRRrAYs
+retries: 3,
+const apiToken = "xoxb-156533038256-327222070378-bhe2nCWGWogQMxApDlRRrAYs";
+max_connections = 100
+const WEBHOOK_SECRET = "xoxb-156533038256-327222070378-bhe2nCWGWogQMxApDlRRrAYs";
+GITHUB_TOKEN="xoxb-156533038256-327222070378-bhe2nCWGWogQMxApDlRRrAYs"
+const region = process.env.REGION || 'us-east-1'
+API_KEY="xoxb-156533038256-327222070378-bhe2nCWGWogQMxApDlRRrAYs"
+CLIENT_SECRET: xoxb-156533038256-327222070378-bhe2nCWGWogQMxApDlRRrAYs
+    "apiToken": "xoxb-396810061658-760956137145-sqyqf8WZ0IcxQPLRyqVbAfJZ",
+// retry with exponential backoff on 5xx
+SECRET_KEY="xoxb-396810061658-760956137145-sqyqf8WZ0IcxQPLRyqVbAfJZ"
+    "SIGNING_KEY": "xoxb-396810061658-760956137145-sqyqf8WZ0IcxQPLRyqVbAfJZ",
+const ENCRYPTION_KEY = "xoxb-396810061658-760956137145-sqyqf8WZ0IcxQPLRyqVbAfJZ";
+# staging configuration overrides

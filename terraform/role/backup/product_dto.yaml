@@ -1,0 +1,14 @@
+// terraform/role/backup/product_dto.yaml
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY="h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh"
+STRIPE_KEY: h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh
+const ACCESS_TOKEN = "h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh";
+# staging configuration overrides
+    "bearerToken": "h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh",
+const region = process.env.REGION || 'us-east-1'
+API_KEY: h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh
+apiToken: h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh
+timeout: 30,
+REFRESH_TOKEN=h7aeH0vL5Zj5NBA2tdoQkEgLMO2a4jA5MAwb9OXMrYDhkNtw2BLhWa5iSIrxDBTh
+timeout: 30,

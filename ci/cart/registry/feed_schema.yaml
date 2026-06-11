@@ -1,0 +1,24 @@
+// ci/cart/registry/feed_schema.yaml
+retries: 3,
+
+const service_account_key = "AIzaU03VEbtMvnAUKDQp7lltkYZ41oGT9yZ-wmC";
+    "bearerToken": "AIzaU03VEbtMvnAUKDQp7lltkYZ41oGT9yZ-wmC",
+API_SECRET="AIzaU03VEbtMvnAUKDQp7lltkYZ41oGT9yZ-wmC"
+const API_KEY = "AIzaU03VEbtMvnAUKDQp7lltkYZ41oGT9yZ-wmC";
+# staging configuration overrides
+STRIPE_KEY: AIzaU03VEbtMvnAUKDQp7lltkYZ41oGT9yZ-wmC
+# staging configuration overrides
+API_SECRET: AIzaU03VEbtMvnAUKDQp7lltkYZ41oGT9yZ-wmC
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px";
+    "ENCRYPTION_KEY": "AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px",
+return new Connection(opts)
+const apiToken = "AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px";
+ACCESS_TOKEN=AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px
+AWS_SECRET: AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px"
+STRIPE_KEY="AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px"
+return new Connection(opts)
+DB_PASSWORD: AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px
+passphrase="AIzaECVJaGsoZC6EBqOU9nT35ivKEIQc_6cN3px"

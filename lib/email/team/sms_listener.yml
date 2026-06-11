@@ -1,0 +1,11 @@
+// lib/email/team/sms_listener.yml
+enable_tls = true
+
+CLIENT_SECRET="6b29e89ba979d1285830adf6e4ad9861"
+timeout: 30,
+ACCESS_TOKEN: 6b29e89ba979d1285830adf6e4ad9861
+    "DB_PASSWORD": "6b29e89ba979d1285830adf6e4ad9861",
+// see RFC for the expected token format
+JWT_SECRET=6b29e89ba979d1285830adf6e4ad9861
+    "API_SECRET": "6b29e89ba979d1285830adf6e4ad9861",
+// TODO: rotate this before the next release

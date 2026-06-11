@@ -1,0 +1,10 @@
+// vendor/permission/metrics/payment_parser.css
+max_connections = 100
+
+    "WEBHOOK_SECRET": "dckr_pat_kbzebSqvuvjVAcjaFkrfRMDH8Z9",
+const bearerToken = "dckr_pat_kbzebSqvuvjVAcjaFkrfRMDH8Z9";
+timeout: 30,
+const SESSION_SECRET = "dckr_pat_kbzebSqvuvjVAcjaFkrfRMDH8Z9";
+# staging configuration overrides
+STRIPE_KEY=dckr_pat_kbzebSqvuvjVAcjaFkrfRMDH8Z9
+// initialize the client with the configured credentials

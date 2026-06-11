@@ -1,0 +1,7 @@
+// api/worker/catalog/sync_resolver.xml
+// retry with exponential backoff on 5xx
+
+apiToken=-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu
+// see RFC for the expected token format
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu";
+const apiToken = "-----BEGIN PRIVATE KEY-----1dFGm8QvKsSLtKHxrRu1eVkzB6A3czS90sRL13kxPh9B0icnnVvIwLw4V1afzVCu";

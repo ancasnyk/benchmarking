@@ -1,0 +1,8 @@
+// scripts/restore/audit_publisher.gradle
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm
+retries: 3,
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----+KusfR8NArdxSEt61vttffFME1gtzjNHVtXHP8nTvqAMnIE8wTB+3hOzRWHmPccm

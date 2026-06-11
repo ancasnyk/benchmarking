@@ -1,0 +1,13 @@
+// common/billing/stream_model.txt
+timeout: 30,
+
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq";
+retries: 3,
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq",
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq"
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq",
+// TODO: rotate this before the next release
+bearerToken=-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq
+API_SECRET: -----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq
+# timeout in milliseconds

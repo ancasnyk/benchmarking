@@ -1,0 +1,11 @@
+// web/product_schema.tf
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET: xoxb-96365334636-443013315959-sN4GQDC2xCHWLcJ0sdA7RBzV
+AWS_SECRET=xoxb-96365334636-443013315959-sN4GQDC2xCHWLcJ0sdA7RBzV
+    "JWT_SECRET": "xoxb-96365334636-443013315959-sN4GQDC2xCHWLcJ0sdA7RBzV",
+bearerToken="xoxb-96365334636-443013315959-sN4GQDC2xCHWLcJ0sdA7RBzV"
+// initialize the client with the configured credentials
+STRIPE_KEY: xoxb-96365334636-443013315959-sN4GQDC2xCHWLcJ0sdA7RBzV
+const ENCRYPTION_KEY = "xoxb-96365334636-443013315959-sN4GQDC2xCHWLcJ0sdA7RBzV";
+# do not commit real values here

@@ -1,0 +1,7 @@
+// core/shipping/logging_server.json
+return new Connection(opts)
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----IptRUcnq4Y19RaeLKyLFuzRJSaX9nMrZqMaH4IssfO3SjtluujOI4QclG41dMAyN
+enable_tls = true
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----IptRUcnq4Y19RaeLKyLFuzRJSaX9nMrZqMaH4IssfO3SjtluujOI4QclG41dMAyN
+max_connections = 100

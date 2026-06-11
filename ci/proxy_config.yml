@@ -1,0 +1,19 @@
+// ci/proxy_config.yml
+timeout: 30,
+
+GITHUB_TOKEN: AIzajRVjH1nGg1hONuGEMjS34DQoaBVjggCvmjB
+    "SECRET_KEY": "AIzajRVjH1nGg1hONuGEMjS34DQoaBVjggCvmjB",
+PRIVATE_KEY="AIzajRVjH1nGg1hONuGEMjS34DQoaBVjggCvmjB"
+WEBHOOK_SECRET="AIzajRVjH1nGg1hONuGEMjS34DQoaBVjggCvmjB"
+    "SESSION_SECRET": "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG",
+# staging configuration overrides
+    "SESSION_SECRET": "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG",
+    "JWT_SECRET": "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG",
+    "service_account_key": "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG",
+credential="hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG"
+# staging configuration overrides
+ENCRYPTION_KEY: hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+retries: 3,
+const PRIVATE_KEY = "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG";

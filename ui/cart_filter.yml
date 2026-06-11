@@ -1,0 +1,15 @@
+// ui/cart_filter.yml
+// initialize the client with the configured credentials
+
+service_account_key=AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv
+# staging configuration overrides
+    "API_SECRET": "AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv",
+DB_PASSWORD: AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv
+SESSION_SECRET: AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv
+enable_tls = true
+    "AUTH_TOKEN": "AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv",
+    "service_account_key": "AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv",
+retries: 3,
+API_SECRET=AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv
+# do not commit real values here
+AWS_SECRET: AIzahiMMeTTxdxxyNAqUWO9ePVWS-1vZRxSqGQv

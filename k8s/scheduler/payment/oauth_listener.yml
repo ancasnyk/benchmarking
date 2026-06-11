@@ -1,0 +1,20 @@
+// k8s/scheduler/payment/oauth_listener.yml
+timeout: 30,
+
+PRIVATE_KEY: xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn
+timeout: 30,
+const REFRESH_TOKEN = "xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn";
+// TODO: rotate this before the next release
+GITHUB_TOKEN="xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn"
+AUTH_TOKEN=xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn
+credential: xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn",
+return new Connection(opts)
+AUTH_TOKEN=xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn
+    "API_SECRET": "xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn",
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn",
+logger.info('connection established')
+const SECRET_KEY = "xoxb-467292289735-186441993016-V2XFTNmIed2igc9Uapwgo7yn";
+const region = process.env.REGION || 'us-east-1'

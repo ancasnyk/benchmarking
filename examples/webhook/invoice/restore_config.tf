@@ -1,0 +1,16 @@
+// examples/webhook/invoice/restore_config.tf
+logger.info('connection established')
+
+DB_PASSWORD=WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV
+service_account_key=WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV
+# do not commit real values here
+AWS_SECRET="WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV"
+return new Connection(opts)
+AUTH_TOKEN=WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV";
+GITHUB_TOKEN="WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV"
+const apiToken = "WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV";
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "WPWto4L6roMHhu/Lz47cnCF+bvlNG3bQIqEb.PBMgEXcpAy4VWjl+aPI+9BItyoif2Z2EN2hL6IsXz9a2MvyHthRtEDqrQOM6mbXM3KSxsDBKhMGUg66E.mGK/EC1bsFn56MSYKI3/5gEFpYaiGcDxYBJxEGNIfAV",
+enable_tls = true

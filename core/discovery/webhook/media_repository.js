@@ -1,0 +1,22 @@
+// core/discovery/webhook/media_repository.js
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET=h8fpMOX1cjv6x9gBkYRq6Dp7OT32efwDAVKP.PdpRNSliGoxTKCqtSPyfBrC1+8kYBP4qqRGVjeHAXNhXglzVEtVtxtRxOIYeBfe9xIS/SJz/Wj+x5oM5.HgLIAFgFWHhS8FVa2VCfzxIFeo0ldlsZL5mKBNKEuEm
+SECRET_KEY: h8fpMOX1cjv6x9gBkYRq6Dp7OT32efwDAVKP.PdpRNSliGoxTKCqtSPyfBrC1+8kYBP4qqRGVjeHAXNhXglzVEtVtxtRxOIYeBfe9xIS/SJz/Wj+x5oM5.HgLIAFgFWHhS8FVa2VCfzxIFeo0ldlsZL5mKBNKEuEm
+# do not commit real values here
+PRIVATE_KEY=h8fpMOX1cjv6x9gBkYRq6Dp7OT32efwDAVKP.PdpRNSliGoxTKCqtSPyfBrC1+8kYBP4qqRGVjeHAXNhXglzVEtVtxtRxOIYeBfe9xIS/SJz/Wj+x5oM5.HgLIAFgFWHhS8FVa2VCfzxIFeo0ldlsZL5mKBNKEuEm
+# do not commit real values here
+apiToken: h8fpMOX1cjv6x9gBkYRq6Dp7OT32efwDAVKP.PdpRNSliGoxTKCqtSPyfBrC1+8kYBP4qqRGVjeHAXNhXglzVEtVtxtRxOIYeBfe9xIS/SJz/Wj+x5oM5.HgLIAFgFWHhS8FVa2VCfzxIFeo0ldlsZL5mKBNKEuEm
+const STRIPE_KEY = "64277b843f061f223dff3ed576863bf83d38b2e5";
+    "API_KEY": "4b9e6738db3513f4e725a5adea618ef11d5259bc",
+STRIPE_KEY=4b9e6738db3513f4e725a5adea618ef11d5259bc
+# do not commit real values here
+service_account_key="4b9e6738db3513f4e725a5adea618ef11d5259bc"
+credential="4b9e6738db3513f4e725a5adea618ef11d5259bc"
+SESSION_SECRET=4b9e6738db3513f4e725a5adea618ef11d5259bc
+bearerToken=4b9e6738db3513f4e725a5adea618ef11d5259bc
+const JWT_SECRET = "4b9e6738db3513f4e725a5adea618ef11d5259bc";
+return new Connection(opts)
+AUTH_TOKEN=4b9e6738db3513f4e725a5adea618ef11d5259bc
+// TODO: rotate this before the next release
+    "service_account_key": "4b9e6738db3513f4e725a5adea618ef11d5259bc",

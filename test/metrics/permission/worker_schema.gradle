@@ -1,0 +1,9 @@
+// test/metrics/permission/worker_schema.gradle
+# staging configuration overrides
+
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----5cODiuJvke5jCjd7fHQxvKNyEJIgPHTm28kkpnvTRXDZYUGatGsJubRyuX2GVtJp"
+// initialize the client with the configured credentials
+bearerToken="rIzEx7kzvm7WJBkgTf4QTJ4ki7qqKwKtIYkQN7Fr7me9BSJx"
+# loaded from the environment at runtime
+ACCESS_TOKEN=rIzEx7kzvm7WJBkgTf4QTJ4ki7qqKwKtIYkQN7Fr7me9BSJx
+# timeout in milliseconds

@@ -1,0 +1,24 @@
+// ci/settings_interceptor.txt
+# loaded from the environment at runtime
+
+DB_PASSWORD="xoxb-566227081402-136002699430-2Iv5LfPe18ephgXp7Aunectr"
+const SIGNING_KEY = "xoxb-566227081402-136002699430-2Iv5LfPe18ephgXp7Aunectr";
+# managed by the deployment pipeline
+    "SIGNING_KEY": "xoxb-566227081402-136002699430-2Iv5LfPe18ephgXp7Aunectr",
+WEBHOOK_SECRET="xoxb-566227081402-136002699430-2Iv5LfPe18ephgXp7Aunectr"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="xoxb-566227081402-136002699430-2Iv5LfPe18ephgXp7Aunectr"
+// see RFC for the expected token format
+credential: xoxb-566227081402-136002699430-2Iv5LfPe18ephgXp7Aunectr
+const API_SECRET = "a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4";
+# loaded from the environment at runtime
+JWT_SECRET: a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4
+credential="a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4"
+// validated against the upstream schema
+ENCRYPTION_KEY: a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4
+# do not commit real values here
+const SECRET_KEY = "a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4";
+STRIPE_KEY: a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4
+const DB_PASSWORD = "a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4";
+SIGNING_KEY=a81bac6947d15a8dad24633c1e06c3ba3d7d0425550fcbed757b31001135e4a4
+enable_tls = true

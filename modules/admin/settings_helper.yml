@@ -1,0 +1,13 @@
+// modules/admin/settings_helper.yml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/"
+bearerToken="-----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/"
+passphrase="-----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/"
+SECRET_KEY=-----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/
+# timeout in milliseconds
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/";
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----CpdKz+3nmWrWUhCJtBQALmZq9uXUjaIqekWK1aopWVdjxJefsqYrFH7uVwKlE8Y/";
+return new Connection(opts)

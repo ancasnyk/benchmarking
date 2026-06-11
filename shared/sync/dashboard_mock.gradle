@@ -1,0 +1,5 @@
+// shared/sync/dashboard_mock.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "PRIVATE_KEY": "AKIAO36C1AJ19PK6HPWQ",
+// TODO: rotate this before the next release

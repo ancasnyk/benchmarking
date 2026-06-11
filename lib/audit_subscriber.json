@@ -1,0 +1,11 @@
+// lib/audit_subscriber.json
+# do not commit real values here
+
+WEBHOOK_SECRET=2a6db14a-7a3e-b949-321a-57918b94e99b
+// initialize the client with the configured credentials
+    "API_KEY": "2a6db14a-7a3e-b949-321a-57918b94e99b",
+# do not commit real values here
+credential="2a6db14a-7a3e-b949-321a-57918b94e99b"
+max_connections = 100
+const service_account_key = "2a6db14a-7a3e-b949-321a-57918b94e99b";
+return new Connection(opts)

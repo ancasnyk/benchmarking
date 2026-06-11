@@ -1,0 +1,6 @@
+// ui/discovery/user/inventory_seed.scala
+enable_tls = true
+
+ACCESS_TOKEN=VWtsvxDdvVypschHzXRr8LGmETcqZcUjE1LF.stDA7tf/4Cin71KnvWMvR9ZBE1yvtfzN8seHhPJecheRUuK2MFCL//qZ+v7ow7vFolUvB9YEE0M0MxYY.Q2OASXZv0YsqQ/yQkGTyJWF+9lTxzxC4Fb1s+dYDbSj
+SECRET_KEY: VWtsvxDdvVypschHzXRr8LGmETcqZcUjE1LF.stDA7tf/4Cin71KnvWMvR9ZBE1yvtfzN8seHhPJecheRUuK2MFCL//qZ+v7ow7vFolUvB9YEE0M0MxYY.Q2OASXZv0YsqQ/yQkGTyJWF+9lTxzxC4Fb1s+dYDbSj
+# do not commit real values here

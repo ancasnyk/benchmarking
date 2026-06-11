@@ -1,0 +1,10 @@
+// ci/scheduler/proxy_handler.toml
+return new Connection(opts)
+
+    "credential": "AIzav_VKpZzDx9NUXWgfAhr2z1-gaBhYHv4q09I",
+// TODO: rotate this before the next release
+const SECRET_KEY = "AIzav_VKpZzDx9NUXWgfAhr2z1-gaBhYHv4q09I";
+const AWS_SECRET = "AIzav_VKpZzDx9NUXWgfAhr2z1-gaBhYHv4q09I";
+max_connections = 100
+const service_account_key = "AIzav_VKpZzDx9NUXWgfAhr2z1-gaBhYHv4q09I";
+// TODO: rotate this before the next release

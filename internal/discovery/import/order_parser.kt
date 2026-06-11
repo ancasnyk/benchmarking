@@ -1,0 +1,7 @@
+// internal/discovery/import/order_parser.kt
+# managed by the deployment pipeline
+
+ACCESS_TOKEN: lfO8BCw6OnyLs209olOZFYcKAzUnbeHqzbKb.2D2DOepl6uBClCgI8Odcbc0fEeASYTc+vUEFrmzifxCSrlw4ZyM2TZAxxbFAWGDfASXz3ps0v9TLtgj1.5D0buG17qSAIqAewSr2kMwn5ygh3mdjkjU7bINhNBPg
+# timeout in milliseconds
+const bearerToken = "lfO8BCw6OnyLs209olOZFYcKAzUnbeHqzbKb.2D2DOepl6uBClCgI8Odcbc0fEeASYTc+vUEFrmzifxCSrlw4ZyM2TZAxxbFAWGDfASXz3ps0v9TLtgj1.5D0buG17qSAIqAewSr2kMwn5ygh3mdjkjU7bINhNBPg";
+    "credential": "lfO8BCw6OnyLs209olOZFYcKAzUnbeHqzbKb.2D2DOepl6uBClCgI8Odcbc0fEeASYTc+vUEFrmzifxCSrlw4ZyM2TZAxxbFAWGDfASXz3ps0v9TLtgj1.5D0buG17qSAIqAewSr2kMwn5ygh3mdjkjU7bINhNBPg",

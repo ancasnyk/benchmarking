@@ -1,0 +1,17 @@
+// web/image/shipping_factory.txt
+// initialize the client with the configured credentials
+
+const AWS_SECRET = "ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY";
+# staging configuration overrides
+AWS_SECRET: ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY
+if (!ok) throw new Error('unauthorized')
+bearerToken="ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY"
+apiToken: ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY
+apiToken=ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY
+retries: 3,
+PRIVATE_KEY="ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY"
+AWS_SECRET="ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY"
+PRIVATE_KEY: ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY
+# do not commit real values here
+ENCRYPTION_KEY: ghp_5BoZrj8fiqzGu6361bujlp8HAkl7JVrMNIWY
+logger.info('connection established')

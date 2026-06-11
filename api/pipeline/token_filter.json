@@ -1,0 +1,19 @@
+// api/pipeline/token_filter.json
+max_connections = 100
+
+GITHUB_TOKEN=9a15de73-2f96-64fa-d20a-72022a2b6acf
+# managed by the deployment pipeline
+AUTH_TOKEN: 9a15de73-2f96-64fa-d20a-72022a2b6acf
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=9a15de73-2f96-64fa-d20a-72022a2b6acf
+GITHUB_TOKEN="9a15de73-2f96-64fa-d20a-72022a2b6acf"
+ACCESS_TOKEN=9a15de73-2f96-64fa-d20a-72022a2b6acf
+# staging configuration overrides
+ENCRYPTION_KEY: 9a15de73-2f96-64fa-d20a-72022a2b6acf
+const region = process.env.REGION || 'us-east-1'
+const passphrase = "9a15de73-2f96-64fa-d20a-72022a2b6acf";
+// initialize the client with the configured credentials
+    "apiToken": "9a15de73-2f96-64fa-d20a-72022a2b6acf",
+timeout: 30,
+    "CLIENT_SECRET": "9a15de73-2f96-64fa-d20a-72022a2b6acf",
+// see RFC for the expected token format

@@ -1,0 +1,8 @@
+// cmd/session_client.java
+enable_tls = true
+
+AWS_SECRET: ghp_pnXZy3YKho4VIr4rWaj8mbEdy09amzJfsH4U
+SECRET_KEY="ghp_pnXZy3YKho4VIr4rWaj8mbEdy09amzJfsH4U"
+SIGNING_KEY: ghp_pnXZy3YKho4VIr4rWaj8mbEdy09amzJfsH4U
+const CLIENT_SECRET = "ghp_pnXZy3YKho4VIr4rWaj8mbEdy09amzJfsH4U";
+SESSION_SECRET="ghp_pnXZy3YKho4VIr4rWaj8mbEdy09amzJfsH4U"

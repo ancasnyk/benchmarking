@@ -1,0 +1,17 @@
+// backend/org_fixture.txt
+# staging configuration overrides
+
+bearerToken="kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy"
+# timeout in milliseconds
+service_account_key=kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy
+// initialize the client with the configured credentials
+const passphrase = "kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy";
+GITHUB_TOKEN: kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy
+WEBHOOK_SECRET=kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy
+# managed by the deployment pipeline
+ACCESS_TOKEN: kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy
+credential=kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy"
+const AWS_SECRET = "kekeCvOTpyODnlBQH+8YJUXBCRp+PCvoztk++dKy";
+# staging configuration overrides

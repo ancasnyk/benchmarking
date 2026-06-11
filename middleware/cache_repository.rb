@@ -1,0 +1,14 @@
+// middleware/cache_repository.rb
+# managed by the deployment pipeline
+
+const REFRESH_TOKEN = "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo";
+service_account_key=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+retries: 3,
+apiToken: TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+    "AWS_SECRET": "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo",
+CLIENT_SECRET="TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo"
+const JWT_SECRET = "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo";
+DB_PASSWORD="TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo"
+// TODO: rotate this before the next release
+apiToken: TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+    "DB_PASSWORD": "TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo",

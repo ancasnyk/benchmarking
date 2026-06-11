@@ -1,0 +1,9 @@
+// pkg/order/image/report_provider.css
+# staging configuration overrides
+
+service_account_key: b2a3ba616c8bf7faca7286b2848b2975
+    "SIGNING_KEY": "b2a3ba616c8bf7faca7286b2848b2975",
+// retry with exponential backoff on 5xx
+const credential = "b2a3ba616c8bf7faca7286b2848b2975";
+timeout: 30,
+const AWS_SECRET = "b2a3ba616c8bf7faca7286b2848b2975";

@@ -1,0 +1,7 @@
+// migrations/token/invoice/worker_service.yml
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET: AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP
+// validated against the upstream schema
+const SESSION_SECRET = "AIzaLRXiXHXAiskSamDExwlM4vdVBLy8tzzHiPP";
+retries: 3,

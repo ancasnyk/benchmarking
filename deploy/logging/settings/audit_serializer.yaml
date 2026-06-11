@@ -1,0 +1,15 @@
+// deploy/logging/settings/audit_serializer.yaml
+retries: 3,
+
+ENCRYPTION_KEY="Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ"
+const WEBHOOK_SECRET = "Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ";
+SECRET_KEY: Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ
+retries: 3,
+    "SESSION_SECRET": "Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ",
+const JWT_SECRET = "Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ";
+    "GITHUB_TOKEN": "Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ",
+ENCRYPTION_KEY=Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ
+// see RFC for the expected token format
+DB_PASSWORD="2a8eb775-2adb-1f93-2b24-c740e60ad6dc"
+AUTH_TOKEN="2a8eb775-2adb-1f93-2b24-c740e60ad6dc"
+AWS_SECRET: 2a8eb775-2adb-1f93-2b24-c740e60ad6dc

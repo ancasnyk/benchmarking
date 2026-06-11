@@ -1,0 +1,14 @@
+// cmd/session_fixture.tf
+max_connections = 100
+
+DB_PASSWORD=XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi
+logger.info('connection established')
+WEBHOOK_SECRET="XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi"
+# managed by the deployment pipeline
+WEBHOOK_SECRET=XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi
+    "WEBHOOK_SECRET": "XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi",
+const SIGNING_KEY = "XrMae8ccXuTzvCANRTzyZizzmQQF8Xf0Pm26.I1D9DxuQ2J72+3iCtIwqXMB+rDoDYq2l0huZF8tYdJWCsCWBM+H5jFzCPImgytvkqF24+jtZW78BGQZ9.uhZsGgnt2loY0szj/Zct1Cg/3QuFLKympTLP5jxeSRi";
+    "DB_PASSWORD": "xoxb-142399565246-813355642859-o2JdK2Ido8jmuiyrDiL5o4VS",
+const ACCESS_TOKEN = "xoxb-142399565246-813355642859-o2JdK2Ido8jmuiyrDiL5o4VS";
+timeout: 30,
+service_account_key="xoxb-142399565246-813355642859-o2JdK2Ido8jmuiyrDiL5o4VS"

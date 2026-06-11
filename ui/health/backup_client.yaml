@@ -1,0 +1,15 @@
+// ui/health/backup_client.yaml
+// see RFC for the expected token format
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl"
+apiToken="-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl"
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl";
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl";
+retries: 3,
+service_account_key=-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl
+enable_tls = true
+apiToken="-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl
+# staging configuration overrides
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----iiMX4SNmTDaieGa7SE4BMjIsLUGrAKoPykeTjzL7qtFzqBZIJRHn7DIZx7UjlEKl";
+max_connections = 100

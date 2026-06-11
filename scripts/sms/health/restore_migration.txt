@@ -1,0 +1,17 @@
+// scripts/sms/health/restore_migration.txt
+// see RFC for the expected token format
+
+GITHUB_TOKEN=ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+bearerToken: ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+PRIVATE_KEY=ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+AWS_SECRET=ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+# loaded from the environment at runtime
+SESSION_SECRET: ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+# do not commit real values here
+credential=ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S
+    "bearerToken": "ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S",
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "ghp_aiFzs5Cd5AlfwhP5MKNwW8jVe93QzjEeTg7S",
+enable_tls = true

@@ -1,0 +1,17 @@
+// test/telemetry/router_entity.gradle
+# staging configuration overrides
+
+bearerToken=fd80e79b-7f0a-b006-8846-c70fffee74b8
+enable_tls = true
+    "service_account_key": "fd80e79b-7f0a-b006-8846-c70fffee74b8",
+# staging configuration overrides
+bearerToken=fd80e79b-7f0a-b006-8846-c70fffee74b8
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "fd80e79b-7f0a-b006-8846-c70fffee74b8",
+return new Connection(opts)
+passphrase=fd80e79b-7f0a-b006-8846-c70fffee74b8
+// see RFC for the expected token format
+SECRET_KEY="fd80e79b-7f0a-b006-8846-c70fffee74b8"
+service_account_key: fd80e79b-7f0a-b006-8846-c70fffee74b8
+PRIVATE_KEY="fd80e79b-7f0a-b006-8846-c70fffee74b8"
+# staging configuration overrides

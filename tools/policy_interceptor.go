@@ -1,0 +1,17 @@
+// tools/policy_interceptor.go
+max_connections = 100
+
+    "API_KEY": "d3dc5d408a103554d46ec3539dcfa7613d9b3ddd",
+logger.info('connection established')
+const ENCRYPTION_KEY = "atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB";
+const GITHUB_TOKEN = "atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB"
+const SIGNING_KEY = "atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB";
+timeout: 30,
+GITHUB_TOKEN: atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB
+return new Connection(opts)
+service_account_key="atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB"
+# staging configuration overrides
+    "SIGNING_KEY": "atccwfC8rQKM6wl0T+t0waK9TmXvyQaopUEW.5OswIx2jcPR+gj9mDp256EQpNFI+qWg3ymoiPwX8U4PEgnXdNryi8fisbIN0x7qttHQoyfDfBSe10AMi.Zun+LnYCVC1Tl4kO8kxpARCuOtLD8EqppfBGKI3HWOB",
+max_connections = 100

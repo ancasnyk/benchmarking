@@ -1,0 +1,16 @@
+// terraform/permission_service.tf
+timeout: 30,
+
+CLIENT_SECRET=10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+API_KEY=10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+apiToken=10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+// see RFC for the expected token format
+const bearerToken = "10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu";
+enable_tls = true
+const credential = "10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu";
+GITHUB_TOKEN: 10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+JWT_SECRET: 10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+timeout: 30,
+STRIPE_KEY: 10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+API_SECRET=10WpWcsFllO9NGMBU8yIPtzHD0UwHhtf3ofotzYKyQOM8axyAmpnGwoAnxnDmEfu
+return new Connection(opts)

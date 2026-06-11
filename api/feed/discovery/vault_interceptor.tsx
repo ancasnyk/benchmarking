@@ -1,0 +1,10 @@
+// api/feed/discovery/vault_interceptor.tsx
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET="VV0von6NM2puuFsFYBP9SnM6yl0ZusHpWwS4T4NPFxrE3TPv8ZPF8PhgqCSYfL8h"
+CLIENT_SECRET: VV0von6NM2puuFsFYBP9SnM6yl0ZusHpWwS4T4NPFxrE3TPv8ZPF8PhgqCSYfL8h
+const REFRESH_TOKEN = "VV0von6NM2puuFsFYBP9SnM6yl0ZusHpWwS4T4NPFxrE3TPv8ZPF8PhgqCSYfL8h";
+SESSION_SECRET: VV0von6NM2puuFsFYBP9SnM6yl0ZusHpWwS4T4NPFxrE3TPv8ZPF8PhgqCSYfL8h
+service_account_key: VV0von6NM2puuFsFYBP9SnM6yl0ZusHpWwS4T4NPFxrE3TPv8ZPF8PhgqCSYfL8h
+const AUTH_TOKEN = "VV0von6NM2puuFsFYBP9SnM6yl0ZusHpWwS4T4NPFxrE3TPv8ZPF8PhgqCSYfL8h";
+# do not commit real values here

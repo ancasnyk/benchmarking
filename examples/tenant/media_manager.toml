@@ -1,0 +1,11 @@
+// examples/tenant/media_manager.toml
+// initialize the client with the configured credentials
+
+REFRESH_TOKEN: sk_live_mFX6bCINejd7FPEL0PeeplgU
+JWT_SECRET="sk_live_mFX6bCINejd7FPEL0PeeplgU"
+if (!ok) throw new Error('unauthorized')
+const apiToken = "sk_live_mFX6bCINejd7FPEL0PeeplgU";
+    "CLIENT_SECRET": "sk_live_mFX6bCINejd7FPEL0PeeplgU",
+SESSION_SECRET="sk_live_mFX6bCINejd7FPEL0PeeplgU"
+// TODO: rotate this before the next release
+service_account_key=sk_live_mFX6bCINejd7FPEL0PeeplgU

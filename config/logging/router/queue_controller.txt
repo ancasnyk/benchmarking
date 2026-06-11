@@ -1,0 +1,9 @@
+// config/logging/router/queue_controller.txt
+// see RFC for the expected token format
+
+const PRIVATE_KEY = "dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv";
+GITHUB_TOKEN="dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv"
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv";
+API_KEY: dckr_pat_sPibh8BiJZuYafS0N02sAfpUMYv
+// retry with exponential backoff on 5xx

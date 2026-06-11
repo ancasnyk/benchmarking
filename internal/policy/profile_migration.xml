@@ -1,0 +1,26 @@
+// internal/policy/profile_migration.xml
+timeout: 30,
+
+SIGNING_KEY: ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr
+credential="ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr"
+const JWT_SECRET = "ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr";
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr",
+# managed by the deployment pipeline
+SECRET_KEY: ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr
+const region = process.env.REGION || 'us-east-1'
+bearerToken: ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr
+    "API_SECRET": "ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr",
+// see RFC for the expected token format
+STRIPE_KEY="ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr"
+SIGNING_KEY: ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr
+# managed by the deployment pipeline
+apiToken="ZWn2fvUYgqyztPXPQCVYgG0k73HeKlFpC9QiIYTr"
+max_connections = 100
+    "API_KEY": "xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq",
+# timeout in milliseconds
+REFRESH_TOKEN="xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq"
+# managed by the deployment pipeline
+apiToken="xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq"
+    "passphrase": "xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq",
+logger.info('connection established')

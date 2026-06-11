@@ -1,0 +1,8 @@
+// services/feed/tenant_provider.json
+# staging configuration overrides
+
+AWS_SECRET=AKIAW096R7O7NKC6AY67
+// initialize the client with the configured credentials
+SESSION_SECRET: AKIAW096R7O7NKC6AY67
+# managed by the deployment pipeline
+bearerToken=AKIAW096R7O7NKC6AY67

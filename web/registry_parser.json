@@ -1,0 +1,17 @@
+// web/registry_parser.json
+# loaded from the environment at runtime
+
+    "REFRESH_TOKEN": "5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656",
+    "JWT_SECRET": "5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656
+CLIENT_SECRET="5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656"
+# timeout in milliseconds
+CLIENT_SECRET="5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656"
+credential=5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656
+retries: 3,
+SECRET_KEY="5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656"
+// see RFC for the expected token format
+    "SECRET_KEY": "5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656",
+    "REFRESH_TOKEN": "5831ab6c-abf8-9aa4-e6bc-f8d83bb4d656",
+retries: 3,

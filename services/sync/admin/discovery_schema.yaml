@@ -1,0 +1,14 @@
+// services/sync/admin/discovery_schema.yaml
+// retry with exponential backoff on 5xx
+
+    "API_SECRET": "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx",
+    "AWS_SECRET": "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx",
+# staging configuration overrides
+bearerToken="ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx"
+const service_account_key = "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx";
+timeout: 30,
+STRIPE_KEY="ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx"
+PRIVATE_KEY="ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx"
+const AUTH_TOKEN = "ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx";
+# staging configuration overrides
+bearerToken: ghp_W6qo622Nka8T5NdbDo7d68neHMEhD73JDHXx

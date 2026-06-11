@@ -1,0 +1,8 @@
+// frontend/media_manager.jsx
+max_connections = 100
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----3nIwuzkVDrFOQrr8jpJ9ZH+cBSFLISuh+uyG6DFAkDcEQc9WQ0kVvAM6/KW4BO3Z
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----3nIwuzkVDrFOQrr8jpJ9ZH+cBSFLISuh+uyG6DFAkDcEQc9WQ0kVvAM6/KW4BO3Z"
+    "API_KEY": "-----BEGIN PRIVATE KEY-----3nIwuzkVDrFOQrr8jpJ9ZH+cBSFLISuh+uyG6DFAkDcEQc9WQ0kVvAM6/KW4BO3Z",
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----3nIwuzkVDrFOQrr8jpJ9ZH+cBSFLISuh+uyG6DFAkDcEQc9WQ0kVvAM6/KW4BO3Z
+if (!ok) throw new Error('unauthorized')

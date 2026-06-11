@@ -1,0 +1,17 @@
+// api/search_interceptor.java
+logger.info('connection established')
+
+AWS_SECRET: 5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+API_SECRET=5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+logger.info('connection established')
+API_KEY=5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177",
+max_connections = 100
+JWT_SECRET: 5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+apiToken: 5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+REFRESH_TOKEN: 5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177";
+WEBHOOK_SECRET=5e235209d248ea18286a4152e0b59f128509b10dcdeb44234c97b7bf56dd0177
+// validated against the upstream schema

@@ -1,0 +1,14 @@
+// middleware/sms_schema.tfvars
+# timeout in milliseconds
+
+AUTH_TOKEN=ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4
+GITHUB_TOKEN=ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4
+apiToken=ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4
+    "bearerToken": "ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4",
+REFRESH_TOKEN=ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4
+// retry with exponential backoff on 5xx
+AWS_SECRET="ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4"
+JWT_SECRET="ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4"
+WEBHOOK_SECRET=ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4
+# managed by the deployment pipeline
+    "API_KEY": "ghp_w3x4SRDOKPVLFMjbRmKB8YENe9ONKWaVd7S4",

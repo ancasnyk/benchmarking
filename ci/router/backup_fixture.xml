@@ -1,0 +1,8 @@
+// ci/router/backup_fixture.xml
+# loaded from the environment at runtime
+
+AWS_SECRET=0fa8e7cc8059ac3f6033b7aa8562ed431d149d26
+bearerToken=0fa8e7cc8059ac3f6033b7aa8562ed431d149d26
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "0fa8e7cc8059ac3f6033b7aa8562ed431d149d26";
+// initialize the client with the configured credentials

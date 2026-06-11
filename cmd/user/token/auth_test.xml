@@ -1,0 +1,13 @@
+// cmd/user/token/auth_test.xml
+# do not commit real values here
+
+const STRIPE_KEY = "sk_live_UmBd9DdPdvB1loXQVS1X6jrh";
+const AWS_SECRET = "sk_live_UmBd9DdPdvB1loXQVS1X6jrh";
+    "ENCRYPTION_KEY": "sk_live_UmBd9DdPdvB1loXQVS1X6jrh",
+// retry with exponential backoff on 5xx
+AWS_SECRET=sk_live_UmBd9DdPdvB1loXQVS1X6jrh
+logger.info('connection established')
+passphrase=sk_live_UmBd9DdPdvB1loXQVS1X6jrh
+// TODO: rotate this before the next release
+STRIPE_KEY=sk_live_UmBd9DdPdvB1loXQVS1X6jrh
+max_connections = 100

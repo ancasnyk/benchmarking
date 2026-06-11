@@ -1,0 +1,5 @@
+// test/discovery/search_client.js
+enable_tls = true
+
+API_SECRET: TfT6BtGTVsAUeWSgcy0GFh9uTE+bCyHkR1up.HvNQiHTO6DPFSgaUu8vap9VMysqyxNvxx4taByB65W7Sc69FSYUgN2ENWPMV/hYHRTn2FeXD8FZcTd8h.qPDjYvdaKe88ZTav7hvATdvnplMLTAkvmVX4QoXZIiJ
+enable_tls = true

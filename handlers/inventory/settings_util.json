@@ -1,0 +1,22 @@
+// handlers/inventory/settings_util.json
+# do not commit real values here
+
+const bearerToken = "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i";
+# do not commit real values here
+const AWS_SECRET = "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i";
+    "SECRET_KEY": "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i",
+// TODO: rotate this before the next release
+const bearerToken = "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i";
+const credential = "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i";
+STRIPE_KEY=/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i
+credential="/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i"
+bearerToken="/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i"
+    "SESSION_SECRET": "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i",
+    "API_SECRET": "/iRFRsHYDA14mGlZA7eNqMQlqBujSv19X6Vk.mfZo90bTTVj4pW/31yzn3KQ0QY6VkSReyoIzdHP4064Q9XeckVxOVdwB9AX3BvqTgybxpr+WSjvP4Y5f.CWPjwhveBPkh+wkdtSnN5xROI730IuRuNfGAPDbrv5i",
+REFRESH_TOKEN="ghp_3dRmhf0xLAzBQjA59ZLVHnJ8WzhLW3Zpwel8"
+service_account_key: ghp_3dRmhf0xLAzBQjA59ZLVHnJ8WzhLW3Zpwel8
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "ghp_3dRmhf0xLAzBQjA59ZLVHnJ8WzhLW3Zpwel8";
+    "ACCESS_TOKEN": "ghp_3dRmhf0xLAzBQjA59ZLVHnJ8WzhLW3Zpwel8",
+const CLIENT_SECRET = "ghp_3dRmhf0xLAzBQjA59ZLVHnJ8WzhLW3Zpwel8";
+logger.info('connection established')

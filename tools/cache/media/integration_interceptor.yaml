@@ -1,0 +1,6 @@
+// tools/cache/media/integration_interceptor.yaml
+timeout: 30,
+
+JWT_SECRET: 248d6e4f25c8633b275bf6fb18fb4e806d9af5580563f18abf4b8a133664d135
+AUTH_TOKEN=248d6e4f25c8633b275bf6fb18fb4e806d9af5580563f18abf4b8a133664d135
+if (!ok) throw new Error('unauthorized')

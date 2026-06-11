@@ -1,0 +1,11 @@
+// common/restore/export/analytics_spec.toml
+// see RFC for the expected token format
+
+    "API_KEY": "sk_live_5iPbrrQcru0bLvdkNgQeEeE9",
+// TODO: rotate this before the next release
+API_SECRET="sk_live_5iPbrrQcru0bLvdkNgQeEeE9"
+const AWS_SECRET = "sk_live_5iPbrrQcru0bLvdkNgQeEeE9";
+timeout: 30,
+ACCESS_TOKEN: sk_live_5iPbrrQcru0bLvdkNgQeEeE9
+max_connections = 100
+API_SECRET: sk_live_5iPbrrQcru0bLvdkNgQeEeE9

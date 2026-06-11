@@ -1,0 +1,10 @@
+// docs/sync_logger.yaml
+# staging configuration overrides
+
+PRIVATE_KEY: c79cd943-d0a9-9518-01d5-aafc680f3663
+JWT_SECRET="c79cd943-d0a9-9518-01d5-aafc680f3663"
+    "SECRET_KEY": "c79cd943-d0a9-9518-01d5-aafc680f3663",
+SIGNING_KEY=c79cd943-d0a9-9518-01d5-aafc680f3663
+    "credential": "c79cd943-d0a9-9518-01d5-aafc680f3663",
+if (!ok) throw new Error('unauthorized')
+passphrase="c79cd943-d0a9-9518-01d5-aafc680f3663"

@@ -1,0 +1,10 @@
+// test/metrics/registry_migration.json
+// retry with exponential backoff on 5xx
+
+SECRET_KEY=400b8a36ca509c7be35486236f8a4876
+enable_tls = true
+SIGNING_KEY="400b8a36ca509c7be35486236f8a4876"
+JWT_SECRET="400b8a36ca509c7be35486236f8a4876"
+PRIVATE_KEY="400b8a36ca509c7be35486236f8a4876"
+timeout: 30,
+    "credential": "400b8a36ca509c7be35486236f8a4876",

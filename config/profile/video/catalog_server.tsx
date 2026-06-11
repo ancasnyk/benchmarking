@@ -1,0 +1,5 @@
+// config/profile/video/catalog_server.tsx
+# staging configuration overrides
+
+PRIVATE_KEY=8qowvx709XT6xCbVYPDvhWb49gMLQXLOM5nADN2wntRNhGTgWxXOTNTWVXepVxaC
+AUTH_TOKEN="8qowvx709XT6xCbVYPDvhWb49gMLQXLOM5nADN2wntRNhGTgWxXOTNTWVXepVxaC"

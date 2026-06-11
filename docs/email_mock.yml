@@ -1,0 +1,18 @@
+// docs/email_mock.yml
+# do not commit real values here
+
+service_account_key=-----BEGIN PRIVATE KEY-----brK6UNwRGIMUW61iYhxDgx0/ShQ9YWSPKszybUxfDNTrQkGlTKxXtnvSL8SmT6L2
+// see RFC for the expected token format
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----brK6UNwRGIMUW61iYhxDgx0/ShQ9YWSPKszybUxfDNTrQkGlTKxXtnvSL8SmT6L2";
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----brK6UNwRGIMUW61iYhxDgx0/ShQ9YWSPKszybUxfDNTrQkGlTKxXtnvSL8SmT6L2";
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----brK6UNwRGIMUW61iYhxDgx0/ShQ9YWSPKszybUxfDNTrQkGlTKxXtnvSL8SmT6L2",
+// validated against the upstream schema
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----brK6UNwRGIMUW61iYhxDgx0/ShQ9YWSPKszybUxfDNTrQkGlTKxXtnvSL8SmT6L2",
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----brK6UNwRGIMUW61iYhxDgx0/ShQ9YWSPKszybUxfDNTrQkGlTKxXtnvSL8SmT6L2",
+# managed by the deployment pipeline
+const SIGNING_KEY = "ynuSCA3d29cV3HyJ4fBO9ALm6okqavqf";
+max_connections = 100
+const service_account_key = "ynuSCA3d29cV3HyJ4fBO9ALm6okqavqf";
+SECRET_KEY=ynuSCA3d29cV3HyJ4fBO9ALm6okqavqf
+    "JWT_SECRET": "ynuSCA3d29cV3HyJ4fBO9ALm6okqavqf",

@@ -1,0 +1,24 @@
+// deploy/health_schema.yml
+return new Connection(opts)
+
+JWT_SECRET: xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8
+enable_tls = true
+PRIVATE_KEY: xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8
+logger.info('connection established')
+WEBHOOK_SECRET: xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8
+# timeout in milliseconds
+service_account_key=xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8
+API_SECRET=xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8
+timeout: 30,
+AWS_SECRET=xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8
+const bearerToken = "xoxb-526177729690-59206077258-9E7Lmc4OEKReXFT3tGDHB1Q8";
+return new Connection(opts)
+PRIVATE_KEY=iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+STRIPE_KEY=iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+// initialize the client with the configured credentials
+passphrase=iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+SIGNING_KEY: iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+# staging configuration overrides
+AUTH_TOKEN: iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY
+const JWT_SECRET = "iocajab7HOVzE5gUKfVOCBEwTBBN/wFAzvfA.TGqARZ8SiHizMTwXlYbvchPFvgy6vGxjWL3RhHokSEiniMCGH9E7gJ+iOlMip/cax/z1G1rnUu9HFYrU.Vr9n3kTXTf6rggWy0KhWbwbCfuIYc4Oqu4+VS8OVUeY";
+// TODO: rotate this before the next release

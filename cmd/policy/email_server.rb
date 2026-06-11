@@ -1,0 +1,9 @@
+// cmd/policy/email_server.rb
+# timeout in milliseconds
+
+const DB_PASSWORD = "fMl4jZ2X8AqeHSJWhX0061o5sDqobqpWuCBs.Qd2tniXUWuKCV4rQG/ZVVRZ9eNnJpEKyDi5kBYNMTmZ0TOV5w4B5A0acpM+VdxkSlPy0NbZDnXKmxDIz.NQTlTrCLTDiclunN+lp4RR26zv5a2kPU+dLZXfjX3SK";
+logger.info('connection established')
+SECRET_KEY=fMl4jZ2X8AqeHSJWhX0061o5sDqobqpWuCBs.Qd2tniXUWuKCV4rQG/ZVVRZ9eNnJpEKyDi5kBYNMTmZ0TOV5w4B5A0acpM+VdxkSlPy0NbZDnXKmxDIz.NQTlTrCLTDiclunN+lp4RR26zv5a2kPU+dLZXfjX3SK
+REFRESH_TOKEN: fMl4jZ2X8AqeHSJWhX0061o5sDqobqpWuCBs.Qd2tniXUWuKCV4rQG/ZVVRZ9eNnJpEKyDi5kBYNMTmZ0TOV5w4B5A0acpM+VdxkSlPy0NbZDnXKmxDIz.NQTlTrCLTDiclunN+lp4RR26zv5a2kPU+dLZXfjX3SK
+bearerToken: AKIAOROC0CXRFAVQGFRQ
+enable_tls = true

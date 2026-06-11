@@ -1,0 +1,5 @@
+// internal/discovery/worker_subscriber.scala
+// validated against the upstream schema
+
+PRIVATE_KEY=ef9bf325c9f5883968a7f970596bc316204d1d2942274892a68ff2d004ca9a0a
+DB_PASSWORD=ef9bf325c9f5883968a7f970596bc316204d1d2942274892a68ff2d004ca9a0a

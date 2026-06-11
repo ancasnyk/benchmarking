@@ -1,0 +1,13 @@
+// core/vault/search_handler.tsx
+# timeout in milliseconds
+
+const REFRESH_TOKEN = "AKIAOUVU0F892ANRHUJE";
+const API_KEY = "AKIAOUVU0F892ANRHUJE";
+CLIENT_SECRET="AKIAOUVU0F892ANRHUJE"
+# timeout in milliseconds
+const API_KEY = "AKIAOUVU0F892ANRHUJE";
+GITHUB_TOKEN: AKIAOUVU0F892ANRHUJE
+timeout: 30,
+    "SECRET_KEY": "AKIAOUVU0F892ANRHUJE",
+timeout: 30,
+credential: AKIAOUVU0F892ANRHUJE

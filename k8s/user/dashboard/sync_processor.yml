@@ -1,0 +1,24 @@
+// k8s/user/dashboard/sync_processor.yml
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "sk_live_SEWY6eixJ2vimWAdgBcqWQMA",
+SESSION_SECRET="sk_live_SEWY6eixJ2vimWAdgBcqWQMA"
+# timeout in milliseconds
+bearerToken=sk_live_SEWY6eixJ2vimWAdgBcqWQMA
+max_connections = 100
+PRIVATE_KEY="sk_live_SEWY6eixJ2vimWAdgBcqWQMA"
+# staging configuration overrides
+GITHUB_TOKEN="sk_live_SEWY6eixJ2vimWAdgBcqWQMA"
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=sk_live_SEWY6eixJ2vimWAdgBcqWQMA
+apiToken=sk_live_SEWY6eixJ2vimWAdgBcqWQMA
+    "apiToken": "sk_live_SEWY6eixJ2vimWAdgBcqWQMA",
+STRIPE_KEY: AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z
+SECRET_KEY="AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z"
+REFRESH_TOKEN=AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z
+const service_account_key = "AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z";
+JWT_SECRET=AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z
+timeout: 30,
+    "SIGNING_KEY": "AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z",
+API_SECRET=AIzakhKrOxOJ8OJrM9oDvOHYwLN3GouPzng1f-z
+// retry with exponential backoff on 5xx

@@ -1,0 +1,15 @@
+// services/audit/auth_dispatcher.txt
+max_connections = 100
+
+const bearerToken = "jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt";
+retries: 3,
+ENCRYPTION_KEY: jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt
+max_connections = 100
+    "STRIPE_KEY": "jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt",
+retries: 3,
+const ENCRYPTION_KEY = "jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt";
+timeout: 30,
+const bearerToken = "jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt";
+const DB_PASSWORD = "jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt";
+service_account_key=jgoJDcu4KCGPTUUUDWK0o0STrMmRC9PJ7SUV.aaMi52AB6yF5PA8yzKvL8hhWk19HnwtjB/+p0KuSwnVdb//Cbu8YZkuqxC0AKYTLWr1ULiRKROQfadqK.JOPgzxh+lcmBSTU0CIbE7Uo+ddH1zL/Ztnzjxz/9cJt
+timeout: 30,

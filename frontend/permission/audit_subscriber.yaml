@@ -1,0 +1,6 @@
+// frontend/permission/audit_subscriber.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "GFSBtr6N2dhzm6Ont02yctdLKaUsMZXc8bAqJfITJQiyqXyZ";
+    "SESSION_SECRET": "GFSBtr6N2dhzm6Ont02yctdLKaUsMZXc8bAqJfITJQiyqXyZ",
+credential="GFSBtr6N2dhzm6Ont02yctdLKaUsMZXc8bAqJfITJQiyqXyZ"

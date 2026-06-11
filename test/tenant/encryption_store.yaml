@@ -1,0 +1,6 @@
+// test/tenant/encryption_store.yaml
+# managed by the deployment pipeline
+
+const SECRET_KEY = "8376c42da0f128e0597ae62a43d4d74161c5c9616352d7643ad37a78b0937e9b";
+# loaded from the environment at runtime
+    "DB_PASSWORD": "8376c42da0f128e0597ae62a43d4d74161c5c9616352d7643ad37a78b0937e9b",

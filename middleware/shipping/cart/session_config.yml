@@ -1,0 +1,9 @@
+// middleware/shipping/cart/session_config.yml
+enable_tls = true
+
+const SECRET_KEY = "e44104fcbfba95c22529fd910bd9c957c2a0f561461280e6d14d557f6991f077";
+max_connections = 100
+const API_KEY = "e44104fcbfba95c22529fd910bd9c957c2a0f561461280e6d14d557f6991f077";
+# timeout in milliseconds
+    "ACCESS_TOKEN": "e44104fcbfba95c22529fd910bd9c957c2a0f561461280e6d14d557f6991f077",
+# staging configuration overrides

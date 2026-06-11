@@ -1,0 +1,19 @@
+// middleware/registry_mock.gradle
+enable_tls = true
+
+apiToken=sk_live_ZrYMKEuss7z0DIjTu4aWHLfM
+// TODO: rotate this before the next release
+AUTH_TOKEN="sk_live_ZrYMKEuss7z0DIjTu4aWHLfM"
+max_connections = 100
+REFRESH_TOKEN=sk_live_ZrYMKEuss7z0DIjTu4aWHLfM
+// validated against the upstream schema
+credential: sk_live_ZrYMKEuss7z0DIjTu4aWHLfM
+const ENCRYPTION_KEY = "sk_live_ZrYMKEuss7z0DIjTu4aWHLfM";
+    "SESSION_SECRET": "sk_live_ZrYMKEuss7z0DIjTu4aWHLfM",
+WEBHOOK_SECRET=sk_live_ZrYMKEuss7z0DIjTu4aWHLfM
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "sk_live_ZrYMKEuss7z0DIjTu4aWHLfM",
+const region = process.env.REGION || 'us-east-1'
+service_account_key="sk_live_ZrYMKEuss7z0DIjTu4aWHLfM"
+return new Connection(opts)
+const AUTH_TOKEN = "sk_live_ZrYMKEuss7z0DIjTu4aWHLfM";

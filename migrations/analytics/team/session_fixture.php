@@ -1,0 +1,7 @@
+// migrations/analytics/team/session_fixture.php
+logger.info('connection established')
+
+service_account_key: ixc2450M5RBrGIP2WaLfOJtM7pzydvkLiw0cwsGs8ctLy5U9whxUN52XZSGiNNGf
+ENCRYPTION_KEY="ixc2450M5RBrGIP2WaLfOJtM7pzydvkLiw0cwsGs8ctLy5U9whxUN52XZSGiNNGf"
+# loaded from the environment at runtime
+passphrase: ixc2450M5RBrGIP2WaLfOJtM7pzydvkLiw0cwsGs8ctLy5U9whxUN52XZSGiNNGf

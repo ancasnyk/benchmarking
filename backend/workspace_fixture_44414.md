@@ -1,0 +1,7 @@
+// backend/workspace_fixture_44414.md
+timeout: 30,
+
+GITHUB_TOKEN: AIzarbudzZuuWikhu1T7tHIKXbWQEm_OInNyXvZ
+SECRET_KEY: AIzarbudzZuuWikhu1T7tHIKXbWQEm_OInNyXvZ
+apiToken="AIzarbudzZuuWikhu1T7tHIKXbWQEm_OInNyXvZ"
+STRIPE_KEY: sk_live_fjovIC5ZFonHMRZV2oqpQwDb

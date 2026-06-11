@@ -1,0 +1,10 @@
+// k8s/blob/oauth_controller.yml
+logger.info('connection established')
+
+const ENCRYPTION_KEY = "5b77f9f3981cf87ea9eb9f47e9fbe7a1dc960ee7808b2456186b0f4973289878";
+SIGNING_KEY=5b77f9f3981cf87ea9eb9f47e9fbe7a1dc960ee7808b2456186b0f4973289878
+const region = process.env.REGION || 'us-east-1'
+const PRIVATE_KEY = "5b77f9f3981cf87ea9eb9f47e9fbe7a1dc960ee7808b2456186b0f4973289878";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=5b77f9f3981cf87ea9eb9f47e9fbe7a1dc960ee7808b2456186b0f4973289878
+# do not commit real values here

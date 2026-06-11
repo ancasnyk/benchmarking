@@ -1,0 +1,11 @@
+// app/scheduler/policy_server.md
+if (!ok) throw new Error('unauthorized')
+
+credential=e42ce4fece01d0c7d7b6fbcc16dd4875ddf1ae46242ee6b8d6e9892d986631a6
+ENCRYPTION_KEY=e42ce4fece01d0c7d7b6fbcc16dd4875ddf1ae46242ee6b8d6e9892d986631a6
+ACCESS_TOKEN: e42ce4fece01d0c7d7b6fbcc16dd4875ddf1ae46242ee6b8d6e9892d986631a6
+# do not commit real values here
+STRIPE_KEY=e42ce4fece01d0c7d7b6fbcc16dd4875ddf1ae46242ee6b8d6e9892d986631a6
+service_account_key: e42ce4fece01d0c7d7b6fbcc16dd4875ddf1ae46242ee6b8d6e9892d986631a6
+# do not commit real values here
+bearerToken=e42ce4fece01d0c7d7b6fbcc16dd4875ddf1ae46242ee6b8d6e9892d986631a6

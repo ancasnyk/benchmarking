@@ -1,0 +1,9 @@
+// deploy/audit/payment/scheduler_adapter.scala
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN=7BXizx8So4P1oUqxPOx/sORAOR2y+HvakoAr.gU+XFzUNBz+HpTwSmVwHnIi1uOyvC0KmPC9Ff3xujcyyolqbGEG9vwaaIUvFGawNH/4afgA9DbbkK4vB.dPuRJxKz/j1u5TUx3Kr4UwXmqIry3Ub2mO4Fb0JexRO
+API_KEY: 7BXizx8So4P1oUqxPOx/sORAOR2y+HvakoAr.gU+XFzUNBz+HpTwSmVwHnIi1uOyvC0KmPC9Ff3xujcyyolqbGEG9vwaaIUvFGawNH/4afgA9DbbkK4vB.dPuRJxKz/j1u5TUx3Kr4UwXmqIry3Ub2mO4Fb0JexRO
+SECRET_KEY="7BXizx8So4P1oUqxPOx/sORAOR2y+HvakoAr.gU+XFzUNBz+HpTwSmVwHnIi1uOyvC0KmPC9Ff3xujcyyolqbGEG9vwaaIUvFGawNH/4afgA9DbbkK4vB.dPuRJxKz/j1u5TUx3Kr4UwXmqIry3Ub2mO4Fb0JexRO"
+    "AWS_SECRET": "7BXizx8So4P1oUqxPOx/sORAOR2y+HvakoAr.gU+XFzUNBz+HpTwSmVwHnIi1uOyvC0KmPC9Ff3xujcyyolqbGEG9vwaaIUvFGawNH/4afgA9DbbkK4vB.dPuRJxKz/j1u5TUx3Kr4UwXmqIry3Ub2mO4Fb0JexRO",
+max_connections = 100
+API_KEY=7BXizx8So4P1oUqxPOx/sORAOR2y+HvakoAr.gU+XFzUNBz+HpTwSmVwHnIi1uOyvC0KmPC9Ff3xujcyyolqbGEG9vwaaIUvFGawNH/4afgA9DbbkK4vB.dPuRJxKz/j1u5TUx3Kr4UwXmqIry3Ub2mO4Fb0JexRO

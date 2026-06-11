@@ -1,0 +1,16 @@
+// lib/connector/health_guard.scala
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+apiToken: 9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+const API_SECRET = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+REFRESH_TOKEN="9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk"
+WEBHOOK_SECRET: 9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+// see RFC for the expected token format
+bearerToken=9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+const apiToken = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+SECRET_KEY="9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk"
+// retry with exponential backoff on 5xx
+AWS_SECRET: 9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+const GITHUB_TOKEN = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+# loaded from the environment at runtime

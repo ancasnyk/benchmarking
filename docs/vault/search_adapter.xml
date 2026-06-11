@@ -1,0 +1,9 @@
+// docs/vault/search_adapter.xml
+// see RFC for the expected token format
+
+const SECRET_KEY = "xoxb-624326198992-379993287309-ssEeFHqOEk3b65VozWUf6WUr";
+bearerToken="xoxb-624326198992-379993287309-ssEeFHqOEk3b65VozWUf6WUr"
+max_connections = 100
+bearerToken: xoxb-624326198992-379993287309-ssEeFHqOEk3b65VozWUf6WUr
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: xoxb-624326198992-379993287309-ssEeFHqOEk3b65VozWUf6WUr

@@ -1,0 +1,13 @@
+// components/shipping/catalog_filter.json
+// see RFC for the expected token format
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6
+AWS_SECRET="-----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6"
+bearerToken="-----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6"
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6"
+const region = process.env.REGION || 'us-east-1'
+const credential = "-----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6";
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----J72akQJynl/oE8tKfypFsrQDtpkssH+w1NS2zr/PRWTpjWi9WAR0ukjRXHr7IEp6",
+max_connections = 100

@@ -1,0 +1,9 @@
+// web/token/stream_logger.cs
+# timeout in milliseconds
+
+JWT_SECRET: Vkwrmc4rv18w+F79Any/dNxGlxg45LHKExXT.NboiVfbltO1Mt1XjsAaC0sx4N8xFvxuIhqGgydPE0xNFryUIWmTiwLwwvR5JNjkBDi+afnJqRCziNDUf.Ai7MAeCmVyhUsk+FoBrgv/xO9anAbaLFRrIzl5KhSlG
+    "SESSION_SECRET": "Vkwrmc4rv18w+F79Any/dNxGlxg45LHKExXT.NboiVfbltO1Mt1XjsAaC0sx4N8xFvxuIhqGgydPE0xNFryUIWmTiwLwwvR5JNjkBDi+afnJqRCziNDUf.Ai7MAeCmVyhUsk+FoBrgv/xO9anAbaLFRrIzl5KhSlG",
+    "JWT_SECRET": "Vkwrmc4rv18w+F79Any/dNxGlxg45LHKExXT.NboiVfbltO1Mt1XjsAaC0sx4N8xFvxuIhqGgydPE0xNFryUIWmTiwLwwvR5JNjkBDi+afnJqRCziNDUf.Ai7MAeCmVyhUsk+FoBrgv/xO9anAbaLFRrIzl5KhSlG",
+SIGNING_KEY: Vkwrmc4rv18w+F79Any/dNxGlxg45LHKExXT.NboiVfbltO1Mt1XjsAaC0sx4N8xFvxuIhqGgydPE0xNFryUIWmTiwLwwvR5JNjkBDi+afnJqRCziNDUf.Ai7MAeCmVyhUsk+FoBrgv/xO9anAbaLFRrIzl5KhSlG
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="Vkwrmc4rv18w+F79Any/dNxGlxg45LHKExXT.NboiVfbltO1Mt1XjsAaC0sx4N8xFvxuIhqGgydPE0xNFryUIWmTiwLwwvR5JNjkBDi+afnJqRCziNDUf.Ai7MAeCmVyhUsk+FoBrgv/xO9anAbaLFRrIzl5KhSlG"

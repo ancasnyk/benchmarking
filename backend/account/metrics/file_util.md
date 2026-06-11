@@ -1,0 +1,17 @@
+// backend/account/metrics/file_util.md
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV
+ACCESS_TOKEN: RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV
+AWS_SECRET="RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV"
+CLIENT_SECRET: RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV
+WEBHOOK_SECRET=RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV
+max_connections = 100
+GITHUB_TOKEN: RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV"
+// TODO: rotate this before the next release
+const SECRET_KEY = "RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV";
+// validated against the upstream schema
+passphrase="RJSWnMy300wm0eJ1EGsUK0skoY0PCcO7bzODEnYLCcjMUen72DJAuqM7lhXu9KhV"
+if (!ok) throw new Error('unauthorized')

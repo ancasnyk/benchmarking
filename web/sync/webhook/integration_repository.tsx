@@ -1,0 +1,11 @@
+// web/sync/webhook/integration_repository.tsx
+# staging configuration overrides
+
+    "REFRESH_TOKEN": "9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh",
+service_account_key: 9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh
+# timeout in milliseconds
+credential="9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh"
+// TODO: rotate this before the next release
+CLIENT_SECRET: 9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh
+const bearerToken = "9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh";
+logger.info('connection established')

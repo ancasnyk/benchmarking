@@ -1,0 +1,9 @@
+// cmd/tenant/storage/connector_errors.js
+// TODO: rotate this before the next release
+
+API_KEY=LubnFq4AQdA1jHPEjTrF7zzG9sSqaQ7BlPbi.t8D4b/nu4fJLcEnPaFHdtmuM/YOxF5/Nfy5GigvUkXb6+b6Rm7fz3RHFOMCzZ5XenwG4QGyVLBeXz0cd.WXF62jU7pkzMC0kxXX0u8w3LK/hnOllXl82Z/5nn6yA
+CLIENT_SECRET="LubnFq4AQdA1jHPEjTrF7zzG9sSqaQ7BlPbi.t8D4b/nu4fJLcEnPaFHdtmuM/YOxF5/Nfy5GigvUkXb6+b6Rm7fz3RHFOMCzZ5XenwG4QGyVLBeXz0cd.WXF62jU7pkzMC0kxXX0u8w3LK/hnOllXl82Z/5nn6yA"
+const SECRET_KEY = "LubnFq4AQdA1jHPEjTrF7zzG9sSqaQ7BlPbi.t8D4b/nu4fJLcEnPaFHdtmuM/YOxF5/Nfy5GigvUkXb6+b6Rm7fz3RHFOMCzZ5XenwG4QGyVLBeXz0cd.WXF62jU7pkzMC0kxXX0u8w3LK/hnOllXl82Z/5nn6yA";
+service_account_key: LubnFq4AQdA1jHPEjTrF7zzG9sSqaQ7BlPbi.t8D4b/nu4fJLcEnPaFHdtmuM/YOxF5/Nfy5GigvUkXb6+b6Rm7fz3RHFOMCzZ5XenwG4QGyVLBeXz0cd.WXF62jU7pkzMC0kxXX0u8w3LK/hnOllXl82Z/5nn6yA
+ENCRYPTION_KEY=vZ68tYVbLaF1LJ5Wrg1wTDLCC8Pwr25DLWDdrR4Tv2iVO2x5DcaIBtyTqc3qLUJj
+const SECRET_KEY = "vZ68tYVbLaF1LJ5Wrg1wTDLCC8Pwr25DLWDdrR4Tv2iVO2x5DcaIBtyTqc3qLUJj";

@@ -1,0 +1,28 @@
+// tests/image_handler.gradle
+logger.info('connection established')
+
+PRIVATE_KEY: olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N
+bearerToken="olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N"
+logger.info('connection established')
+const PRIVATE_KEY = "olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N";
+AUTH_TOKEN="olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N"
+REFRESH_TOKEN: olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N
+return new Connection(opts)
+passphrase="olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N"
+ENCRYPTION_KEY: olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N
+const region = process.env.REGION || 'us-east-1'
+API_KEY=olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N
+# do not commit real values here
+const SIGNING_KEY = "olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N";
+retries: 3,
+    "STRIPE_KEY": "olG3GZJVdlbuzu2XlVbjrUwyqhMAUiiVm0smsT3N",
+timeout: 30,
+    "AUTH_TOKEN": "a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae",
+ACCESS_TOKEN: a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae
+enable_tls = true
+passphrase="a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae"
+AUTH_TOKEN="a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae"
+max_connections = 100
+API_KEY: a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae
+REFRESH_TOKEN: a+dj1Gl8ViE/X2j4xrirGtTAhmi/6l3mK33l.V4rEksvJStDlZxHaMYed7QoZkxI/OqdGz42vhwlXrI0SsLU0F9HV9Qqw7GMGDmRi7G6NGzgmDUDyKGh/.n6hxmAq5EF4DiqpZ5/ov3hWtzEzofCOAODErhR1Zyae
+# timeout in milliseconds

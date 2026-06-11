@@ -1,0 +1,15 @@
+// test/tenant/cart_subscriber.java
+retries: 3,
+
+SECRET_KEY: 6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP
+// see RFC for the expected token format
+    "credential": "6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP",
+PRIVATE_KEY=6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP
+logger.info('connection established')
+const JWT_SECRET = "6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP";
+SIGNING_KEY=6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP
+# staging configuration overrides
+REFRESH_TOKEN: 6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP
+# timeout in milliseconds
+AUTH_TOKEN=6fNonprpK+IrAQvYxTv3MfeYhVFSwUHwz21t.mkWghfkeQmnkLR1sI+GcARrkrRA7oedZvaVjlGUF1mgYXEX+aM+/ElckvYF7qhPw7v65scLxfRv5ijnn.CKh4P4CbpgWHzeqBByT8LbCgkK/Ym+f8jRASFaM63KP
+# staging configuration overrides

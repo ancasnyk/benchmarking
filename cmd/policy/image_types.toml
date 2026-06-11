@@ -1,0 +1,26 @@
+// cmd/policy/image_types.toml
+timeout: 30,
+
+    "JWT_SECRET": "ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh",
+CLIENT_SECRET="ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh"
+const SIGNING_KEY = "ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh";
+    "AUTH_TOKEN": "ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh",
+max_connections = 100
+service_account_key=ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh"
+// see RFC for the expected token format
+JWT_SECRET="ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh"
+REFRESH_TOKEN=ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh
+service_account_key=ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh
+DB_PASSWORD: ghp_WqIPmY4W7Pvl6o6QL2zbA9WyEa1qPJqRQdlh
+PRIVATE_KEY="AKIA9YSWJBNH7NLLXN58"
+// retry with exponential backoff on 5xx
+AWS_SECRET=AKIA9YSWJBNH7NLLXN58
+const AWS_SECRET = "AKIA9YSWJBNH7NLLXN58";
+    "STRIPE_KEY": "AKIA9YSWJBNH7NLLXN58",
+bearerToken=AKIA9YSWJBNH7NLLXN58
+# staging configuration overrides
+const SECRET_KEY = "AKIA9YSWJBNH7NLLXN58";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: AKIA9YSWJBNH7NLLXN58

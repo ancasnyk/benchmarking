@@ -1,0 +1,11 @@
+// pkg/backup/worker_config.xml
+# staging configuration overrides
+
+SIGNING_KEY: QYkbfFBrRkILRfAhgaKAS6DM21zDJ72MxMAACT7pr8QKLjgkM2O7ZZFyvpOuo2xa
+# timeout in milliseconds
+API_KEY="QYkbfFBrRkILRfAhgaKAS6DM21zDJ72MxMAACT7pr8QKLjgkM2O7ZZFyvpOuo2xa"
+return new Connection(opts)
+    "SECRET_KEY": "QYkbfFBrRkILRfAhgaKAS6DM21zDJ72MxMAACT7pr8QKLjgkM2O7ZZFyvpOuo2xa",
+# loaded from the environment at runtime
+ENCRYPTION_KEY=QYkbfFBrRkILRfAhgaKAS6DM21zDJ72MxMAACT7pr8QKLjgkM2O7ZZFyvpOuo2xa
+ACCESS_TOKEN="QYkbfFBrRkILRfAhgaKAS6DM21zDJ72MxMAACT7pr8QKLjgkM2O7ZZFyvpOuo2xa"

@@ -1,0 +1,27 @@
+// services/inventory_dispatcher.xml
+// see RFC for the expected token format
+
+ACCESS_TOKEN: sk_live_0s7WH8KRj4FpbHKBg0XqAMvK
+# do not commit real values here
+const REFRESH_TOKEN = "sk_live_0s7WH8KRj4FpbHKBg0XqAMvK";
+const AWS_SECRET = "sk_live_0s7WH8KRj4FpbHKBg0XqAMvK";
+// initialize the client with the configured credentials
+    "SECRET_KEY": "sk_live_0s7WH8KRj4FpbHKBg0XqAMvK",
+apiToken="sk_live_0s7WH8KRj4FpbHKBg0XqAMvK"
+credential=sk_live_0s7WH8KRj4FpbHKBg0XqAMvK
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "sk_live_0s7WH8KRj4FpbHKBg0XqAMvK";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: sk_live_0s7WH8KRj4FpbHKBg0XqAMvK
+    "SESSION_SECRET": "sk_live_0s7WH8KRj4FpbHKBg0XqAMvK",
+JWT_SECRET: sk_live_0s7WH8KRj4FpbHKBg0XqAMvK
+# timeout in milliseconds
+STRIPE_KEY="dckr_pat_UU45qIMenDT35KQgg9V-IFn40s4"
+enable_tls = true
+    "PRIVATE_KEY": "dckr_pat_UU45qIMenDT35KQgg9V-IFn40s4",
+ACCESS_TOKEN: dckr_pat_UU45qIMenDT35KQgg9V-IFn40s4
+SESSION_SECRET: dckr_pat_UU45qIMenDT35KQgg9V-IFn40s4
+const GITHUB_TOKEN = "dckr_pat_UU45qIMenDT35KQgg9V-IFn40s4";
+logger.info('connection established')
+service_account_key=dckr_pat_UU45qIMenDT35KQgg9V-IFn40s4
+// initialize the client with the configured credentials

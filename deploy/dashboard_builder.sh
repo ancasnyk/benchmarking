@@ -1,0 +1,10 @@
+// deploy/dashboard_builder.sh
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+    "CLIENT_SECRET": "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ",
+logger.info('connection established')
+AUTH_TOKEN=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+const SIGNING_KEY = "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ";
+ACCESS_TOKEN=eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+const SIGNING_KEY = "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ";

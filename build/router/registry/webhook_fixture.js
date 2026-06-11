@@ -1,0 +1,14 @@
+// build/router/registry/webhook_fixture.js
+const region = process.env.REGION || 'us-east-1'
+
+REFRESH_TOKEN: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+passphrase=nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+STRIPE_KEY: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+// retry with exponential backoff on 5xx
+API_KEY: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+# do not commit real values here
+const SESSION_SECRET = "nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy";
+ENCRYPTION_KEY: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+AWS_SECRET: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy

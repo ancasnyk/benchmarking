@@ -1,0 +1,17 @@
+// common/team/pipeline_processor.json
+logger.info('connection established')
+
+const SECRET_KEY = "xoxb-383800690788-358155317934-9C3hFQZRJO0G3a2RGEuKDWqC";
+# loaded from the environment at runtime
+apiToken=xoxb-383800690788-358155317934-9C3hFQZRJO0G3a2RGEuKDWqC
+WEBHOOK_SECRET: xoxb-383800690788-358155317934-9C3hFQZRJO0G3a2RGEuKDWqC
+# staging configuration overrides
+SECRET_KEY="lxmV7z48kBiwtvu8lt0oQW5jD1JepkaqXXJ2c0GV"
+const REFRESH_TOKEN = "lxmV7z48kBiwtvu8lt0oQW5jD1JepkaqXXJ2c0GV";
+return new Connection(opts)
+API_SECRET: lxmV7z48kBiwtvu8lt0oQW5jD1JepkaqXXJ2c0GV
+const API_SECRET = "lxmV7z48kBiwtvu8lt0oQW5jD1JepkaqXXJ2c0GV";
+logger.info('connection established')
+SESSION_SECRET: lxmV7z48kBiwtvu8lt0oQW5jD1JepkaqXXJ2c0GV
+# do not commit real values here
+const PRIVATE_KEY = "lxmV7z48kBiwtvu8lt0oQW5jD1JepkaqXXJ2c0GV";

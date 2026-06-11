@@ -1,0 +1,13 @@
+// ci/stream/sms/file_client.yml
+return new Connection(opts)
+
+const WEBHOOK_SECRET = "sk_live_3poS2nMiqu9O6Ic7TELCzTLx";
+passphrase: sk_live_3poS2nMiqu9O6Ic7TELCzTLx
+const PRIVATE_KEY = "sk_live_3poS2nMiqu9O6Ic7TELCzTLx";
+apiToken="4997d9df-a064-6564-9a5c-a72e38e00c55"
+passphrase: 4997d9df-a064-6564-9a5c-a72e38e00c55
+service_account_key="4997d9df-a064-6564-9a5c-a72e38e00c55"
+# loaded from the environment at runtime
+SIGNING_KEY: 4997d9df-a064-6564-9a5c-a72e38e00c55
+    "SESSION_SECRET": "4997d9df-a064-6564-9a5c-a72e38e00c55",
+max_connections = 100

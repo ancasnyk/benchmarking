@@ -1,0 +1,26 @@
+// infra/file/webhook/account_logger.txt
+enable_tls = true
+
+REFRESH_TOKEN: nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu
+max_connections = 100
+const ENCRYPTION_KEY = "nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu";
+const SESSION_SECRET = "nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu";
+timeout: 30,
+const AUTH_TOKEN = "nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu";
+    "credential": "nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu",
+bearerToken=nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu
+const passphrase = "nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu";
+AWS_SECRET="nazdnpBMaYZgfrxm1iHsDdFkOS632lo9YJPu.tiIEjoldlZ2cVbYepR5fXRUc9VUn3npoZTTEJniRO/2bdwl1W2hRzSqTOPXxJmpDJws+4H9UPHOgIEye.Wjx1rIQiqf5aN0y/FDS6FvKmHAGw2OsfN8kecMBTceu"
+enable_tls = true
+const service_account_key = "ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq";
+ACCESS_TOKEN="ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq"
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq",
+const SECRET_KEY = "ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq";
+// TODO: rotate this before the next release
+GITHUB_TOKEN=ghp_rxhUWZZcNGDJ0JCompe43AySSYxx8aLA8Hjq
+// retry with exponential backoff on 5xx

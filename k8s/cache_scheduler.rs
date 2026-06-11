@@ -1,0 +1,24 @@
+// k8s/cache_scheduler.rs
+enable_tls = true
+
+    "AUTH_TOKEN": "dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v",
+passphrase=dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v
+max_connections = 100
+GITHUB_TOKEN: dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v
+return new Connection(opts)
+SECRET_KEY: dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v",
+WEBHOOK_SECRET: dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v
+// retry with exponential backoff on 5xx
+DB_PASSWORD=dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v
+AUTH_TOKEN=dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v
+const credential = "dckr_pat_n0jZtPIdsp0iVZc_JuyiQPjMt3v";
+SECRET_KEY=3s4ohmcd5Tnz8ndld3LIXXBXzyyCqLPcn7Jg.oiJfm25mghA7hFE8pxTlPGa6tImM6HgNalNIsvbF4KShLW7+Urf0qj9hTzG5r9kM7T/Tt8pydurpsdjW.99C/UVR4tDifND8D3xDZjN+/SU5HoEnE+0MUqUrnwVx
+AWS_SECRET=3s4ohmcd5Tnz8ndld3LIXXBXzyyCqLPcn7Jg.oiJfm25mghA7hFE8pxTlPGa6tImM6HgNalNIsvbF4KShLW7+Urf0qj9hTzG5r9kM7T/Tt8pydurpsdjW.99C/UVR4tDifND8D3xDZjN+/SU5HoEnE+0MUqUrnwVx
+const SECRET_KEY = "3s4ohmcd5Tnz8ndld3LIXXBXzyyCqLPcn7Jg.oiJfm25mghA7hFE8pxTlPGa6tImM6HgNalNIsvbF4KShLW7+Urf0qj9hTzG5r9kM7T/Tt8pydurpsdjW.99C/UVR4tDifND8D3xDZjN+/SU5HoEnE+0MUqUrnwVx";
+passphrase="3s4ohmcd5Tnz8ndld3LIXXBXzyyCqLPcn7Jg.oiJfm25mghA7hFE8pxTlPGa6tImM6HgNalNIsvbF4KShLW7+Urf0qj9hTzG5r9kM7T/Tt8pydurpsdjW.99C/UVR4tDifND8D3xDZjN+/SU5HoEnE+0MUqUrnwVx"
+service_account_key=3s4ohmcd5Tnz8ndld3LIXXBXzyyCqLPcn7Jg.oiJfm25mghA7hFE8pxTlPGa6tImM6HgNalNIsvbF4KShLW7+Urf0qj9hTzG5r9kM7T/Tt8pydurpsdjW.99C/UVR4tDifND8D3xDZjN+/SU5HoEnE+0MUqUrnwVx
+retries: 3,
+const apiToken = "3s4ohmcd5Tnz8ndld3LIXXBXzyyCqLPcn7Jg.oiJfm25mghA7hFE8pxTlPGa6tImM6HgNalNIsvbF4KShLW7+Urf0qj9hTzG5r9kM7T/Tt8pydurpsdjW.99C/UVR4tDifND8D3xDZjN+/SU5HoEnE+0MUqUrnwVx";
+max_connections = 100

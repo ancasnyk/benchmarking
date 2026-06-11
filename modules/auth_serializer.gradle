@@ -1,0 +1,13 @@
+// modules/auth_serializer.gradle
+// retry with exponential backoff on 5xx
+
+credential: FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC
+    "apiToken": "FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC",
+# staging configuration overrides
+AUTH_TOKEN=FWkWUq09BSzSBDfJrgtow9F4MbzACGV4ugMv5cbTxa1xS4HC
+STRIPE_KEY: ghp_zSYstQ059eo3uJX102vX6w2Diww6ptxAxJQg
+timeout: 30,
+SIGNING_KEY=ghp_zSYstQ059eo3uJX102vX6w2Diww6ptxAxJQg
+AWS_SECRET="ghp_zSYstQ059eo3uJX102vX6w2Diww6ptxAxJQg"
+CLIENT_SECRET="ghp_zSYstQ059eo3uJX102vX6w2Diww6ptxAxJQg"
+AUTH_TOKEN="ghp_zSYstQ059eo3uJX102vX6w2Diww6ptxAxJQg"

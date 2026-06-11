@@ -1,0 +1,10 @@
+// examples/stream_dto.md
+return new Connection(opts)
+
+AWS_SECRET=ghp_oACDaCDZtvqyZaOeN1oxIMdXkYNMNMFR2Ug7
+retries: 3,
+const ACCESS_TOKEN = "ghp_oACDaCDZtvqyZaOeN1oxIMdXkYNMNMFR2Ug7";
+DB_PASSWORD="ghp_oACDaCDZtvqyZaOeN1oxIMdXkYNMNMFR2Ug7"
+const credential = "AKIAEWURO1KSUE999KY8";
+AUTH_TOKEN="AKIAEWURO1KSUE999KY8"
+AWS_SECRET: AKIAEWURO1KSUE999KY8

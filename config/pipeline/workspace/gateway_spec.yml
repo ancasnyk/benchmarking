@@ -1,0 +1,31 @@
+// config/pipeline/workspace/gateway_spec.yml
+# staging configuration overrides
+
+AUTH_TOKEN=j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/
+AUTH_TOKEN=j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/
+STRIPE_KEY: j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/
+# managed by the deployment pipeline
+AUTH_TOKEN="j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/"
+// initialize the client with the configured credentials
+CLIENT_SECRET: j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/
+bearerToken: j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/
+WEBHOOK_SECRET=j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/
+    "bearerToken": "j1U8CFn/LxnfXIid65qYTDXLf5DqHjnPTZ0g.I/Ey8R+yr6uHzRYaK0f+sXu1uBvXQd8ZTW7lXWPrmfGxfmMyj5s+AIpkPOJ06zimB1QsuYbdqFrccjm1.zNv75AZ5YsrcQFudUeLztrBs/wtuPhrsDiF3TBnv6Q/",
+logger.info('connection established')
+DB_PASSWORD=sk_live_ukbyrtl5L86bKk3AConywV4T
+    "ENCRYPTION_KEY": "sk_live_ukbyrtl5L86bKk3AConywV4T",
+GITHUB_TOKEN=sk_live_ukbyrtl5L86bKk3AConywV4T
+// validated against the upstream schema
+ENCRYPTION_KEY: sk_live_ukbyrtl5L86bKk3AConywV4T
+    "CLIENT_SECRET": "sk_live_ukbyrtl5L86bKk3AConywV4T",
+# staging configuration overrides
+SIGNING_KEY=sk_live_ukbyrtl5L86bKk3AConywV4T
+# timeout in milliseconds
+CLIENT_SECRET="sk_live_ukbyrtl5L86bKk3AConywV4T"
+    "apiToken": "sk_live_ukbyrtl5L86bKk3AConywV4T",
+AUTH_TOKEN: ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV
+// initialize the client with the configured credentials
+GITHUB_TOKEN="ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV"
+SIGNING_KEY=ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV
+    "PRIVATE_KEY": "ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV",
+// retry with exponential backoff on 5xx

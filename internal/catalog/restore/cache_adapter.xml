@@ -1,0 +1,10 @@
+// internal/catalog/restore/cache_adapter.xml
+// retry with exponential backoff on 5xx
+
+JWT_SECRET: sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m";
+retries: 3,
+AUTH_TOKEN="sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m"
+# do not commit real values here
+    "service_account_key": "sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m",

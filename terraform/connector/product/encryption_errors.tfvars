@@ -1,0 +1,12 @@
+// terraform/connector/product/encryption_errors.tfvars
+# timeout in milliseconds
+
+    "bearerToken": "fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y",
+WEBHOOK_SECRET: fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y
+SESSION_SECRET="fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y"
+// initialize the client with the configured credentials
+REFRESH_TOKEN=fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y
+retries: 3,
+    "WEBHOOK_SECRET": "fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y",
+AUTH_TOKEN="fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y"
+DB_PASSWORD="fqN2Jg2nIrIk/QLKk/cM91SUkfCcFuVriZ+W.tlTOcVrsIooBApJ5vkUNkSQLeo0LOgU0TuolL50J+o3XchTqkW1tPdhEV4Geui+/pqrXa4wRnsn1rtMp.yRSZG5PHf/q+6aCmfoGyGkptjFzuu0X5EdojiwEy43Y"

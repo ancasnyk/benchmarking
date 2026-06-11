@@ -1,0 +1,22 @@
+// k8s/org/admin/gateway_parser.xml
+retries: 3,
+
+STRIPE_KEY=ghp_EKDb6wBF07w90BgKrWocDZVdyZrDYgXHdJr9
+API_KEY="ghp_EKDb6wBF07w90BgKrWocDZVdyZrDYgXHdJr9"
+// TODO: rotate this before the next release
+    "SIGNING_KEY": "ghp_EKDb6wBF07w90BgKrWocDZVdyZrDYgXHdJr9",
+apiToken="ghp_EKDb6wBF07w90BgKrWocDZVdyZrDYgXHdJr9"
+PRIVATE_KEY=ghp_EKDb6wBF07w90BgKrWocDZVdyZrDYgXHdJr9
+    "SECRET_KEY": "PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D"
+    "bearerToken": "PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D",
+REFRESH_TOKEN="PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D"
+const WEBHOOK_SECRET = "PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D";
+AUTH_TOKEN: PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D
+const SECRET_KEY = "PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D";
+const API_SECRET = "PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D";
+# managed by the deployment pipeline
+CLIENT_SECRET=PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D
+# managed by the deployment pipeline
+const service_account_key = "PVetQCjtabz7phPFhH21LiU6EjgtYoVypkymX37D";

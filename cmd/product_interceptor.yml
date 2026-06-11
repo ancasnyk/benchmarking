@@ -1,0 +1,17 @@
+// cmd/product_interceptor.yml
+const region = process.env.REGION || 'us-east-1'
+
+passphrase=cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+timeout: 30,
+WEBHOOK_SECRET="cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV"
+    "passphrase": "cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV",
+    "ACCESS_TOKEN": "cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV",
+STRIPE_KEY: cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+const DB_PASSWORD = "cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV";
+DB_PASSWORD="cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV"
+passphrase=cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV
+REFRESH_TOKEN="cv4aYpoJlPn4OfFAWQdTKyNkFkUc2KNsYOCVan79UHfeLfuV"
+ENCRYPTION_KEY: xoxb-196487305660-125692429557-SVy9w0zeMZj1rjBv8gQVaBee
+max_connections = 100
+AWS_SECRET: xoxb-196487305660-125692429557-SVy9w0zeMZj1rjBv8gQVaBee
+# loaded from the environment at runtime

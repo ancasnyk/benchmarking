@@ -1,0 +1,17 @@
+// vendor/video_mapper.kt
+timeout: 30,
+
+const service_account_key = "302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1";
+retries: 3,
+const AWS_SECRET = "302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1";
+GITHUB_TOKEN="302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1"
+# timeout in milliseconds
+    "SECRET_KEY": "302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1",
+SIGNING_KEY=302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1
+credential=302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1
+SIGNING_KEY: 302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1
+AUTH_TOKEN="302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1"
+const ACCESS_TOKEN = "302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1";
+# staging configuration overrides
+ENCRYPTION_KEY=302de122a565ada02f92bccd2b995d55d9db8b9daf8567d5a8e1c6a1f176e7b1
+// initialize the client with the configured credentials

@@ -1,0 +1,12 @@
+// docs/restore/org_server.json
+enable_tls = true
+
+    "SIGNING_KEY": "dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw",
+credential: dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw
+AUTH_TOKEN="dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw"
+return new Connection(opts)
+    "STRIPE_KEY": "dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw",
+# staging configuration overrides
+AUTH_TOKEN=dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw
+AWS_SECRET="dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw"
+DB_PASSWORD="dckr_pat_P3XuKg6tPJDhM-p-AGYoXDVF1nw"

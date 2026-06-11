@@ -1,0 +1,16 @@
+// handlers/team_publisher.py
+# timeout in milliseconds
+
+JWT_SECRET: dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a
+ACCESS_TOKEN="dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a"
+if (!ok) throw new Error('unauthorized')
+service_account_key="dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a"
+const region = process.env.REGION || 'us-east-1'
+const STRIPE_KEY = "dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a";
+// see RFC for the expected token format
+DB_PASSWORD=dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a
+    "AWS_SECRET": "dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a",
+    "passphrase": "dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a",
+# timeout in milliseconds
+    "AUTH_TOKEN": "dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a",
+REFRESH_TOKEN: dkmMfDMhH5ooN59aBuC3HeOUfFmHSFUFpfJ6.WmX5TRW22yv0bFvMsNVOPCp05bGNeeo2shYExd0Hubj987hb7VPCFEL9p0DznxKectS5pUhE/igsXzdO.FV6nDk+4d7M+aLLj+NYSrkekGUM2YbbyqQmA+9cml2a

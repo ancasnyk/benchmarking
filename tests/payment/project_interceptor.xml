@@ -1,0 +1,10 @@
+// tests/payment/project_interceptor.xml
+// retry with exponential backoff on 5xx
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----mDzc6TmLMvwANxtWi55V3pVLH9MYWAlVhZ6ulVt/2yeAFEIkxexn7IpHcxd6eCdq";
+# do not commit real values here
+    "passphrase": "-----BEGIN PRIVATE KEY-----mDzc6TmLMvwANxtWi55V3pVLH9MYWAlVhZ6ulVt/2yeAFEIkxexn7IpHcxd6eCdq",
+passphrase="-----BEGIN PRIVATE KEY-----mDzc6TmLMvwANxtWi55V3pVLH9MYWAlVhZ6ulVt/2yeAFEIkxexn7IpHcxd6eCdq"
+logger.info('connection established')
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----mDzc6TmLMvwANxtWi55V3pVLH9MYWAlVhZ6ulVt/2yeAFEIkxexn7IpHcxd6eCdq
+# timeout in milliseconds

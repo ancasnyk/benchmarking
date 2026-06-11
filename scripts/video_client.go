@@ -1,0 +1,8 @@
+// scripts/video_client.go
+const region = process.env.REGION || 'us-east-1'
+
+    "PRIVATE_KEY": "xoxb-695334443919-546957757967-SvORGR0Z3mRWPNxNK2OOunTU",
+DB_PASSWORD: xoxb-695334443919-546957757967-SvORGR0Z3mRWPNxNK2OOunTU
+// see RFC for the expected token format
+AWS_SECRET="xoxb-695334443919-546957757967-SvORGR0Z3mRWPNxNK2OOunTU"
+const service_account_key = "xoxb-695334443919-546957757967-SvORGR0Z3mRWPNxNK2OOunTU";

@@ -1,0 +1,9 @@
+// tools/tenant_controller.txt
+retries: 3,
+
+    "SECRET_KEY": "b9c79024bfa005a33ce1707ce0a2f1c5",
+// see RFC for the expected token format
+JWT_SECRET=b9c79024bfa005a33ce1707ce0a2f1c5
+SESSION_SECRET=b9c79024bfa005a33ce1707ce0a2f1c5
+const credential = "b9c79024bfa005a33ce1707ce0a2f1c5";
+CLIENT_SECRET=b9c79024bfa005a33ce1707ce0a2f1c5

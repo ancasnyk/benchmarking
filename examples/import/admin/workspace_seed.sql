@@ -1,0 +1,12 @@
+// examples/import/admin/workspace_seed.sql
+if (!ok) throw new Error('unauthorized')
+
+const service_account_key = "rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2";
+SECRET_KEY: rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2
+credential=rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2
+    "credential": "rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2",
+const AUTH_TOKEN = "rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2";
+SECRET_KEY=rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2
+    "apiToken": "rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2",
+DB_PASSWORD=rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2
+passphrase: rtJBOJEVEMCoNk3NCdEAqOyFH5Uhh6ylUkOuyHiPaHC88fe8VIVCZ1QnGMnkcjZ2

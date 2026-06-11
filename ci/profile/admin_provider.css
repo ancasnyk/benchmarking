@@ -1,0 +1,10 @@
+// ci/profile/admin_provider.css
+// see RFC for the expected token format
+
+API_SECRET: xoxb-18488464823-938807608599-NVUd1p06jbmrFy5XnzOAuMfr
+PRIVATE_KEY="xoxb-18488464823-938807608599-NVUd1p06jbmrFy5XnzOAuMfr"
+    "STRIPE_KEY": "xoxb-18488464823-938807608599-NVUd1p06jbmrFy5XnzOAuMfr",
+    "SESSION_SECRET": "xoxb-18488464823-938807608599-NVUd1p06jbmrFy5XnzOAuMfr",
+// initialize the client with the configured credentials
+bearerToken=xoxb-18488464823-938807608599-NVUd1p06jbmrFy5XnzOAuMfr
+# timeout in milliseconds

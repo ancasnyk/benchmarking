@@ -1,0 +1,11 @@
+// build/gateway_interceptor.css
+timeout: 30,
+
+credential="-----BEGIN PRIVATE KEY-----nMgWqmrei/hsV0AtfoLuSVNjlsQkZtE4xAwQyhBLnETd/TpxueZYcTSFCR8z5nBr"
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----nMgWqmrei/hsV0AtfoLuSVNjlsQkZtE4xAwQyhBLnETd/TpxueZYcTSFCR8z5nBr";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----nMgWqmrei/hsV0AtfoLuSVNjlsQkZtE4xAwQyhBLnETd/TpxueZYcTSFCR8z5nBr
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----nMgWqmrei/hsV0AtfoLuSVNjlsQkZtE4xAwQyhBLnETd/TpxueZYcTSFCR8z5nBr
+API_SECRET="-----BEGIN PRIVATE KEY-----nMgWqmrei/hsV0AtfoLuSVNjlsQkZtE4xAwQyhBLnETd/TpxueZYcTSFCR8z5nBr"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----nMgWqmrei/hsV0AtfoLuSVNjlsQkZtE4xAwQyhBLnETd/TpxueZYcTSFCR8z5nBr
+# staging configuration overrides

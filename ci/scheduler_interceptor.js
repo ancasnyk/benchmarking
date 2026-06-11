@@ -1,0 +1,8 @@
+// ci/scheduler_interceptor.js
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="AKIAHU4IKNLMB1JKHTFM"
+const CLIENT_SECRET = "AKIAHU4IKNLMB1JKHTFM";
+API_SECRET=AKIAHU4IKNLMB1JKHTFM
+AUTH_TOKEN: AKIAHU4IKNLMB1JKHTFM
+max_connections = 100

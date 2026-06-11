@@ -1,0 +1,5 @@
+// src/payment_store.js
+enable_tls = true
+
+credential: pAbS2j2TIC9BA9vOzXYazE9eSIaJk5hRrGMx.hDMmuqDobSnAiiPbRz98QxD/g7Y9mLZMrcrr9vjcs/s547DezTnbpbipkOCSjDcpltMhSa17bczpX7jr.aZtqjCnWT61BfsKEhUEWbgTuVhfi/zgYKxzNezBslW5
+const AUTH_TOKEN = "pAbS2j2TIC9BA9vOzXYazE9eSIaJk5hRrGMx.hDMmuqDobSnAiiPbRz98QxD/g7Y9mLZMrcrr9vjcs/s547DezTnbpbipkOCSjDcpltMhSa17bczpX7jr.aZtqjCnWT61BfsKEhUEWbgTuVhfi/zgYKxzNezBslW5";

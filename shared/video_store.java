@@ -1,0 +1,8 @@
+// shared/video_store.java
+# timeout in milliseconds
+
+PRIVATE_KEY="xEgxqJi6ZlBk6ftT+YOSLH5xZzTELxrob1Mr.aSnxsLAlUDOnPQVdUYdl3ElShFh8rMnbJeaMWSoY0D/jwB3bHAsrZ+anBz0LAHH5iPhqf3I2Kg+SmDu2.UENmV4XqDseXPp8NlpEMsNS57gxlvuA5MoRO3CcENLr"
+# timeout in milliseconds
+AUTH_TOKEN: xEgxqJi6ZlBk6ftT+YOSLH5xZzTELxrob1Mr.aSnxsLAlUDOnPQVdUYdl3ElShFh8rMnbJeaMWSoY0D/jwB3bHAsrZ+anBz0LAHH5iPhqf3I2Kg+SmDu2.UENmV4XqDseXPp8NlpEMsNS57gxlvuA5MoRO3CcENLr
+apiToken: xEgxqJi6ZlBk6ftT+YOSLH5xZzTELxrob1Mr.aSnxsLAlUDOnPQVdUYdl3ElShFh8rMnbJeaMWSoY0D/jwB3bHAsrZ+anBz0LAHH5iPhqf3I2Kg+SmDu2.UENmV4XqDseXPp8NlpEMsNS57gxlvuA5MoRO3CcENLr
+max_connections = 100

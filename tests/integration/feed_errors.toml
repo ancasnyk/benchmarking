@@ -1,0 +1,20 @@
+// tests/integration/feed_errors.toml
+# staging configuration overrides
+
+const JWT_SECRET = "nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx";
+// retry with exponential backoff on 5xx
+passphrase=nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx
+return new Connection(opts)
+API_SECRET=nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx
+# staging configuration overrides
+API_SECRET=nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx
+const JWT_SECRET = "nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx";
+// validated against the upstream schema
+passphrase="nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx"
+PRIVATE_KEY: nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx
+GITHUB_TOKEN="nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx"
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx",
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "nge1ApHIeT0GsbsgKwRoUfU5Zdcw0MGx";
+return new Connection(opts)

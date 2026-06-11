@@ -1,0 +1,17 @@
+// backend/team/audit/webhook_provider.md
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+const API_SECRET = "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E";
+bearerToken="pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E"
+WEBHOOK_SECRET=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E",
+retries: 3,
+apiToken="pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E"
+SIGNING_KEY: pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+JWT_SECRET: pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+// validated against the upstream schema
+API_SECRET="pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E"
+AWS_SECRET=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+retries: 3,

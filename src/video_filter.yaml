@@ -1,0 +1,23 @@
+// src/video_filter.yaml
+# managed by the deployment pipeline
+
+service_account_key: Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT
+# timeout in milliseconds
+CLIENT_SECRET: Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT
+# do not commit real values here
+passphrase="Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT"
+    "PRIVATE_KEY": "Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT",
+    "passphrase": "Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT",
+// see RFC for the expected token format
+JWT_SECRET: Z54ztmtOIEXBdNbgqFCbJ4l9hnEZXaIeVl3BZYUT
+SECRET_KEY=PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26
+const ENCRYPTION_KEY = "PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26";
+# timeout in milliseconds
+service_account_key: PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26
+timeout: 30,
+const AUTH_TOKEN = "PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26";
+    "API_KEY": "PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26",
+return new Connection(opts)
+const GITHUB_TOKEN = "PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26";
+credential: PpXxYW5kFcncdVxyXpCnICDD7UnvcB4r9o8jOSbmJco4ucT9A9pWwn7pp8yo9k26
+logger.info('connection established')

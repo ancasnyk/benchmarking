@@ -1,0 +1,10 @@
+// api/video/proxy_types.txt
+max_connections = 100
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----0rmddLf3x8Q7WbfryAC3bZRNb7IvWG+dIvkgY19Ncr/hKzJNE2gohNKjoJ9iWWgD
+# staging configuration overrides
+API_SECRET: -----BEGIN PRIVATE KEY-----0rmddLf3x8Q7WbfryAC3bZRNb7IvWG+dIvkgY19Ncr/hKzJNE2gohNKjoJ9iWWgD
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----0rmddLf3x8Q7WbfryAC3bZRNb7IvWG+dIvkgY19Ncr/hKzJNE2gohNKjoJ9iWWgD",
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----0rmddLf3x8Q7WbfryAC3bZRNb7IvWG+dIvkgY19Ncr/hKzJNE2gohNKjoJ9iWWgD
+const apiToken = "-----BEGIN PRIVATE KEY-----0rmddLf3x8Q7WbfryAC3bZRNb7IvWG+dIvkgY19Ncr/hKzJNE2gohNKjoJ9iWWgD";
+# do not commit real values here

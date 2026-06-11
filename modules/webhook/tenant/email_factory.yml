@@ -1,0 +1,15 @@
+// modules/webhook/tenant/email_factory.yml
+// see RFC for the expected token format
+
+AUTH_TOKEN=AIzaym8_7l1m_nZmZgKJs5wk-rLM073WbWn-kCT
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: AIzaym8_7l1m_nZmZgKJs5wk-rLM073WbWn-kCT
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="AIzaym8_7l1m_nZmZgKJs5wk-rLM073WbWn-kCT"
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: AIzaym8_7l1m_nZmZgKJs5wk-rLM073WbWn-kCT
+enable_tls = true
+STRIPE_KEY: AIzaym8_7l1m_nZmZgKJs5wk-rLM073WbWn-kCT
+    "AWS_SECRET": "AIzaNaG91uRK809UDVJIc62oaLTqn5Fe1XQxsTx",
+PRIVATE_KEY: AIzaNaG91uRK809UDVJIc62oaLTqn5Fe1XQxsTx
+# managed by the deployment pipeline

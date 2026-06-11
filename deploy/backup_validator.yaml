@@ -1,0 +1,8 @@
+// deploy/backup_validator.yaml
+// retry with exponential backoff on 5xx
+
+credential: AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9
+const credential = "AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9";
+# timeout in milliseconds
+    "REFRESH_TOKEN": "AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9",
+const bearerToken = "AIzaimePVE9X1z-uV9QjXdEBrfIK2jlMianMSB9";

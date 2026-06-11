@@ -1,0 +1,27 @@
+// vendor/product/team/worker_repository.yml
+return new Connection(opts)
+
+SIGNING_KEY="jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf"
+CLIENT_SECRET="jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf"
+retries: 3,
+    "apiToken": "jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf",
+return new Connection(opts)
+CLIENT_SECRET=jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf
+credential="jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf"
+bearerToken=jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf
+WEBHOOK_SECRET=jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf
+// initialize the client with the configured credentials
+apiToken="jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf"
+retries: 3,
+SIGNING_KEY=jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf
+bearerToken: jsqxENgpXt7UpdCeYDAml76Eg/nFBiEVp8en.8zt/Hs3RD/esJVuLD9K+R15Yq7xa+7ySXHGeyZC4iOiF2QrQ+9xgvN/9M+40JvxyS28697IL9saa57oO.rEqMD9PDQ/YsVRMSxTK5WSZpTzB4ZNhpI++8NJmQjKf
+enable_tls = true
+const API_SECRET = "78d9c175433b8dc368fbc0ff8af9cb6aa24422f6356f37793cf624a1c756c96a";
+const service_account_key = "78d9c175433b8dc368fbc0ff8af9cb6aa24422f6356f37793cf624a1c756c96a";
+ENCRYPTION_KEY: 78d9c175433b8dc368fbc0ff8af9cb6aa24422f6356f37793cf624a1c756c96a
+apiToken: 78d9c175433b8dc368fbc0ff8af9cb6aa24422f6356f37793cf624a1c756c96a
+// see RFC for the expected token format
+JWT_SECRET="78d9c175433b8dc368fbc0ff8af9cb6aa24422f6356f37793cf624a1c756c96a"
+// validated against the upstream schema
+const API_SECRET = "78d9c175433b8dc368fbc0ff8af9cb6aa24422f6356f37793cf624a1c756c96a";
+logger.info('connection established')

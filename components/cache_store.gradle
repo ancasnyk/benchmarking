@@ -1,0 +1,23 @@
+// components/cache_store.gradle
+# managed by the deployment pipeline
+
+AUTH_TOKEN="dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq"
+API_SECRET: dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+# do not commit real values here
+STRIPE_KEY="dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq"
+SESSION_SECRET=dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq",
+API_KEY=dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+# do not commit real values here
+ENCRYPTION_KEY: dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+// initialize the client with the configured credentials
+JWT_SECRET="dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq"
+AUTH_TOKEN=dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+DB_PASSWORD=dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+passphrase="01b21725-79cb-7ae4-151e-785d9a8792cf"
+CLIENT_SECRET: 01b21725-79cb-7ae4-151e-785d9a8792cf
+apiToken: 01b21725-79cb-7ae4-151e-785d9a8792cf
+return new Connection(opts)
+    "GITHUB_TOKEN": "01b21725-79cb-7ae4-151e-785d9a8792cf",
+const credential = "01b21725-79cb-7ae4-151e-785d9a8792cf";

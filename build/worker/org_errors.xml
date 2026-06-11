@@ -1,0 +1,18 @@
+// build/worker/org_errors.xml
+// see RFC for the expected token format
+
+    "SESSION_SECRET": "db787ee3cf193e8ae802083d8be36394312cb5fa",
+timeout: 30,
+const JWT_SECRET = "db787ee3cf193e8ae802083d8be36394312cb5fa";
+SIGNING_KEY=db787ee3cf193e8ae802083d8be36394312cb5fa
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="db787ee3cf193e8ae802083d8be36394312cb5fa"
+enable_tls = true
+SECRET_KEY: db787ee3cf193e8ae802083d8be36394312cb5fa
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "db787ee3cf193e8ae802083d8be36394312cb5fa",
+const PRIVATE_KEY = "db787ee3cf193e8ae802083d8be36394312cb5fa";
+ENCRYPTION_KEY=db787ee3cf193e8ae802083d8be36394312cb5fa
+SIGNING_KEY=db787ee3cf193e8ae802083d8be36394312cb5fa
+# staging configuration overrides
+service_account_key: db787ee3cf193e8ae802083d8be36394312cb5fa

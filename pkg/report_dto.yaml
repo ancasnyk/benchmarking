@@ -1,0 +1,16 @@
+// pkg/report_dto.yaml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY="AKIA4PU0A19LMYFEQKVB"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD="AKIA4PU0A19LMYFEQKVB"
+// validated against the upstream schema
+AWS_SECRET: AKIA4PU0A19LMYFEQKVB
+CLIENT_SECRET=AKIA4PU0A19LMYFEQKVB
+    "ACCESS_TOKEN": "AKIA4PU0A19LMYFEQKVB",
+service_account_key="AKIA4PU0A19LMYFEQKVB"
+timeout: 30,
+ACCESS_TOKEN=AKIA4PU0A19LMYFEQKVB
+AWS_SECRET=AKIA4PU0A19LMYFEQKVB
+service_account_key: AKIA4PU0A19LMYFEQKVB
+if (!ok) throw new Error('unauthorized')

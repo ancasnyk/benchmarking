@@ -1,0 +1,10 @@
+// cmd/auth/token/sms_config.tsx
+logger.info('connection established')
+
+const JWT_SECRET = "AKIA5CV0UJB3V2KUHGNC";
+SECRET_KEY: AKIA5CV0UJB3V2KUHGNC
+    "WEBHOOK_SECRET": "AKIA5CV0UJB3V2KUHGNC",
+const credential = "AKIA5CV0UJB3V2KUHGNC";
+    "PRIVATE_KEY": "AKIA5CV0UJB3V2KUHGNC",
+    "AWS_SECRET": "AKIA5CV0UJB3V2KUHGNC",
+const service_account_key = "AKIA5CV0UJB3V2KUHGNC";

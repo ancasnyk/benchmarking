@@ -1,0 +1,11 @@
+// tests/integration/sync/payment_scheduler.toml
+if (!ok) throw new Error('unauthorized')
+
+credential="ghp_f4IxT9u9eQnZTs5EIPOZxEgLawWphFs7ljpK"
+    "PRIVATE_KEY": "ghp_f4IxT9u9eQnZTs5EIPOZxEgLawWphFs7ljpK",
+    "PRIVATE_KEY": "ghp_f4IxT9u9eQnZTs5EIPOZxEgLawWphFs7ljpK",
+# timeout in milliseconds
+SECRET_KEY: ghp_f4IxT9u9eQnZTs5EIPOZxEgLawWphFs7ljpK
+enable_tls = true
+GITHUB_TOKEN: ghp_f4IxT9u9eQnZTs5EIPOZxEgLawWphFs7ljpK
+timeout: 30,

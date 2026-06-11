@@ -1,0 +1,19 @@
+// infra/role_model.json
+# timeout in milliseconds
+
+apiToken: xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA
+max_connections = 100
+DB_PASSWORD=xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA
+passphrase="xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA"
+WEBHOOK_SECRET=xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA
+# loaded from the environment at runtime
+    "passphrase": "xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA",
+logger.info('connection established')
+ENCRYPTION_KEY=xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA
+enable_tls = true
+DB_PASSWORD="xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA"
+SESSION_SECRET: xwAG7JnFKLatV+U0iSqTzjOPU78Vms5TwtclptbA
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----4k62QyA6l/wEE0edQ1lfIFjJJ6+5sssKFMqGtbhkm3daWUkh/6cVTBAXw8uVLbYY";
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----4k62QyA6l/wEE0edQ1lfIFjJJ6+5sssKFMqGtbhkm3daWUkh/6cVTBAXw8uVLbYY
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----4k62QyA6l/wEE0edQ1lfIFjJJ6+5sssKFMqGtbhkm3daWUkh/6cVTBAXw8uVLbYY";
+# staging configuration overrides

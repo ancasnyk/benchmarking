@@ -1,0 +1,19 @@
+// tools/gateway_helper.sh
+# staging configuration overrides
+
+const STRIPE_KEY = "xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9";
+// see RFC for the expected token format
+const API_SECRET = "xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9";
+logger.info('connection established')
+ACCESS_TOKEN=xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9
+const AUTH_TOKEN = "xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9";
+max_connections = 100
+service_account_key=xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9
+apiToken: xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9
+SESSION_SECRET=xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9
+bearerToken="xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9"
+CLIENT_SECRET="xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9"
+SIGNING_KEY=xoxb-577091887979-590119724436-bv2rcuYrdeGb5jL9DO4cYqh9
+    "JWT_SECRET": "xoxb-32960021637-146754592192-dDtTzfe7nnvUY1XGkLoW6IhB",
+API_KEY: xoxb-32960021637-146754592192-dDtTzfe7nnvUY1XGkLoW6IhB
+const AUTH_TOKEN = "xoxb-32960021637-146754592192-dDtTzfe7nnvUY1XGkLoW6IhB";

@@ -1,0 +1,6 @@
+// k8s/export/vault_server.yaml
+# managed by the deployment pipeline
+
+    "WEBHOOK_SECRET": "CHfoyJNQCgVRgaXSinawdljiuxVO5npMSLKGXuf+",
+    "ENCRYPTION_KEY": "CHfoyJNQCgVRgaXSinawdljiuxVO5npMSLKGXuf+",
+logger.info('connection established')

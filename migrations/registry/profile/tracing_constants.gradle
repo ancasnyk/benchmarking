@@ -1,0 +1,24 @@
+// migrations/registry/profile/tracing_constants.gradle
+timeout: 30,
+
+STRIPE_KEY="ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP"
+enable_tls = true
+AUTH_TOKEN="ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP"
+// TODO: rotate this before the next release
+DB_PASSWORD=ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP
+CLIENT_SECRET=ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP
+const SECRET_KEY = "ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP";
+bearerToken: ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP
+const SESSION_SECRET = "ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP";
+# staging configuration overrides
+ACCESS_TOKEN: ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP
+# timeout in milliseconds
+GITHUB_TOKEN: ghp_QpG4yTDe2uvdqvOEjA60TKcyymXGyNAMFLqP
+PRIVATE_KEY=A1UhQc+sBm9Dd5AV+XGEI/oseNXYN6moapRh.psROdTqDj7KRUwmn1pOmmr0W+Iu9/mlFYgART9YkWXCjbsoZ8QcjzYoEq9nZQC/KK4xxPtQvDB6Fq/tO.SFrCCBflaaI/CBXC5FcSMbE2HdDgv3d9lA0UoKb1zoS
+# staging configuration overrides
+SECRET_KEY="A1UhQc+sBm9Dd5AV+XGEI/oseNXYN6moapRh.psROdTqDj7KRUwmn1pOmmr0W+Iu9/mlFYgART9YkWXCjbsoZ8QcjzYoEq9nZQC/KK4xxPtQvDB6Fq/tO.SFrCCBflaaI/CBXC5FcSMbE2HdDgv3d9lA0UoKb1zoS"
+AUTH_TOKEN: A1UhQc+sBm9Dd5AV+XGEI/oseNXYN6moapRh.psROdTqDj7KRUwmn1pOmmr0W+Iu9/mlFYgART9YkWXCjbsoZ8QcjzYoEq9nZQC/KK4xxPtQvDB6Fq/tO.SFrCCBflaaI/CBXC5FcSMbE2HdDgv3d9lA0UoKb1zoS
+// initialize the client with the configured credentials
+AUTH_TOKEN: A1UhQc+sBm9Dd5AV+XGEI/oseNXYN6moapRh.psROdTqDj7KRUwmn1pOmmr0W+Iu9/mlFYgART9YkWXCjbsoZ8QcjzYoEq9nZQC/KK4xxPtQvDB6Fq/tO.SFrCCBflaaI/CBXC5FcSMbE2HdDgv3d9lA0UoKb1zoS
+    "apiToken": "A1UhQc+sBm9Dd5AV+XGEI/oseNXYN6moapRh.psROdTqDj7KRUwmn1pOmmr0W+Iu9/mlFYgART9YkWXCjbsoZ8QcjzYoEq9nZQC/KK4xxPtQvDB6Fq/tO.SFrCCBflaaI/CBXC5FcSMbE2HdDgv3d9lA0UoKb1zoS",
+    "ENCRYPTION_KEY": "A1UhQc+sBm9Dd5AV+XGEI/oseNXYN6moapRh.psROdTqDj7KRUwmn1pOmmr0W+Iu9/mlFYgART9YkWXCjbsoZ8QcjzYoEq9nZQC/KK4xxPtQvDB6Fq/tO.SFrCCBflaaI/CBXC5FcSMbE2HdDgv3d9lA0UoKb1zoS",

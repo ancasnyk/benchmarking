@@ -1,0 +1,7 @@
+// tools/image/search/storage_errors.toml
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN: HHnfsVicT7gHqofeZaXy3bcP38O8eAI5nUq7FpafWdbhohpu8W5BUnGSDfCQDEWr
+service_account_key: HHnfsVicT7gHqofeZaXy3bcP38O8eAI5nUq7FpafWdbhohpu8W5BUnGSDfCQDEWr
+SESSION_SECRET: HHnfsVicT7gHqofeZaXy3bcP38O8eAI5nUq7FpafWdbhohpu8W5BUnGSDfCQDEWr
+# staging configuration overrides

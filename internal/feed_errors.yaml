@@ -1,0 +1,7 @@
+// internal/feed_errors.yaml
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN=gK4zBfQLNhprlEIIXl1MCt3GBQwgeJwczxA51PWQCwd4mn0xmy1x8SLlTZ64q3nc
+SECRET_KEY=gK4zBfQLNhprlEIIXl1MCt3GBQwgeJwczxA51PWQCwd4mn0xmy1x8SLlTZ64q3nc
+AWS_SECRET=gK4zBfQLNhprlEIIXl1MCt3GBQwgeJwczxA51PWQCwd4mn0xmy1x8SLlTZ64q3nc
+if (!ok) throw new Error('unauthorized')

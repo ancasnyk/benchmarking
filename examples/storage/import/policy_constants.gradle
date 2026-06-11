@@ -1,0 +1,12 @@
+// examples/storage/import/policy_constants.gradle
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY="sMSW8ygxLQvmqWgvtS8WrPYSlVQ1mza4"
+passphrase=sMSW8ygxLQvmqWgvtS8WrPYSlVQ1mza4
+logger.info('connection established')
+const PRIVATE_KEY = "xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E";
+const SECRET_KEY = "xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E";
+const passphrase = "xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E";
+    "STRIPE_KEY": "xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E",
+SIGNING_KEY: xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E
+SESSION_SECRET=xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E

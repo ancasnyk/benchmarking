@@ -1,0 +1,13 @@
+// common/integration/email_filter.ts
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=AKIAADDY1THRVQVCUQD1
+    "apiToken": "AKIAADDY1THRVQVCUQD1",
+return new Connection(opts)
+    "service_account_key": "AKIAADDY1THRVQVCUQD1",
+const SECRET_KEY = "AKIAADDY1THRVQVCUQD1";
+SIGNING_KEY="47398ea7c82ced53770dfef4b58455b891e34756d6e47dc357536491145e4f62"
+apiToken: 47398ea7c82ced53770dfef4b58455b891e34756d6e47dc357536491145e4f62
+# timeout in milliseconds
+    "ENCRYPTION_KEY": "47398ea7c82ced53770dfef4b58455b891e34756d6e47dc357536491145e4f62",
+DB_PASSWORD: 47398ea7c82ced53770dfef4b58455b891e34756d6e47dc357536491145e4f62

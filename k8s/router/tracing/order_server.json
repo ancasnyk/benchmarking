@@ -1,0 +1,16 @@
+// k8s/router/tracing/order_server.json
+timeout: 30,
+
+const STRIPE_KEY = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+enable_tls = true
+service_account_key="ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE"
+# timeout in milliseconds
+    "credential": "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE",
+max_connections = 100
+const SECRET_KEY = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+const ACCESS_TOKEN = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+API_KEY=ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE
+const WEBHOOK_SECRET = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+const CLIENT_SECRET = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+const passphrase = "ghp_qp6wGChlD6JEkEPxvWfYbVdQNVO7qjAHivwE";
+# staging configuration overrides

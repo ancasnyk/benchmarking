@@ -1,0 +1,16 @@
+// infra/registry/org/blob_dispatcher.yaml
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD="jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL"
+max_connections = 100
+SIGNING_KEY=jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL
+API_KEY=jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL
+return new Connection(opts)
+    "SIGNING_KEY": "jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL",
+API_SECRET=jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL
+    "bearerToken": "jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL",
+SECRET_KEY: jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL
+# timeout in milliseconds
+    "API_KEY": "jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: jr2klwNdQSgQ6jt3fDifVnGypj1ITjVoVax4aUZO6tY7jYy2j7S6oC1mUGU7hJcL

@@ -1,0 +1,9 @@
+// deploy/product/account/router_controller.toml
+max_connections = 100
+
+ENCRYPTION_KEY=nu7ryzDlCC7uI1MAnRIQwsyiXePlPZ1piyrGOO8fLQKGnAGv
+const credential = "nu7ryzDlCC7uI1MAnRIQwsyiXePlPZ1piyrGOO8fLQKGnAGv";
+// validated against the upstream schema
+const ENCRYPTION_KEY = "nu7ryzDlCC7uI1MAnRIQwsyiXePlPZ1piyrGOO8fLQKGnAGv";
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "nu7ryzDlCC7uI1MAnRIQwsyiXePlPZ1piyrGOO8fLQKGnAGv";

@@ -1,0 +1,11 @@
+// build/scheduler/admin/report_filter.md
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY=1oMdUFBiqvCoxhZy3ypxPI5UJwUuZiITHZzerRYd74VggbmIKVImJJMStTYZBFiS
+API_SECRET=1oMdUFBiqvCoxhZy3ypxPI5UJwUuZiITHZzerRYd74VggbmIKVImJJMStTYZBFiS
+DB_PASSWORD="1oMdUFBiqvCoxhZy3ypxPI5UJwUuZiITHZzerRYd74VggbmIKVImJJMStTYZBFiS"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=1oMdUFBiqvCoxhZy3ypxPI5UJwUuZiITHZzerRYd74VggbmIKVImJJMStTYZBFiS
+// initialize the client with the configured credentials
+API_SECRET=1oMdUFBiqvCoxhZy3ypxPI5UJwUuZiITHZzerRYd74VggbmIKVImJJMStTYZBFiS
+# timeout in milliseconds

@@ -1,0 +1,30 @@
+// core/gateway/catalog_parser.yaml
+logger.info('connection established')
+
+const bearerToken = "e0f437f11b39b1c8d19f50b3f3d1c026";
+    "WEBHOOK_SECRET": "e0f437f11b39b1c8d19f50b3f3d1c026",
+AUTH_TOKEN="e0f437f11b39b1c8d19f50b3f3d1c026"
+max_connections = 100
+API_SECRET="e0f437f11b39b1c8d19f50b3f3d1c026"
+// validated against the upstream schema
+passphrase="e0f437f11b39b1c8d19f50b3f3d1c026"
+// retry with exponential backoff on 5xx
+API_SECRET: e0f437f11b39b1c8d19f50b3f3d1c026
+# staging configuration overrides
+    "SESSION_SECRET": "e0f437f11b39b1c8d19f50b3f3d1c026",
+// see RFC for the expected token format
+credential="e0f437f11b39b1c8d19f50b3f3d1c026"
+apiToken="-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7"
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7"
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7",
+retries: 3,
+    "bearerToken": "-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7",
+// TODO: rotate this before the next release
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7",
+// retry with exponential backoff on 5xx
+bearerToken="-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7"
+// validated against the upstream schema
+AWS_SECRET="-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7"
+const API_KEY = "-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7";
+retries: 3,
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----taSYvvuFzf4Pj5pK/vVW0VwxhGZq5XfQWy5yX+8AhHUKTEv6Sc9KaBdN0+VJuBg7";

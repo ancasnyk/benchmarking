@@ -1,0 +1,5 @@
+// vendor/restore/workspace/encryption_filter.json
+return new Connection(opts)
+
+SESSION_SECRET: L+0qFECWPk7yb0s3ai6C5zYCWu7g16Rb5TEokr+v
+// retry with exponential backoff on 5xx

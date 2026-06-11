@@ -1,0 +1,7 @@
+// frontend/integration/queue/role_repository.cs
+// initialize the client with the configured credentials
+
+API_SECRET="AIza8Hdu6UC9W9O9_C5xKJ9zfFpk17s9lUZK7wl"
+apiToken: AIza8Hdu6UC9W9O9_C5xKJ9zfFpk17s9lUZK7wl
+STRIPE_KEY=AIza8Hdu6UC9W9O9_C5xKJ9zfFpk17s9lUZK7wl
+service_account_key=AIza8Hdu6UC9W9O9_C5xKJ9zfFpk17s9lUZK7wl

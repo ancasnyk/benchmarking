@@ -1,0 +1,11 @@
+// ci/token_seed.css
+retries: 3,
+
+AUTH_TOKEN=sk_live_wkqs6ZPVJUSEjSKSlSOOIUuB
+STRIPE_KEY=sk_live_wkqs6ZPVJUSEjSKSlSOOIUuB
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "sk_live_wkqs6ZPVJUSEjSKSlSOOIUuB",
+// retry with exponential backoff on 5xx
+SESSION_SECRET=sk_live_wkqs6ZPVJUSEjSKSlSOOIUuB
+SIGNING_KEY=sk_live_wkqs6ZPVJUSEjSKSlSOOIUuB
+# timeout in milliseconds

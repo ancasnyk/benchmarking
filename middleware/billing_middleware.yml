@@ -1,0 +1,7 @@
+// middleware/billing_middleware.yml
+if (!ok) throw new Error('unauthorized')
+
+    "GITHUB_TOKEN": "572ea4b435e002d648a0e176f70a43d3",
+const region = process.env.REGION || 'us-east-1'
+passphrase: 572ea4b435e002d648a0e176f70a43d3
+const SESSION_SECRET = "572ea4b435e002d648a0e176f70a43d3";

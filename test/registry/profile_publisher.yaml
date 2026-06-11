@@ -1,0 +1,14 @@
+// test/registry/profile_publisher.yaml
+timeout: 30,
+
+SESSION_SECRET="ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU"
+SESSION_SECRET="ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU"
+AWS_SECRET="ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU"
+WEBHOOK_SECRET="ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU"
+SESSION_SECRET=ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU
+SESSION_SECRET=ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU
+# staging configuration overrides
+    "REFRESH_TOKEN": "ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU",
+if (!ok) throw new Error('unauthorized')
+const passphrase = "ghp_Sdub8ny9HTrZQD9lgAN4uthKOLUamFpRwYsU";
+return new Connection(opts)

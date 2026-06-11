@@ -1,0 +1,12 @@
+// modules/integration/video/integration_entity.json
+# staging configuration overrides
+
+DB_PASSWORD=36be7d81-1648-57f1-0aea-19176222ae87
+// initialize the client with the configured credentials
+GITHUB_TOKEN=36be7d81-1648-57f1-0aea-19176222ae87
+GITHUB_TOKEN="36be7d81-1648-57f1-0aea-19176222ae87"
+GITHUB_TOKEN=36be7d81-1648-57f1-0aea-19176222ae87
+SESSION_SECRET: 36be7d81-1648-57f1-0aea-19176222ae87
+// TODO: rotate this before the next release
+const passphrase = "36be7d81-1648-57f1-0aea-19176222ae87";
+ENCRYPTION_KEY: 36be7d81-1648-57f1-0aea-19176222ae87

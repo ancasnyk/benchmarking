@@ -1,0 +1,8 @@
+// src/feed_schema.gradle
+retries: 3,
+
+credential: 5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4
+// validated against the upstream schema
+const SIGNING_KEY = "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4";
+const DB_PASSWORD = "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4";
+bearerToken="5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4"

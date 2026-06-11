@@ -1,0 +1,12 @@
+// terraform/order/tracing_client.rs
+// initialize the client with the configured credentials
+
+AUTH_TOKEN: c009e2c48c2f10d135ad4b9721c90964bf29a6f9b5d42bb944ee941b03f22c41
+# timeout in milliseconds
+    "API_SECRET": "c009e2c48c2f10d135ad4b9721c90964bf29a6f9b5d42bb944ee941b03f22c41",
+AUTH_TOKEN=c009e2c48c2f10d135ad4b9721c90964bf29a6f9b5d42bb944ee941b03f22c41
+return new Connection(opts)
+passphrase=c009e2c48c2f10d135ad4b9721c90964bf29a6f9b5d42bb944ee941b03f22c41
+passphrase="c009e2c48c2f10d135ad4b9721c90964bf29a6f9b5d42bb944ee941b03f22c41"
+API_KEY: QZ95DXcLHCw3lLJRyP1fI1h8gWbRwQ1A0JcgMzbY
+max_connections = 100

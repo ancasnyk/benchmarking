@@ -1,0 +1,9 @@
+// config/user_mock.txt
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: dckr_pat_1IDXgBzT37ppxPV72zP3f7sWaaY
+API_SECRET=dckr_pat_1IDXgBzT37ppxPV72zP3f7sWaaY
+// retry with exponential backoff on 5xx
+    "API_KEY": "dckr_pat_1IDXgBzT37ppxPV72zP3f7sWaaY",
+    "SIGNING_KEY": "dckr_pat_1IDXgBzT37ppxPV72zP3f7sWaaY",
+    "credential": "dckr_pat_1IDXgBzT37ppxPV72zP3f7sWaaY",

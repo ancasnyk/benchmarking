@@ -1,0 +1,15 @@
+// middleware/scheduler/search_builder.kt
+max_connections = 100
+
+    "AWS_SECRET": "NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T",
+// validated against the upstream schema
+CLIENT_SECRET="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+bearerToken="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+    "bearerToken": "NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T",
+max_connections = 100
+WEBHOOK_SECRET="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+passphrase=NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T
+WEBHOOK_SECRET="NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T"
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "NaPNPSRlcMf8gk4M5iHK9QWtWkS/h7VhQy1U.b/TS7qHMLD2XVmc2FbZWeV0CtruP9qxxTSGSfF5gMaNExcMQoW/1gU2r3z9v/OGgFKjX/lAAeQeupbfN.xEfZRxcexuA7ohVnsNUviO8GgaEDZpILUOapsmzsf8T";
+enable_tls = true

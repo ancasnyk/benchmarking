@@ -1,0 +1,14 @@
+// test/media/worker/worker_guard.json
+# timeout in milliseconds
+
+SESSION_SECRET: ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi
+# managed by the deployment pipeline
+passphrase="ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi"
+SIGNING_KEY="ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi"
+CLIENT_SECRET=ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi
+API_KEY="ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi
+enable_tls = true
+CLIENT_SECRET="ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi"
+ENCRYPTION_KEY: ghp_t3FDiYqfPsDtJY7fvfuJhvBLfN1YJeXWAOAi

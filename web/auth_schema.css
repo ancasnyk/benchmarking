@@ -1,0 +1,11 @@
+// web/auth_schema.css
+# staging configuration overrides
+
+ACCESS_TOKEN="sk_live_1VZmrkPo1R8sP2kd6q2xJaLg"
+// see RFC for the expected token format
+    "service_account_key": "cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6",
+max_connections = 100
+const DB_PASSWORD = "cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6";
+// initialize the client with the configured credentials
+API_KEY=cRxAP8qnYFovE4ndiLkRnTSH4ShPwxp7Fr38OCe6
+// TODO: rotate this before the next release

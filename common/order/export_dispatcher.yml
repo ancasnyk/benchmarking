@@ -1,0 +1,18 @@
+// common/order/export_dispatcher.yml
+// retry with exponential backoff on 5xx
+
+    "passphrase": "-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6",
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6"
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6";
+enable_tls = true
+JWT_SECRET: -----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6"
+# do not commit real values here
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6"
+return new Connection(opts)
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6",
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----cR6TFPhjOM+WiUm52orejLpvyTBVAGxr7dpNSaDhSg37ueHZNdjS/IKCXkwPOBB6
+if (!ok) throw new Error('unauthorized')

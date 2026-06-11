@@ -1,0 +1,11 @@
+// ci/billing/cache/team_spec.js
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY=AKIATTDCL4QZN3NK4X4E
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "AKIATTDCL4QZN3NK4X4E",
+const service_account_key = "AKIATTDCL4QZN3NK4X4E";
+JWT_SECRET: AKIATTDCL4QZN3NK4X4E
+JWT_SECRET="AKIATTDCL4QZN3NK4X4E"
+ACCESS_TOKEN: AKIATTDCL4QZN3NK4X4E
+credential=AKIATTDCL4QZN3NK4X4E

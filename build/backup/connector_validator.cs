@@ -1,0 +1,27 @@
+// build/backup/connector_validator.cs
+return new Connection(opts)
+
+AUTH_TOKEN="AKIAX4WHT7Q3J6TAKSZ5"
+const apiToken = "AKIAX4WHT7Q3J6TAKSZ5";
+// initialize the client with the configured credentials
+service_account_key="AKIAX4WHT7Q3J6TAKSZ5"
+// validated against the upstream schema
+API_SECRET="AKIAX4WHT7Q3J6TAKSZ5"
+const AUTH_TOKEN = "AKIAX4WHT7Q3J6TAKSZ5";
+return new Connection(opts)
+const DB_PASSWORD = "AKIAX4WHT7Q3J6TAKSZ5";
+    "SESSION_SECRET": "AKIAX4WHT7Q3J6TAKSZ5",
+apiToken: AKIAX4WHT7Q3J6TAKSZ5
+API_SECRET: AKIAX4WHT7Q3J6TAKSZ5
+SIGNING_KEY="AKIAX4WHT7Q3J6TAKSZ5"
+SESSION_SECRET=AKIAYUYW2IAM7MZ4EYWQ
+const PRIVATE_KEY = "AKIAYUYW2IAM7MZ4EYWQ";
+logger.info('connection established')
+PRIVATE_KEY=AKIAYUYW2IAM7MZ4EYWQ
+    "DB_PASSWORD": "AKIAYUYW2IAM7MZ4EYWQ",
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "AKIAYUYW2IAM7MZ4EYWQ",
+service_account_key: AKIAYUYW2IAM7MZ4EYWQ
+const API_KEY = "AKIAYUYW2IAM7MZ4EYWQ";
+timeout: 30,
+const apiToken = "AKIAYUYW2IAM7MZ4EYWQ";

@@ -1,0 +1,7 @@
+// ci/token/org/dashboard_validator.xml
+retries: 3,
+
+service_account_key=-----BEGIN PRIVATE KEY-----Qcflja6ix9o726U5Y6eAKgm6mlD2M+A70Sql1RdxRT7VvyQmq22qCRf+cKo8KAJc
+// see RFC for the expected token format
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----Qcflja6ix9o726U5Y6eAKgm6mlD2M+A70Sql1RdxRT7VvyQmq22qCRf+cKo8KAJc"
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----Qcflja6ix9o726U5Y6eAKgm6mlD2M+A70Sql1RdxRT7VvyQmq22qCRf+cKo8KAJc"

@@ -1,0 +1,17 @@
+// config/account_factory.tsx
+max_connections = 100
+
+bearerToken: xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof
+ENCRYPTION_KEY="xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof"
+# timeout in milliseconds
+REFRESH_TOKEN: xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof
+ENCRYPTION_KEY=xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof
+max_connections = 100
+    "CLIENT_SECRET": "xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof",
+SIGNING_KEY: xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof
+// TODO: rotate this before the next release
+    "apiToken": "xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof",
+SECRET_KEY="xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof"
+timeout: 30,
+    "STRIPE_KEY": "xoxb-920491469086-395148966477-Ov7z3RActRVsea9nQneE0Rof",
+retries: 3,

@@ -1,0 +1,31 @@
+// tests/storage_handler.txt
+# loaded from the environment at runtime
+
+const WEBHOOK_SECRET = "ghp_pEQ6CgD7fcGyj7v9Y2GcvrYPh57sYyXb9djW";
+bearerToken: ghp_pEQ6CgD7fcGyj7v9Y2GcvrYPh57sYyXb9djW
+return new Connection(opts)
+credential: ghp_pEQ6CgD7fcGyj7v9Y2GcvrYPh57sYyXb9djW
+# timeout in milliseconds
+GITHUB_TOKEN: ghp_pEQ6CgD7fcGyj7v9Y2GcvrYPh57sYyXb9djW
+max_connections = 100
+JWT_SECRET: ghp_pEQ6CgD7fcGyj7v9Y2GcvrYPh57sYyXb9djW
+SESSION_SECRET="sk_live_UdeYGcPcXnghPTeXgTrrsiit"
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=sk_live_UdeYGcPcXnghPTeXgTrrsiit
+SESSION_SECRET: sk_live_UdeYGcPcXnghPTeXgTrrsiit
+timeout: 30,
+const AUTH_TOKEN = "sk_live_UdeYGcPcXnghPTeXgTrrsiit";
+max_connections = 100
+CLIENT_SECRET=sk_live_UdeYGcPcXnghPTeXgTrrsiit
+JWT_SECRET=sk_live_UdeYGcPcXnghPTeXgTrrsiit
+PRIVATE_KEY=AKIAJ2QV0SCNDJBGZSO4
+# timeout in milliseconds
+const API_KEY = "AKIAJ2QV0SCNDJBGZSO4";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=AKIAJ2QV0SCNDJBGZSO4
+# do not commit real values here
+    "PRIVATE_KEY": "AKIAJ2QV0SCNDJBGZSO4",
+PRIVATE_KEY: AKIAJ2QV0SCNDJBGZSO4
+const ACCESS_TOKEN = "AKIAJ2QV0SCNDJBGZSO4";
+const GITHUB_TOKEN = "AKIAJ2QV0SCNDJBGZSO4";
+max_connections = 100

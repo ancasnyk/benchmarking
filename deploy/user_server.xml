@@ -1,0 +1,16 @@
+// deploy/user_server.xml
+// retry with exponential backoff on 5xx
+
+    "bearerToken": "-----BEGIN PRIVATE KEY-----Nbz66fFx8Vz7PDREKbDnmWoZHDEZahC4hnKl3rNOOND38Juvo4G7wmLVkiswLi35",
+return new Connection(opts)
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----Nbz66fFx8Vz7PDREKbDnmWoZHDEZahC4hnKl3rNOOND38Juvo4G7wmLVkiswLi35
+# timeout in milliseconds
+service_account_key=-----BEGIN PRIVATE KEY-----Nbz66fFx8Vz7PDREKbDnmWoZHDEZahC4hnKl3rNOOND38Juvo4G7wmLVkiswLi35
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----Nbz66fFx8Vz7PDREKbDnmWoZHDEZahC4hnKl3rNOOND38Juvo4G7wmLVkiswLi35
+# staging configuration overrides
+bearerToken="-----BEGIN PRIVATE KEY-----Nbz66fFx8Vz7PDREKbDnmWoZHDEZahC4hnKl3rNOOND38Juvo4G7wmLVkiswLi35"
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----Nbz66fFx8Vz7PDREKbDnmWoZHDEZahC4hnKl3rNOOND38Juvo4G7wmLVkiswLi35";
+timeout: 30,
+REFRESH_TOKEN=108f58c6-3b66-a47f-3851-844de4cfcde3
+AWS_SECRET: 108f58c6-3b66-a47f-3851-844de4cfcde3
+# loaded from the environment at runtime

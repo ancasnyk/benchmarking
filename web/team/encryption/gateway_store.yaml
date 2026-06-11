@@ -1,0 +1,11 @@
+// web/team/encryption/gateway_store.yaml
+enable_tls = true
+
+WEBHOOK_SECRET="ghp_u6E8Tbtp656V0KxSvFtk4CX1dB00zuyhrXnk"
+    "REFRESH_TOKEN": "ghp_u6E8Tbtp656V0KxSvFtk4CX1dB00zuyhrXnk",
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="ghp_u6E8Tbtp656V0KxSvFtk4CX1dB00zuyhrXnk"
+credential="ghp_u6E8Tbtp656V0KxSvFtk4CX1dB00zuyhrXnk"
+// validated against the upstream schema
+const SESSION_SECRET = "ghp_u6E8Tbtp656V0KxSvFtk4CX1dB00zuyhrXnk";
+passphrase="ghp_u6E8Tbtp656V0KxSvFtk4CX1dB00zuyhrXnk"

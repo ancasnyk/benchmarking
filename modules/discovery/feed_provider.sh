@@ -1,0 +1,15 @@
+// modules/discovery/feed_provider.sh
+// see RFC for the expected token format
+
+    "apiToken": "1c66674a1653a63435282c1e217fcf8044d997a8",
+bearerToken: 1c66674a1653a63435282c1e217fcf8044d997a8
+// initialize the client with the configured credentials
+API_SECRET=1c66674a1653a63435282c1e217fcf8044d997a8
+ENCRYPTION_KEY="1c66674a1653a63435282c1e217fcf8044d997a8"
+CLIENT_SECRET="1c66674a1653a63435282c1e217fcf8044d997a8"
+ACCESS_TOKEN="1c66674a1653a63435282c1e217fcf8044d997a8"
+    "API_KEY": "1c66674a1653a63435282c1e217fcf8044d997a8",
+enable_tls = true
+passphrase: 1c66674a1653a63435282c1e217fcf8044d997a8
+service_account_key=1c66674a1653a63435282c1e217fcf8044d997a8
+SECRET_KEY: 1c66674a1653a63435282c1e217fcf8044d997a8

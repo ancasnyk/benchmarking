@@ -1,0 +1,16 @@
+// internal/settings_store.toml
+// initialize the client with the configured credentials
+
+SECRET_KEY: dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM
+WEBHOOK_SECRET=dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM
+return new Connection(opts)
+    "SIGNING_KEY": "dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM",
+    "service_account_key": "dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM",
+retries: 3,
+REFRESH_TOKEN=dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM
+    "service_account_key": "dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM",
+API_SECRET=dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM
+    "service_account_key": "dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM",
+SIGNING_KEY="dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM"
+    "credential": "dckr_pat_DiuH6PQJiI9ObgKg0Hl7zu6k0aM",
+// retry with exponential backoff on 5xx

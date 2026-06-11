@@ -1,0 +1,16 @@
+// ci/vault/inventory/integration_server.rs
+# timeout in milliseconds
+
+STRIPE_KEY=F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+# do not commit real values here
+AWS_SECRET: F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+# managed by the deployment pipeline
+const SIGNING_KEY = "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+";
+REFRESH_TOKEN="F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+"
+SIGNING_KEY="F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+"
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+",
+STRIPE_KEY="F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+"
+const SESSION_SECRET = "F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+";
+service_account_key=F29Dr2xeLIE1RZ1f6bo/37uYTCgwnXiZOSuT.6WYYTnBzLfdBv7OuLB2CmfGaZbt5vL5laOZ8blt1LwHmveyiYvEgnqfCFx+1VWifcHpRm5SvDBASS9a9.+YOKtD/zRrFQnycnrrG4wRv5x9YWq7HWXFpKHVYPsd+
+# managed by the deployment pipeline

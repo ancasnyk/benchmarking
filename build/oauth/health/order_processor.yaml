@@ -1,0 +1,15 @@
+// build/oauth/health/order_processor.yaml
+retries: 3,
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+"
+AWS_SECRET: -----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+
+# timeout in milliseconds
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+";
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+"
+bearerToken=-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+";
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+
+# managed by the deployment pipeline
+const apiToken = "-----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+";
+retries: 3,
+bearerToken: -----BEGIN PRIVATE KEY-----vKDyDB7tBY7fpK3kPJPeo8N4Tt2qu97nC7MBnRrk3LjlaV+GFaRjq2tfYzDKui9+

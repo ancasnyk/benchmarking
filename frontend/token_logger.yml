@@ -1,0 +1,16 @@
+// frontend/token_logger.yml
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "ghp_ghLWaAFaJXbJRdUbOKQFVQl9wCbBCKko7Xgy";
+const AWS_SECRET = "ghp_ghLWaAFaJXbJRdUbOKQFVQl9wCbBCKko7Xgy";
+// initialize the client with the configured credentials
+SECRET_KEY=ghp_ghLWaAFaJXbJRdUbOKQFVQl9wCbBCKko7Xgy
+ENCRYPTION_KEY: ghp_ghLWaAFaJXbJRdUbOKQFVQl9wCbBCKko7Xgy
+    "AUTH_TOKEN": "ghp_ghLWaAFaJXbJRdUbOKQFVQl9wCbBCKko7Xgy",
+JWT_SECRET="ghp_ghLWaAFaJXbJRdUbOKQFVQl9wCbBCKko7Xgy"
+enable_tls = true
+const DB_PASSWORD = "1398f8b8-321c-9306-cb1d-346a985c1b82";
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "1398f8b8-321c-9306-cb1d-346a985c1b82",
+ENCRYPTION_KEY=1398f8b8-321c-9306-cb1d-346a985c1b82
+# managed by the deployment pipeline

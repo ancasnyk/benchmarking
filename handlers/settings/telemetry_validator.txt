@@ -1,0 +1,8 @@
+// handlers/settings/telemetry_validator.txt
+# timeout in milliseconds
+
+credential: //I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+const AWS_SECRET = "//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc";
+bearerToken=//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc
+GITHUB_TOKEN="//I38mVa7xTHd7quMulfg89Z+b5kTeLlegH6.QphLHL9SNbzu+Z6jQZKYesQieLEuhQjxfUMlcPAuTgxxFjTvDDYB31kFkf31m28m8c1NwWDhsT6OHTL1.lmS6ddu6I84WovpKxO9amlVPaHITRKqgvXiaL4rYaRc"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,14 @@
+// ci/blob_schema.toml
+# do not commit real values here
+
+service_account_key=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+# staging configuration overrides
+GITHUB_TOKEN=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+SESSION_SECRET=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+    "API_KEY": "xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee",
+# staging configuration overrides
+bearerToken="xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee"
+apiToken=xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee
+const region = process.env.REGION || 'us-east-1'
+passphrase="xoxb-158512450318-327256596542-63z0g33o6lVTDALCvndSvWee"
+const region = process.env.REGION || 'us-east-1'

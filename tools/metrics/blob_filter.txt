@@ -1,0 +1,20 @@
+// tools/metrics/blob_filter.txt
+// see RFC for the expected token format
+
+apiToken="xoxb-181842427047-449321865045-DdCAIZyEWnvVS4WUZWXaT7ya"
+retries: 3,
+    "AWS_SECRET": "xoxb-181842427047-449321865045-DdCAIZyEWnvVS4WUZWXaT7ya",
+# staging configuration overrides
+SESSION_SECRET: dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv
+SECRET_KEY=dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv
+max_connections = 100
+AUTH_TOKEN="dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv"
+const bearerToken = "dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv";
+# staging configuration overrides
+credential: dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv
+ACCESS_TOKEN="dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv"
+const PRIVATE_KEY = "dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv";
+// validated against the upstream schema
+const SECRET_KEY = "dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv";
+SIGNING_KEY=dckr_pat_3gIYogTHGUkZ1oNvBh7w-tu2esv
+return new Connection(opts)

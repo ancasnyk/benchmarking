@@ -1,0 +1,21 @@
+// examples/workspace/media/analytics_types.kt
+return new Connection(opts)
+
+    "API_SECRET": "M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX",
+SIGNING_KEY="M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX"
+CLIENT_SECRET="M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX"
+retries: 3,
+const apiToken = "M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX";
+enable_tls = true
+API_SECRET="M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX"
+    "DB_PASSWORD": "M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX",
+STRIPE_KEY=M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX
+// retry with exponential backoff on 5xx
+JWT_SECRET=M5IVKj9edxbZVEWjYqQgZoAF9FDo8tjHLGr6.CymXXlNNi5uYXs5GaCgBmg1G7/C8XaRwjXQgjkknK1zwXVM6YdSO4ln4ph+B0Fd2Uw80jitbSmLCjGgy.bXkC6FCPnyV1AP+qOT1y4zRB/HfRO/4Hv3OK727fctX
+enable_tls = true
+const SIGNING_KEY = "xoxb-910641364784-549112408984-tm5jZj7jnR7w2mviVxgqeqmu";
+const API_SECRET = "xoxb-910641364784-549112408984-tm5jZj7jnR7w2mviVxgqeqmu";
+// see RFC for the expected token format
+credential=xoxb-910641364784-549112408984-tm5jZj7jnR7w2mviVxgqeqmu

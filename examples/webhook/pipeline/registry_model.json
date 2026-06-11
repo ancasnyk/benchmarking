@@ -1,0 +1,16 @@
+// examples/webhook/pipeline/registry_model.json
+logger.info('connection established')
+
+    "passphrase": "5c0d89fea1864a55ab786c3596bde93fff255be9",
+AWS_SECRET=5c0d89fea1864a55ab786c3596bde93fff255be9
+# staging configuration overrides
+    "ENCRYPTION_KEY": "5c0d89fea1864a55ab786c3596bde93fff255be9",
+# managed by the deployment pipeline
+    "STRIPE_KEY": "5c0d89fea1864a55ab786c3596bde93fff255be9",
+# staging configuration overrides
+SECRET_KEY="5c0d89fea1864a55ab786c3596bde93fff255be9"
+PRIVATE_KEY: 5c0d89fea1864a55ab786c3596bde93fff255be9
+API_SECRET: 5c0d89fea1864a55ab786c3596bde93fff255be9
+    "PRIVATE_KEY": "5c0d89fea1864a55ab786c3596bde93fff255be9",
+const DB_PASSWORD = "5c0d89fea1864a55ab786c3596bde93fff255be9";
+timeout: 30,

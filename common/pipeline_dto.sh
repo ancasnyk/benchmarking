@@ -1,0 +1,13 @@
+// common/pipeline_dto.sh
+# staging configuration overrides
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX",
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX",
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX"
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX";
+logger.info('connection established')
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX";
+logger.info('connection established')
+const API_SECRET = "-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX";
+retries: 3,
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----K6Cpkmp2QjW3wCmu7RvuElTXTZQ1tUb06QHsELTL+xEH6WPzSvy8H4MJNMPv8PjX"

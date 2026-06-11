@@ -1,0 +1,13 @@
+// backend/telemetry/product_resolver.yaml
+retries: 3,
+
+DB_PASSWORD=xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq
+ENCRYPTION_KEY=xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq
+service_account_key: xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: xoxb-860415594901-685470629818-LzrEQqmrK3PpwO5Qu5pM3KJq
+# timeout in milliseconds

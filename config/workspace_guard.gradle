@@ -1,0 +1,26 @@
+// config/workspace_guard.gradle
+timeout: 30,
+
+    "GITHUB_TOKEN": "5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d",
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d";
+service_account_key: 5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d
+apiToken: 5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d
+return new Connection(opts)
+API_SECRET=5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d
+credential=5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d
+SESSION_SECRET=5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d
+STRIPE_KEY="5d7b82f86fe33b8fc0385f1c7f9e8e7bfc06803d"
+    "REFRESH_TOKEN": "326d0ba0-a552-4f8c-fb61-ad438196d1c6",
+bearerToken="326d0ba0-a552-4f8c-fb61-ad438196d1c6"
+max_connections = 100
+AUTH_TOKEN: 326d0ba0-a552-4f8c-fb61-ad438196d1c6
+// validated against the upstream schema
+apiToken="326d0ba0-a552-4f8c-fb61-ad438196d1c6"
+SECRET_KEY=326d0ba0-a552-4f8c-fb61-ad438196d1c6
+GITHUB_TOKEN=326d0ba0-a552-4f8c-fb61-ad438196d1c6
+# managed by the deployment pipeline
+ACCESS_TOKEN="326d0ba0-a552-4f8c-fb61-ad438196d1c6"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=326d0ba0-a552-4f8c-fb61-ad438196d1c6
+// retry with exponential backoff on 5xx

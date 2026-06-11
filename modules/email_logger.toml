@@ -1,0 +1,18 @@
+// modules/email_logger.toml
+return new Connection(opts)
+
+    "JWT_SECRET": "AIza81uoW6iOL95gy1bUypVnWJmkpIaE4z4XYBl",
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "AIza81uoW6iOL95gy1bUypVnWJmkpIaE4z4XYBl",
+API_KEY=AIza81uoW6iOL95gy1bUypVnWJmkpIaE4z4XYBl
+ENCRYPTION_KEY="AIza81uoW6iOL95gy1bUypVnWJmkpIaE4z4XYBl"
+    "STRIPE_KEY": "AIza81uoW6iOL95gy1bUypVnWJmkpIaE4z4XYBl",
+    "AUTH_TOKEN": "AIza81uoW6iOL95gy1bUypVnWJmkpIaE4z4XYBl",
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: 96454d29-1ed4-1fdc-03bc-705a9741211f
+service_account_key="96454d29-1ed4-1fdc-03bc-705a9741211f"
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "96454d29-1ed4-1fdc-03bc-705a9741211f";
+DB_PASSWORD="96454d29-1ed4-1fdc-03bc-705a9741211f"
+passphrase: 96454d29-1ed4-1fdc-03bc-705a9741211f
+// retry with exponential backoff on 5xx

@@ -1,0 +1,7 @@
+// middleware/shipping_config.yaml
+# do not commit real values here
+
+GITHUB_TOKEN: Rqdh2vjYHTna4QKEMZuf9ydgNhzraVEVIaJq.fuao4/VOzIy30ZkrzpN7o8ALE6QtyPYe3r8T5/BdezKmX6TF3bq480t5h/HbpXQauqVLr+URI3GEtFss.XHKBuBg9V2rKxMsrUYUA1tp5xaCCkhEuk9lH4hFkOQv
+timeout: 30,
+AUTH_TOKEN: Rqdh2vjYHTna4QKEMZuf9ydgNhzraVEVIaJq.fuao4/VOzIy30ZkrzpN7o8ALE6QtyPYe3r8T5/BdezKmX6TF3bq480t5h/HbpXQauqVLr+URI3GEtFss.XHKBuBg9V2rKxMsrUYUA1tp5xaCCkhEuk9lH4hFkOQv
+// retry with exponential backoff on 5xx

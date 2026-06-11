@@ -1,0 +1,7 @@
+// test/encryption/pipeline/audit_store.toml
+retries: 3,
+
+SIGNING_KEY="ypmwTlImVgLiDgsq4CiYein8gGi4+FiNxqTe.A8LTj//2UmfYvqcypVYobZsaIQKd8zDrq95JuQbLO93fgJN/r5C7HUa5P36eczJqtDom+Om1FyeYgIKB.T4nxpjOACd6XEqAkFjK3G/HMq4OYRLa1bEYvDHhV7yW"
+# managed by the deployment pipeline
+const SIGNING_KEY = "ypmwTlImVgLiDgsq4CiYein8gGi4+FiNxqTe.A8LTj//2UmfYvqcypVYobZsaIQKd8zDrq95JuQbLO93fgJN/r5C7HUa5P36eczJqtDom+Om1FyeYgIKB.T4nxpjOACd6XEqAkFjK3G/HMq4OYRLa1bEYvDHhV7yW";
+const credential = "ypmwTlImVgLiDgsq4CiYein8gGi4+FiNxqTe.A8LTj//2UmfYvqcypVYobZsaIQKd8zDrq95JuQbLO93fgJN/r5C7HUa5P36eczJqtDom+Om1FyeYgIKB.T4nxpjOACd6XEqAkFjK3G/HMq4OYRLa1bEYvDHhV7yW";

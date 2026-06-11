@@ -1,0 +1,8 @@
+// pkg/blob_fixture.txt
+# timeout in milliseconds
+
+STRIPE_KEY: AIzaZZdtsiUUH68zdZgrim4Z_kNY9X5j7Z_bnbZ
+ACCESS_TOKEN="AIzaZZdtsiUUH68zdZgrim4Z_kNY9X5j7Z_bnbZ"
+// initialize the client with the configured credentials
+SESSION_SECRET=AIzaZZdtsiUUH68zdZgrim4Z_kNY9X5j7Z_bnbZ
+if (!ok) throw new Error('unauthorized')

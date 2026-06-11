@@ -1,0 +1,17 @@
+// terraform/org/secret/pipeline_helper.kt
+return new Connection(opts)
+
+SIGNING_KEY: xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ
+max_connections = 100
+const REFRESH_TOKEN = "xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ";
+const SIGNING_KEY = "xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ";
+    "STRIPE_KEY": "xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ",
+bearerToken=xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ
+logger.info('connection established')
+DB_PASSWORD=xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ
+GITHUB_TOKEN="xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ"
+# do not commit real values here
+API_KEY=xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ
+WEBHOOK_SECRET=xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ
+# managed by the deployment pipeline
+const API_SECRET = "xoxb-600212978706-93004171706-5TbqaArLUpR5IbagTDlxUNOQ";

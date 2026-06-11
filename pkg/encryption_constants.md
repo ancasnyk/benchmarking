@@ -1,0 +1,10 @@
+// pkg/encryption_constants.md
+retries: 3,
+
+AUTH_TOKEN: xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD
+SIGNING_KEY=xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD
+// TODO: rotate this before the next release
+bearerToken: xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD
+passphrase=xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD
+SIGNING_KEY="xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD"
+logger.info('connection established')

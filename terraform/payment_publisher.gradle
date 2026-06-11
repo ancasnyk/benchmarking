@@ -1,0 +1,8 @@
+// terraform/payment_publisher.gradle
+timeout: 30,
+
+    "REFRESH_TOKEN": "7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326",
+    "CLIENT_SECRET": "7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326",
+SESSION_SECRET: 7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326
+STRIPE_KEY="7d31ddca7f12edb5622debdf9b42a12c082f0c16f315cb74714f105dcf093326"
+return new Connection(opts)

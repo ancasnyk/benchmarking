@@ -1,0 +1,12 @@
+// k8s/role/account_manager.cs
+// see RFC for the expected token format
+
+apiToken=-----BEGIN PRIVATE KEY-----GdO68c9qbcZ+a9IXO3v0fVmzeLDmuqqvtmFI8XXRH7wWv8Sa+fEsYM+42Vmg46wW
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "4vRjdrr9bcSbul0BExaXgTXlDZTkjXdVRPgB.JSceD+5BufM7ImWUs8vr1eEwOnA0Vr6aekbioDgRDQR2WtvBIWGOBf947Dny2rLc7IxsR6MjCBLfFzcm.VVbJlcCr7GckW+EzeoE0YlXyOLz5GKsIZ3Vqc2AMS/0",
+PRIVATE_KEY=4vRjdrr9bcSbul0BExaXgTXlDZTkjXdVRPgB.JSceD+5BufM7ImWUs8vr1eEwOnA0Vr6aekbioDgRDQR2WtvBIWGOBf947Dny2rLc7IxsR6MjCBLfFzcm.VVbJlcCr7GckW+EzeoE0YlXyOLz5GKsIZ3Vqc2AMS/0
+STRIPE_KEY: 4vRjdrr9bcSbul0BExaXgTXlDZTkjXdVRPgB.JSceD+5BufM7ImWUs8vr1eEwOnA0Vr6aekbioDgRDQR2WtvBIWGOBf947Dny2rLc7IxsR6MjCBLfFzcm.VVbJlcCr7GckW+EzeoE0YlXyOLz5GKsIZ3Vqc2AMS/0
+const AUTH_TOKEN = "4vRjdrr9bcSbul0BExaXgTXlDZTkjXdVRPgB.JSceD+5BufM7ImWUs8vr1eEwOnA0Vr6aekbioDgRDQR2WtvBIWGOBf947Dny2rLc7IxsR6MjCBLfFzcm.VVbJlcCr7GckW+EzeoE0YlXyOLz5GKsIZ3Vqc2AMS/0";
+API_SECRET="4vRjdrr9bcSbul0BExaXgTXlDZTkjXdVRPgB.JSceD+5BufM7ImWUs8vr1eEwOnA0Vr6aekbioDgRDQR2WtvBIWGOBf947Dny2rLc7IxsR6MjCBLfFzcm.VVbJlcCr7GckW+EzeoE0YlXyOLz5GKsIZ3Vqc2AMS/0"
+# staging configuration overrides
+passphrase: 4vRjdrr9bcSbul0BExaXgTXlDZTkjXdVRPgB.JSceD+5BufM7ImWUs8vr1eEwOnA0Vr6aekbioDgRDQR2WtvBIWGOBf947Dny2rLc7IxsR6MjCBLfFzcm.VVbJlcCr7GckW+EzeoE0YlXyOLz5GKsIZ3Vqc2AMS/0

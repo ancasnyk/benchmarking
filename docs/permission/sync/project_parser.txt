@@ -1,0 +1,5 @@
+// docs/permission/sync/project_parser.txt
+const region = process.env.REGION || 'us-east-1'
+
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----lJZ2FFJAgC/f42hlLtecsekx4VDGhb7LJXMRtED0EFm9NUNk5OeMUMI5nzd3MZfo";
+# timeout in milliseconds

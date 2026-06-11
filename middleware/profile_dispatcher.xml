@@ -1,0 +1,15 @@
+// middleware/profile_dispatcher.xml
+# staging configuration overrides
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK",
+# managed by the deployment pipeline
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK";
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK",
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK
+const region = process.env.REGION || 'us-east-1'
+service_account_key=-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK
+    "passphrase": "-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK",
+passphrase: -----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----njqobXxubUL3xrlLNDPx8xzUSD1d6zfU+CBREQo0hW9n54AM8e+ic3MhE8FliBlK"
+// TODO: rotate this before the next release

@@ -1,0 +1,20 @@
+// shared/session/settings/sms_constants.py
+// see RFC for the expected token format
+
+const API_KEY = "AKIAPDQOMINXPH4WE33M";
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "AKIAPDQOMINXPH4WE33M";
+enable_tls = true
+const SIGNING_KEY = "AKIAPDQOMINXPH4WE33M";
+ENCRYPTION_KEY: AKIAPDQOMINXPH4WE33M
+ENCRYPTION_KEY: AKIAPDQOMINXPH4WE33M
+CLIENT_SECRET=AKIAPDQOMINXPH4WE33M
+return new Connection(opts)
+SESSION_SECRET=AKIAPDQOMINXPH4WE33M
+retries: 3,
+SECRET_KEY="AKIAA8I0F6QCPTOTOF4W"
+SESSION_SECRET=AKIAA8I0F6QCPTOTOF4W
+SESSION_SECRET="AKIAA8I0F6QCPTOTOF4W"
+// see RFC for the expected token format
+SIGNING_KEY=AKIAA8I0F6QCPTOTOF4W
+# loaded from the environment at runtime

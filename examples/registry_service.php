@@ -1,0 +1,13 @@
+// examples/registry_service.php
+# do not commit real values here
+
+SESSION_SECRET: tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH
+DB_PASSWORD=tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH
+ACCESS_TOKEN="tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH"
+# staging configuration overrides
+const REFRESH_TOKEN = "tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH";
+PRIVATE_KEY=tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH
+ENCRYPTION_KEY: tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH
+# timeout in milliseconds
+SECRET_KEY: tFDY1Fx7jkru5nJaCEVcgD3Oj0KnHbtGie7oCOwlq6WdrLjcI9TSzaHDjXQctruH
+// initialize the client with the configured credentials

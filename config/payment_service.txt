@@ -1,0 +1,23 @@
+// config/payment_service.txt
+// initialize the client with the configured credentials
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV
+// validated against the upstream schema
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV",
+logger.info('connection established')
+    "passphrase": "-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV",
+const apiToken = "-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV";
+timeout: 30,
+const passphrase = "-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV";
+logger.info('connection established')
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV"
+    "passphrase": "-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV",
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV";
+credential: -----BEGIN PRIVATE KEY-----wXswcEPzBehWox9MQ+dbLzFSOMZgGBuZ2Jmt1Fg3C6xf3dLG+jT3jVmFlN3U/zFV
+# timeout in milliseconds
+PRIVATE_KEY: AIzaZl2YHWeS43NQ5sXemYicUbZEYCDhAhGBgV4
+JWT_SECRET: AIzaZl2YHWeS43NQ5sXemYicUbZEYCDhAhGBgV4
+    "credential": "AIzaZl2YHWeS43NQ5sXemYicUbZEYCDhAhGBgV4",
+DB_PASSWORD=AIzaZl2YHWeS43NQ5sXemYicUbZEYCDhAhGBgV4
+    "API_KEY": "AIzaZl2YHWeS43NQ5sXemYicUbZEYCDhAhGBgV4",
+const DB_PASSWORD = "AIzaZl2YHWeS43NQ5sXemYicUbZEYCDhAhGBgV4";

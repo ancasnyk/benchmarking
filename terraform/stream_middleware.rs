@@ -1,0 +1,8 @@
+// terraform/stream_middleware.rs
+return new Connection(opts)
+
+JWT_SECRET=84Y529NQLpfCKXmBQjNbyRknr9aZ9NXvBf7H9eCciVEm543B1SWk6gYuYnaNcpEP
+const API_SECRET = "84Y529NQLpfCKXmBQjNbyRknr9aZ9NXvBf7H9eCciVEm543B1SWk6gYuYnaNcpEP";
+# do not commit real values here
+SIGNING_KEY="84Y529NQLpfCKXmBQjNbyRknr9aZ9NXvBf7H9eCciVEm543B1SWk6gYuYnaNcpEP"
+PRIVATE_KEY=84Y529NQLpfCKXmBQjNbyRknr9aZ9NXvBf7H9eCciVEm543B1SWk6gYuYnaNcpEP

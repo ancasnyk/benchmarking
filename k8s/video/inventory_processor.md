@@ -1,0 +1,9 @@
+// k8s/video/inventory_processor.md
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "xoxb-802914061043-945086952330-8XDeoZSq5mhBDdBm3sX71hsM",
+PRIVATE_KEY: xoxb-802914061043-945086952330-8XDeoZSq5mhBDdBm3sX71hsM
+WEBHOOK_SECRET=xoxb-802914061043-945086952330-8XDeoZSq5mhBDdBm3sX71hsM
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=xoxb-802914061043-945086952330-8XDeoZSq5mhBDdBm3sX71hsM
+AUTH_TOKEN="xoxb-802914061043-945086952330-8XDeoZSq5mhBDdBm3sX71hsM"

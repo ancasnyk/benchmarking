@@ -1,0 +1,15 @@
+// build/export/export_types.sh
+# do not commit real values here
+
+    "credential": "AKIAKD5SU75Y5HCLHBPL",
+WEBHOOK_SECRET="AKIAKD5SU75Y5HCLHBPL"
+enable_tls = true
+passphrase: AKIAKD5SU75Y5HCLHBPL
+SIGNING_KEY=AKIAKD5SU75Y5HCLHBPL
+timeout: 30,
+STRIPE_KEY: f46ea9e6889cbd6232416eea4e96f72a223f3d00857dfba5b0675f5b2a20e26d
+API_KEY="f46ea9e6889cbd6232416eea4e96f72a223f3d00857dfba5b0675f5b2a20e26d"
+# staging configuration overrides
+STRIPE_KEY="f46ea9e6889cbd6232416eea4e96f72a223f3d00857dfba5b0675f5b2a20e26d"
+AUTH_TOKEN="f46ea9e6889cbd6232416eea4e96f72a223f3d00857dfba5b0675f5b2a20e26d"
+bearerToken: f46ea9e6889cbd6232416eea4e96f72a223f3d00857dfba5b0675f5b2a20e26d

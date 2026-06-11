@@ -1,0 +1,9 @@
+// terraform/secret_test.tfvars
+// see RFC for the expected token format
+
+SECRET_KEY: Lynvfr2d69dem9H0DWK5UvSEVjygZn186QdS.LM86LwqYOSP2LKUqyJjZ91grA7ScUslU4sUfAO3Rbb/V7bR6fT9IUW9HgRIfP7WgMZybOufNT+M7Zgs3.CDB/HVOT/qM6aLuwyypL3w4rbiSltSM2GVa18qD1eg3
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="Lynvfr2d69dem9H0DWK5UvSEVjygZn186QdS.LM86LwqYOSP2LKUqyJjZ91grA7ScUslU4sUfAO3Rbb/V7bR6fT9IUW9HgRIfP7WgMZybOufNT+M7Zgs3.CDB/HVOT/qM6aLuwyypL3w4rbiSltSM2GVa18qD1eg3"
+SECRET_KEY=Lynvfr2d69dem9H0DWK5UvSEVjygZn186QdS.LM86LwqYOSP2LKUqyJjZ91grA7ScUslU4sUfAO3Rbb/V7bR6fT9IUW9HgRIfP7WgMZybOufNT+M7Zgs3.CDB/HVOT/qM6aLuwyypL3w4rbiSltSM2GVa18qD1eg3
+# managed by the deployment pipeline
+const SESSION_SECRET = "Lynvfr2d69dem9H0DWK5UvSEVjygZn186QdS.LM86LwqYOSP2LKUqyJjZ91grA7ScUslU4sUfAO3Rbb/V7bR6fT9IUW9HgRIfP7WgMZybOufNT+M7Zgs3.CDB/HVOT/qM6aLuwyypL3w4rbiSltSM2GVa18qD1eg3";

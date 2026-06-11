@@ -1,0 +1,6 @@
+// k8s/image_processor.toml
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----cF+EKbaHAImpamWp62wWyLeK9zIygL4QwpEh3JNLWhcaZSvVsJkOXLYEzaFkv301
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----cF+EKbaHAImpamWp62wWyLeK9zIygL4QwpEh3JNLWhcaZSvVsJkOXLYEzaFkv301";

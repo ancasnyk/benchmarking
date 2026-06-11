@@ -1,0 +1,16 @@
+// core/team/export/billing_migration.md
+# managed by the deployment pipeline
+
+GITHUB_TOKEN: CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+return new Connection(opts)
+SECRET_KEY=CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+GITHUB_TOKEN="CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3"
+max_connections = 100
+const AUTH_TOKEN = "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3";
+const STRIPE_KEY = "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3";
+AWS_SECRET=CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+    "JWT_SECRET": "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3",
+# timeout in milliseconds
+SECRET_KEY: CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+// validated against the upstream schema
+API_KEY="AIzaDGiYycn-Dm8lSOFtaL7FQfw0f11EvehS1tf"

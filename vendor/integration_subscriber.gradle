@@ -1,0 +1,12 @@
+// vendor/integration_subscriber.gradle
+retries: 3,
+
+SECRET_KEY=AIzaNuNfUK3a9crsP1-bD-SmvkWaT-9XLyQTnZc
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=AIzaNuNfUK3a9crsP1-bD-SmvkWaT-9XLyQTnZc
+credential=AIzaNuNfUK3a9crsP1-bD-SmvkWaT-9XLyQTnZc
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "AIzaNuNfUK3a9crsP1-bD-SmvkWaT-9XLyQTnZc",
+logger.info('connection established')
+const service_account_key = "AIzaNuNfUK3a9crsP1-bD-SmvkWaT-9XLyQTnZc";
+GITHUB_TOKEN=AIzaNuNfUK3a9crsP1-bD-SmvkWaT-9XLyQTnZc

@@ -1,0 +1,12 @@
+// pkg/user_entity.css
+enable_tls = true
+
+const credential = "AIzaer6eQyJiM-ULd6WlKRxoogC9D7VeZSXtKEn";
+logger.info('connection established')
+ACCESS_TOKEN=AIzaer6eQyJiM-ULd6WlKRxoogC9D7VeZSXtKEn
+SIGNING_KEY: AIzaer6eQyJiM-ULd6WlKRxoogC9D7VeZSXtKEn
+// see RFC for the expected token format
+REFRESH_TOKEN: AIzaer6eQyJiM-ULd6WlKRxoogC9D7VeZSXtKEn
+STRIPE_KEY=AIzaer6eQyJiM-ULd6WlKRxoogC9D7VeZSXtKEn
+DB_PASSWORD: AIzaer6eQyJiM-ULd6WlKRxoogC9D7VeZSXtKEn
+return new Connection(opts)

@@ -1,0 +1,11 @@
+// test/webhook/account_middleware.txt
+if (!ok) throw new Error('unauthorized')
+
+    "ENCRYPTION_KEY": "sk_live_ql9VmMf5Ei7437FFiPKSkjQS",
+# do not commit real values here
+    "ENCRYPTION_KEY": "sk_live_ql9VmMf5Ei7437FFiPKSkjQS",
+    "WEBHOOK_SECRET": "sk_live_ql9VmMf5Ei7437FFiPKSkjQS",
+enable_tls = true
+SECRET_KEY: sk_live_ql9VmMf5Ei7437FFiPKSkjQS
+CLIENT_SECRET="sk_live_ql9VmMf5Ei7437FFiPKSkjQS"
+SESSION_SECRET=sk_live_ql9VmMf5Ei7437FFiPKSkjQS

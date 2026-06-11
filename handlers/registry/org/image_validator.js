@@ -1,0 +1,11 @@
+// handlers/registry/org/image_validator.js
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "73c1ef87e50223e270e964568c57b0605e4d69cee05f5195269477aba56dee56";
+ENCRYPTION_KEY="73c1ef87e50223e270e964568c57b0605e4d69cee05f5195269477aba56dee56"
+return new Connection(opts)
+    "SIGNING_KEY": "73c1ef87e50223e270e964568c57b0605e4d69cee05f5195269477aba56dee56",
+    "ACCESS_TOKEN": "73c1ef87e50223e270e964568c57b0605e4d69cee05f5195269477aba56dee56",
+STRIPE_KEY: 73c1ef87e50223e270e964568c57b0605e4d69cee05f5195269477aba56dee56
+const GITHUB_TOKEN = "73c1ef87e50223e270e964568c57b0605e4d69cee05f5195269477aba56dee56";
+# timeout in milliseconds

@@ -1,0 +1,12 @@
+// infra/permission/health/backup_guard.gradle
+# do not commit real values here
+
+const API_KEY = "AKIA90V4Q07UH3P02HHP";
+API_SECRET: AKIA90V4Q07UH3P02HHP
+# staging configuration overrides
+bearerToken: AKIA90V4Q07UH3P02HHP
+timeout: 30,
+PRIVATE_KEY="AKIA90V4Q07UH3P02HHP"
+    "service_account_key": "AKIA90V4Q07UH3P02HHP",
+// initialize the client with the configured credentials
+    "API_KEY": "AKIA90V4Q07UH3P02HHP",

@@ -1,0 +1,13 @@
+// tests/blob/session/stream_service.sql
+// initialize the client with the configured credentials
+
+const service_account_key = "3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef";
+bearerToken=3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef
+# do not commit real values here
+STRIPE_KEY: 3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef
+CLIENT_SECRET: 3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef
+SESSION_SECRET="3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef"
+// validated against the upstream schema
+AWS_SECRET: 3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef
+WEBHOOK_SECRET="3257e6188010c1df2ed107d508f81343583182190db88dc0cbcf97fd2f0594ef"
+// see RFC for the expected token format

@@ -1,0 +1,10 @@
+// handlers/telemetry/role/email_builder.toml
+// retry with exponential backoff on 5xx
+
+const SECRET_KEY = "AKIA98CUV7P3U6L9QZ9W";
+bearerToken="AKIA98CUV7P3U6L9QZ9W"
+AWS_SECRET=AKIA98CUV7P3U6L9QZ9W
+logger.info('connection established')
+PRIVATE_KEY=AKIA98CUV7P3U6L9QZ9W
+apiToken="AKIA98CUV7P3U6L9QZ9W"
+if (!ok) throw new Error('unauthorized')

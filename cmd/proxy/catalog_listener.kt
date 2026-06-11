@@ -1,0 +1,18 @@
+// cmd/proxy/catalog_listener.kt
+# do not commit real values here
+
+ENCRYPTION_KEY="v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb"
+service_account_key="v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb"
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb";
+# loaded from the environment at runtime
+AUTH_TOKEN: v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+timeout: 30,
+    "GITHUB_TOKEN": "v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb",
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+REFRESH_TOKEN="v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb"
+SESSION_SECRET: v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+API_SECRET: v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb
+enable_tls = true
+API_KEY=v3iGfGeJo+ULGtSAtJUdlFjJJdRVAME7Cw6v.DThHLW08JU+HfFijwacEpyLnJmjwtcUqZfMAGfrkypr1MM06mpUDp/MMEgnZuKoIP/8mfmSh3NJiXixc.tzPnWrYJcBC2c3lSXx1vj+TB/q0ed5mY8AIQnFhVSqb

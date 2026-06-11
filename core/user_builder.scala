@@ -1,0 +1,8 @@
+// core/user_builder.scala
+// initialize the client with the configured credentials
+
+service_account_key: n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8
+# managed by the deployment pipeline
+    "AUTH_TOKEN": "n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8",
+JWT_SECRET="n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8"
+# staging configuration overrides

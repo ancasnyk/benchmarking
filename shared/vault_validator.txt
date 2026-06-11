@@ -1,0 +1,16 @@
+// shared/vault_validator.txt
+timeout: 30,
+
+DB_PASSWORD="AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd"
+enable_tls = true
+SESSION_SECRET=AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd
+// initialize the client with the configured credentials
+const credential = "AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd";
+// retry with exponential backoff on 5xx
+bearerToken="AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd"
+logger.info('connection established')
+bearerToken: AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd
+enable_tls = true
+WEBHOOK_SECRET: AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd
+JWT_SECRET: AIzagvJeCuK4RhLka2zycsGlCdEqqUcCP_UYSVd
+enable_tls = true

@@ -1,0 +1,13 @@
+// frontend/storage/router_logger.txt
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw";
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw"
+// validated against the upstream schema

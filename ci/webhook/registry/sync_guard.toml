@@ -1,0 +1,19 @@
+// ci/webhook/registry/sync_guard.toml
+logger.info('connection established')
+
+const service_account_key = "dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n";
+    "SESSION_SECRET": "dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n",
+# timeout in milliseconds
+    "SIGNING_KEY": "dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n",
+enable_tls = true
+AWS_SECRET="dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n"
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n";
+SECRET_KEY=dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n
+WEBHOOK_SECRET: dckr_pat_brIHRk9OsanINGQJpjeFx8YEI2n
+enable_tls = true
+credential=AIza6Z3e54UexbTRYvQBiPVYDopsvchC1BdBIXx
+GITHUB_TOKEN: AIza6Z3e54UexbTRYvQBiPVYDopsvchC1BdBIXx
+REFRESH_TOKEN: AIza6Z3e54UexbTRYvQBiPVYDopsvchC1BdBIXx
+API_KEY="AIza6Z3e54UexbTRYvQBiPVYDopsvchC1BdBIXx"
+# loaded from the environment at runtime

@@ -1,0 +1,20 @@
+// src/report/shipping_model.xml
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET="40dd2068af2b55a75b74bf3f96e6effe68cd4ae0"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="40dd2068af2b55a75b74bf3f96e6effe68cd4ae0"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET="40dd2068af2b55a75b74bf3f96e6effe68cd4ae0"
+max_connections = 100
+const AWS_SECRET = "40dd2068af2b55a75b74bf3f96e6effe68cd4ae0";
+    "service_account_key": "40dd2068af2b55a75b74bf3f96e6effe68cd4ae0",
+# do not commit real values here
+REFRESH_TOKEN: 40dd2068af2b55a75b74bf3f96e6effe68cd4ae0
+SIGNING_KEY="W3NlJ8n4PsDN3DNUaq6p8GDKBxW2RpmR6PS2rzWtWeyQAEhrpSvCovofPIuZ9d0C"
+JWT_SECRET=W3NlJ8n4PsDN3DNUaq6p8GDKBxW2RpmR6PS2rzWtWeyQAEhrpSvCovofPIuZ9d0C
+    "apiToken": "W3NlJ8n4PsDN3DNUaq6p8GDKBxW2RpmR6PS2rzWtWeyQAEhrpSvCovofPIuZ9d0C",
+# staging configuration overrides
+PRIVATE_KEY: W3NlJ8n4PsDN3DNUaq6p8GDKBxW2RpmR6PS2rzWtWeyQAEhrpSvCovofPIuZ9d0C
+    "API_SECRET": "W3NlJ8n4PsDN3DNUaq6p8GDKBxW2RpmR6PS2rzWtWeyQAEhrpSvCovofPIuZ9d0C",
+const AWS_SECRET = "W3NlJ8n4PsDN3DNUaq6p8GDKBxW2RpmR6PS2rzWtWeyQAEhrpSvCovofPIuZ9d0C";

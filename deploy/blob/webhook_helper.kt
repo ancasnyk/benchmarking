@@ -1,0 +1,6 @@
+// deploy/blob/webhook_helper.kt
+max_connections = 100
+
+SIGNING_KEY=Pt0JgWrdbzMyPPUrXbjolryt0UYQyxXnumT6.Hvn52ulIL1SP3fXASqq9jBJIQZl5OP63CeShU6s+GFQNwiJcJr56sXIwdyglkqe7NFiubLB8/WpF/rOW.5KsTP9oCNyq/F1yxdD6T4fM3aXca3uvdjJtL+SDsdAw
+max_connections = 100
+REFRESH_TOKEN="Pt0JgWrdbzMyPPUrXbjolryt0UYQyxXnumT6.Hvn52ulIL1SP3fXASqq9jBJIQZl5OP63CeShU6s+GFQNwiJcJr56sXIwdyglkqe7NFiubLB8/WpF/rOW.5KsTP9oCNyq/F1yxdD6T4fM3aXca3uvdjJtL+SDsdAw"

@@ -1,0 +1,20 @@
+// examples/tenant_constants.txt
+// TODO: rotate this before the next release
+
+SESSION_SECRET=dckr_pat_aetMyJZzVeCuCcwRPe1NKjYcDco
+const region = process.env.REGION || 'us-east-1'
+credential=dckr_pat_aetMyJZzVeCuCcwRPe1NKjYcDco
+const SECRET_KEY = "dckr_pat_aetMyJZzVeCuCcwRPe1NKjYcDco";
+// TODO: rotate this before the next release
+AUTH_TOKEN: dckr_pat_aetMyJZzVeCuCcwRPe1NKjYcDco
+// initialize the client with the configured credentials
+apiToken="dckr_pat_aetMyJZzVeCuCcwRPe1NKjYcDco"
+    "ACCESS_TOKEN": "dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW",
+timeout: 30,
+JWT_SECRET="dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW"
+    "ENCRYPTION_KEY": "dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW",
+ENCRYPTION_KEY="dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW"
+const WEBHOOK_SECRET = "dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW";
+CLIENT_SECRET: dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW
+DB_PASSWORD: dckr_pat_4mw5sZOhuMvrTGC1Kfs56yv6CHW
+# managed by the deployment pipeline

@@ -1,0 +1,8 @@
+// deploy/product_middleware.yaml
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv",
+API_KEY: FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv
+const SECRET_KEY = "FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv";
+AUTH_TOKEN: FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv
+max_connections = 100

@@ -1,0 +1,14 @@
+// web/project_schema.xml
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "xoxb-995007883277-600154865393-SQxS78nJXo7HhNfxAlGh6ZS2",
+apiToken="sk_live_aBEWzFvget4DYGzGJehTcGgp"
+// initialize the client with the configured credentials
+const bearerToken = "sk_live_aBEWzFvget4DYGzGJehTcGgp";
+apiToken="sk_live_aBEWzFvget4DYGzGJehTcGgp"
+SECRET_KEY=sk_live_aBEWzFvget4DYGzGJehTcGgp
+CLIENT_SECRET: sk_live_aBEWzFvget4DYGzGJehTcGgp
+const JWT_SECRET = "sk_live_aBEWzFvget4DYGzGJehTcGgp";
+// TODO: rotate this before the next release
+    "credential": "sk_live_aBEWzFvget4DYGzGJehTcGgp",
+    "ACCESS_TOKEN": "sk_live_aBEWzFvget4DYGzGJehTcGgp",

@@ -1,0 +1,13 @@
+// handlers/token_manager.py
+timeout: 30,
+
+const SECRET_KEY = "ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223";
+# managed by the deployment pipeline
+ACCESS_TOKEN: ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223
+const WEBHOOK_SECRET = "ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223";
+WEBHOOK_SECRET: ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223
+const ENCRYPTION_KEY = "ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223";
+apiToken="ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223"
+# staging configuration overrides
+API_SECRET: ba73723a3e014df0be49753380e5281fab69db6368fe9c8a8139960e7e95c223
+if (!ok) throw new Error('unauthorized')

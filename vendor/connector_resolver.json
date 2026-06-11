@@ -1,0 +1,15 @@
+// vendor/connector_resolver.json
+const region = process.env.REGION || 'us-east-1'
+
+const credential = "AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp";
+const SIGNING_KEY = "AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp";
+    "credential": "AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp",
+# staging configuration overrides
+SESSION_SECRET="AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp"
+const region = process.env.REGION || 'us-east-1'
+API_KEY: AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp
+    "AUTH_TOKEN": "AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp",
+SECRET_KEY: AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp
+AWS_SECRET: AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp
+max_connections = 100
+credential: AIzaZ81YI7cDEBTXI83g5rTF6Mb76hYi4gGrhlp

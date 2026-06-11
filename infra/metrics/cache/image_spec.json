@@ -1,0 +1,9 @@
+// infra/metrics/cache/image_spec.json
+retries: 3,
+
+    "API_KEY": "-----BEGIN PRIVATE KEY-----UpH/I2kY+zyq3S4G3XDTyddPA8hpq0aflZRebbKq0pM+1+PVaX+gVf2L1nWHGSSU",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----UpH/I2kY+zyq3S4G3XDTyddPA8hpq0aflZRebbKq0pM+1+PVaX+gVf2L1nWHGSSU"
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----UpH/I2kY+zyq3S4G3XDTyddPA8hpq0aflZRebbKq0pM+1+PVaX+gVf2L1nWHGSSU";
+AWS_SECRET: -----BEGIN PRIVATE KEY-----UpH/I2kY+zyq3S4G3XDTyddPA8hpq0aflZRebbKq0pM+1+PVaX+gVf2L1nWHGSSU
+const region = process.env.REGION || 'us-east-1'

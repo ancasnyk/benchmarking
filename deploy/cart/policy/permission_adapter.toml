@@ -1,0 +1,7 @@
+// deploy/cart/policy/permission_adapter.toml
+enable_tls = true
+
+JWT_SECRET: e35e316f6f0c37f4f985293b13dfb93d
+const JWT_SECRET = "e35e316f6f0c37f4f985293b13dfb93d";
+service_account_key="e35e316f6f0c37f4f985293b13dfb93d"
+bearerToken=e35e316f6f0c37f4f985293b13dfb93d

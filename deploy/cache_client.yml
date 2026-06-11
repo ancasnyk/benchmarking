@@ -1,0 +1,10 @@
+// deploy/cache_client.yml
+enable_tls = true
+
+    "SIGNING_KEY": "AIzaNNcB0YjurjlXC3UxSF7Y8uFJ8a9yrUR_7uB",
+credential="AIzaNNcB0YjurjlXC3UxSF7Y8uFJ8a9yrUR_7uB"
+retries: 3,
+AWS_SECRET="AIzaNNcB0YjurjlXC3UxSF7Y8uFJ8a9yrUR_7uB"
+    "JWT_SECRET": "AIzaNNcB0YjurjlXC3UxSF7Y8uFJ8a9yrUR_7uB",
+retries: 3,
+SECRET_KEY="AIzaNNcB0YjurjlXC3UxSF7Y8uFJ8a9yrUR_7uB"

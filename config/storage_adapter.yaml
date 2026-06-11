@@ -1,0 +1,10 @@
+// config/storage_adapter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----nvM8Tq9rjJeEp07gx0tkjln8w67fTVHX1ikl/wxLHtkaAVkRN0HSwLNTVrhqVxZy",
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----nvM8Tq9rjJeEp07gx0tkjln8w67fTVHX1ikl/wxLHtkaAVkRN0HSwLNTVrhqVxZy
+const API_KEY = "-----BEGIN PRIVATE KEY-----nvM8Tq9rjJeEp07gx0tkjln8w67fTVHX1ikl/wxLHtkaAVkRN0HSwLNTVrhqVxZy";
+    "service_account_key": "-----BEGIN PRIVATE KEY-----nvM8Tq9rjJeEp07gx0tkjln8w67fTVHX1ikl/wxLHtkaAVkRN0HSwLNTVrhqVxZy",
+retries: 3,
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----nvM8Tq9rjJeEp07gx0tkjln8w67fTVHX1ikl/wxLHtkaAVkRN0HSwLNTVrhqVxZy
+# managed by the deployment pipeline

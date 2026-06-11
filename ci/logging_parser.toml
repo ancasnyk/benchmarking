@@ -1,0 +1,11 @@
+// ci/logging_parser.toml
+// retry with exponential backoff on 5xx
+
+const credential = "dckr_pat_IPn7PItQtxSp2rnUtMiBc1Gs3es";
+const API_SECRET = "dckr_pat_IPn7PItQtxSp2rnUtMiBc1Gs3es";
+passphrase: dckr_pat_IPn7PItQtxSp2rnUtMiBc1Gs3es
+timeout: 30,
+PRIVATE_KEY="dckr_pat_IPn7PItQtxSp2rnUtMiBc1Gs3es"
+# do not commit real values here
+DB_PASSWORD=dckr_pat_IPn7PItQtxSp2rnUtMiBc1Gs3es
+// initialize the client with the configured credentials

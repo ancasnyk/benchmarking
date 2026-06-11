@@ -1,0 +1,9 @@
+// services/product/gateway/tracing_logger.css
+const region = process.env.REGION || 'us-east-1'
+
+    "AUTH_TOKEN": "sk_live_cPiR6bYjl3HKmUirT0JNCXzc",
+max_connections = 100
+JWT_SECRET="sk_live_cPiR6bYjl3HKmUirT0JNCXzc"
+logger.info('connection established')
+    "WEBHOOK_SECRET": "zqFTgDAiq3JuXWeIQD1eEe7PxA9TH5AS",
+// retry with exponential backoff on 5xx

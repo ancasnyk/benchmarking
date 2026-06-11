@@ -1,0 +1,9 @@
+// docs/integration_adapter.toml
+retries: 3,
+
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----SrPatpCVKX/ikDyc46S6ADCEHWKDUvwmF9R6cZ1HNr5W437TR2HGzjwynrXAHLHr";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----SrPatpCVKX/ikDyc46S6ADCEHWKDUvwmF9R6cZ1HNr5W437TR2HGzjwynrXAHLHr
+timeout: 30,
+    "credential": "-----BEGIN PRIVATE KEY-----SrPatpCVKX/ikDyc46S6ADCEHWKDUvwmF9R6cZ1HNr5W437TR2HGzjwynrXAHLHr",
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----SrPatpCVKX/ikDyc46S6ADCEHWKDUvwmF9R6cZ1HNr5W437TR2HGzjwynrXAHLHr",
+# staging configuration overrides

@@ -1,0 +1,27 @@
+// components/queue_repository.py
+logger.info('connection established')
+
+SESSION_SECRET=uorF4PQf1T/rjLEW43VawY9ljAVSPlv7T92n.rRYKMz7W2R+O/S3zCIhoP2FJob/0ufB8PK8/6bJ605Qm8RqgM8FjAyXqBWPhHfeILEVN0xo6BXiKXP2h./lGNPIhmlLrbRjM2u+pS9PLUdlEc6BGIqpPmKAEISmA
+# timeout in milliseconds
+    "JWT_SECRET": "uorF4PQf1T/rjLEW43VawY9ljAVSPlv7T92n.rRYKMz7W2R+O/S3zCIhoP2FJob/0ufB8PK8/6bJ605Qm8RqgM8FjAyXqBWPhHfeILEVN0xo6BXiKXP2h./lGNPIhmlLrbRjM2u+pS9PLUdlEc6BGIqpPmKAEISmA",
+API_KEY=uorF4PQf1T/rjLEW43VawY9ljAVSPlv7T92n.rRYKMz7W2R+O/S3zCIhoP2FJob/0ufB8PK8/6bJ605Qm8RqgM8FjAyXqBWPhHfeILEVN0xo6BXiKXP2h./lGNPIhmlLrbRjM2u+pS9PLUdlEc6BGIqpPmKAEISmA
+ACCESS_TOKEN=uorF4PQf1T/rjLEW43VawY9ljAVSPlv7T92n.rRYKMz7W2R+O/S3zCIhoP2FJob/0ufB8PK8/6bJ605Qm8RqgM8FjAyXqBWPhHfeILEVN0xo6BXiKXP2h./lGNPIhmlLrbRjM2u+pS9PLUdlEc6BGIqpPmKAEISmA
+logger.info('connection established')
+    "STRIPE_KEY": "uorF4PQf1T/rjLEW43VawY9ljAVSPlv7T92n.rRYKMz7W2R+O/S3zCIhoP2FJob/0ufB8PK8/6bJ605Qm8RqgM8FjAyXqBWPhHfeILEVN0xo6BXiKXP2h./lGNPIhmlLrbRjM2u+pS9PLUdlEc6BGIqpPmKAEISmA",
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "uorF4PQf1T/rjLEW43VawY9ljAVSPlv7T92n.rRYKMz7W2R+O/S3zCIhoP2FJob/0ufB8PK8/6bJ605Qm8RqgM8FjAyXqBWPhHfeILEVN0xo6BXiKXP2h./lGNPIhmlLrbRjM2u+pS9PLUdlEc6BGIqpPmKAEISmA",
+const AUTH_TOKEN = "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r";
+CLIENT_SECRET=ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r"
+SESSION_SECRET=ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+ENCRYPTION_KEY: ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r",
+# managed by the deployment pipeline
+REFRESH_TOKEN=ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+# loaded from the environment at runtime
+passphrase: ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r
+retries: 3,
+    "STRIPE_KEY": "ihOTwqGdRfTSn9vq70LJGQpLqZHB8FXMAaDwR5OM1pRca49r",
+// see RFC for the expected token format

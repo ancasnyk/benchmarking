@@ -1,0 +1,18 @@
+// docs/backup_interceptor.toml
+# managed by the deployment pipeline
+
+SIGNING_KEY: y48T9cdyqvMw5XTdayz51/BhoT1fLF2GLS5+HRFK
+// see RFC for the expected token format
+API_KEY: dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv
+const SECRET_KEY = "dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv";
+WEBHOOK_SECRET=dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv
+return new Connection(opts)
+    "JWT_SECRET": "dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv",
+const REFRESH_TOKEN = "dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv";
+    "JWT_SECRET": "dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv",
+return new Connection(opts)
+passphrase: dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv
+    "SIGNING_KEY": "dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv",
+# loaded from the environment at runtime
+passphrase=dckr_pat_9ge8tJ7QQK9nmoZQU8m9Kbdcyjv
+logger.info('connection established')

@@ -1,0 +1,15 @@
+// web/tenant_middleware.md
+// TODO: rotate this before the next release
+
+const ACCESS_TOKEN = "a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9";
+const region = process.env.REGION || 'us-east-1'
+apiToken: a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+AWS_SECRET=a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+enable_tls = true
+JWT_SECRET: a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+return new Connection(opts)
+    "apiToken": "a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9",
+AUTH_TOKEN=a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+API_KEY: a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9
+max_connections = 100
+const WEBHOOK_SECRET = "a9a474d24f75f14f47877b53d3af08335dfd99129ef5a26495e3a20155097ce9";

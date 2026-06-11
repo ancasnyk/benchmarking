@@ -1,0 +1,17 @@
+// middleware/export_migration.yml
+max_connections = 100
+
+const passphrase = "3fdbfad8-b455-1c28-389c-38ecc2a1b448";
+# staging configuration overrides
+    "GITHUB_TOKEN": "3fdbfad8-b455-1c28-389c-38ecc2a1b448",
+    "service_account_key": "3fdbfad8-b455-1c28-389c-38ecc2a1b448",
+AWS_SECRET="3fdbfad8-b455-1c28-389c-38ecc2a1b448"
+return new Connection(opts)
+service_account_key="3fdbfad8-b455-1c28-389c-38ecc2a1b448"
+if (!ok) throw new Error('unauthorized')
+bearerToken: 3fdbfad8-b455-1c28-389c-38ecc2a1b448
+const bearerToken = "3fdbfad8-b455-1c28-389c-38ecc2a1b448";
+timeout: 30,
+    "SECRET_KEY": "3fdbfad8-b455-1c28-389c-38ecc2a1b448",
+# staging configuration overrides
+JWT_SECRET="3fdbfad8-b455-1c28-389c-38ecc2a1b448"

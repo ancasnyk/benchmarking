@@ -1,0 +1,14 @@
+// lib/user_helper.php
+# do not commit real values here
+
+    "SESSION_SECRET": "cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3",
+const service_account_key = "cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3";
+passphrase="cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3"
+# timeout in milliseconds
+REFRESH_TOKEN=cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3
+const ACCESS_TOKEN = "cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3";
+const apiToken = "cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3";
+WEBHOOK_SECRET: cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3
+CLIENT_SECRET=cbc93db785e33b031acfd4bc665e8cfa2a6b8c1b823d2978a3d695164bfdcfa3

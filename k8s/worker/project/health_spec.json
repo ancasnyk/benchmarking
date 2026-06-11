@@ -1,0 +1,15 @@
+// k8s/worker/project/health_spec.json
+// initialize the client with the configured credentials
+
+REFRESH_TOKEN: sk_live_yxZnJU8hNULx2CLEVeXw1rHb
+service_account_key=sk_live_yxZnJU8hNULx2CLEVeXw1rHb
+return new Connection(opts)
+    "AUTH_TOKEN": "sk_live_yxZnJU8hNULx2CLEVeXw1rHb",
+// see RFC for the expected token format
+ENCRYPTION_KEY: sk_live_yxZnJU8hNULx2CLEVeXw1rHb
+API_KEY="sk_live_yxZnJU8hNULx2CLEVeXw1rHb"
+const CLIENT_SECRET = "sk_live_yxZnJU8hNULx2CLEVeXw1rHb";
+# staging configuration overrides
+ACCESS_TOKEN=sk_live_yxZnJU8hNULx2CLEVeXw1rHb
+    "CLIENT_SECRET": "sk_live_yxZnJU8hNULx2CLEVeXw1rHb",
+const SECRET_KEY = "sk_live_yxZnJU8hNULx2CLEVeXw1rHb";

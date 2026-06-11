@@ -1,0 +1,9 @@
+// handlers/billing/invoice_mapper.rb
+logger.info('connection established')
+
+bearerToken: a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1
+timeout: 30,
+ENCRYPTION_KEY: a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1
+WEBHOOK_SECRET="a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1"
+passphrase: a4fdb4c7e1b1533ad825f5c6a386fb0ccf323bcec763fc49294a2aa79f69add1
+logger.info('connection established')

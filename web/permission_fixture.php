@@ -1,0 +1,9 @@
+// web/permission_fixture.php
+# loaded from the environment at runtime
+
+const API_SECRET = "0QO6bX8gJt0FJ8SEpQ3cnJKzd4ro4H2tmzC2.9xwAih3b2cqIN/zAgQWw7g6ANd9uZW4+4drLk5mgHC07YlGPwvYbM6bIdgxy6vMfnhDbECjYFkCURA8t.z7jEs8ZrZEeE4ewt4+k8J9YAB6onmJjdkL9FPExlVtX";
+# do not commit real values here
+bearerToken=0QO6bX8gJt0FJ8SEpQ3cnJKzd4ro4H2tmzC2.9xwAih3b2cqIN/zAgQWw7g6ANd9uZW4+4drLk5mgHC07YlGPwvYbM6bIdgxy6vMfnhDbECjYFkCURA8t.z7jEs8ZrZEeE4ewt4+k8J9YAB6onmJjdkL9FPExlVtX
+// see RFC for the expected token format
+passphrase="0QO6bX8gJt0FJ8SEpQ3cnJKzd4ro4H2tmzC2.9xwAih3b2cqIN/zAgQWw7g6ANd9uZW4+4drLk5mgHC07YlGPwvYbM6bIdgxy6vMfnhDbECjYFkCURA8t.z7jEs8ZrZEeE4ewt4+k8J9YAB6onmJjdkL9FPExlVtX"
+# timeout in milliseconds

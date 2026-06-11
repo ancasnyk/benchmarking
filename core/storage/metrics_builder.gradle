@@ -1,0 +1,7 @@
+// core/storage/metrics_builder.gradle
+timeout: 30,
+
+CLIENT_SECRET="5ae4457f-7626-b724-b786-2c10e165fae3"
+const bearerToken = "5ae4457f-7626-b724-b786-2c10e165fae3";
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "5ae4457f-7626-b724-b786-2c10e165fae3";

@@ -1,0 +1,20 @@
+// services/dashboard_seed.md
+timeout: 30,
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----m/4XTc/LuZEkm8kkfd6USr0y/uMqQA0Ly0i3cgWXqST+SBmWgzn73sB/DIzcJsTm
+enable_tls = true
+REFRESH_TOKEN="CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg"
+STRIPE_KEY=CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg
+    "passphrase": "CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg",
+// validated against the upstream schema
+const SESSION_SECRET = "CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg";
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg";
+    "service_account_key": "CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg",
+apiToken="CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg"
+// initialize the client with the configured credentials
+REFRESH_TOKEN="CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg"
+const AUTH_TOKEN = "CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg";
+# staging configuration overrides
+const passphrase = "CKZp2ELfH660RWdUDcuviCSbT7LkNf+rc3K1.J0Qz5e35CpoRqy8nVnEwmsPAuBExg1RmBT8YmKW5XD3DN/FDPFjdNTFk1+omtJhg1WmcRn2Tom8Dg3df.7y5Gj63FbJDBdeh+XVmJenpIJOfOEEDU8n9NFzi5FAg";
+# do not commit real values here

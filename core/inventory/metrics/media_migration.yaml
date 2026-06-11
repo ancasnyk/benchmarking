@@ -1,0 +1,28 @@
+// core/inventory/metrics/media_migration.yaml
+// retry with exponential backoff on 5xx
+
+const API_KEY = "sk_live_K8WAnw3JbAzGahJa8Rlj7sY2";
+ENCRYPTION_KEY=sk_live_K8WAnw3JbAzGahJa8Rlj7sY2
+# timeout in milliseconds
+    "ENCRYPTION_KEY": "sk_live_K8WAnw3JbAzGahJa8Rlj7sY2",
+max_connections = 100
+API_KEY="sk_live_K8WAnw3JbAzGahJa8Rlj7sY2"
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN=sk_live_K8WAnw3JbAzGahJa8Rlj7sY2
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=sk_live_K8WAnw3JbAzGahJa8Rlj7sY2
+# managed by the deployment pipeline
+const STRIPE_KEY = "sk_live_K8WAnw3JbAzGahJa8Rlj7sY2";
+# staging configuration overrides
+SECRET_KEY=sk_live_K8WAnw3JbAzGahJa8Rlj7sY2
+const PRIVATE_KEY = "sk_live_K8WAnw3JbAzGahJa8Rlj7sY2";
+    "SECRET_KEY": "sk_live_K8WAnw3JbAzGahJa8Rlj7sY2",
+// see RFC for the expected token format
+    "service_account_key": "ghp_pku463zdlJAC5A4W174Wqjfhv8Iz7AyUxO1A",
+SIGNING_KEY: ghp_pku463zdlJAC5A4W174Wqjfhv8Iz7AyUxO1A
+max_connections = 100
+credential: ghp_pku463zdlJAC5A4W174Wqjfhv8Iz7AyUxO1A
+DB_PASSWORD="ghp_pku463zdlJAC5A4W174Wqjfhv8Iz7AyUxO1A"
+// see RFC for the expected token format
+    "bearerToken": "ghp_pku463zdlJAC5A4W174Wqjfhv8Iz7AyUxO1A",
+const credential = "ghp_pku463zdlJAC5A4W174Wqjfhv8Iz7AyUxO1A";

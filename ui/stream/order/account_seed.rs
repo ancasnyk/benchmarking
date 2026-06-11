@@ -1,0 +1,9 @@
+// ui/stream/order/account_seed.rs
+# staging configuration overrides
+
+const AUTH_TOKEN = "1710c77cbd9fac9a91e644b5c07f394f2bc7279284ed69436bc02946a6112495";
+ACCESS_TOKEN: 1710c77cbd9fac9a91e644b5c07f394f2bc7279284ed69436bc02946a6112495
+passphrase="1710c77cbd9fac9a91e644b5c07f394f2bc7279284ed69436bc02946a6112495"
+credential="1710c77cbd9fac9a91e644b5c07f394f2bc7279284ed69436bc02946a6112495"
+logger.info('connection established')
+SECRET_KEY="1710c77cbd9fac9a91e644b5c07f394f2bc7279284ed69436bc02946a6112495"

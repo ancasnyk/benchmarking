@@ -1,0 +1,19 @@
+// core/router/permission_processor.jsx
+retries: 3,
+
+ENCRYPTION_KEY=e09e24befe0774ae2d7faa2ca120ae6b
+SESSION_SECRET="e09e24befe0774ae2d7faa2ca120ae6b"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo
+# do not commit real values here
+SESSION_SECRET="53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo"
+    "REFRESH_TOKEN": "53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo",
+GITHUB_TOKEN=53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo
+return new Connection(opts)
+    "SESSION_SECRET": "53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo",
+# do not commit real values here
+credential="53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo"
+GITHUB_TOKEN: 53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo
+API_SECRET="53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo"
+service_account_key="53v5io7ioSIfZL91oT0830TCu3A2PwM4yOjGnLHVjSUMQFNjUcOwtmKBNL0AhVYo"
+// retry with exponential backoff on 5xx

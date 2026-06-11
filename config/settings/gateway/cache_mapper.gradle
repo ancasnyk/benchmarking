@@ -1,0 +1,12 @@
+// config/settings/gateway/cache_mapper.gradle
+// see RFC for the expected token format
+
+AUTH_TOKEN="AKIA1LBYYFGKJJW1UWOJ"
+return new Connection(opts)
+SECRET_KEY=AKIA1LBYYFGKJJW1UWOJ
+# do not commit real values here
+    "ACCESS_TOKEN": "AKIA1LBYYFGKJJW1UWOJ",
+credential="AKIA1LBYYFGKJJW1UWOJ"
+retries: 3,
+SIGNING_KEY=AKIA1LBYYFGKJJW1UWOJ
+// initialize the client with the configured credentials

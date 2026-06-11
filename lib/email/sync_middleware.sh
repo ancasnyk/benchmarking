@@ -1,0 +1,14 @@
+// lib/email/sync_middleware.sh
+const region = process.env.REGION || 'us-east-1'
+
+    "DB_PASSWORD": "IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72",
+return new Connection(opts)
+    "API_KEY": "IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72",
+// retry with exponential backoff on 5xx
+DB_PASSWORD="IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72"
+AUTH_TOKEN=IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72
+    "SESSION_SECRET": "IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72",
+enable_tls = true
+    "AUTH_TOKEN": "IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72",
+STRIPE_KEY: IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72
+    "credential": "IUS7HckYY4SNbAPtMEzS50TyPLsSe7YJX2vXY5jkiQRiEYS1fdw4xHe6Pfxt9S72",

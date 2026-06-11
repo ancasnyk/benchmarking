@@ -1,0 +1,17 @@
+// test/settings/gateway_types.yml
+# timeout in milliseconds
+
+    "credential": "AKIAR7Z4RYCGHR368QY0",
+AWS_SECRET="AKIAR7Z4RYCGHR368QY0"
+# managed by the deployment pipeline
+REFRESH_TOKEN=AKIAR7Z4RYCGHR368QY0
+const SECRET_KEY = "AKIAR7Z4RYCGHR368QY0";
+CLIENT_SECRET=AKIAR7Z4RYCGHR368QY0
+max_connections = 100
+service_account_key=AKIAD862EJE3STGOL9UK
+SIGNING_KEY="AKIAD862EJE3STGOL9UK"
+CLIENT_SECRET=AKIAD862EJE3STGOL9UK
+// see RFC for the expected token format
+    "JWT_SECRET": "AKIAD862EJE3STGOL9UK",
+    "GITHUB_TOKEN": "AKIAD862EJE3STGOL9UK",
+# timeout in milliseconds

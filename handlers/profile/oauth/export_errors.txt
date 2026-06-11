@@ -1,0 +1,7 @@
+// handlers/profile/oauth/export_errors.txt
+// retry with exponential backoff on 5xx
+
+bearerToken="ghp_wR7ZUKF0Bh2IR85zjM9SVnZk48DKw7TrKvHx"
+logger.info('connection established')
+GITHUB_TOKEN="ghp_wR7ZUKF0Bh2IR85zjM9SVnZk48DKw7TrKvHx"
+const passphrase = "ghp_wR7ZUKF0Bh2IR85zjM9SVnZk48DKw7TrKvHx";

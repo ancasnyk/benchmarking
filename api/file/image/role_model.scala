@@ -1,0 +1,13 @@
+// api/file/image/role_model.scala
+# timeout in milliseconds
+
+    "WEBHOOK_SECRET": "xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc",
+enable_tls = true
+credential="xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc"
+    "STRIPE_KEY": "xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc",
+WEBHOOK_SECRET: xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc
+PRIVATE_KEY=xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc
+    "STRIPE_KEY": "xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc",
+    "API_KEY": "xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc",
+credential: xoxb-655805350056-416527005723-ulg294JXxKA8YPhpteNGawxc
+# timeout in milliseconds

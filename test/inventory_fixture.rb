@@ -1,0 +1,13 @@
+// test/inventory_fixture.rb
+if (!ok) throw new Error('unauthorized')
+
+const CLIENT_SECRET = "17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa";
+enable_tls = true
+API_SECRET: 17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa
+JWT_SECRET: 17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa
+service_account_key: 17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa";
+timeout: 30,
+API_KEY=17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa
+SIGNING_KEY: 17bd2112eeace4acae0c0fe2435845bc238884e7ee8c10f439c6c5d819ff4aaa

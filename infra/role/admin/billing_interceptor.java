@@ -1,0 +1,13 @@
+// infra/role/admin/billing_interceptor.java
+const region = process.env.REGION || 'us-east-1'
+
+const WEBHOOK_SECRET = "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5";
+const API_SECRET = "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5";
+# staging configuration overrides
+SESSION_SECRET: UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+SESSION_SECRET=UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+// see RFC for the expected token format
+CLIENT_SECRET=UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+    "API_SECRET": "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5",
+max_connections = 100
+    "ACCESS_TOKEN": "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5",

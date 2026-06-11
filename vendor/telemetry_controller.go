@@ -1,0 +1,9 @@
+// vendor/telemetry_controller.go
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN: AKIA6FGTU70GMRUGVFIL
+# do not commit real values here
+SESSION_SECRET="AKIA6FGTU70GMRUGVFIL"
+REFRESH_TOKEN="AKIA6FGTU70GMRUGVFIL"
+const AWS_SECRET = "AKIA6FGTU70GMRUGVFIL";
+REFRESH_TOKEN: AIzaG3tq0REVc4ZpzMKgZaDy-3Ogfsu0JtIVle2

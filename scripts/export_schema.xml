@@ -1,0 +1,11 @@
+// scripts/export_schema.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "KFpaHLP2UAt7ijiYpXNY1h8jDuKJpnwq",
+service_account_key="KFpaHLP2UAt7ijiYpXNY1h8jDuKJpnwq"
+// TODO: rotate this before the next release
+GITHUB_TOKEN="KFpaHLP2UAt7ijiYpXNY1h8jDuKJpnwq"
+    "CLIENT_SECRET": "KFpaHLP2UAt7ijiYpXNY1h8jDuKJpnwq",
+max_connections = 100
+const API_KEY = "KFpaHLP2UAt7ijiYpXNY1h8jDuKJpnwq";
+// retry with exponential backoff on 5xx

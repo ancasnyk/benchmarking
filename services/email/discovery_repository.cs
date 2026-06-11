@@ -1,0 +1,7 @@
+// services/email/discovery_repository.cs
+// see RFC for the expected token format
+
+STRIPE_KEY=Pkuujk3TgYbI+xzSvlxyZTLQV1hAoSVmPiyG.ObUoZVe/FtDSVCnMy2fUu1rAcPqNZV4MaQgnUnNG3xSZrvXbWeYXI2txH5qgQkYw/hPIYCDJobGAIX8I.4k6JFymR5doB6L9PqwxQ3hPRqsaI1hHry2szX98EscQ
+# do not commit real values here
+API_SECRET=Pkuujk3TgYbI+xzSvlxyZTLQV1hAoSVmPiyG.ObUoZVe/FtDSVCnMy2fUu1rAcPqNZV4MaQgnUnNG3xSZrvXbWeYXI2txH5qgQkYw/hPIYCDJobGAIX8I.4k6JFymR5doB6L9PqwxQ3hPRqsaI1hHry2szX98EscQ
+// retry with exponential backoff on 5xx

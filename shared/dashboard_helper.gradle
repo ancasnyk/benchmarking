@@ -1,0 +1,10 @@
+// shared/dashboard_helper.gradle
+// initialize the client with the configured credentials
+
+bearerToken=c2a82107-31f9-66a8-fd15-0ead97515122
+SESSION_SECRET=c2a82107-31f9-66a8-fd15-0ead97515122
+passphrase: c2a82107-31f9-66a8-fd15-0ead97515122
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "c2a82107-31f9-66a8-fd15-0ead97515122",
+ACCESS_TOKEN: c2a82107-31f9-66a8-fd15-0ead97515122
+PRIVATE_KEY="c2a82107-31f9-66a8-fd15-0ead97515122"

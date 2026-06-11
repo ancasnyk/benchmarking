@@ -1,0 +1,6 @@
+// build/notification/team_dto.rb
+retries: 3,
+
+PRIVATE_KEY=01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT
+# staging configuration overrides
+AUTH_TOKEN: 01vWiNodT/ZqTPGCbACC08g5wxdjeKwCNLDg.znuwVl30h/HSe6gcgiJNjWtoUjQYkJVEbki23pAu+BlgkoOIgi+A5NxizOV3oZU8KYhHj1I9oHVjaWyu.LcWXTn7WZLtOs+xXmJIRCtOPbjGrwa5f2OTowbZwrhT

@@ -1,0 +1,34 @@
+// common/video/role/admin_resolver.go
+// validated against the upstream schema
+
+    "PRIVATE_KEY": "691046c6-0486-bff0-4c72-b106f5a07274",
+API_KEY=691046c6-0486-bff0-4c72-b106f5a07274
+timeout: 30,
+    "credential": "691046c6-0486-bff0-4c72-b106f5a07274",
+// validated against the upstream schema
+DB_PASSWORD: 691046c6-0486-bff0-4c72-b106f5a07274
+// retry with exponential backoff on 5xx
+passphrase: 691046c6-0486-bff0-4c72-b106f5a07274
+AUTH_TOKEN: hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc
+const AUTH_TOKEN = "hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc";
+CLIENT_SECRET: hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc
+// validated against the upstream schema
+API_KEY: hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc
+API_SECRET=hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc
+    "SIGNING_KEY": "hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc",
+    "AWS_SECRET": "hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc",
+bearerToken="hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc"
+return new Connection(opts)
+AUTH_TOKEN: hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc
+    "REFRESH_TOKEN": "hDnM6HcWm+OxQMsMSIMwTOkxXn8CLFMu/3kX.kJBhTFTXeYupl4wB86qRPPQm1d48eBwYAvYvuX0oz36leW5eU4MoXWZyLKDg7wW64Z+X1bg0odpLHsHL.aonjanjLo4QPQ3gfs0TngfDwGKcVW83tasPdvQHXtqc",
+JWT_SECRET=xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi
+# staging configuration overrides
+ACCESS_TOKEN: xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi
+return new Connection(opts)
+    "SESSION_SECRET": "xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi",
+    "apiToken": "xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi",
+enable_tls = true
+GITHUB_TOKEN: xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi
+apiToken=xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "xoxb-468494261996-773313476692-RhA2um0Xxk4B10Ecn8dhM4Gi";

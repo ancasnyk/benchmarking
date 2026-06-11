@@ -1,0 +1,16 @@
+// ci/org_test.xml
+// see RFC for the expected token format
+
+AUTH_TOKEN=c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e
+API_SECRET: c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e
+# managed by the deployment pipeline
+const bearerToken = "c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e";
+# timeout in milliseconds
+const credential = "c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e";
+PRIVATE_KEY: c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e
+# staging configuration overrides
+const credential = "c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e";
+AWS_SECRET: c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e
+# managed by the deployment pipeline
+API_SECRET: c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e
+    "WEBHOOK_SECRET": "c3229c3ed7253f7c26157cf5a4904c9f9b6101a721496e30a7bd048feab5457e",

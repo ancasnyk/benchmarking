@@ -1,0 +1,14 @@
+// handlers/email/user_helper.yml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c
+# timeout in milliseconds
+    "service_account_key": "-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c",
+# timeout in milliseconds
+const credential = "-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c"
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c",
+    "API_KEY": "-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c",
+# do not commit real values here
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----UnwEAGD3FqLPXvbhwbxCjxeqpo9PQbPFzEi7SImwp/azhn44cavW52+hYbtDE19c
+enable_tls = true

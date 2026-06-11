@@ -1,0 +1,11 @@
+// migrations/team/org_interceptor.yaml
+max_connections = 100
+
+SIGNING_KEY="dckr_pat_TwFbAVc912KO4cf73snCQyYsDmv"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="dckr_pat_TwFbAVc912KO4cf73snCQyYsDmv"
+// initialize the client with the configured credentials
+PRIVATE_KEY="dckr_pat_TwFbAVc912KO4cf73snCQyYsDmv"
+// see RFC for the expected token format
+REFRESH_TOKEN: dckr_pat_TwFbAVc912KO4cf73snCQyYsDmv
+// see RFC for the expected token format

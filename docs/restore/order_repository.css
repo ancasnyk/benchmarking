@@ -1,0 +1,16 @@
+// docs/restore/order_repository.css
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY
+retries: 3,
+const SECRET_KEY = "ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY";
+AUTH_TOKEN: ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY
+// see RFC for the expected token format
+credential="ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY"
+    "WEBHOOK_SECRET": "ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY",
+bearerToken: ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY
+# staging configuration overrides
+apiToken=ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY
+const WEBHOOK_SECRET = "ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY";
+# managed by the deployment pipeline
+const GITHUB_TOKEN = "ghp_bYuF3ZPmlLKT27jPTxTnqFVnA1YoHGEMTeKY";

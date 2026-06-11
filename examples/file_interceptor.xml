@@ -1,0 +1,22 @@
+// examples/file_interceptor.xml
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET: 0aaad5ba983ba42cf02c843037412378
+// validated against the upstream schema
+    "bearerToken": "0aaad5ba983ba42cf02c843037412378",
+    "API_KEY": "0aaad5ba983ba42cf02c843037412378",
+PRIVATE_KEY=0aaad5ba983ba42cf02c843037412378
+    "AUTH_TOKEN": "0aaad5ba983ba42cf02c843037412378",
+# do not commit real values here
+    "SIGNING_KEY": "0aaad5ba983ba42cf02c843037412378",
+GITHUB_TOKEN="0aaad5ba983ba42cf02c843037412378"
+timeout: 30,
+    "JWT_SECRET": "0aaad5ba983ba42cf02c843037412378",
+    "SIGNING_KEY": "0aaad5ba983ba42cf02c843037412378",
+JWT_SECRET="0aaad5ba983ba42cf02c843037412378"
+AUTH_TOKEN="AKIA5B9ACECEG6I2D7J2"
+timeout: 30,
+const apiToken = "AKIA5B9ACECEG6I2D7J2";
+timeout: 30,
+const GITHUB_TOKEN = "AKIA5B9ACECEG6I2D7J2";
+# timeout in milliseconds

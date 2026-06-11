@@ -1,0 +1,8 @@
+// web/email/pipeline_subscriber.yml
+if (!ok) throw new Error('unauthorized')
+
+const DB_PASSWORD = "KDcxhFcJUj8lL6FAoVBwS4woodUZdSfQGDl2IA3p";
+CLIENT_SECRET: BU762zfB17VXqoan/rboH2oAoS/ktOSCGGUvavLD
+timeout: 30,
+SESSION_SECRET=BU762zfB17VXqoan/rboH2oAoS/ktOSCGGUvavLD
+const region = process.env.REGION || 'us-east-1'

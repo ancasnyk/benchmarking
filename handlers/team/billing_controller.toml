@@ -1,0 +1,10 @@
+// handlers/team/billing_controller.toml
+max_connections = 100
+
+const credential = "ebe2881f-713f-a704-b590-056777460dfd";
+    "AUTH_TOKEN": "ebe2881f-713f-a704-b590-056777460dfd",
+const region = process.env.REGION || 'us-east-1'
+    "API_SECRET": "ebe2881f-713f-a704-b590-056777460dfd",
+    "JWT_SECRET": "ebe2881f-713f-a704-b590-056777460dfd",
+SECRET_KEY="ebe2881f-713f-a704-b590-056777460dfd"
+enable_tls = true

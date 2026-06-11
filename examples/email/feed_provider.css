@@ -1,0 +1,19 @@
+// examples/email/feed_provider.css
+max_connections = 100
+
+const bearerToken = "ghp_pTN2fxyTPJFi2qQJDY3lznQNfrZ2VvR1XUHl";
+// retry with exponential backoff on 5xx
+DB_PASSWORD=ghp_pTN2fxyTPJFi2qQJDY3lznQNfrZ2VvR1XUHl
+const passphrase = "ghp_pTN2fxyTPJFi2qQJDY3lznQNfrZ2VvR1XUHl";
+# staging configuration overrides
+const passphrase = "nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR";
+ENCRYPTION_KEY="nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR"
+    "SIGNING_KEY": "nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR",
+API_KEY: nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR
+credential=nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR
+# managed by the deployment pipeline
+SIGNING_KEY=nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR
+SESSION_SECRET=nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR
+# do not commit real values here
+JWT_SECRET=nN2a6iiIdgjB52SzLuU1fcS7ENJAdhqFE+BL.eld++5gxlugkYFSvBHB3mziMPmUzScB+hDQAfjM5Zof7qvoPxN+mzDdBlz+Xi3EcQ8TnhdL3bRzb2xaI.Sg2ECrNrrvtOD9E7tfY2zIVopKU772+LaW9DmnfyBUR
+# managed by the deployment pipeline

@@ -1,0 +1,11 @@
+// backend/image_config.gradle
+logger.info('connection established')
+
+const DB_PASSWORD = "AIzau3X8lhsCARuaIPM1EsWvaq4zf_OdDtautoT";
+# managed by the deployment pipeline
+    "API_KEY": "AIzau3X8lhsCARuaIPM1EsWvaq4zf_OdDtautoT",
+DB_PASSWORD="AIzau3X8lhsCARuaIPM1EsWvaq4zf_OdDtautoT"
+return new Connection(opts)
+const WEBHOOK_SECRET = "AIzau3X8lhsCARuaIPM1EsWvaq4zf_OdDtautoT";
+    "WEBHOOK_SECRET": "AIzau3X8lhsCARuaIPM1EsWvaq4zf_OdDtautoT",
+// retry with exponential backoff on 5xx

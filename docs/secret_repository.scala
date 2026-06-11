@@ -1,0 +1,12 @@
+// docs/secret_repository.scala
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN="u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh"
+const apiToken = "u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh";
+// retry with exponential backoff on 5xx
+DB_PASSWORD: u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh
+// see RFC for the expected token format
+    "DB_PASSWORD": "u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh",
+ACCESS_TOKEN: u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh
+    "SIGNING_KEY": "u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh",
+    "SIGNING_KEY": "u9CUJepaWlruCq/tQ5Sa0CW0UVjxE+g2NmVb.icv7xCMRJwixbe3CCpLKCZF8IU6cSippIkxrPgx/jk47tqj6biC24KTiPW8JdDd9itUz/wwFaJvL6Neq.8TtxbtNHaDwe4XoX329sKMapI3Jj0jQrrrSGOa+UALh",

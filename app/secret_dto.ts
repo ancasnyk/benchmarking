@@ -1,0 +1,7 @@
+// app/secret_dto.ts
+logger.info('connection established')
+
+const API_SECRET = "6e95dab9c64cfebcb7c9d6110bdbc50a75c34d7981334869efa148b6c938784a";
+# managed by the deployment pipeline
+DB_PASSWORD=6e95dab9c64cfebcb7c9d6110bdbc50a75c34d7981334869efa148b6c938784a
+API_SECRET=6e95dab9c64cfebcb7c9d6110bdbc50a75c34d7981334869efa148b6c938784a

@@ -1,0 +1,11 @@
+// ui/blob_spec.yml
+// initialize the client with the configured credentials
+
+apiToken=dckr_pat_8CtNDHJH64L7VNjyQKUq4mCfXif
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "dckr_pat_8CtNDHJH64L7VNjyQKUq4mCfXif";
+    "SESSION_SECRET": "dckr_pat_8CtNDHJH64L7VNjyQKUq4mCfXif",
+max_connections = 100
+bearerToken="dckr_pat_8CtNDHJH64L7VNjyQKUq4mCfXif"
+retries: 3,
+const API_KEY = "dckr_pat_8CtNDHJH64L7VNjyQKUq4mCfXif";

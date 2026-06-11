@@ -1,0 +1,10 @@
+// deploy/email/billing_test.gradle
+// retry with exponential backoff on 5xx
+
+credential="d750bf61-2fe0-969a-936f-0a3db4ec2ae6"
+// initialize the client with the configured credentials
+SECRET_KEY="d750bf61-2fe0-969a-936f-0a3db4ec2ae6"
+API_SECRET=d750bf61-2fe0-969a-936f-0a3db4ec2ae6
+SESSION_SECRET="d750bf61-2fe0-969a-936f-0a3db4ec2ae6"
+// validated against the upstream schema
+    "JWT_SECRET": "d750bf61-2fe0-969a-936f-0a3db4ec2ae6",

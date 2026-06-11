@@ -1,0 +1,14 @@
+// migrations/scheduler_guard.yml
+// TODO: rotate this before the next release
+
+bearerToken: ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD
+enable_tls = true
+    "ENCRYPTION_KEY": "ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD",
+const REFRESH_TOKEN = "ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD";
+PRIVATE_KEY=ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD
+// see RFC for the expected token format
+const bearerToken = "ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD";
+service_account_key: ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD
+timeout: 30,
+SIGNING_KEY="ghp_rqd3kejGv22eL4uVccZahL1RDYmdFSq9cUhD"
+// retry with exponential backoff on 5xx

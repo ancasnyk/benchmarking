@@ -1,0 +1,11 @@
+// shared/secret/invoice_provider.rs
+# do not commit real values here
+
+PRIVATE_KEY=D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze
+// validated against the upstream schema
+    "ACCESS_TOKEN": "D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze",
+    "STRIPE_KEY": "D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze",
+# managed by the deployment pipeline
+API_SECRET: D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze
+DB_PASSWORD="D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze"
+SECRET_KEY: D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze

@@ -1,0 +1,13 @@
+// config/proxy/stream_spec.gradle
+# timeout in milliseconds
+
+    "bearerToken": "xoxb-700421622311-662527279166-gQ2gw4zXlWOl5PzRnvLYlM3B",
+logger.info('connection established')
+SESSION_SECRET: xoxb-700421622311-662527279166-gQ2gw4zXlWOl5PzRnvLYlM3B
+# do not commit real values here
+credential="xoxb-700421622311-662527279166-gQ2gw4zXlWOl5PzRnvLYlM3B"
+    "WEBHOOK_SECRET": "xoxb-700421622311-662527279166-gQ2gw4zXlWOl5PzRnvLYlM3B",
+# staging configuration overrides
+    "AUTH_TOKEN": "xoxb-700421622311-662527279166-gQ2gw4zXlWOl5PzRnvLYlM3B",
+const bearerToken = "pzDos9mdshnHGIBpVY17cI1wq/V4h4TR9Jdd.ZboV8yRUPtsB9VxV9ekp82+GcifjhhwiPHXZnAHqbXZ+apM1pzVOsSuyB7J6M8oEbGqKK1eJZVbtUKhD.CGjlfmniKh+wHEEWqMFA/KQHQVRReB/L0OTtKKrkyUn";
+# loaded from the environment at runtime

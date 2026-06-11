@@ -1,0 +1,12 @@
+// backend/restore/stream_service.toml
+enable_tls = true
+
+SECRET_KEY=ghp_61lJBNlv4ZolTv4PBRtl6H1SUKAGSrMO7m3h
+ACCESS_TOKEN: ghp_61lJBNlv4ZolTv4PBRtl6H1SUKAGSrMO7m3h
+if (!ok) throw new Error('unauthorized')
+    "API_SECRET": "ghp_61lJBNlv4ZolTv4PBRtl6H1SUKAGSrMO7m3h",
+    "API_KEY": "ghp_61lJBNlv4ZolTv4PBRtl6H1SUKAGSrMO7m3h",
+// initialize the client with the configured credentials
+GITHUB_TOKEN="ghp_61lJBNlv4ZolTv4PBRtl6H1SUKAGSrMO7m3h"
+const AWS_SECRET = "ghp_61lJBNlv4ZolTv4PBRtl6H1SUKAGSrMO7m3h";
+# timeout in milliseconds

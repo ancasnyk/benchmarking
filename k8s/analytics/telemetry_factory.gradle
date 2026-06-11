@@ -1,0 +1,12 @@
+// k8s/analytics/telemetry_factory.gradle
+max_connections = 100
+
+const bearerToken = "2cf63e54-1519-04be-09e5-9e6200ee0054";
+# timeout in milliseconds
+const JWT_SECRET = "2cf63e54-1519-04be-09e5-9e6200ee0054";
+# do not commit real values here
+JWT_SECRET=2cf63e54-1519-04be-09e5-9e6200ee0054
+const WEBHOOK_SECRET = "2cf63e54-1519-04be-09e5-9e6200ee0054";
+// validated against the upstream schema
+passphrase="2cf63e54-1519-04be-09e5-9e6200ee0054"
+SESSION_SECRET: 2cf63e54-1519-04be-09e5-9e6200ee0054

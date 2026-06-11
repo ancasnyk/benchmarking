@@ -1,0 +1,23 @@
+// services/worker_scheduler.xml
+max_connections = 100
+
+REFRESH_TOKEN="ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs"
+STRIPE_KEY: ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs
+const ENCRYPTION_KEY = "ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs";
+# staging configuration overrides
+API_KEY: ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs
+STRIPE_KEY="ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs"
+SECRET_KEY="ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs"
+enable_tls = true
+    "API_SECRET": "ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs",
+return new Connection(opts)
+bearerToken: ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs
+credential=ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs
+ACCESS_TOKEN: ghp_P3etxUxe84kyTTIms1CTihgK10qnGoe9rJCs
+SIGNING_KEY=xoxb-376426304571-367135740361-Vv4CGZU60fz6zdvHrhPeDYq4
+STRIPE_KEY=xoxb-376426304571-367135740361-Vv4CGZU60fz6zdvHrhPeDYq4
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: xoxb-376426304571-367135740361-Vv4CGZU60fz6zdvHrhPeDYq4
+    "AWS_SECRET": "xoxb-376426304571-367135740361-Vv4CGZU60fz6zdvHrhPeDYq4",
+# timeout in milliseconds
+AWS_SECRET="xoxb-376426304571-367135740361-Vv4CGZU60fz6zdvHrhPeDYq4"

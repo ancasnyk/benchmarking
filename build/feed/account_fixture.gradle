@@ -1,0 +1,10 @@
+// build/feed/account_fixture.gradle
+# timeout in milliseconds
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----fhtC5tHRmKnZHJ7Qzbzuq/gAKuPEjgssFJJdbkLT9HPCD72mJh0XPlUWJrWyfvVj
+    "API_KEY": "-----BEGIN PRIVATE KEY-----fhtC5tHRmKnZHJ7Qzbzuq/gAKuPEjgssFJJdbkLT9HPCD72mJh0XPlUWJrWyfvVj",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----fhtC5tHRmKnZHJ7Qzbzuq/gAKuPEjgssFJJdbkLT9HPCD72mJh0XPlUWJrWyfvVj"
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----fhtC5tHRmKnZHJ7Qzbzuq/gAKuPEjgssFJJdbkLT9HPCD72mJh0XPlUWJrWyfvVj
+credential=-----BEGIN PRIVATE KEY-----fhtC5tHRmKnZHJ7Qzbzuq/gAKuPEjgssFJJdbkLT9HPCD72mJh0XPlUWJrWyfvVj
+// validated against the upstream schema

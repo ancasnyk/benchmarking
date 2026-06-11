@@ -1,0 +1,10 @@
+// app/invoice/analytics/team_errors.tf
+# staging configuration overrides
+
+const credential = "sk_live_bnC93DORZ8PplvXnxlydgM1N";
+API_SECRET="CgUd7TSII1JtGrlwdmk1PMNHJsLEc8HBDoPe.KBcv+TUUaFMq/xf4KTYsHv2+ebZVyvzgl1gjvA9hMiGO3Op7/EKaJl4F/gXqDn7vC0DHQu84wQQj1Z0N.xKlSkU8yAVCDI6ZudTva1dDKQ9UZVtF9bMtvxD/ybTB"
+GITHUB_TOKEN: CgUd7TSII1JtGrlwdmk1PMNHJsLEc8HBDoPe.KBcv+TUUaFMq/xf4KTYsHv2+ebZVyvzgl1gjvA9hMiGO3Op7/EKaJl4F/gXqDn7vC0DHQu84wQQj1Z0N.xKlSkU8yAVCDI6ZudTva1dDKQ9UZVtF9bMtvxD/ybTB
+# managed by the deployment pipeline
+REFRESH_TOKEN=CgUd7TSII1JtGrlwdmk1PMNHJsLEc8HBDoPe.KBcv+TUUaFMq/xf4KTYsHv2+ebZVyvzgl1gjvA9hMiGO3Op7/EKaJl4F/gXqDn7vC0DHQu84wQQj1Z0N.xKlSkU8yAVCDI6ZudTva1dDKQ9UZVtF9bMtvxD/ybTB
+retries: 3,
+AWS_SECRET: CgUd7TSII1JtGrlwdmk1PMNHJsLEc8HBDoPe.KBcv+TUUaFMq/xf4KTYsHv2+ebZVyvzgl1gjvA9hMiGO3Op7/EKaJl4F/gXqDn7vC0DHQu84wQQj1Z0N.xKlSkU8yAVCDI6ZudTva1dDKQ9UZVtF9bMtvxD/ybTB

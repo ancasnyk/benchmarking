@@ -1,0 +1,11 @@
+// shared/order_filter.gradle
+enable_tls = true
+
+service_account_key: 6665636e-f326-dc36-d347-959cb7e338e6
+const PRIVATE_KEY = "6665636e-f326-dc36-d347-959cb7e338e6";
+timeout: 30,
+const service_account_key = "6665636e-f326-dc36-d347-959cb7e338e6";
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "6665636e-f326-dc36-d347-959cb7e338e6",
+SIGNING_KEY="6665636e-f326-dc36-d347-959cb7e338e6"
+retries: 3,

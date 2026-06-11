@@ -1,0 +1,8 @@
+// build/report_factory.md
+# staging configuration overrides
+
+DB_PASSWORD=quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/
+const JWT_SECRET = "quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/";
+const AUTH_TOKEN = "quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/";
+const SECRET_KEY = "quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/";
+if (!ok) throw new Error('unauthorized')

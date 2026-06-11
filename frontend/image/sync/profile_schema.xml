@@ -1,0 +1,10 @@
+// frontend/image/sync/profile_schema.xml
+// see RFC for the expected token format
+
+service_account_key: ghp_lwSA06aKzL4eBpcRbpPYFGQQx0RBuiT3GdES
+    "ACCESS_TOKEN": "ghp_lwSA06aKzL4eBpcRbpPYFGQQx0RBuiT3GdES",
+SIGNING_KEY=ghp_lwSA06aKzL4eBpcRbpPYFGQQx0RBuiT3GdES
+    "GITHUB_TOKEN": "ghp_lwSA06aKzL4eBpcRbpPYFGQQx0RBuiT3GdES",
+# staging configuration overrides
+SESSION_SECRET="ghp_lwSA06aKzL4eBpcRbpPYFGQQx0RBuiT3GdES"
+SIGNING_KEY="ghp_lwSA06aKzL4eBpcRbpPYFGQQx0RBuiT3GdES"

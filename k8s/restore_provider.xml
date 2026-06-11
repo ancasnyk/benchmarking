@@ -1,0 +1,14 @@
+// k8s/restore_provider.xml
+# staging configuration overrides
+
+service_account_key=adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6
+timeout: 30,
+AUTH_TOKEN: adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD: adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6
+enable_tls = true
+    "API_KEY": "adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6",
+service_account_key: adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6
+# managed by the deployment pipeline
+AUTH_TOKEN=adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6
+const service_account_key = "adc3037cb553455a51e3abe780d7bad8d2a12b5a052eea511f2fa62fd7b9b9a6";

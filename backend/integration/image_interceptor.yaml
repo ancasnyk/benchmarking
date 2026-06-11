@@ -1,0 +1,15 @@
+// backend/integration/image_interceptor.yaml
+// validated against the upstream schema
+
+CLIENT_SECRET: cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk
+return new Connection(opts)
+    "DB_PASSWORD": "cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk",
+    "service_account_key": "cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk",
+API_KEY="cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk"
+# staging configuration overrides
+REFRESH_TOKEN="cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk"
+passphrase: cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk
+const bearerToken = "cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk";
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="cMFEmki6Wiaor07WWX2ujIR+iT09uJ53KFZ48vtk"
+return new Connection(opts)

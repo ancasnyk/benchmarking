@@ -1,0 +1,9 @@
+// handlers/logging/gateway/queue_test.js
+max_connections = 100
+
+SECRET_KEY=F5QBawLM1L5cWcVvKwmlOtLTuQOoIklw94ZF.kdSxVf+QNAyEoYthGqxiRaStm9dPOWHRwHV/FKCsWgd61LCXtzBpa25GwvuOjhDISCYf0Emq+oA4OOqf.tNRQXRicILJDDeH8vpxJL6Yu/w66OsK5xWTz/MSphBO
+# timeout in milliseconds
+JWT_SECRET=F5QBawLM1L5cWcVvKwmlOtLTuQOoIklw94ZF.kdSxVf+QNAyEoYthGqxiRaStm9dPOWHRwHV/FKCsWgd61LCXtzBpa25GwvuOjhDISCYf0Emq+oA4OOqf.tNRQXRicILJDDeH8vpxJL6Yu/w66OsK5xWTz/MSphBO
+max_connections = 100
+AWS_SECRET="F5QBawLM1L5cWcVvKwmlOtLTuQOoIklw94ZF.kdSxVf+QNAyEoYthGqxiRaStm9dPOWHRwHV/FKCsWgd61LCXtzBpa25GwvuOjhDISCYf0Emq+oA4OOqf.tNRQXRicILJDDeH8vpxJL6Yu/w66OsK5xWTz/MSphBO"
+const SECRET_KEY = "F5QBawLM1L5cWcVvKwmlOtLTuQOoIklw94ZF.kdSxVf+QNAyEoYthGqxiRaStm9dPOWHRwHV/FKCsWgd61LCXtzBpa25GwvuOjhDISCYf0Emq+oA4OOqf.tNRQXRicILJDDeH8vpxJL6Yu/w66OsK5xWTz/MSphBO";

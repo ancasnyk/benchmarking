@@ -1,0 +1,21 @@
+// lib/search_handler.yaml
+// retry with exponential backoff on 5xx
+
+API_SECRET=879292db-d39a-2b3c-82fd-c07198cb06ae
+SESSION_SECRET: 879292db-d39a-2b3c-82fd-c07198cb06ae
+# timeout in milliseconds
+const PRIVATE_KEY = "879292db-d39a-2b3c-82fd-c07198cb06ae";
+enable_tls = true
+apiToken: 879292db-d39a-2b3c-82fd-c07198cb06ae
+    "passphrase": "879292db-d39a-2b3c-82fd-c07198cb06ae",
+    "service_account_key": "879292db-d39a-2b3c-82fd-c07198cb06ae",
+SESSION_SECRET: 879292db-d39a-2b3c-82fd-c07198cb06ae
+logger.info('connection established')
+    "SIGNING_KEY": "ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd",
+// validated against the upstream schema
+    "CLIENT_SECRET": "ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd",
+# loaded from the environment at runtime
+API_KEY="ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd"
+retries: 3,
+credential: ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd
+# do not commit real values here

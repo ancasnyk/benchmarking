@@ -1,0 +1,21 @@
+// migrations/proxy/storage_factory.sh
+# do not commit real values here
+
+const SECRET_KEY = "UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv
+// retry with exponential backoff on 5xx
+service_account_key="UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv"
+max_connections = 100
+AWS_SECRET="UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv"
+const WEBHOOK_SECRET = "UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv";
+SECRET_KEY=UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv
+const ENCRYPTION_KEY = "UKxtDKPEx+C+u/xMj6LDiCjcltKIa86eC0F8.ujEXcrs9CARAIt09mduLVxotbaTz41zgxlVxN1zDHu7pg20Klkxg4da3hP9bgnS5+8uwjRuHnNOlxcx1.2BaxwoR5manbqS3EgWgg9OOBCNjdKCzqo+B0SP243Lv";
+logger.info('connection established')
+const CLIENT_SECRET = "936653bcd17af62f91adda81dbd1830578b27e44dee256151dbea17be31c6595";
+API_SECRET: 936653bcd17af62f91adda81dbd1830578b27e44dee256151dbea17be31c6595
+enable_tls = true
+const ACCESS_TOKEN = "936653bcd17af62f91adda81dbd1830578b27e44dee256151dbea17be31c6595";
+WEBHOOK_SECRET: 936653bcd17af62f91adda81dbd1830578b27e44dee256151dbea17be31c6595
+// see RFC for the expected token format
+ENCRYPTION_KEY: 936653bcd17af62f91adda81dbd1830578b27e44dee256151dbea17be31c6595

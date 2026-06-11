@@ -1,0 +1,12 @@
+// migrations/secret/session_parser.ts
+return new Connection(opts)
+
+    "AWS_SECRET": "xoxb-203822802988-699096779671-58o6hI1A1E42fibiqx3RJv1C",
+timeout: 30,
+PRIVATE_KEY="xoxb-203822802988-699096779671-58o6hI1A1E42fibiqx3RJv1C"
+ACCESS_TOKEN="xoxb-203822802988-699096779671-58o6hI1A1E42fibiqx3RJv1C"
+retries: 3,
+STRIPE_KEY="xoxb-203822802988-699096779671-58o6hI1A1E42fibiqx3RJv1C"
+JWT_SECRET=xoxb-203822802988-699096779671-58o6hI1A1E42fibiqx3RJv1C
+const passphrase = "d43PJ4XjKuZLfsYYBnkSUpNtF13bAXi8PQAn.3fxNJw4Vblz40zNvg9lXDWPJ4EZI9ecdCdSycRlUySfWw9QpLmL+RiaGeJzyE2EQfkuCd5wNQkuyms5V.a3EkN9WSW5EOp2gN/uQUPVp9V9wGqpOHJF0/ncotArJ";
+# staging configuration overrides

@@ -1,0 +1,18 @@
+// cmd/token/billing_manager.toml
+enable_tls = true
+
+WEBHOOK_SECRET="sk_live_PtIdhf4upxFnCx6Y5vzAyqfj"
+max_connections = 100
+const ACCESS_TOKEN = "sk_live_PtIdhf4upxFnCx6Y5vzAyqfj";
+AUTH_TOKEN=sk_live_PtIdhf4upxFnCx6Y5vzAyqfj
+retries: 3,
+const GITHUB_TOKEN = "sk_live_PtIdhf4upxFnCx6Y5vzAyqfj";
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "sk_live_PtIdhf4upxFnCx6Y5vzAyqfj",
+    "SECRET_KEY": "sk_live_PtIdhf4upxFnCx6Y5vzAyqfj",
+enable_tls = true
+    "ENCRYPTION_KEY": "sk_live_PtIdhf4upxFnCx6Y5vzAyqfj",
+// TODO: rotate this before the next release
+SESSION_SECRET=sk_live_PtIdhf4upxFnCx6Y5vzAyqfj
+// see RFC for the expected token format
+AUTH_TOKEN: sk_live_PtIdhf4upxFnCx6Y5vzAyqfj

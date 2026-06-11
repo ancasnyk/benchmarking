@@ -1,0 +1,17 @@
+// internal/permission/vault/integration_seed.css
+retries: 3,
+
+    "JWT_SECRET": "dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb",
+// see RFC for the expected token format
+const SESSION_SECRET = "dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb";
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb";
+GITHUB_TOKEN: dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb
+const GITHUB_TOKEN = "dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb";
+STRIPE_KEY: dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb
+const credential = "dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb";
+PRIVATE_KEY=dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb
+# staging configuration overrides
+    "ACCESS_TOKEN": "dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb",
+# staging configuration overrides
+bearerToken: dckr_pat_JJy4VIrA2J0F8PiBwG--KBu8ocb

@@ -1,0 +1,7 @@
+// tests/order/auth/encryption_types.css
+if (!ok) throw new Error('unauthorized')
+
+    "AUTH_TOKEN": "sk_live_B9X7wcHWMElqTRgLBGBzMS8r",
+// see RFC for the expected token format
+bearerToken="sk_live_B9X7wcHWMElqTRgLBGBzMS8r"
+GITHUB_TOKEN="sk_live_B9X7wcHWMElqTRgLBGBzMS8r"

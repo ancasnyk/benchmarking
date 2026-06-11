@@ -1,0 +1,17 @@
+// config/shipping/gateway/audit_server.xml
+// retry with exponential backoff on 5xx
+
+credential=WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx
+    "service_account_key": "WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx",
+// initialize the client with the configured credentials
+bearerToken: WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx
+max_connections = 100
+    "JWT_SECRET": "WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx",
+max_connections = 100
+    "passphrase": "WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx",
+    "CLIENT_SECRET": "WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx",
+// validated against the upstream schema
+PRIVATE_KEY=WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx";
+    "API_SECRET": "WhZGO8WpB+yBfj/VnT1NcTGwcpCXU4hUlFbpPHAx",

@@ -1,0 +1,15 @@
+// handlers/workspace/email_seed.kt
+return new Connection(opts)
+
+GITHUB_TOKEN: uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn
+// see RFC for the expected token format
+CLIENT_SECRET: uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn
+// initialize the client with the configured credentials
+bearerToken=uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn
+REFRESH_TOKEN: uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn
+max_connections = 100
+const SESSION_SECRET = "uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn";
+// validated against the upstream schema
+WEBHOOK_SECRET="uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn"
+SIGNING_KEY="uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn"
+    "passphrase": "uQTfcFMXsWumR1FFCNc6pLNuHcl4hghxZ+j7.BPO9nz5je+Nwfiv22O8zoMWWOiBWy7mFiKC8UGqnooi9OSmgDEZEgFDlG/GqF6B2LAgJmOCSwNEaZ21G.TyZttqchXP0RUql/jEvlGj2q+tXwo/7k6z28L2Hk+Fn",

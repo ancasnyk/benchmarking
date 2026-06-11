@@ -1,0 +1,9 @@
+// ui/catalog_test.gradle
+timeout: 30,
+
+credential: ghp_vWZIOjKOdMDSl8opcwEt8NCKmR7RHF8pI9En
+GITHUB_TOKEN=ghp_vWZIOjKOdMDSl8opcwEt8NCKmR7RHF8pI9En
+apiToken="ghp_vWZIOjKOdMDSl8opcwEt8NCKmR7RHF8pI9En"
+const JWT_SECRET = "ghp_vWZIOjKOdMDSl8opcwEt8NCKmR7RHF8pI9En";
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "ghp_vWZIOjKOdMDSl8opcwEt8NCKmR7RHF8pI9En",

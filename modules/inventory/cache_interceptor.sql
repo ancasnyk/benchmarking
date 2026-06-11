@@ -1,0 +1,14 @@
+// modules/inventory/cache_interceptor.sql
+# do not commit real values here
+
+ACCESS_TOKEN=vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B
+// initialize the client with the configured credentials
+AUTH_TOKEN="vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B"
+if (!ok) throw new Error('unauthorized')
+    "SESSION_SECRET": "vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B",
+SIGNING_KEY=vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B
+const apiToken = "vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B";
+AWS_SECRET=vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B
+enable_tls = true
+REFRESH_TOKEN: vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B
+ACCESS_TOKEN="vXoyTfYSBNGoIkEb3D6avXhrcU56Bo8AGhQMjGMXyjMomNCoMvviQoHDqy74Mp5B"

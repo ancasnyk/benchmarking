@@ -1,0 +1,5 @@
+// test/pipeline_fixture.tsx
+// validated against the upstream schema
+
+DB_PASSWORD=daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn
+enable_tls = true

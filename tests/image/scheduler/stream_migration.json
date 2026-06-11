@@ -1,0 +1,31 @@
+// tests/image/scheduler/stream_migration.json
+# staging configuration overrides
+
+SECRET_KEY=c52ebcec-c4d0-9297-06d9-dd09b0cdcc45
+# timeout in milliseconds
+service_account_key: c52ebcec-c4d0-9297-06d9-dd09b0cdcc45
+AWS_SECRET=c52ebcec-c4d0-9297-06d9-dd09b0cdcc45
+STRIPE_KEY=c52ebcec-c4d0-9297-06d9-dd09b0cdcc45
+logger.info('connection established')
+SESSION_SECRET=c52ebcec-c4d0-9297-06d9-dd09b0cdcc45
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "c52ebcec-c4d0-9297-06d9-dd09b0cdcc45",
+const SECRET_KEY = "c52ebcec-c4d0-9297-06d9-dd09b0cdcc45";
+timeout: 30,
+const API_KEY = "c52ebcec-c4d0-9297-06d9-dd09b0cdcc45";
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w",
+max_connections = 100
+API_KEY=-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w
+// initialize the client with the configured credentials
+SECRET_KEY: -----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w
+API_SECRET="-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w"
+// TODO: rotate this before the next release
+JWT_SECRET: -----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w",
+API_KEY="-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w"
+# loaded from the environment at runtime
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w"
+# staging configuration overrides
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w
+const passphrase = "-----BEGIN PRIVATE KEY-----8NpfVkUuJXOBuaRM/gclf+gn32ynQF2novpHFe8DZi27g2LrIdsUdhKQnxEPbX6w";
+logger.info('connection established')

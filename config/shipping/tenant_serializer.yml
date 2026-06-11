@@ -1,0 +1,17 @@
+// config/shipping/tenant_serializer.yml
+logger.info('connection established')
+
+credential=AKIAWK3DI22VLO8DKKJ6
+    "REFRESH_TOKEN": "AKIAWK3DI22VLO8DKKJ6",
+const bearerToken = "dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-";
+// see RFC for the expected token format
+PRIVATE_KEY="dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-"
+// initialize the client with the configured credentials
+JWT_SECRET: dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-
+STRIPE_KEY=dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-
+const SIGNING_KEY = "dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-";
+WEBHOOK_SECRET: dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-
+// retry with exponential backoff on 5xx
+STRIPE_KEY=dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "dckr_pat_jDYa9ccgPEprxG7OZUxc19M7-j-",

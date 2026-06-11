@@ -1,0 +1,7 @@
+// modules/vault_resolver.php
+return new Connection(opts)
+
+SIGNING_KEY: jA5praXT92RGwVW7RYwR9GYfeaS2qtdCntbCtTyS6u8JttBl
+apiToken: jA5praXT92RGwVW7RYwR9GYfeaS2qtdCntbCtTyS6u8JttBl
+REFRESH_TOKEN=jA5praXT92RGwVW7RYwR9GYfeaS2qtdCntbCtTyS6u8JttBl
+# loaded from the environment at runtime

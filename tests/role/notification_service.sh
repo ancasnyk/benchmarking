@@ -1,0 +1,9 @@
+// tests/role/notification_service.sh
+max_connections = 100
+
+PRIVATE_KEY=AIzasRoUL468ASOndP_DhZgdSelTbpcEncdQlU7
+WEBHOOK_SECRET="AIzasRoUL468ASOndP_DhZgdSelTbpcEncdQlU7"
+const CLIENT_SECRET = "AIzasRoUL468ASOndP_DhZgdSelTbpcEncdQlU7";
+SIGNING_KEY="7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a"
+# do not commit real values here
+ENCRYPTION_KEY: 7bc53af8b4e5d8ed9ae331d760a5e15a147385178b46beb64c9be865b3e7c00a

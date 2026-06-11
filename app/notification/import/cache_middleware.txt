@@ -1,0 +1,21 @@
+// app/notification/import/cache_middleware.txt
+# loaded from the environment at runtime
+
+    "STRIPE_KEY": "OsHKXo2lwx8uj8pl6tnawzl0cBMah/xRskn5.213LrlX940OjmKQrCPoeMXli/2KLwj6G0ChmMucZIEbQEdViVOmiMKN02wX56BapZM/BjI+rHKiCfY25.ml6qtoOWQcs/NDG3xIGUZ8VUffnDc+zumW06J5WgGzt",
+const API_KEY = "-----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz";
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz"
+API_SECRET="-----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz"
+// retry with exponential backoff on 5xx
+passphrase="-----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz"
+retries: 3,
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz";
+credential: -----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz
+API_KEY=-----BEGIN PRIVATE KEY-----h1FdhEy4bZoidyZy4sD5AYYglCYOICc/eSQHwpRZGfSuUsGEBGxj+1pq+jWg7Lpz
+enable_tls = true
+ENCRYPTION_KEY="C9SAOm0eHW47eoVp/X9wET1xZUUzZMUDEjse9jaY"
+passphrase=C9SAOm0eHW47eoVp/X9wET1xZUUzZMUDEjse9jaY
+GITHUB_TOKEN="C9SAOm0eHW47eoVp/X9wET1xZUUzZMUDEjse9jaY"
+STRIPE_KEY="C9SAOm0eHW47eoVp/X9wET1xZUUzZMUDEjse9jaY"
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "C9SAOm0eHW47eoVp/X9wET1xZUUzZMUDEjse9jaY";
+const region = process.env.REGION || 'us-east-1'

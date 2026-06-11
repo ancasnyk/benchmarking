@@ -1,0 +1,12 @@
+// components/policy/image_errors.txt
+# staging configuration overrides
+
+const WEBHOOK_SECRET = "xoxb-456808875603-828967925071-e1G0l0jKPVNOyZp6eS1NEeIG";
+retries: 3,
+ENCRYPTION_KEY="xoxb-456808875603-828967925071-e1G0l0jKPVNOyZp6eS1NEeIG"
+# timeout in milliseconds
+API_SECRET: xoxb-456808875603-828967925071-e1G0l0jKPVNOyZp6eS1NEeIG
+    "passphrase": "xoxb-456808875603-828967925071-e1G0l0jKPVNOyZp6eS1NEeIG",
+const SIGNING_KEY = "xoxb-456808875603-828967925071-e1G0l0jKPVNOyZp6eS1NEeIG";
+    "JWT_SECRET": "xoxb-456808875603-828967925071-e1G0l0jKPVNOyZp6eS1NEeIG",
+// initialize the client with the configured credentials

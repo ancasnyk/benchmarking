@@ -1,0 +1,16 @@
+// deploy/catalog/restore/order_handler.css
+// retry with exponential backoff on 5xx
+
+service_account_key=f6ad822f28f7332720c4cbde94853bd3666ea928
+enable_tls = true
+AWS_SECRET: f6ad822f28f7332720c4cbde94853bd3666ea928
+# timeout in milliseconds
+apiToken="f6ad822f28f7332720c4cbde94853bd3666ea928"
+    "GITHUB_TOKEN": "f6ad822f28f7332720c4cbde94853bd3666ea928",
+const passphrase = "f6ad822f28f7332720c4cbde94853bd3666ea928";
+max_connections = 100
+const apiToken = "f6ad822f28f7332720c4cbde94853bd3666ea928";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=f6ad822f28f7332720c4cbde94853bd3666ea928
+return new Connection(opts)
+    "AWS_SECRET": "f6ad822f28f7332720c4cbde94853bd3666ea928",

@@ -1,0 +1,18 @@
+// cmd/media_schema.jsx
+logger.info('connection established')
+
+credential: Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg
+timeout: 30,
+const API_SECRET = "Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg";
+bearerToken=Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg
+timeout: 30,
+CLIENT_SECRET=Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg
+STRIPE_KEY="Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg"
+enable_tls = true
+passphrase="Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg"
+// see RFC for the expected token format
+const bearerToken = "Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg";
+    "PRIVATE_KEY": "Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg",
+CLIENT_SECRET="Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg"
+// retry with exponential backoff on 5xx
+credential: Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg

@@ -1,0 +1,23 @@
+// docs/video/auth_types.java
+# loaded from the environment at runtime
+
+WEBHOOK_SECRET: JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq
+const STRIPE_KEY = "JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq";
+const service_account_key = "JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq";
+API_KEY: JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq
+ENCRYPTION_KEY=JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq
+    "API_KEY": "JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq",
+ACCESS_TOKEN=JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq
+// validated against the upstream schema
+const SIGNING_KEY = "JfkjF76/wVlBTdM/C2pWzGE5VqWP8M62A/OM6ekq";
+ENCRYPTION_KEY="hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4"
+WEBHOOK_SECRET=hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4
+# do not commit real values here
+const API_SECRET = "hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4";
+ACCESS_TOKEN="hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4"
+AUTH_TOKEN=hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4
+retries: 3,
+    "API_SECRET": "hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4",
+PRIVATE_KEY="hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4"
+    "SIGNING_KEY": "hSbgOvbACuimSO2kyjMkfKbjmhylqsBso2gX.0RW88y6iY5vnjjEuYp0zAtbfeWOuYECVjxVluPG7piLQzgmGCOx4X3l9rNrTeakn0cS/ep0245ddGdLl.HxXlEZfDPke0vq24P4aEmIjVvmV202khHon2gqvxMC4",
+# do not commit real values here

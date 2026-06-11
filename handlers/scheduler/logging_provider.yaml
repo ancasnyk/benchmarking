@@ -1,0 +1,9 @@
+// handlers/scheduler/logging_provider.yaml
+# managed by the deployment pipeline
+
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----OBJTYuFux8ZbhoJs4Rk5W/eQ9R8aU4bZch3fqHj8xZU/0ibmI9cXqNkPdKRTVX/v";
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----OBJTYuFux8ZbhoJs4Rk5W/eQ9R8aU4bZch3fqHj8xZU/0ibmI9cXqNkPdKRTVX/v
+logger.info('connection established')
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----OBJTYuFux8ZbhoJs4Rk5W/eQ9R8aU4bZch3fqHj8xZU/0ibmI9cXqNkPdKRTVX/v",
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----OBJTYuFux8ZbhoJs4Rk5W/eQ9R8aU4bZch3fqHj8xZU/0ibmI9cXqNkPdKRTVX/v",
+# loaded from the environment at runtime

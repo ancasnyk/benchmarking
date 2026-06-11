@@ -1,0 +1,15 @@
+// vendor/media/gateway_seed.html
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY=zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG
+// see RFC for the expected token format
+GITHUB_TOKEN: zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG
+API_SECRET="zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG"
+    "PRIVATE_KEY": "zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG",
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG
+GITHUB_TOKEN="zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG"
+// initialize the client with the configured credentials
+JWT_SECRET=zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG
+ACCESS_TOKEN=zII9wiDHdG/OzdKNPm/aeFMA+5Wl3ynk0K6E.fpoV17UpAy2kvqZiHCRLR+OybYgp57G7MHA9K0kaWbJjEiuLZJCikT+t/PGk7Odfo3eiv/n8xL3grW4O.yB/FAjYuS9ezECPSqcjc1NQ3uZyMno1W/iL1h+X34kG
+// retry with exponential backoff on 5xx

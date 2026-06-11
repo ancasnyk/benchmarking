@@ -1,0 +1,14 @@
+// test/product/auth_repository.json
+enable_tls = true
+
+    "STRIPE_KEY": "xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb",
+timeout: 30,
+AUTH_TOKEN="xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb"
+# do not commit real values here
+    "API_SECRET": "xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb",
+SESSION_SECRET=xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb
+    "GITHUB_TOKEN": "xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb",
+max_connections = 100
+    "ENCRYPTION_KEY": "xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb",
+# loaded from the environment at runtime
+SESSION_SECRET=xoxb-21770954193-998338011822-gjKgrvEMrkbHWS9B4mtsfcFb

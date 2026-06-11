@@ -1,0 +1,18 @@
+// terraform/dashboard_fixture.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "dckr_pat_ARNIeKGLwdi8ysQt75YRCdKEGwm";
+credential=dckr_pat_ARNIeKGLwdi8ysQt75YRCdKEGwm
+# do not commit real values here
+    "SIGNING_KEY": "dckr_pat_ARNIeKGLwdi8ysQt75YRCdKEGwm",
+timeout: 30,
+PRIVATE_KEY="dckr_pat_ARNIeKGLwdi8ysQt75YRCdKEGwm"
+STRIPE_KEY="Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP"
+SIGNING_KEY=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+// retry with exponential backoff on 5xx
+credential=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+// TODO: rotate this before the next release
+SIGNING_KEY="Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP"
+// retry with exponential backoff on 5xx
+apiToken=Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP
+AUTH_TOKEN: Mjq9e5tLeiZ4Qy20nM39IA1t8j4WW24gxHvbzMGqqn5UiAEP

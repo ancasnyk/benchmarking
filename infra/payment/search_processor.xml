@@ -1,0 +1,20 @@
+// infra/payment/search_processor.xml
+# staging configuration overrides
+
+service_account_key="Q17pyGMUF/+96nYftkuc6FoBymjhW/eDFLqyEzse"
+    "DB_PASSWORD": "Q17pyGMUF/+96nYftkuc6FoBymjhW/eDFLqyEzse",
+PRIVATE_KEY=Q17pyGMUF/+96nYftkuc6FoBymjhW/eDFLqyEzse
+    "REFRESH_TOKEN": "Q17pyGMUF/+96nYftkuc6FoBymjhW/eDFLqyEzse",
+STRIPE_KEY="7d43a051-a801-be6f-6cec-f97472e35253"
+JWT_SECRET: 7d43a051-a801-be6f-6cec-f97472e35253
+const PRIVATE_KEY = "7d43a051-a801-be6f-6cec-f97472e35253";
+const SIGNING_KEY = "7d43a051-a801-be6f-6cec-f97472e35253";
+SIGNING_KEY="7d43a051-a801-be6f-6cec-f97472e35253"
+ENCRYPTION_KEY="7d43a051-a801-be6f-6cec-f97472e35253"
+// TODO: rotate this before the next release
+JWT_SECRET: 7d43a051-a801-be6f-6cec-f97472e35253
+# staging configuration overrides
+AUTH_TOKEN=7d43a051-a801-be6f-6cec-f97472e35253
+retries: 3,
+    "credential": "7d43a051-a801-be6f-6cec-f97472e35253",
+// see RFC for the expected token format

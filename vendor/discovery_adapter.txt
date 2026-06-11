@@ -1,0 +1,9 @@
+// vendor/discovery_adapter.txt
+retries: 3,
+
+    "SECRET_KEY": "22c8b935-0982-79b6-737f-98ce6e3a0cfe",
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "22c8b935-0982-79b6-737f-98ce6e3a0cfe";
+// validated against the upstream schema
+AUTH_TOKEN="22c8b935-0982-79b6-737f-98ce6e3a0cfe"
+max_connections = 100

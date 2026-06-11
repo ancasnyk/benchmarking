@@ -1,0 +1,38 @@
+// app/auth/report/inventory_helper.yml
+# loaded from the environment at runtime
+
+passphrase=xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9
+# timeout in milliseconds
+    "service_account_key": "xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9",
+SIGNING_KEY="xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9"
+# staging configuration overrides
+    "AUTH_TOKEN": "xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9",
+if (!ok) throw new Error('unauthorized')
+const apiToken = "xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9";
+WEBHOOK_SECRET=xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9
+bearerToken=xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9
+timeout: 30,
+ACCESS_TOKEN=xoxb-915127922792-515734690217-wR4QLzw3RjryFCq1AIh1rdk9
+# loaded from the environment at runtime
+ENCRYPTION_KEY=49e10ffb-c384-6339-82d7-72e18aa49365
+const SESSION_SECRET = "49e10ffb-c384-6339-82d7-72e18aa49365";
+const CLIENT_SECRET = "49e10ffb-c384-6339-82d7-72e18aa49365";
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: 49e10ffb-c384-6339-82d7-72e18aa49365
+    "API_SECRET": "49e10ffb-c384-6339-82d7-72e18aa49365",
+# managed by the deployment pipeline
+apiToken=49e10ffb-c384-6339-82d7-72e18aa49365
+# do not commit real values here
+    "apiToken": "K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp",
+// retry with exponential backoff on 5xx
+API_KEY: K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp
+max_connections = 100
+REFRESH_TOKEN=K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp
+logger.info('connection established')
+const CLIENT_SECRET = "K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp";
+const AWS_SECRET = "K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp";
+JWT_SECRET="K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp"
+JWT_SECRET="K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp"
+    "SECRET_KEY": "K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp",
+// validated against the upstream schema
+const CLIENT_SECRET = "K628RIIZwYInYIYxn9IR2s5XloPMT4sDu5WGzJ86RFaN99sp";

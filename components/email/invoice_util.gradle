@@ -1,0 +1,8 @@
+// components/email/invoice_util.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "AWS_SECRET": "990OzBNoXG177dlLQrAos+75b5KqwIIIAghj.+CWv6WQibxAvld6qrFhUdXHq74aZ6CI+CBl1sQKvniKtW5FmILe2kRSiuufylBnwZcfjO4L+y/MdxWOc.lCR0bHrfQoCKxLu66XhiDxmNqhnCaCbGh6ovF4gg74e",
+PRIVATE_KEY="990OzBNoXG177dlLQrAos+75b5KqwIIIAghj.+CWv6WQibxAvld6qrFhUdXHq74aZ6CI+CBl1sQKvniKtW5FmILe2kRSiuufylBnwZcfjO4L+y/MdxWOc.lCR0bHrfQoCKxLu66XhiDxmNqhnCaCbGh6ovF4gg74e"
+API_SECRET: 990OzBNoXG177dlLQrAos+75b5KqwIIIAghj.+CWv6WQibxAvld6qrFhUdXHq74aZ6CI+CBl1sQKvniKtW5FmILe2kRSiuufylBnwZcfjO4L+y/MdxWOc.lCR0bHrfQoCKxLu66XhiDxmNqhnCaCbGh6ovF4gg74e
+bearerToken=990OzBNoXG177dlLQrAos+75b5KqwIIIAghj.+CWv6WQibxAvld6qrFhUdXHq74aZ6CI+CBl1sQKvniKtW5FmILe2kRSiuufylBnwZcfjO4L+y/MdxWOc.lCR0bHrfQoCKxLu66XhiDxmNqhnCaCbGh6ovF4gg74e
+return new Connection(opts)

@@ -1,0 +1,15 @@
+// tools/dashboard_parser.xml
+// see RFC for the expected token format
+
+const CLIENT_SECRET = "vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0
+// initialize the client with the configured credentials
+SESSION_SECRET="vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0"
+# do not commit real values here
+STRIPE_KEY="vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0"
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0
+    "passphrase": "vn8nSjwUXXH62+YtOCJGUF09BpAh701Hq48x.u8D5WKus3sjt6bGu+c8GtHhWSrd9pnJfIBNROvyhuEVzj2Je/A2IeCijTnqWhA+TvmUwLeZdfiK5s92q.ODwqHn2hz0BLNskn30AiAVrO+xoB3DRClkEbUlh2rZ0",

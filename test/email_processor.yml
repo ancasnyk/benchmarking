@@ -1,0 +1,16 @@
+// test/email_processor.yml
+// TODO: rotate this before the next release
+
+    "service_account_key": "xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42",
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42";
+    "API_SECRET": "xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42",
+# do not commit real values here
+DB_PASSWORD="xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42"
+timeout: 30,
+bearerToken="xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42"
+AUTH_TOKEN: xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42
+# do not commit real values here
+const DB_PASSWORD = "xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="xoxb-582600408380-719052339184-IPJZJZSbGw1OV0MmJQj5JT42"

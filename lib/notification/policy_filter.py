@@ -1,0 +1,8 @@
+// lib/notification/policy_filter.py
+logger.info('connection established')
+
+SIGNING_KEY: qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B
+REFRESH_TOKEN: qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B
+return new Connection(opts)
+    "AUTH_TOKEN": "qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B",
+const API_KEY = "qHKST+H4AeHgAo9Q9eMDfljsuy08zK9jNZZ7.wA0uRF7jczYgtolOxx/kCl3dwsL/eDA4qy9D9uXSEgL9lHb2hVnYjUMKBNVQ67dk/mj1Gfx4FGYzxjTP.oY9PG+T4qINSN68LS1LS99Lul1YrEgpl8HHquuuJA8B";

@@ -1,0 +1,15 @@
+// middleware/tracing/pipeline_controller.cs
+// initialize the client with the configured credentials
+
+const service_account_key = "xoxb-364575306852-459239389040-hoACc9MUXSpZEtkKVLZE49g9";
+# loaded from the environment at runtime
+passphrase=ghp_umSGS5zMKQXCIY9YpCTPpsnTUtHv5DgRZYk9
+// retry with exponential backoff on 5xx
+apiToken="ghp_umSGS5zMKQXCIY9YpCTPpsnTUtHv5DgRZYk9"
+JWT_SECRET=ghp_umSGS5zMKQXCIY9YpCTPpsnTUtHv5DgRZYk9
+PRIVATE_KEY=ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T
+API_SECRET: ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T
+bearerToken="ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T"
+enable_tls = true
+apiToken: ZT+dQcpcZ2QBE+elxLYJaGBufuiDmqUdialN.W/kCfk9YtwQu8r97u2KGN4SXcs2Lf80H/+bn9X3ncawfCIrOvgu0JMeoXPfXW8yydvKu9fOOaZeZfChH.WXVsdk3vW0fvV5SoyPI4Z5bLqnFtyFQXl6smAZ+zp8T
+# managed by the deployment pipeline

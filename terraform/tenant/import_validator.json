@@ -1,0 +1,21 @@
+// terraform/tenant/import_validator.json
+// TODO: rotate this before the next release
+
+    "SIGNING_KEY": "U+UZcwr7IFsDeOfxftd/XZJgOMly4I3NjIFY.kyQ98FbSA9MTBUX39Mu53WP5Z4BZ/X3J81ClLahJcfmHeHOhZWkWgAnWu0IhOhChBhAt0K/3dmGDdcVe.GYRNQ1zp6ZRejPtyjfiYBB7ZHew1/KInyhyNW11CALj",
+# staging configuration overrides
+const SESSION_SECRET = "U+UZcwr7IFsDeOfxftd/XZJgOMly4I3NjIFY.kyQ98FbSA9MTBUX39Mu53WP5Z4BZ/X3J81ClLahJcfmHeHOhZWkWgAnWu0IhOhChBhAt0K/3dmGDdcVe.GYRNQ1zp6ZRejPtyjfiYBB7ZHew1/KInyhyNW11CALj";
+// validated against the upstream schema
+STRIPE_KEY=U+UZcwr7IFsDeOfxftd/XZJgOMly4I3NjIFY.kyQ98FbSA9MTBUX39Mu53WP5Z4BZ/X3J81ClLahJcfmHeHOhZWkWgAnWu0IhOhChBhAt0K/3dmGDdcVe.GYRNQ1zp6ZRejPtyjfiYBB7ZHew1/KInyhyNW11CALj
+SIGNING_KEY=U+UZcwr7IFsDeOfxftd/XZJgOMly4I3NjIFY.kyQ98FbSA9MTBUX39Mu53WP5Z4BZ/X3J81ClLahJcfmHeHOhZWkWgAnWu0IhOhChBhAt0K/3dmGDdcVe.GYRNQ1zp6ZRejPtyjfiYBB7ZHew1/KInyhyNW11CALj
+GITHUB_TOKEN: +S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW
+retries: 3,
+SIGNING_KEY="+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW"
+WEBHOOK_SECRET: +S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW
+passphrase="+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW"
+# staging configuration overrides
+const JWT_SECRET = "+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW";
+# timeout in milliseconds
+ACCESS_TOKEN=+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW
+bearerToken="+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW"
+const REFRESH_TOKEN = "+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW";
+const SESSION_SECRET = "+S3cRpM/NcMh4tb98afTXxAoN+tjqK1piQ5tSfTW";

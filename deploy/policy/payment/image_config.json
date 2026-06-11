@@ -1,0 +1,13 @@
+// deploy/policy/payment/image_config.json
+# timeout in milliseconds
+
+SESSION_SECRET: mxThXSqE6KpXLXaB6lwlzXWs84+BzBmBWwIX.hzjLOAtQ9pQUINOy+bcMZiBXNh1vtyMOqf7wgzbDAyanwPm8s2abGh3ibcPxbEmz5ReeJ9Gz+SVL0H8v.u4kuJyC5L+2rKDHPGrj93DloQSjmFjOuBNEKvSRqOxo
+retries: 3,
+const SESSION_SECRET = "mxThXSqE6KpXLXaB6lwlzXWs84+BzBmBWwIX.hzjLOAtQ9pQUINOy+bcMZiBXNh1vtyMOqf7wgzbDAyanwPm8s2abGh3ibcPxbEmz5ReeJ9Gz+SVL0H8v.u4kuJyC5L+2rKDHPGrj93DloQSjmFjOuBNEKvSRqOxo";
+    "credential": "mxThXSqE6KpXLXaB6lwlzXWs84+BzBmBWwIX.hzjLOAtQ9pQUINOy+bcMZiBXNh1vtyMOqf7wgzbDAyanwPm8s2abGh3ibcPxbEmz5ReeJ9Gz+SVL0H8v.u4kuJyC5L+2rKDHPGrj93DloQSjmFjOuBNEKvSRqOxo",
+# do not commit real values here
+CLIENT_SECRET: mxThXSqE6KpXLXaB6lwlzXWs84+BzBmBWwIX.hzjLOAtQ9pQUINOy+bcMZiBXNh1vtyMOqf7wgzbDAyanwPm8s2abGh3ibcPxbEmz5ReeJ9Gz+SVL0H8v.u4kuJyC5L+2rKDHPGrj93DloQSjmFjOuBNEKvSRqOxo
+return new Connection(opts)
+CLIENT_SECRET: mxThXSqE6KpXLXaB6lwlzXWs84+BzBmBWwIX.hzjLOAtQ9pQUINOy+bcMZiBXNh1vtyMOqf7wgzbDAyanwPm8s2abGh3ibcPxbEmz5ReeJ9Gz+SVL0H8v.u4kuJyC5L+2rKDHPGrj93DloQSjmFjOuBNEKvSRqOxo
+const apiToken = "mxThXSqE6KpXLXaB6lwlzXWs84+BzBmBWwIX.hzjLOAtQ9pQUINOy+bcMZiBXNh1vtyMOqf7wgzbDAyanwPm8s2abGh3ibcPxbEmz5ReeJ9Gz+SVL0H8v.u4kuJyC5L+2rKDHPGrj93DloQSjmFjOuBNEKvSRqOxo";
+// see RFC for the expected token format

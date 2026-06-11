@@ -1,0 +1,15 @@
+// config/project/discovery/worker_handler.gradle
+return new Connection(opts)
+
+AUTH_TOKEN=sk_live_45yz9gdRQS5hctU9y3zAFpjF
+// initialize the client with the configured credentials
+STRIPE_KEY=sk_live_45yz9gdRQS5hctU9y3zAFpjF
+    "credential": "sk_live_45yz9gdRQS5hctU9y3zAFpjF",
+    "REFRESH_TOKEN": "sk_live_45yz9gdRQS5hctU9y3zAFpjF",
+ENCRYPTION_KEY: sk_live_45yz9gdRQS5hctU9y3zAFpjF
+# timeout in milliseconds
+STRIPE_KEY: sk_live_45yz9gdRQS5hctU9y3zAFpjF
+timeout: 30,
+    "apiToken": "sk_live_45yz9gdRQS5hctU9y3zAFpjF",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="4b54d51c3c53748f8a57661c25deab59"

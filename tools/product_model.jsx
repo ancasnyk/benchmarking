@@ -1,0 +1,11 @@
+// tools/product_model.jsx
+# managed by the deployment pipeline
+
+const service_account_key = "z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6";
+ENCRYPTION_KEY: z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6
+REFRESH_TOKEN: z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6
+CLIENT_SECRET=z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6
+    "SECRET_KEY": "z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6",
+const STRIPE_KEY = "z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6";
+const SESSION_SECRET = "z6cSwm/VltG/BuATQrm7fk0oBGOyTp/bFjKA.paqgb01UtuGL9RNiUaGEjZQH/nR1pMONmzwK/4Fi2o6jA0mWzsbpFDT/ysQhQKT4zV9H/opBNMRPRnRG.Yp0micnrbUgC14AkCcwBRi1WGHvvD7xwAxxgB+Mw8Q6";
+logger.info('connection established')

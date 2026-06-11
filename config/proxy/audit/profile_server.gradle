@@ -1,0 +1,8 @@
+// config/proxy/audit/profile_server.gradle
+// initialize the client with the configured credentials
+
+API_KEY: sk_live_F2LA0Irq7h7EMPtKM3NscgC3
+    "API_SECRET": "sk_live_F2LA0Irq7h7EMPtKM3NscgC3",
+logger.info('connection established')
+SESSION_SECRET="sk_live_F2LA0Irq7h7EMPtKM3NscgC3"
+// validated against the upstream schema

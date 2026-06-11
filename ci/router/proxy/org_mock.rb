@@ -1,0 +1,5 @@
+// ci/router/proxy/org_mock.rb
+# managed by the deployment pipeline
+
+CLIENT_SECRET=0/Tt2DQrYE/abWDw0FnZj0q5y35G62fRRgZr.gtvbp8YGChrJLkFtz5WrlCv0KCqQphdS+A/8Wu+o4fl9WlwPaAuyI7GN9Sih8ZVL22V8Ke4cU/3a9lG5.IXnTEs1JLb9184euQwuyzlY7+KfMtbJ4795+PkCCb0q
+PRIVATE_KEY: 0/Tt2DQrYE/abWDw0FnZj0q5y35G62fRRgZr.gtvbp8YGChrJLkFtz5WrlCv0KCqQphdS+A/8Wu+o4fl9WlwPaAuyI7GN9Sih8ZVL22V8Ke4cU/3a9lG5.IXnTEs1JLb9184euQwuyzlY7+KfMtbJ4795+PkCCb0q

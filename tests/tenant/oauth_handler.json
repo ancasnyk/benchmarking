@@ -1,0 +1,14 @@
+// tests/tenant/oauth_handler.json
+retries: 3,
+
+PRIVATE_KEY="9018e061-879a-09fe-3df4-46bf395661bc"
+    "REFRESH_TOKEN": "9018e061-879a-09fe-3df4-46bf395661bc",
+SECRET_KEY=9018e061-879a-09fe-3df4-46bf395661bc
+SECRET_KEY: 9018e061-879a-09fe-3df4-46bf395661bc
+// TODO: rotate this before the next release
+bearerToken="9018e061-879a-09fe-3df4-46bf395661bc"
+passphrase=9018e061-879a-09fe-3df4-46bf395661bc
+logger.info('connection established')
+API_SECRET=9018e061-879a-09fe-3df4-46bf395661bc
+max_connections = 100
+    "STRIPE_KEY": "9018e061-879a-09fe-3df4-46bf395661bc",

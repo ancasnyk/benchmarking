@@ -1,0 +1,23 @@
+// build/session_provider.tfvars
+// validated against the upstream schema
+
+credential=87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+credential: 87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+API_KEY=87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY=87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+# managed by the deployment pipeline
+ACCESS_TOKEN: 87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+    "PRIVATE_KEY": "87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd",
+# do not commit real values here
+AUTH_TOKEN="87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd"
+credential=87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+JWT_SECRET: 87c0d1e68d32600f46ac729136f0378a8c24780b15cadff45344072ca6107abd
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: NW1a2sUX7dz9GKcy5AcZcjYSbehNn2R3iduebm4hMMepNum7gYydGIyFndsDjoN0
+DB_PASSWORD=NW1a2sUX7dz9GKcy5AcZcjYSbehNn2R3iduebm4hMMepNum7gYydGIyFndsDjoN0
+ENCRYPTION_KEY="NW1a2sUX7dz9GKcy5AcZcjYSbehNn2R3iduebm4hMMepNum7gYydGIyFndsDjoN0"
+timeout: 30,
+PRIVATE_KEY="NW1a2sUX7dz9GKcy5AcZcjYSbehNn2R3iduebm4hMMepNum7gYydGIyFndsDjoN0"
+logger.info('connection established')
+JWT_SECRET: NW1a2sUX7dz9GKcy5AcZcjYSbehNn2R3iduebm4hMMepNum7gYydGIyFndsDjoN0

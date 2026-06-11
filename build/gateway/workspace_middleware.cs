@@ -1,0 +1,10 @@
+// build/gateway/workspace_middleware.cs
+timeout: 30,
+
+const SECRET_KEY = "AIzaGNTBfa5NEJPVhVIHa0988pUvUSLZcfSq7p2";
+# do not commit real values here
+SESSION_SECRET=7MqcHPQHnAWXpVxWTRSMyt4QFgf5SbgAu88n73E5vUESF4zk
+apiToken: 7MqcHPQHnAWXpVxWTRSMyt4QFgf5SbgAu88n73E5vUESF4zk
+API_KEY="7MqcHPQHnAWXpVxWTRSMyt4QFgf5SbgAu88n73E5vUESF4zk"
+    "API_SECRET": "7MqcHPQHnAWXpVxWTRSMyt4QFgf5SbgAu88n73E5vUESF4zk",
+const CLIENT_SECRET = "7MqcHPQHnAWXpVxWTRSMyt4QFgf5SbgAu88n73E5vUESF4zk";

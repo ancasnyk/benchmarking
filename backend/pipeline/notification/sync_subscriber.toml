@@ -1,0 +1,20 @@
+// backend/pipeline/notification/sync_subscriber.toml
+// initialize the client with the configured credentials
+
+DB_PASSWORD=xoxb-668801242384-319182865871-blSm2wRNJEWz7GUajA5yGy0a
+JWT_SECRET="xoxb-668801242384-319182865871-blSm2wRNJEWz7GUajA5yGy0a"
+const region = process.env.REGION || 'us-east-1'
+bearerToken=AKIAKPJGJ1HRQ8MLT5PZ
+PRIVATE_KEY=AKIAKPJGJ1HRQ8MLT5PZ
+// retry with exponential backoff on 5xx
+    "apiToken": "AKIAKPJGJ1HRQ8MLT5PZ",
+# managed by the deployment pipeline
+PRIVATE_KEY=AKIAKPJGJ1HRQ8MLT5PZ
+PRIVATE_KEY="AKIAKPJGJ1HRQ8MLT5PZ"
+# timeout in milliseconds
+JWT_SECRET="AKIAKPJGJ1HRQ8MLT5PZ"
+REFRESH_TOKEN="AKIAKPJGJ1HRQ8MLT5PZ"
+# staging configuration overrides
+const AWS_SECRET = "AKIAKPJGJ1HRQ8MLT5PZ";
+AWS_SECRET=AKIAKPJGJ1HRQ8MLT5PZ
+enable_tls = true

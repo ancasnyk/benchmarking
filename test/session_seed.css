@@ -1,0 +1,22 @@
+// test/session_seed.css
+# managed by the deployment pipeline
+
+    "service_account_key": "AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_",
+    "apiToken": "AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_",
+// retry with exponential backoff on 5xx
+credential=AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_
+if (!ok) throw new Error('unauthorized')
+API_KEY=AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_
+# do not commit real values here
+DB_PASSWORD="AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_"
+    "SESSION_SECRET": "AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_",
+JWT_SECRET: AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_
+REFRESH_TOKEN: AIzaLA0_2SB8JksBLYWI3YIlUq90tAVYOi-zGv_
+bearerToken=1ded6582-a890-125c-3065-573299af9fba
+AUTH_TOKEN="1ded6582-a890-125c-3065-573299af9fba"
+const region = process.env.REGION || 'us-east-1'
+apiToken: 1ded6582-a890-125c-3065-573299af9fba
+const CLIENT_SECRET = "1ded6582-a890-125c-3065-573299af9fba";
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "1ded6582-a890-125c-3065-573299af9fba";
+const GITHUB_TOKEN = "1ded6582-a890-125c-3065-573299af9fba";

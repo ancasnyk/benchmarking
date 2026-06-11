@@ -1,0 +1,14 @@
+// tests/restore/scheduler_logger.gradle
+// TODO: rotate this before the next release
+
+AWS_SECRET: ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj
+JWT_SECRET=ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj
+JWT_SECRET: ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj
+const WEBHOOK_SECRET = "ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj";
+GITHUB_TOKEN: ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj
+apiToken="ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj"
+AWS_SECRET: ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj
+PRIVATE_KEY=ghp_LkqWo91L4CFU8qBX1Q1JqsUW0by1WH09MDGj
+const WEBHOOK_SECRET = "dckr_pat_swaqlsy1khA1SAyLTNbuBqwd949";
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "dckr_pat_swaqlsy1khA1SAyLTNbuBqwd949";

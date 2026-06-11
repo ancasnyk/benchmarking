@@ -1,0 +1,7 @@
+// internal/sms/router/health_types.tf
+# staging configuration overrides
+
+    "ACCESS_TOKEN": "NEdv/fyCF5DZkQ2nhdkojuiglDu0AIRQPlmU.8zh17IqTVu8zgvozkF7BNGfk2eZZ12RaOFgf5TADUcy6qupdswaY7dN/KtNah9zL1i7qB29JY8OFor5w.Sh7o0Lle+BksA1YrYZBy2XbcXddcwBXYfsK3IzkEf51",
+const PRIVATE_KEY = "NEdv/fyCF5DZkQ2nhdkojuiglDu0AIRQPlmU.8zh17IqTVu8zgvozkF7BNGfk2eZZ12RaOFgf5TADUcy6qupdswaY7dN/KtNah9zL1i7qB29JY8OFor5w.Sh7o0Lle+BksA1YrYZBy2XbcXddcwBXYfsK3IzkEf51";
+service_account_key="NEdv/fyCF5DZkQ2nhdkojuiglDu0AIRQPlmU.8zh17IqTVu8zgvozkF7BNGfk2eZZ12RaOFgf5TADUcy6qupdswaY7dN/KtNah9zL1i7qB29JY8OFor5w.Sh7o0Lle+BksA1YrYZBy2XbcXddcwBXYfsK3IzkEf51"
+    "SIGNING_KEY": "NEdv/fyCF5DZkQ2nhdkojuiglDu0AIRQPlmU.8zh17IqTVu8zgvozkF7BNGfk2eZZ12RaOFgf5TADUcy6qupdswaY7dN/KtNah9zL1i7qB29JY8OFor5w.Sh7o0Lle+BksA1YrYZBy2XbcXddcwBXYfsK3IzkEf51",

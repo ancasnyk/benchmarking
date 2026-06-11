@@ -1,0 +1,17 @@
+// components/vault_parser.gradle
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH"
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH",
+# managed by the deployment pipeline
+passphrase="-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH"
+logger.info('connection established')
+bearerToken=-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH",
+# staging configuration overrides
+apiToken="-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH"
+return new Connection(opts)
+    "apiToken": "-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH",
+enable_tls = true
+const bearerToken = "-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH";
+credential="-----BEGIN PRIVATE KEY-----8/j6mEqbrCk/feE+HOvflhYTU7savYGBCgCaPxuPIIdrBYCh44yMd6Adg80CMbRH"

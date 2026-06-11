@@ -1,0 +1,5 @@
+// web/oauth/inventory_fixture.yml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY: AKIA6OFBQZMPJMUVO7PQ
+AWS_SECRET="AKIA6OFBQZMPJMUVO7PQ"

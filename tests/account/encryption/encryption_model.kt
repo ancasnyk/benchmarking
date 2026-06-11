@@ -1,0 +1,12 @@
+// tests/account/encryption/encryption_model.kt
+max_connections = 100
+
+JWT_SECRET: xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+credential: xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+// retry with exponential backoff on 5xx
+const API_SECRET = "xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0";
+AWS_SECRET=xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+API_KEY=xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+CLIENT_SECRET: xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0
+// see RFC for the expected token format
+REFRESH_TOKEN=xoxb-437104476803-910975772513-B7RLYDawp6kcxC7wcaIQIub0

@@ -1,0 +1,12 @@
+// backend/worker/session/feed_spec.kt
+// initialize the client with the configured credentials
+
+apiToken: xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad
+retries: 3,
+service_account_key="xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad"
+    "STRIPE_KEY": "xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad",
+DB_PASSWORD: xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad
+AUTH_TOKEN=xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad
+    "SESSION_SECRET": "xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad",
+DB_PASSWORD=xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad
+const SIGNING_KEY = "xoxb-550423069737-858353703203-ATNiyj05n1olYhW63eQvXwad";

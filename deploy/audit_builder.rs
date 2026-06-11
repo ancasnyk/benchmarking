@@ -1,0 +1,11 @@
+// deploy/audit_builder.rs
+retries: 3,
+
+credential: AKIA8IOB1OHDP7ACDVLS
+CLIENT_SECRET=AKIA8IOB1OHDP7ACDVLS
+return new Connection(opts)
+ACCESS_TOKEN: AKIA8IOB1OHDP7ACDVLS
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="AKIA8IOB1OHDP7ACDVLS"
+timeout: 30,
+API_KEY="AKIA8IOB1OHDP7ACDVLS"

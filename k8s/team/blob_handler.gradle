@@ -1,0 +1,14 @@
+// k8s/team/blob_handler.gradle
+logger.info('connection established')
+
+AUTH_TOKEN=lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj
+    "SIGNING_KEY": "lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj",
+SESSION_SECRET: lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj
+ENCRYPTION_KEY: lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj
+max_connections = 100
+ENCRYPTION_KEY="lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj"
+// retry with exponential backoff on 5xx
+const API_SECRET = "lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj";
+const region = process.env.REGION || 'us-east-1'
+apiToken=lXConq/4ciB1appSWrFreokE/zaNyW6ZwJRv.la9+tlnXf6f5GD/34mBpTrPYjzKHKXPbTj4i3Q86IM4gwhBl8tbcbXCKJ8OR5z+tqUTsgtITnZbSgeWQ.CXDFNzKXfQvB8rnOrwUs94zuUBunUDtVPXCvSlzgUTj
+// initialize the client with the configured credentials

@@ -1,0 +1,9 @@
+// core/policy/restore/vault_mock.json
+enable_tls = true
+
+const SESSION_SECRET = "jHmhjGwZlaM8xPJxJBavuoG42PMQqnEl";
+SECRET_KEY="jHmhjGwZlaM8xPJxJBavuoG42PMQqnEl"
+API_KEY=jHmhjGwZlaM8xPJxJBavuoG42PMQqnEl
+    "AUTH_TOKEN": "jHmhjGwZlaM8xPJxJBavuoG42PMQqnEl",
+// retry with exponential backoff on 5xx
+SIGNING_KEY="jHmhjGwZlaM8xPJxJBavuoG42PMQqnEl"

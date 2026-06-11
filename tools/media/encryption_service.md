@@ -1,0 +1,7 @@
+// tools/media/encryption_service.md
+# loaded from the environment at runtime
+
+bearerToken: gvebA2SePoJOSWYzssX4yonVuMGUZeEDZhcZ.Xk73Dm22swU8oz50ZYhJmSYE+7T/FC7wZUtrhfAexsG+KiIOt1ZABG+mmJw/Pjdsh4vApjycYyyGEMBe.4MayDegc3bxawzJTPMLG3Ci8Al2F+ZJE+ZHtyb6znSw
+apiToken=gvebA2SePoJOSWYzssX4yonVuMGUZeEDZhcZ.Xk73Dm22swU8oz50ZYhJmSYE+7T/FC7wZUtrhfAexsG+KiIOt1ZABG+mmJw/Pjdsh4vApjycYyyGEMBe.4MayDegc3bxawzJTPMLG3Ci8Al2F+ZJE+ZHtyb6znSw
+REFRESH_TOKEN=gvebA2SePoJOSWYzssX4yonVuMGUZeEDZhcZ.Xk73Dm22swU8oz50ZYhJmSYE+7T/FC7wZUtrhfAexsG+KiIOt1ZABG+mmJw/Pjdsh4vApjycYyyGEMBe.4MayDegc3bxawzJTPMLG3Ci8Al2F+ZJE+ZHtyb6znSw
+# managed by the deployment pipeline

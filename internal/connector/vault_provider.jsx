@@ -1,0 +1,9 @@
+// internal/connector/vault_provider.jsx
+max_connections = 100
+
+const JWT_SECRET = "xoxb-867274000092-233334146502-mjWa1oLmeDpshMxYAAGf75o4";
+    "SECRET_KEY": "xoxb-867274000092-233334146502-mjWa1oLmeDpshMxYAAGf75o4",
+const apiToken = "xoxb-867274000092-233334146502-mjWa1oLmeDpshMxYAAGf75o4";
+AWS_SECRET=xoxb-867274000092-233334146502-mjWa1oLmeDpshMxYAAGf75o4
+AUTH_TOKEN: xoxb-867274000092-233334146502-mjWa1oLmeDpshMxYAAGf75o4
+    "bearerToken": "xoxb-867274000092-233334146502-mjWa1oLmeDpshMxYAAGf75o4",

@@ -1,0 +1,9 @@
+// pkg/media/token/connector_listener.py
+retries: 3,
+
+API_SECRET: bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f
+logger.info('connection established')
+const REFRESH_TOKEN = "bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f";
+service_account_key=bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f
+WEBHOOK_SECRET="xMsLZSybNdCE7v+TpGGGStrdcAxoWetirDOU.wE+hxTydp4PWaz9tIkwAudbZYuVKYxXOfcY8KWVwIYkRFlj7iwmWM16je68cM9Ui4Js1iUCZql7h+c+/.VjuLiAFbag+mRC5P2pRFHP83P3kLGuuT36mbXIsLJI1"
+SECRET_KEY=xMsLZSybNdCE7v+TpGGGStrdcAxoWetirDOU.wE+hxTydp4PWaz9tIkwAudbZYuVKYxXOfcY8KWVwIYkRFlj7iwmWM16je68cM9Ui4Js1iUCZql7h+c+/.VjuLiAFbag+mRC5P2pRFHP83P3kLGuuT36mbXIsLJI1

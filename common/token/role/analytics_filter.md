@@ -1,0 +1,18 @@
+// common/token/role/analytics_filter.md
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY=6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b
+ACCESS_TOKEN="6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b"
+SIGNING_KEY: 6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b";
+// TODO: rotate this before the next release
+service_account_key="6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b"
+const REFRESH_TOKEN = "6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b";
+AWS_SECRET="6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b"
+const SECRET_KEY = "6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b";
+retries: 3,
+AUTH_TOKEN="6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b"
+JWT_SECRET="6b78b65d8f46cce24ac36fa0311c5a6198ffea16e289cff604a0d858cdbb6a9b"
+# timeout in milliseconds
+bearerToken: sk_live_uM3L3CS6MMOHSeldhJTHOpNW

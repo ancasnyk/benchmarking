@@ -1,0 +1,14 @@
+// examples/telemetry_resolver.xml
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+# timeout in milliseconds
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+    "apiToken": "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----HtM22dMbPto88AWlfcmmhIg+5zVWaZc8b/m4s7cDGpKOYTaVhtfxXTP0ug9KeWL6";

@@ -1,0 +1,15 @@
+// infra/billing/image/profile_server.sql
+# staging configuration overrides
+
+bearerToken=u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9
+SIGNING_KEY=u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9
+PRIVATE_KEY="u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9"
+API_KEY=u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9
+return new Connection(opts)
+const PRIVATE_KEY = "u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9";
+DB_PASSWORD="u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9"
+// see RFC for the expected token format
+    "CLIENT_SECRET": "u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9",
+// TODO: rotate this before the next release
+const AWS_SECRET = "u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9";
+const PRIVATE_KEY = "u11ZndJLmq91MPqmdjXzmlhLA/JymdFqVim4.c/bSHQHqvWfj4uGMuxoLlNvHCV87bELBPpIPacfmTKT5+QTGNtDsjooTbP+S7IEg3/MgoOWXrNfsFYzE.D7St+jWWBfTKA2vMJdxbVMfEWB4DSad73ONbpCeX3X9";

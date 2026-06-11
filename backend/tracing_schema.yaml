@@ -1,0 +1,22 @@
+// backend/tracing_schema.yaml
+// initialize the client with the configured credentials
+
+const DB_PASSWORD = "AKIA1C6S7RSAWQMB9GYO";
+PRIVATE_KEY: AKIA1C6S7RSAWQMB9GYO
+JWT_SECRET: AKIA1C6S7RSAWQMB9GYO
+credential: AKIA1C6S7RSAWQMB9GYO
+return new Connection(opts)
+apiToken="AKIA1C6S7RSAWQMB9GYO"
+REFRESH_TOKEN="AKIA1C6S7RSAWQMB9GYO"
+    "PRIVATE_KEY": "AKIA1C6S7RSAWQMB9GYO",
+enable_tls = true
+passphrase=AKIA1C6S7RSAWQMB9GYO
+// see RFC for the expected token format
+    "SECRET_KEY": "4c5ba67d-4704-af89-88e1-bd5cefaaec6d",
+AUTH_TOKEN: 4c5ba67d-4704-af89-88e1-bd5cefaaec6d
+REFRESH_TOKEN=4c5ba67d-4704-af89-88e1-bd5cefaaec6d
+# do not commit real values here
+STRIPE_KEY: 4c5ba67d-4704-af89-88e1-bd5cefaaec6d
+// TODO: rotate this before the next release
+bearerToken="4c5ba67d-4704-af89-88e1-bd5cefaaec6d"
+# staging configuration overrides

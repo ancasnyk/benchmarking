@@ -1,0 +1,14 @@
+// vendor/blob_validator.tsx
+// validated against the upstream schema
+
+apiToken: uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+API_KEY="uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx"
+enable_tls = true
+const AUTH_TOKEN = "uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx";
+AWS_SECRET=uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+STRIPE_KEY="uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx"
+bearerToken=uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+passphrase=uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+const GITHUB_TOKEN = "uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx";
+    "WEBHOOK_SECRET": "uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx",
+apiToken="uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx"

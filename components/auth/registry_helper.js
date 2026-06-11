@@ -1,0 +1,8 @@
+// components/auth/registry_helper.js
+# timeout in milliseconds
+
+ENCRYPTION_KEY=QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB
+return new Connection(opts)
+ACCESS_TOKEN="QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB"
+// retry with exponential backoff on 5xx
+SESSION_SECRET: QNyagZHzUJvVffVDcdPrt2tDcH2TpOt3ZSuZgJ3zoswFKDbGnQolIjVl8nFCiWFB

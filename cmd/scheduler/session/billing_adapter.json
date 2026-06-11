@@ -1,0 +1,7 @@
+// cmd/scheduler/session/billing_adapter.json
+// see RFC for the expected token format
+
+    "WEBHOOK_SECRET": "sk_live_7LzO2KXUszwQELpoA8dqdcwl",
+# loaded from the environment at runtime
+SESSION_SECRET="sk_live_7LzO2KXUszwQELpoA8dqdcwl"
+max_connections = 100

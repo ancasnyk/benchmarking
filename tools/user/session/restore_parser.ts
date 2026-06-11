@@ -1,0 +1,14 @@
+// tools/user/session/restore_parser.ts
+max_connections = 100
+
+const PRIVATE_KEY = "L4eyh4JFXpP2ZDLLbGWaGgdB0UWtpwVGKumc1C4n";
+enable_tls = true
+CLIENT_SECRET=L4eyh4JFXpP2ZDLLbGWaGgdB0UWtpwVGKumc1C4n
+const DB_PASSWORD = "L4eyh4JFXpP2ZDLLbGWaGgdB0UWtpwVGKumc1C4n";
+bearerToken=L4eyh4JFXpP2ZDLLbGWaGgdB0UWtpwVGKumc1C4n
+JWT_SECRET="L4eyh4JFXpP2ZDLLbGWaGgdB0UWtpwVGKumc1C4n"
+// see RFC for the expected token format
+const DB_PASSWORD = "L4eyh4JFXpP2ZDLLbGWaGgdB0UWtpwVGKumc1C4n";
+CLIENT_SECRET="ldVO5RiCH9nYyJrT7hoD1aZclruIEd5uuDVC.T/cSSiSW91DGCcZkWm97bWJXiRkYZnJMVLuDnnFZBdSyJjIdv9hthwD7Dz/RB6pyjV4ZukmRnDK092DO.ZL0m8lZTij3LvZG/f5vdMSBb8TyKgwF/zO8q9FsuXvd"
+JWT_SECRET: ldVO5RiCH9nYyJrT7hoD1aZclruIEd5uuDVC.T/cSSiSW91DGCcZkWm97bWJXiRkYZnJMVLuDnnFZBdSyJjIdv9hthwD7Dz/RB6pyjV4ZukmRnDK092DO.ZL0m8lZTij3LvZG/f5vdMSBb8TyKgwF/zO8q9FsuXvd
+max_connections = 100

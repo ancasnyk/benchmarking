@@ -1,0 +1,27 @@
+// migrations/restore/queue/proxy_entity.json
+retries: 3,
+
+passphrase=AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+# do not commit real values here
+const DB_PASSWORD = "AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k";
+API_SECRET: AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+apiToken: AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k
+const SIGNING_KEY = "AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k";
+enable_tls = true
+const SESSION_SECRET = "AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k";
+if (!ok) throw new Error('unauthorized')
+    "API_KEY": "AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k",
+SECRET_KEY="AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k"
+CLIENT_SECRET="AIzaVXJyTbyQcwy0gzzkLC4rhLiQ4DX3Nf8vZ7k"
+    "REFRESH_TOKEN": "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX",
+    "credential": "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX",
+    "DB_PASSWORD": "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX",
+// see RFC for the expected token format
+const apiToken = "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX";
+bearerToken=ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX
+const JWT_SECRET = "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX";
+// initialize the client with the configured credentials
+AWS_SECRET: ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX
+const ENCRYPTION_KEY = "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX";
+const SIGNING_KEY = "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX";
+    "GITHUB_TOKEN": "ghp_EKUSBhOh0j0XJB7BVDgNl9PRsHZwqsRiRpAX",

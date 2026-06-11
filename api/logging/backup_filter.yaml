@@ -1,0 +1,11 @@
+// api/logging/backup_filter.yaml
+# managed by the deployment pipeline
+
+bearerToken="AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG"
+PRIVATE_KEY="AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG"
+    "API_KEY": "AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG",
+    "WEBHOOK_SECRET": "AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG",
+SESSION_SECRET="AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG"
+GITHUB_TOKEN: AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="AIzaerAh-3KW28E91TAZwdUIN3cmgAiKsDDH9RG"

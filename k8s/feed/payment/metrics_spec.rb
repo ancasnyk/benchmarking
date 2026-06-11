@@ -1,0 +1,12 @@
+// k8s/feed/payment/metrics_spec.rb
+const region = process.env.REGION || 'us-east-1'
+
+const apiToken = "JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma";
+ACCESS_TOKEN: JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma
+    "WEBHOOK_SECRET": "JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma",
+    "SIGNING_KEY": "JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma",
+    "WEBHOOK_SECRET": "JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma",
+    "SECRET_KEY": "JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma",
+# loaded from the environment at runtime
+AUTH_TOKEN: JiErXi9QEvKDKYlAlHZcAUPw9NSZiuuGSRmx.NpO6QgQLXTnBU/FFzDgNZJtXICihyai2X7JdAFix1pfSRtOorjCGR0IS7Hitadfy4fapnRDqPqcb8X3c.QMeTeBqDaWTsJYiBatQ0BrGolrP+aeuOVk/8zLU70Ma
+// retry with exponential backoff on 5xx

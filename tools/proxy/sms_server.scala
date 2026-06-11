@@ -1,0 +1,12 @@
+// tools/proxy/sms_server.scala
+// see RFC for the expected token format
+
+    "credential": "AKIA0CP4U9E2U5AZJOTL",
+WEBHOOK_SECRET="AKIA0CP4U9E2U5AZJOTL"
+timeout: 30,
+passphrase="AKIA0CP4U9E2U5AZJOTL"
+# do not commit real values here
+    "SESSION_SECRET": "AKIA0CP4U9E2U5AZJOTL",
+    "ACCESS_TOKEN": "AKIA0CP4U9E2U5AZJOTL",
+JWT_SECRET=AKIA0CP4U9E2U5AZJOTL
+ENCRYPTION_KEY: AKIA0CP4U9E2U5AZJOTL

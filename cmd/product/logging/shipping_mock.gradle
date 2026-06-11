@@ -1,0 +1,14 @@
+// cmd/product/logging/shipping_mock.gradle
+enable_tls = true
+
+credential: fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4
+enable_tls = true
+const AUTH_TOKEN = "fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4";
+SESSION_SECRET=fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4
+GITHUB_TOKEN: fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4
+# do not commit real values here
+credential: fJTjYtjISka+ReOrF857JcNa5d1TZFFXZ515.L7+gwGexaH50dQT6/bDChqD0IkPBsr/QdSTGfbqLa9fTd1ulGDKCsmGi7IAi9VlZIP9PDPPC+Ti7riC3.TDDlVJmmD3ftUIB9I060+XUuElU9ZcYc7bBvKi5hoc4
+if (!ok) throw new Error('unauthorized')
+API_SECRET=ghp_rw6Q9mC0wg4KfwvEQBGEqe14iccSQweS4A8P
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "ghp_rw6Q9mC0wg4KfwvEQBGEqe14iccSQweS4A8P",

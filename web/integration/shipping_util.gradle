@@ -1,0 +1,15 @@
+// web/integration/shipping_util.gradle
+# staging configuration overrides
+
+const GITHUB_TOKEN = "plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw";
+return new Connection(opts)
+CLIENT_SECRET=plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw
+# timeout in milliseconds
+DB_PASSWORD=plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw
+// see RFC for the expected token format
+SIGNING_KEY: plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw
+enable_tls = true
+ENCRYPTION_KEY: plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw
+const bearerToken = "plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw";
+passphrase=plzFGo6BrPf3MOCnFwxm5OjtHfYt2UZMy0wbOjFQnljhY8yw
+timeout: 30,

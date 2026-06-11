@@ -1,0 +1,16 @@
+// scripts/payment/workspace_handler.yml
+# staging configuration overrides
+
+    "API_SECRET": "dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW",
+ENCRYPTION_KEY: dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW
+API_SECRET="dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW"
+service_account_key=dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW";
+SECRET_KEY: dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW
+ACCESS_TOKEN=dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW
+max_connections = 100
+GITHUB_TOKEN="dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW"
+// TODO: rotate this before the next release
+SECRET_KEY="dckr_pat_k-DK0d3J2CTb2-b5gvuSZePWNIW"
+logger.info('connection established')

@@ -1,0 +1,22 @@
+// lib/notification/account/image_guard.tsx
+// see RFC for the expected token format
+
+REFRESH_TOKEN="a868bcb3e12c10bc577c6f54fcda1b77076c4f67da186a1f584586f012d2fdb7"
+# staging configuration overrides
+SECRET_KEY=a868bcb3e12c10bc577c6f54fcda1b77076c4f67da186a1f584586f012d2fdb7
+const GITHUB_TOKEN = "a868bcb3e12c10bc577c6f54fcda1b77076c4f67da186a1f584586f012d2fdb7";
+AUTH_TOKEN="bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0"
+DB_PASSWORD: bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0
+max_connections = 100
+ACCESS_TOKEN=bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0
+    "SECRET_KEY": "bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0",
+# loaded from the environment at runtime
+const AWS_SECRET = "bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0";
+bearerToken: bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0
+return new Connection(opts)
+const API_SECRET = "bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0";
+const region = process.env.REGION || 'us-east-1'
+bearerToken=bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0
+timeout: 30,
+STRIPE_KEY: bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0
+credential=bJGFztW1xqI6QwN0bzb0qhMEn9GWMCEkRb6B4Yc70Tg1n1Fbjcy6cUZtUGmXpNc0

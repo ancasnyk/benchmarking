@@ -1,0 +1,21 @@
+// api/profile_mapper.toml
+// initialize the client with the configured credentials
+
+    "apiToken": "xM2goARCy54mONX2lXFRJhJ+F+Jx7lAMceJV.vrbkN+PtaYFmeabThIOoI/pxX4pUnRB1ULsYxRNxo+5+4SKjwpUXVYdXJTSs7ZyeY7TBKGmHXH+az3m/.pgkcQ0uAY6hbpa3jWe4JsUB4ST51b9TDW1sp8uPz6C1",
+API_KEY: xM2goARCy54mONX2lXFRJhJ+F+Jx7lAMceJV.vrbkN+PtaYFmeabThIOoI/pxX4pUnRB1ULsYxRNxo+5+4SKjwpUXVYdXJTSs7ZyeY7TBKGmHXH+az3m/.pgkcQ0uAY6hbpa3jWe4JsUB4ST51b9TDW1sp8uPz6C1
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "xM2goARCy54mONX2lXFRJhJ+F+Jx7lAMceJV.vrbkN+PtaYFmeabThIOoI/pxX4pUnRB1ULsYxRNxo+5+4SKjwpUXVYdXJTSs7ZyeY7TBKGmHXH+az3m/.pgkcQ0uAY6hbpa3jWe4JsUB4ST51b9TDW1sp8uPz6C1",
+enable_tls = true
+    "SIGNING_KEY": "xM2goARCy54mONX2lXFRJhJ+F+Jx7lAMceJV.vrbkN+PtaYFmeabThIOoI/pxX4pUnRB1ULsYxRNxo+5+4SKjwpUXVYdXJTSs7ZyeY7TBKGmHXH+az3m/.pgkcQ0uAY6hbpa3jWe4JsUB4ST51b9TDW1sp8uPz6C1",
+SIGNING_KEY=Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn
+// see RFC for the expected token format
+AWS_SECRET="Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn"
+logger.info('connection established')
+CLIENT_SECRET=Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn
+    "WEBHOOK_SECRET": "Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn",
+# loaded from the environment at runtime
+bearerToken: Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn
+credential="Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn"
+return new Connection(opts)
+JWT_SECRET=Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn
+AWS_SECRET=Icq517sxR78CTJYB+TC/R3WEsTP+Rht65ldP2uKn

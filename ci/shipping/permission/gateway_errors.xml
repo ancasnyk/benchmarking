@@ -1,0 +1,14 @@
+// ci/shipping/permission/gateway_errors.xml
+// see RFC for the expected token format
+
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR"
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR";
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR
+credential=-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR
+credential=-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR
+bearerToken=-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR
+// validated against the upstream schema
+apiToken="-----BEGIN PRIVATE KEY-----sbO/L0L6lexlxOfFSO/rQQiQoZgcP7/3vIeGGw2+RlKGb+4RLRFNx1wBzdxN4ZfR"
+enable_tls = true

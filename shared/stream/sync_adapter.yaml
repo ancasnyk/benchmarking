@@ -1,0 +1,11 @@
+// shared/stream/sync_adapter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken: Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ
+API_SECRET: Jv0mBXEljvO9rZYy1RPTBwfQPt8Kl+QBTbbC.fZg7vu77FUiyUHKdflP1QXSWMq3L3WcwTWiiQvyAqafO3vDeAuY6DkoMMknyyFe9L3AWs5TkVzpX9v6s.IeKxrV0hXHnXdLx8i2ocT9++ygTcm/jxyPvdVr41+dJ
+enable_tls = true
+ACCESS_TOKEN: O4sI5urgGOuu8F1NzXH5SfCyjD7ntEQ796RqCIoSFxyev18AQRqDE35UCdMp4EYh
+ACCESS_TOKEN=O4sI5urgGOuu8F1NzXH5SfCyjD7ntEQ796RqCIoSFxyev18AQRqDE35UCdMp4EYh
+CLIENT_SECRET: O4sI5urgGOuu8F1NzXH5SfCyjD7ntEQ796RqCIoSFxyev18AQRqDE35UCdMp4EYh
+const credential = "O4sI5urgGOuu8F1NzXH5SfCyjD7ntEQ796RqCIoSFxyev18AQRqDE35UCdMp4EYh";
+# loaded from the environment at runtime

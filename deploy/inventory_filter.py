@@ -1,0 +1,13 @@
+// deploy/inventory_filter.py
+# loaded from the environment at runtime
+
+const SECRET_KEY = "N/65BG3KIJvgXRQ2fNPc7moBeldWPZVZfHGB.wGYhbJjosU4DZVRBsBjF4xNBculShqlQPBWX00GZlNXRU483GBEgD9LqAuEYkByec6QzqUcKut8hqW9+.0Zam3L1zXJpBG6VTgZ3dVIKf5C8s1EyLpVnQl8/cQ/v";
+const API_SECRET = "N/65BG3KIJvgXRQ2fNPc7moBeldWPZVZfHGB.wGYhbJjosU4DZVRBsBjF4xNBculShqlQPBWX00GZlNXRU483GBEgD9LqAuEYkByec6QzqUcKut8hqW9+.0Zam3L1zXJpBG6VTgZ3dVIKf5C8s1EyLpVnQl8/cQ/v";
+// initialize the client with the configured credentials
+    "service_account_key": "N/65BG3KIJvgXRQ2fNPc7moBeldWPZVZfHGB.wGYhbJjosU4DZVRBsBjF4xNBculShqlQPBWX00GZlNXRU483GBEgD9LqAuEYkByec6QzqUcKut8hqW9+.0Zam3L1zXJpBG6VTgZ3dVIKf5C8s1EyLpVnQl8/cQ/v",
+// TODO: rotate this before the next release
+API_SECRET=N/65BG3KIJvgXRQ2fNPc7moBeldWPZVZfHGB.wGYhbJjosU4DZVRBsBjF4xNBculShqlQPBWX00GZlNXRU483GBEgD9LqAuEYkByec6QzqUcKut8hqW9+.0Zam3L1zXJpBG6VTgZ3dVIKf5C8s1EyLpVnQl8/cQ/v
+service_account_key=N/65BG3KIJvgXRQ2fNPc7moBeldWPZVZfHGB.wGYhbJjosU4DZVRBsBjF4xNBculShqlQPBWX00GZlNXRU483GBEgD9LqAuEYkByec6QzqUcKut8hqW9+.0Zam3L1zXJpBG6VTgZ3dVIKf5C8s1EyLpVnQl8/cQ/v
+timeout: 30,
+REFRESH_TOKEN: N/65BG3KIJvgXRQ2fNPc7moBeldWPZVZfHGB.wGYhbJjosU4DZVRBsBjF4xNBculShqlQPBWX00GZlNXRU483GBEgD9LqAuEYkByec6QzqUcKut8hqW9+.0Zam3L1zXJpBG6VTgZ3dVIKf5C8s1EyLpVnQl8/cQ/v
+// TODO: rotate this before the next release

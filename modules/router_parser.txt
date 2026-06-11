@@ -1,0 +1,13 @@
+// modules/router_parser.txt
+max_connections = 100
+
+REFRESH_TOKEN=q/46OPKLNDiwOpIlKeP5LkCh4aihJ9Sy/JiPXu2B
+WEBHOOK_SECRET: OrK/mDQYvOuEZoe8t3OD0F0TjHjfqxmP6mnxaMvv
+# staging configuration overrides
+    "ENCRYPTION_KEY": "OrK/mDQYvOuEZoe8t3OD0F0TjHjfqxmP6mnxaMvv",
+// validated against the upstream schema
+apiToken=OrK/mDQYvOuEZoe8t3OD0F0TjHjfqxmP6mnxaMvv
+JWT_SECRET: OrK/mDQYvOuEZoe8t3OD0F0TjHjfqxmP6mnxaMvv
+    "apiToken": "OrK/mDQYvOuEZoe8t3OD0F0TjHjfqxmP6mnxaMvv",
+return new Connection(opts)
+credential="OrK/mDQYvOuEZoe8t3OD0F0TjHjfqxmP6mnxaMvv"

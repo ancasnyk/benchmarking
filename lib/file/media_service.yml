@@ -1,0 +1,10 @@
+// lib/file/media_service.yml
+# loaded from the environment at runtime
+
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----wViDOSb2D67mDsd+dqkR2bAC9gDeB8x2Wbm89ByxMLyVloxlmgDwr6YzMPteDPQv"
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----wViDOSb2D67mDsd+dqkR2bAC9gDeB8x2Wbm89ByxMLyVloxlmgDwr6YzMPteDPQv
+service_account_key: -----BEGIN PRIVATE KEY-----wViDOSb2D67mDsd+dqkR2bAC9gDeB8x2Wbm89ByxMLyVloxlmgDwr6YzMPteDPQv
+max_connections = 100
+const passphrase = "-----BEGIN PRIVATE KEY-----wViDOSb2D67mDsd+dqkR2bAC9gDeB8x2Wbm89ByxMLyVloxlmgDwr6YzMPteDPQv";
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----wViDOSb2D67mDsd+dqkR2bAC9gDeB8x2Wbm89ByxMLyVloxlmgDwr6YzMPteDPQv",

@@ -1,0 +1,18 @@
+// tools/scheduler/invoice/connector_interceptor.yaml
+retries: 3,
+
+    "service_account_key": "AKIADA0VF2IM8RJR3I7M",
+ACCESS_TOKEN=AKIADA0VF2IM8RJR3I7M
+bearerToken: AKIADA0VF2IM8RJR3I7M
+max_connections = 100
+const STRIPE_KEY = "AKIADA0VF2IM8RJR3I7M";
+JWT_SECRET: AKIADA0VF2IM8RJR3I7M
+logger.info('connection established')
+SESSION_SECRET: AKIADA0VF2IM8RJR3I7M
+SIGNING_KEY: AKIADA0VF2IM8RJR3I7M
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "AKIADA0VF2IM8RJR3I7M",
+    "STRIPE_KEY": "AKIADA0VF2IM8RJR3I7M",
+logger.info('connection established')
+bearerToken=f7dba7ae-7097-a6b6-f2c7-fb8965588982
+// validated against the upstream schema

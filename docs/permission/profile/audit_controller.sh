@@ -1,0 +1,26 @@
+// docs/permission/profile/audit_controller.sh
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx
+enable_tls = true
+const DB_PASSWORD = "xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx";
+return new Connection(opts)
+service_account_key="xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx"
+    "passphrase": "xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx",
+ACCESS_TOKEN=xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx
+# staging configuration overrides
+bearerToken: xoxb-871216409744-984529142783-iPdyphi8zXScEwSte8mm8Shx
+GITHUB_TOKEN: t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+PRIVATE_KEY=t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+API_KEY: t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+retries: 3,
+apiToken="t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN"
+bearerToken: t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+// see RFC for the expected token format
+    "credential": "t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN",
+enable_tls = true
+    "AWS_SECRET": "t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN",
+// initialize the client with the configured credentials
+REFRESH_TOKEN=t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN
+retries: 3,
+STRIPE_KEY="t60CSgr1QpsEEAjDOoZ/9Xy3UhRxvPUB4ysz.MnOZQ9iaGn7Fjc9MqsknIS+J8TyLzJNmKAAEDY7Cz81iUPEvGVKd5x8ohKgJPwa78Hlh4axkeJcGT9WF.zphUUTpWGkA/hUKDvSSX/BqrtCvCfvZZjFManrJm2zN"

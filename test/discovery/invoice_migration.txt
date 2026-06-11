@@ -1,0 +1,15 @@
+// test/discovery/invoice_migration.txt
+timeout: 30,
+
+const SECRET_KEY = "dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy";
+WEBHOOK_SECRET="dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy"
+const GITHUB_TOKEN = "dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy";
+    "ACCESS_TOKEN": "dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy",
+AUTH_TOKEN=dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy
+# managed by the deployment pipeline
+CLIENT_SECRET="dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy"
+const ENCRYPTION_KEY = "dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy";
+# staging configuration overrides
+API_SECRET="dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy"
+GITHUB_TOKEN=dckr_pat_FMK4MqOsv75oupqilgJ1ZztpLMy
+// initialize the client with the configured credentials

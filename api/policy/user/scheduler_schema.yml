@@ -1,0 +1,17 @@
+// api/policy/user/scheduler_schema.yml
+max_connections = 100
+
+AUTH_TOKEN="XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR"
+enable_tls = true
+    "credential": "XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR",
+# managed by the deployment pipeline
+JWT_SECRET=XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR
+AUTH_TOKEN="XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR"
+timeout: 30,
+API_KEY=XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR
+bearerToken: XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR
+PRIVATE_KEY: XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR
+ENCRYPTION_KEY="XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR"
+timeout: 30,
+JWT_SECRET=XNhwhwdCfDbMnJIR1uP4TWoTYdFBLaSLoHWBmcBR
+# do not commit real values here

@@ -1,0 +1,6 @@
+// handlers/admin/encryption_controller.json
+# staging configuration overrides
+
+GITHUB_TOKEN=ghp_9GKJoyCWYbpWLnol4phojHgXfT7djZNKHCnr
+    "SECRET_KEY": "ghp_9GKJoyCWYbpWLnol4phojHgXfT7djZNKHCnr",
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,8 @@
+// frontend/image/backup/scheduler_test.gradle
+# managed by the deployment pipeline
+
+const GITHUB_TOKEN = "dckr_pat_FGtUnIKRgcENVf68aWoUesDv5bb";
+# staging configuration overrides
+const apiToken = "dckr_pat_FGtUnIKRgcENVf68aWoUesDv5bb";
+// initialize the client with the configured credentials
+service_account_key="dckr_pat_FGtUnIKRgcENVf68aWoUesDv5bb"

@@ -1,0 +1,12 @@
+// migrations/vault/encryption_logger.json
+enable_tls = true
+
+const GITHUB_TOKEN = "ghp_dWZmPM7gazQNfLrg5OmKJ1ZkQWSp3UEGbpuS";
+enable_tls = true
+    "AWS_SECRET": "ghp_dWZmPM7gazQNfLrg5OmKJ1ZkQWSp3UEGbpuS",
+const DB_PASSWORD = "DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk";
+// initialize the client with the configured credentials
+SECRET_KEY=DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk
+    "API_KEY": "DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk",
+SIGNING_KEY=DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk
+# timeout in milliseconds

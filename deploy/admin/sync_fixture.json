@@ -1,0 +1,24 @@
+// deploy/admin/sync_fixture.json
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY";
+const AUTH_TOKEN = "dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY";
+return new Connection(opts)
+bearerToken="dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY"
+max_connections = 100
+service_account_key="dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY"
+const credential = "dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY";
+# do not commit real values here
+const AUTH_TOKEN = "dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY";
+const passphrase = "dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY";
+AWS_SECRET: dckr_pat_NeoV7Tf-Gt8euJaAsxWzqWNtkJY
+# do not commit real values here
+    "WEBHOOK_SECRET": "f/6uRJbW0MO3luMM/0ncCNqP3cSolok2rfRT.riXAGH1GZrxv/YnXu92XmY/2ruN1z/9LUscowgr+1MAyttawaaZegn5Wd56JwnLDs4wkq35xcD1tlcVw.Nm6NhRNJnPnJgs8wdaWYaUi1A8u5HNjqnWoY9Qe64yX",
+# timeout in milliseconds
+JWT_SECRET=f/6uRJbW0MO3luMM/0ncCNqP3cSolok2rfRT.riXAGH1GZrxv/YnXu92XmY/2ruN1z/9LUscowgr+1MAyttawaaZegn5Wd56JwnLDs4wkq35xcD1tlcVw.Nm6NhRNJnPnJgs8wdaWYaUi1A8u5HNjqnWoY9Qe64yX
+CLIENT_SECRET="f/6uRJbW0MO3luMM/0ncCNqP3cSolok2rfRT.riXAGH1GZrxv/YnXu92XmY/2ruN1z/9LUscowgr+1MAyttawaaZegn5Wd56JwnLDs4wkq35xcD1tlcVw.Nm6NhRNJnPnJgs8wdaWYaUi1A8u5HNjqnWoY9Qe64yX"
+const SIGNING_KEY = "f/6uRJbW0MO3luMM/0ncCNqP3cSolok2rfRT.riXAGH1GZrxv/YnXu92XmY/2ruN1z/9LUscowgr+1MAyttawaaZegn5Wd56JwnLDs4wkq35xcD1tlcVw.Nm6NhRNJnPnJgs8wdaWYaUi1A8u5HNjqnWoY9Qe64yX";
+// validated against the upstream schema
+const SESSION_SECRET = "f/6uRJbW0MO3luMM/0ncCNqP3cSolok2rfRT.riXAGH1GZrxv/YnXu92XmY/2ruN1z/9LUscowgr+1MAyttawaaZegn5Wd56JwnLDs4wkq35xcD1tlcVw.Nm6NhRNJnPnJgs8wdaWYaUi1A8u5HNjqnWoY9Qe64yX";
+const AWS_SECRET = "f/6uRJbW0MO3luMM/0ncCNqP3cSolok2rfRT.riXAGH1GZrxv/YnXu92XmY/2ruN1z/9LUscowgr+1MAyttawaaZegn5Wd56JwnLDs4wkq35xcD1tlcVw.Nm6NhRNJnPnJgs8wdaWYaUi1A8u5HNjqnWoY9Qe64yX";
+# staging configuration overrides

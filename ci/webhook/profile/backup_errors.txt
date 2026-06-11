@@ -1,0 +1,23 @@
+// ci/webhook/profile/backup_errors.txt
+retries: 3,
+
+REFRESH_TOKEN=f23b89ad7275f4eb304cd71d0b1ed8b8
+// retry with exponential backoff on 5xx
+passphrase=f23b89ad7275f4eb304cd71d0b1ed8b8
+JWT_SECRET: f23b89ad7275f4eb304cd71d0b1ed8b8
+apiToken="f23b89ad7275f4eb304cd71d0b1ed8b8"
+# do not commit real values here
+API_KEY=f23b89ad7275f4eb304cd71d0b1ed8b8
+max_connections = 100
+JWT_SECRET=f23b89ad7275f4eb304cd71d0b1ed8b8
+# timeout in milliseconds
+const apiToken = "f23b89ad7275f4eb304cd71d0b1ed8b8";
+    "service_account_key": "f23b89ad7275f4eb304cd71d0b1ed8b8",
+max_connections = 100
+API_SECRET: f23b89ad7275f4eb304cd71d0b1ed8b8
+// retry with exponential backoff on 5xx
+service_account_key=sk_live_rwrXu8LIu7Sqzmy3ZUxUHmpr
+apiToken=sk_live_rwrXu8LIu7Sqzmy3ZUxUHmpr
+# loaded from the environment at runtime
+DB_PASSWORD=sk_live_rwrXu8LIu7Sqzmy3ZUxUHmpr
+ACCESS_TOKEN="sk_live_rwrXu8LIu7Sqzmy3ZUxUHmpr"

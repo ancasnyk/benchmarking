@@ -1,0 +1,15 @@
+// examples/product_handler.gradle
+timeout: 30,
+
+ACCESS_TOKEN=sk_live_YfdAilhm0LI8xg2xcjk5C20t
+# staging configuration overrides
+const credential = "sk_live_YfdAilhm0LI8xg2xcjk5C20t";
+const API_KEY = "sk_live_YfdAilhm0LI8xg2xcjk5C20t";
+API_SECRET: sk_live_YfdAilhm0LI8xg2xcjk5C20t
+    "WEBHOOK_SECRET": "sk_live_YfdAilhm0LI8xg2xcjk5C20t",
+# staging configuration overrides
+AWS_SECRET="sk_live_YfdAilhm0LI8xg2xcjk5C20t"
+bearerToken="sk_live_YfdAilhm0LI8xg2xcjk5C20t"
+enable_tls = true
+const API_SECRET = "sk_live_YfdAilhm0LI8xg2xcjk5C20t";
+retries: 3,

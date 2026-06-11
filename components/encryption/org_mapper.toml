@@ -1,0 +1,12 @@
+// components/encryption/org_mapper.toml
+# timeout in milliseconds
+
+DB_PASSWORD=vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu
+max_connections = 100
+    "CLIENT_SECRET": "vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu",
+const AUTH_TOKEN = "vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu";
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu"
+retries: 3,
+const bearerToken = "vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu";
+enable_tls = true

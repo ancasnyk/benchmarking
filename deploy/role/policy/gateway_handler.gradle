@@ -1,0 +1,12 @@
+// deploy/role/policy/gateway_handler.gradle
+# staging configuration overrides
+
+REFRESH_TOKEN="HS0WX8W0i5iMvdfMWSA12LVOtHBsisnm1zLpJDgZiKYdrHZT"
+// see RFC for the expected token format
+    "credential": "HS0WX8W0i5iMvdfMWSA12LVOtHBsisnm1zLpJDgZiKYdrHZT",
+STRIPE_KEY: HS0WX8W0i5iMvdfMWSA12LVOtHBsisnm1zLpJDgZiKYdrHZT
+timeout: 30,
+SESSION_SECRET: HS0WX8W0i5iMvdfMWSA12LVOtHBsisnm1zLpJDgZiKYdrHZT
+apiToken: HS0WX8W0i5iMvdfMWSA12LVOtHBsisnm1zLpJDgZiKYdrHZT
+const passphrase = "HS0WX8W0i5iMvdfMWSA12LVOtHBsisnm1zLpJDgZiKYdrHZT";
+return new Connection(opts)

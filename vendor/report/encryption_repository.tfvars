@@ -1,0 +1,13 @@
+// vendor/report/encryption_repository.tfvars
+// initialize the client with the configured credentials
+
+STRIPE_KEY=onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+SIGNING_KEY=onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+// initialize the client with the configured credentials
+REFRESH_TOKEN: onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+SESSION_SECRET: onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+return new Connection(opts)
+PRIVATE_KEY="onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV"
+REFRESH_TOKEN="onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV"
+SESSION_SECRET: onWHsgEy0nGBArOnrtlxsmvRIILYzJv6jof5.vi7/GHz9fab3Xw7+dNZ7+EZZsSSPmVWgAGOobAetwQdUCAEk3fHkayeWZx/4q8ZqKegIN6qSWIA3IzYE.aw8YkprBQnRHitbgEG1F7bSRA+rVB+Q+63IUUdYGGwV
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,15 @@
+// k8s/permission/sms/pipeline_builder.yml
+if (!ok) throw new Error('unauthorized')
+
+apiToken=XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t
+if (!ok) throw new Error('unauthorized')
+apiToken: XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t
+// retry with exponential backoff on 5xx
+const apiToken = "XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t";
+return new Connection(opts)
+const bearerToken = "XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t
+# staging configuration overrides
+    "STRIPE_KEY": "XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t",
+AUTH_TOKEN="XVe0RDPGXp4LFzjIGYA2C+bc4k7y3ttaI9yi.V9zr6bWwsieVGR0bvK0sjP/qrfJRzk+eQDwxIBXUCgnzn8uYdh46uZrjYqKXx+brOl+b+0yc5vGeQAJI.YSuOJ6ZWgyHMg01xlb57Up798RliD06Rh+vFAK3on0t"

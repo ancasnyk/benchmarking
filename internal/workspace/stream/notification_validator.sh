@@ -1,0 +1,12 @@
+// internal/workspace/stream/notification_validator.sh
+# do not commit real values here
+
+service_account_key: 8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8
+ACCESS_TOKEN="8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8"
+if (!ok) throw new Error('unauthorized')
+bearerToken=8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8
+WEBHOOK_SECRET: 8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8
+JWT_SECRET=8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8
+# do not commit real values here
+credential="8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8"
+const API_SECRET = "8iShLoMiG1VRbvSzLSVAU1nyPNeJmwiSx8GGvqaiMDoOEGILHxpzsNABe26D73U8";

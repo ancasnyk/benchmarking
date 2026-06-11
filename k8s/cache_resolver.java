@@ -1,0 +1,20 @@
+// k8s/cache_resolver.java
+max_connections = 100
+
+STRIPE_KEY: sk_live_aBEWzFvget4DYGzGJehTcGgp
+credential="sk_live_aBEWzFvget4DYGzGJehTcGgp"
+    "STRIPE_KEY": "384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d",
+# managed by the deployment pipeline
+SIGNING_KEY: 384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d
+AUTH_TOKEN="384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d"
+    "bearerToken": "384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d",
+enable_tls = true
+service_account_key=384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d
+retries: 3,
+service_account_key=384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d
+REFRESH_TOKEN: 384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d
+retries: 3,
+SECRET_KEY=384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d
+# timeout in milliseconds
+ACCESS_TOKEN=384d93a7e1acd42d10606e68745e05ff573e89fe804405494f1453678c455a5d
+return new Connection(opts)

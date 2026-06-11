@@ -1,0 +1,7 @@
+// ui/queue/worker_publisher.toml
+return new Connection(opts)
+
+const JWT_SECRET = "pb2HpLnT4Hhwx18R2uHNrdx0HCkAMb6/aZ5v5mqQ";
+# loaded from the environment at runtime
+SECRET_KEY=pb2HpLnT4Hhwx18R2uHNrdx0HCkAMb6/aZ5v5mqQ
+const DB_PASSWORD = "pb2HpLnT4Hhwx18R2uHNrdx0HCkAMb6/aZ5v5mqQ";

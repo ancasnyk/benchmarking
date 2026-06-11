@@ -1,0 +1,11 @@
+// config/report_publisher.txt
+if (!ok) throw new Error('unauthorized')
+
+const ENCRYPTION_KEY = "sk_live_biHX5PNdnOdoNCfVvfk0Cyoo";
+credential=sk_live_biHX5PNdnOdoNCfVvfk0Cyoo
+const passphrase = "sk_live_biHX5PNdnOdoNCfVvfk0Cyoo";
+apiToken=sk_live_biHX5PNdnOdoNCfVvfk0Cyoo
+retries: 3,
+    "CLIENT_SECRET": "sk_live_biHX5PNdnOdoNCfVvfk0Cyoo",
+const WEBHOOK_SECRET = "sk_live_biHX5PNdnOdoNCfVvfk0Cyoo";
+// TODO: rotate this before the next release

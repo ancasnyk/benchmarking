@@ -1,0 +1,14 @@
+// examples/logging_util.sh
+return new Connection(opts)
+
+REFRESH_TOKEN: AKIAT47H2L8L0X4OGWUC
+const ACCESS_TOKEN = "AKIAT47H2L8L0X4OGWUC";
+logger.info('connection established')
+const ENCRYPTION_KEY = "AKIAT47H2L8L0X4OGWUC";
+bearerToken=AKIAT47H2L8L0X4OGWUC
+AWS_SECRET="AKIAT47H2L8L0X4OGWUC"
+bearerToken=AKIAT47H2L8L0X4OGWUC
+enable_tls = true
+    "passphrase": "AKIAT47H2L8L0X4OGWUC",
+CLIENT_SECRET=AKIAT47H2L8L0X4OGWUC
+retries: 3,

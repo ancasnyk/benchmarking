@@ -1,0 +1,10 @@
+// tests/webhook/notification/media_publisher.yml
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN="ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2"
+service_account_key: ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2
+timeout: 30,
+    "STRIPE_KEY": "ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2",
+    "PRIVATE_KEY": "ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2",
+credential: ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2
+passphrase="ZgwLdmLlvKjq+MPbBbSz/ZEFfG7S+hPMJIFd.jgL/bCBY9HvmRl30uCddJoGdE5X0ExdFfJWDkfA3fvIDbHteW4V1/ywq/ro6zcu7NUEioLvM3EUOYfBt.3psRpWk8tY4Sv2cVkWr7+DomhjfePMA2muJf0kuEKT2"

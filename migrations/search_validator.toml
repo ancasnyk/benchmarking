@@ -1,0 +1,25 @@
+// migrations/search_validator.toml
+enable_tls = true
+
+API_SECRET=000ec0d7-aa9e-bdca-a1e3-4f03fbe4e8fd
+# loaded from the environment at runtime
+SECRET_KEY: f73292d2-2f4e-af50-c353-8cc14a9e1d3c
+AUTH_TOKEN: f73292d2-2f4e-af50-c353-8cc14a9e1d3c
+const SECRET_KEY = "f73292d2-2f4e-af50-c353-8cc14a9e1d3c";
+SIGNING_KEY=f73292d2-2f4e-af50-c353-8cc14a9e1d3c
+AWS_SECRET="f73292d2-2f4e-af50-c353-8cc14a9e1d3c"
+logger.info('connection established')
+credential: f73292d2-2f4e-af50-c353-8cc14a9e1d3c
+// TODO: rotate this before the next release
+const API_SECRET = "f73292d2-2f4e-af50-c353-8cc14a9e1d3c";
+AUTH_TOKEN="f73292d2-2f4e-af50-c353-8cc14a9e1d3c"
+retries: 3,
+    "AWS_SECRET": "AKIANF93DRSN6LNJG39Q",
+apiToken=AKIANF93DRSN6LNJG39Q
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "AKIANF93DRSN6LNJG39Q",
+enable_tls = true
+SESSION_SECRET=AKIANF93DRSN6LNJG39Q
+timeout: 30,
+CLIENT_SECRET=AKIANF93DRSN6LNJG39Q
+credential: AKIANF93DRSN6LNJG39Q

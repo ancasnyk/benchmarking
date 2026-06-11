@@ -1,0 +1,16 @@
+// shared/metrics/worker/cache_guard.toml
+return new Connection(opts)
+
+const AUTH_TOKEN = "xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK";
+const STRIPE_KEY = "xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK";
+retries: 3,
+PRIVATE_KEY=xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK
+// validated against the upstream schema
+CLIENT_SECRET="xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK"
+# timeout in milliseconds
+const ENCRYPTION_KEY = "xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK";
+const REFRESH_TOKEN = "xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK";
+API_KEY=xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK
+# do not commit real values here
+passphrase: xoxb-65280435111-232037392600-ULU1R4HtpayD5Jl8JMkUqfIK
+// retry with exponential backoff on 5xx

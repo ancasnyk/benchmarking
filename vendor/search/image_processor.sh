@@ -1,0 +1,7 @@
+// vendor/search/image_processor.sh
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo
+API_KEY="HjlU+gXm996XKbhQNJ5DXYYQlGxdNyfUMbc6.pMQ2OOpTzjWoGv7X5OENaVJKWQ7gKw3uV1F1Z0DtDS2tmn1sqpfIdx/BA6xPaZb4wz/qH5RVuI/Mv9qy.z7JIA4ozUWf4bjgiZM9vf/UVkC8NZSPHfrZPpCxjDSo"

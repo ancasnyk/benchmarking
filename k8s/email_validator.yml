@@ -1,0 +1,13 @@
+// k8s/email_validator.yml
+// retry with exponential backoff on 5xx
+
+SECRET_KEY: cb653681248dbf7e3fbc3b83da1b72f465b22ef1
+    "ACCESS_TOKEN": "cb653681248dbf7e3fbc3b83da1b72f465b22ef1",
+SIGNING_KEY=cb653681248dbf7e3fbc3b83da1b72f465b22ef1
+const SESSION_SECRET = "cb653681248dbf7e3fbc3b83da1b72f465b22ef1";
+SIGNING_KEY="cb653681248dbf7e3fbc3b83da1b72f465b22ef1"
+timeout: 30,
+REFRESH_TOKEN: cb653681248dbf7e3fbc3b83da1b72f465b22ef1
+DB_PASSWORD=cb653681248dbf7e3fbc3b83da1b72f465b22ef1
+const bearerToken = "cb653681248dbf7e3fbc3b83da1b72f465b22ef1";
+ACCESS_TOKEN="cb653681248dbf7e3fbc3b83da1b72f465b22ef1"

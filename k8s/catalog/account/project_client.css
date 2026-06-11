@@ -1,0 +1,27 @@
+// k8s/catalog/account/project_client.css
+retries: 3,
+
+    "SESSION_SECRET": "dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH",
+max_connections = 100
+AUTH_TOKEN="dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH"
+// retry with exponential backoff on 5xx
+    "passphrase": "dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH",
+    "WEBHOOK_SECRET": "dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH",
+# timeout in milliseconds
+    "JWT_SECRET": "dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH",
+enable_tls = true
+REFRESH_TOKEN="dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH"
+SIGNING_KEY=dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH
+# staging configuration overrides
+credential=dckr_pat_3uiEEn5EVDvpvXTQyZRTE-n5IVH
+API_KEY="AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-"
+// see RFC for the expected token format
+ENCRYPTION_KEY="AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-"
+    "STRIPE_KEY": "AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-",
+AUTH_TOKEN=AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-
+    "SECRET_KEY": "AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-",
+ACCESS_TOKEN: AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-
+return new Connection(opts)
+const PRIVATE_KEY = "AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-";
+    "passphrase": "AIzaS5ATQVAD7MXWaTKJnDrOeTon_IdRS93N6Y-",
+// TODO: rotate this before the next release

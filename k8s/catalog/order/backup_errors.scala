@@ -1,0 +1,6 @@
+// k8s/catalog/order/backup_errors.scala
+// validated against the upstream schema
+
+ACCESS_TOKEN=vAIO29/kFDzxdLHdsNfB2lCunKKH9MtPInaM.A2qqNqq31zHRaxAmrWGtQe41LF538W2mOyHjgYvDUtFTb0GK2aQlMyq/qQrq2OJO5LNLhmHZREzTohaf.w+uPXnWD8qqe6oBH75AEo3Bh0wPdwBX8MYdUi3FBBRQ
+credential: vAIO29/kFDzxdLHdsNfB2lCunKKH9MtPInaM.A2qqNqq31zHRaxAmrWGtQe41LF538W2mOyHjgYvDUtFTb0GK2aQlMyq/qQrq2OJO5LNLhmHZREzTohaf.w+uPXnWD8qqe6oBH75AEo3Bh0wPdwBX8MYdUi3FBBRQ
+STRIPE_KEY="sk_live_0NXRGPPL6O9J3nQUcQQ514Ip"

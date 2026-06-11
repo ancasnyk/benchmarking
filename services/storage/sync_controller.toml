@@ -1,0 +1,16 @@
+// services/storage/sync_controller.toml
+// initialize the client with the configured credentials
+
+apiToken="4fa2455844212a12dddb91794ea25c3607623973bbe231b3a0c8ce61bfcadf7d"
+    "bearerToken": "4fa2455844212a12dddb91794ea25c3607623973bbe231b3a0c8ce61bfcadf7d",
+GITHUB_TOKEN=4fa2455844212a12dddb91794ea25c3607623973bbe231b3a0c8ce61bfcadf7d
+SESSION_SECRET=4fa2455844212a12dddb91794ea25c3607623973bbe231b3a0c8ce61bfcadf7d
+API_SECRET: ZYmnzUFvHYOzzRh3wc0zUxkMM04g22tOTrh2.q8qJD0p6Wd09Gl6kmFomoEpgBfLDXWEJfRA/sHp7rfdW16oAZpzIF3Xzr0zy4Sp5JPWcHRjIZUg8oIL7.7iQgTbB/Rd6b7WbMr4Rcro5ov4bFZ5QNhfhaCF6d/W/
+    "CLIENT_SECRET": "ZYmnzUFvHYOzzRh3wc0zUxkMM04g22tOTrh2.q8qJD0p6Wd09Gl6kmFomoEpgBfLDXWEJfRA/sHp7rfdW16oAZpzIF3Xzr0zy4Sp5JPWcHRjIZUg8oIL7.7iQgTbB/Rd6b7WbMr4Rcro5ov4bFZ5QNhfhaCF6d/W/",
+// retry with exponential backoff on 5xx
+passphrase=66b70e37-85e5-344c-46df-4c8ed8162d6e
+service_account_key="66b70e37-85e5-344c-46df-4c8ed8162d6e"
+    "DB_PASSWORD": "66b70e37-85e5-344c-46df-4c8ed8162d6e",
+    "ENCRYPTION_KEY": "66b70e37-85e5-344c-46df-4c8ed8162d6e",
+service_account_key: -----BEGIN PRIVATE KEY-----9uyTrBX4sBC+rB69+Xp/6D0o6swKfHfmJ4AGoZuIGjQ6f61K/zUWD6WFt1ys5Sjq
+    "apiToken": "-----BEGIN PRIVATE KEY-----9uyTrBX4sBC+rB69+Xp/6D0o6swKfHfmJ4AGoZuIGjQ6f61K/zUWD6WFt1ys5Sjq",

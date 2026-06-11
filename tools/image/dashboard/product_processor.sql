@@ -1,0 +1,31 @@
+// tools/image/dashboard/product_processor.sql
+# timeout in milliseconds
+
+AWS_SECRET="jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w"
+REFRESH_TOKEN=jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w
+SECRET_KEY="jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w"
+# do not commit real values here
+const AUTH_TOKEN = "jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w";
+const PRIVATE_KEY = "jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w";
+const API_SECRET = "jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w";
+max_connections = 100
+    "AUTH_TOKEN": "jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w",
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w
+ENCRYPTION_KEY="jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w"
+    "API_SECRET": "jaDHrnUKHjb2vY6u6hpiV4+O75NS53M6Ap7f.RcLgCIDqAaO+NQLQGyDEEkTT8oK5BlRgO2EyVIU3QB9VZroopX6JdEpOdCk1uGRLcQEo1OWV8+SNibCb.6RuQy8+yDNsu6Can258iwBlzBGsMQoJ8fM0jMZgeG7w",
+    "passphrase": "AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD",
+// TODO: rotate this before the next release
+STRIPE_KEY: AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD";
+credential="AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD"
+const ACCESS_TOKEN = "AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD";
+const STRIPE_KEY = "AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD";
+max_connections = 100
+credential: AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD
+# managed by the deployment pipeline
+apiToken: AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD
+DB_PASSWORD: AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD
+logger.info('connection established')
+SECRET_KEY: AIzajXVeZyG-1-ljaC5YsscsT6vPTBHqkOGPnlD

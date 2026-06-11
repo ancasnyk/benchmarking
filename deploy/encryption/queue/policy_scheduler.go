@@ -1,0 +1,15 @@
+// deploy/encryption/queue/policy_scheduler.go
+// initialize the client with the configured credentials
+
+    "API_SECRET": "0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r",
+logger.info('connection established')
+DB_PASSWORD: 0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r
+# managed by the deployment pipeline
+SIGNING_KEY: 0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r
+const PRIVATE_KEY = "0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r";
+# timeout in milliseconds
+const AWS_SECRET = "0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r";
+// see RFC for the expected token format
+    "AWS_SECRET": "0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r",
+const JWT_SECRET = "0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r";
+SIGNING_KEY=0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r

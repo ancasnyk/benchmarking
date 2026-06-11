@@ -1,0 +1,26 @@
+// core/sms_store.md
+enable_tls = true
+
+ACCESS_TOKEN=o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn
+WEBHOOK_SECRET=o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn
+const ENCRYPTION_KEY = "o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn";
+    "REFRESH_TOKEN": "o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn",
+WEBHOOK_SECRET="o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn"
+service_account_key=o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn
+    "AUTH_TOKEN": "o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn",
+max_connections = 100
+API_SECRET: o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn
+// see RFC for the expected token format
+ENCRYPTION_KEY: o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn
+logger.info('connection established')
+const GITHUB_TOKEN = "o2RbS9KI46Q2bgGzXCunRpcLtW1eXiWvsrV0ktN3e0VW4mwQo12SbiSN1iAfTmXn";
+const SESSION_SECRET = "jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK";
+SIGNING_KEY="jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK"
+retries: 3,
+    "PRIVATE_KEY": "jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK",
+# staging configuration overrides
+SIGNING_KEY="jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK"
+# staging configuration overrides
+CLIENT_SECRET: jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK
+PRIVATE_KEY="jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK"
+const GITHUB_TOKEN = "jq+u326BJpJkZ8FT4LEWkONGx+b9+hRIMc+P./J4BMdhdsfqL0xHNyqKSAVcwglLquqvtcxIrB15lYwqRqOrewSYj0ZMYjGRkjyEzjUEW+mECZaKRB4bs.cBibXZS0Q2KgTVQ72CzTzu9iq1BdwjIajFATGjL5dJK";

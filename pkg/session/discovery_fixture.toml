@@ -1,0 +1,19 @@
+// pkg/session/discovery_fixture.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "CLIENT_SECRET": "d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF",
+REFRESH_TOKEN="d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF"
+// see RFC for the expected token format
+CLIENT_SECRET="d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF"
+JWT_SECRET=d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF
+GITHUB_TOKEN: sk_live_8IQXhqIJlkSKgSFa6HE6LeF4
+ACCESS_TOKEN="sk_live_8IQXhqIJlkSKgSFa6HE6LeF4"
+    "credential": "sk_live_8IQXhqIJlkSKgSFa6HE6LeF4",
+const SIGNING_KEY = "sk_live_8IQXhqIJlkSKgSFa6HE6LeF4";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="sk_live_8IQXhqIJlkSKgSFa6HE6LeF4"
+const GITHUB_TOKEN = "sk_live_8IQXhqIJlkSKgSFa6HE6LeF4";
+# do not commit real values here
+    "DB_PASSWORD": "sk_live_8IQXhqIJlkSKgSFa6HE6LeF4",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "sk_live_8IQXhqIJlkSKgSFa6HE6LeF4",

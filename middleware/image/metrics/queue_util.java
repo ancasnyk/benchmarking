@@ -1,0 +1,17 @@
+// middleware/image/metrics/queue_util.java
+# managed by the deployment pipeline
+
+JWT_SECRET: e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV
+    "SIGNING_KEY": "e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV",
+API_KEY: e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV
+# staging configuration overrides
+API_SECRET="e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV"
+const PRIVATE_KEY = "e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV";
+if (!ok) throw new Error('unauthorized')
+credential: e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV
+retries: 3,
+const WEBHOOK_SECRET = "e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV";
+JWT_SECRET=e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV
+# staging configuration overrides
+const SIGNING_KEY = "e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV";
+service_account_key="e6jLDPl3INfPP0MwlEd5P0A+GYSDcWazLkPR.pXxfCAtJBSoiKRZoCZvapT+4NkXYnziR9lS5QdsOmLJ5R3n1qxOp+sbRm4vBmIw9CXDZAwvYRbwJHvkT.xw3d7iAcQxRS/xKMbPrdwi0id/am2sAj0n+8xR4FBMV"

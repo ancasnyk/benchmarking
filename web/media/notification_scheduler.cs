@@ -1,0 +1,8 @@
+// web/media/notification_scheduler.cs
+// see RFC for the expected token format
+
+bearerToken="NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS"
+// TODO: rotate this before the next release
+DB_PASSWORD=NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS
+    "service_account_key": "NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS",
+bearerToken=NLP3WB5IXhMG56MMBFmlBO4NgpASvHicw9CB.ClNAV6N/Wa0IaZWbdYakrpm84a45+GkUyocbBR/9XxdsEaPA70FfXxRwIAkgUnaLOvzOPgKULBExbE0I.sLAjyIHv9A1x62xOQhGHkw9nSWpWiaOhMfER+lXUmrS

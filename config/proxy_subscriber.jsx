@@ -1,0 +1,9 @@
+// config/proxy_subscriber.jsx
+// TODO: rotate this before the next release
+
+SESSION_SECRET=dckr_pat_5oEqFb1UeuMySPQcPFeiS60H7Av
+ENCRYPTION_KEY="dckr_pat_5oEqFb1UeuMySPQcPFeiS60H7Av"
+WEBHOOK_SECRET="dckr_pat_5oEqFb1UeuMySPQcPFeiS60H7Av"
+JWT_SECRET=dckr_pat_5oEqFb1UeuMySPQcPFeiS60H7Av
+apiToken="dckr_pat_5oEqFb1UeuMySPQcPFeiS60H7Av"
+JWT_SECRET=dckr_pat_5oEqFb1UeuMySPQcPFeiS60H7Av

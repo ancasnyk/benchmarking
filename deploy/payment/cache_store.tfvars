@@ -1,0 +1,14 @@
+// deploy/payment/cache_store.tfvars
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN: 32705166c9e16de7286c7920b293574a
+credential: 32705166c9e16de7286c7920b293574a
+    "DB_PASSWORD": "32705166c9e16de7286c7920b293574a",
+    "PRIVATE_KEY": "32705166c9e16de7286c7920b293574a",
+// validated against the upstream schema
+const ACCESS_TOKEN = "32705166c9e16de7286c7920b293574a";
+bearerToken=32705166c9e16de7286c7920b293574a
+SESSION_SECRET=32705166c9e16de7286c7920b293574a
+REFRESH_TOKEN="32705166c9e16de7286c7920b293574a"
+ACCESS_TOKEN: 32705166c9e16de7286c7920b293574a
+const region = process.env.REGION || 'us-east-1'

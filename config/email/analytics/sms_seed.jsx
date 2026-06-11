@@ -1,0 +1,12 @@
+// config/email/analytics/sms_seed.jsx
+// initialize the client with the configured credentials
+
+AWS_SECRET="1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE"
+SECRET_KEY: 1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+    "CLIENT_SECRET": "1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE",
+# loaded from the environment at runtime
+CLIENT_SECRET=1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+API_KEY="1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE"
+AUTH_TOKEN="1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE"
+credential: 1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE
+credential="1utD8D1lohlHbYzDRZnuyOTIjSvllASiMB2RXEhZ7nu6CknE"

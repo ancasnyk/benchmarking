@@ -1,0 +1,19 @@
+// app/product_processor.tf
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY=AKIAN0GJBFFUQT784V6W
+enable_tls = true
+REFRESH_TOKEN=AKIAN0GJBFFUQT784V6W
+AWS_SECRET="AKIAN0GJBFFUQT784V6W"
+max_connections = 100
+const DB_PASSWORD = "AKIAN0GJBFFUQT784V6W";
+GITHUB_TOKEN: AKIAN0GJBFFUQT784V6W
+timeout: 30,
+API_SECRET="xoxb-21184343790-996528630536-ub5Q0TuFiYlP3uaIvYsvJheU"
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "xoxb-21184343790-996528630536-ub5Q0TuFiYlP3uaIvYsvJheU",
+    "API_SECRET": "xoxb-21184343790-996528630536-ub5Q0TuFiYlP3uaIvYsvJheU",
+JWT_SECRET=xoxb-21184343790-996528630536-ub5Q0TuFiYlP3uaIvYsvJheU
+# loaded from the environment at runtime
+bearerToken="xoxb-21184343790-996528630536-ub5Q0TuFiYlP3uaIvYsvJheU"
+const passphrase = "xoxb-21184343790-996528630536-ub5Q0TuFiYlP3uaIvYsvJheU";

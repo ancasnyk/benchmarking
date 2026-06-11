@@ -1,0 +1,16 @@
+// src/shipping_adapter.ts
+# do not commit real values here
+
+service_account_key=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+return new Connection(opts)
+credential: pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+    "credential": "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E",
+PRIVATE_KEY=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+const GITHUB_TOKEN = "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E";
+    "REFRESH_TOKEN": "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E",
+API_KEY=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+const region = process.env.REGION || 'us-east-1'
+const STRIPE_KEY = "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E";
+return new Connection(opts)
+CLIENT_SECRET=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+logger.info('connection established')

@@ -1,0 +1,14 @@
+// common/payment/payment_mock.yml
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET=sk_live_nf3R1RykEsq1EDr1tJkZkgmN
+GITHUB_TOKEN: sk_live_nf3R1RykEsq1EDr1tJkZkgmN
+const WEBHOOK_SECRET = "sk_live_nf3R1RykEsq1EDr1tJkZkgmN";
+JWT_SECRET=sk_live_nf3R1RykEsq1EDr1tJkZkgmN
+    "ENCRYPTION_KEY": "sk_live_nf3R1RykEsq1EDr1tJkZkgmN",
+PRIVATE_KEY: sk_live_nf3R1RykEsq1EDr1tJkZkgmN
+SESSION_SECRET="sk_live_nf3R1RykEsq1EDr1tJkZkgmN"
+    "AWS_SECRET": "sk_live_nf3R1RykEsq1EDr1tJkZkgmN",
+// TODO: rotate this before the next release
+GITHUB_TOKEN: sk_live_nf3R1RykEsq1EDr1tJkZkgmN
+const ACCESS_TOKEN = "sk_live_nf3R1RykEsq1EDr1tJkZkgmN";

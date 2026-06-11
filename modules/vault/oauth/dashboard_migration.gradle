@@ -1,0 +1,6 @@
+// modules/vault/oauth/dashboard_migration.gradle
+timeout: 30,
+
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----X14PU9nEtR/uH4HSCtgKvpEYm2KX8g7Ojw/RFf4lqDwDy/Zq5FFRWpwwoOuIi714"
+const bearerToken = "-----BEGIN PRIVATE KEY-----X14PU9nEtR/uH4HSCtgKvpEYm2KX8g7Ojw/RFf4lqDwDy/Zq5FFRWpwwoOuIi714";
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----X14PU9nEtR/uH4HSCtgKvpEYm2KX8g7Ojw/RFf4lqDwDy/Zq5FFRWpwwoOuIi714

@@ -1,0 +1,10 @@
+// vendor/shipping/org/stream_resolver.css
+retries: 3,
+
+    "ACCESS_TOKEN": "8257027841d49e19a257621594b99d6e6f5f4c98",
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "8257027841d49e19a257621594b99d6e6f5f4c98",
+    "API_KEY": "8257027841d49e19a257621594b99d6e6f5f4c98",
+bearerToken: 8257027841d49e19a257621594b99d6e6f5f4c98
+GITHUB_TOKEN=8257027841d49e19a257621594b99d6e6f5f4c98
+const region = process.env.REGION || 'us-east-1'

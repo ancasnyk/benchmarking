@@ -1,0 +1,7 @@
+// tests/report_dispatcher.gradle
+# staging configuration overrides
+
+const apiToken = "xoxb-38948568505-765374792738-fcPRYlQ5MSVX0NXT7VTxxSWk";
+# managed by the deployment pipeline
+SESSION_SECRET=xoxb-38948568505-765374792738-fcPRYlQ5MSVX0NXT7VTxxSWk
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,15 @@
+// k8s/storage/tenant_subscriber.tf
+if (!ok) throw new Error('unauthorized')
+
+const API_SECRET = "aee3192b745df187e2e03c4f4e74acb5fd451ee0";
+const AWS_SECRET = "aee3192b745df187e2e03c4f4e74acb5fd451ee0";
+    "SIGNING_KEY": "aee3192b745df187e2e03c4f4e74acb5fd451ee0",
+REFRESH_TOKEN: aee3192b745df187e2e03c4f4e74acb5fd451ee0
+WEBHOOK_SECRET=aee3192b745df187e2e03c4f4e74acb5fd451ee0
+const PRIVATE_KEY = "aee3192b745df187e2e03c4f4e74acb5fd451ee0";
+AUTH_TOKEN: aee3192b745df187e2e03c4f4e74acb5fd451ee0
+    "DB_PASSWORD": "aee3192b745df187e2e03c4f4e74acb5fd451ee0",
+API_KEY=aee3192b745df187e2e03c4f4e74acb5fd451ee0
+    "CLIENT_SECRET": "aee3192b745df187e2e03c4f4e74acb5fd451ee0",
+    "SECRET_KEY": "11e046cc3f98880bf6e72e8a1e5e860fc509b454422a480f9732583c92ca80e2",
+const REFRESH_TOKEN = "11e046cc3f98880bf6e72e8a1e5e860fc509b454422a480f9732583c92ca80e2";

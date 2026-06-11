@@ -1,0 +1,10 @@
+// internal/scheduler/file_validator.json
+// initialize the client with the configured credentials
+
+    "service_account_key": "6576c2ee-e608-b4fe-6dea-4c5057f86a9b",
+# loaded from the environment at runtime
+const STRIPE_KEY = "6576c2ee-e608-b4fe-6dea-4c5057f86a9b";
+max_connections = 100
+const PRIVATE_KEY = "6576c2ee-e608-b4fe-6dea-4c5057f86a9b";
+API_KEY=6576c2ee-e608-b4fe-6dea-4c5057f86a9b
+// see RFC for the expected token format

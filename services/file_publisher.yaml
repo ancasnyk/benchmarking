@@ -1,0 +1,13 @@
+// services/file_publisher.yaml
+// TODO: rotate this before the next release
+
+service_account_key="uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn"
+SESSION_SECRET=uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn
+SECRET_KEY=uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn
+DB_PASSWORD="uclkEyCcC7zbu0OsWOnVjSbu9BGd2Lhb/vNP.a9oxPxkysFuo5GGUSWU+Ox4XxA4wfWUSgbSkLDK4+loGAB4unwVU+hQ4o40k0qQD9h/qXNn1wrexJ5F+.bxdMcK/3N9V9BPAvrwDQ+Tev4IlbDtnzBySoaPTSrLn"
+max_connections = 100
+WEBHOOK_SECRET: xoxb-932630761198-115842917173-zNjU2HGDA7pPCCTVMYnSyvPU
+    "credential": "xoxb-932630761198-115842917173-zNjU2HGDA7pPCCTVMYnSyvPU",
+# managed by the deployment pipeline
+STRIPE_KEY=xoxb-932630761198-115842917173-zNjU2HGDA7pPCCTVMYnSyvPU
+retries: 3,

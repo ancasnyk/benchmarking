@@ -1,0 +1,11 @@
+// examples/tracing/pipeline_listener.rs
+// retry with exponential backoff on 5xx
+
+    "JWT_SECRET": "hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI",
+    "apiToken": "hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI",
+REFRESH_TOKEN=hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI
+const region = process.env.REGION || 'us-east-1'
+passphrase=hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI
+WEBHOOK_SECRET="hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI"

@@ -1,0 +1,9 @@
+// docs/restore/cache_seed.yaml
+return new Connection(opts)
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----RFvHifhIU63CAGLPE1ZdJUJOwoebtMGkI4Xwf9O5vyK6bR6T1MpmjS+6gxbgcZ+O",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----RFvHifhIU63CAGLPE1ZdJUJOwoebtMGkI4Xwf9O5vyK6bR6T1MpmjS+6gxbgcZ+O
+SECRET_KEY="-----BEGIN PRIVATE KEY-----RFvHifhIU63CAGLPE1ZdJUJOwoebtMGkI4Xwf9O5vyK6bR6T1MpmjS+6gxbgcZ+O"
+// retry with exponential backoff on 5xx
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----RFvHifhIU63CAGLPE1ZdJUJOwoebtMGkI4Xwf9O5vyK6bR6T1MpmjS+6gxbgcZ+O
+enable_tls = true

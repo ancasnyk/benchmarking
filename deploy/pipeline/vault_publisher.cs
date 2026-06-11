@@ -1,0 +1,25 @@
+// deploy/pipeline/vault_publisher.cs
+timeout: 30,
+
+    "apiToken": "-----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM
+retries: 3,
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM"
+// retry with exponential backoff on 5xx
+const credential = "-----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM";
+return new Connection(opts)
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM
+enable_tls = true
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM"
+max_connections = 100
+bearerToken: -----BEGIN PRIVATE KEY-----AV/uM0DtoEU13X1qkrMK2t8eDTDyKmn6FGqQEdAFQLijvpEZ7dHh0KHyOIDs0SeM
+ENCRYPTION_KEY=ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm
+API_KEY=ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm
+    "CLIENT_SECRET": "ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm",
+GITHUB_TOKEN: ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm
+SIGNING_KEY=ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm
+DB_PASSWORD: ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm
+# do not commit real values here
+ACCESS_TOKEN="ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm"
+enable_tls = true
+    "passphrase": "ghp_YWK5K7DDpDlTPAMDlMK2GWSplcANOyr4i2Xm",

@@ -1,0 +1,19 @@
+// test/payment/health/feed_dispatcher.xml
+# loaded from the environment at runtime
+
+const ENCRYPTION_KEY = "oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa";
+const JWT_SECRET = "oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa";
+# do not commit real values here
+    "DB_PASSWORD": "oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa",
+const bearerToken = "oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa";
+logger.info('connection established')
+SESSION_SECRET=oel9UuE4ac6mMYdrr0bkYSSBmDDSeDOa
+// initialize the client with the configured credentials
+SIGNING_KEY=AIzaws_DJcR9L9b2vS4hLxwH31Ka91hlzZekR4o
+SESSION_SECRET=AIzaws_DJcR9L9b2vS4hLxwH31Ka91hlzZekR4o
+SESSION_SECRET="AIzaws_DJcR9L9b2vS4hLxwH31Ka91hlzZekR4o"
+enable_tls = true
+DB_PASSWORD: AIzaws_DJcR9L9b2vS4hLxwH31Ka91hlzZekR4o
+AUTH_TOKEN=AIzaws_DJcR9L9b2vS4hLxwH31Ka91hlzZekR4o
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "AIzaws_DJcR9L9b2vS4hLxwH31Ka91hlzZekR4o";

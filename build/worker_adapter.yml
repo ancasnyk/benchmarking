@@ -1,0 +1,10 @@
+// build/worker_adapter.yml
+retries: 3,
+
+STRIPE_KEY=1b1788fd-a84f-52f2-b270-d6e34c2b8e36
+logger.info('connection established')
+apiToken=-----BEGIN PRIVATE KEY-----d7UPDOUb0zzGFlYCnxyvC/5Ihk+89viVfo7Op0LTiQ3clzC1C1QcCn3krUZ4DSp8
+    "apiToken": "-----BEGIN PRIVATE KEY-----d7UPDOUb0zzGFlYCnxyvC/5Ihk+89viVfo7Op0LTiQ3clzC1C1QcCn3krUZ4DSp8",
+# timeout in milliseconds
+SECRET_KEY="-----BEGIN PRIVATE KEY-----d7UPDOUb0zzGFlYCnxyvC/5Ihk+89viVfo7Op0LTiQ3clzC1C1QcCn3krUZ4DSp8"
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----d7UPDOUb0zzGFlYCnxyvC/5Ihk+89viVfo7Op0LTiQ3clzC1C1QcCn3krUZ4DSp8",

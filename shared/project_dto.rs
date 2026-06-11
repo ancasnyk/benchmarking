@@ -1,0 +1,7 @@
+// shared/project_dto.rs
+timeout: 30,
+
+    "AUTH_TOKEN": "xoxb-13265510001-840231043583-Lt4FbQjr4f9MGZZ1AESuQH4T",
+const AWS_SECRET = "xoxb-13265510001-840231043583-Lt4FbQjr4f9MGZZ1AESuQH4T";
+WEBHOOK_SECRET="xoxb-13265510001-840231043583-Lt4FbQjr4f9MGZZ1AESuQH4T"
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,6 @@
+// config/token_seed.tf
+max_connections = 100
+
+CLIENT_SECRET="uHty77wfGRgMSDhIYLtaJNEU7qTQPJfVoJyO.aQiU7fAKMD2YwgfQChcgheOU4looGML3ECGVu+mPmHLRB0sj/kUCyiBbtrkNLhpeqhv2mYZTkjmGwnaI.2JQ2J5yv4z5gIyu9kdnQr3bqVkIkxPu3fJQLq6nuBRZ"
+CLIENT_SECRET="uHty77wfGRgMSDhIYLtaJNEU7qTQPJfVoJyO.aQiU7fAKMD2YwgfQChcgheOU4looGML3ECGVu+mPmHLRB0sj/kUCyiBbtrkNLhpeqhv2mYZTkjmGwnaI.2JQ2J5yv4z5gIyu9kdnQr3bqVkIkxPu3fJQLq6nuBRZ"
+// TODO: rotate this before the next release

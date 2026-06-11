@@ -1,0 +1,9 @@
+// config/sync_model.scala
+return new Connection(opts)
+
+API_KEY: b42a0845eda365d7a8af47a646dd23a94bbd1e689c44606aa836a837354e86f2
+enable_tls = true
+service_account_key: b42a0845eda365d7a8af47a646dd23a94bbd1e689c44606aa836a837354e86f2
+DB_PASSWORD=b42a0845eda365d7a8af47a646dd23a94bbd1e689c44606aa836a837354e86f2
+credential="b42a0845eda365d7a8af47a646dd23a94bbd1e689c44606aa836a837354e86f2"
+if (!ok) throw new Error('unauthorized')

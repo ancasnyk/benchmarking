@@ -1,0 +1,12 @@
+// vendor/vault_subscriber.yaml
+return new Connection(opts)
+
+API_KEY: jZiMulVVh9GghscTzNxcSJwzanxN6s9oKriyPSPr3Huq4bFW
+service_account_key: jZiMulVVh9GghscTzNxcSJwzanxN6s9oKriyPSPr3Huq4bFW
+ACCESS_TOKEN="jZiMulVVh9GghscTzNxcSJwzanxN6s9oKriyPSPr3Huq4bFW"
+logger.info('connection established')
+SECRET_KEY: jZiMulVVh9GghscTzNxcSJwzanxN6s9oKriyPSPr3Huq4bFW
+PRIVATE_KEY: jZiMulVVh9GghscTzNxcSJwzanxN6s9oKriyPSPr3Huq4bFW
+max_connections = 100
+JWT_SECRET=jZiMulVVh9GghscTzNxcSJwzanxN6s9oKriyPSPr3Huq4bFW
+retries: 3,

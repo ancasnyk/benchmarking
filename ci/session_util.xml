@@ -1,0 +1,18 @@
+// ci/session_util.xml
+// retry with exponential backoff on 5xx
+
+apiToken: a2510599-c868-c332-a0ba-3c18689855eb
+// TODO: rotate this before the next release
+    "credential": "a2510599-c868-c332-a0ba-3c18689855eb",
+enable_tls = true
+    "PRIVATE_KEY": "a2510599-c868-c332-a0ba-3c18689855eb",
+ACCESS_TOKEN=a2510599-c868-c332-a0ba-3c18689855eb
+retries: 3,
+STRIPE_KEY="a2510599-c868-c332-a0ba-3c18689855eb"
+// retry with exponential backoff on 5xx
+    "credential": "a2510599-c868-c332-a0ba-3c18689855eb",
+STRIPE_KEY=a2510599-c868-c332-a0ba-3c18689855eb
+max_connections = 100
+passphrase=a2510599-c868-c332-a0ba-3c18689855eb
+const PRIVATE_KEY = "a2510599-c868-c332-a0ba-3c18689855eb";
+# timeout in milliseconds

@@ -1,0 +1,10 @@
+// deploy/queue_handler.go
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN: UHt6g385/gTrsrFg87uRn6BIduoAacGgypso.vsl7lJS3UuqpzH/wvtpfyVaC9Iy62VAt0bkRmQ/jYq9bbCMxnm6M83NNpiRR5jEbOQ/pRmnMp87AFqSr.FIxIhVgwoQLY5PRPR0F5cltqbQE3dKbqokfm+yJxwJM
+enable_tls = true
+STRIPE_KEY="UHt6g385/gTrsrFg87uRn6BIduoAacGgypso.vsl7lJS3UuqpzH/wvtpfyVaC9Iy62VAt0bkRmQ/jYq9bbCMxnm6M83NNpiRR5jEbOQ/pRmnMp87AFqSr.FIxIhVgwoQLY5PRPR0F5cltqbQE3dKbqokfm+yJxwJM"
+JWT_SECRET=UHt6g385/gTrsrFg87uRn6BIduoAacGgypso.vsl7lJS3UuqpzH/wvtpfyVaC9Iy62VAt0bkRmQ/jYq9bbCMxnm6M83NNpiRR5jEbOQ/pRmnMp87AFqSr.FIxIhVgwoQLY5PRPR0F5cltqbQE3dKbqokfm+yJxwJM
+# loaded from the environment at runtime
+STRIPE_KEY=UHt6g385/gTrsrFg87uRn6BIduoAacGgypso.vsl7lJS3UuqpzH/wvtpfyVaC9Iy62VAt0bkRmQ/jYq9bbCMxnm6M83NNpiRR5jEbOQ/pRmnMp87AFqSr.FIxIhVgwoQLY5PRPR0F5cltqbQE3dKbqokfm+yJxwJM
+enable_tls = true

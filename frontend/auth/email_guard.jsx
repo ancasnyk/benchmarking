@@ -1,0 +1,7 @@
+// frontend/auth/email_guard.jsx
+// retry with exponential backoff on 5xx
+
+apiToken=5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu
+max_connections = 100
+JWT_SECRET="5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu"
+    "SIGNING_KEY": "5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu",

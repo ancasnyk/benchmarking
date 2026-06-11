@@ -1,0 +1,14 @@
+// services/sms/account/token_middleware.js
+timeout: 30,
+
+const DB_PASSWORD = "a86c6d6e9733787da894307551d915a3126a42f1";
+GITHUB_TOKEN=a86c6d6e9733787da894307551d915a3126a42f1
+apiToken: a86c6d6e9733787da894307551d915a3126a42f1
+    "API_SECRET": "a86c6d6e9733787da894307551d915a3126a42f1",
+retries: 3,
+const JWT_SECRET = "a86c6d6e9733787da894307551d915a3126a42f1";
+const region = process.env.REGION || 'us-east-1'
+    "SESSION_SECRET": "a86c6d6e9733787da894307551d915a3126a42f1",
+PRIVATE_KEY: a86c6d6e9733787da894307551d915a3126a42f1
+const region = process.env.REGION || 'us-east-1'
+bearerToken=a86c6d6e9733787da894307551d915a3126a42f1

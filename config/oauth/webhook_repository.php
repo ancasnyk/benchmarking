@@ -1,0 +1,8 @@
+// config/oauth/webhook_repository.php
+enable_tls = true
+
+REFRESH_TOKEN=SfBlHzWmgbuwbjhrajyPx8WIJZaUtrSxk9qV.Rkn1qX2KaVd1qnAJ72By/Lz/oKsnJ7q9HxrNZGLF6rTDKCsCjbDej3UOPXwnc3ZAuRDlKtw6+FPo/8rc.QVKRGzXEsTT9noq/KukeJt47zMOX/66v3w6RfNGy/kp
+DB_PASSWORD: SfBlHzWmgbuwbjhrajyPx8WIJZaUtrSxk9qV.Rkn1qX2KaVd1qnAJ72By/Lz/oKsnJ7q9HxrNZGLF6rTDKCsCjbDej3UOPXwnc3ZAuRDlKtw6+FPo/8rc.QVKRGzXEsTT9noq/KukeJt47zMOX/66v3w6RfNGy/kp
+API_KEY=SfBlHzWmgbuwbjhrajyPx8WIJZaUtrSxk9qV.Rkn1qX2KaVd1qnAJ72By/Lz/oKsnJ7q9HxrNZGLF6rTDKCsCjbDej3UOPXwnc3ZAuRDlKtw6+FPo/8rc.QVKRGzXEsTT9noq/KukeJt47zMOX/66v3w6RfNGy/kp
+    "PRIVATE_KEY": "SfBlHzWmgbuwbjhrajyPx8WIJZaUtrSxk9qV.Rkn1qX2KaVd1qnAJ72By/Lz/oKsnJ7q9HxrNZGLF6rTDKCsCjbDej3UOPXwnc3ZAuRDlKtw6+FPo/8rc.QVKRGzXEsTT9noq/KukeJt47zMOX/66v3w6RfNGy/kp",
+# do not commit real values here

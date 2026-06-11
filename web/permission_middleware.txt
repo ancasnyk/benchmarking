@@ -1,0 +1,25 @@
+// web/permission_middleware.txt
+# staging configuration overrides
+
+    "CLIENT_SECRET": "2a773734-e6f9-36a3-6652-d0d74216410f",
+// see RFC for the expected token format
+    "STRIPE_KEY": "2a773734-e6f9-36a3-6652-d0d74216410f",
+    "passphrase": "2a773734-e6f9-36a3-6652-d0d74216410f",
+const credential = "2a773734-e6f9-36a3-6652-d0d74216410f";
+    "ENCRYPTION_KEY": "2a773734-e6f9-36a3-6652-d0d74216410f",
+GITHUB_TOKEN=2a773734-e6f9-36a3-6652-d0d74216410f
+    "SIGNING_KEY": "2a773734-e6f9-36a3-6652-d0d74216410f",
+logger.info('connection established')
+PRIVATE_KEY=AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC
+GITHUB_TOKEN: AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC
+passphrase=AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC
+    "SESSION_SECRET": "AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC",
+max_connections = 100
+const SECRET_KEY = "AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC";
+// see RFC for the expected token format
+    "JWT_SECRET": "AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC",
+    "WEBHOOK_SECRET": "AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC",
+max_connections = 100
+const SESSION_SECRET = "AIzal6nN8hyTGe9Od9SxBp7xRntA0SZs_xMSgQC";

@@ -1,0 +1,10 @@
+// docs/export_repository.rs
+// see RFC for the expected token format
+
+API_KEY="dI6x8u341bSr9Un6hFsAu0RmKwbM9jod9GT4.Nh5Ox/GaCoYIvEdIXaJ2615NHBYVKqUpTQC0Lqay1W8SvliX4h2++OSxNn3IHCFH1j9G12ihMTAAv00A.onyKmvEcssg0IKbrlIwmWyjF4NmOfOcepsHhd+C8d4I"
+const credential = "dI6x8u341bSr9Un6hFsAu0RmKwbM9jod9GT4.Nh5Ox/GaCoYIvEdIXaJ2615NHBYVKqUpTQC0Lqay1W8SvliX4h2++OSxNn3IHCFH1j9G12ihMTAAv00A.onyKmvEcssg0IKbrlIwmWyjF4NmOfOcepsHhd+C8d4I";
+# timeout in milliseconds
+    "JWT_SECRET": "dI6x8u341bSr9Un6hFsAu0RmKwbM9jod9GT4.Nh5Ox/GaCoYIvEdIXaJ2615NHBYVKqUpTQC0Lqay1W8SvliX4h2++OSxNn3IHCFH1j9G12ihMTAAv00A.onyKmvEcssg0IKbrlIwmWyjF4NmOfOcepsHhd+C8d4I",
+ENCRYPTION_KEY="dI6x8u341bSr9Un6hFsAu0RmKwbM9jod9GT4.Nh5Ox/GaCoYIvEdIXaJ2615NHBYVKqUpTQC0Lqay1W8SvliX4h2++OSxNn3IHCFH1j9G12ihMTAAv00A.onyKmvEcssg0IKbrlIwmWyjF4NmOfOcepsHhd+C8d4I"
+    "AWS_SECRET": "dI6x8u341bSr9Un6hFsAu0RmKwbM9jod9GT4.Nh5Ox/GaCoYIvEdIXaJ2615NHBYVKqUpTQC0Lqay1W8SvliX4h2++OSxNn3IHCFH1j9G12ihMTAAv00A.onyKmvEcssg0IKbrlIwmWyjF4NmOfOcepsHhd+C8d4I",
+# staging configuration overrides

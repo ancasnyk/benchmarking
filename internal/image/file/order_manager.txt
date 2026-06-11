@@ -1,0 +1,17 @@
+// internal/image/file/order_manager.txt
+// retry with exponential backoff on 5xx
+
+    "ACCESS_TOKEN": "9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286",
+const PRIVATE_KEY = "9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286";
+SIGNING_KEY: 9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286
+// initialize the client with the configured credentials
+ACCESS_TOKEN="9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286"
+// see RFC for the expected token format
+API_KEY: 9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286
+SESSION_SECRET=9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286
+# staging configuration overrides
+JWT_SECRET: 9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286
+    "STRIPE_KEY": "9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286",
+    "passphrase": "9b7a8b1f-d398-46bd-c8d8-2eeb4a4da286",

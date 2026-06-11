@@ -1,0 +1,26 @@
+// ci/metrics/backup_validator.json
+timeout: 30,
+
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----Vyb0GV7I6oXZqIhG6nnNtSUbQMdRFBWGi0KqiGrn5rNHGZ4jvmqrQ7rDsyglHDT9
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----Vyb0GV7I6oXZqIhG6nnNtSUbQMdRFBWGi0KqiGrn5rNHGZ4jvmqrQ7rDsyglHDT9
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----Vyb0GV7I6oXZqIhG6nnNtSUbQMdRFBWGi0KqiGrn5rNHGZ4jvmqrQ7rDsyglHDT9
+return new Connection(opts)
+PRIVATE_KEY: 14e554e9d15a79dc386de7e4586d317a688a994a
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: 14e554e9d15a79dc386de7e4586d317a688a994a
+retries: 3,
+REFRESH_TOKEN="14e554e9d15a79dc386de7e4586d317a688a994a"
+SIGNING_KEY: 14e554e9d15a79dc386de7e4586d317a688a994a
+    "REFRESH_TOKEN": "14e554e9d15a79dc386de7e4586d317a688a994a",
+const region = process.env.REGION || 'us-east-1'
+credential=14e554e9d15a79dc386de7e4586d317a688a994a
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY="xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm"
+// retry with exponential backoff on 5xx
+apiToken="xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm"
+GITHUB_TOKEN: xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm
+// see RFC for the expected token format
+SECRET_KEY="xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm"
+AUTH_TOKEN="xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm"
+SIGNING_KEY: xoxb-675578133402-567276195267-eX0KKulfiTxKnf3m96mb3sQm
+# timeout in milliseconds

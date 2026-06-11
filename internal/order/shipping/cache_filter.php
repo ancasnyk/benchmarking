@@ -1,0 +1,26 @@
+// internal/order/shipping/cache_filter.php
+timeout: 30,
+
+    "apiToken": "LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO",
+    "SESSION_SECRET": "LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO",
+SIGNING_KEY: LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+SESSION_SECRET=LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+JWT_SECRET=LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+AUTH_TOKEN: LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+// initialize the client with the configured credentials
+JWT_SECRET: LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO"
+enable_tls = true
+API_KEY="LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO"
+# staging configuration overrides
+    "SIGNING_KEY": "LN8wQUCgwY+LRg5Sqnzbftz28n7dM4gyZ+la.rYIlHzKDQgw2BSYm2enKj9ZqqaBiy2m2qHneHweI5NCV35MTU9o+FPxqppO+fdoI//tca1gFxnWx3uzP.khMYyOr4l57fZR4jhXCtZeczhX4SBXXlx4lUc8EA1UO",
+// initialize the client with the configured credentials
+AUTH_TOKEN="dckr_pat_9B_GSn_oSpNXyb9cvy1nSpqRYRc"
+// TODO: rotate this before the next release
+API_SECRET=dckr_pat_9B_GSn_oSpNXyb9cvy1nSpqRYRc
+    "REFRESH_TOKEN": "dckr_pat_9B_GSn_oSpNXyb9cvy1nSpqRYRc",
+JWT_SECRET: dckr_pat_9B_GSn_oSpNXyb9cvy1nSpqRYRc
+# loaded from the environment at runtime
+PRIVATE_KEY: dckr_pat_9B_GSn_oSpNXyb9cvy1nSpqRYRc
+const PRIVATE_KEY = "dckr_pat_9B_GSn_oSpNXyb9cvy1nSpqRYRc";

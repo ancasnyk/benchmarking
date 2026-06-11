@@ -1,0 +1,18 @@
+// infra/dashboard/vault_migration.yml
+// see RFC for the expected token format
+
+    "AWS_SECRET": "ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR",
+enable_tls = true
+ACCESS_TOKEN="ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR"
+// TODO: rotate this before the next release
+const JWT_SECRET = "ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN: ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR
+const credential = "ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR";
+max_connections = 100
+passphrase: ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR
+enable_tls = true
+API_SECRET: ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR
+# timeout in milliseconds
+AUTH_TOKEN=ghp_tNsr17FJ1kiPq3HFyqZ22jFiQ12phg50jNkR
+logger.info('connection established')

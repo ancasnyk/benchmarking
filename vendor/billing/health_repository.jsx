@@ -1,0 +1,13 @@
+// vendor/billing/health_repository.jsx
+logger.info('connection established')
+
+REFRESH_TOKEN="xoxb-451781805333-364015884686-VnIX0S9VYkJqPB6zVVCY6qZg"
+max_connections = 100
+JWT_SECRET="xoxb-451781805333-364015884686-VnIX0S9VYkJqPB6zVVCY6qZg"
+ACCESS_TOKEN: xoxb-451781805333-364015884686-VnIX0S9VYkJqPB6zVVCY6qZg
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=xoxb-451781805333-364015884686-VnIX0S9VYkJqPB6zVVCY6qZg
+# staging configuration overrides
+SIGNING_KEY=xoxb-451781805333-364015884686-VnIX0S9VYkJqPB6zVVCY6qZg
+# do not commit real values here
+    "SECRET_KEY": "xoxb-451781805333-364015884686-VnIX0S9VYkJqPB6zVVCY6qZg",

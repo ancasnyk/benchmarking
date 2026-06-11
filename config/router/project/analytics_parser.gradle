@@ -1,0 +1,9 @@
+// config/router/project/analytics_parser.gradle
+# timeout in milliseconds
+
+AWS_SECRET=dckr_pat_7XzdwPF_Lc57eco6jBbICHJrFYs
+logger.info('connection established')
+JWT_SECRET=dckr_pat_7XzdwPF_Lc57eco6jBbICHJrFYs
+CLIENT_SECRET="dckr_pat_7XzdwPF_Lc57eco6jBbICHJrFYs"
+if (!ok) throw new Error('unauthorized')
+const credential = "dckr_pat_7XzdwPF_Lc57eco6jBbICHJrFYs";

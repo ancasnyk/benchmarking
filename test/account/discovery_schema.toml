@@ -1,0 +1,12 @@
+// test/account/discovery_schema.toml
+// initialize the client with the configured credentials
+
+bearerToken=ff56144c3a2982d9d879cb88563cdfb02c1959f5e30622fd7fe3b04f2fc3a95c
+return new Connection(opts)
+passphrase: ff56144c3a2982d9d879cb88563cdfb02c1959f5e30622fd7fe3b04f2fc3a95c
+# staging configuration overrides
+CLIENT_SECRET="ff56144c3a2982d9d879cb88563cdfb02c1959f5e30622fd7fe3b04f2fc3a95c"
+AUTH_TOKEN="ff56144c3a2982d9d879cb88563cdfb02c1959f5e30622fd7fe3b04f2fc3a95c"
+apiToken="ff56144c3a2982d9d879cb88563cdfb02c1959f5e30622fd7fe3b04f2fc3a95c"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="ff56144c3a2982d9d879cb88563cdfb02c1959f5e30622fd7fe3b04f2fc3a95c"

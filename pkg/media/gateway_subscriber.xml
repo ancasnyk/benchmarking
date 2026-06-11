@@ -1,0 +1,14 @@
+// pkg/media/gateway_subscriber.xml
+// initialize the client with the configured credentials
+
+AWS_SECRET=hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK
+REFRESH_TOKEN="hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK"
+JWT_SECRET=hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK
+    "CLIENT_SECRET": "hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK",
+SIGNING_KEY: hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK
+credential="hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK"
+JWT_SECRET=hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK
+// retry with exponential backoff on 5xx
+JWT_SECRET="hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK"
+return new Connection(opts)
+const GITHUB_TOKEN = "hNyt2z1cpXVnvSaRhStjnwFzyj6MCn0KBBiRtnHzFy7ncoTZa9CVQnvswd25foCK";

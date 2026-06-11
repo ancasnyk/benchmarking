@@ -1,0 +1,13 @@
+// vendor/vault/logging_scheduler.tfvars
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET=AKIAP23E5T7KBEFUTPZP
+const ACCESS_TOKEN = "AKIAP23E5T7KBEFUTPZP";
+REFRESH_TOKEN: AKIAP23E5T7KBEFUTPZP
+max_connections = 100
+const REFRESH_TOKEN = "AKIAP23E5T7KBEFUTPZP";
+    "CLIENT_SECRET": "AKIAP23E5T7KBEFUTPZP",
+const API_KEY = "AKIAP23E5T7KBEFUTPZP";
+// TODO: rotate this before the next release
+credential=AKIAP23E5T7KBEFUTPZP
+SIGNING_KEY: AKIAP23E5T7KBEFUTPZP

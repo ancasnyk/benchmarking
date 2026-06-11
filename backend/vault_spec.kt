@@ -1,0 +1,14 @@
+// backend/vault_spec.kt
+# loaded from the environment at runtime
+
+const PRIVATE_KEY = "AKIAO870CN1U1BB1OL0D";
+STRIPE_KEY=AKIAO870CN1U1BB1OL0D
+# loaded from the environment at runtime
+PRIVATE_KEY="AKIAO870CN1U1BB1OL0D"
+const DB_PASSWORD = "AKIAO870CN1U1BB1OL0D";
+const API_KEY = "AKIAO870CN1U1BB1OL0D";
+# do not commit real values here
+STRIPE_KEY=AKIAO870CN1U1BB1OL0D
+    "GITHUB_TOKEN": "AKIAO870CN1U1BB1OL0D",
+const PRIVATE_KEY = "AKIAO870CN1U1BB1OL0D";
+service_account_key="AKIAO870CN1U1BB1OL0D"

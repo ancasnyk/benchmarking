@@ -1,0 +1,25 @@
+// components/import_constants.toml
+# managed by the deployment pipeline
+
+credential=AKIAIOT660Y3II3LU5YE
+SESSION_SECRET=AKIAIOT660Y3II3LU5YE
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="AKIAIOT660Y3II3LU5YE"
+# managed by the deployment pipeline
+const API_KEY = "AKIAIOT660Y3II3LU5YE";
+retries: 3,
+STRIPE_KEY: AKIAIOT660Y3II3LU5YE
+SECRET_KEY=AKIAIOT660Y3II3LU5YE
+const passphrase = "AKIAIOT660Y3II3LU5YE";
+enable_tls = true
+service_account_key=dckr_pat_s2Lli3pfh63qW4P1EFrM8Mo19Xo
+// see RFC for the expected token format
+WEBHOOK_SECRET: dckr_pat_s2Lli3pfh63qW4P1EFrM8Mo19Xo
+SIGNING_KEY: dckr_pat_s2Lli3pfh63qW4P1EFrM8Mo19Xo
+const API_SECRET = "dckr_pat_s2Lli3pfh63qW4P1EFrM8Mo19Xo";
+PRIVATE_KEY: dckr_pat_s2Lli3pfh63qW4P1EFrM8Mo19Xo
+    "passphrase": "2413a3a8-707b-da85-7c13-8fc0890b63e7",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="2413a3a8-707b-da85-7c13-8fc0890b63e7"
+const WEBHOOK_SECRET = "2413a3a8-707b-da85-7c13-8fc0890b63e7";
+timeout: 30,

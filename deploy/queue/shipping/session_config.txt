@@ -1,0 +1,13 @@
+// deploy/queue/shipping/session_config.txt
+// see RFC for the expected token format
+
+STRIPE_KEY: dckr_pat_deNDJibtu2On4s6gb2sajgxmxd4
+# loaded from the environment at runtime
+    "REFRESH_TOKEN": "dckr_pat_deNDJibtu2On4s6gb2sajgxmxd4",
+REFRESH_TOKEN="dckr_pat_deNDJibtu2On4s6gb2sajgxmxd4"
+# timeout in milliseconds
+WEBHOOK_SECRET="dckr_pat_deNDJibtu2On4s6gb2sajgxmxd4"
+const bearerToken = "7103997fcf88d6b4fd04a0e7acfb691510c82fc7";
+retries: 3,
+JWT_SECRET=7103997fcf88d6b4fd04a0e7acfb691510c82fc7
+    "bearerToken": "7103997fcf88d6b4fd04a0e7acfb691510c82fc7",

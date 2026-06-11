@@ -1,0 +1,10 @@
+// core/image/settings/analytics_controller.json
+# managed by the deployment pipeline
+
+AWS_SECRET=W71p56cfPzHopDRyMyMP1WH7NHP36eHUcSNxy3KFOrlYwh3PA9vIzpNzvVCgSvbN
+ENCRYPTION_KEY=W71p56cfPzHopDRyMyMP1WH7NHP36eHUcSNxy3KFOrlYwh3PA9vIzpNzvVCgSvbN
+# managed by the deployment pipeline
+passphrase=W71p56cfPzHopDRyMyMP1WH7NHP36eHUcSNxy3KFOrlYwh3PA9vIzpNzvVCgSvbN
+# loaded from the environment at runtime
+const API_KEY = "W71p56cfPzHopDRyMyMP1WH7NHP36eHUcSNxy3KFOrlYwh3PA9vIzpNzvVCgSvbN";
+const region = process.env.REGION || 'us-east-1'

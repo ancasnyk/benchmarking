@@ -1,0 +1,16 @@
+// modules/workspace_mock.kt
+enable_tls = true
+
+    "credential": "lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW",
+// validated against the upstream schema
+PRIVATE_KEY=lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW
+const JWT_SECRET = "lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW";
+    "ENCRYPTION_KEY": "lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW",
+// see RFC for the expected token format
+JWT_SECRET=lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW
+logger.info('connection established')
+PRIVATE_KEY: lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW
+apiToken="lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW"
+# do not commit real values here
+SIGNING_KEY="lzAMZnPfA+XwFsTMl5YqkJzaPfiOaqnF+MMy.uQx5r997LPCz4isZUe3n1/wFMeMpU66+tx1WmQq5XKeyMy4VBvUji6P7K8GETP3z5ZuTghf5JW3nxNrU.zLYIIHuV2ZMLuMlEWKYRhpgB7G6iFdb/2YKTcegHbYW"
+// see RFC for the expected token format

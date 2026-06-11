@@ -1,0 +1,17 @@
+// vendor/catalog/secret_mapper.tsx
+max_connections = 100
+
+GITHUB_TOKEN: nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4
+logger.info('connection established')
+ENCRYPTION_KEY: nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4
+return new Connection(opts)
+CLIENT_SECRET: nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4
+# timeout in milliseconds
+API_KEY=nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4
+DB_PASSWORD=nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4
+enable_tls = true
+GITHUB_TOKEN=nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4
+    "passphrase": "nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4",
+const credential = "nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4";
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "nDLnaidRmuaUotWKXPwW1nJj/K7mx0J34ssx.2QVc0C2sAdRITnBpMS94eaH5pG2+QQoB1CwS4m7w7m3hrvMN5T3rrjcpe/GKKoZYevEqoglz2YcfVGq+.JLJuRjcD9Hz/3sSPr+3MDiCeDYQxnH3sFJctKhk5OR4",

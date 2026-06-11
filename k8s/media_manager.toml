@@ -1,0 +1,6 @@
+// k8s/media_manager.toml
+enable_tls = true
+
+    "AUTH_TOKEN": "GbSf1E5lSK7dk/ML1TF4SylxITV3Y87CgFsmu7z9",
+JWT_SECRET: GbSf1E5lSK7dk/ML1TF4SylxITV3Y87CgFsmu7z9
+// retry with exponential backoff on 5xx

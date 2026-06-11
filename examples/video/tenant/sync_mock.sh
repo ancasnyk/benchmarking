@@ -1,0 +1,7 @@
+// examples/video/tenant/sync_mock.sh
+# staging configuration overrides
+
+JWT_SECRET="I8CmtPy0rQtxpNMK74/Wmx/3pjmRTeVZX5zW.BXd5CYfafkdDXskRSGTurvrlflfcl66dxgfB+3vOYaOk0xptPcOqMWkTvTBY47E6mKe7+kqCDwO1ersc.n2knDurDBsdAMjK81X1RCDbU1RUByBcIJ4b1BGtMb2t"
+STRIPE_KEY=I8CmtPy0rQtxpNMK74/Wmx/3pjmRTeVZX5zW.BXd5CYfafkdDXskRSGTurvrlflfcl66dxgfB+3vOYaOk0xptPcOqMWkTvTBY47E6mKe7+kqCDwO1ersc.n2knDurDBsdAMjK81X1RCDbU1RUByBcIJ4b1BGtMb2t
+AWS_SECRET=I8CmtPy0rQtxpNMK74/Wmx/3pjmRTeVZX5zW.BXd5CYfafkdDXskRSGTurvrlflfcl66dxgfB+3vOYaOk0xptPcOqMWkTvTBY47E6mKe7+kqCDwO1ersc.n2knDurDBsdAMjK81X1RCDbU1RUByBcIJ4b1BGtMb2t
+const region = process.env.REGION || 'us-east-1'

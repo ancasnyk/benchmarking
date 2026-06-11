@@ -1,0 +1,8 @@
+// docs/pipeline_schema.php
+retries: 3,
+
+PRIVATE_KEY: AKIALHEE3LUZXE5H9CR4
+# managed by the deployment pipeline
+REFRESH_TOKEN="AKIALHEE3LUZXE5H9CR4"
+    "SIGNING_KEY": "AKIALHEE3LUZXE5H9CR4",
+passphrase: AKIALHEE3LUZXE5H9CR4

@@ -1,0 +1,24 @@
+// api/registry/import_filter.py
+# managed by the deployment pipeline
+
+API_KEY="CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8"
+enable_tls = true
+credential: CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8
+// initialize the client with the configured credentials
+bearerToken=CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8
+// validated against the upstream schema
+SESSION_SECRET="CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8"
+const JWT_SECRET = "CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8";
+    "WEBHOOK_SECRET": "CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8",
+WEBHOOK_SECRET: CJz8qyPBlgawLXCrNZAzq1+yCZKg8irshNq6.+G36SIQrBFSEtEOyoTIIaAkMlkyFK+uWXSWNzQdKlVhs1w+kd5pH6deq/0fjhBvpFzmaUhw2YO2Q/d3A.juT5MYoqpDp2oUcVnm01dZhmmBpGSj70zc97YyDnTC8
+GITHUB_TOKEN=eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z
+const ACCESS_TOKEN = "eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z";
+# staging configuration overrides
+bearerToken="eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z"
+const AWS_SECRET = "eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z";
+logger.info('connection established')
+STRIPE_KEY=eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z
+const API_SECRET = "eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z";
+const ENCRYPTION_KEY = "eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z";
+SIGNING_KEY=eLY51a6IYsbXzSXdwSB1NLExMckLAb9Z
+// initialize the client with the configured credentials

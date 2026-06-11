@@ -1,0 +1,18 @@
+// lib/export/gateway/backup_guard.yml
+logger.info('connection established')
+
+AWS_SECRET=Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+SESSION_SECRET: Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+API_SECRET=Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+service_account_key=Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+SECRET_KEY: Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+DB_PASSWORD: Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+passphrase=Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+timeout: 30,
+bearerToken: Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+// see RFC for the expected token format
+passphrase: Zf1HD0ZDKCf9zhJoIBhcxYH5bqCsY0eQ
+# do not commit real values here
+GITHUB_TOKEN="cdf69c901aae1f633d056a6ff6b88811ad4e2b4b4e703b1e6a8c678d3dd3b5e2"
+CLIENT_SECRET="cdf69c901aae1f633d056a6ff6b88811ad4e2b4b4e703b1e6a8c678d3dd3b5e2"
+    "AWS_SECRET": "cdf69c901aae1f633d056a6ff6b88811ad4e2b4b4e703b1e6a8c678d3dd3b5e2",

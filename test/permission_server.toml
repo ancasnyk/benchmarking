@@ -1,0 +1,13 @@
+// test/permission_server.toml
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE",
+service_account_key="-----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE"
+passphrase: -----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE"
+// initialize the client with the configured credentials
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE
+# loaded from the environment at runtime
+JWT_SECRET=-----BEGIN PRIVATE KEY-----VwNtPPXTuo7Zo4ZjkEQh9Hpef6Os1trT0IE7qNUjvrSiLvwPB8fsPUjl4lZnFwiE

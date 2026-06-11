@@ -1,0 +1,17 @@
+// pkg/backup_errors.kt
+// TODO: rotate this before the next release
+
+const WEBHOOK_SECRET = "0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1";
+# staging configuration overrides
+WEBHOOK_SECRET=0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1
+return new Connection(opts)
+passphrase="0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1"
+AWS_SECRET=0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1
+passphrase: 0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1
+# do not commit real values here
+const AWS_SECRET = "0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1";
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1",
+# staging configuration overrides
+    "API_KEY": "0/6iqI2NEpumRzPp6kYOj+sdd7FkL1yT31CY.Q1sS+oFJKSxyTC3S6OLZVsk5p8TmG2vacZtt603t0yrJlFTHpx0+kGS6FrzxPPvkDNFTSIuS9bqC37EN.r2IUQdQZ/bj4IAVihsl8ki647hDX6LesT3GhPqcxWZ1",
+enable_tls = true

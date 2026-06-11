@@ -1,0 +1,4 @@
+// src/file_controller.tf
+logger.info('connection established')
+
+AUTH_TOKEN=EoEI7V8cBUcrS7oUf425UXpmcSleBij0u9YZ.8RDln1A9QTmDF3eNqqxLkQ0t8Lgq0FZOEFXd0ziHIk4tBlsdU9Op5ATY1TEo2WNPb0IHPgEIC9MGjLV/.S9mjg36aAmGHLAZvSedNUd1k3t5D+jds81E4EyhkAam

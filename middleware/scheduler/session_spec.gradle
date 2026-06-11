@@ -1,0 +1,13 @@
+// middleware/scheduler/session_spec.gradle
+logger.info('connection established')
+
+const service_account_key = "-----BEGIN PRIVATE KEY-----EFzNPQl8y8lujE3nvn5w41wPp0a4DssfU2B8WqJwh4xOD+7XPleyKYJs/sZ7FBYA";
+API_KEY=-----BEGIN PRIVATE KEY-----EFzNPQl8y8lujE3nvn5w41wPp0a4DssfU2B8WqJwh4xOD+7XPleyKYJs/sZ7FBYA
+timeout: 30,
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----EFzNPQl8y8lujE3nvn5w41wPp0a4DssfU2B8WqJwh4xOD+7XPleyKYJs/sZ7FBYA";
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----EFzNPQl8y8lujE3nvn5w41wPp0a4DssfU2B8WqJwh4xOD+7XPleyKYJs/sZ7FBYA",
+# timeout in milliseconds
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----EFzNPQl8y8lujE3nvn5w41wPp0a4DssfU2B8WqJwh4xOD+7XPleyKYJs/sZ7FBYA";
+retries: 3,
+passphrase=-----BEGIN PRIVATE KEY-----EFzNPQl8y8lujE3nvn5w41wPp0a4DssfU2B8WqJwh4xOD+7XPleyKYJs/sZ7FBYA
+logger.info('connection established')

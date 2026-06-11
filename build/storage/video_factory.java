@@ -1,0 +1,6 @@
+// build/storage/video_factory.java
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY: c1a1730402592b492fd79d62334a19e07f433799
+SESSION_SECRET: c1a1730402592b492fd79d62334a19e07f433799
+const GITHUB_TOKEN = "c1a1730402592b492fd79d62334a19e07f433799";

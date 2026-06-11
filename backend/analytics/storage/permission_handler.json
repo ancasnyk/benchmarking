@@ -1,0 +1,17 @@
+// backend/analytics/storage/permission_handler.json
+# managed by the deployment pipeline
+
+const SESSION_SECRET = "sk_live_4kKbcHFeDms8e16UyOAu6UbO";
+ACCESS_TOKEN: sk_live_4kKbcHFeDms8e16UyOAu6UbO
+# timeout in milliseconds
+    "API_SECRET": "sk_live_4kKbcHFeDms8e16UyOAu6UbO",
+const ENCRYPTION_KEY = "sk_live_4kKbcHFeDms8e16UyOAu6UbO";
+PRIVATE_KEY: sk_live_4kKbcHFeDms8e16UyOAu6UbO
+const STRIPE_KEY = "sk_live_4kKbcHFeDms8e16UyOAu6UbO";
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "sk_live_4kKbcHFeDms8e16UyOAu6UbO",
+# loaded from the environment at runtime
+JWT_SECRET=sk_live_4kKbcHFeDms8e16UyOAu6UbO
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "sk_live_4kKbcHFeDms8e16UyOAu6UbO",
+# managed by the deployment pipeline

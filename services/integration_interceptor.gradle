@@ -1,0 +1,9 @@
+// services/integration_interceptor.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "AWS_SECRET": "a1904905-68d5-dacd-08ef-7f88ac2be58e",
+# staging configuration overrides
+SIGNING_KEY="a1904905-68d5-dacd-08ef-7f88ac2be58e"
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "a1904905-68d5-dacd-08ef-7f88ac2be58e",
+    "ACCESS_TOKEN": "a1904905-68d5-dacd-08ef-7f88ac2be58e",

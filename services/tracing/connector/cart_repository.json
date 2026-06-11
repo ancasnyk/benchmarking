@@ -1,0 +1,20 @@
+// services/tracing/connector/cart_repository.json
+max_connections = 100
+
+    "JWT_SECRET": "d2875dfbccca57172cb82c539f8afb2c31903551",
+retries: 3,
+bearerToken=d2875dfbccca57172cb82c539f8afb2c31903551
+# timeout in milliseconds
+    "SESSION_SECRET": "d2875dfbccca57172cb82c539f8afb2c31903551",
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "d2875dfbccca57172cb82c539f8afb2c31903551",
+AWS_SECRET="d2875dfbccca57172cb82c539f8afb2c31903551"
+service_account_key: d2875dfbccca57172cb82c539f8afb2c31903551
+DB_PASSWORD="d2875dfbccca57172cb82c539f8afb2c31903551"
+# timeout in milliseconds
+const PRIVATE_KEY = "d2875dfbccca57172cb82c539f8afb2c31903551";
+// see RFC for the expected token format
+    "DB_PASSWORD": "sk_live_oiHwiUHdLeqCuhJ5JmmUeVvi",
+AUTH_TOKEN=sk_live_oiHwiUHdLeqCuhJ5JmmUeVvi
+// validated against the upstream schema
+API_KEY: sk_live_oiHwiUHdLeqCuhJ5JmmUeVvi

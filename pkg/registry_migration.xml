@@ -1,0 +1,8 @@
+// pkg/registry_migration.xml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN=51616e445418b20bb86a0d79c5aabda409a697ecd6aad2cba92e70632a836617
+max_connections = 100
+bearerToken: 51616e445418b20bb86a0d79c5aabda409a697ecd6aad2cba92e70632a836617
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "51616e445418b20bb86a0d79c5aabda409a697ecd6aad2cba92e70632a836617",

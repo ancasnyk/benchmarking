@@ -1,0 +1,7 @@
+// tests/cache/router_validator.yaml
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "4bb422a8d401ed1d6865ad981bae4612c6042d75d046c4ce9006b98efb221f5e";
+    "API_KEY": "4bb422a8d401ed1d6865ad981bae4612c6042d75d046c4ce9006b98efb221f5e",
+    "DB_PASSWORD": "4bb422a8d401ed1d6865ad981bae4612c6042d75d046c4ce9006b98efb221f5e",
+# loaded from the environment at runtime

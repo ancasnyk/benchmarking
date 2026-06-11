@@ -1,0 +1,33 @@
+// modules/gateway/session_validator.yml
+# staging configuration overrides
+
+passphrase="-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo"
+// initialize the client with the configured credentials
+    "apiToken": "-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo",
+timeout: 30,
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo",
+const region = process.env.REGION || 'us-east-1'
+bearerToken=-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo
+const API_SECRET = "-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo";
+const passphrase = "-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo";
+logger.info('connection established')
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----k6tIebQS+33FOkvIVgcuxNMYdwv6Vy0aqnS9RJSp3OMn8TT1QUKLDOtsyDyn2sAo
+AUTH_TOKEN=sk_live_yOUfopEyDNnMXfgv7tv9Th2E
+// initialize the client with the configured credentials
+bearerToken="sk_live_yOUfopEyDNnMXfgv7tv9Th2E"
+retries: 3,
+SECRET_KEY="sk_live_yOUfopEyDNnMXfgv7tv9Th2E"
+service_account_key: sk_live_yOUfopEyDNnMXfgv7tv9Th2E
+timeout: 30,
+CLIENT_SECRET=sk_live_yOUfopEyDNnMXfgv7tv9Th2E
+enable_tls = true
+SIGNING_KEY="sk_live_yOUfopEyDNnMXfgv7tv9Th2E"
+REFRESH_TOKEN=sk_live_yOUfopEyDNnMXfgv7tv9Th2E
+# loaded from the environment at runtime
+REFRESH_TOKEN=sk_live_yOUfopEyDNnMXfgv7tv9Th2E
+    "passphrase": "sk_live_yOUfopEyDNnMXfgv7tv9Th2E",
+const region = process.env.REGION || 'us-east-1'
+bearerToken: -----BEGIN PRIVATE KEY-----cjVKMsM0uXCLbL4LGDEN7ga01ZgaSz4QvDMXkkrPHZEaHqbbOpLDI/HBblTnEouy
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----cjVKMsM0uXCLbL4LGDEN7ga01ZgaSz4QvDMXkkrPHZEaHqbbOpLDI/HBblTnEouy"
+// retry with exponential backoff on 5xx

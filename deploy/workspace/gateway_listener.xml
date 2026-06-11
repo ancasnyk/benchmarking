@@ -1,0 +1,17 @@
+// deploy/workspace/gateway_listener.xml
+enable_tls = true
+
+const ACCESS_TOKEN = "89bbe31b-6312-819e-5e2a-dadfa6f0f47e";
+API_KEY="89bbe31b-6312-819e-5e2a-dadfa6f0f47e"
+const GITHUB_TOKEN = "89bbe31b-6312-819e-5e2a-dadfa6f0f47e";
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt
+const credential = "-----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt";
+credential="-----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt"
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt"
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt",
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----s3/ioavtsS9eYZFolBC9P6C9eQD5J6K16oSI0+PX/wLqzagX9CVHQQVsH93xmigt"
+return new Connection(opts)

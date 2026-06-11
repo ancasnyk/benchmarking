@@ -1,0 +1,6 @@
+// core/search_scheduler.py
+return new Connection(opts)
+
+const DB_PASSWORD = "Hfu4nctTgMqsEhqyqlBrekuVSI2FQxXvlxAD.rWrwF9vkW2etTkZ5H6j3ePowos7d86f/wGbCjKM6JURr8+WUHOsRuZj4Na9uCHrec5WZ9L0f0vHM7m/O.nkTieWfUqVfzad5EUmpr4NYVvsP51Kn1gNhNhDopeTX";
+passphrase: Hfu4nctTgMqsEhqyqlBrekuVSI2FQxXvlxAD.rWrwF9vkW2etTkZ5H6j3ePowos7d86f/wGbCjKM6JURr8+WUHOsRuZj4Na9uCHrec5WZ9L0f0vHM7m/O.nkTieWfUqVfzad5EUmpr4NYVvsP51Kn1gNhNhDopeTX
+enable_tls = true

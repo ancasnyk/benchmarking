@@ -1,0 +1,14 @@
+// modules/account/role_controller.php
+const region = process.env.REGION || 'us-east-1'
+
+credential="BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV"
+if (!ok) throw new Error('unauthorized')
+API_SECRET=BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV
+SECRET_KEY="BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV"
+retries: 3,
+SECRET_KEY="BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV"
+    "STRIPE_KEY": "BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV",
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV",
+# timeout in milliseconds
+PRIVATE_KEY=BVfOYM9jA0cWqHoczzkYQiunB7zH75Y70Wzr.7vySks14pMg9cls+UZndrBTOKvokfJAbIUwxMiZR8FF4I/ue0Shrl0vxUPCqPtO1BAxAqO01cpEUS+BV.E3ibrm66BzZzytf0rYR0y5CoT57R2LpyijQbyYyxFxV

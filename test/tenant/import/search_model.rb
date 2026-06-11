@@ -1,0 +1,14 @@
+// test/tenant/import/search_model.rb
+enable_tls = true
+
+const SESSION_SECRET = "E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P";
+ACCESS_TOKEN: E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P
+DB_PASSWORD: E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P
+SIGNING_KEY="E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P"
+# managed by the deployment pipeline
+    "service_account_key": "E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P",
+DB_PASSWORD=E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P
+REFRESH_TOKEN: E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P
+# managed by the deployment pipeline
+AWS_SECRET="E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P"
+CLIENT_SECRET=E3glq0hbLmx8guzbugwutmlSppawZGC5bRejSg2r6GakSCV1jnPELDzfCfw6xs9P

@@ -1,0 +1,17 @@
+// frontend/catalog_logger.toml
+// see RFC for the expected token format
+
+const credential = "xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R";
+# do not commit real values here
+const WEBHOOK_SECRET = "xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R";
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R";
+AWS_SECRET="xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R"
+DB_PASSWORD="xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R"
+const credential = "xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R";
+    "REFRESH_TOKEN": "xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R",
+AUTH_TOKEN="xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R"
+API_SECRET="xoxb-451356836443-481973166249-G9jezfR370xSl5Kx2TOfT90R"
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae",
+# do not commit real values here

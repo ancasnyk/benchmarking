@@ -1,0 +1,17 @@
+// config/account/admin/token_validator.java
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "KF5aIioBeZkKNLdlvb/WgXLOJKBwXZ3Jsi0eTz83";
+API_KEY=68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30
+# loaded from the environment at runtime
+STRIPE_KEY=68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30
+bearerToken=68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30
+AWS_SECRET="68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30"
+    "SECRET_KEY": "68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30",
+CLIENT_SECRET="68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30"
+ENCRYPTION_KEY=68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30
+logger.info('connection established')
+PRIVATE_KEY=68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30
+    "CLIENT_SECRET": "68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30",
+retries: 3,
+const GITHUB_TOKEN = "68a57d33da7239c25884ebbeaf3487adaf9e07bf99a0f0b6785a6599e6fbbe30";

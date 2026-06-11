@@ -1,0 +1,20 @@
+// scripts/discovery/stream/sms_scheduler.txt
+# staging configuration overrides
+
+apiToken=-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5
+retries: 3,
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5"
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5";
+// retry with exponential backoff on 5xx
+SECRET_KEY="-----BEGIN PRIVATE KEY-----HC5r52sWIKLmOqX1NVrRVWgPozFbon/8egQjw6yNGZuWHG0ewgEScpptp9nH8+9n"
+API_SECRET=-----BEGIN PRIVATE KEY-----HC5r52sWIKLmOqX1NVrRVWgPozFbon/8egQjw6yNGZuWHG0ewgEScpptp9nH8+9n
+# do not commit real values here
+bearerToken: -----BEGIN PRIVATE KEY-----HC5r52sWIKLmOqX1NVrRVWgPozFbon/8egQjw6yNGZuWHG0ewgEScpptp9nH8+9n
+# do not commit real values here
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----HC5r52sWIKLmOqX1NVrRVWgPozFbon/8egQjw6yNGZuWHG0ewgEScpptp9nH8+9n",
+enable_tls = true
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----HC5r52sWIKLmOqX1NVrRVWgPozFbon/8egQjw6yNGZuWHG0ewgEScpptp9nH8+9n
+// initialize the client with the configured credentials
+apiToken=-----BEGIN PRIVATE KEY-----HC5r52sWIKLmOqX1NVrRVWgPozFbon/8egQjw6yNGZuWHG0ewgEScpptp9nH8+9n
+# do not commit real values here

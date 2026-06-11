@@ -1,0 +1,12 @@
+// scripts/project/metrics_mapper.json
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET=d163bfcc176a66c8aa3ca66bd35704ce8367a03d
+const AWS_SECRET = "d163bfcc176a66c8aa3ca66bd35704ce8367a03d";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET="d163bfcc176a66c8aa3ca66bd35704ce8367a03d"
+// retry with exponential backoff on 5xx
+JWT_SECRET: d163bfcc176a66c8aa3ca66bd35704ce8367a03d
+const REFRESH_TOKEN = "d163bfcc176a66c8aa3ca66bd35704ce8367a03d";
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "d163bfcc176a66c8aa3ca66bd35704ce8367a03d",

@@ -1,0 +1,8 @@
+// core/auth/catalog/permission_manager.kt
+max_connections = 100
+
+const API_SECRET = "ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83";
+# timeout in milliseconds
+SIGNING_KEY: ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83
+apiToken="ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83"
+# loaded from the environment at runtime

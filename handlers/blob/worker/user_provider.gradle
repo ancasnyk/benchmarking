@@ -1,0 +1,8 @@
+// handlers/blob/worker/user_provider.gradle
+// TODO: rotate this before the next release
+
+const DB_PASSWORD = "52QPW3RyQUTzudPNWNgsrXtQk68MO3uCqHNHEGnv";
+SESSION_SECRET=52QPW3RyQUTzudPNWNgsrXtQk68MO3uCqHNHEGnv
+const bearerToken = "52QPW3RyQUTzudPNWNgsrXtQk68MO3uCqHNHEGnv";
+service_account_key="52QPW3RyQUTzudPNWNgsrXtQk68MO3uCqHNHEGnv"
+const region = process.env.REGION || 'us-east-1'

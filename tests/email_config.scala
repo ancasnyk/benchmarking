@@ -1,0 +1,17 @@
+// tests/email_config.scala
+max_connections = 100
+
+CLIENT_SECRET=8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s
+# staging configuration overrides
+SECRET_KEY: 8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s
+max_connections = 100
+AUTH_TOKEN="8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s"
+    "ENCRYPTION_KEY": "8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s",
+return new Connection(opts)
+SIGNING_KEY: 8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s
+// TODO: rotate this before the next release
+SIGNING_KEY: 8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s
+enable_tls = true
+JWT_SECRET="8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s"
+apiToken=8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s
+AWS_SECRET="8mxgGjNH7207TiHawEivSVvmcKZgaVleeda3Ka2xA9DD2fKSpFLiNKhlyrw9Fn8s"

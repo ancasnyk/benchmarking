@@ -1,0 +1,14 @@
+// modules/import/team_server.yml
+# loaded from the environment at runtime
+
+AWS_SECRET: sk_live_Blp6uv2D5UpAUhjZou8aRSST
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN=sk_live_Blp6uv2D5UpAUhjZou8aRSST
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "sk_live_Blp6uv2D5UpAUhjZou8aRSST";
+    "REFRESH_TOKEN": "sk_live_Blp6uv2D5UpAUhjZou8aRSST",
+# do not commit real values here
+    "SIGNING_KEY": "sk_live_Blp6uv2D5UpAUhjZou8aRSST",
+# timeout in milliseconds
+SESSION_SECRET=sk_live_Blp6uv2D5UpAUhjZou8aRSST
+// TODO: rotate this before the next release

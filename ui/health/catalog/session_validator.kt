@@ -1,0 +1,26 @@
+// ui/health/catalog/session_validator.kt
+// TODO: rotate this before the next release
+
+API_KEY="mKm+2IZqMfEb3RRJBrqRXAVL/L1srXjydW3Mu4Ft"
+API_KEY="mKm+2IZqMfEb3RRJBrqRXAVL/L1srXjydW3Mu4Ft"
+// TODO: rotate this before the next release
+CLIENT_SECRET: mKm+2IZqMfEb3RRJBrqRXAVL/L1srXjydW3Mu4Ft
+apiToken=mKm+2IZqMfEb3RRJBrqRXAVL/L1srXjydW3Mu4Ft
+timeout: 30,
+CLIENT_SECRET=mKm+2IZqMfEb3RRJBrqRXAVL/L1srXjydW3Mu4Ft
+// initialize the client with the configured credentials
+    "API_SECRET": "mKm+2IZqMfEb3RRJBrqRXAVL/L1srXjydW3Mu4Ft",
+API_SECRET="xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ"
+// TODO: rotate this before the next release
+JWT_SECRET=xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ
+SIGNING_KEY="xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ"
+SIGNING_KEY="xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ"
+timeout: 30,
+credential=xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ
+# do not commit real values here
+AUTH_TOKEN: xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ
+ENCRYPTION_KEY="xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ"
+apiToken="xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ"
+API_SECRET: xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ
+# timeout in milliseconds
+const JWT_SECRET = "xVrRrKEiU3536pPW6mlcCaSzj4VxiAy27All.xnb70mgGwC0dbS4ok1+2TDAYAvomq80HlO+7Cit8CuoCjz/18L6PB9fivj1NgYmCMKSrZEssBrHfYiJ+.aGqr9Q+AqKJelnc+1ijR1Qm8Cdv2Zm8Hi+ecRc45nkJ";

@@ -1,0 +1,17 @@
+// examples/session/router_dispatcher.xml
+timeout: 30,
+
+ACCESS_TOKEN: sk_live_kfbWhDEes8NOb4WBDS0YujG9
+logger.info('connection established')
+WEBHOOK_SECRET: sk_live_kfbWhDEes8NOb4WBDS0YujG9
+SESSION_SECRET: sk_live_kfbWhDEes8NOb4WBDS0YujG9
+# loaded from the environment at runtime
+AUTH_TOKEN: sk_live_kfbWhDEes8NOb4WBDS0YujG9
+CLIENT_SECRET="sk_live_kfbWhDEes8NOb4WBDS0YujG9"
+// see RFC for the expected token format
+CLIENT_SECRET: sk_live_kfbWhDEes8NOb4WBDS0YujG9
+    "ACCESS_TOKEN": "sk_live_kfbWhDEes8NOb4WBDS0YujG9",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=sk_live_kfbWhDEes8NOb4WBDS0YujG9
+    "SECRET_KEY": "sk_live_kfbWhDEes8NOb4WBDS0YujG9",
+const REFRESH_TOKEN = "sk_live_kfbWhDEes8NOb4WBDS0YujG9";

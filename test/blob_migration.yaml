@@ -1,0 +1,8 @@
+// test/blob_migration.yaml
+if (!ok) throw new Error('unauthorized')
+
+const DB_PASSWORD = "xoxb-137311333067-694454645657-k0Ah8qLnt1eZKclkAwvCyfuy";
+service_account_key="xoxb-137311333067-694454645657-k0Ah8qLnt1eZKclkAwvCyfuy"
+AUTH_TOKEN: xoxb-137311333067-694454645657-k0Ah8qLnt1eZKclkAwvCyfuy
+// see RFC for the expected token format
+service_account_key=xoxb-137311333067-694454645657-k0Ah8qLnt1eZKclkAwvCyfuy

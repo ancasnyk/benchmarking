@@ -1,0 +1,33 @@
+// components/account/email/invoice_schema.toml
+# loaded from the environment at runtime
+
+SIGNING_KEY=/DYbw3MA8DF3DuFLDXaPVjFZrSYYnS/jeQnfp/pp
+enable_tls = true
+API_KEY="/DYbw3MA8DF3DuFLDXaPVjFZrSYYnS/jeQnfp/pp"
+API_KEY="/DYbw3MA8DF3DuFLDXaPVjFZrSYYnS/jeQnfp/pp"
+AWS_SECRET: /DYbw3MA8DF3DuFLDXaPVjFZrSYYnS/jeQnfp/pp
+// validated against the upstream schema
+    "bearerToken": "/DYbw3MA8DF3DuFLDXaPVjFZrSYYnS/jeQnfp/pp",
+AUTH_TOKEN: /DYbw3MA8DF3DuFLDXaPVjFZrSYYnS/jeQnfp/pp
+// initialize the client with the configured credentials
+REFRESH_TOKEN="ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g"
+apiToken="ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g"
+ENCRYPTION_KEY="ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g"
+# staging configuration overrides
+ENCRYPTION_KEY: ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g
+const WEBHOOK_SECRET = "ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g";
+REFRESH_TOKEN="ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g"
+bearerToken=ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g
+return new Connection(opts)
+SESSION_SECRET=ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g
+// initialize the client with the configured credentials
+SESSION_SECRET=ePSavUEzEiAIydEGIqLJiRB9tlj9vf2g
+API_KEY: -----BEGIN PRIVATE KEY-----pso7HEkn9K3EmS2cWH6D8Nov+megmzICW1o369yuNWImkbUMYdMQ2XgTh3uTydNE
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----pso7HEkn9K3EmS2cWH6D8Nov+megmzICW1o369yuNWImkbUMYdMQ2XgTh3uTydNE",
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----pso7HEkn9K3EmS2cWH6D8Nov+megmzICW1o369yuNWImkbUMYdMQ2XgTh3uTydNE
+max_connections = 100
+const apiToken = "-----BEGIN PRIVATE KEY-----pso7HEkn9K3EmS2cWH6D8Nov+megmzICW1o369yuNWImkbUMYdMQ2XgTh3uTydNE";
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----pso7HEkn9K3EmS2cWH6D8Nov+megmzICW1o369yuNWImkbUMYdMQ2XgTh3uTydNE";
+if (!ok) throw new Error('unauthorized')

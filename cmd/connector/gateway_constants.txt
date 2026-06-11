@@ -1,0 +1,10 @@
+// cmd/connector/gateway_constants.txt
+timeout: 30,
+
+const WEBHOOK_SECRET = "PhPjWsvv83z9IM49szWQG8vh9r6RKwd4B3PHpJfFfALxHEWxEHv6DU7YfrxYvQ7N";
+enable_tls = true
+const service_account_key = "ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd";
+// see RFC for the expected token format
+ACCESS_TOKEN="ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd"
+max_connections = 100
+    "JWT_SECRET": "ghp_l4AHXFguwvTme34eKLAUmbSTNwcebxfH4yBd",

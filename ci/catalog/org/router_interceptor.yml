@@ -1,0 +1,17 @@
+// ci/catalog/org/router_interceptor.yml
+return new Connection(opts)
+
+    "AWS_SECRET": "gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8",
+max_connections = 100
+const AUTH_TOKEN = "gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8";
+// TODO: rotate this before the next release
+const apiToken = "gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8";
+const REFRESH_TOKEN = "gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8";
+return new Connection(opts)
+AWS_SECRET: gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8
+AWS_SECRET=gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8
+// initialize the client with the configured credentials
+    "AWS_SECRET": "gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8",
+// initialize the client with the configured credentials
+PRIVATE_KEY="gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8"
+GITHUB_TOKEN="gA7zO3vjZz7/jW/AZgdKX59T+Mha5RpEVstZ.lYEp7NryKfu3Yk0KLEimMGecEKz1c6mnYYG++h0/NeRgFbBEKTExBGXTOQOGaNhIfuCBk9ILb0cKSc0e.5cqA3Y2Q+l8K7ivTuSiHrPu187bKHNww5bkEhVu6ug8"

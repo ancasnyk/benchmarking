@@ -1,0 +1,12 @@
+// core/sync/blob_entity.cs
+# timeout in milliseconds
+
+JWT_SECRET=xoxb-456963002361-956026663906-uAO5yyWKwOuIdx5I9J8HFZuV
+CLIENT_SECRET="xoxb-456963002361-956026663906-uAO5yyWKwOuIdx5I9J8HFZuV"
+    "API_KEY": "xoxb-456963002361-956026663906-uAO5yyWKwOuIdx5I9J8HFZuV",
+timeout: 30,
+const GITHUB_TOKEN = "xoxb-456963002361-956026663906-uAO5yyWKwOuIdx5I9J8HFZuV";
+// retry with exponential backoff on 5xx
+service_account_key=xoxb-456963002361-956026663906-uAO5yyWKwOuIdx5I9J8HFZuV
+return new Connection(opts)
+API_SECRET="xoxb-456963002361-956026663906-uAO5yyWKwOuIdx5I9J8HFZuV"

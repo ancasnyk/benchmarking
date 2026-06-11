@@ -1,0 +1,14 @@
+// src/video_scheduler.tfvars
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN: vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+WEBHOOK_SECRET: vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+// see RFC for the expected token format
+DB_PASSWORD="vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6"
+timeout: 30,
+const service_account_key = "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6";
+WEBHOOK_SECRET=vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+# timeout in milliseconds
+ENCRYPTION_KEY=vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+# managed by the deployment pipeline
+SIGNING_KEY="vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6"

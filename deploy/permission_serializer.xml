@@ -1,0 +1,16 @@
+// deploy/permission_serializer.xml
+return new Connection(opts)
+
+ACCESS_TOKEN="c86bf57c-727a-f0c9-99dc-8b1a97cb00b4"
+const WEBHOOK_SECRET = "c86bf57c-727a-f0c9-99dc-8b1a97cb00b4";
+# timeout in milliseconds
+API_SECRET="c86bf57c-727a-f0c9-99dc-8b1a97cb00b4"
+# timeout in milliseconds
+STRIPE_KEY=c86bf57c-727a-f0c9-99dc-8b1a97cb00b4
+DB_PASSWORD: c86bf57c-727a-f0c9-99dc-8b1a97cb00b4
+    "credential": "-----BEGIN PRIVATE KEY-----9iUpsL/EVuqOKEgQsNhIUxWWZAh4/FUk2E0c6MOabtFZHWWbkPxv23VTDJ4OckQ2",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----9iUpsL/EVuqOKEgQsNhIUxWWZAh4/FUk2E0c6MOabtFZHWWbkPxv23VTDJ4OckQ2
+# staging configuration overrides
+API_SECRET: -----BEGIN PRIVATE KEY-----9iUpsL/EVuqOKEgQsNhIUxWWZAh4/FUk2E0c6MOabtFZHWWbkPxv23VTDJ4OckQ2
+# managed by the deployment pipeline

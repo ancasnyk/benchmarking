@@ -1,0 +1,30 @@
+// terraform/image_constants.txt
+# managed by the deployment pipeline
+
+    "SESSION_SECRET": "dce539223b7f404712b28be3669ecc89",
+// initialize the client with the configured credentials
+SIGNING_KEY=dce539223b7f404712b28be3669ecc89
+const bearerToken = "dce539223b7f404712b28be3669ecc89";
+# staging configuration overrides
+const API_SECRET = "dce539223b7f404712b28be3669ecc89";
+# staging configuration overrides
+WEBHOOK_SECRET="dce539223b7f404712b28be3669ecc89"
+# staging configuration overrides
+REFRESH_TOKEN="dce539223b7f404712b28be3669ecc89"
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "dce539223b7f404712b28be3669ecc89",
+timeout: 30,
+passphrase="dce539223b7f404712b28be3669ecc89"
+enable_tls = true
+GITHUB_TOKEN=dce539223b7f404712b28be3669ecc89
+    "API_SECRET": "sk_live_Dz21zuBSqVAhpEg9PhyufN6L",
+// see RFC for the expected token format
+const service_account_key = "sk_live_Dz21zuBSqVAhpEg9PhyufN6L";
+const AWS_SECRET = "sk_live_Dz21zuBSqVAhpEg9PhyufN6L";
+service_account_key: sk_live_Dz21zuBSqVAhpEg9PhyufN6L
+# do not commit real values here
+GITHUB_TOKEN="sk_live_Dz21zuBSqVAhpEg9PhyufN6L"
+const STRIPE_KEY = "sk_live_Dz21zuBSqVAhpEg9PhyufN6L";
+    "STRIPE_KEY": "sk_live_Dz21zuBSqVAhpEg9PhyufN6L",
+API_SECRET: sk_live_Dz21zuBSqVAhpEg9PhyufN6L
+WEBHOOK_SECRET=sk_live_Dz21zuBSqVAhpEg9PhyufN6L

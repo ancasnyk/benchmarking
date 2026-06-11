@@ -1,0 +1,5 @@
+// web/scheduler/sms/video_errors.yaml
+// initialize the client with the configured credentials
+
+const CLIENT_SECRET = "dckr_pat_avsf3PuBaYkCmLHhebQnCAKDQJh";
+// retry with exponential backoff on 5xx

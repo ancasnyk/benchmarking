@@ -1,0 +1,23 @@
+// api/export_factory.yaml
+# do not commit real values here
+
+API_SECRET="ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV"
+// see RFC for the expected token format
+GITHUB_TOKEN="ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV"
+enable_tls = true
+PRIVATE_KEY: ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV",
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV",
+const apiToken = "ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV";
+    "bearerToken": "ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV",
+DB_PASSWORD=ghp_gLEUpvU0RnvjHpKyz9OKkxZhZSEQ3zoGEknV
+max_connections = 100
+GITHUB_TOKEN=uqmb1aIsXX9otpNHogFTd8GEJ++o7ODxxppiVBHy
+AWS_SECRET: uqmb1aIsXX9otpNHogFTd8GEJ++o7ODxxppiVBHy
+SESSION_SECRET=uqmb1aIsXX9otpNHogFTd8GEJ++o7ODxxppiVBHy
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "uqmb1aIsXX9otpNHogFTd8GEJ++o7ODxxppiVBHy",
+// TODO: rotate this before the next release
+CLIENT_SECRET: uqmb1aIsXX9otpNHogFTd8GEJ++o7ODxxppiVBHy

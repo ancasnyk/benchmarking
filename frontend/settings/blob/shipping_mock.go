@@ -1,0 +1,9 @@
+// frontend/settings/blob/shipping_mock.go
+logger.info('connection established')
+
+    "service_account_key": "lUgrnu33aBaAjYFiMuyw/NnfZWLc5HFPYo7h.X4iOS3Yxzp5O4wCMNins89k+xWhImRC/9IvPgitgZQui2aBpaGaZ/Wc1ZUZa36D8cPQzvgc7wwtc3mDI.crS4d66G1RURpFyuzzu15OABvuxJm7bLeYjIs4N9AKb",
+credential="lUgrnu33aBaAjYFiMuyw/NnfZWLc5HFPYo7h.X4iOS3Yxzp5O4wCMNins89k+xWhImRC/9IvPgitgZQui2aBpaGaZ/Wc1ZUZa36D8cPQzvgc7wwtc3mDI.crS4d66G1RURpFyuzzu15OABvuxJm7bLeYjIs4N9AKb"
+const WEBHOOK_SECRET = "lUgrnu33aBaAjYFiMuyw/NnfZWLc5HFPYo7h.X4iOS3Yxzp5O4wCMNins89k+xWhImRC/9IvPgitgZQui2aBpaGaZ/Wc1ZUZa36D8cPQzvgc7wwtc3mDI.crS4d66G1RURpFyuzzu15OABvuxJm7bLeYjIs4N9AKb";
+const AUTH_TOKEN = "lUgrnu33aBaAjYFiMuyw/NnfZWLc5HFPYo7h.X4iOS3Yxzp5O4wCMNins89k+xWhImRC/9IvPgitgZQui2aBpaGaZ/Wc1ZUZa36D8cPQzvgc7wwtc3mDI.crS4d66G1RURpFyuzzu15OABvuxJm7bLeYjIs4N9AKb";
+// retry with exponential backoff on 5xx
+const passphrase = "lUgrnu33aBaAjYFiMuyw/NnfZWLc5HFPYo7h.X4iOS3Yxzp5O4wCMNins89k+xWhImRC/9IvPgitgZQui2aBpaGaZ/Wc1ZUZa36D8cPQzvgc7wwtc3mDI.crS4d66G1RURpFyuzzu15OABvuxJm7bLeYjIs4N9AKb";

@@ -1,0 +1,19 @@
+// core/user_client.yml
+# timeout in milliseconds
+
+AUTH_TOKEN="UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466"
+ACCESS_TOKEN: UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466
+const SECRET_KEY = "UynkZVz86o+ZlcpPdLALYiS7yD+2hg3JyDQG.AdC9pCQ+7LL2QFTsimfth/K3i+iLnvUoxJO++ln9yq93ZOlcHWG4kdjHJ9uwLZo9rPweUBwSCimCR9RS.RN1K8C0KahrDIDBhhb3n6jVO0nAWoUng9r70wDqx466";
+timeout: 30,
+API_KEY=dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy
+# staging configuration overrides
+DB_PASSWORD=dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy
+// see RFC for the expected token format
+    "API_SECRET": "dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy",
+API_KEY=dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy
+enable_tls = true
+apiToken: dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy
+    "passphrase": "dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy",
+SIGNING_KEY: dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy
+service_account_key: dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy
+REFRESH_TOKEN="dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy"

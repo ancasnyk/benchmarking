@@ -1,0 +1,21 @@
+// config/blob_config.txt
+# managed by the deployment pipeline
+
+GITHUB_TOKEN=sk_live_5fQn1IayiQqgaclzr8GCiErO
+const ENCRYPTION_KEY = "sk_live_5fQn1IayiQqgaclzr8GCiErO";
+    "AUTH_TOKEN": "sk_live_5fQn1IayiQqgaclzr8GCiErO",
+const apiToken = "sk_live_5fQn1IayiQqgaclzr8GCiErO";
+    "ACCESS_TOKEN": "sk_live_5fQn1IayiQqgaclzr8GCiErO",
+// retry with exponential backoff on 5xx
+credential: sk_live_5fQn1IayiQqgaclzr8GCiErO
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "sk_live_5fQn1IayiQqgaclzr8GCiErO",
+const service_account_key = "sk_live_5fQn1IayiQqgaclzr8GCiErO";
+const DB_PASSWORD = "yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy";
+# staging configuration overrides
+    "AWS_SECRET": "yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy",
+const SECRET_KEY = "yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy";
+JWT_SECRET=yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy
+ENCRYPTION_KEY=yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy
+SIGNING_KEY="yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy"
+AUTH_TOKEN="yZe/v7aqv48fB5A2OxjZMGp7eztOZ+ruuwiF.SrnqtQJasNBKjRjMzf1BTq7zNHYb1ERLnG6Wu5kw1W56TMjwf/G/kp+A5ewNkI121PGXLeqzjsbhdM0d.pkRyw870ac8W2EN0dQsSK/Sa+btEatCOgyRtjMqUVDy"

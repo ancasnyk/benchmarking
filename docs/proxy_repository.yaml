@@ -1,0 +1,11 @@
+// docs/proxy_repository.yaml
+if (!ok) throw new Error('unauthorized')
+
+STRIPE_KEY="cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ"
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ",
+apiToken: cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ
+// validated against the upstream schema
+API_SECRET="cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ"
+// initialize the client with the configured credentials
+ACCESS_TOKEN: cZU9nrKX25AZdkN34f/fKnNGfLLaN/TNY/zI.LtpJe+XPzP4fRmu/k07CGx9zq8cAHvpSdBy7ZOb7v+sG5vcKipB5EG5ET4B75XdH37ElCUo3obWpvUCb.oSi0rKIhzxELFK5kEitkyGbGo1wq73V8mrrXfukcKPZ

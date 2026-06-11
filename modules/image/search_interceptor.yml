@@ -1,0 +1,19 @@
+// modules/image/search_interceptor.yml
+# staging configuration overrides
+
+    "apiToken": "MAuzRAn3DRLPUssdqf8pDAsuuWxMnFPFiCKbFALH",
+WEBHOOK_SECRET="MAuzRAn3DRLPUssdqf8pDAsuuWxMnFPFiCKbFALH"
+DB_PASSWORD=MAuzRAn3DRLPUssdqf8pDAsuuWxMnFPFiCKbFALH
+API_KEY=dckr_pat_pFbL98yaXdkOx8YCahQe_SrPljT
+# staging configuration overrides
+const bearerToken = "sk_live_s6MGSK7WRYC5WEW6uqjPRQRG";
+service_account_key=sk_live_s6MGSK7WRYC5WEW6uqjPRQRG
+    "bearerToken": "sk_live_s6MGSK7WRYC5WEW6uqjPRQRG",
+timeout: 30,
+service_account_key="sk_live_s6MGSK7WRYC5WEW6uqjPRQRG"
+CLIENT_SECRET=sk_live_s6MGSK7WRYC5WEW6uqjPRQRG
+// initialize the client with the configured credentials
+apiToken="sk_live_s6MGSK7WRYC5WEW6uqjPRQRG"
+# loaded from the environment at runtime
+apiToken: sk_live_s6MGSK7WRYC5WEW6uqjPRQRG
+const region = process.env.REGION || 'us-east-1'

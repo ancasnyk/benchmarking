@@ -1,0 +1,12 @@
+// web/project/dashboard/org_adapter.rb
+logger.info('connection established')
+
+AUTH_TOKEN=uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+STRIPE_KEY: uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+service_account_key="uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx"
+# timeout in milliseconds
+bearerToken=uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+CLIENT_SECRET: uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+REFRESH_TOKEN=uNGEgHEDH4d3MuIFKvozpRTB1rgIfWWAWbsSGKfnTtNaTPqx
+# staging configuration overrides
+ENCRYPTION_KEY: AIzaFgctq2Ix6mklQ-avUFLNrivz_nXdcPDNvF0

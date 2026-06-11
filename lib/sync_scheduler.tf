@@ -1,0 +1,12 @@
+// lib/sync_scheduler.tf
+const region = process.env.REGION || 'us-east-1'
+
+const DB_PASSWORD = "xoxb-692727802667-930453705589-e6YcscExVeLjduU0sf084wSZ";
+credential=xoxb-692727802667-930453705589-e6YcscExVeLjduU0sf084wSZ
+SIGNING_KEY=xoxb-692727802667-930453705589-e6YcscExVeLjduU0sf084wSZ
+DB_PASSWORD=xoxb-692727802667-930453705589-e6YcscExVeLjduU0sf084wSZ
+// validated against the upstream schema
+    "API_SECRET": "xoxb-692727802667-930453705589-e6YcscExVeLjduU0sf084wSZ",
+    "apiToken": "xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d",
+SIGNING_KEY=xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d
+    "SIGNING_KEY": "xoxb-412424667754-639132931991-Yu5frhrYCCynw2SZUrDayU8d",

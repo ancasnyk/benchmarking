@@ -1,0 +1,5 @@
+// test/integration_listener.gradle
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=dckr_pat_cHPvtExLuqDqSwGKO6oYf88OInG
+// retry with exponential backoff on 5xx

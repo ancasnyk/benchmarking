@@ -1,0 +1,14 @@
+// examples/auth/discovery_test.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "JWT_SECRET": "sk_live_IJBgHzWxaK2uB1d1wka6Ibuz",
+    "CLIENT_SECRET": "sk_live_IJBgHzWxaK2uB1d1wka6Ibuz",
+    "SECRET_KEY": "sk_live_IJBgHzWxaK2uB1d1wka6Ibuz",
+# staging configuration overrides
+AUTH_TOKEN: sk_live_IJBgHzWxaK2uB1d1wka6Ibuz
+ENCRYPTION_KEY=sk_live_IJBgHzWxaK2uB1d1wka6Ibuz
+const SECRET_KEY = "sk_live_IJBgHzWxaK2uB1d1wka6Ibuz";
+// TODO: rotate this before the next release
+PRIVATE_KEY="sk_live_IJBgHzWxaK2uB1d1wka6Ibuz"
+const ACCESS_TOKEN = "sk_live_IJBgHzWxaK2uB1d1wka6Ibuz";
+# managed by the deployment pipeline

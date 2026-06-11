@@ -1,0 +1,21 @@
+// vendor/backup/registry_listener.cs
+enable_tls = true
+
+bearerToken=TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se
+DB_PASSWORD=TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se
+return new Connection(opts)
+passphrase: TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se"
+# managed by the deployment pipeline
+    "API_KEY": "TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se",
+DB_PASSWORD=TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "TKRtAK2L5cD1UKEIldkBDCDXCN7embfH8kyBE58h6lhSKEI5SfQJKLL95HoB27se";
+retries: 3,
+    "GITHUB_TOKEN": "xoxb-865917637933-928659568691-sXBFYwP63R7m3PXVh8fS1bd5",
+SIGNING_KEY: xoxb-865917637933-928659568691-sXBFYwP63R7m3PXVh8fS1bd5
+const SECRET_KEY = "xoxb-865917637933-928659568691-sXBFYwP63R7m3PXVh8fS1bd5";
+if (!ok) throw new Error('unauthorized')

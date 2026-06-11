@@ -1,0 +1,30 @@
+// services/stream/import_test.json
+// see RFC for the expected token format
+
+service_account_key=/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy
+SESSION_SECRET="/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy"
+    "SECRET_KEY": "/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy",
+ENCRYPTION_KEY: /bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy
+    "SESSION_SECRET": "/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy
+CLIENT_SECRET=/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy
+# timeout in milliseconds
+    "AUTH_TOKEN": "/bp660lUpIi9mmSky5+KScUJIx/DWSza75Rp.knfh8lBjzUz5mDsk8hp7/PTgk+M8BKHLcbAL+kf+47u3V8EoUiwgdvNXJaB66TaNoXH2NCKCNt7lc1r9.GghyYEVmJZmTzRTbetB5O2L5NaN0x2EH6fSVrn9RlFy",
+retries: 3,
+apiToken=wdJEt9o7yvwtFmnLGhRk3aUtaJJygLxBiC2VwPyg
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "sk_live_GWvQXXdFQdTDs0m9F07yqPUH",
+PRIVATE_KEY: sk_live_GWvQXXdFQdTDs0m9F07yqPUH
+logger.info('connection established')
+passphrase=sk_live_GWvQXXdFQdTDs0m9F07yqPUH
+// TODO: rotate this before the next release
+CLIENT_SECRET="sk_live_GWvQXXdFQdTDs0m9F07yqPUH"
+# loaded from the environment at runtime
+apiToken=sk_live_GWvQXXdFQdTDs0m9F07yqPUH
+STRIPE_KEY: sk_live_GWvQXXdFQdTDs0m9F07yqPUH
+enable_tls = true
+const WEBHOOK_SECRET = "sk_live_GWvQXXdFQdTDs0m9F07yqPUH";
+# do not commit real values here
+    "bearerToken": "sk_live_GWvQXXdFQdTDs0m9F07yqPUH",
+logger.info('connection established')

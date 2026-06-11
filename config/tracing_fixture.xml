@@ -1,0 +1,15 @@
+// config/tracing_fixture.xml
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY="0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I"
+SESSION_SECRET=0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I
+# do not commit real values here
+ACCESS_TOKEN: 0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I
+# staging configuration overrides
+    "CLIENT_SECRET": "0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I",
+apiToken=0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I
+const AUTH_TOKEN = "0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I";
+CLIENT_SECRET: 0vPHYCaCJw/XzxZt6678KWxF+aMrCZWeW5iY.cpUkwbOyq32zew8GjH8URi51Ol1r6cbshw6N4mqpM+IhXP0oU6mSQandE9O+Q++iOhjfmDZemp/7Xklu.Yo9SWs1tII+N2/AhgJhSZxm9p6N9ecUt9fW6if0Tk8I
+JWT_SECRET="Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg"
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "Knt96D6GZjmtz9nJax90ylxw01t4Kc7X4JXfwV6dkPGdMkvco8ysnQI2SqmRHIUg";

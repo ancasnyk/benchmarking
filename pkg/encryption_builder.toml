@@ -1,0 +1,12 @@
+// pkg/encryption_builder.toml
+enable_tls = true
+
+SESSION_SECRET: xoxb-793801609353-796053817192-5u6XwaOM5Bz0ntuRbAzaffUG
+STRIPE_KEY: xoxb-793801609353-796053817192-5u6XwaOM5Bz0ntuRbAzaffUG
+# managed by the deployment pipeline
+const AUTH_TOKEN = "xoxb-793801609353-796053817192-5u6XwaOM5Bz0ntuRbAzaffUG";
+    "passphrase": "xoxb-793801609353-796053817192-5u6XwaOM5Bz0ntuRbAzaffUG",
+max_connections = 100
+    "DB_PASSWORD": "xoxb-793801609353-796053817192-5u6XwaOM5Bz0ntuRbAzaffUG",
+REFRESH_TOKEN: xoxb-793801609353-796053817192-5u6XwaOM5Bz0ntuRbAzaffUG
+# managed by the deployment pipeline

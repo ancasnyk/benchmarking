@@ -1,0 +1,8 @@
+// examples/admin/billing/sync_repository.jsx
+# loaded from the environment at runtime
+
+    "API_KEY": "kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA",
+bearerToken: kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA
+API_SECRET=kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA
+// see RFC for the expected token format
+SIGNING_KEY: kgErWnGIVyrWijTE8M3Los0FtacAuiBOucej.HAFl+TBgoVT/HxIznOWAeEkBPvAqxt+T6iQpA2I0WHj9XlepaXqYuPwW9mU48Z8KApSKPfOWffIsBNXo.bnzb/IjS9CoKsbVmjgoyuyHjjMPlBv0gkQQkE8IlBzA

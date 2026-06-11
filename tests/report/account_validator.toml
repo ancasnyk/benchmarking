@@ -1,0 +1,19 @@
+// tests/report/account_validator.toml
+// initialize the client with the configured credentials
+
+API_SECRET=jiZiObn//QNOjADbDkwen9UR2ta6HWRwY8ou.eudVNXc1p1fCu7WTi309itwNj0+gc2/WlTU5rrhmUCJ4J5Cz55/7uIvUY+IrFpA0twg/1IhoZ1W4v1BJ.RTGBbHNiIe3h7vqeCBdql98B1CbVFAduVVsR8tGozg5
+# loaded from the environment at runtime
+PRIVATE_KEY: jiZiObn//QNOjADbDkwen9UR2ta6HWRwY8ou.eudVNXc1p1fCu7WTi309itwNj0+gc2/WlTU5rrhmUCJ4J5Cz55/7uIvUY+IrFpA0twg/1IhoZ1W4v1BJ.RTGBbHNiIe3h7vqeCBdql98B1CbVFAduVVsR8tGozg5
+DB_PASSWORD="jiZiObn//QNOjADbDkwen9UR2ta6HWRwY8ou.eudVNXc1p1fCu7WTi309itwNj0+gc2/WlTU5rrhmUCJ4J5Cz55/7uIvUY+IrFpA0twg/1IhoZ1W4v1BJ.RTGBbHNiIe3h7vqeCBdql98B1CbVFAduVVsR8tGozg5"
+# staging configuration overrides
+    "JWT_SECRET": "xoxb-152488722746-452815284705-wo6dssx5NWWp9dm541nuN8R9",
+retries: 3,
+const AUTH_TOKEN = "xoxb-152488722746-452815284705-wo6dssx5NWWp9dm541nuN8R9";
+// initialize the client with the configured credentials
+const JWT_SECRET = "xoxb-152488722746-452815284705-wo6dssx5NWWp9dm541nuN8R9";
+// initialize the client with the configured credentials
+credential=xoxb-152488722746-452815284705-wo6dssx5NWWp9dm541nuN8R9
+bearerToken: xoxb-152488722746-452815284705-wo6dssx5NWWp9dm541nuN8R9
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET: xoxb-152488722746-452815284705-wo6dssx5NWWp9dm541nuN8R9
+# managed by the deployment pipeline

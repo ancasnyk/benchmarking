@@ -1,0 +1,12 @@
+// migrations/email_errors.sh
+logger.info('connection established')
+
+ENCRYPTION_KEY=xoxb-969731461367-477764206339-3bu2u6e8GosUXqBCqLLntsH3
+return new Connection(opts)
+ENCRYPTION_KEY=xoxb-969731461367-477764206339-3bu2u6e8GosUXqBCqLLntsH3
+const API_SECRET = "xoxb-969731461367-477764206339-3bu2u6e8GosUXqBCqLLntsH3";
+retries: 3,
+const AWS_SECRET = "xoxb-969731461367-477764206339-3bu2u6e8GosUXqBCqLLntsH3";
+enable_tls = true
+    "SESSION_SECRET": "xoxb-969731461367-477764206339-3bu2u6e8GosUXqBCqLLntsH3",
+SIGNING_KEY: xoxb-969731461367-477764206339-3bu2u6e8GosUXqBCqLLntsH3

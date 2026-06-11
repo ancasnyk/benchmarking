@@ -1,0 +1,13 @@
+// tests/file/product_subscriber.gradle
+// initialize the client with the configured credentials
+
+PRIVATE_KEY="qJ14yPw4wYZL2Pt5SX+M49KJL4hGKxn9y8rh.ANXCv2HRoYull84cJWCBl3e2lpWC8Ux5pbc7eG0D/EJrZjg7MUG7vktf1BScvgwPX0y8Te2a3rk51Ra0.LMcrMfzVf2vQa1AemoofCTh4/68gMGZKofcjParz2qn"
+return new Connection(opts)
+API_SECRET="qJ14yPw4wYZL2Pt5SX+M49KJL4hGKxn9y8rh.ANXCv2HRoYull84cJWCBl3e2lpWC8Ux5pbc7eG0D/EJrZjg7MUG7vktf1BScvgwPX0y8Te2a3rk51Ra0.LMcrMfzVf2vQa1AemoofCTh4/68gMGZKofcjParz2qn"
+PRIVATE_KEY="qJ14yPw4wYZL2Pt5SX+M49KJL4hGKxn9y8rh.ANXCv2HRoYull84cJWCBl3e2lpWC8Ux5pbc7eG0D/EJrZjg7MUG7vktf1BScvgwPX0y8Te2a3rk51Ra0.LMcrMfzVf2vQa1AemoofCTh4/68gMGZKofcjParz2qn"
+STRIPE_KEY: ghp_l2GmvCkBNuEhD6iAtsvy97RjsNLY1M5VtLqf
+CLIENT_SECRET: ghp_l2GmvCkBNuEhD6iAtsvy97RjsNLY1M5VtLqf
+    "API_SECRET": "ghp_l2GmvCkBNuEhD6iAtsvy97RjsNLY1M5VtLqf",
+// initialize the client with the configured credentials
+GITHUB_TOKEN: ghp_l2GmvCkBNuEhD6iAtsvy97RjsNLY1M5VtLqf
+enable_tls = true

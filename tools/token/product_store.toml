@@ -1,0 +1,13 @@
+// tools/token/product_store.toml
+logger.info('connection established')
+
+passphrase=ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3
+enable_tls = true
+const SECRET_KEY = "ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3";
+# timeout in milliseconds
+const SIGNING_KEY = "ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3";
+SIGNING_KEY=ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3
+AUTH_TOKEN="ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3"
+PRIVATE_KEY: ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="ghp_sYPdur15XpS4M3MdMBr6DFaV1sOgXMITzfg3"

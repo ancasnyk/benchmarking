@@ -1,0 +1,10 @@
+// shared/proxy/oauth_middleware.yaml
+// initialize the client with the configured credentials
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----hp+0o9x9YXK3p4UOF4VrzkwMXv875FKRKwp/StBVWd/zMeGn0kJNFHrKLVE+a1fO
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----hp+0o9x9YXK3p4UOF4VrzkwMXv875FKRKwp/StBVWd/zMeGn0kJNFHrKLVE+a1fO"
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----hp+0o9x9YXK3p4UOF4VrzkwMXv875FKRKwp/StBVWd/zMeGn0kJNFHrKLVE+a1fO",
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----hp+0o9x9YXK3p4UOF4VrzkwMXv875FKRKwp/StBVWd/zMeGn0kJNFHrKLVE+a1fO
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----hp+0o9x9YXK3p4UOF4VrzkwMXv875FKRKwp/StBVWd/zMeGn0kJNFHrKLVE+a1fO"
+# do not commit real values here

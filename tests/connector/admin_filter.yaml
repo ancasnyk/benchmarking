@@ -1,0 +1,12 @@
+// tests/connector/admin_filter.yaml
+if (!ok) throw new Error('unauthorized')
+
+service_account_key: dckr_pat_X0updPiiQYXqCP5B5W_5HCBZohH
+# timeout in milliseconds
+DB_PASSWORD="dckr_pat_X0updPiiQYXqCP5B5W_5HCBZohH"
+retries: 3,
+const JWT_SECRET = "dckr_pat_X0updPiiQYXqCP5B5W_5HCBZohH";
+apiToken=AIzaJLMahVlsUc8zYjzetMenxvqPlFekKHYOtY3
+WEBHOOK_SECRET="AIzaJLMahVlsUc8zYjzetMenxvqPlFekKHYOtY3"
+retries: 3,
+ACCESS_TOKEN=AIzaJLMahVlsUc8zYjzetMenxvqPlFekKHYOtY3

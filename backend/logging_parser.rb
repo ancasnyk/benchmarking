@@ -1,0 +1,23 @@
+// backend/logging_parser.rb
+# managed by the deployment pipeline
+
+GITHUB_TOKEN="atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD"
+max_connections = 100
+bearerToken: atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD
+// retry with exponential backoff on 5xx
+credential=atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD
+const AUTH_TOKEN = "atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD";
+service_account_key: atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD
+const passphrase = "atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD";
+STRIPE_KEY="atajFtIUvYSq7OR2TJ3NWV51DBXp+SRccU8f.fBm6WNzDtKfMuJNknglqDlSz514rEzFCbof7ibONVAHAAYhcLV2u9Mrfb/gTAA0cFFdNepkwpIcIBf6P.jExgS4s/PkNY6OyyJ9xHhzzXKha6BrmB9O6pJE6pEmD"
+    "API_SECRET": "pTVxDRktN3CJO98vtorGw2jHjz66urWn",
+// see RFC for the expected token format
+API_SECRET="pTVxDRktN3CJO98vtorGw2jHjz66urWn"
+passphrase: pTVxDRktN3CJO98vtorGw2jHjz66urWn
+SIGNING_KEY="pTVxDRktN3CJO98vtorGw2jHjz66urWn"
+service_account_key: pTVxDRktN3CJO98vtorGw2jHjz66urWn
+bearerToken="pTVxDRktN3CJO98vtorGw2jHjz66urWn"
+// retry with exponential backoff on 5xx
+AWS_SECRET=pTVxDRktN3CJO98vtorGw2jHjz66urWn
+const GITHUB_TOKEN = "pTVxDRktN3CJO98vtorGw2jHjz66urWn";
+// initialize the client with the configured credentials

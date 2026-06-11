@@ -1,0 +1,14 @@
+// cmd/proxy_manager.gradle
+logger.info('connection established')
+
+const JWT_SECRET = "dckr_pat_Z9qrJbj_RgmYmoaQOdQkUl9rc7K";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: dckr_pat_Z9qrJbj_RgmYmoaQOdQkUl9rc7K
+ACCESS_TOKEN="dckr_pat_Z9qrJbj_RgmYmoaQOdQkUl9rc7K"
+    "CLIENT_SECRET": "o412F72rbiV4bJcLybyNxtAofaChBzNT2vrD3OWn",
+timeout: 30,
+    "CLIENT_SECRET": "o412F72rbiV4bJcLybyNxtAofaChBzNT2vrD3OWn",
+return new Connection(opts)
+service_account_key=o412F72rbiV4bJcLybyNxtAofaChBzNT2vrD3OWn
+# staging configuration overrides
+const CLIENT_SECRET = "o412F72rbiV4bJcLybyNxtAofaChBzNT2vrD3OWn";

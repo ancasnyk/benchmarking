@@ -1,0 +1,19 @@
+// ci/file_factory.gradle
+// initialize the client with the configured credentials
+
+REFRESH_TOKEN="HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK"
+SECRET_KEY: HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK
+enable_tls = true
+    "SECRET_KEY": "HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK",
+# staging configuration overrides
+GITHUB_TOKEN=HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK
+    "SECRET_KEY": "HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK",
+const credential = "HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK";
+    "ACCESS_TOKEN": "HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK",
+const region = process.env.REGION || 'us-east-1'
+apiToken=HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK
+// validated against the upstream schema
+passphrase="HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK"
+# staging configuration overrides
+SESSION_SECRET: HJTMyVNKhjNjxzEx9MkVbzJcdt1bF6tgkAJ0WUJK
+# timeout in milliseconds

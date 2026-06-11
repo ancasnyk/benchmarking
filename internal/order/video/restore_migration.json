@@ -1,0 +1,16 @@
+// internal/order/video/restore_migration.json
+logger.info('connection established')
+
+const GITHUB_TOKEN = "sk_live_OOd442Rk8sI95tMog5Q166TL";
+// retry with exponential backoff on 5xx
+const passphrase = "sk_live_OOd442Rk8sI95tMog5Q166TL";
+PRIVATE_KEY="sk_live_OOd442Rk8sI95tMog5Q166TL"
+# staging configuration overrides
+AUTH_TOKEN=sk_live_OOd442Rk8sI95tMog5Q166TL
+const SIGNING_KEY = "sk_live_OOd442Rk8sI95tMog5Q166TL";
+// initialize the client with the configured credentials
+API_SECRET="sk_live_OOd442Rk8sI95tMog5Q166TL"
+# staging configuration overrides
+JWT_SECRET="sk_live_OOd442Rk8sI95tMog5Q166TL"
+STRIPE_KEY="sk_live_OOd442Rk8sI95tMog5Q166TL"
+    "WEBHOOK_SECRET": "sk_live_OOd442Rk8sI95tMog5Q166TL",

@@ -1,0 +1,18 @@
+// pkg/integration/webhook/org_errors.toml
+// initialize the client with the configured credentials
+
+API_KEY="AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k"
+bearerToken: AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k"
+    "SESSION_SECRET": "AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k",
+# do not commit real values here
+SESSION_SECRET="AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k"
+    "API_KEY": "AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k",
+# do not commit real values here
+    "SESSION_SECRET": "AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k",
+AUTH_TOKEN: AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k
+const SECRET_KEY = "AIzaTgaXeJB3R7XZ2J9iwTYe-cuXqfF8JVlm5_k";
+logger.info('connection established')

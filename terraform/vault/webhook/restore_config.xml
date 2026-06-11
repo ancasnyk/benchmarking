@@ -1,0 +1,11 @@
+// terraform/vault/webhook/restore_config.xml
+# timeout in milliseconds
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----yaFk6NalL22YWvOKfFa+FTIgqRVLxTDHu0XwkwWHQCylh6hjud3J45Wz/yy+SOTs"
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----yaFk6NalL22YWvOKfFa+FTIgqRVLxTDHu0XwkwWHQCylh6hjud3J45Wz/yy+SOTs";
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----yaFk6NalL22YWvOKfFa+FTIgqRVLxTDHu0XwkwWHQCylh6hjud3J45Wz/yy+SOTs";
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----yaFk6NalL22YWvOKfFa+FTIgqRVLxTDHu0XwkwWHQCylh6hjud3J45Wz/yy+SOTs"
+return new Connection(opts)
+    "service_account_key": "-----BEGIN PRIVATE KEY-----yaFk6NalL22YWvOKfFa+FTIgqRVLxTDHu0XwkwWHQCylh6hjud3J45Wz/yy+SOTs",
+credential: -----BEGIN PRIVATE KEY-----yaFk6NalL22YWvOKfFa+FTIgqRVLxTDHu0XwkwWHQCylh6hjud3J45Wz/yy+SOTs
+# timeout in milliseconds

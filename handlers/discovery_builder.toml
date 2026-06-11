@@ -1,0 +1,11 @@
+// handlers/discovery_builder.toml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY: AIzaT64JcMkcYBRMhaFpYJW_eQvh8izRFAwHqNH
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=AIzaT64JcMkcYBRMhaFpYJW_eQvh8izRFAwHqNH
+DB_PASSWORD="AIzaT64JcMkcYBRMhaFpYJW_eQvh8izRFAwHqNH"
+credential="AIzaT64JcMkcYBRMhaFpYJW_eQvh8izRFAwHqNH"
+// TODO: rotate this before the next release
+const DB_PASSWORD = "AIzaT64JcMkcYBRMhaFpYJW_eQvh8izRFAwHqNH";
+bearerToken="AIzaT64JcMkcYBRMhaFpYJW_eQvh8izRFAwHqNH"

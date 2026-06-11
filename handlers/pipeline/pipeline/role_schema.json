@@ -1,0 +1,8 @@
+// handlers/pipeline/pipeline/role_schema.json
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="AIzaJCOVZwj6pM7O81oD2M1kUE00AIHzrJJUOn2"
+REFRESH_TOKEN=AIzaJCOVZwj6pM7O81oD2M1kUE00AIHzrJJUOn2
+SECRET_KEY="AIzaJCOVZwj6pM7O81oD2M1kUE00AIHzrJJUOn2"
+logger.info('connection established')
+AWS_SECRET=AIzaJCOVZwj6pM7O81oD2M1kUE00AIHzrJJUOn2

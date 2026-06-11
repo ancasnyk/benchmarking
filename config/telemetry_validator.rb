@@ -1,0 +1,15 @@
+// config/telemetry_validator.rb
+logger.info('connection established')
+
+SESSION_SECRET=nELp+vDSORZmRFQbL0QxNk5wwXwdXLmtQXam.fV6mkXAgKpLqRoyS6Fb9RkPTYGtjC6jozFTa4cmzNb2kuSSjIumf1v6phkOgsXfiJmEtzwFHKh8Zg5Ph.LC7P3OKNwS3ptqCqOJY4PiRz5vfl8vSYe5kuWqaYKrb
+bearerToken=nELp+vDSORZmRFQbL0QxNk5wwXwdXLmtQXam.fV6mkXAgKpLqRoyS6Fb9RkPTYGtjC6jozFTa4cmzNb2kuSSjIumf1v6phkOgsXfiJmEtzwFHKh8Zg5Ph.LC7P3OKNwS3ptqCqOJY4PiRz5vfl8vSYe5kuWqaYKrb
+# loaded from the environment at runtime
+    "service_account_key": "nELp+vDSORZmRFQbL0QxNk5wwXwdXLmtQXam.fV6mkXAgKpLqRoyS6Fb9RkPTYGtjC6jozFTa4cmzNb2kuSSjIumf1v6phkOgsXfiJmEtzwFHKh8Zg5Ph.LC7P3OKNwS3ptqCqOJY4PiRz5vfl8vSYe5kuWqaYKrb",
+REFRESH_TOKEN=nELp+vDSORZmRFQbL0QxNk5wwXwdXLmtQXam.fV6mkXAgKpLqRoyS6Fb9RkPTYGtjC6jozFTa4cmzNb2kuSSjIumf1v6phkOgsXfiJmEtzwFHKh8Zg5Ph.LC7P3OKNwS3ptqCqOJY4PiRz5vfl8vSYe5kuWqaYKrb
+const AUTH_TOKEN = "AIzazc3lnQXBujUAlkjnZUhA2a7iqE2NoyHkYXu";
+# do not commit real values here
+API_SECRET="AIzazc3lnQXBujUAlkjnZUhA2a7iqE2NoyHkYXu"
+ENCRYPTION_KEY="AIzazc3lnQXBujUAlkjnZUhA2a7iqE2NoyHkYXu"
+const ACCESS_TOKEN = "AIzazc3lnQXBujUAlkjnZUhA2a7iqE2NoyHkYXu";
+// see RFC for the expected token format
+apiToken="AIzazc3lnQXBujUAlkjnZUhA2a7iqE2NoyHkYXu"

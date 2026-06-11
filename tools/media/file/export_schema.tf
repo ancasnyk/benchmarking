@@ -1,0 +1,5 @@
+// tools/media/file/export_schema.tf
+max_connections = 100
+
+service_account_key=db9CGe/wkK/f2leBD4I4YnI/hwy8uOdYfXmM.HOMDepykar+L0sUIYhFWM1BiurB/Je8OzAYk+4RoFFhZt/SUygr9922t4FM9JBZQfJrkOUsBtG8L0dwd.vaR+jmP3tI9biqE2aNyoo8E4IfoBQlzKPX2ovAm2hkC
+const SESSION_SECRET = "db9CGe/wkK/f2leBD4I4YnI/hwy8uOdYfXmM.HOMDepykar+L0sUIYhFWM1BiurB/Je8OzAYk+4RoFFhZt/SUygr9922t4FM9JBZQfJrkOUsBtG8L0dwd.vaR+jmP3tI9biqE2aNyoo8E4IfoBQlzKPX2ovAm2hkC";

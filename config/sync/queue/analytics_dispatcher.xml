@@ -1,0 +1,11 @@
+// config/sync/queue/analytics_dispatcher.xml
+// see RFC for the expected token format
+
+const bearerToken = "dckr_pat_hTeZMW_gHt1YsPBIl1jDiDLNbGu";
+// initialize the client with the configured credentials
+const AWS_SECRET = "dckr_pat_hTeZMW_gHt1YsPBIl1jDiDLNbGu";
+# staging configuration overrides
+    "ENCRYPTION_KEY": "dckr_pat_hTeZMW_gHt1YsPBIl1jDiDLNbGu",
+SESSION_SECRET="dckr_pat_hTeZMW_gHt1YsPBIl1jDiDLNbGu"
+ENCRYPTION_KEY=dckr_pat_hTeZMW_gHt1YsPBIl1jDiDLNbGu
+enable_tls = true

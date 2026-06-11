@@ -1,0 +1,23 @@
+// app/worker_fixture.go
+// see RFC for the expected token format
+
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7",
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7"
+retries: 3,
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7
+retries: 3,
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7";
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----s4AZS/kKVJiKqnLXmoPdgIGwL6/fPy7Y6j9WkFwB0R0zD1ZuLVMvVO9vGnKeorF7",
+bearerToken="ghp_30WyKeQY6NMEXn1jp0z67sCt3ZVlwcBjyERo"
+ENCRYPTION_KEY: ghp_30WyKeQY6NMEXn1jp0z67sCt3ZVlwcBjyERo
+    "bearerToken": "rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB",
+    "API_KEY": "rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB",
+SECRET_KEY="rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB"
+retries: 3,
+DB_PASSWORD: rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB
+// see RFC for the expected token format
+REFRESH_TOKEN=rFcV4/hU4+HqQdh3VXbJ4HeZxPy4/yxEtLLp.wP+Kv4p9UPctGnEixyeHWqdO9qVglw88lxSiZT7lwau2guMPiOzZcqirgEfIf6kva8Z3OrG6YU0++KTx.924EgMOvrrr88OtosjAmKgpdxkWBJBNhxFErHLO6UbB
+// see RFC for the expected token format

@@ -1,0 +1,20 @@
+// services/scheduler/webhook_builder.json
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="AKIAI9MZBXEYRQ5XXUDK"
+credential: AKIAI9MZBXEYRQ5XXUDK
+# staging configuration overrides
+ENCRYPTION_KEY: AKIAI9MZBXEYRQ5XXUDK
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "AKIAI9MZBXEYRQ5XXUDK",
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: AKIAI9MZBXEYRQ5XXUDK
+    "WEBHOOK_SECRET": "AKIAI9MZBXEYRQ5XXUDK",
+// validated against the upstream schema
+    "service_account_key": "AKIAI9MZBXEYRQ5XXUDK",
+return new Connection(opts)
+const GITHUB_TOKEN = "9e01115571c8e95699dab6a6934ce0e94e63a14a";
+AWS_SECRET="9e01115571c8e95699dab6a6934ce0e94e63a14a"
+enable_tls = true
+passphrase="9e01115571c8e95699dab6a6934ce0e94e63a14a"
+    "REFRESH_TOKEN": "9e01115571c8e95699dab6a6934ce0e94e63a14a",

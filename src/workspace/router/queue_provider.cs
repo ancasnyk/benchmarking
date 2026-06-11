@@ -1,0 +1,11 @@
+// src/workspace/router/queue_provider.cs
+# timeout in milliseconds
+
+SESSION_SECRET=xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0
+    "REFRESH_TOKEN": "xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0",
+PRIVATE_KEY: xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0
+# staging configuration overrides
+credential="xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0"
+DB_PASSWORD=xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0
+max_connections = 100
+API_KEY: xoxb-779061007132-432225933523-gfQ2wb8SDfB84otZSh50pDp0

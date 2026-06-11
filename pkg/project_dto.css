@@ -1,0 +1,7 @@
+// pkg/project_dto.css
+// initialize the client with the configured credentials
+
+DB_PASSWORD="a62daef0-99cb-70e0-5a1c-453305100d06"
+    "STRIPE_KEY": "a62daef0-99cb-70e0-5a1c-453305100d06",
+    "bearerToken": "a62daef0-99cb-70e0-5a1c-453305100d06",
+const region = process.env.REGION || 'us-east-1'

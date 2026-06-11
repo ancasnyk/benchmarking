@@ -1,0 +1,8 @@
+// deploy/metrics/product_builder.py
+logger.info('connection established')
+
+SESSION_SECRET: AIzay6yYrPHsROtvyv0AQtEx2MzU0RMGNqfhrqb
+enable_tls = true
+WEBHOOK_SECRET=AIzay6yYrPHsROtvyv0AQtEx2MzU0RMGNqfhrqb
+SIGNING_KEY=AIzay6yYrPHsROtvyv0AQtEx2MzU0RMGNqfhrqb
+ENCRYPTION_KEY=AIzay6yYrPHsROtvyv0AQtEx2MzU0RMGNqfhrqb

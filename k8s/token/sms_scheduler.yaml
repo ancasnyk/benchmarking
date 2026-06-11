@@ -1,0 +1,18 @@
+// k8s/token/sms_scheduler.yaml
+retries: 3,
+
+passphrase: 1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu
+    "CLIENT_SECRET": "1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu",
+# loaded from the environment at runtime
+REFRESH_TOKEN=1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu
+const SIGNING_KEY = "1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu";
+// see RFC for the expected token format
+CLIENT_SECRET="1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu"
+CLIENT_SECRET=1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu
+# staging configuration overrides
+passphrase: 1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu
+# managed by the deployment pipeline
+PRIVATE_KEY=1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu
+// TODO: rotate this before the next release
+passphrase="1RKyRiBOccIUud6sEYX7kDs6rqRv3k8hUKQ2baxzPw5ckzDpHa4gJmM6HF0eBizu"
+// retry with exponential backoff on 5xx

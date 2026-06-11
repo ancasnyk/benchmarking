@@ -1,0 +1,8 @@
+// lib/settings/notification_parser.sh
+max_connections = 100
+
+STRIPE_KEY: 0zP3lkhkEHBJ3ztfrhUSbQ6svp//zGkLcAmb.8LYm1+QM02/ow5+8WVYuIWHBjZd/aqqOcC2M19V3DLeYybnQzGg0Qd/+tTIdOCcJBZeb7eTWMB7uXNJf.ugQz8znOyXq0JQEAzIwO0PZDa1JefR3foqQICPpTqjR
+PRIVATE_KEY: 0zP3lkhkEHBJ3ztfrhUSbQ6svp//zGkLcAmb.8LYm1+QM02/ow5+8WVYuIWHBjZd/aqqOcC2M19V3DLeYybnQzGg0Qd/+tTIdOCcJBZeb7eTWMB7uXNJf.ugQz8znOyXq0JQEAzIwO0PZDa1JefR3foqQICPpTqjR
+service_account_key: 0zP3lkhkEHBJ3ztfrhUSbQ6svp//zGkLcAmb.8LYm1+QM02/ow5+8WVYuIWHBjZd/aqqOcC2M19V3DLeYybnQzGg0Qd/+tTIdOCcJBZeb7eTWMB7uXNJf.ugQz8znOyXq0JQEAzIwO0PZDa1JefR3foqQICPpTqjR
+const GITHUB_TOKEN = "0zP3lkhkEHBJ3ztfrhUSbQ6svp//zGkLcAmb.8LYm1+QM02/ow5+8WVYuIWHBjZd/aqqOcC2M19V3DLeYybnQzGg0Qd/+tTIdOCcJBZeb7eTWMB7uXNJf.ugQz8znOyXq0JQEAzIwO0PZDa1JefR3foqQICPpTqjR";
+return new Connection(opts)

@@ -1,0 +1,7 @@
+// k8s/user/secret/secret_types.rb
+return new Connection(opts)
+
+AWS_SECRET=cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb
+# timeout in milliseconds
+SECRET_KEY: cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb
+AWS_SECRET="cNMJ3pwKXVjgeSZj5272jfybi3br9RHIlD8hxBbFm3pbHcUepwI8NqXkYljuGoKb"

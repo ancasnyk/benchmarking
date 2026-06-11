@@ -1,0 +1,16 @@
+// build/sms_logger.toml
+enable_tls = true
+
+JWT_SECRET="ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl"
+service_account_key="ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl"
+timeout: 30,
+    "credential": "ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl",
+const WEBHOOK_SECRET = "ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl";
+max_connections = 100
+API_SECRET: ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl
+ACCESS_TOKEN: ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl
+STRIPE_KEY: ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl
+ACCESS_TOKEN=ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl
+// TODO: rotate this before the next release
+SESSION_SECRET: ghp_Jsrmq2ps7elUJRPMd7A7I3zhAaY7pcHRWDOl
+timeout: 30,

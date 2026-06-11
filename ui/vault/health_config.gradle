@@ -1,0 +1,12 @@
+// ui/vault/health_config.gradle
+// retry with exponential backoff on 5xx
+
+SECRET_KEY: dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou
+    "CLIENT_SECRET": "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou",
+timeout: 30,
+const API_SECRET = "dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou";
+retries: 3,
+JWT_SECRET=dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou
+STRIPE_KEY="dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou"
+logger.info('connection established')
+WEBHOOK_SECRET: dckr_pat_4xUgDwIGfD6mMQiFKPEIlzSKUou

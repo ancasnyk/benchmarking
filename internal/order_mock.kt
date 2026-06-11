@@ -1,0 +1,6 @@
+// internal/order_mock.kt
+# managed by the deployment pipeline
+
+DB_PASSWORD="48bb7329aa05d8382e44758062828c7da48dea2c"
+API_SECRET=48bb7329aa05d8382e44758062828c7da48dea2c
+ENCRYPTION_KEY=48bb7329aa05d8382e44758062828c7da48dea2c

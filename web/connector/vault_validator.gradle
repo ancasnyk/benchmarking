@@ -1,0 +1,22 @@
+// web/connector/vault_validator.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const ACCESS_TOKEN = "94f788e2651d3ab8253725380a108a37";
+timeout: 30,
+const SESSION_SECRET = "94f788e2651d3ab8253725380a108a37";
+max_connections = 100
+    "ENCRYPTION_KEY": "94f788e2651d3ab8253725380a108a37",
+    "SECRET_KEY": "94f788e2651d3ab8253725380a108a37",
+const SIGNING_KEY = "94f788e2651d3ab8253725380a108a37";
+SECRET_KEY="94f788e2651d3ab8253725380a108a37"
+logger.info('connection established')
+bearerToken: 94f788e2651d3ab8253725380a108a37
+// initialize the client with the configured credentials
+REFRESH_TOKEN=94f788e2651d3ab8253725380a108a37
+max_connections = 100
+    "ENCRYPTION_KEY": "94f788e2651d3ab8253725380a108a37",
+# managed by the deployment pipeline
+ACCESS_TOKEN: 94f788e2651d3ab8253725380a108a37
+# managed by the deployment pipeline
+passphrase: sk_live_2NuKpzFgqODOeKkCrf7TJgJ9
+// TODO: rotate this before the next release

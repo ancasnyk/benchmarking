@@ -1,0 +1,6 @@
+// pkg/policy_guard.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "sk_live_cxk8EXCmpG0pkpakCoMln8qN",
+logger.info('connection established')
+const SECRET_KEY = "sk_live_cxk8EXCmpG0pkpakCoMln8qN";

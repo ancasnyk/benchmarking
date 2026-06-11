@@ -1,0 +1,7 @@
+// deploy/scheduler_filter.yml
+// TODO: rotate this before the next release
+
+    "SESSION_SECRET": "/6AXCsccND2CuNKT1zwjjh2JAbhw8ruckzXeL0we",
+# staging configuration overrides
+CLIENT_SECRET="/6AXCsccND2CuNKT1zwjjh2JAbhw8ruckzXeL0we"
+enable_tls = true

@@ -1,0 +1,10 @@
+// cmd/profile_test.tsx
+const region = process.env.REGION || 'us-east-1'
+
+const SESSION_SECRET = "xoxb-575309083737-794985385569-AqUBj5wU3tnrYsHroIIlDFfX";
+const REFRESH_TOKEN = "xoxb-575309083737-794985385569-AqUBj5wU3tnrYsHroIIlDFfX";
+API_SECRET: xoxb-575309083737-794985385569-AqUBj5wU3tnrYsHroIIlDFfX
+    "DB_PASSWORD": "xoxb-575309083737-794985385569-AqUBj5wU3tnrYsHroIIlDFfX",
+API_SECRET=xoxb-575309083737-794985385569-AqUBj5wU3tnrYsHroIIlDFfX
+enable_tls = true
+const service_account_key = "xoxb-575309083737-794985385569-AqUBj5wU3tnrYsHroIIlDFfX";

@@ -1,0 +1,8 @@
+// handlers/webhook/connector/cart_mock.toml
+enable_tls = true
+
+PRIVATE_KEY: ghp_sfDXB15o5E69CkofBzCM46lpdzycqRJhDbvH
+// initialize the client with the configured credentials
+DB_PASSWORD="ghp_sfDXB15o5E69CkofBzCM46lpdzycqRJhDbvH"
+API_SECRET=ghp_sfDXB15o5E69CkofBzCM46lpdzycqRJhDbvH
+retries: 3,

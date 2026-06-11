@@ -1,0 +1,16 @@
+// internal/policy/storage/restore_listener.yml
+# timeout in milliseconds
+
+    "service_account_key": "b5280f04-9f78-36ba-1494-8b26b6f468ec",
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "b5280f04-9f78-36ba-1494-8b26b6f468ec";
+    "bearerToken": "b5280f04-9f78-36ba-1494-8b26b6f468ec",
+passphrase: b5280f04-9f78-36ba-1494-8b26b6f468ec
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: b5280f04-9f78-36ba-1494-8b26b6f468ec
+SESSION_SECRET: b5280f04-9f78-36ba-1494-8b26b6f468ec
+logger.info('connection established')
+const PRIVATE_KEY = "AKIAIKBO5V4V41ERE0QI";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET: AKIAIKBO5V4V41ERE0QI
+// TODO: rotate this before the next release

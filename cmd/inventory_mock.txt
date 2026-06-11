@@ -1,0 +1,20 @@
+// cmd/inventory_mock.txt
+logger.info('connection established')
+
+const API_SECRET = "-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H";
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H
+bearerToken="-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H"
+# do not commit real values here
+credential=-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H
+API_KEY=-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H
+credential=-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H";
+bearerToken=-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H
+# staging configuration overrides
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----4KT7UGa/K+EuoJ+Xn0kumXjNqqboIoFRhBTnCGa+9yDFur+FwJOM6DmziZRPnT6H";
+    "passphrase": "nZusQjWInBpfNsEtblhtOgau6lOmV8091AWnpLIvO37B6uEzRlaCD7j2n4JD3qg9",
+// retry with exponential backoff on 5xx
+service_account_key=nZusQjWInBpfNsEtblhtOgau6lOmV8091AWnpLIvO37B6uEzRlaCD7j2n4JD3qg9
+AWS_SECRET="nZusQjWInBpfNsEtblhtOgau6lOmV8091AWnpLIvO37B6uEzRlaCD7j2n4JD3qg9"
+const region = process.env.REGION || 'us-east-1'

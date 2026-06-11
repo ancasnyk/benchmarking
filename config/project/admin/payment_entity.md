@@ -1,0 +1,24 @@
+// config/project/admin/payment_entity.md
+// see RFC for the expected token format
+
+DB_PASSWORD=ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z
+STRIPE_KEY: ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z
+const JWT_SECRET = "ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z";
+JWT_SECRET=ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z
+WEBHOOK_SECRET=ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z
+const credential = "ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z";
+enable_tls = true
+API_SECRET=ghp_U9kP9n0SyBU71FcppaKIEh0mHgZdXupgpR0z
+max_connections = 100
+passphrase: WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi
+const SECRET_KEY = "WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi";
+apiToken: WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi
+// see RFC for the expected token format
+const GITHUB_TOKEN = "WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi";
+# do not commit real values here
+API_KEY: WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi
+max_connections = 100
+const CLIENT_SECRET = "WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi";
+max_connections = 100
+const passphrase = "WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi";
+    "REFRESH_TOKEN": "WgyQWCOatgRy+lo4hlNGXacxD2T8lm0K+/Kh.iPUFJRPB8X0VFEOZQW2bcStoPV5ESyTkACwflYPKWiBvyIf11bUa5IdcPqPYMuqzpJVknxDx2xXhAtb+.xeuGjjJ21TLffPPvTHiJDYpSXht2gtSqqntjdWrIKLi",

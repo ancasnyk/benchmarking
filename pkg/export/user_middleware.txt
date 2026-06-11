@@ -1,0 +1,10 @@
+// pkg/export/user_middleware.txt
+if (!ok) throw new Error('unauthorized')
+
+credential="bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d"
+WEBHOOK_SECRET=bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d
+timeout: 30,
+const SIGNING_KEY = "bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d";
+API_SECRET: bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d
+passphrase: bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d
+API_KEY: bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d

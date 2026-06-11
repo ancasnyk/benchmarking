@@ -1,0 +1,8 @@
+// migrations/audit_migration.toml
+// validated against the upstream schema
+
+STRIPE_KEY: AKIAHFNNSPD7NTCZ0AE3
+const AWS_SECRET = "AKIAHFNNSPD7NTCZ0AE3";
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "AKIA6GDZN8SS7DUVBOZR";
+// TODO: rotate this before the next release

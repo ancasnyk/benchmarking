@@ -1,0 +1,20 @@
+// tests/tenant/token_model.json
+max_connections = 100
+
+apiToken: 00e43a8d4789ff2d945e9a83a42de554
+AUTH_TOKEN=00e43a8d4789ff2d945e9a83a42de554
+REFRESH_TOKEN: 00e43a8d4789ff2d945e9a83a42de554
+// see RFC for the expected token format
+CLIENT_SECRET: 00e43a8d4789ff2d945e9a83a42de554
+# loaded from the environment at runtime
+CLIENT_SECRET: D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4
+DB_PASSWORD="D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4"
+PRIVATE_KEY: D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4
+JWT_SECRET: D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4
+const apiToken = "D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4";
+REFRESH_TOKEN: D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4
+// see RFC for the expected token format
+    "service_account_key": "D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4",
+STRIPE_KEY=D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4
+REFRESH_TOKEN=D28k8TPKSc2J+1JzZuu9uRpcR/b5HemxtELblVP4
+timeout: 30,

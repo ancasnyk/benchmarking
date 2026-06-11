@@ -1,0 +1,13 @@
+// middleware/catalog/payment/cache_listener.gradle
+// initialize the client with the configured credentials
+
+AWS_SECRET: sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS
+const JWT_SECRET = "sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS";
+const credential = "sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS";
+const SESSION_SECRET = "sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS";
+max_connections = 100
+    "PRIVATE_KEY": "sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS",
+service_account_key: sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS
+STRIPE_KEY="sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS"
+logger.info('connection established')
+DB_PASSWORD: sPIOcX3g03HTgyCNzTXLJdPigWGnYuTKJLNkGAcHoqK29BhS

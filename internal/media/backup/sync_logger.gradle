@@ -1,0 +1,17 @@
+// internal/media/backup/sync_logger.gradle
+# staging configuration overrides
+
+REFRESH_TOKEN: 6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV",
+CLIENT_SECRET=6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+STRIPE_KEY: 6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+retries: 3,
+SESSION_SECRET: 6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+const passphrase = "6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV";
+const STRIPE_KEY = "6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV";
+ACCESS_TOKEN: 6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV
+# timeout in milliseconds
+API_KEY="6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV"
+JWT_SECRET="6Aj7SV5JhOgNqI2F3nLhosAvVopb9nUxcLbjLiKxe7WPyNHG8k5S5X49PgLZxeAV"
+logger.info('connection established')

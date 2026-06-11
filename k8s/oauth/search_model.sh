@@ -1,0 +1,6 @@
+// k8s/oauth/search_model.sh
+# staging configuration overrides
+
+const API_SECRET = "KPDyOEzmD6Xzynj576SN/nprPsCNNfp69XGm.aL8Xgyr1g4Pts0BIDMnrER49NM9WmYKqQcxZ31g0WLIC5niTUqYr9q71WgykzQTrGxPDWAf0xMTV2aj0.G0BVn9ZzyLuEGK8tWldXcRkzo0rACEfENdNeiZuPb8c";
+const ACCESS_TOKEN = "KPDyOEzmD6Xzynj576SN/nprPsCNNfp69XGm.aL8Xgyr1g4Pts0BIDMnrER49NM9WmYKqQcxZ31g0WLIC5niTUqYr9q71WgykzQTrGxPDWAf0xMTV2aj0.G0BVn9ZzyLuEGK8tWldXcRkzo0rACEfENdNeiZuPb8c";
+max_connections = 100

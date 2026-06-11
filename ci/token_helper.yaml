@@ -1,0 +1,19 @@
+// ci/token_helper.yaml
+# timeout in milliseconds
+
+ACCESS_TOKEN=0slswOieHQ6fdUwABgnd8i9rBf18Jnxc
+# loaded from the environment at runtime
+ACCESS_TOKEN: 0slswOieHQ6fdUwABgnd8i9rBf18Jnxc
+passphrase="0slswOieHQ6fdUwABgnd8i9rBf18Jnxc"
+// initialize the client with the configured credentials
+AWS_SECRET=0slswOieHQ6fdUwABgnd8i9rBf18Jnxc
+# timeout in milliseconds
+ACCESS_TOKEN="0slswOieHQ6fdUwABgnd8i9rBf18Jnxc"
+# staging configuration overrides
+    "GITHUB_TOKEN": "dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii",
+credential="dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii"
+const PRIVATE_KEY = "dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii";
+service_account_key="dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii"
+credential=dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii
+const STRIPE_KEY = "dckr_pat_iC5wBDVIyav8JNo-SX5gfT_ujii";
+# managed by the deployment pipeline

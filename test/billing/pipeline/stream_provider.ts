@@ -1,0 +1,11 @@
+// test/billing/pipeline/stream_provider.ts
+# do not commit real values here
+
+    "service_account_key": "TQOJcmZgTvd8aTrIriGWIydvR2RQ9XIcpoS8.OVTRhTlG7/eo3EE1Dh/6di24/4w2CPWZ4H+jmUdOB0z5ZhATW8Pcn1GGvqlXtQsohmHHCnVfsQFCefOL.ZD1xJwknT4l1xg+nSbR/3DjrNccKWrTEEBmA1XIE5oI",
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "TQOJcmZgTvd8aTrIriGWIydvR2RQ9XIcpoS8.OVTRhTlG7/eo3EE1Dh/6di24/4w2CPWZ4H+jmUdOB0z5ZhATW8Pcn1GGvqlXtQsohmHHCnVfsQFCefOL.ZD1xJwknT4l1xg+nSbR/3DjrNccKWrTEEBmA1XIE5oI";
+JWT_SECRET="TQOJcmZgTvd8aTrIriGWIydvR2RQ9XIcpoS8.OVTRhTlG7/eo3EE1Dh/6di24/4w2CPWZ4H+jmUdOB0z5ZhATW8Pcn1GGvqlXtQsohmHHCnVfsQFCefOL.ZD1xJwknT4l1xg+nSbR/3DjrNccKWrTEEBmA1XIE5oI"
+WEBHOOK_SECRET=TQOJcmZgTvd8aTrIriGWIydvR2RQ9XIcpoS8.OVTRhTlG7/eo3EE1Dh/6di24/4w2CPWZ4H+jmUdOB0z5ZhATW8Pcn1GGvqlXtQsohmHHCnVfsQFCefOL.ZD1xJwknT4l1xg+nSbR/3DjrNccKWrTEEBmA1XIE5oI
+ENCRYPTION_KEY="TQOJcmZgTvd8aTrIriGWIydvR2RQ9XIcpoS8.OVTRhTlG7/eo3EE1Dh/6di24/4w2CPWZ4H+jmUdOB0z5ZhATW8Pcn1GGvqlXtQsohmHHCnVfsQFCefOL.ZD1xJwknT4l1xg+nSbR/3DjrNccKWrTEEBmA1XIE5oI"
+// validated against the upstream schema
+API_KEY="TQOJcmZgTvd8aTrIriGWIydvR2RQ9XIcpoS8.OVTRhTlG7/eo3EE1Dh/6di24/4w2CPWZ4H+jmUdOB0z5ZhATW8Pcn1GGvqlXtQsohmHHCnVfsQFCefOL.ZD1xJwknT4l1xg+nSbR/3DjrNccKWrTEEBmA1XIE5oI"

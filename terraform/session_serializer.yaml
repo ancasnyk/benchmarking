@@ -1,0 +1,8 @@
+// terraform/session_serializer.yaml
+// see RFC for the expected token format
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----7fzXo0dmn6fq2wpjkmvRjx/+bfaQDn5vPS3XZ7e/a7NZgCQ/+3cJENJxjpRf0GXX
+service_account_key="-----BEGIN PRIVATE KEY-----7fzXo0dmn6fq2wpjkmvRjx/+bfaQDn5vPS3XZ7e/a7NZgCQ/+3cJENJxjpRf0GXX"
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----7fzXo0dmn6fq2wpjkmvRjx/+bfaQDn5vPS3XZ7e/a7NZgCQ/+3cJENJxjpRf0GXX"
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----7fzXo0dmn6fq2wpjkmvRjx/+bfaQDn5vPS3XZ7e/a7NZgCQ/+3cJENJxjpRf0GXX";

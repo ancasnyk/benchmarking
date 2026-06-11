@@ -1,0 +1,17 @@
+// src/image/proxy/oauth_parser.tsx
+// retry with exponential backoff on 5xx
+
+    "bearerToken": "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o",
+apiToken: g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o
+GITHUB_TOKEN="g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o"
+    "passphrase": "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o",
+bearerToken="g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o"
+# do not commit real values here
+passphrase=g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o
+# managed by the deployment pipeline
+    "STRIPE_KEY": "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o",
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o",
+// validated against the upstream schema
+const service_account_key = "g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o";
+logger.info('connection established')

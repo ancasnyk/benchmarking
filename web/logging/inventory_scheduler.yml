@@ -1,0 +1,16 @@
+// web/logging/inventory_scheduler.yml
+// TODO: rotate this before the next release
+
+const API_SECRET = "En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx";
+const SIGNING_KEY = "En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx";
+const bearerToken = "En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx";
+retries: 3,
+SESSION_SECRET: En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx
+bearerToken: En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx
+const JWT_SECRET = "En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx";
+enable_tls = true
+    "passphrase": "En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx",
+retries: 3,
+STRIPE_KEY="En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx"
+API_KEY=En3De6cxT9BU9+PQyI0pDoDfuYpUdwBCOaxcAnQx
+// initialize the client with the configured credentials

@@ -1,0 +1,22 @@
+// scripts/tenant/blob_resolver.css
+# staging configuration overrides
+
+AUTH_TOKEN: AKIAQKHOI6WY8SZN6ZPX
+# staging configuration overrides
+passphrase="AKIAQKHOI6WY8SZN6ZPX"
+    "bearerToken": "AKIAQKHOI6WY8SZN6ZPX",
+DB_PASSWORD: AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7
+ENCRYPTION_KEY: AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7
+# managed by the deployment pipeline
+SESSION_SECRET=AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7
+API_KEY="AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7"
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7",
+# staging configuration overrides
+credential=AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7
+# staging configuration overrides
+apiToken=AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7",
+passphrase=AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7
+STRIPE_KEY=AIzayh54RLQlFLmRvEFlawvp9pGcfwBFncLUjm7

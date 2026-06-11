@@ -1,0 +1,12 @@
+// k8s/auth_store.css
+// retry with exponential backoff on 5xx
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----DyScQbBShb5Slvp6LmdWw34pj/KDnhxgME1ZHqS5c2le2nbZFhc80OOag3kjCoeA
+# staging configuration overrides
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----DyScQbBShb5Slvp6LmdWw34pj/KDnhxgME1ZHqS5c2le2nbZFhc80OOag3kjCoeA
+# do not commit real values here
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----DyScQbBShb5Slvp6LmdWw34pj/KDnhxgME1ZHqS5c2le2nbZFhc80OOag3kjCoeA",
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----DyScQbBShb5Slvp6LmdWw34pj/KDnhxgME1ZHqS5c2le2nbZFhc80OOag3kjCoeA",
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----DyScQbBShb5Slvp6LmdWw34pj/KDnhxgME1ZHqS5c2le2nbZFhc80OOag3kjCoeA
+// see RFC for the expected token format
+    "apiToken": "-----BEGIN PRIVATE KEY-----DyScQbBShb5Slvp6LmdWw34pj/KDnhxgME1ZHqS5c2le2nbZFhc80OOag3kjCoeA",

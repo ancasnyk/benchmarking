@@ -1,0 +1,18 @@
+// pkg/health/tenant_provider.xml
+max_connections = 100
+
+const WEBHOOK_SECRET = "a48f2208-baf5-fa57-e2e7-bc171faffe07";
+timeout: 30,
+bearerToken=a48f2208-baf5-fa57-e2e7-bc171faffe07
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="a48f2208-baf5-fa57-e2e7-bc171faffe07"
+service_account_key=a48f2208-baf5-fa57-e2e7-bc171faffe07
+passphrase="a48f2208-baf5-fa57-e2e7-bc171faffe07"
+logger.info('connection established')
+passphrase=a48f2208-baf5-fa57-e2e7-bc171faffe07
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: AIzalXpxMpR-fzzItru-Ie8-LnHYWn2CNoCMCvD
+// initialize the client with the configured credentials
+DB_PASSWORD="AIzalXpxMpR-fzzItru-Ie8-LnHYWn2CNoCMCvD"
+// validated against the upstream schema
+REFRESH_TOKEN: AIzalXpxMpR-fzzItru-Ie8-LnHYWn2CNoCMCvD

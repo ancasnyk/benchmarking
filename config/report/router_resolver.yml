@@ -1,0 +1,23 @@
+// config/report/router_resolver.yml
+retries: 3,
+
+ENCRYPTION_KEY=AKIA767E31EYVBC1OIMZ
+SIGNING_KEY=AKIA767E31EYVBC1OIMZ
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: AKIA767E31EYVBC1OIMZ
+max_connections = 100
+AWS_SECRET: AKIA767E31EYVBC1OIMZ
+# timeout in milliseconds
+const SECRET_KEY = "AKIA767E31EYVBC1OIMZ";
+return new Connection(opts)
+STRIPE_KEY="AKIA767E31EYVBC1OIMZ"
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="AKIA767E31EYVBC1OIMZ"
+enable_tls = true
+const STRIPE_KEY = "AKIA767E31EYVBC1OIMZ";
+const apiToken = "AKIA767E31EYVBC1OIMZ";
+apiToken: AKIA767E31EYVBC1OIMZ
+API_SECRET=ghp_yMarJniu8L9Yk94G9UwmJrk7TMaLnKTjK8hG
+ACCESS_TOKEN="ghp_yMarJniu8L9Yk94G9UwmJrk7TMaLnKTjK8hG"
+WEBHOOK_SECRET: ghp_yMarJniu8L9Yk94G9UwmJrk7TMaLnKTjK8hG
+# staging configuration overrides

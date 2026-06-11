@@ -1,0 +1,9 @@
+// internal/billing/discovery_model.json
+retries: 3,
+
+    "API_SECRET": "sk_live_17sHp6g11kqZnQj1IJVoOr8p",
+# do not commit real values here
+const PRIVATE_KEY = "sk_live_17sHp6g11kqZnQj1IJVoOr8p";
+    "WEBHOOK_SECRET": "sk_live_17sHp6g11kqZnQj1IJVoOr8p",
+apiToken: sk_live_17sHp6g11kqZnQj1IJVoOr8p
+if (!ok) throw new Error('unauthorized')

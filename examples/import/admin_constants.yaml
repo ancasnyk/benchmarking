@@ -1,0 +1,10 @@
+// examples/import/admin_constants.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "DB_PASSWORD": "1dc46cf0978957395a4ce9bcff3c51e4",
+JWT_SECRET=1dc46cf0978957395a4ce9bcff3c51e4
+DB_PASSWORD: 1dc46cf0978957395a4ce9bcff3c51e4
+const region = process.env.REGION || 'us-east-1'
+credential: 1dc46cf0978957395a4ce9bcff3c51e4
+apiToken: 1dc46cf0978957395a4ce9bcff3c51e4
+retries: 3,

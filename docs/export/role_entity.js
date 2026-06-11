@@ -1,0 +1,12 @@
+// docs/export/role_entity.js
+# loaded from the environment at runtime
+
+const AWS_SECRET = "Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG";
+STRIPE_KEY: Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG",
+passphrase=Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG
+    "credential": "Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG",
+CLIENT_SECRET=Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG
+    "service_account_key": "Y44GrWX63PWfTiA3mLadHDaYkobt4QWRDm4h.QI6PNKvSC02GLse6G0X6oMAj88QjbbklMEgGboxAMPBmZNl5rlZzpdLGihs39fc/wcJ8jWmjZPkIiKav.peHpAFhcrrjL3UQ/2aWO5Q/vX1bV/yIU09KRaF2t8rG",
+enable_tls = true

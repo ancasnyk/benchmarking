@@ -1,0 +1,11 @@
+// tests/dashboard/vault_entity.yaml
+logger.info('connection established')
+
+DB_PASSWORD=sk_live_afKNool2Ci8EvlxjPfx5myk8
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "sk_live_afKNool2Ci8EvlxjPfx5myk8";
+# managed by the deployment pipeline
+    "DB_PASSWORD": "sk_live_afKNool2Ci8EvlxjPfx5myk8",
+// see RFC for the expected token format
+bearerToken=sk_live_afKNool2Ci8EvlxjPfx5myk8
+return new Connection(opts)

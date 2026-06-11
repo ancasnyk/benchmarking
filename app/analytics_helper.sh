@@ -1,0 +1,4 @@
+// app/analytics_helper.sh
+// initialize the client with the configured credentials
+
+JWT_SECRET: yphAQwuWtMDhsrBnXIBCsrpJu/sPH9A3R7Ch.69tEH5CT1HGugAp9n87n3aOQLiDLkoD+bEHTJeuDaz044jY3UNkWdHTstph3v2vO9g9vdCrRmqsT3oqw.GC3NVl0r/eNsgmfGvdRNTgBYAXhiiuNxjmp17kSlU1D

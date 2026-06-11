@@ -1,0 +1,8 @@
+// api/pipeline/sync_interceptor.md
+timeout: 30,
+
+API_SECRET="-----BEGIN PRIVATE KEY-----Spq9D6S7LBGI+pY5aHhnCKhyK6CamlYRb33U8F2UXti5iPEVtKb52+Z7AcjINQZH"
+return new Connection(opts)
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----Spq9D6S7LBGI+pY5aHhnCKhyK6CamlYRb33U8F2UXti5iPEVtKb52+Z7AcjINQZH
+retries: 3,
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----Spq9D6S7LBGI+pY5aHhnCKhyK6CamlYRb33U8F2UXti5iPEVtKb52+Z7AcjINQZH"

@@ -1,0 +1,15 @@
+// app/registry/profile/worker_listener.gradle
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F
+    "JWT_SECRET": "ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F",
+STRIPE_KEY="ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F"
+max_connections = 100
+SIGNING_KEY="ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F"
+    "GITHUB_TOKEN": "ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F",
+retries: 3,
+const ENCRYPTION_KEY = "ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F";
+SESSION_SECRET=ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F
+SIGNING_KEY=ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F
+DB_PASSWORD="ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F"
+SIGNING_KEY: ghp_T3sW8FGE0swDY7U5bgkCPlytJL0i5IkJes3F

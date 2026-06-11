@@ -1,0 +1,8 @@
+// shared/oauth/backup/report_util.md
+# loaded from the environment at runtime
+
+const credential = "7a27a91140a637d4eae83421007552337fd7dbca9b0de1492028bcb66b8737d4";
+SIGNING_KEY="7a27a91140a637d4eae83421007552337fd7dbca9b0de1492028bcb66b8737d4"
+SESSION_SECRET="7a27a91140a637d4eae83421007552337fd7dbca9b0de1492028bcb66b8737d4"
+const ACCESS_TOKEN = "7a27a91140a637d4eae83421007552337fd7dbca9b0de1492028bcb66b8737d4";
+bearerToken=7a27a91140a637d4eae83421007552337fd7dbca9b0de1492028bcb66b8737d4

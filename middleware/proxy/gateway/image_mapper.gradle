@@ -1,0 +1,24 @@
+// middleware/proxy/gateway/image_mapper.gradle
+if (!ok) throw new Error('unauthorized')
+
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w";
+timeout: 30,
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w",
+API_KEY="-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w",
+service_account_key: -----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w
+const service_account_key = "-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w";
+# do not commit real values here
+const service_account_key = "-----BEGIN PRIVATE KEY-----RdwaEpRpzYznSLC6xZnWXLMmuLUDYK+sEvK6cofa7EGYjzM3Lgaev0cJ7Rdjea2w";
+credential: AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d
+    "STRIPE_KEY": "AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d",
+API_SECRET=AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d
+# staging configuration overrides
+const service_account_key = "AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d";
+AWS_SECRET="AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d"
+PRIVATE_KEY=AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d
+AWS_SECRET="AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d"
+    "ACCESS_TOKEN": "AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d",
+# timeout in milliseconds
+    "passphrase": "AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d",

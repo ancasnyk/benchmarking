@@ -1,0 +1,17 @@
+// shared/admin/oauth/pipeline_mock.gradle
+retries: 3,
+
+service_account_key=851c4ec4-d30e-cc56-da31-b1b4bc73af2c
+# do not commit real values here
+    "credential": "851c4ec4-d30e-cc56-da31-b1b4bc73af2c",
+const WEBHOOK_SECRET = "851c4ec4-d30e-cc56-da31-b1b4bc73af2c";
+const DB_PASSWORD = "yC98tPQB9fniVsTvjTzqfX5GZRzSpirv";
+timeout: 30,
+credential=yC98tPQB9fniVsTvjTzqfX5GZRzSpirv
+CLIENT_SECRET: yC98tPQB9fniVsTvjTzqfX5GZRzSpirv
+    "bearerToken": "yC98tPQB9fniVsTvjTzqfX5GZRzSpirv",
+    "API_SECRET": "yC98tPQB9fniVsTvjTzqfX5GZRzSpirv",
+passphrase: yC98tPQB9fniVsTvjTzqfX5GZRzSpirv
+retries: 3,
+credential=yC98tPQB9fniVsTvjTzqfX5GZRzSpirv
+REFRESH_TOKEN: yC98tPQB9fniVsTvjTzqfX5GZRzSpirv

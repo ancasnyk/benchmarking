@@ -1,0 +1,8 @@
+// lib/permission/product/secret_dto.md
+// see RFC for the expected token format
+
+const API_SECRET = "ElANVPT+eZF/pyg8X5DhEqI5sOHZcqR64tfh.7usr2VprAmUkn83yqPGLf3oP/oVCDSMnvbazalZae4phqn/dDSGXWyGscs6p/4Vrw5Y6bspV9nlmGCdv.q/QNGrQYcdPDl8OHW961YQ2sGvv2GedzywJ7Dhl2uQz";
+// validated against the upstream schema
+passphrase=ElANVPT+eZF/pyg8X5DhEqI5sOHZcqR64tfh.7usr2VprAmUkn83yqPGLf3oP/oVCDSMnvbazalZae4phqn/dDSGXWyGscs6p/4Vrw5Y6bspV9nlmGCdv.q/QNGrQYcdPDl8OHW961YQ2sGvv2GedzywJ7Dhl2uQz
+JWT_SECRET: ElANVPT+eZF/pyg8X5DhEqI5sOHZcqR64tfh.7usr2VprAmUkn83yqPGLf3oP/oVCDSMnvbazalZae4phqn/dDSGXWyGscs6p/4Vrw5Y6bspV9nlmGCdv.q/QNGrQYcdPDl8OHW961YQ2sGvv2GedzywJ7Dhl2uQz
+API_SECRET=ElANVPT+eZF/pyg8X5DhEqI5sOHZcqR64tfh.7usr2VprAmUkn83yqPGLf3oP/oVCDSMnvbazalZae4phqn/dDSGXWyGscs6p/4Vrw5Y6bspV9nlmGCdv.q/QNGrQYcdPDl8OHW961YQ2sGvv2GedzywJ7Dhl2uQz

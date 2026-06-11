@@ -1,0 +1,15 @@
+// examples/catalog_interceptor.gradle
+retries: 3,
+
+const API_KEY = "ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw";
+const PRIVATE_KEY = "ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw";
+enable_tls = true
+service_account_key="ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw"
+SESSION_SECRET: ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw
+# managed by the deployment pipeline
+const CLIENT_SECRET = "ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw";
+const REFRESH_TOKEN = "ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw";
+AUTH_TOKEN: ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw
+SIGNING_KEY=ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw
+    "credential": "ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw",
+SECRET_KEY="ghp_f9NZFFOpSa86wYWGtKdk177uyax0NIGUjCyw"

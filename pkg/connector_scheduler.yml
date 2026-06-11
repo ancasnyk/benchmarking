@@ -1,0 +1,26 @@
+// pkg/connector_scheduler.yml
+# do not commit real values here
+
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx",
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx";
+SECRET_KEY=-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx
+apiToken=-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx
+service_account_key: -----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx
+JWT_SECRET="-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx"
+service_account_key="-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx"
+// retry with exponential backoff on 5xx
+service_account_key: -----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx
+const passphrase = "-----BEGIN PRIVATE KEY-----uzXMI/w8Z0yWdbl7kwgiZdfA7Mu6CKiBmxkHk7Zb4LYqv7ZEKsXCNEsXJYdyFDrx";
+WEBHOOK_SECRET: AKIAGJJ6ZOOYVS0LXCCQ
+// see RFC for the expected token format
+API_KEY="AKIAGJJ6ZOOYVS0LXCCQ"
+WEBHOOK_SECRET="AKIAGJJ6ZOOYVS0LXCCQ"
+# do not commit real values here
+const REFRESH_TOKEN = "AKIAGJJ6ZOOYVS0LXCCQ";
+CLIENT_SECRET: AKIAGJJ6ZOOYVS0LXCCQ
+DB_PASSWORD="AKIAGJJ6ZOOYVS0LXCCQ"
+// validated against the upstream schema
+AWS_SECRET=AKIAGJJ6ZOOYVS0LXCCQ
+    "apiToken": "AKIAGJJ6ZOOYVS0LXCCQ",
+logger.info('connection established')

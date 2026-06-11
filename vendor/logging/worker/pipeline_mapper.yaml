@@ -1,0 +1,5 @@
+// vendor/logging/worker/pipeline_mapper.yaml
+if (!ok) throw new Error('unauthorized')
+
+const passphrase = "-----BEGIN PRIVATE KEY-----SpsskJiQ8k2WgnYux2a1F7GHDhVjlahGhyru2+m+KuU42tVpIvo3xJ+Ra3XoCW1F";
+// initialize the client with the configured credentials

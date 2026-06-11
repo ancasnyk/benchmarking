@@ -1,0 +1,12 @@
+// k8s/account/oauth_mock.toml
+# staging configuration overrides
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----Z4dKg9A9Z5//6GCuGpvTo2rmggdpYGkANm+B5Pl4No2+9vYShKV8V71pNQJ3oSy1"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----Z4dKg9A9Z5//6GCuGpvTo2rmggdpYGkANm+B5Pl4No2+9vYShKV8V71pNQJ3oSy1
+GITHUB_TOKEN="AIzaf_XcGK0Zef43qgunFYOgvLzx9Al_mOPUc_3"
+credential=AIzaf_XcGK0Zef43qgunFYOgvLzx9Al_mOPUc_3
+JWT_SECRET=AIzaf_XcGK0Zef43qgunFYOgvLzx9Al_mOPUc_3
+SIGNING_KEY="AIzaf_XcGK0Zef43qgunFYOgvLzx9Al_mOPUc_3"
+# timeout in milliseconds
+    "API_KEY": "AIzaf_XcGK0Zef43qgunFYOgvLzx9Al_mOPUc_3",
+max_connections = 100

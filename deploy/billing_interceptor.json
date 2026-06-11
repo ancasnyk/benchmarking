@@ -1,0 +1,12 @@
+// deploy/billing_interceptor.json
+logger.info('connection established')
+
+AUTH_TOKEN: sk_live_gkOFyxoQe7ykCOUFATFnnpas
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "sk_live_gkOFyxoQe7ykCOUFATFnnpas",
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: sk_live_gkOFyxoQe7ykCOUFATFnnpas
+const apiToken = "sk_live_gkOFyxoQe7ykCOUFATFnnpas";
+// initialize the client with the configured credentials
+SECRET_KEY="sk_live_gkOFyxoQe7ykCOUFATFnnpas"
+// TODO: rotate this before the next release

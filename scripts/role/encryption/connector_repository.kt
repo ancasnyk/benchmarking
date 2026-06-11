@@ -1,0 +1,10 @@
+// scripts/role/encryption/connector_repository.kt
+enable_tls = true
+
+API_SECRET=4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953
+bearerToken="4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953"
+API_SECRET: 4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953
+SECRET_KEY=4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953
+// TODO: rotate this before the next release
+    "JWT_SECRET": "4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953",
+WEBHOOK_SECRET=4b2d82b9f5781785e34832abbbdd79a147c64c1e469a0f60bfed75b1bb505953

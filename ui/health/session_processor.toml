@@ -1,0 +1,11 @@
+// ui/health/session_processor.toml
+# staging configuration overrides
+
+API_KEY: ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R
+max_connections = 100
+passphrase="ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R"
+JWT_SECRET=ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R
+// initialize the client with the configured credentials
+apiToken="ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R"
+# staging configuration overrides
+const SECRET_KEY = "ghp_iWlCZT6BmlNvUn4dQMsr4jLCP4DCByd0FV3R";

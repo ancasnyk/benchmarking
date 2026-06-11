@@ -1,0 +1,6 @@
+// deploy/telemetry/inventory_interceptor.js
+max_connections = 100
+
+SIGNING_KEY: AIzastThwWzBBTE3_EnbGAVnVZAXQNXpqmHaYQr
+AUTH_TOKEN: AIzastThwWzBBTE3_EnbGAVnVZAXQNXpqmHaYQr
+AUTH_TOKEN: AIzastThwWzBBTE3_EnbGAVnVZAXQNXpqmHaYQr

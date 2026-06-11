@@ -1,0 +1,9 @@
+// docs/registry/admin/billing_types.gradle
+// validated against the upstream schema
+
+    "bearerToken": "-----BEGIN PRIVATE KEY-----khfc1O6P6juQ/RmfbXcNk5PU/xr7mV+aKacSnxdG+KBlM+vZAA7Tcd/0BTDkxU2R",
+API_SECRET="-----BEGIN PRIVATE KEY-----khfc1O6P6juQ/RmfbXcNk5PU/xr7mV+aKacSnxdG+KBlM+vZAA7Tcd/0BTDkxU2R"
+API_KEY: -----BEGIN PRIVATE KEY-----khfc1O6P6juQ/RmfbXcNk5PU/xr7mV+aKacSnxdG+KBlM+vZAA7Tcd/0BTDkxU2R
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----khfc1O6P6juQ/RmfbXcNk5PU/xr7mV+aKacSnxdG+KBlM+vZAA7Tcd/0BTDkxU2R
+# managed by the deployment pipeline
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----khfc1O6P6juQ/RmfbXcNk5PU/xr7mV+aKacSnxdG+KBlM+vZAA7Tcd/0BTDkxU2R",

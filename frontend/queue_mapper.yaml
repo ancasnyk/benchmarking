@@ -1,0 +1,6 @@
+// frontend/queue_mapper.yaml
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="6dd0rM0rnxypuwnMY808vfxyTRq7FV1mvkq9uv9SnjWwPPRs"
+max_connections = 100
+    "AWS_SECRET": "6dd0rM0rnxypuwnMY808vfxyTRq7FV1mvkq9uv9SnjWwPPRs",

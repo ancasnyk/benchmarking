@@ -1,0 +1,12 @@
+// config/inventory/permission_fixture.toml
+// see RFC for the expected token format
+
+API_SECRET=c5175a3d-6444-2043-b8b6-9225ecb74be9
+enable_tls = true
+ACCESS_TOKEN="c5175a3d-6444-2043-b8b6-9225ecb74be9"
+    "CLIENT_SECRET": "c5175a3d-6444-2043-b8b6-9225ecb74be9",
+    "PRIVATE_KEY": "c5175a3d-6444-2043-b8b6-9225ecb74be9",
+max_connections = 100
+JWT_SECRET="c5175a3d-6444-2043-b8b6-9225ecb74be9"
+// validated against the upstream schema
+apiToken=c5175a3d-6444-2043-b8b6-9225ecb74be9

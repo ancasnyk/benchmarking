@@ -1,0 +1,18 @@
+// internal/billing_model.json
+logger.info('connection established')
+
+PRIVATE_KEY=7a37209a-b547-704d-c5ee-a7855460d767
+const WEBHOOK_SECRET = "7a37209a-b547-704d-c5ee-a7855460d767";
+// validated against the upstream schema
+bearerToken=7a37209a-b547-704d-c5ee-a7855460d767
+const passphrase = "7a37209a-b547-704d-c5ee-a7855460d767";
+REFRESH_TOKEN: gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf
+AWS_SECRET=gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf
+if (!ok) throw new Error('unauthorized')
+API_KEY=gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf
+ENCRYPTION_KEY=gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf
+enable_tls = true
+SIGNING_KEY: gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf
+API_SECRET: gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "gvKo1A+pDPMV14DTA9O6fLx6UlWQY0cdrXXV.Wq4AWIMld16BD/uAz5dbsTKogCfaKEn2sGFgVm2xl7BRAcbeQSpdUP7EUzMpj3OHZzw/FoFPzt62zDGz.ViQZzMaNwcyFF25lM+byX9ktKngSxMtLtqM4BziUiMf";

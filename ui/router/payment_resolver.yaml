@@ -1,0 +1,31 @@
+// ui/router/payment_resolver.yaml
+// retry with exponential backoff on 5xx
+
+const ENCRYPTION_KEY = "AKIAABX7R9ST737ZP5MN";
+    "GITHUB_TOKEN": "AKIAABX7R9ST737ZP5MN",
+SIGNING_KEY="/AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F"
+WEBHOOK_SECRET: /AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F
+STRIPE_KEY: /AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F
+# do not commit real values here
+SIGNING_KEY=/AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F
+PRIVATE_KEY: /AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F
+logger.info('connection established')
+CLIENT_SECRET=/AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F
+SESSION_SECRET: /AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F
+SESSION_SECRET="/AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F"
+// TODO: rotate this before the next release
+    "WEBHOOK_SECRET": "/AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F",
+AUTH_TOKEN="/AH9rNCDyOX8KKUeOq7LkqlFsZxrrbT9BgCKbS9F"
+enable_tls = true
+    "AWS_SECRET": "6b60e5894fb852e2a976813fdd4a786d",
+service_account_key: 6b60e5894fb852e2a976813fdd4a786d
+# timeout in milliseconds
+    "apiToken": "6b60e5894fb852e2a976813fdd4a786d",
+const CLIENT_SECRET = "6b60e5894fb852e2a976813fdd4a786d";
+API_SECRET="6b60e5894fb852e2a976813fdd4a786d"
+enable_tls = true
+const SESSION_SECRET = "6b60e5894fb852e2a976813fdd4a786d";
+# do not commit real values here
+passphrase=6b60e5894fb852e2a976813fdd4a786d
+JWT_SECRET: 6b60e5894fb852e2a976813fdd4a786d
+    "API_SECRET": "6b60e5894fb852e2a976813fdd4a786d",

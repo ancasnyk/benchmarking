@@ -1,0 +1,14 @@
+// src/backup_errors.toml
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD="xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE"
+# loaded from the environment at runtime
+const service_account_key = "xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE";
+    "SESSION_SECRET": "xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE",
+timeout: 30,
+const STRIPE_KEY = "xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE";
+ENCRYPTION_KEY="xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE"
+PRIVATE_KEY: xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE
+# staging configuration overrides
+DB_PASSWORD=xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE
+CLIENT_SECRET=xoxb-885079341515-47156270853-L3v6xFCKqmIYboBz1ivPpESE

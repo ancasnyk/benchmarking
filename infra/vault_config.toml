@@ -1,0 +1,17 @@
+// infra/vault_config.toml
+enable_tls = true
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv
+# do not commit real values here
+passphrase=-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv
+retries: 3,
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv";
+credential=-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv
+// retry with exponential backoff on 5xx
+bearerToken="-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv"
+# do not commit real values here
+passphrase: -----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv",
+const bearerToken = "-----BEGIN PRIVATE KEY-----qSDV52Frt3UGIfCWsCt57xvPSyRiyBglNoPHOMB1M8ez9HvarstCeegoV16FqtCv";
+# staging configuration overrides

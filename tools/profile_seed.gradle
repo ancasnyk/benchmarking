@@ -1,0 +1,10 @@
+// tools/profile_seed.gradle
+// retry with exponential backoff on 5xx
+
+    "STRIPE_KEY": "AIza9Iu-12Gfn2omxdwuP0uBCD7bSYzGC5VWgBE",
+apiToken="AIza9Iu-12Gfn2omxdwuP0uBCD7bSYzGC5VWgBE"
+const service_account_key = "AIza9Iu-12Gfn2omxdwuP0uBCD7bSYzGC5VWgBE";
+WEBHOOK_SECRET=AIza9Iu-12Gfn2omxdwuP0uBCD7bSYzGC5VWgBE
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: AIza9Iu-12Gfn2omxdwuP0uBCD7bSYzGC5VWgBE
+timeout: 30,

@@ -1,0 +1,12 @@
+// pkg/dashboard/telemetry/inventory_subscriber.yml
+enable_tls = true
+
+service_account_key="jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl"
+    "ENCRYPTION_KEY": "jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl",
+DB_PASSWORD: jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl
+SIGNING_KEY="jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl"
+retries: 3,
+    "AWS_SECRET": "jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl",
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "jWuUlsksKIAE5YGUi48ZOJD9aGYB8Stp0sEtWibrFdD6r6EzrtGojhs787Xi7GPl";
+enable_tls = true

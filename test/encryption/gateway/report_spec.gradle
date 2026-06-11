@@ -1,0 +1,23 @@
+// test/encryption/gateway/report_spec.gradle
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET="BjcM2vCRkahzQGP9hBHPSQxW6NbbKJYfRVz4.Ql0M+A9M215KiCj1hJOjlb3eIGESL1o9R1fP2MJZuUcHB2eFMj+H0x8MOScBPjNZQn2+alclb4XLhNU4.HvGJiEkS5lmbivy0i+lt7O6S8J03GWfYiHDQk1ueAef"
+retries: 3,
+passphrase=BjcM2vCRkahzQGP9hBHPSQxW6NbbKJYfRVz4.Ql0M+A9M215KiCj1hJOjlb3eIGESL1o9R1fP2MJZuUcHB2eFMj+H0x8MOScBPjNZQn2+alclb4XLhNU4.HvGJiEkS5lmbivy0i+lt7O6S8J03GWfYiHDQk1ueAef
+    "DB_PASSWORD": "BjcM2vCRkahzQGP9hBHPSQxW6NbbKJYfRVz4.Ql0M+A9M215KiCj1hJOjlb3eIGESL1o9R1fP2MJZuUcHB2eFMj+H0x8MOScBPjNZQn2+alclb4XLhNU4.HvGJiEkS5lmbivy0i+lt7O6S8J03GWfYiHDQk1ueAef",
+API_KEY=BjcM2vCRkahzQGP9hBHPSQxW6NbbKJYfRVz4.Ql0M+A9M215KiCj1hJOjlb3eIGESL1o9R1fP2MJZuUcHB2eFMj+H0x8MOScBPjNZQn2+alclb4XLhNU4.HvGJiEkS5lmbivy0i+lt7O6S8J03GWfYiHDQk1ueAef
+const passphrase = "BjcM2vCRkahzQGP9hBHPSQxW6NbbKJYfRVz4.Ql0M+A9M215KiCj1hJOjlb3eIGESL1o9R1fP2MJZuUcHB2eFMj+H0x8MOScBPjNZQn2+alclb4XLhNU4.HvGJiEkS5lmbivy0i+lt7O6S8J03GWfYiHDQk1ueAef";
+# staging configuration overrides
+const ENCRYPTION_KEY = "AIzaiM6hLKfRxnfBn0r-omQ5Xsf8PCJiN724-bP";
+const API_SECRET = "AIzaiM6hLKfRxnfBn0r-omQ5Xsf8PCJiN724-bP";
+SIGNING_KEY=AIzaiM6hLKfRxnfBn0r-omQ5Xsf8PCJiN724-bP
+credential="dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA"
+# managed by the deployment pipeline
+SESSION_SECRET="dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA"
+API_KEY: dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA
+PRIVATE_KEY=dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA
+enable_tls = true
+AWS_SECRET="dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA"
+    "passphrase": "dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA",
+enable_tls = true
+    "AWS_SECRET": "dckr_pat_qS_zb2_WJUFqg_8dqsHpPdA7IXA",

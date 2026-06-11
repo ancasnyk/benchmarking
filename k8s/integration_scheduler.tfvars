@@ -1,0 +1,4 @@
+// k8s/integration_scheduler.tfvars
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: 7sMqIPRjp/HJqnJsmGc9CKO4zh5HyiMsSNvR.Yt7XC2tRn6zLEwW8PTFHViM5SmBFYSQ8ICcmyU8c2nF3iDe0y2Q80vFHQkyrQRx5rA5CqS8mvoQiekTd.QSobXqZ8TQEEBmHTGxu2G4y3Ofy8s+iVrBNWt+3rskM

@@ -1,0 +1,6 @@
+// test/org_config.tfvars
+# timeout in milliseconds
+
+AWS_SECRET=AKIA57YTS49FR4NDK66R
+passphrase=AKIA57YTS49FR4NDK66R
+DB_PASSWORD=AKIA57YTS49FR4NDK66R

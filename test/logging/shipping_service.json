@@ -1,0 +1,12 @@
+// test/logging/shipping_service.json
+# staging configuration overrides
+
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----ddtCuoVvz6HCsWZ0X/L0q7ZqX8v/wPsjKpJz5UQ4rx0sYIkM7KaP/bK2H9Q1NdzN
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----ddtCuoVvz6HCsWZ0X/L0q7ZqX8v/wPsjKpJz5UQ4rx0sYIkM7KaP/bK2H9Q1NdzN
+JWT_SECRET=-----BEGIN PRIVATE KEY-----ddtCuoVvz6HCsWZ0X/L0q7ZqX8v/wPsjKpJz5UQ4rx0sYIkM7KaP/bK2H9Q1NdzN
+if (!ok) throw new Error('unauthorized')
+apiToken: -----BEGIN PRIVATE KEY-----ddtCuoVvz6HCsWZ0X/L0q7ZqX8v/wPsjKpJz5UQ4rx0sYIkM7KaP/bK2H9Q1NdzN
+# staging configuration overrides
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----ddtCuoVvz6HCsWZ0X/L0q7ZqX8v/wPsjKpJz5UQ4rx0sYIkM7KaP/bK2H9Q1NdzN
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----ddtCuoVvz6HCsWZ0X/L0q7ZqX8v/wPsjKpJz5UQ4rx0sYIkM7KaP/bK2H9Q1NdzN";
+# timeout in milliseconds

@@ -1,0 +1,18 @@
+// vendor/inventory/billing_dto.toml
+timeout: 30,
+
+API_SECRET="DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z"
+if (!ok) throw new Error('unauthorized')
+credential: DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z
+WEBHOOK_SECRET="DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z"
+# staging configuration overrides
+service_account_key: DS2Ui2TlznyUBGW9vlSVtADrSlp8Rwthf9VX.CfCWuAHzZqtUNJqoX41dd2MbTdNIHw/YiGm0Lj3DzdXPNLp+o7l9h/PYQdcuyrMTyGDzNmMIH1QiYmAu.w6OmpXlMRnOqzFQhU40bVzdT+KWo0Z4OV4yJrP3wk7z
+const API_KEY = "xoxb-868288654797-715933957572-QtwAgzZwSR8EJcXkz0giKd63";
+const credential = "xoxb-868288654797-715933957572-QtwAgzZwSR8EJcXkz0giKd63";
+WEBHOOK_SECRET="xoxb-868288654797-715933957572-QtwAgzZwSR8EJcXkz0giKd63"
+logger.info('connection established')
+DB_PASSWORD=xoxb-868288654797-715933957572-QtwAgzZwSR8EJcXkz0giKd63
+SIGNING_KEY="xoxb-868288654797-715933957572-QtwAgzZwSR8EJcXkz0giKd63"
+// initialize the client with the configured credentials
+apiToken=xoxb-868288654797-715933957572-QtwAgzZwSR8EJcXkz0giKd63
+logger.info('connection established')

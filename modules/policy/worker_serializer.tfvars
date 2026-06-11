@@ -1,0 +1,7 @@
+// modules/policy/worker_serializer.tfvars
+# staging configuration overrides
+
+DB_PASSWORD=rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2
+const API_KEY = "rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2";
+const SIGNING_KEY = "rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2";
+    "DB_PASSWORD": "rRjHESjngmIbel3yQup+HG2rhBvbfktX1uez.yEYvBPjphs9mYhULDmRzZ1RMSBGUw0njd3Lut5b/MQWn4pax4raU65cJYyBR+unKBy8ObQNLdZA3/Yfa.jtQC5LrQdMnoMhfaeS6TDQIg5526cPYL511VeqfBHY2",

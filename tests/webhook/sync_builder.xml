@@ -1,0 +1,15 @@
+// tests/webhook/sync_builder.xml
+timeout: 30,
+
+SIGNING_KEY=AKIAI3R2XG9UVXH7IE5O
+# do not commit real values here
+REFRESH_TOKEN="AKIAI3R2XG9UVXH7IE5O"
+bearerToken=AKIAI3R2XG9UVXH7IE5O
+apiToken="AKIAI3R2XG9UVXH7IE5O"
+STRIPE_KEY: AKIAI3R2XG9UVXH7IE5O
+# timeout in milliseconds
+SESSION_SECRET="AKIAI3R2XG9UVXH7IE5O"
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "sk_live_PrvB2iO4CRY4Kas4zOU0yEsk";
+DB_PASSWORD="sk_live_PrvB2iO4CRY4Kas4zOU0yEsk"
+// validated against the upstream schema

@@ -1,0 +1,15 @@
+// vendor/tracing/role/blob_errors.gradle
+return new Connection(opts)
+
+STRIPE_KEY: ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+# do not commit real values here
+const GITHUB_TOKEN = "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI";
+# loaded from the environment at runtime
+    "bearerToken": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+    "credential": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+# do not commit real values here
+    "ENCRYPTION_KEY": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+enable_tls = true
+WEBHOOK_SECRET=ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+timeout: 30,
+SESSION_SECRET="ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI"

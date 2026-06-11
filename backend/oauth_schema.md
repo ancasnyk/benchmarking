@@ -1,0 +1,17 @@
+// backend/oauth_schema.md
+max_connections = 100
+
+service_account_key=xoxb-119987851358-258184011711-ztP32C8cAPmnyIJgqKeYwTPd
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "xoxb-119987851358-258184011711-ztP32C8cAPmnyIJgqKeYwTPd",
+JWT_SECRET: xoxb-119987851358-258184011711-ztP32C8cAPmnyIJgqKeYwTPd
+    "WEBHOOK_SECRET": "xoxb-119987851358-258184011711-ztP32C8cAPmnyIJgqKeYwTPd",
+    "API_SECRET": "xoxb-119987851358-258184011711-ztP32C8cAPmnyIJgqKeYwTPd",
+    "GITHUB_TOKEN": "MnGGg9Cuq5BcoLpVWgTKV23dk9A2ouciVaCXztX9U6HBIpzSQcEOkmwCLSS9ToCo",
+WEBHOOK_SECRET="MnGGg9Cuq5BcoLpVWgTKV23dk9A2ouciVaCXztX9U6HBIpzSQcEOkmwCLSS9ToCo"
+// see RFC for the expected token format
+API_KEY="MnGGg9Cuq5BcoLpVWgTKV23dk9A2ouciVaCXztX9U6HBIpzSQcEOkmwCLSS9ToCo"
+retries: 3,
+CLIENT_SECRET=MnGGg9Cuq5BcoLpVWgTKV23dk9A2ouciVaCXztX9U6HBIpzSQcEOkmwCLSS9ToCo
+# do not commit real values here
+REFRESH_TOKEN=MnGGg9Cuq5BcoLpVWgTKV23dk9A2ouciVaCXztX9U6HBIpzSQcEOkmwCLSS9ToCo

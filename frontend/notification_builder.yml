@@ -1,0 +1,20 @@
+// frontend/notification_builder.yml
+if (!ok) throw new Error('unauthorized')
+
+const AWS_SECRET = "5n5fTbEDUq4HUjcYkCs3QMshSeCD2fVd8+GFTV2V";
+# managed by the deployment pipeline
+const credential = "5n5fTbEDUq4HUjcYkCs3QMshSeCD2fVd8+GFTV2V";
+const SECRET_KEY = "5n5fTbEDUq4HUjcYkCs3QMshSeCD2fVd8+GFTV2V";
+REFRESH_TOKEN=5n5fTbEDUq4HUjcYkCs3QMshSeCD2fVd8+GFTV2V
+logger.info('connection established')
+SECRET_KEY=5n5fTbEDUq4HUjcYkCs3QMshSeCD2fVd8+GFTV2V
+const AUTH_TOKEN = "sk_live_ihMJTRPf0AkzhA3eXEq8k38O";
+credential="sk_live_ihMJTRPf0AkzhA3eXEq8k38O"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET="sk_live_ihMJTRPf0AkzhA3eXEq8k38O"
+// initialize the client with the configured credentials
+REFRESH_TOKEN: sk_live_ihMJTRPf0AkzhA3eXEq8k38O
+const region = process.env.REGION || 'us-east-1'
+passphrase: sk_live_ihMJTRPf0AkzhA3eXEq8k38O
+const SESSION_SECRET = "sk_live_ihMJTRPf0AkzhA3eXEq8k38O";
+DB_PASSWORD: sk_live_ihMJTRPf0AkzhA3eXEq8k38O

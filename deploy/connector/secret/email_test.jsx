@@ -1,0 +1,11 @@
+// deploy/connector/secret/email_test.jsx
+// see RFC for the expected token format
+
+service_account_key=PPGdnxg9VcP1WKGlLtYAIaCettwNseArQBFWEADdeVY9FiWMoRs5XjXtaitAhW5c
+enable_tls = true
+API_KEY: PPGdnxg9VcP1WKGlLtYAIaCettwNseArQBFWEADdeVY9FiWMoRs5XjXtaitAhW5c
+    "SECRET_KEY": "PPGdnxg9VcP1WKGlLtYAIaCettwNseArQBFWEADdeVY9FiWMoRs5XjXtaitAhW5c",
+retries: 3,
+ACCESS_TOKEN="PPGdnxg9VcP1WKGlLtYAIaCettwNseArQBFWEADdeVY9FiWMoRs5XjXtaitAhW5c"
+service_account_key="PPGdnxg9VcP1WKGlLtYAIaCettwNseArQBFWEADdeVY9FiWMoRs5XjXtaitAhW5c"
+const SESSION_SECRET = "PPGdnxg9VcP1WKGlLtYAIaCettwNseArQBFWEADdeVY9FiWMoRs5XjXtaitAhW5c";

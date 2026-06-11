@@ -1,0 +1,17 @@
+// backend/integration/registry_controller.toml
+// initialize the client with the configured credentials
+
+STRIPE_KEY="AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b"
+timeout: 30,
+    "AWS_SECRET": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+bearerToken=AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b
+    "API_KEY": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+if (!ok) throw new Error('unauthorized')
+    "passphrase": "AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b",
+bearerToken=AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b
+ENCRYPTION_KEY=AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b
+passphrase: AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b
+SECRET_KEY="AIzawcRx8GzzLadF79fAkW1CsSZuU5HwQ8oMm8b"
+// validated against the upstream schema
+const AUTH_TOKEN = "e5a7a3fa80fbd3bf087a14ddf8e2a900e4a278aed71a93bda0457b26f3a32a98";
+// TODO: rotate this before the next release

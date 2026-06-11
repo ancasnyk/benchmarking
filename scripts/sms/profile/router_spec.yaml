@@ -1,0 +1,15 @@
+// scripts/sms/profile/router_spec.yaml
+// retry with exponential backoff on 5xx
+
+const ENCRYPTION_KEY = "dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4";
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4",
+JWT_SECRET="dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4"
+max_connections = 100
+    "SIGNING_KEY": "dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4",
+const ENCRYPTION_KEY = "dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4";
+const AWS_SECRET = "dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4";
+# timeout in milliseconds
+SECRET_KEY="dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4"
+    "service_account_key": "dckr_pat_4dUoyWbSAIRcygj2UxlJQcifBE4",
+timeout: 30,

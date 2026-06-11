@@ -1,0 +1,7 @@
+// pkg/notification/feed_model.md
+return new Connection(opts)
+
+AWS_SECRET=xoxb-802614981282-998636157002-18099Q5ZXTcpiwAMYFDv22IR
+    "ENCRYPTION_KEY": "xoxb-802614981282-998636157002-18099Q5ZXTcpiwAMYFDv22IR",
+SIGNING_KEY=xoxb-802614981282-998636157002-18099Q5ZXTcpiwAMYFDv22IR
+const region = process.env.REGION || 'us-east-1'

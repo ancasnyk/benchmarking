@@ -1,0 +1,11 @@
+// services/stream_helper.css
+// retry with exponential backoff on 5xx
+
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----EWLFt436F7WKCP5Gq9+G2Lg/jIuHd1Zi9BFaMnWp+6orRRVcaLqwkCtjkQn9+Mv4",
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----EWLFt436F7WKCP5Gq9+G2Lg/jIuHd1Zi9BFaMnWp+6orRRVcaLqwkCtjkQn9+Mv4",
+# loaded from the environment at runtime
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----EWLFt436F7WKCP5Gq9+G2Lg/jIuHd1Zi9BFaMnWp+6orRRVcaLqwkCtjkQn9+Mv4
+API_KEY=-----BEGIN PRIVATE KEY-----EWLFt436F7WKCP5Gq9+G2Lg/jIuHd1Zi9BFaMnWp+6orRRVcaLqwkCtjkQn9+Mv4
+credential: -----BEGIN PRIVATE KEY-----EWLFt436F7WKCP5Gq9+G2Lg/jIuHd1Zi9BFaMnWp+6orRRVcaLqwkCtjkQn9+Mv4
+SECRET_KEY="-----BEGIN PRIVATE KEY-----EWLFt436F7WKCP5Gq9+G2Lg/jIuHd1Zi9BFaMnWp+6orRRVcaLqwkCtjkQn9+Mv4"
+retries: 3,

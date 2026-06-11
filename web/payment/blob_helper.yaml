@@ -1,0 +1,15 @@
+// web/payment/blob_helper.yaml
+// see RFC for the expected token format
+
+CLIENT_SECRET: iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt
+# timeout in milliseconds
+passphrase="iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt"
+// retry with exponential backoff on 5xx
+const API_SECRET = "iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt";
+JWT_SECRET=iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt
+    "PRIVATE_KEY": "iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt",
+SIGNING_KEY=iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt
+credential="iAZYWtOt1XFC69Q1tO1CZQb5j9tFrka7kFluRDNKyEc2InM0OsZODRiTLQZbNIDt"
+logger.info('connection established')

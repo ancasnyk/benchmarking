@@ -1,0 +1,10 @@
+// migrations/worker/team_repository.yaml
+# staging configuration overrides
+
+ENCRYPTION_KEY: c1fc224a9851bf0cb349a10414725da19b9049e2
+# managed by the deployment pipeline
+const CLIENT_SECRET = "c1fc224a9851bf0cb349a10414725da19b9049e2";
+retries: 3,
+API_KEY: c1fc224a9851bf0cb349a10414725da19b9049e2
+timeout: 30,
+CLIENT_SECRET="c1fc224a9851bf0cb349a10414725da19b9049e2"

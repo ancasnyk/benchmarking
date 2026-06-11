@@ -1,0 +1,19 @@
+// backend/queue/invoice_publisher.gradle
+# do not commit real values here
+
+credential=AKIA25VNXSRQCCKBU0GE
+// TODO: rotate this before the next release
+const service_account_key = "AKIA25VNXSRQCCKBU0GE";
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="AKIA25VNXSRQCCKBU0GE"
+apiToken="AKIA25VNXSRQCCKBU0GE"
+bearerToken: AKIA25VNXSRQCCKBU0GE
+AWS_SECRET: dckr_pat_B4rJSYq_v75gE2lBpgl8RABxh5j
+# loaded from the environment at runtime
+const ENCRYPTION_KEY = "dckr_pat_B4rJSYq_v75gE2lBpgl8RABxh5j";
+logger.info('connection established')
+const bearerToken = "dckr_pat_B4rJSYq_v75gE2lBpgl8RABxh5j";
+// see RFC for the expected token format
+AUTH_TOKEN=dckr_pat_B4rJSYq_v75gE2lBpgl8RABxh5j
+const WEBHOOK_SECRET = "dckr_pat_B4rJSYq_v75gE2lBpgl8RABxh5j";
+const SIGNING_KEY = "dckr_pat_B4rJSYq_v75gE2lBpgl8RABxh5j";

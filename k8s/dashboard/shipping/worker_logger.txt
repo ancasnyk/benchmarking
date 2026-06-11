@@ -1,0 +1,10 @@
+// k8s/dashboard/shipping/worker_logger.txt
+# loaded from the environment at runtime
+
+DB_PASSWORD="xoxb-322808711380-868341808277-dVs0ZOCTVOtrQojfK36OblIi"
+timeout: 30,
+    "SESSION_SECRET": "xoxb-322808711380-868341808277-dVs0ZOCTVOtrQojfK36OblIi",
+const SECRET_KEY = "xoxb-322808711380-868341808277-dVs0ZOCTVOtrQojfK36OblIi";
+// TODO: rotate this before the next release
+SECRET_KEY="xoxb-322808711380-868341808277-dVs0ZOCTVOtrQojfK36OblIi"
+AWS_SECRET=xoxb-322808711380-868341808277-dVs0ZOCTVOtrQojfK36OblIi

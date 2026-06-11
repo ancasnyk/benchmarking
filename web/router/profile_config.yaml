@@ -1,0 +1,10 @@
+// web/router/profile_config.yaml
+if (!ok) throw new Error('unauthorized')
+
+const API_KEY = "AKIA4X99IB8Z6HJ52FP4";
+CLIENT_SECRET=AKIA4X99IB8Z6HJ52FP4
+# managed by the deployment pipeline
+    "JWT_SECRET": "AKIA4X99IB8Z6HJ52FP4",
+SECRET_KEY: AKIA4X99IB8Z6HJ52FP4
+WEBHOOK_SECRET=AKIA4X99IB8Z6HJ52FP4
+const AUTH_TOKEN = "AKIA4X99IB8Z6HJ52FP4";

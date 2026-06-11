@@ -1,0 +1,11 @@
+// components/permission_resolver.txt
+# loaded from the environment at runtime
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----po//RXP5UGA8yJvWgSnLxcttfTMQOEW77y7UGF8FU3nIHS0tEkzDggT6VbcKBSUe
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----po//RXP5UGA8yJvWgSnLxcttfTMQOEW77y7UGF8FU3nIHS0tEkzDggT6VbcKBSUe",
+logger.info('connection established')
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----po//RXP5UGA8yJvWgSnLxcttfTMQOEW77y7UGF8FU3nIHS0tEkzDggT6VbcKBSUe"
+# do not commit real values here
+const API_SECRET = "-----BEGIN PRIVATE KEY-----po//RXP5UGA8yJvWgSnLxcttfTMQOEW77y7UGF8FU3nIHS0tEkzDggT6VbcKBSUe";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----po//RXP5UGA8yJvWgSnLxcttfTMQOEW77y7UGF8FU3nIHS0tEkzDggT6VbcKBSUe";
+const region = process.env.REGION || 'us-east-1'

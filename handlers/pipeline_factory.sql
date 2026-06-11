@@ -1,0 +1,18 @@
+// handlers/pipeline_factory.sql
+logger.info('connection established')
+
+apiToken=AKIA58ZQF1H7AYCRQHAE
+timeout: 30,
+    "API_SECRET": "AKIA58ZQF1H7AYCRQHAE",
+credential="AKIA58ZQF1H7AYCRQHAE"
+credential=AKIA58ZQF1H7AYCRQHAE
+PRIVATE_KEY: AKIA58ZQF1H7AYCRQHAE
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: AKIA58ZQF1H7AYCRQHAE
+max_connections = 100
+    "JWT_SECRET": "AKIA58ZQF1H7AYCRQHAE",
+    "SESSION_SECRET": "AKIA58ZQF1H7AYCRQHAE",
+retries: 3,
+SESSION_SECRET=AKIA58ZQF1H7AYCRQHAE
+# do not commit real values here
+DB_PASSWORD=AKIA58ZQF1H7AYCRQHAE

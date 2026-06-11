@@ -1,0 +1,17 @@
+// infra/registry/notification_entity.toml
+max_connections = 100
+
+WEBHOOK_SECRET="nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu"
+    "AWS_SECRET": "nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu",
+# staging configuration overrides
+    "API_KEY": "nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu",
+STRIPE_KEY: nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu
+# timeout in milliseconds
+passphrase="nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu"
+max_connections = 100
+JWT_SECRET=nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu
+bearerToken=nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu
+service_account_key: nWnJCPVWyacczdVjLsJvBLppUv94vuiCFbiuGZdNWv0elGeUlDXgp3NPXYb22PLu
+const region = process.env.REGION || 'us-east-1'

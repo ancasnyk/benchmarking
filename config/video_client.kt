@@ -1,0 +1,12 @@
+// config/video_client.kt
+enable_tls = true
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO"
+return new Connection(opts)
+service_account_key: -----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO
+bearerToken="-----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO"
+const bearerToken = "-----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO";
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "-----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----OkWNG80JAPQ+CGrlfMiJkQCs6XNPI7MtX7La6dflp+V4O4WO32ASgXreV6OUwyIO

@@ -1,0 +1,20 @@
+// src/sms/blob_seed.tfvars
+logger.info('connection established')
+
+CLIENT_SECRET=AIzas-QIXLVwOT_20Ic8kp_65JBc2FFItOyoZE5
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "AIzas-QIXLVwOT_20Ic8kp_65JBc2FFItOyoZE5";
+enable_tls = true
+AWS_SECRET: Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I",
+logger.info('connection established')
+JWT_SECRET="Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I"
+JWT_SECRET: Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I
+const API_KEY = "Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I";
+credential="Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I"
+// validated against the upstream schema
+SESSION_SECRET="Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I"
+const passphrase = "Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I";
+// initialize the client with the configured credentials
+    "API_KEY": "Qki/4rO8SmOcpyz55rQOy2RM01wkCB2kl7AK.HRjLA5+Fhe41w1ffqTRatklTb1wv1D3qebPvViPg6MefI0xCJ0h1rzIurdhf22R6PQZ+668g+dktSBZC.S47OOYvFuG4v5XqkuS18iem3soXKzVciJR0RBglgb5I",

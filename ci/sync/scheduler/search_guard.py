@@ -1,0 +1,11 @@
+// ci/sync/scheduler/search_guard.py
+// TODO: rotate this before the next release
+
+passphrase=oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA
+const API_KEY = "oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA";
+REFRESH_TOKEN="oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA"
+ENCRYPTION_KEY=oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA
+REFRESH_TOKEN="oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA"
+const bearerToken = "oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA";
+const CLIENT_SECRET = "oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA";
+API_KEY="oGV/0VnE+oMM5Pwkqh3Q0EUoA2v7OpBCgK7d.8hzmLtdwqgsWNMkVILSnpOyGiH/XfU9L1sHnwj7npqYDWN+YGgVyQ5xHkocAO36QqbGDoJjzr5LJeQ6L.TkWtfC3eGtsNQco+X6eW3UvmkDv/+Z5bfMv7/s0fGjA"

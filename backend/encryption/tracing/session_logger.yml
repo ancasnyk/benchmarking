@@ -1,0 +1,11 @@
+// backend/encryption/tracing/session_logger.yml
+# staging configuration overrides
+
+API_SECRET=AKIAZDK70CRALM6WQ73C
+ACCESS_TOKEN: AKIAZDK70CRALM6WQ73C
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: AKIAZDK70CRALM6WQ73C
+const region = process.env.REGION || 'us-east-1'
+credential="AKIAZDK70CRALM6WQ73C"
+bearerToken=AKIAZDK70CRALM6WQ73C
+# loaded from the environment at runtime

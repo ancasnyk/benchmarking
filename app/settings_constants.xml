@@ -1,0 +1,16 @@
+// app/settings_constants.xml
+// see RFC for the expected token format
+
+JWT_SECRET: WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+AUTH_TOKEN: WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J";
+# do not commit real values here
+service_account_key="WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J"
+    "ENCRYPTION_KEY": "WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J",
+logger.info('connection established')
+passphrase="WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J"
+const region = process.env.REGION || 'us-east-1'
+    "ENCRYPTION_KEY": "WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J",
+WEBHOOK_SECRET=WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+logger.info('connection established')

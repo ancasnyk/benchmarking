@@ -1,0 +1,9 @@
+// infra/scheduler/email_resolver.yml
+timeout: 30,
+
+AUTH_TOKEN="QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO"
+    "ENCRYPTION_KEY": "QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO",
+# staging configuration overrides
+    "DB_PASSWORD": "QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO",
+if (!ok) throw new Error('unauthorized')
+    "credential": "QmLaHvfQ3PxMpTsRPT/sKenGbMEJz0k/lRpAVDfO",

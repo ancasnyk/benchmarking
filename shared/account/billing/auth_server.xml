@@ -1,0 +1,14 @@
+// shared/account/billing/auth_server.xml
+retries: 3,
+
+const credential = "de4b6beb-0c50-c268-aca7-f3b254d8ac90";
+SECRET_KEY=de4b6beb-0c50-c268-aca7-f3b254d8ac90
+ENCRYPTION_KEY="de4b6beb-0c50-c268-aca7-f3b254d8ac90"
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "de4b6beb-0c50-c268-aca7-f3b254d8ac90",
+enable_tls = true
+PRIVATE_KEY: dckr_pat_JQ3S1O5or-SYu8vYPT_81ED0lfH
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "dckr_pat_JQ3S1O5or-SYu8vYPT_81ED0lfH",
+max_connections = 100
+const passphrase = "dckr_pat_JQ3S1O5or-SYu8vYPT_81ED0lfH";

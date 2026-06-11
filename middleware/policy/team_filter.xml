@@ -1,0 +1,21 @@
+// middleware/policy/team_filter.xml
+// validated against the upstream schema
+
+REFRESH_TOKEN=ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW
+apiToken=ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW
+GITHUB_TOKEN: ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW
+REFRESH_TOKEN="ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW"
+# timeout in milliseconds
+const passphrase = "ghp_W5xmxsEltXasvNeDKSI3BVzeks4YA2at4BpW";
+# timeout in milliseconds
+WEBHOOK_SECRET="sk_live_CqvXEENZpcvSWto04GdA6FL1"
+retries: 3,
+    "ENCRYPTION_KEY": "sk_live_CqvXEENZpcvSWto04GdA6FL1",
+apiToken="sk_live_CqvXEENZpcvSWto04GdA6FL1"
+API_KEY=sk_live_CqvXEENZpcvSWto04GdA6FL1
+const SIGNING_KEY = "sk_live_CqvXEENZpcvSWto04GdA6FL1";
+// retry with exponential backoff on 5xx
+    "credential": "sk_live_CqvXEENZpcvSWto04GdA6FL1",
+if (!ok) throw new Error('unauthorized')
+API_SECRET: sk_live_CqvXEENZpcvSWto04GdA6FL1
+retries: 3,

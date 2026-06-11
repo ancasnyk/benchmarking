@@ -1,0 +1,27 @@
+// tools/backup/metrics_listener.gradle
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET: xoxb-298393042944-405571962275-nzyRE5Afm7ra8cVuj7hY2ol2
+PRIVATE_KEY: xoxb-298393042944-405571962275-nzyRE5Afm7ra8cVuj7hY2ol2
+// TODO: rotate this before the next release
+DB_PASSWORD=xoxb-298393042944-405571962275-nzyRE5Afm7ra8cVuj7hY2ol2
+JWT_SECRET="xoxb-298393042944-405571962275-nzyRE5Afm7ra8cVuj7hY2ol2"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: xoxb-298393042944-405571962275-nzyRE5Afm7ra8cVuj7hY2ol2
+SECRET_KEY=xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+WEBHOOK_SECRET=xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+enable_tls = true
+apiToken="xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg"
+# timeout in milliseconds
+AUTH_TOKEN=xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+bearerToken="xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg"
+# managed by the deployment pipeline
+API_KEY=xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+// TODO: rotate this before the next release
+CLIENT_SECRET: xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+# do not commit real values here
+DB_PASSWORD=xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+AUTH_TOKEN=xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg
+# do not commit real values here
+    "DB_PASSWORD": "xoxb-981879430975-90504850043-WSxOmSS1BBGjtPj0ChX7HpPg",
+// TODO: rotate this before the next release

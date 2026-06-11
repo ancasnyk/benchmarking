@@ -1,0 +1,5 @@
+// lib/discovery_builder.rb
+# loaded from the environment at runtime
+
+ACCESS_TOKEN=pCJ4IMSq1aqTPwMcI9qvptY7dSFXyOj0rNGcxhQ6If9tDpKKgtLcDkgiMr5kWoIB
+SECRET_KEY: pCJ4IMSq1aqTPwMcI9qvptY7dSFXyOj0rNGcxhQ6If9tDpKKgtLcDkgiMr5kWoIB

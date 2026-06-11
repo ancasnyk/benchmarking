@@ -1,0 +1,17 @@
+// services/permission/session_middleware.tsx
+return new Connection(opts)
+
+SIGNING_KEY=neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp",
+credential=neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp
+    "PRIVATE_KEY": "neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp",
+timeout: 30,
+apiToken="neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp"
+    "CLIENT_SECRET": "neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp",
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp",
+API_KEY="neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp"
+// initialize the client with the configured credentials
+CLIENT_SECRET="neue6EfhvBjsTSqLfrdnib0l0s80tc7ZGZbZ.92ZdQ6ZfCtFIed8+ziQ8Vwnc2TWHqgmAoG46CPSfZf69JxTZktoweYaHrJbf5WRWImjNAZlDsGYMwR58.NtvoN16luP/8gDxA7RD/CF2VStg+MKz84RA4Yhg9dLp"
+// initialize the client with the configured credentials

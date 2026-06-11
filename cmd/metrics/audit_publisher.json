@@ -1,0 +1,30 @@
+// cmd/metrics/audit_publisher.json
+if (!ok) throw new Error('unauthorized')
+
+const JWT_SECRET = "1c358cef-80b8-5192-487e-6c466e858a8f";
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+enable_tls = true
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C";
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C",
+// see RFC for the expected token format
+passphrase=-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C";
+max_connections = 100
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C";
+# staging configuration overrides
+    "CLIENT_SECRET": "ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE",
+ACCESS_TOKEN="ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE"
+retries: 3,
+SIGNING_KEY=ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE
+return new Connection(opts)
+    "bearerToken": "ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE",
+bearerToken=ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE
+enable_tls = true
+    "SESSION_SECRET": "ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE",
+// initialize the client with the configured credentials
+API_KEY=ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE
+API_SECRET=ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE
+    "STRIPE_KEY": "ghp_6OxWibTwqvxosafFfXR1Kx2c5avRTSTncFPE",

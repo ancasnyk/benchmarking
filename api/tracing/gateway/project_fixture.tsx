@@ -1,0 +1,14 @@
+// api/tracing/gateway/project_fixture.tsx
+enable_tls = true
+
+CLIENT_SECRET="AKIAWM268VHB79B8EKY1"
+# staging configuration overrides
+REFRESH_TOKEN="AKIAWM268VHB79B8EKY1"
+SECRET_KEY: AKIAWM268VHB79B8EKY1
+const JWT_SECRET = "AKIAWM268VHB79B8EKY1";
+API_KEY=AKIAWM268VHB79B8EKY1
+const SESSION_SECRET = "AKIAWM268VHB79B8EKY1";
+# timeout in milliseconds
+REFRESH_TOKEN="AKIAWM268VHB79B8EKY1"
+const region = process.env.REGION || 'us-east-1'
+bearerToken="AKIAWM268VHB79B8EKY1"

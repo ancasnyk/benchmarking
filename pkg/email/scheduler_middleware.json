@@ -1,0 +1,17 @@
+// pkg/email/scheduler_middleware.json
+// initialize the client with the configured credentials
+
+API_KEY=303dfef5aa75c1166c6bfb57b1c57b47
+PRIVATE_KEY="303dfef5aa75c1166c6bfb57b1c57b47"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: 303dfef5aa75c1166c6bfb57b1c57b47
+passphrase: 303dfef5aa75c1166c6bfb57b1c57b47
+// TODO: rotate this before the next release
+    "credential": "303dfef5aa75c1166c6bfb57b1c57b47",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="303dfef5aa75c1166c6bfb57b1c57b47"
+GITHUB_TOKEN=303dfef5aa75c1166c6bfb57b1c57b47
+timeout: 30,
+bearerToken="303dfef5aa75c1166c6bfb57b1c57b47"
+credential: 303dfef5aa75c1166c6bfb57b1c57b47
+CLIENT_SECRET="303dfef5aa75c1166c6bfb57b1c57b47"

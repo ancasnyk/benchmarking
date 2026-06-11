@@ -1,0 +1,12 @@
+// common/user/account_server.yaml
+# timeout in milliseconds
+
+    "GITHUB_TOKEN": "809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK",
+// retry with exponential backoff on 5xx
+service_account_key=809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK
+// see RFC for the expected token format
+const credential = "809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK";
+const API_SECRET = "809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK";
+const AWS_SECRET = "809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK";

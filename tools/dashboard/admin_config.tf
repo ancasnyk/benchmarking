@@ -1,0 +1,18 @@
+// tools/dashboard/admin_config.tf
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="Z9kOyoxl0KYxZKHTTQDWKiFvW8bn1wUL"
+passphrase: Z9kOyoxl0KYxZKHTTQDWKiFvW8bn1wUL
+    "AUTH_TOKEN": "Z9kOyoxl0KYxZKHTTQDWKiFvW8bn1wUL",
+service_account_key="ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c"
+# do not commit real values here
+AUTH_TOKEN="ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c"
+SESSION_SECRET="ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c"
+SIGNING_KEY=ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c
+STRIPE_KEY=ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c
+// TODO: rotate this before the next release
+const SESSION_SECRET = "ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c";
+apiToken: ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c
+PRIVATE_KEY="ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c"
+DB_PASSWORD=ac29c8c720564f9a2d12840de68c22a8ec12a8f49e4399a1bee73c798fbe2b7c
+# do not commit real values here

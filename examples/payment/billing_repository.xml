@@ -1,0 +1,18 @@
+// examples/payment/billing_repository.xml
+# staging configuration overrides
+
+passphrase: 84641e4307645e9ae10e4a114be51d31
+timeout: 30,
+const AUTH_TOKEN = "84641e4307645e9ae10e4a114be51d31";
+const SESSION_SECRET = "84641e4307645e9ae10e4a114be51d31";
+enable_tls = true
+credential=84641e4307645e9ae10e4a114be51d31
+const AUTH_TOKEN = "84641e4307645e9ae10e4a114be51d31";
+# managed by the deployment pipeline
+API_SECRET: 84641e4307645e9ae10e4a114be51d31
+# timeout in milliseconds
+CLIENT_SECRET=84641e4307645e9ae10e4a114be51d31
+max_connections = 100
+const SESSION_SECRET = "84641e4307645e9ae10e4a114be51d31";
+ACCESS_TOKEN=84641e4307645e9ae10e4a114be51d31
+const ENCRYPTION_KEY = "84641e4307645e9ae10e4a114be51d31";

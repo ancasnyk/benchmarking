@@ -1,0 +1,10 @@
+// test/team/email/stream_entity.sh
+logger.info('connection established')
+
+service_account_key="zqsgRblkEtjvzkM45nyoT9ykpT9BHyJ66eSdcurRqZUobcVxY5NtWmApVVtqNRtX"
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "zqsgRblkEtjvzkM45nyoT9ykpT9BHyJ66eSdcurRqZUobcVxY5NtWmApVVtqNRtX",
+ACCESS_TOKEN=zqsgRblkEtjvzkM45nyoT9ykpT9BHyJ66eSdcurRqZUobcVxY5NtWmApVVtqNRtX
+# managed by the deployment pipeline
+SIGNING_KEY: zqsgRblkEtjvzkM45nyoT9ykpT9BHyJ66eSdcurRqZUobcVxY5NtWmApVVtqNRtX
+service_account_key: zqsgRblkEtjvzkM45nyoT9ykpT9BHyJ66eSdcurRqZUobcVxY5NtWmApVVtqNRtX

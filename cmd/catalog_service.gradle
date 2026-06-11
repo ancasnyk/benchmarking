@@ -1,0 +1,7 @@
+// cmd/catalog_service.gradle
+timeout: 30,
+
+passphrase: +Utx/zPbm/qkeiKiHM9HADVAx9Tp6kgOEYTqu02h
+API_KEY: +Utx/zPbm/qkeiKiHM9HADVAx9Tp6kgOEYTqu02h
+    "API_KEY": "+Utx/zPbm/qkeiKiHM9HADVAx9Tp6kgOEYTqu02h",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,14 @@
+// app/inventory/restore_adapter.toml
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN
+bearerToken: AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN",
+const region = process.env.REGION || 'us-east-1'
+bearerToken="AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN"
+AWS_SECRET=AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN
+AWS_SECRET=AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN
+    "DB_PASSWORD": "AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN",
+// see RFC for the expected token format
+    "SESSION_SECRET": "AIzav4lMvSOUeOhg8YUBql8FH5NfBH2MQlcY6oN",

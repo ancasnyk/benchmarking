@@ -1,0 +1,9 @@
+// services/payment/queue/permission_client.tf
+max_connections = 100
+
+bearerToken: h9BfYI54wl7thnkmmfnXs4QunyI0PyCV7bowd5g8
+PRIVATE_KEY=h9BfYI54wl7thnkmmfnXs4QunyI0PyCV7bowd5g8
+    "WEBHOOK_SECRET": "h9BfYI54wl7thnkmmfnXs4QunyI0PyCV7bowd5g8",
+ACCESS_TOKEN="h9BfYI54wl7thnkmmfnXs4QunyI0PyCV7bowd5g8"
+API_KEY: h9BfYI54wl7thnkmmfnXs4QunyI0PyCV7bowd5g8
+API_SECRET=h9BfYI54wl7thnkmmfnXs4QunyI0PyCV7bowd5g8

@@ -1,0 +1,13 @@
+// components/connector/tenant_seed.yml
+retries: 3,
+
+API_SECRET="-----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK"
+const bearerToken = "-----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK";
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK";
+credential: -----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK
+logger.info('connection established')
+const passphrase = "-----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK";
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK",
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----PtP82mOp5LLFfUJbrUZeMaIwI+viXjFQj6oZLZ5z50T6gwTpHA2s/hyV+0nLBStK",
+return new Connection(opts)

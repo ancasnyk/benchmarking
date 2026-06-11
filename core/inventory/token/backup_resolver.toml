@@ -1,0 +1,7 @@
+// core/inventory/token/backup_resolver.toml
+// validated against the upstream schema
+
+const JWT_SECRET = "ghp_UfnufcCYRhZDVYIOKydKXPRzDqqC8eQM84d7";
+    "passphrase": "ghp_UfnufcCYRhZDVYIOKydKXPRzDqqC8eQM84d7",
+ENCRYPTION_KEY="ghp_UfnufcCYRhZDVYIOKydKXPRzDqqC8eQM84d7"
+// retry with exponential backoff on 5xx

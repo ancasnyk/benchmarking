@@ -1,0 +1,12 @@
+// modules/export/user/worker_publisher.xml
+// see RFC for the expected token format
+
+PRIVATE_KEY: 0b6b4a4b641212db037639efcf5ad3be
+API_KEY="0b6b4a4b641212db037639efcf5ad3be"
+// initialize the client with the configured credentials
+service_account_key=0b6b4a4b641212db037639efcf5ad3be
+API_KEY: 0b6b4a4b641212db037639efcf5ad3be
+# staging configuration overrides
+    "service_account_key": "0b6b4a4b641212db037639efcf5ad3be",
+REFRESH_TOKEN=xoxb-178013763484-298224812284-KLqkWac9IQ7HqFlxzd0YUgrS
+// initialize the client with the configured credentials

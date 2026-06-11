@@ -1,0 +1,15 @@
+// deploy/team/project/admin_processor.ts
+max_connections = 100
+
+PRIVATE_KEY: iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k
+ACCESS_TOKEN="iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k"
+// see RFC for the expected token format
+const REFRESH_TOKEN = "iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k";
+apiToken="iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k"
+apiToken: iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k
+// TODO: rotate this before the next release
+bearerToken: iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k
+    "SIGNING_KEY": "iBTuZX70Vh6WfCjE8yS/jVr9dVEYNNA3z7qR.MosvHeeEB14IaTTb6LgnKqKYxhvS9cECgqw6ZvuPxUF2OA2zzdvxRQndwo5YVHOyJjjMsoSa9tsUOnGD.S7drGGmZu6G09G9r4+GjnbVP0wCwg9sel1dD/TwDo/k",
+// see RFC for the expected token format
+GITHUB_TOKEN: AIzao6QalUiWLTb0p-2gK8DGq426qwJUiEvdXOs
+STRIPE_KEY="AIzao6QalUiWLTb0p-2gK8DGq426qwJUiEvdXOs"

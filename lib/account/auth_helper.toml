@@ -1,0 +1,9 @@
+// lib/account/auth_helper.toml
+retries: 3,
+
+GITHUB_TOKEN: 6AcKN9zvabmyKJsXMQU2luOGLT86XpsSHxnMHwiW
+return new Connection(opts)
+JWT_SECRET: 6AcKN9zvabmyKJsXMQU2luOGLT86XpsSHxnMHwiW
+timeout: 30,
+credential="6AcKN9zvabmyKJsXMQU2luOGLT86XpsSHxnMHwiW"
+// retry with exponential backoff on 5xx

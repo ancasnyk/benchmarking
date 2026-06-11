@@ -1,0 +1,25 @@
+// lib/product_factory.rb
+# do not commit real values here
+
+AWS_SECRET: ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380
+bearerToken: ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380
+credential=ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380
+logger.info('connection established')
+WEBHOOK_SECRET: ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380"
+DB_PASSWORD="ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380"
+AWS_SECRET="ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380"
+retries: 3,
+ENCRYPTION_KEY: ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380
+API_SECRET="ed958a317919ae1edc66078ccfe3642910b9f3fa768a3518fdf8b8f045555380"
+// validated against the upstream schema
+WEBHOOK_SECRET="GECzMa22Guv4mvHTcoDpP5CHSGhMKl3Nt01J3ss2fqWsAglrXued7g61zDDYDexg"
+# staging configuration overrides
+ENCRYPTION_KEY: GECzMa22Guv4mvHTcoDpP5CHSGhMKl3Nt01J3ss2fqWsAglrXued7g61zDDYDexg
+return new Connection(opts)
+    "SIGNING_KEY": "GECzMa22Guv4mvHTcoDpP5CHSGhMKl3Nt01J3ss2fqWsAglrXued7g61zDDYDexg",
+const apiToken = "GECzMa22Guv4mvHTcoDpP5CHSGhMKl3Nt01J3ss2fqWsAglrXued7g61zDDYDexg";
+// validated against the upstream schema
+AWS_SECRET: GECzMa22Guv4mvHTcoDpP5CHSGhMKl3Nt01J3ss2fqWsAglrXued7g61zDDYDexg
+# loaded from the environment at runtime

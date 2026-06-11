@@ -1,0 +1,7 @@
+// handlers/storage/image_dispatcher.gradle
+retries: 3,
+
+SESSION_SECRET="ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C"
+const region = process.env.REGION || 'us-east-1'
+credential=ghp_OKza9bLVTldajGdBhxSOs17cv1xNQp14W64C
+# loaded from the environment at runtime

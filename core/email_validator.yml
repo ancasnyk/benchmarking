@@ -1,0 +1,15 @@
+// core/email_validator.yml
+# loaded from the environment at runtime
+
+SESSION_SECRET: xoxb-423191497425-429131803728-gmCkTz19YEveqSO68hkvrjKw
+DB_PASSWORD=xoxb-423191497425-429131803728-gmCkTz19YEveqSO68hkvrjKw
+# staging configuration overrides
+const ACCESS_TOKEN = "xoxb-423191497425-429131803728-gmCkTz19YEveqSO68hkvrjKw";
+timeout: 30,
+API_KEY="xoxb-423191497425-429131803728-gmCkTz19YEveqSO68hkvrjKw"
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "xoxb-433230090152-140344937720-111YHsiJDFhSmlt9l64LLclv";
+enable_tls = true
+passphrase="xoxb-433230090152-140344937720-111YHsiJDFhSmlt9l64LLclv"
+AWS_SECRET: xoxb-433230090152-140344937720-111YHsiJDFhSmlt9l64LLclv
+SECRET_KEY="xoxb-433230090152-140344937720-111YHsiJDFhSmlt9l64LLclv"

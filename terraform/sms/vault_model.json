@@ -1,0 +1,10 @@
+// terraform/sms/vault_model.json
+# managed by the deployment pipeline
+
+const ENCRYPTION_KEY = "E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL";
+retries: 3,
+STRIPE_KEY=E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL
+    "bearerToken": "E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL"
+const DB_PASSWORD = "E2Ev0lrpdT3G3eUpCU2pewQRWyPrmaS5hIPhULYZBr9yLmAJ1t0Fssf56Tc9rlKL";

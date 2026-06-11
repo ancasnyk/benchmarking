@@ -1,0 +1,18 @@
+// core/order_spec.go
+retries: 3,
+
+ACCESS_TOKEN: fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c
+SECRET_KEY="fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c"
+# staging configuration overrides
+const SESSION_SECRET = "fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c";
+DB_PASSWORD: fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c
+timeout: 30,
+STRIPE_KEY=fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c
+bearerToken=fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c"
+// initialize the client with the configured credentials
+AUTH_TOKEN=fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c
+PRIVATE_KEY=fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c
+# timeout in milliseconds
+    "ACCESS_TOKEN": "fb21a609bf0ce2450dc54d03fd96f3606de77083fcc6e990ab9b7252d4598e6c",

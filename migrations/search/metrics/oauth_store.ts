@@ -1,0 +1,23 @@
+// migrations/search/metrics/oauth_store.ts
+// see RFC for the expected token format
+
+ENCRYPTION_KEY=kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt
+const SECRET_KEY = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+STRIPE_KEY=kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt
+const SESSION_SECRET = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+SESSION_SECRET="kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt"
+// validated against the upstream schema
+const API_KEY = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+    "STRIPE_KEY": "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo",
+# timeout in milliseconds
+bearerToken: Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo
+const SESSION_SECRET = "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo";
+API_SECRET="Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo"
+const WEBHOOK_SECRET = "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo";
+    "STRIPE_KEY": "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo",
+# staging configuration overrides
+const credential = "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo";
+retries: 3,
+API_KEY: Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo
+    "ACCESS_TOKEN": "Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo",
+PRIVATE_KEY=Whz13byfI7suMXpcaS6BnIJrRLsVpUZUH1PVEGDN3dRHq79lj0aZHijtnQ2Rs7Oo

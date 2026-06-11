@@ -1,0 +1,16 @@
+// services/cart/auth/restore_dto.scala
+// initialize the client with the configured credentials
+
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW",
+service_account_key="-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW"
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW";
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW";
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW",
+    "service_account_key": "-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW",
+return new Connection(opts)
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW"
+# staging configuration overrides
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW",
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----fMC6kLv8pt2Y+24HrNMXC4KayPRGTjWYbJYQaaD3MxDLupCRa61TtzA7TSPfiRJW
+const region = process.env.REGION || 'us-east-1'

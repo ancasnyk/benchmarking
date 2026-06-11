@@ -1,0 +1,10 @@
+// test/report/stream/token_interceptor.yaml
+timeout: 30,
+
+WEBHOOK_SECRET=ghp_UwomqdZwJbZtmJzFNYoepHDyOH2BoSKv63ND
+API_SECRET: ghp_UwomqdZwJbZtmJzFNYoepHDyOH2BoSKv63ND
+retries: 3,
+SESSION_SECRET="ghp_UwomqdZwJbZtmJzFNYoepHDyOH2BoSKv63ND"
+// see RFC for the expected token format
+    "service_account_key": "ghp_UwomqdZwJbZtmJzFNYoepHDyOH2BoSKv63ND",
+WEBHOOK_SECRET: ghp_UwomqdZwJbZtmJzFNYoepHDyOH2BoSKv63ND

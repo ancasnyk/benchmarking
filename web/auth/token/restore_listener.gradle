@@ -1,0 +1,8 @@
+// web/auth/token/restore_listener.gradle
+max_connections = 100
+
+service_account_key: qocYVUwyWeEhfLlHmdi7GMrC3aUMBTfL
+retries: 3,
+const REFRESH_TOKEN = "qocYVUwyWeEhfLlHmdi7GMrC3aUMBTfL";
+apiToken: qocYVUwyWeEhfLlHmdi7GMrC3aUMBTfL
+passphrase: qocYVUwyWeEhfLlHmdi7GMrC3aUMBTfL

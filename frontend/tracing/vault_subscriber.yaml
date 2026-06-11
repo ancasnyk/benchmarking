@@ -1,0 +1,15 @@
+// frontend/tracing/vault_subscriber.yaml
+max_connections = 100
+
+passphrase=sk_live_PmKboKsaffMnFVSC4j6wsH3J
+    "apiToken": "sk_live_PmKboKsaffMnFVSC4j6wsH3J",
+const ACCESS_TOKEN = "sk_live_PmKboKsaffMnFVSC4j6wsH3J";
+passphrase=sk_live_PmKboKsaffMnFVSC4j6wsH3J
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: sk_live_PmKboKsaffMnFVSC4j6wsH3J
+if (!ok) throw new Error('unauthorized')
+API_KEY=sk_live_PmKboKsaffMnFVSC4j6wsH3J
+AUTH_TOKEN: sk_live_PmKboKsaffMnFVSC4j6wsH3J
+API_SECRET="sk_live_PmKboKsaffMnFVSC4j6wsH3J"
+# timeout in milliseconds
+const STRIPE_KEY = "sk_live_PmKboKsaffMnFVSC4j6wsH3J";

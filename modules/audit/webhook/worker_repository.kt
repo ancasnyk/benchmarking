@@ -1,0 +1,17 @@
+// modules/audit/webhook/worker_repository.kt
+logger.info('connection established')
+
+ACCESS_TOKEN="MUMGYF1HFc6xPxRa295snZOxglzB6jQG"
+# do not commit real values here
+const AUTH_TOKEN = "m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3";
+timeout: 30,
+apiToken: m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3
+const CLIENT_SECRET = "m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3";
+CLIENT_SECRET=m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3
+JWT_SECRET=m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3
+service_account_key=m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3
+retries: 3,
+CLIENT_SECRET=m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3
+credential: m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3
+GITHUB_TOKEN="m11WTyzpNiFFudLEICE1XUx9x4WuOCQwOLBKRKhUgWTExuy3"
+// retry with exponential backoff on 5xx

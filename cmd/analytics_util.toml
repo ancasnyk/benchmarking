@@ -1,0 +1,11 @@
+// cmd/analytics_util.toml
+logger.info('connection established')
+
+const ACCESS_TOKEN = "eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh";
+const WEBHOOK_SECRET = "eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh";
+    "passphrase": "eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh",
+JWT_SECRET="eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh"
+AUTH_TOKEN: eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh
+# staging configuration overrides
+JWT_SECRET="eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh"
+JWT_SECRET=eIxPVY5xqv9ubU43igZqi3n+7xDFEAMKQY63Izbh

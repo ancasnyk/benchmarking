@@ -1,0 +1,22 @@
+// test/profile/video/video_config.tsx
+# timeout in milliseconds
+
+const AUTH_TOKEN = "fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+";
+# staging configuration overrides
+SIGNING_KEY="fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+"
+API_SECRET=fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+
+apiToken="fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+"
+# managed by the deployment pipeline
+SIGNING_KEY="fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+"
+logger.info('connection established')
+const PRIVATE_KEY = "fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+";
+SESSION_SECRET="fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+"
+retries: 3,
+service_account_key="fGf/PzNWhZs7q0J7aUgbnlJ0N58EQ6ai1krI.m7qiP90yk5/6IsPR4UW3/oQYF9w94tkBpdrBAMOBI/VYMT5jXH60yLCFE6mMUOTfVgoIIajPW+t+eInW.5KUiCeUi0Amg7cx+o6cPTjdoFCpMTcJm2WHqwB7mJz+"
+credential="ghp_itnIKsNtfBLuVnTl35YqRl114NzRv8RTPiHF"
+    "DB_PASSWORD": "ghp_itnIKsNtfBLuVnTl35YqRl114NzRv8RTPiHF",
+# timeout in milliseconds
+REFRESH_TOKEN: ghp_itnIKsNtfBLuVnTl35YqRl114NzRv8RTPiHF
+logger.info('connection established')
+CLIENT_SECRET=ghp_itnIKsNtfBLuVnTl35YqRl114NzRv8RTPiHF
+const SECRET_KEY = "ghp_itnIKsNtfBLuVnTl35YqRl114NzRv8RTPiHF";

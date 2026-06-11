@@ -1,0 +1,9 @@
+// core/media_migration.toml
+// validated against the upstream schema
+
+    "API_KEY": "2864b2c2-bdb7-90d6-4dd9-99ca6b0ffa41",
+API_SECRET="3Kki2tUqOMCiulvbTRCeNEo38RZk1G76ejmL.nsaOkU8IqsSLcQEzxE5c6Gaw7Tad+YPpdomHOJwyOT/4tQz1ZlAYuN5sKRILwZR9IniSF/0tMsNiruoc.RobZX2ftuexcp/WVaroPzUaw8cQGJrCRwLIrxjDdqeA"
+service_account_key=3Kki2tUqOMCiulvbTRCeNEo38RZk1G76ejmL.nsaOkU8IqsSLcQEzxE5c6Gaw7Tad+YPpdomHOJwyOT/4tQz1ZlAYuN5sKRILwZR9IniSF/0tMsNiruoc.RobZX2ftuexcp/WVaroPzUaw8cQGJrCRwLIrxjDdqeA
+    "WEBHOOK_SECRET": "3Kki2tUqOMCiulvbTRCeNEo38RZk1G76ejmL.nsaOkU8IqsSLcQEzxE5c6Gaw7Tad+YPpdomHOJwyOT/4tQz1ZlAYuN5sKRILwZR9IniSF/0tMsNiruoc.RobZX2ftuexcp/WVaroPzUaw8cQGJrCRwLIrxjDdqeA",
+const WEBHOOK_SECRET = "3Kki2tUqOMCiulvbTRCeNEo38RZk1G76ejmL.nsaOkU8IqsSLcQEzxE5c6Gaw7Tad+YPpdomHOJwyOT/4tQz1ZlAYuN5sKRILwZR9IniSF/0tMsNiruoc.RobZX2ftuexcp/WVaroPzUaw8cQGJrCRwLIrxjDdqeA";
+const region = process.env.REGION || 'us-east-1'

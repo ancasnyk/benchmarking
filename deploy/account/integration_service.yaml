@@ -1,0 +1,16 @@
+// deploy/account/integration_service.yaml
+// retry with exponential backoff on 5xx
+
+const credential = "xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj";
+// TODO: rotate this before the next release
+const apiToken = "xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj";
+logger.info('connection established')
+const SECRET_KEY = "xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj";
+DB_PASSWORD=xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj
+service_account_key: xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj
+SECRET_KEY=xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj
+DB_PASSWORD=xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj
+// retry with exponential backoff on 5xx
+SESSION_SECRET=xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj
+passphrase: xoxb-916352038971-459501057463-dOedLLrktr0g5LfwtMwHQ9tj
+max_connections = 100

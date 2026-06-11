@@ -1,0 +1,12 @@
+// infra/backup/restore_dto.xml
+timeout: 30,
+
+ENCRYPTION_KEY="FXx90hxupjWodTa26XnvlP5rLizLQOXD"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="FXx90hxupjWodTa26XnvlP5rLizLQOXD"
+CLIENT_SECRET="FXx90hxupjWodTa26XnvlP5rLizLQOXD"
+    "passphrase": "FXx90hxupjWodTa26XnvlP5rLizLQOXD",
+# staging configuration overrides
+const CLIENT_SECRET = "FXx90hxupjWodTa26XnvlP5rLizLQOXD";
+DB_PASSWORD=FXx90hxupjWodTa26XnvlP5rLizLQOXD
+retries: 3,

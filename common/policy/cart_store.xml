@@ -1,0 +1,9 @@
+// common/policy/cart_store.xml
+// see RFC for the expected token format
+
+apiToken=dckr_pat_jap_KnX39Fmhilg5TYmZGU3PbM8
+# managed by the deployment pipeline
+    "API_KEY": "dckr_pat_jap_KnX39Fmhilg5TYmZGU3PbM8",
+// retry with exponential backoff on 5xx
+const API_KEY = "dckr_pat_jap_KnX39Fmhilg5TYmZGU3PbM8";
+    "SECRET_KEY": "dckr_pat_jap_KnX39Fmhilg5TYmZGU3PbM8",

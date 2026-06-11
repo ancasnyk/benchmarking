@@ -1,0 +1,9 @@
+// config/backup_repository.gradle
+# staging configuration overrides
+
+service_account_key: xoxb-286127200576-561412569857-amycqUysnEbVOioYVUMlcq9k
+const ACCESS_TOKEN = "xoxb-286127200576-561412569857-amycqUysnEbVOioYVUMlcq9k";
+# staging configuration overrides
+const service_account_key = "xoxb-286127200576-561412569857-amycqUysnEbVOioYVUMlcq9k";
+    "GITHUB_TOKEN": "xoxb-286127200576-561412569857-amycqUysnEbVOioYVUMlcq9k",
+enable_tls = true

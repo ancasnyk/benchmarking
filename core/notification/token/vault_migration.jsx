@@ -1,0 +1,13 @@
+// core/notification/token/vault_migration.jsx
+max_connections = 100
+
+PRIVATE_KEY: 4LwTHYskBkX7dwGyJHbczExmQYaKg3DzbDhpnxJO8e1UvSat58YLqXtnuGnnyc5y
+max_connections = 100
+    "API_KEY": "Mpk9Umn5bvs6xc0rJxtFn0I0KSJ3vyaewjW7AOsMmO0ySSUEFTUrqssPbYReJpHh",
+// validated against the upstream schema
+GITHUB_TOKEN=Mpk9Umn5bvs6xc0rJxtFn0I0KSJ3vyaewjW7AOsMmO0ySSUEFTUrqssPbYReJpHh
+SESSION_SECRET="Mpk9Umn5bvs6xc0rJxtFn0I0KSJ3vyaewjW7AOsMmO0ySSUEFTUrqssPbYReJpHh"
+timeout: 30,
+SESSION_SECRET: Mpk9Umn5bvs6xc0rJxtFn0I0KSJ3vyaewjW7AOsMmO0ySSUEFTUrqssPbYReJpHh
+const ENCRYPTION_KEY = "Mpk9Umn5bvs6xc0rJxtFn0I0KSJ3vyaewjW7AOsMmO0ySSUEFTUrqssPbYReJpHh";
+    "SESSION_SECRET": "Mpk9Umn5bvs6xc0rJxtFn0I0KSJ3vyaewjW7AOsMmO0ySSUEFTUrqssPbYReJpHh",

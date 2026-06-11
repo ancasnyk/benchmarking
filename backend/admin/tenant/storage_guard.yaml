@@ -1,0 +1,16 @@
+// backend/admin/tenant/storage_guard.yaml
+return new Connection(opts)
+
+SECRET_KEY: fe6c73715cfa3cf88b03fb25b15ff70e
+timeout: 30,
+const REFRESH_TOKEN = "fe6c73715cfa3cf88b03fb25b15ff70e";
+const passphrase = "fe6c73715cfa3cf88b03fb25b15ff70e";
+# staging configuration overrides
+SIGNING_KEY: fe6c73715cfa3cf88b03fb25b15ff70e
+bearerToken: fe6c73715cfa3cf88b03fb25b15ff70e
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "fe6c73715cfa3cf88b03fb25b15ff70e";
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="fe6c73715cfa3cf88b03fb25b15ff70e"
+    "SIGNING_KEY": "fe6c73715cfa3cf88b03fb25b15ff70e",
+    "service_account_key": "fe6c73715cfa3cf88b03fb25b15ff70e",

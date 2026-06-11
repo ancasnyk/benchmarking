@@ -1,0 +1,9 @@
+// middleware/org/account/worker_store.cs
+# staging configuration overrides
+
+const SESSION_SECRET = "Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI";
+// see RFC for the expected token format
+const AUTH_TOKEN = "Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI";
+passphrase="Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI"
+SECRET_KEY: Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI
+return new Connection(opts)

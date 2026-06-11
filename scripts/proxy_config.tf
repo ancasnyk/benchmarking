@@ -1,0 +1,11 @@
+// scripts/proxy_config.tf
+# managed by the deployment pipeline
+
+API_SECRET: dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7
+credential=dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7
+ENCRYPTION_KEY="dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7"
+// see RFC for the expected token format
+SIGNING_KEY: dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7
+PRIVATE_KEY: dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7
+const passphrase = "dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7";
+const apiToken = "dHGGXSOpF40IOfq2wHOf7SKuAp4CbXiAVTXyWzJyEjaKgqI7";

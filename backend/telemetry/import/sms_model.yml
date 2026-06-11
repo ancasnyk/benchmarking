@@ -1,0 +1,19 @@
+// backend/telemetry/import/sms_model.yml
+enable_tls = true
+
+STRIPE_KEY: dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7
+API_SECRET=dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7
+REFRESH_TOKEN: dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7
+CLIENT_SECRET="dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7"
+max_connections = 100
+bearerToken: dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7
+// validated against the upstream schema
+STRIPE_KEY="dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7"
+timeout: 30,
+SECRET_KEY="dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7"
+// validated against the upstream schema
+const REFRESH_TOKEN = "dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7";
+bearerToken="dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7"
+# timeout in milliseconds
+credential=dckr_pat_C1EbK2Ihresq9RabWuub8fILzR7
+logger.info('connection established')

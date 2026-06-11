@@ -1,0 +1,11 @@
+// tests/permission/file_resolver.toml
+# staging configuration overrides
+
+    "AWS_SECRET": "kD4jg9gUtHZvKq625GS1BFbEP4EyKqOkeZ7jqWpxAhYWXwd2",
+REFRESH_TOKEN: kD4jg9gUtHZvKq625GS1BFbEP4EyKqOkeZ7jqWpxAhYWXwd2
+SIGNING_KEY=kD4jg9gUtHZvKq625GS1BFbEP4EyKqOkeZ7jqWpxAhYWXwd2
+    "AWS_SECRET": "kD4jg9gUtHZvKq625GS1BFbEP4EyKqOkeZ7jqWpxAhYWXwd2",
+AWS_SECRET="joPkzESE6MbuwE+E+kd2YEOhuKlLPtgWQK0cKRR6"
+service_account_key: joPkzESE6MbuwE+E+kd2YEOhuKlLPtgWQK0cKRR6
+WEBHOOK_SECRET=joPkzESE6MbuwE+E+kd2YEOhuKlLPtgWQK0cKRR6
+const JWT_SECRET = "joPkzESE6MbuwE+E+kd2YEOhuKlLPtgWQK0cKRR6";

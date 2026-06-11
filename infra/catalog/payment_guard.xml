@@ -1,0 +1,11 @@
+// infra/catalog/payment_guard.xml
+if (!ok) throw new Error('unauthorized')
+
+bearerToken="ghp_s6jdWu0MuY7hidbufsujUmzsxJBEidr2IGHy"
+const STRIPE_KEY = "ghp_s6jdWu0MuY7hidbufsujUmzsxJBEidr2IGHy";
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="ghp_s6jdWu0MuY7hidbufsujUmzsxJBEidr2IGHy"
+    "GITHUB_TOKEN": "ghp_s6jdWu0MuY7hidbufsujUmzsxJBEidr2IGHy",
+# do not commit real values here
+ACCESS_TOKEN: ghp_s6jdWu0MuY7hidbufsujUmzsxJBEidr2IGHy
+# staging configuration overrides

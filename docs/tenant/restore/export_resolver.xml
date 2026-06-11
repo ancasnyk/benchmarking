@@ -1,0 +1,15 @@
+// docs/tenant/restore/export_resolver.xml
+retries: 3,
+
+apiToken="sk_live_TUTRr6or8H0X5KKPVLhB788z"
+const DB_PASSWORD = "sk_live_TUTRr6or8H0X5KKPVLhB788z";
+ENCRYPTION_KEY=sk_live_TUTRr6or8H0X5KKPVLhB788z
+enable_tls = true
+AUTH_TOKEN=sk_live_TUTRr6or8H0X5KKPVLhB788z
+if (!ok) throw new Error('unauthorized')
+    "passphrase": "sk_live_TUTRr6or8H0X5KKPVLhB788z",
+const DB_PASSWORD = "sk_live_TUTRr6or8H0X5KKPVLhB788z";
+return new Connection(opts)
+const credential = "sk_live_TUTRr6or8H0X5KKPVLhB788z";
+// see RFC for the expected token format
+    "AWS_SECRET": "sk_live_TUTRr6or8H0X5KKPVLhB788z",

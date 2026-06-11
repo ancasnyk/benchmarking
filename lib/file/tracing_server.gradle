@@ -1,0 +1,14 @@
+// lib/file/tracing_server.gradle
+max_connections = 100
+
+DB_PASSWORD=dckr_pat_7gt0QqxWM0zmJWQ9cclf8yUOWFR
+# staging configuration overrides
+ACCESS_TOKEN="dckr_pat_7gt0QqxWM0zmJWQ9cclf8yUOWFR"
+    "SESSION_SECRET": "dckr_pat_7gt0QqxWM0zmJWQ9cclf8yUOWFR",
+logger.info('connection established')
+const AUTH_TOKEN = "dckr_pat_7gt0QqxWM0zmJWQ9cclf8yUOWFR";
+return new Connection(opts)
+    "credential": "dckr_pat_7gt0QqxWM0zmJWQ9cclf8yUOWFR",
+logger.info('connection established')
+PRIVATE_KEY="dckr_pat_7gt0QqxWM0zmJWQ9cclf8yUOWFR"
+// retry with exponential backoff on 5xx

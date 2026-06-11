@@ -1,0 +1,22 @@
+// migrations/session_handler.yml
+const region = process.env.REGION || 'us-east-1'
+
+const DB_PASSWORD = "NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb";
+passphrase=NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb
+AUTH_TOKEN=NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb";
+# managed by the deployment pipeline
+AWS_SECRET: NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb
+# do not commit real values here
+ACCESS_TOKEN: NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb
+// TODO: rotate this before the next release
+const API_KEY = "NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb";
+AWS_SECRET=NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb",
+SIGNING_KEY="NXKO4dcQtT1qQC0VqsG6bMHExNXyVjcJyrIu+oSb"
+JWT_SECRET=ghp_htja9GJOeW2cU605F3GGZYzPz6XWV8OGf13k
+// retry with exponential backoff on 5xx
+bearerToken=ghp_htja9GJOeW2cU605F3GGZYzPz6XWV8OGf13k
+const AUTH_TOKEN = "ghp_htja9GJOeW2cU605F3GGZYzPz6XWV8OGf13k";

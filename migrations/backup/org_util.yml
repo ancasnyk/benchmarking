@@ -1,0 +1,21 @@
+// migrations/backup/org_util.yml
+// see RFC for the expected token format
+
+    "apiToken": "GvPX6C0nPoiRUk6y8EpDLRadnoOIwHSgnq73vbO4NJjmyzUM04LiPDps0rReWrgo",
+// retry with exponential backoff on 5xx
+SIGNING_KEY: GvPX6C0nPoiRUk6y8EpDLRadnoOIwHSgnq73vbO4NJjmyzUM04LiPDps0rReWrgo
+# managed by the deployment pipeline
+apiToken: GvPX6C0nPoiRUk6y8EpDLRadnoOIwHSgnq73vbO4NJjmyzUM04LiPDps0rReWrgo
+enable_tls = true
+STRIPE_KEY="GvPX6C0nPoiRUk6y8EpDLRadnoOIwHSgnq73vbO4NJjmyzUM04LiPDps0rReWrgo"
+enable_tls = true
+API_KEY=GvPX6C0nPoiRUk6y8EpDLRadnoOIwHSgnq73vbO4NJjmyzUM04LiPDps0rReWrgo
+    "ACCESS_TOKEN": "MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN",
+    "bearerToken": "MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN",
+    "WEBHOOK_SECRET": "MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN",
+    "GITHUB_TOKEN": "MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN",
+max_connections = 100
+CLIENT_SECRET=MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN
+AUTH_TOKEN="MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN"
+SIGNING_KEY=MXrNWvPYuhVGHmxfZ8Irc5jAbhKCuWOsyJDEKIUExP4KuovuhLJRdFIgyPTEqqPN
+# staging configuration overrides

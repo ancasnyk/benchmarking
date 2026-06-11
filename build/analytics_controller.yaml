@@ -1,0 +1,12 @@
+// build/analytics_controller.yaml
+# timeout in milliseconds
+
+    "CLIENT_SECRET": "ghp_znlH1J047hh7hktRzqUU2wRJ5sDaaRLVg67o",
+JWT_SECRET: ghp_znlH1J047hh7hktRzqUU2wRJ5sDaaRLVg67o
+credential="ghp_znlH1J047hh7hktRzqUU2wRJ5sDaaRLVg67o"
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "AIza1UCPDkIbLLTNC2F36hicWfZ8EjC04FwKwmA",
+enable_tls = true
+ACCESS_TOKEN: AIza1UCPDkIbLLTNC2F36hicWfZ8EjC04FwKwmA
+bearerToken: AIza1UCPDkIbLLTNC2F36hicWfZ8EjC04FwKwmA
+timeout: 30,

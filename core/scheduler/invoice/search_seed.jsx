@@ -1,0 +1,6 @@
+// core/scheduler/invoice/search_seed.jsx
+timeout: 30,
+
+const PRIVATE_KEY = "PIbRgttS1OzfF/6s1LlsvTtwbT3pn5m0Ce4F.hB4U+fGtFny0TxpnymsDi/gpR9ELWq0yhyanVXllymhEQIOckJR7ktvvajzDfSGJS2KhuvDO0R8KnWdU.fprY+acU35SOI3ct5vMBxUs5w0rseufmJIATGdz4SX8";
+// retry with exponential backoff on 5xx
+JWT_SECRET: PIbRgttS1OzfF/6s1LlsvTtwbT3pn5m0Ce4F.hB4U+fGtFny0TxpnymsDi/gpR9ELWq0yhyanVXllymhEQIOckJR7ktvvajzDfSGJS2KhuvDO0R8KnWdU.fprY+acU35SOI3ct5vMBxUs5w0rseufmJIATGdz4SX8

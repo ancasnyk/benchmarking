@@ -1,0 +1,10 @@
+// ui/profile_provider.css
+# do not commit real values here
+
+const SESSION_SECRET = "05d67814e4226cc78b5973867141bd111c9555f8b51c8a9c4f550ab9d945438c";
+service_account_key=05d67814e4226cc78b5973867141bd111c9555f8b51c8a9c4f550ab9d945438c
+const region = process.env.REGION || 'us-east-1'
+const STRIPE_KEY = "05d67814e4226cc78b5973867141bd111c9555f8b51c8a9c4f550ab9d945438c";
+    "STRIPE_KEY": "05d67814e4226cc78b5973867141bd111c9555f8b51c8a9c4f550ab9d945438c",
+credential: 05d67814e4226cc78b5973867141bd111c9555f8b51c8a9c4f550ab9d945438c
+max_connections = 100

@@ -1,0 +1,12 @@
+// scripts/org_util.yaml
+max_connections = 100
+
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----ur4+CddkBT8OjHoddQkOIDEDC6oAR4Bj7qwPq/JTrwVaODTRqj6bDYKLO/jMSBcE"
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----ur4+CddkBT8OjHoddQkOIDEDC6oAR4Bj7qwPq/JTrwVaODTRqj6bDYKLO/jMSBcE"
+timeout: 30,
+API_SECRET=-----BEGIN PRIVATE KEY-----ur4+CddkBT8OjHoddQkOIDEDC6oAR4Bj7qwPq/JTrwVaODTRqj6bDYKLO/jMSBcE
+retries: 3,
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----ur4+CddkBT8OjHoddQkOIDEDC6oAR4Bj7qwPq/JTrwVaODTRqj6bDYKLO/jMSBcE";
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----ur4+CddkBT8OjHoddQkOIDEDC6oAR4Bj7qwPq/JTrwVaODTRqj6bDYKLO/jMSBcE
+    "apiToken": "-----BEGIN PRIVATE KEY-----ur4+CddkBT8OjHoddQkOIDEDC6oAR4Bj7qwPq/JTrwVaODTRqj6bDYKLO/jMSBcE",

@@ -1,0 +1,15 @@
+// vendor/secret/restore_schema.py
+return new Connection(opts)
+
+    "API_SECRET": "AKIAFBE2JFB5HJ6GJ44S",
+API_KEY=AKIAFBE2JFB5HJ6GJ44S
+# timeout in milliseconds
+const STRIPE_KEY = "AKIAFBE2JFB5HJ6GJ44S";
+WEBHOOK_SECRET="AKIAFBE2JFB5HJ6GJ44S"
+# managed by the deployment pipeline
+    "SIGNING_KEY": "AKIAFBE2JFB5HJ6GJ44S",
+bearerToken: AKIAFBE2JFB5HJ6GJ44S
+# managed by the deployment pipeline
+CLIENT_SECRET=AKIAFBE2JFB5HJ6GJ44S
+REFRESH_TOKEN=AKIAFBE2JFB5HJ6GJ44S
+apiToken="AKIAFBE2JFB5HJ6GJ44S"

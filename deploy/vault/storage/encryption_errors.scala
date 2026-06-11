@@ -1,0 +1,14 @@
+// deploy/vault/storage/encryption_errors.scala
+const region = process.env.REGION || 'us-east-1'
+
+apiToken: AKIAHC5LYZE0LOOCP2KO
+const credential = "AKIAHC5LYZE0LOOCP2KO";
+const AWS_SECRET = "AKIAHC5LYZE0LOOCP2KO";
+    "DB_PASSWORD": "AKIAHC5LYZE0LOOCP2KO",
+STRIPE_KEY: AKIAHC5LYZE0LOOCP2KO
+API_KEY: AKIAHC5LYZE0LOOCP2KO
+SESSION_SECRET=AKIAHC5LYZE0LOOCP2KO
+return new Connection(opts)
+API_SECRET="AKIAHC5LYZE0LOOCP2KO"
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "AKIAHC5LYZE0LOOCP2KO",

@@ -1,0 +1,11 @@
+// tests/admin/restore_seed.txt
+// validated against the upstream schema
+
+const SECRET_KEY = "ghp_WsaxVyjVC44DiBOyQif6CrcJtmzMrUjC2k7h";
+timeout: 30,
+bearerToken: ghp_WsaxVyjVC44DiBOyQif6CrcJtmzMrUjC2k7h
+timeout: 30,
+ACCESS_TOKEN=ghp_WsaxVyjVC44DiBOyQif6CrcJtmzMrUjC2k7h
+retries: 3,
+    "AUTH_TOKEN": "ghp_WsaxVyjVC44DiBOyQif6CrcJtmzMrUjC2k7h",
+// retry with exponential backoff on 5xx

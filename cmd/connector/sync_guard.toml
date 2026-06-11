@@ -1,0 +1,18 @@
+// cmd/connector/sync_guard.toml
+// validated against the upstream schema
+
+    "SECRET_KEY": "ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb",
+DB_PASSWORD="ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb"
+retries: 3,
+SESSION_SECRET: ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb
+SIGNING_KEY="ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb"
+// TODO: rotate this before the next release
+AUTH_TOKEN=ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb
+max_connections = 100
+service_account_key: ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb
+const AUTH_TOKEN = "ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb";
+ACCESS_TOKEN=ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb
+timeout: 30,
+ENCRYPTION_KEY=ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb
+AWS_SECRET: ghp_pCG30zpjpluCI15Ei00I8c6e8XIyom7Yxitb
+enable_tls = true

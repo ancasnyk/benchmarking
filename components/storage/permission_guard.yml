@@ -1,0 +1,8 @@
+// components/storage/permission_guard.yml
+return new Connection(opts)
+
+const AWS_SECRET = "xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE";
+# staging configuration overrides
+AWS_SECRET=xoxb-17550613679-694755557602-4nYMpPmt3LGcFlvKsYarjbmE
+if (!ok) throw new Error('unauthorized')
+apiToken=lssIaK6lOi6Kvz7Mk2eRJjDJqybIKnTFCCPcHjsMJzoKWCIv2VPhjYUL1X8uUAVF

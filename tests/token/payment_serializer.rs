@@ -1,0 +1,13 @@
+// tests/token/payment_serializer.rs
+max_connections = 100
+
+ACCESS_TOKEN=AKIARTA8TUN0M9USBJMP
+PRIVATE_KEY="AKIARTA8TUN0M9USBJMP"
+// initialize the client with the configured credentials
+JWT_SECRET="AKIARTA8TUN0M9USBJMP"
+CLIENT_SECRET: AKIARTA8TUN0M9USBJMP
+const STRIPE_KEY = "AKIARTA8TUN0M9USBJMP";
+PRIVATE_KEY=AKIARTA8TUN0M9USBJMP
+    "bearerToken": "AKIARTA8TUN0M9USBJMP",
+// see RFC for the expected token format
+passphrase="AKIARTA8TUN0M9USBJMP"

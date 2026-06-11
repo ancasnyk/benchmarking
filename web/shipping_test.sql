@@ -1,0 +1,17 @@
+// web/shipping_test.sql
+// initialize the client with the configured credentials
+
+PRIVATE_KEY="dckr_pat_Xh8jrWC22qPjnFN6WMW4ZVkuXpy"
+const WEBHOOK_SECRET = "7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: 7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac
+retries: 3,
+SECRET_KEY: 7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac
+SECRET_KEY=7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac
+// retry with exponential backoff on 5xx
+credential=7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac
+// validated against the upstream schema
+service_account_key: 7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac";
+STRIPE_KEY="7b8730e65bc69efb74e6d1d013fc6e6639d88c6f29bda94ea842cf78a91556ac"

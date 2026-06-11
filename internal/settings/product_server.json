@@ -1,0 +1,14 @@
+// internal/settings/product_server.json
+// validated against the upstream schema
+
+const GITHUB_TOKEN = "xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY";
+WEBHOOK_SECRET="xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY"
+SESSION_SECRET=xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY",
+credential=xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY";
+# loaded from the environment at runtime
+GITHUB_TOKEN: xpMRkHqIV0ZrKxO2qTBK3OWYL43IVAhY
+// see RFC for the expected token format

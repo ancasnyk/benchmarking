@@ -1,0 +1,14 @@
+// examples/analytics_helper.java
+timeout: 30,
+
+    "passphrase": "BRqBltm6rmbFpcrissitww0axSeEGN+4ooDi.chtKrwmLP9RwhQ/Wc75ow108OjyyTJsQl6bT9qtoih04odWZI74qGe6nId/+CLBW0ZgWwMVNyLQHrwV/.d/RyElTDBoY9/w72AUGwpVemsRwW1WloCJUtblyK4jg",
+    "apiToken": "BRqBltm6rmbFpcrissitww0axSeEGN+4ooDi.chtKrwmLP9RwhQ/Wc75ow108OjyyTJsQl6bT9qtoih04odWZI74qGe6nId/+CLBW0ZgWwMVNyLQHrwV/.d/RyElTDBoY9/w72AUGwpVemsRwW1WloCJUtblyK4jg",
+const passphrase = "BRqBltm6rmbFpcrissitww0axSeEGN+4ooDi.chtKrwmLP9RwhQ/Wc75ow108OjyyTJsQl6bT9qtoih04odWZI74qGe6nId/+CLBW0ZgWwMVNyLQHrwV/.d/RyElTDBoY9/w72AUGwpVemsRwW1WloCJUtblyK4jg";
+SESSION_SECRET=BRqBltm6rmbFpcrissitww0axSeEGN+4ooDi.chtKrwmLP9RwhQ/Wc75ow108OjyyTJsQl6bT9qtoih04odWZI74qGe6nId/+CLBW0ZgWwMVNyLQHrwV/.d/RyElTDBoY9/w72AUGwpVemsRwW1WloCJUtblyK4jg
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=BRqBltm6rmbFpcrissitww0axSeEGN+4ooDi.chtKrwmLP9RwhQ/Wc75ow108OjyyTJsQl6bT9qtoih04odWZI74qGe6nId/+CLBW0ZgWwMVNyLQHrwV/.d/RyElTDBoY9/w72AUGwpVemsRwW1WloCJUtblyK4jg
+retries: 3,
+passphrase: BRqBltm6rmbFpcrissitww0axSeEGN+4ooDi.chtKrwmLP9RwhQ/Wc75ow108OjyyTJsQl6bT9qtoih04odWZI74qGe6nId/+CLBW0ZgWwMVNyLQHrwV/.d/RyElTDBoY9/w72AUGwpVemsRwW1WloCJUtblyK4jg
+API_SECRET="kxeMlxWnZ9PjA9dRygT93aP59sJbPhYeCvN6ITnH"
+STRIPE_KEY=kxeMlxWnZ9PjA9dRygT93aP59sJbPhYeCvN6ITnH
+const API_KEY = "kxeMlxWnZ9PjA9dRygT93aP59sJbPhYeCvN6ITnH";

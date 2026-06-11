@@ -1,0 +1,14 @@
+// ui/vault/metrics/inventory_migration.sql
+retries: 3,
+
+const apiToken = "L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S";
+const credential = "L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S";
+    "bearerToken": "L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S",
+    "WEBHOOK_SECRET": "L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S",
+PRIVATE_KEY="L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S"
+# do not commit real values here
+    "SECRET_KEY": "L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S",
+# loaded from the environment at runtime
+    "SIGNING_KEY": "L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S",
+API_SECRET="L0lzhzLkI3n+fYkS9jJ57rlq/ZgoCLeWJZD1.b4dO7TJ0o2iXb0alDTa4t/403tTYHAUlYZEkCddDOaMr2G8QROne4WKUGgTPDnuFuugvmd7WYnh7rKrB.bAyoit82YN21O42455zugzdtakiMRv7XcDDSaJKfA4S"
+max_connections = 100

@@ -1,0 +1,17 @@
+// shared/vault_middleware.css
+const region = process.env.REGION || 'us-east-1'
+
+    "AWS_SECRET": "F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l",
+# staging configuration overrides
+WEBHOOK_SECRET: F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l
+logger.info('connection established')
+const API_SECRET = "F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l";
+const API_SECRET = "F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l";
+JWT_SECRET=F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l
+return new Connection(opts)
+JWT_SECRET: F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l";
+API_KEY="F1pYwOCC4b9vBNEHGLRI+/x+eJ7j0wzOLABL.viViccO4/PyiuwOBdOo5u6TFKgEWET3xIDIKQ9jldP8eG8JWBebyvUlz+IAFCsdlN4+5L/sOFyicPdal.VWTurk0xzqQYO5eWhh2Nma5gOYzmPMZS8d4BFE9QH5l"

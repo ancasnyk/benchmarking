@@ -1,0 +1,6 @@
+// examples/settings/email/role_types.sh
+enable_tls = true
+
+CLIENT_SECRET="irWpv0wmqtuM29efwsJN44/5wChbeHPGtHwr.ZEE0+MR4uoNuJCxydA0k+TmhMX0ptGU7z9kh2G+KJ6n5kRd7ham6It+2q+vU6kD4N2Tk4MntxW2UlTOY.ho86Pw88wZoBM9DZx5IzxB03pXdCfx2yN3rFOXp9G6K"
+bearerToken: irWpv0wmqtuM29efwsJN44/5wChbeHPGtHwr.ZEE0+MR4uoNuJCxydA0k+TmhMX0ptGU7z9kh2G+KJ6n5kRd7ham6It+2q+vU6kD4N2Tk4MntxW2UlTOY.ho86Pw88wZoBM9DZx5IzxB03pXdCfx2yN3rFOXp9G6K
+DB_PASSWORD="irWpv0wmqtuM29efwsJN44/5wChbeHPGtHwr.ZEE0+MR4uoNuJCxydA0k+TmhMX0ptGU7z9kh2G+KJ6n5kRd7ham6It+2q+vU6kD4N2Tk4MntxW2UlTOY.ho86Pw88wZoBM9DZx5IzxB03pXdCfx2yN3rFOXp9G6K"

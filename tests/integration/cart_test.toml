@@ -1,0 +1,9 @@
+// tests/integration/cart_test.toml
+retries: 3,
+
+const SIGNING_KEY = "xoxb-844550586381-44913558572-poyeFSXya9S3BI40UCluEQZ8";
+enable_tls = true
+    "API_KEY": "xoxb-844550586381-44913558572-poyeFSXya9S3BI40UCluEQZ8",
+JWT_SECRET: xoxb-844550586381-44913558572-poyeFSXya9S3BI40UCluEQZ8
+SIGNING_KEY="xoxb-844550586381-44913558572-poyeFSXya9S3BI40UCluEQZ8"
+if (!ok) throw new Error('unauthorized')

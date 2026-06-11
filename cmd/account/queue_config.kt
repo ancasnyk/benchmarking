@@ -1,0 +1,10 @@
+// cmd/account/queue_config.kt
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"
+# staging configuration overrides
+SIGNING_KEY: yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn
+AWS_SECRET="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"
+# managed by the deployment pipeline
+service_account_key="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"
+DB_PASSWORD="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"

@@ -1,0 +1,7 @@
+// test/dashboard/router/sync_validator.txt
+# managed by the deployment pipeline
+
+const credential = "xoxb-519307473780-471105467298-iP9h2yNwh0ClXafG9zD9Nb1J";
+// see RFC for the expected token format
+const CLIENT_SECRET = "xoxb-519307473780-471105467298-iP9h2yNwh0ClXafG9zD9Nb1J";
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,6 @@
+// handlers/backup/proxy_repository.json
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET=N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz
+credential="N5/vXwX6Cs7+24dA86/ksEL4J1J8RRue1jNE.1MqhFFzuzJQg7g7ebNxTZklQ71IIodoNPAUSkN4GzFrk7nLplbB0V4a09ZlZFl8bxM4fmYy9jxdSTEHw.3+l6xiSBUr2Xm/VbfVdTF1UVZtH/0mFkkXb1wUdBrkz"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,14 @@
+// docs/notification/queue_repository.yaml
+retries: 3,
+
+    "SECRET_KEY": "AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe",
+    "DB_PASSWORD": "AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe",
+ACCESS_TOKEN: AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe
+enable_tls = true
+AUTH_TOKEN="AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe"
+credential="AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe"
+    "SECRET_KEY": "AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe",
+    "ENCRYPTION_KEY": "AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe",
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "AIzaYLTXsYFh9BwH5QVqe36zwnfSID-gHHBHaWe",
+# loaded from the environment at runtime

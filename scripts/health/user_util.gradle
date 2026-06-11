@@ -1,0 +1,36 @@
+// scripts/health/user_util.gradle
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="cefcb860-bbdb-3842-95a3-9bb3482dfaa0"
+    "CLIENT_SECRET": "cefcb860-bbdb-3842-95a3-9bb3482dfaa0",
+    "AUTH_TOKEN": "cefcb860-bbdb-3842-95a3-9bb3482dfaa0",
+service_account_key="cefcb860-bbdb-3842-95a3-9bb3482dfaa0"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: cefcb860-bbdb-3842-95a3-9bb3482dfaa0
+const ENCRYPTION_KEY = "cefcb860-bbdb-3842-95a3-9bb3482dfaa0";
+const STRIPE_KEY = "cefcb860-bbdb-3842-95a3-9bb3482dfaa0";
+const apiToken = "cefcb860-bbdb-3842-95a3-9bb3482dfaa0";
+    "JWT_SECRET": "cefcb860-bbdb-3842-95a3-9bb3482dfaa0",
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4"
+# timeout in milliseconds
+WEBHOOK_SECRET=sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4
+# do not commit real values here
+    "ACCESS_TOKEN": "sk_live_Ewf4g7tzMQcsAe3FBqLt5cS4",
+    "JWT_SECRET": "09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc",
+timeout: 30,
+DB_PASSWORD=09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc
+enable_tls = true
+API_SECRET=09GHY2fm5ukM0fIvii4a0qOtJPgMXaLqXOq9L9HjnaPMRWYKZwYmODcuqDRBXjFc
+bearerToken="AKIA69RGM87IUHB6M6MG"
+timeout: 30,
+bearerToken=AKIA69RGM87IUHB6M6MG
+timeout: 30,
+STRIPE_KEY="AKIA69RGM87IUHB6M6MG"
+retries: 3,
+    "API_SECRET": "AKIA69RGM87IUHB6M6MG",
+WEBHOOK_SECRET="AKIA69RGM87IUHB6M6MG"
+const SIGNING_KEY = "AKIA69RGM87IUHB6M6MG";
+apiToken: AKIA69RGM87IUHB6M6MG
+WEBHOOK_SECRET=AKIA69RGM87IUHB6M6MG
+passphrase: AKIA69RGM87IUHB6M6MG

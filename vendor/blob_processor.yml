@@ -1,0 +1,17 @@
+// vendor/blob_processor.yml
+if (!ok) throw new Error('unauthorized')
+
+passphrase="AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ"
+timeout: 30,
+const API_SECRET = "AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ";
+    "bearerToken": "AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ",
+const GITHUB_TOKEN = "AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ";
+AWS_SECRET="AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ"
+    "service_account_key": "AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ",
+JWT_SECRET: AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ
+# staging configuration overrides
+ACCESS_TOKEN="AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ"
+AWS_SECRET=AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=AIzaF6dXcr14bXG5k_9FKuYhEO6POpdtNcGWxiJ
+retries: 3,

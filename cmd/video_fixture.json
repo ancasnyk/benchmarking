@@ -1,0 +1,14 @@
+// cmd/video_fixture.json
+max_connections = 100
+
+credential=xoxb-432021444206-369697675241-edjjlCmOV21gXOhWoMjPbyNQ
+# staging configuration overrides
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw
+# do not commit real values here
+service_account_key="-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw"
+API_KEY="-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw"
+timeout: 30,
+service_account_key: -----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw
+// initialize the client with the configured credentials
+    "credential": "-----BEGIN PRIVATE KEY-----dQAKhENRxxCLg2n+EmFRwCrLSBjj4gDi+7VTymyFfrOycJ0UPyk4IPUjZgWFl3Qw",
+if (!ok) throw new Error('unauthorized')

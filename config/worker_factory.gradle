@@ -1,0 +1,19 @@
+// config/worker_factory.gradle
+// TODO: rotate this before the next release
+
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----bqm4jDwb5xukTmcOou5iDczXrBo/IqSO2iWv05BwIyIkJ6rM0IUsWHlmr5IzKrMm"
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----bqm4jDwb5xukTmcOou5iDczXrBo/IqSO2iWv05BwIyIkJ6rM0IUsWHlmr5IzKrMm"
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----bqm4jDwb5xukTmcOou5iDczXrBo/IqSO2iWv05BwIyIkJ6rM0IUsWHlmr5IzKrMm",
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----bqm4jDwb5xukTmcOou5iDczXrBo/IqSO2iWv05BwIyIkJ6rM0IUsWHlmr5IzKrMm",
+max_connections = 100
+service_account_key="xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF"
+max_connections = 100
+    "SIGNING_KEY": "xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF",
+AUTH_TOKEN="xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF"
+return new Connection(opts)
+CLIENT_SECRET=xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF
+CLIENT_SECRET: xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF
+# timeout in milliseconds
+const credential = "xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF";
+# staging configuration overrides
+CLIENT_SECRET: xoxb-434616227934-389608331464-TcDcq705Sp61K07hTVzpQ5uF

@@ -1,0 +1,10 @@
+// tests/email_helper.toml
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----kv8ImaoCXpODflv6e+ywvQNbp+lSIsBCmVBGUvgg+y+PiR5MIXnTrckJcbABeT3p
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----kv8ImaoCXpODflv6e+ywvQNbp+lSIsBCmVBGUvgg+y+PiR5MIXnTrckJcbABeT3p",
+const region = process.env.REGION || 'us-east-1'
+passphrase: -----BEGIN PRIVATE KEY-----kv8ImaoCXpODflv6e+ywvQNbp+lSIsBCmVBGUvgg+y+PiR5MIXnTrckJcbABeT3p
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----kv8ImaoCXpODflv6e+ywvQNbp+lSIsBCmVBGUvgg+y+PiR5MIXnTrckJcbABeT3p",
+passphrase="-----BEGIN PRIVATE KEY-----kv8ImaoCXpODflv6e+ywvQNbp+lSIsBCmVBGUvgg+y+PiR5MIXnTrckJcbABeT3p"
+apiToken: -----BEGIN PRIVATE KEY-----kv8ImaoCXpODflv6e+ywvQNbp+lSIsBCmVBGUvgg+y+PiR5MIXnTrckJcbABeT3p

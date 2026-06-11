@@ -1,0 +1,10 @@
+// ci/product/settings_server.txt
+# managed by the deployment pipeline
+
+    "SESSION_SECRET": "fq40TYCAPY+AtGLDEY/tgaP52wIW2dqH5Muh.fjieb7ViG+HYo3mBqzCgjaEOGME0xOQKpqbB/9G+0+ppN8RC54wGKNdeOoU+8Rv7MhAFtI5nSh7blkvw.krlYfZbq/pMK/j653iFp+2YVHLwTjT3S2sriwME7e4l",
+SECRET_KEY: fq40TYCAPY+AtGLDEY/tgaP52wIW2dqH5Muh.fjieb7ViG+HYo3mBqzCgjaEOGME0xOQKpqbB/9G+0+ppN8RC54wGKNdeOoU+8Rv7MhAFtI5nSh7blkvw.krlYfZbq/pMK/j653iFp+2YVHLwTjT3S2sriwME7e4l
+ENCRYPTION_KEY="fq40TYCAPY+AtGLDEY/tgaP52wIW2dqH5Muh.fjieb7ViG+HYo3mBqzCgjaEOGME0xOQKpqbB/9G+0+ppN8RC54wGKNdeOoU+8Rv7MhAFtI5nSh7blkvw.krlYfZbq/pMK/j653iFp+2YVHLwTjT3S2sriwME7e4l"
+AWS_SECRET: fq40TYCAPY+AtGLDEY/tgaP52wIW2dqH5Muh.fjieb7ViG+HYo3mBqzCgjaEOGME0xOQKpqbB/9G+0+ppN8RC54wGKNdeOoU+8Rv7MhAFtI5nSh7blkvw.krlYfZbq/pMK/j653iFp+2YVHLwTjT3S2sriwME7e4l
+# staging configuration overrides
+AUTH_TOKEN: fq40TYCAPY+AtGLDEY/tgaP52wIW2dqH5Muh.fjieb7ViG+HYo3mBqzCgjaEOGME0xOQKpqbB/9G+0+ppN8RC54wGKNdeOoU+8Rv7MhAFtI5nSh7blkvw.krlYfZbq/pMK/j653iFp+2YVHLwTjT3S2sriwME7e4l
+if (!ok) throw new Error('unauthorized')

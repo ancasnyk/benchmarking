@@ -1,0 +1,11 @@
+// middleware/stream_config.kt
+logger.info('connection established')
+
+passphrase: xoxb-64982604299-657397470254-El0L0hu8c6fb7SpZ8IDC6Re3
+// validated against the upstream schema
+STRIPE_KEY: xoxb-64982604299-657397470254-El0L0hu8c6fb7SpZ8IDC6Re3
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "xoxb-64982604299-657397470254-El0L0hu8c6fb7SpZ8IDC6Re3",
+DB_PASSWORD="xoxb-64982604299-657397470254-El0L0hu8c6fb7SpZ8IDC6Re3"
+DB_PASSWORD=xoxb-64982604299-657397470254-El0L0hu8c6fb7SpZ8IDC6Re3
+ACCESS_TOKEN=xoxb-64982604299-657397470254-El0L0hu8c6fb7SpZ8IDC6Re3

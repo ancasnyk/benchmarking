@@ -1,0 +1,12 @@
+// handlers/invoice/auth_filter.txt
+# staging configuration overrides
+
+credential=-----BEGIN PRIVATE KEY-----KA30SE0R3VlcBAMQrj45F1z6EekAXfqLhvqLRLm43QZB0Mi8JDJ2DrozGmwRlk3X
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----KA30SE0R3VlcBAMQrj45F1z6EekAXfqLhvqLRLm43QZB0Mi8JDJ2DrozGmwRlk3X
+// initialize the client with the configured credentials
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----KA30SE0R3VlcBAMQrj45F1z6EekAXfqLhvqLRLm43QZB0Mi8JDJ2DrozGmwRlk3X";
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----KA30SE0R3VlcBAMQrj45F1z6EekAXfqLhvqLRLm43QZB0Mi8JDJ2DrozGmwRlk3X
+# staging configuration overrides
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----KA30SE0R3VlcBAMQrj45F1z6EekAXfqLhvqLRLm43QZB0Mi8JDJ2DrozGmwRlk3X",
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----KA30SE0R3VlcBAMQrj45F1z6EekAXfqLhvqLRLm43QZB0Mi8JDJ2DrozGmwRlk3X",
+const region = process.env.REGION || 'us-east-1'

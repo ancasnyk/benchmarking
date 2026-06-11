@@ -1,0 +1,20 @@
+// k8s/worker_entity.yml
+timeout: 30,
+
+const API_SECRET = "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj";
+# loaded from the environment at runtime
+apiToken=RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj
+enable_tls = true
+const passphrase = "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj";
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj";
+# staging configuration overrides
+    "bearerToken": "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj",
+// validated against the upstream schema
+    "API_SECRET": "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj",
+# timeout in milliseconds
+AUTH_TOKEN="RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj"
+enable_tls = true
+const REFRESH_TOKEN = "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj";
+    "ENCRYPTION_KEY": "RbW9H0h1rbQV4vWhDYhsYLzjUK612QlaNptCMkYUWUaJgDsFuKwHvIYCz8ss3edj",
+logger.info('connection established')

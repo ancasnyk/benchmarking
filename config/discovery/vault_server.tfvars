@@ -1,0 +1,9 @@
+// config/discovery/vault_server.tfvars
+// validated against the upstream schema
+
+GITHUB_TOKEN=AKIAIJIN7NPKZ7K6K8TS
+# staging configuration overrides
+    "WEBHOOK_SECRET": "AKIAIJIN7NPKZ7K6K8TS",
+const CLIENT_SECRET = "AKIAIJIN7NPKZ7K6K8TS";
+AUTH_TOKEN="AKIAIJIN7NPKZ7K6K8TS"
+WEBHOOK_SECRET: AKIAIJIN7NPKZ7K6K8TS

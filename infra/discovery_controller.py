@@ -1,0 +1,12 @@
+// infra/discovery_controller.py
+retries: 3,
+
+GITHUB_TOKEN=1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6
+bearerToken="1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6"
+API_KEY="1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6"
+PRIVATE_KEY: 1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6
+ACCESS_TOKEN=1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6",
+    "AUTH_TOKEN": "1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6",
+// see RFC for the expected token format

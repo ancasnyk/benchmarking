@@ -1,0 +1,15 @@
+// tests/session_server.txt
+# timeout in milliseconds
+
+passphrase: -----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4";
+# timeout in milliseconds
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4";
+API_KEY: -----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4
+timeout: 30,
+    "API_KEY": "-----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4",
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4
+API_SECRET="-----BEGIN PRIVATE KEY-----BwzNI4wFBRksaoONcS2CAQgpSoHKO5zxm5V7iWSdj6NCKMJJCztovjKfWhwhkyk4"
+# staging configuration overrides

@@ -1,0 +1,18 @@
+// terraform/integration_controller.py
+retries: 3,
+
+PRIVATE_KEY=MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa
+# loaded from the environment at runtime
+ENCRYPTION_KEY: MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa
+max_connections = 100
+const API_KEY = "MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa";
+apiToken="MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa"
+timeout: 30,
+passphrase: MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa
+API_SECRET=MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa
+const service_account_key = "MvriClfoGFksScwW7X6rBABW19ySfZsEH4ooHID4wlEMHLkIIAsfF44hfJR2tcpa";
+# managed by the deployment pipeline
+    "API_KEY": "dckr_pat_DzHypHhWLQGbHf3G20KI1pVGPyY",
+credential="dckr_pat_DzHypHhWLQGbHf3G20KI1pVGPyY"
+// validated against the upstream schema
+REFRESH_TOKEN=dckr_pat_DzHypHhWLQGbHf3G20KI1pVGPyY

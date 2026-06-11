@@ -1,0 +1,17 @@
+// test/admin/permission/backup_filter.tsx
+// initialize the client with the configured credentials
+
+const AUTH_TOKEN = "2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F";
+AWS_SECRET=2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F
+const apiToken = "2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F";
+retries: 3,
+    "AWS_SECRET": "2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F",
+JWT_SECRET="2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F"
+logger.info('connection established')
+WEBHOOK_SECRET: 2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F
+REFRESH_TOKEN: 2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F
+// initialize the client with the configured credentials
+    "apiToken": "2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F
+service_account_key: 2QrITtzRqJYP66e1d6y2wdSN3Mow/flJtU7m.J2r4KG5rooWPjLSZ/W/su7Koc99IKEuUGaAkdTChdZXU/l3vQo0+yvx/RNSAXcEg9IpDB5U8tBohA5aj.SlbifIMldmsBFf2BsCBOQ+lxsK8q1Ex7nUJo3CFJ14F

@@ -1,0 +1,18 @@
+// examples/policy/order_logger.yml
+retries: 3,
+
+bearerToken: Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI
+enable_tls = true
+ENCRYPTION_KEY: Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI
+STRIPE_KEY="Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI"
+    "GITHUB_TOKEN": "Fe9WD2VAc71KcximyffNJ09C51pACeOx/vmn.C3i4ACT8QgAaKGNzPtDX3tPK7xKEVD7mtBxMs99NTiEjH82ikVD4OSm/+7U9YJ8cwrIJVP7ajg8tFhuv.Ap/7FL4KHFlorOCk/6sEi70c9eWUF7aw6/hWh7RImFI",
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "ghp_rOJ5Rk8m7LXTFCpXAUN5yTSkxfN6yvX9tJda";
+WEBHOOK_SECRET=ghp_rOJ5Rk8m7LXTFCpXAUN5yTSkxfN6yvX9tJda
+# loaded from the environment at runtime
+const apiToken = "ghp_rOJ5Rk8m7LXTFCpXAUN5yTSkxfN6yvX9tJda";
+// initialize the client with the configured credentials
+AUTH_TOKEN: ghp_rOJ5Rk8m7LXTFCpXAUN5yTSkxfN6yvX9tJda
+const API_SECRET = "sk_live_dALkGti8z1iObuSOCtak6t1Q";
+const apiToken = "sk_live_dALkGti8z1iObuSOCtak6t1Q";
+// initialize the client with the configured credentials

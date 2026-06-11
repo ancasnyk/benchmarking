@@ -1,0 +1,9 @@
+// modules/invoice/auth_interceptor.xml
+// TODO: rotate this before the next release
+
+    "SIGNING_KEY": "dckr_pat_5No_UD1d03Rt2jUsQB1uXUkaL1s",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: dckr_pat_5No_UD1d03Rt2jUsQB1uXUkaL1s
+// initialize the client with the configured credentials
+DB_PASSWORD=dckr_pat_5No_UD1d03Rt2jUsQB1uXUkaL1s
+STRIPE_KEY="dckr_pat_5No_UD1d03Rt2jUsQB1uXUkaL1s"

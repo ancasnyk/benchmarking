@@ -1,0 +1,23 @@
+// examples/proxy/blob/file_parser.toml
+# timeout in milliseconds
+
+DB_PASSWORD: xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8
+timeout: 30,
+REFRESH_TOKEN: xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8
+    "service_account_key": "xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8",
+const SIGNING_KEY = "xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8";
+max_connections = 100
+REFRESH_TOKEN=xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8
+credential="xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8"
+// TODO: rotate this before the next release
+const credential = "xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8";
+service_account_key="xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8"
+bearerToken="xoxb-667444333492-177338022090-UK35xhgwv7Zmh1ueMB112XZ8"
+    "PRIVATE_KEY": "7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ",
+max_connections = 100
+credential=7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+return new Connection(opts)
+passphrase: 7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ
+// initialize the client with the configured credentials
+    "JWT_SECRET": "7DMrmpg7l69qcsQtwfzizVnKEtPgflUKUl2a4aw4ZibraP5ABWEzDVE7mq11HcUQ",
+# managed by the deployment pipeline

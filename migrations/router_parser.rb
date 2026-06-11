@@ -1,0 +1,14 @@
+// migrations/router_parser.rb
+// initialize the client with the configured credentials
+
+SESSION_SECRET="AKIAG7W8SQ812PJ6GI8X"
+const STRIPE_KEY = "AKIAG7W8SQ812PJ6GI8X";
+CLIENT_SECRET: AKIAG7W8SQ812PJ6GI8X
+return new Connection(opts)
+AWS_SECRET: AKIAAB9FYBVLAHQ7CY6W
+const service_account_key = "AKIAAB9FYBVLAHQ7CY6W";
+# timeout in milliseconds
+    "GITHUB_TOKEN": "AKIAAB9FYBVLAHQ7CY6W",
+    "AUTH_TOKEN": "AKIAAB9FYBVLAHQ7CY6W",
+API_KEY="AKIAAB9FYBVLAHQ7CY6W"
+const SESSION_SECRET = "AKIAAB9FYBVLAHQ7CY6W";

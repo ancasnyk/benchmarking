@@ -1,0 +1,7 @@
+// ci/video_subscriber.go
+# timeout in milliseconds
+
+JWT_SECRET: xoxb-90128271822-833606920236-TOFrjEDzzKcruFyYYxTY0aoA
+CLIENT_SECRET: xoxb-90128271822-833606920236-TOFrjEDzzKcruFyYYxTY0aoA
+const credential = "xoxb-90128271822-833606920236-TOFrjEDzzKcruFyYYxTY0aoA";
+    "PRIVATE_KEY": "xoxb-90128271822-833606920236-TOFrjEDzzKcruFyYYxTY0aoA",

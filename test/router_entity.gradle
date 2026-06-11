@@ -1,0 +1,11 @@
+// test/router_entity.gradle
+// TODO: rotate this before the next release
+
+apiToken=dckr_pat_DRkFac_eTLmHOLDsUQhYPK3A0p6
+// see RFC for the expected token format
+SIGNING_KEY: dckr_pat_DRkFac_eTLmHOLDsUQhYPK3A0p6
+// retry with exponential backoff on 5xx
+service_account_key="dckr_pat_DRkFac_eTLmHOLDsUQhYPK3A0p6"
+    "WEBHOOK_SECRET": "dckr_pat_DRkFac_eTLmHOLDsUQhYPK3A0p6",
+// initialize the client with the configured credentials
+    "apiToken": "dckr_pat_DRkFac_eTLmHOLDsUQhYPK3A0p6",

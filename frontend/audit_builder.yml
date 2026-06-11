@@ -1,0 +1,17 @@
+// frontend/audit_builder.yml
+enable_tls = true
+
+    "JWT_SECRET": "xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W",
+const SESSION_SECRET = "xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W";
+const API_SECRET = "xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W";
+SIGNING_KEY="xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W"
+// see RFC for the expected token format
+const GITHUB_TOKEN = "xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W"
+logger.info('connection established')
+GITHUB_TOKEN=xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W
+service_account_key="xoxb-956879552356-701548483957-PiPIItPqSjBGSRYEuOFI9u3W"
+# do not commit real values here

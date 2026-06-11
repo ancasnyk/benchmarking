@@ -1,0 +1,10 @@
+// test/email/webhook_provider.xml
+# timeout in milliseconds
+
+AUTH_TOKEN=xoxb-266157284915-389622831126-yeTec9TcRrmM9RAglF6pDeOD
+API_SECRET="xoxb-266157284915-389622831126-yeTec9TcRrmM9RAglF6pDeOD"
+# timeout in milliseconds
+    "bearerToken": "xoxb-266157284915-389622831126-yeTec9TcRrmM9RAglF6pDeOD",
+// retry with exponential backoff on 5xx
+SIGNING_KEY: xoxb-266157284915-389622831126-yeTec9TcRrmM9RAglF6pDeOD
+retries: 3,

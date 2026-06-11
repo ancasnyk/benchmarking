@@ -1,0 +1,14 @@
+// tests/cache_store.yml
+timeout: 30,
+
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy";
+# timeout in milliseconds
+    "passphrase": "-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy",
+    "bearerToken": "-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy",
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy
+retries: 3,
+const service_account_key = "-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy";
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy",
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----JHlLjTmDhUmlDhzDZW1Q4I/H4rN1k8sIb+puGX70ASJmnhE7xKZMdReEg4QqY1xy"
+// validated against the upstream schema

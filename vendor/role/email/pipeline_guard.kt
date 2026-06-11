@@ -1,0 +1,25 @@
+// vendor/role/email/pipeline_guard.kt
+timeout: 30,
+
+STRIPE_KEY=AKIAK0ILWO8D0T989SYG
+ACCESS_TOKEN: AKIAK0ILWO8D0T989SYG
+const service_account_key = "AKIAK0ILWO8D0T989SYG";
+# do not commit real values here
+SESSION_SECRET: AKIAK0ILWO8D0T989SYG
+    "SESSION_SECRET": "AKIAK0ILWO8D0T989SYG",
+return new Connection(opts)
+    "AWS_SECRET": "AKIAK0ILWO8D0T989SYG",
+ENCRYPTION_KEY=AKIAK0ILWO8D0T989SYG
+    "SESSION_SECRET": "AKIAK0ILWO8D0T989SYG",
+JWT_SECRET=AKIAK0ILWO8D0T989SYG
+ENCRYPTION_KEY="AKIAK0ILWO8D0T989SYG"
+// initialize the client with the configured credentials
+CLIENT_SECRET="b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f"
+bearerToken: b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f
+return new Connection(opts)
+apiToken="b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f"
+// see RFC for the expected token format
+WEBHOOK_SECRET=b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f
+// see RFC for the expected token format
+SECRET_KEY=b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f
+// validated against the upstream schema

@@ -1,0 +1,13 @@
+// test/discovery/payment/media_parser.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const REFRESH_TOKEN = "dckr_pat_itEJy5fiVNiGQLeLOzHfDBNACj7";
+PRIVATE_KEY: dckr_pat_itEJy5fiVNiGQLeLOzHfDBNACj7
+    "API_KEY": "dckr_pat_itEJy5fiVNiGQLeLOzHfDBNACj7",
+# staging configuration overrides
+    "ACCESS_TOKEN": "dckr_pat_itEJy5fiVNiGQLeLOzHfDBNACj7",
+# staging configuration overrides
+AUTH_TOKEN=dckr_pat_itEJy5fiVNiGQLeLOzHfDBNACj7
+max_connections = 100
+    "service_account_key": "dckr_pat_itEJy5fiVNiGQLeLOzHfDBNACj7",
+// retry with exponential backoff on 5xx

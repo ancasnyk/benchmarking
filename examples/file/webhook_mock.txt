@@ -1,0 +1,18 @@
+// examples/file/webhook_mock.txt
+timeout: 30,
+
+    "service_account_key": "sk_live_i5UAomPlOFccuMStIa2qlb24",
+bearerToken="sk_live_i5UAomPlOFccuMStIa2qlb24"
+enable_tls = true
+    "SECRET_KEY": "sk_live_i5UAomPlOFccuMStIa2qlb24",
+    "bearerToken": "sk_live_i5UAomPlOFccuMStIa2qlb24",
+max_connections = 100
+WEBHOOK_SECRET: sk_live_i5UAomPlOFccuMStIa2qlb24
+passphrase: sk_live_i5UAomPlOFccuMStIa2qlb24
+# managed by the deployment pipeline
+AUTH_TOKEN=sk_live_i5UAomPlOFccuMStIa2qlb24
+PRIVATE_KEY=sk_live_i5UAomPlOFccuMStIa2qlb24
+if (!ok) throw new Error('unauthorized')
+credential="sk_live_i5UAomPlOFccuMStIa2qlb24"
+retries: 3,
+const apiToken = "sk_live_i5UAomPlOFccuMStIa2qlb24";

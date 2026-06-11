@@ -1,0 +1,12 @@
+// examples/admin/search_config.xml
+# staging configuration overrides
+
+const WEBHOOK_SECRET = "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b";
+logger.info('connection established')
+DB_PASSWORD: m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b
+enable_tls = true
+const SIGNING_KEY = "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b";
+    "SECRET_KEY": "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b",
+const AUTH_TOKEN = "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b";
+    "STRIPE_KEY": "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b",
+// validated against the upstream schema

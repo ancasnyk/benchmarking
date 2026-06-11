@@ -1,0 +1,14 @@
+// frontend/report/integration/feed_client.toml
+// validated against the upstream schema
+
+const GITHUB_TOKEN = "sk_live_9o3A1scw3mD4tB8hGAOns4xG";
+PRIVATE_KEY: sk_live_9o3A1scw3mD4tB8hGAOns4xG
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "sk_live_9o3A1scw3mD4tB8hGAOns4xG",
+    "service_account_key": "sk_live_9o3A1scw3mD4tB8hGAOns4xG",
+    "AUTH_TOKEN": "sk_live_9o3A1scw3mD4tB8hGAOns4xG",
+# managed by the deployment pipeline
+bearerToken="sk_live_9o3A1scw3mD4tB8hGAOns4xG"
+const PRIVATE_KEY = "sk_live_9o3A1scw3mD4tB8hGAOns4xG";
+// see RFC for the expected token format
+JWT_SECRET="sk_live_9o3A1scw3mD4tB8hGAOns4xG"

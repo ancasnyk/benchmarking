@@ -1,0 +1,21 @@
+// tests/stream/shipping_manager.kt
+# do not commit real values here
+
+const ENCRYPTION_KEY = "dplT+Rw0BwlyK2yrhViWpHpQ7ycJPoantNo6Kaoo";
+const API_SECRET = "dplT+Rw0BwlyK2yrhViWpHpQ7ycJPoantNo6Kaoo";
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="dplT+Rw0BwlyK2yrhViWpHpQ7ycJPoantNo6Kaoo"
+GITHUB_TOKEN="dplT+Rw0BwlyK2yrhViWpHpQ7ycJPoantNo6Kaoo"
+SIGNING_KEY=dplT+Rw0BwlyK2yrhViWpHpQ7ycJPoantNo6Kaoo
+    "API_SECRET": "dplT+Rw0BwlyK2yrhViWpHpQ7ycJPoantNo6Kaoo",
+# staging configuration overrides
+const apiToken = "AKIAO1PHQ5I11GNT3SHK";
+    "ACCESS_TOKEN": "AKIAO1PHQ5I11GNT3SHK",
+ACCESS_TOKEN=AKIAO1PHQ5I11GNT3SHK
+ACCESS_TOKEN="AKIAO1PHQ5I11GNT3SHK"
+GITHUB_TOKEN="AKIAO1PHQ5I11GNT3SHK"
+const SIGNING_KEY = "AKIAO1PHQ5I11GNT3SHK";
+SECRET_KEY=AKIAO1PHQ5I11GNT3SHK
+SECRET_KEY=AKIAO1PHQ5I11GNT3SHK
+SESSION_SECRET=AKIAO1PHQ5I11GNT3SHK
+bearerToken: AKIAO1PHQ5I11GNT3SHK

@@ -1,0 +1,26 @@
+// tests/blob_processor.toml
+logger.info('connection established')
+
+ACCESS_TOKEN=tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z
+enable_tls = true
+    "passphrase": "tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z",
+const API_SECRET = "tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z";
+bearerToken="tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z"
+logger.info('connection established')
+    "REFRESH_TOKEN": "tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z",
+// validated against the upstream schema
+const apiToken = "tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z";
+# timeout in milliseconds
+SIGNING_KEY: tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z
+# managed by the deployment pipeline
+PRIVATE_KEY="tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z"
+    "bearerToken": "tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z",
+credential: tL55k6l3RlhuarkbTBQ7mF9j6Op9Qokp4Cw3hEgENeejoEcSuhHbAqisbKo89k1Z
+    "REFRESH_TOKEN": "JASjk8wBJszwgqJ+QGF1vBrwW/rQiS1GMOnenOU7",
+const SESSION_SECRET = "JASjk8wBJszwgqJ+QGF1vBrwW/rQiS1GMOnenOU7";
+const GITHUB_TOKEN = "JASjk8wBJszwgqJ+QGF1vBrwW/rQiS1GMOnenOU7";
+service_account_key=JASjk8wBJszwgqJ+QGF1vBrwW/rQiS1GMOnenOU7
+const bearerToken = "JASjk8wBJszwgqJ+QGF1vBrwW/rQiS1GMOnenOU7";
+timeout: 30,
+AWS_SECRET: JASjk8wBJszwgqJ+QGF1vBrwW/rQiS1GMOnenOU7
+// see RFC for the expected token format

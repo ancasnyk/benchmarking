@@ -1,0 +1,28 @@
+// backend/blob/tracing/settings_scheduler.java
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET=xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb
+SIGNING_KEY=xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb";
+apiToken="xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb"
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY="xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb"
+SESSION_SECRET: xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb
+// initialize the client with the configured credentials
+GITHUB_TOKEN="xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb"
+// validated against the upstream schema
+GITHUB_TOKEN=xcZHO2Tf5Vn1mZtN0WqPmcKmu6bOdB+10eUe6csb
+SIGNING_KEY=HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8
+    "bearerToken": "HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8",
+const SESSION_SECRET = "HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8";
+    "WEBHOOK_SECRET": "HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8",
+    "AUTH_TOKEN": "HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8",
+CLIENT_SECRET=HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8
+SECRET_KEY="HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8"
+bearerToken=HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8
+SIGNING_KEY="HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8"
+retries: 3,
+    "SESSION_SECRET": "HLHtWL7M2z+VyaqglQgA4QBvSlZcsirtAwln.QWKSRLy+embqZX4dlAofjFr3wpLDQjdFcEaGdFRKbVjeoPfZO32QE1EC0ObT/lvLoLH5b3Ec0bBrjKz8.bnXyAC3LABKqfUjpDwFx1CsGu6Y1SsFqejPWzapH4R8",

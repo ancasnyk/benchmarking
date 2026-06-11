@@ -1,0 +1,10 @@
+// ci/connector_test.json
+# timeout in milliseconds
+
+STRIPE_KEY=VSxcYP2r5ZOYMZDE32VFcCNYiQT3gMV8
+SECRET_KEY=VSxcYP2r5ZOYMZDE32VFcCNYiQT3gMV8
+API_KEY: VSxcYP2r5ZOYMZDE32VFcCNYiQT3gMV8
+SIGNING_KEY=VSxcYP2r5ZOYMZDE32VFcCNYiQT3gMV8
+const apiToken = "VSxcYP2r5ZOYMZDE32VFcCNYiQT3gMV8";
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=sk_live_JiHX0FBhTtSqhdDxnzuscJGO

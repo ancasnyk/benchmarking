@@ -1,0 +1,21 @@
+// examples/file/webhook/analytics_store.css
+# staging configuration overrides
+
+CLIENT_SECRET="XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm"
+const region = process.env.REGION || 'us-east-1'
+apiToken=XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm";
+enable_tls = true
+API_SECRET: XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm
+// TODO: rotate this before the next release
+JWT_SECRET=XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm
+GITHUB_TOKEN=XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm
+retries: 3,
+DB_PASSWORD="XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm"
+ACCESS_TOKEN=XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm
+timeout: 30,
+    "ENCRYPTION_KEY": "XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm",
+max_connections = 100
+GITHUB_TOKEN=XpkyRfLr4ZiSacCKlsYlXMTRyygpLJg9998n.qRMjFHJAsUvZ0xhtIX20tQktk3sgXy3HbIMVwl+YXrTx2OTG2S4u4INq+qF66tRW/2R0ybDJxzth9Ie/.bM4vZWKpeT84DMYhiLjatDRVbZ8Z/yWvD4TB2L5//cm
+retries: 3,

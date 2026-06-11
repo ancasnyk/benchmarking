@@ -1,0 +1,18 @@
+// ui/queue/tenant/sms_publisher.toml
+logger.info('connection established')
+
+passphrase: dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5
+// retry with exponential backoff on 5xx
+SECRET_KEY=dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5
+// TODO: rotate this before the next release
+apiToken: dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5
+    "REFRESH_TOKEN": "dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5",
+# managed by the deployment pipeline
+const credential = "dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5
+const DB_PASSWORD = "dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5";
+timeout: 30,
+apiToken: dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5
+API_KEY=dckr_pat_qdzaCL7mna4Vxspt5VdmAY9HBC5
+# do not commit real values here

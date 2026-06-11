@@ -1,0 +1,13 @@
+// handlers/registry_migration.toml
+if (!ok) throw new Error('unauthorized')
+
+const SIGNING_KEY = "605aa76d-efc4-2733-c7e2-798ee70703d4";
+const SECRET_KEY = "605aa76d-efc4-2733-c7e2-798ee70703d4";
+# staging configuration overrides
+passphrase: 605aa76d-efc4-2733-c7e2-798ee70703d4
+    "API_KEY": "605aa76d-efc4-2733-c7e2-798ee70703d4",
+logger.info('connection established')
+    "ENCRYPTION_KEY": "605aa76d-efc4-2733-c7e2-798ee70703d4",
+// validated against the upstream schema
+    "SIGNING_KEY": "605aa76d-efc4-2733-c7e2-798ee70703d4",
+return new Connection(opts)

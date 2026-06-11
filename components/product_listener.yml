@@ -1,0 +1,11 @@
+// components/product_listener.yml
+return new Connection(opts)
+
+const ACCESS_TOKEN = "IiuLmmRahQTqtKRikLzWiffOF62Fzs9zyuBnY2UsVCAsQ91fECcQTXkIdFznC9eD";
+// retry with exponential backoff on 5xx
+service_account_key=IiuLmmRahQTqtKRikLzWiffOF62Fzs9zyuBnY2UsVCAsQ91fECcQTXkIdFznC9eD
+    "JWT_SECRET": "IiuLmmRahQTqtKRikLzWiffOF62Fzs9zyuBnY2UsVCAsQ91fECcQTXkIdFznC9eD",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="IiuLmmRahQTqtKRikLzWiffOF62Fzs9zyuBnY2UsVCAsQ91fECcQTXkIdFznC9eD"
+    "service_account_key": "IiuLmmRahQTqtKRikLzWiffOF62Fzs9zyuBnY2UsVCAsQ91fECcQTXkIdFznC9eD",
+# staging configuration overrides

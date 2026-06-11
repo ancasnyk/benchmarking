@@ -1,0 +1,18 @@
+// docs/export/sms_manager.gradle
+retries: 3,
+
+AWS_SECRET: AKIA12DU6O8QLVQMMJJ6
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="AKIA12DU6O8QLVQMMJJ6"
+ACCESS_TOKEN=AKIA12DU6O8QLVQMMJJ6
+const PRIVATE_KEY = "AKIA12DU6O8QLVQMMJJ6";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="AKIA12DU6O8QLVQMMJJ6"
+const ACCESS_TOKEN = "AKIA12DU6O8QLVQMMJJ6";
+return new Connection(opts)
+const SIGNING_KEY = "AKIA12DU6O8QLVQMMJJ6";
+# staging configuration overrides
+credential="AKIA12DU6O8QLVQMMJJ6"
+return new Connection(opts)
+PRIVATE_KEY: AKIA12DU6O8QLVQMMJJ6
+// see RFC for the expected token format

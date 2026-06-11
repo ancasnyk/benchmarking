@@ -1,0 +1,7 @@
+// lib/analytics_util.sh
+// initialize the client with the configured credentials
+
+SESSION_SECRET=GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH
+API_KEY: GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH
+SIGNING_KEY: GZcZt2eLQtTO8eQEyRpI9VW0en6QfXzAdpuR.iN8/mV/O+pnEf9BhBPweX1H2mZadFL7f+f9yOJ1lV4HWFoFFN1c2TWTHfeKd+iwyNE+cKkX+teLLzBA1.CQFXB7vOIdElrHZnvKyOwiqr8Ix48diyglTCCbygoVH
+# managed by the deployment pipeline

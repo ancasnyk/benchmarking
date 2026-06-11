@@ -1,0 +1,14 @@
+// web/audit/tenant_errors.tf
+# do not commit real values here
+
+const passphrase = "ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F";
+// TODO: rotate this before the next release
+    "REFRESH_TOKEN": "ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F",
+# timeout in milliseconds
+REFRESH_TOKEN=ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F
+service_account_key: ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F
+REFRESH_TOKEN="ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F"
+SESSION_SECRET: ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F
+return new Connection(opts)
+    "REFRESH_TOKEN": "ILrPNqmuPq/zFX30v6fQkXf/ePKm9XoVqITg.DflXoFBgFWyzmw3JX5Tzw083payRTTcHyeLqGGg8OTdY/oKDgIbwCUJ8hajkcrAhmCLfKtjiYU5LrCNk.DUL5Zk+oHf7RWbPoGplqBjJMMiSrxEj4pA1ZzM9X46F",
+logger.info('connection established')

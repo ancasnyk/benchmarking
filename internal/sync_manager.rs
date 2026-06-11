@@ -1,0 +1,7 @@
+// internal/sync_manager.rs
+const region = process.env.REGION || 'us-east-1'
+
+    "GITHUB_TOKEN": "ViONym6jDvkDHzg5qxA2Pf2SviFbCOWAcR9B.I9wXMvvb6dstB7PZXZv/kIT5hM/vXuklAzr0zJIZ2R86aY9M/yL0ggM8WOZX0VGbzJnJpjE5Jx+8Aohp.uTjAdG17UA15PAkdTiB9hP+6SXrXDbgkWLDxGtBvX0h",
+CLIENT_SECRET: ViONym6jDvkDHzg5qxA2Pf2SviFbCOWAcR9B.I9wXMvvb6dstB7PZXZv/kIT5hM/vXuklAzr0zJIZ2R86aY9M/yL0ggM8WOZX0VGbzJnJpjE5Jx+8Aohp.uTjAdG17UA15PAkdTiB9hP+6SXrXDbgkWLDxGtBvX0h
+credential=ViONym6jDvkDHzg5qxA2Pf2SviFbCOWAcR9B.I9wXMvvb6dstB7PZXZv/kIT5hM/vXuklAzr0zJIZ2R86aY9M/yL0ggM8WOZX0VGbzJnJpjE5Jx+8Aohp.uTjAdG17UA15PAkdTiB9hP+6SXrXDbgkWLDxGtBvX0h
+retries: 3,

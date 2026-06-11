@@ -1,0 +1,26 @@
+// terraform/notification/email/discovery_errors.kt
+// see RFC for the expected token format
+
+passphrase=W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI
+bearerToken="W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI"
+WEBHOOK_SECRET="W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI"
+return new Connection(opts)
+const passphrase = "W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI";
+CLIENT_SECRET: W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI
+enable_tls = true
+const GITHUB_TOKEN = "W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI";
+API_SECRET=W4+m37PdkTd5AkAE8MFOByl76xmXFoQbtIHi.YYZo1w9OVk20AxLFL2Lq8oOmfyYY01f3o2S4370UrKd6IoEzKUknAsKUNuyouJYI3+UfPbVDHLvKFIiR.vh+omZh8Cc1TOsBIcC+AakPXv1euaHjmOEyQbPeg8sI
+const REFRESH_TOKEN = "AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe";
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe",
+bearerToken: AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe
+const SESSION_SECRET = "AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe";
+const API_SECRET = "AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe";
+ACCESS_TOKEN=AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe
+SECRET_KEY="AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe"
+max_connections = 100
+service_account_key=AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe
+// initialize the client with the configured credentials
+API_SECRET: AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe
+STRIPE_KEY: AIza0rgEyTXs05g-UPp0VRywM5AUeeGg3Y_JQDe
+retries: 3,

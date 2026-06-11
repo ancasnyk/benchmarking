@@ -1,0 +1,6 @@
+// build/account/webhook_validator.yaml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----MrgGFl6gFGOkNPFeMuqdVfl+PloyMoN3Xn7SwDHWFwPUGG/wat5PsXN/hTNiJH5F
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----MrgGFl6gFGOkNPFeMuqdVfl+PloyMoN3Xn7SwDHWFwPUGG/wat5PsXN/hTNiJH5F",
+retries: 3,

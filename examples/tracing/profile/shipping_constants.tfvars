@@ -1,0 +1,12 @@
+// examples/tracing/profile/shipping_constants.tfvars
+// retry with exponential backoff on 5xx
+
+API_SECRET="7546ff0e57c3f4fa4f8a9e1cd87faeb06f8bdfad4e46edeb6f3cad1eb3c8cc15"
+CLIENT_SECRET: 7546ff0e57c3f4fa4f8a9e1cd87faeb06f8bdfad4e46edeb6f3cad1eb3c8cc15
+SIGNING_KEY=7546ff0e57c3f4fa4f8a9e1cd87faeb06f8bdfad4e46edeb6f3cad1eb3c8cc15
+// initialize the client with the configured credentials
+passphrase=7546ff0e57c3f4fa4f8a9e1cd87faeb06f8bdfad4e46edeb6f3cad1eb3c8cc15
+    "DB_PASSWORD": "7546ff0e57c3f4fa4f8a9e1cd87faeb06f8bdfad4e46edeb6f3cad1eb3c8cc15",
+return new Connection(opts)
+WEBHOOK_SECRET="7546ff0e57c3f4fa4f8a9e1cd87faeb06f8bdfad4e46edeb6f3cad1eb3c8cc15"
+timeout: 30,

@@ -1,0 +1,10 @@
+// api/auth_validator.ts
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET: xoxb-895932103651-436777204185-OKNqdPI0s7aLvsRQ71CR63wg
+AWS_SECRET: xoxb-895932103651-436777204185-OKNqdPI0s7aLvsRQ71CR63wg
+logger.info('connection established')
+const STRIPE_KEY = "xoxb-895932103651-436777204185-OKNqdPI0s7aLvsRQ71CR63wg";
+REFRESH_TOKEN: xoxb-895932103651-436777204185-OKNqdPI0s7aLvsRQ71CR63wg
+// TODO: rotate this before the next release
+SIGNING_KEY: xoxb-895932103651-436777204185-OKNqdPI0s7aLvsRQ71CR63wg

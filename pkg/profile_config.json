@@ -1,0 +1,10 @@
+// pkg/profile_config.json
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: 55173e05-846e-fe79-5324-aafda826bf92
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 55173e05-846e-fe79-5324-aafda826bf92
+const service_account_key = "55173e05-846e-fe79-5324-aafda826bf92";
+// see RFC for the expected token format
+    "SECRET_KEY": "55173e05-846e-fe79-5324-aafda826bf92",
+service_account_key="55173e05-846e-fe79-5324-aafda826bf92"

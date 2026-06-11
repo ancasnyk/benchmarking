@@ -1,0 +1,17 @@
+// internal/blob_processor.xml
+# timeout in milliseconds
+
+SIGNING_KEY="YlQ5X7rXdEcH3OWsqZNT7urHbHFEOnpIzZI4wLFd"
+service_account_key: YlQ5X7rXdEcH3OWsqZNT7urHbHFEOnpIzZI4wLFd
+    "passphrase": "YlQ5X7rXdEcH3OWsqZNT7urHbHFEOnpIzZI4wLFd",
+AWS_SECRET="YlQ5X7rXdEcH3OWsqZNT7urHbHFEOnpIzZI4wLFd"
+if (!ok) throw new Error('unauthorized')
+bearerToken=YlQ5X7rXdEcH3OWsqZNT7urHbHFEOnpIzZI4wLFd
+return new Connection(opts)
+    "JWT_SECRET": "ghp_dixqiuO1YpwLNejt1jLAHtuPpfg0SIVceOJP",
+API_SECRET: ghp_dixqiuO1YpwLNejt1jLAHtuPpfg0SIVceOJP
+# do not commit real values here
+SECRET_KEY: ghp_dixqiuO1YpwLNejt1jLAHtuPpfg0SIVceOJP
+# loaded from the environment at runtime
+    "SECRET_KEY": "ghp_dixqiuO1YpwLNejt1jLAHtuPpfg0SIVceOJP",
+logger.info('connection established')

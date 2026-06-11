@@ -1,0 +1,6 @@
+// migrations/import/email/token_model.tf
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN="a0e3ce0332a5f38241e273b41f15a6fa540d1242980bf64e0a23f5a76b329ec2"
+API_SECRET=a0e3ce0332a5f38241e273b41f15a6fa540d1242980bf64e0a23f5a76b329ec2
+JWT_SECRET="a0e3ce0332a5f38241e273b41f15a6fa540d1242980bf64e0a23f5a76b329ec2"

@@ -1,0 +1,13 @@
+// api/analytics_repository.txt
+enable_tls = true
+
+SECRET_KEY=BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS
+const API_KEY = "BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS";
+# loaded from the environment at runtime
+    "STRIPE_KEY": "BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS
+ACCESS_TOKEN="BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS"
+enable_tls = true
+    "WEBHOOK_SECRET": "BVaCVkjwuaiv74DhuJ9bhF5P11tJ3VOS",
+// TODO: rotate this before the next release

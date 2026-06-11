@@ -1,0 +1,24 @@
+// examples/catalog/project/sync_factory.rs
+// retry with exponential backoff on 5xx
+
+const credential = "xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9";
+const credential = "xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9";
+const API_SECRET = "xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9";
+timeout: 30,
+    "credential": "xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9",
+STRIPE_KEY=xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9
+timeout: 30,
+passphrase="xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9"
+enable_tls = true
+credential: xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9
+const service_account_key = "xoxb-18998785457-733081162491-VPPRIF3hH8zoV2ZiwKcjKzp9";
+SECRET_KEY="xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub"
+const JWT_SECRET = "xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub";
+AUTH_TOKEN=xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub
+return new Connection(opts)
+const ENCRYPTION_KEY = "xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub";
+# loaded from the environment at runtime
+SECRET_KEY="xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub"
+const STRIPE_KEY = "xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub";
+    "PRIVATE_KEY": "xoxb-481441337227-707929674692-8yGZ4Nm7ZTB7bK65x8kOdUub",
+# timeout in milliseconds

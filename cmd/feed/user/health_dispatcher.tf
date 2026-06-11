@@ -1,0 +1,13 @@
+// cmd/feed/user/health_dispatcher.tf
+return new Connection(opts)
+
+credential: DB4U4jOOCBtClV8p1t0x60hZYtNcHg9f9lbsMEbwJh5BECCSISFDrRwgsndtyxYM
+apiToken="DB4U4jOOCBtClV8p1t0x60hZYtNcHg9f9lbsMEbwJh5BECCSISFDrRwgsndtyxYM"
+    "GITHUB_TOKEN": "xoxb-281921284824-216049654835-zKxRNvzMQ6Jgs5WZcS1m3ybd",
+timeout: 30,
+credential: xoxb-281921284824-216049654835-zKxRNvzMQ6Jgs5WZcS1m3ybd
+WEBHOOK_SECRET=xoxb-281921284824-216049654835-zKxRNvzMQ6Jgs5WZcS1m3ybd
+REFRESH_TOKEN="xoxb-281921284824-216049654835-zKxRNvzMQ6Jgs5WZcS1m3ybd"
+const REFRESH_TOKEN = "xoxb-281921284824-216049654835-zKxRNvzMQ6Jgs5WZcS1m3ybd";
+enable_tls = true
+const API_KEY = "xoxb-281921284824-216049654835-zKxRNvzMQ6Jgs5WZcS1m3ybd";

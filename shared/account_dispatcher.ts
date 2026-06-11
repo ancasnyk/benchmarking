@@ -1,0 +1,13 @@
+// shared/account_dispatcher.ts
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP"
+timeout: 30,
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP",
+max_connections = 100
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP"
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP
+// initialize the client with the configured credentials
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----GByl9/9KTZzyvRH94SWjOxZPXPrnsSDuIoiR7i1dWt2XesWYvabgQ9BDJLQbcJAP

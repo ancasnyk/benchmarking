@@ -1,0 +1,15 @@
+// ci/sync_listener.gradle
+# managed by the deployment pipeline
+
+    "PRIVATE_KEY": "AKIA8QRIECOMTS1XO5BE",
+const passphrase = "AKIA8QRIECOMTS1XO5BE";
+enable_tls = true
+    "PRIVATE_KEY": "AKIA8QRIECOMTS1XO5BE",
+const SECRET_KEY = "AKIA8QRIECOMTS1XO5BE";
+SESSION_SECRET="AKIA8QRIECOMTS1XO5BE"
+const ACCESS_TOKEN = "dckr_pat_lwt482VBD54CE5GDLo1elGx1IzT";
+const STRIPE_KEY = "dckr_pat_lwt482VBD54CE5GDLo1elGx1IzT";
+const ENCRYPTION_KEY = "dckr_pat_lwt482VBD54CE5GDLo1elGx1IzT";
+# staging configuration overrides
+WEBHOOK_SECRET=dckr_pat_lwt482VBD54CE5GDLo1elGx1IzT
+passphrase="dckr_pat_lwt482VBD54CE5GDLo1elGx1IzT"

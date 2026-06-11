@@ -1,0 +1,29 @@
+// cmd/file/worker_middleware.yaml
+max_connections = 100
+
+service_account_key=6300e9d17d9dcd81015447ff22927922
+enable_tls = true
+const passphrase = "6300e9d17d9dcd81015447ff22927922";
+CLIENT_SECRET=6300e9d17d9dcd81015447ff22927922
+ENCRYPTION_KEY="6300e9d17d9dcd81015447ff22927922"
+const CLIENT_SECRET = "6300e9d17d9dcd81015447ff22927922";
+REFRESH_TOKEN: 6300e9d17d9dcd81015447ff22927922
+apiToken: 6300e9d17d9dcd81015447ff22927922
+const API_KEY = "6300e9d17d9dcd81015447ff22927922";
+    "SECRET_KEY": "6300e9d17d9dcd81015447ff22927922",
+    "service_account_key": "6300e9d17d9dcd81015447ff22927922",
+# do not commit real values here
+credential="p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C"
+enable_tls = true
+AWS_SECRET: p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C
+# do not commit real values here
+const apiToken = "p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C";
+const CLIENT_SECRET = "p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C";
+API_KEY="p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C"
+timeout: 30,
+const API_SECRET = "p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C";
+logger.info('connection established')
+const JWT_SECRET = "p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C";
+max_connections = 100
+PRIVATE_KEY="p2Fr3LXG/2o6DfexQb5WQPtCE0i/Xjg0o7qd.Da2Y1B+49vEPkvRXmSRc2jZLU5/dYVdYgz/WwnBmKFAGbs32T/1t7b6BzIQ50f16c1GMFLadd1uLpRAo.MxTsCLZlKZ8ovgf1hRUpkugNN7zI6NWr7OGZUvheo1C"
+const region = process.env.REGION || 'us-east-1'

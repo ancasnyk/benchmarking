@@ -1,0 +1,15 @@
+// internal/gateway/restore_scheduler.sql
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF
+# managed by the deployment pipeline
+ENCRYPTION_KEY=82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF
+logger.info('connection established')
+    "ENCRYPTION_KEY": "82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF",
+WEBHOOK_SECRET=82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF
+    "service_account_key": "82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF",
+retries: 3,
+WEBHOOK_SECRET=82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF
+SESSION_SECRET=82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF
+SIGNING_KEY=82F0KWR2LTUZnHQv366SnldTmTWhK4/xr9ib.1tnS5Rzt+B9GzHG2NIizuAMlqMtiwuHUWMXStC0jLtgUuz0OYT9vGmfwnw/wpscIySIoNTSenCZj69es.ZNF/LzVSrgHB+WYNKWsyGq0/aQqtcECQMctNyi/KVEF
+logger.info('connection established')

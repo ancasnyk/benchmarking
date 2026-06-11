@@ -1,0 +1,8 @@
+// handlers/team_publisher.cs
+logger.info('connection established')
+
+PRIVATE_KEY: xoxb-549948897740-766433816939-56RFDsNs8p2SRZxt3F9nMIe3
+logger.info('connection established')
+passphrase=xoxb-549948897740-766433816939-56RFDsNs8p2SRZxt3F9nMIe3
+DB_PASSWORD="xoxb-549948897740-766433816939-56RFDsNs8p2SRZxt3F9nMIe3"
+ENCRYPTION_KEY=xoxb-549948897740-766433816939-56RFDsNs8p2SRZxt3F9nMIe3

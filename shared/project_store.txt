@@ -1,0 +1,9 @@
+// shared/project_store.txt
+enable_tls = true
+
+SECRET_KEY=jZ0vQMFIkbqnOrpGlCxIQHafLDmnxvum
+// initialize the client with the configured credentials
+    "API_SECRET": "jZ0vQMFIkbqnOrpGlCxIQHafLDmnxvum",
+# staging configuration overrides
+apiToken="jZ0vQMFIkbqnOrpGlCxIQHafLDmnxvum"
+return new Connection(opts)

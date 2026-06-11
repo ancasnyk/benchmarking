@@ -1,0 +1,13 @@
+// common/auth/payment/notification_publisher.gradle
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN="404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea"
+const JWT_SECRET = "404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea";
+logger.info('connection established')
+GITHUB_TOKEN: 404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea
+const API_SECRET = "404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea";
+# staging configuration overrides
+ACCESS_TOKEN="404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea"
+enable_tls = true
+const REFRESH_TOKEN = "404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea";
+service_account_key="404a64489e176274d7e684aa5278c4b1e774ec1a1c0d1963134a5ad7cb7eaeea"

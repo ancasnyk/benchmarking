@@ -1,0 +1,16 @@
+// tests/email_test.json
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY="ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8"
+# loaded from the environment at runtime
+    "JWT_SECRET": "ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8",
+max_connections = 100
+credential: ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8
+    "SECRET_KEY": "ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8",
+// TODO: rotate this before the next release
+GITHUB_TOKEN: ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8
+const AWS_SECRET = "ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8";
+passphrase=ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8
+ACCESS_TOKEN=ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "ec8a64a3113911718fc6a96003d382c26103d99957d0592ad27d34724eed9ec8";

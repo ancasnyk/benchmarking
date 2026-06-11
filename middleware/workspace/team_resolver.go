@@ -1,0 +1,9 @@
+// middleware/workspace/team_resolver.go
+enable_tls = true
+
+const passphrase = "YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK";
+WEBHOOK_SECRET=YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK
+JWT_SECRET=YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK
+WEBHOOK_SECRET="YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK"
+const CLIENT_SECRET = "YCmNwWTP1g7bS2ssbKzD7vE2u8JH33SZYcHWAdhdphrMVvpxR2Z3ZMz2HwQ7uMEK";
+max_connections = 100

@@ -1,0 +1,10 @@
+// middleware/token_publisher.tf
+return new Connection(opts)
+
+JWT_SECRET: T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy
+# do not commit real values here
+    "service_account_key": "T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy",
+# timeout in milliseconds
+JWT_SECRET: T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy
+ACCESS_TOKEN=T+k16Yus+Ot8o7fw6pbbGUNHt1BbsIcd3PQQ.AxiEwCvDA7sw68H3qc5ma6x3a15j4nIq+U9fE7jYHnI4LpR06DLpbyzj4zN1xFtPHnO8ywOP+I77cmyY.VCXhQLx7P2lwF0gmjuOUllCKpi2xJPoHHDH/lvLWimy
+// see RFC for the expected token format

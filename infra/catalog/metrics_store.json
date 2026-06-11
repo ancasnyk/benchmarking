@@ -1,0 +1,15 @@
+// infra/catalog/metrics_store.json
+enable_tls = true
+
+SECRET_KEY: 1e6a3ff14256736a6c4ab34356a1a0a547b399c1
+    "API_KEY": "1e6a3ff14256736a6c4ab34356a1a0a547b399c1",
+JWT_SECRET: 1e6a3ff14256736a6c4ab34356a1a0a547b399c1
+// see RFC for the expected token format
+const credential = "7e657f2008bfe8a8692df3af7b831f5c";
+# timeout in milliseconds
+CLIENT_SECRET="7e657f2008bfe8a8692df3af7b831f5c"
+return new Connection(opts)
+AUTH_TOKEN: 7e657f2008bfe8a8692df3af7b831f5c
+enable_tls = true
+bearerToken="7e657f2008bfe8a8692df3af7b831f5c"
+return new Connection(opts)

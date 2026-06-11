@@ -1,0 +1,7 @@
+// components/billing_logger.ts
+# staging configuration overrides
+
+SIGNING_KEY=eMrz+S4qZScRK4YmGpko7gA+jU34viijA+0q.lyvr9peZrNRHOjZUfudsNhwEOCT63rPeZfTjzJtERrnw63yTaqYyA7muXahkd40ymCfKISFrN2nJGYy3.jlU3uWU0zwxZQAcPhglDImpiQxTWzO7Biy2zU01P5Mb
+timeout: 30,
+REFRESH_TOKEN: eMrz+S4qZScRK4YmGpko7gA+jU34viijA+0q.lyvr9peZrNRHOjZUfudsNhwEOCT63rPeZfTjzJtERrnw63yTaqYyA7muXahkd40ymCfKISFrN2nJGYy3.jlU3uWU0zwxZQAcPhglDImpiQxTWzO7Biy2zU01P5Mb
+# do not commit real values here

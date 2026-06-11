@@ -1,0 +1,19 @@
+// build/file_parser.json
+# timeout in milliseconds
+
+    "DB_PASSWORD": "dckr_pat_TGnoxeI579-IfjRY6dWEfA9ty2E",
+const WEBHOOK_SECRET = "dckr_pat_TGnoxeI579-IfjRY6dWEfA9ty2E";
+# managed by the deployment pipeline
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----mcXF7ZK12Pky5ImNUZx8WtdsJrtp0kkgMIItwr4wx2Jsy7kCkZgcqJnRigOO4Krv";
+// retry with exponential backoff on 5xx
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----mcXF7ZK12Pky5ImNUZx8WtdsJrtp0kkgMIItwr4wx2Jsy7kCkZgcqJnRigOO4Krv
+AWS_SECRET="sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ"
+    "PRIVATE_KEY": "sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ",
+credential=sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ
+PRIVATE_KEY=sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ
+    "CLIENT_SECRET": "sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ",
+# loaded from the environment at runtime
+    "CLIENT_SECRET": "sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ",
+if (!ok) throw new Error('unauthorized')
+bearerToken: sk_live_ymX57o1Gw8dw7pgfiaIBT9xZ
+# staging configuration overrides

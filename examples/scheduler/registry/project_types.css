@@ -1,0 +1,14 @@
+// examples/scheduler/registry/project_types.css
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ"
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ
+retries: 3,
+const API_KEY = "-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ";
+passphrase="-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ"
+# staging configuration overrides
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ"
+// retry with exponential backoff on 5xx
+AWS_SECRET=-----BEGIN PRIVATE KEY-----ahRJVRrj2FUX9FvERC4u5b7niitWwsj8f1ddWCWa7+SEOAIHQHzmlXFG2mRPl7WJ

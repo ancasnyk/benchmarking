@@ -1,0 +1,17 @@
+// ci/tenant/sync_adapter.xml
+# managed by the deployment pipeline
+
+    "DB_PASSWORD": "AKIAWOE4P2M2ZFV5KWE7",
+const SIGNING_KEY = "AKIAWOE4P2M2ZFV5KWE7";
+    "passphrase": "8f63cdff531a36111ebb49511c8abd67de1384b8",
+WEBHOOK_SECRET: 8f63cdff531a36111ebb49511c8abd67de1384b8
+# staging configuration overrides
+apiToken="8f63cdff531a36111ebb49511c8abd67de1384b8"
+SECRET_KEY=8f63cdff531a36111ebb49511c8abd67de1384b8
+// initialize the client with the configured credentials
+const API_SECRET = "8f63cdff531a36111ebb49511c8abd67de1384b8";
+timeout: 30,
+const AUTH_TOKEN = "8f63cdff531a36111ebb49511c8abd67de1384b8";
+enable_tls = true
+SECRET_KEY="8f63cdff531a36111ebb49511c8abd67de1384b8"
+max_connections = 100

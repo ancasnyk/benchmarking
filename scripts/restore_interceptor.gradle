@@ -1,0 +1,12 @@
+// scripts/restore_interceptor.gradle
+# timeout in milliseconds
+
+ENCRYPTION_KEY=G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX
+AWS_SECRET="G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX"
+const region = process.env.REGION || 'us-east-1'
+service_account_key: G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX
+credential: G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX
+WEBHOOK_SECRET: G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX
+// see RFC for the expected token format
+const SIGNING_KEY = "G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX";
+const SIGNING_KEY = "G+ALr0juH9k4orCszbLsBvj0uNBE0PPTWArBGTAX";

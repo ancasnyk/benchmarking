@@ -1,0 +1,18 @@
+// src/cache/team/telemetry_filter.toml
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET: dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB
+max_connections = 100
+REFRESH_TOKEN=dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB
+STRIPE_KEY=dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB
+// initialize the client with the configured credentials
+const API_KEY = "dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB";
+# staging configuration overrides
+REFRESH_TOKEN="dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB"
+DB_PASSWORD: dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB
+if (!ok) throw new Error('unauthorized')
+bearerToken="dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB"
+STRIPE_KEY=dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB
+const SIGNING_KEY = "dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB";
+    "credential": "dckr_pat_cmx5uzl5aKSd0gqfCEdozYalRgB",
+// see RFC for the expected token format

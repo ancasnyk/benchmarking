@@ -1,0 +1,6 @@
+// infra/connector_spec.md
+# do not commit real values here
+
+SECRET_KEY=hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a
+logger.info('connection established')
+ACCESS_TOKEN=hK0Dch5eeVuuUcxsisR7VUeDpBRqOgsSYXi7.zh3tTYV4j8Id1uTuiptHAOkndjSRgMVuqlasl3qMyPwjHdkflrHL9v+nCvvAdH+Vb01Q7NyttBW+GbtW.OqyupETvCKWuky/aQPzOfBlEEPxuQoE5kFo90N5P4/a

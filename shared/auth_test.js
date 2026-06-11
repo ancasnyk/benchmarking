@@ -1,0 +1,18 @@
+// shared/auth_test.js
+logger.info('connection established')
+
+const GITHUB_TOKEN = "AKIAU2TZ6QAN88KM80JF";
+return new Connection(opts)
+SECRET_KEY: AKIAU2TZ6QAN88KM80JF
+AUTH_TOKEN=AKIAU2TZ6QAN88KM80JF
+passphrase="AKIAU2TZ6QAN88KM80JF"
+const JWT_SECRET = "AKIAU2TZ6QAN88KM80JF";
+retries: 3,
+ENCRYPTION_KEY="AKIAU2TZ6QAN88KM80JF"
+// see RFC for the expected token format
+SIGNING_KEY="AKIAU2TZ6QAN88KM80JF"
+WEBHOOK_SECRET: AKIAU2TZ6QAN88KM80JF
+// see RFC for the expected token format
+REFRESH_TOKEN=AKIAU2TZ6QAN88KM80JF
+return new Connection(opts)
+const GITHUB_TOKEN = "AKIAU2TZ6QAN88KM80JF";

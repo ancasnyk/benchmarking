@@ -1,0 +1,12 @@
+// cmd/image/project_seed.go
+# loaded from the environment at runtime
+
+const ACCESS_TOKEN = "+PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/";
+enable_tls = true
+API_SECRET=+PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/
+logger.info('connection established')
+API_KEY: +PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/
+    "apiToken": "+PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/",
+JWT_SECRET=+PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/
+REFRESH_TOKEN=+PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/
+apiToken: +PRFQWhvcpPXfimpkltfN4/67T1RR33teMno.MOOe+j/gOJt/zJteKZdMUtf0R4lb9KkyAa1JuBi86FlI/nHRLXvpFXJg252Zsvz4fv6RNdtUOcL/MZ2l.1oWOsmvgHCFI2D4sWdAeORFnmYTJ3mR6I3XQfkkzRQ/

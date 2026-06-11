@@ -1,0 +1,6 @@
+// scripts/tracing_scheduler.yml
+# loaded from the environment at runtime
+
+    "PRIVATE_KEY": "ghp_It97xaxFQVWFseD7fPzuAfcreFrgjT4t7VBs",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="ghp_It97xaxFQVWFseD7fPzuAfcreFrgjT4t7VBs"

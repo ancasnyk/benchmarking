@@ -1,0 +1,15 @@
+// config/billing_service.kt
+logger.info('connection established')
+
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB";
+max_connections = 100
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB
+const bearerToken = "-----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB"
+enable_tls = true
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB
+retries: 3,
+passphrase=-----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB
+timeout: 30,
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB",
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----lB/ewYvzJuE50Qy9DMOxEMDqf7XKedbx+l3dURQ3c0s5TNVmTHIM0YjJpFo0SiLB"

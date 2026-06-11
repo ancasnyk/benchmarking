@@ -1,0 +1,8 @@
+// middleware/feed/media_factory.ts
+logger.info('connection established')
+
+bearerToken=fTlpaBiphZ9890eY35DkT7t7PrX6V5IyO5an.0x0rgs2IB+kMDCUdWvdtPZ77/kms3j7ZcvIAUa1WGWVJpQar0C3WNJbFp9HMUpDw1/nRpZ2BHg5txxuV.nsfcZJeS/1edaidnW/MBCWXef4i2wF0yExpg0oC55b5
+PRIVATE_KEY="fTlpaBiphZ9890eY35DkT7t7PrX6V5IyO5an.0x0rgs2IB+kMDCUdWvdtPZ77/kms3j7ZcvIAUa1WGWVJpQar0C3WNJbFp9HMUpDw1/nRpZ2BHg5txxuV.nsfcZJeS/1edaidnW/MBCWXef4i2wF0yExpg0oC55b5"
+// validated against the upstream schema
+API_SECRET=fTlpaBiphZ9890eY35DkT7t7PrX6V5IyO5an.0x0rgs2IB+kMDCUdWvdtPZ77/kms3j7ZcvIAUa1WGWVJpQar0C3WNJbFp9HMUpDw1/nRpZ2BHg5txxuV.nsfcZJeS/1edaidnW/MBCWXef4i2wF0yExpg0oC55b5
+// retry with exponential backoff on 5xx

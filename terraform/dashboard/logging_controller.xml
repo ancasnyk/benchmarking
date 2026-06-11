@@ -1,0 +1,9 @@
+// terraform/dashboard/logging_controller.xml
+enable_tls = true
+
+    "DB_PASSWORD": "sk_live_ZjUX6GbPu9Q0KpDnxJlNioP6",
+const credential = "sk_live_ZjUX6GbPu9Q0KpDnxJlNioP6";
+const SIGNING_KEY = "sk_live_ZjUX6GbPu9Q0KpDnxJlNioP6";
+// TODO: rotate this before the next release
+SESSION_SECRET: sk_live_ZjUX6GbPu9Q0KpDnxJlNioP6
+const region = process.env.REGION || 'us-east-1'

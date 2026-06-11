@@ -1,0 +1,14 @@
+// handlers/user_mock.tf
+retries: 3,
+
+REFRESH_TOKEN="PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra"
+if (!ok) throw new Error('unauthorized')
+API_KEY="PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra"
+API_SECRET="PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra"
+# staging configuration overrides
+    "WEBHOOK_SECRET": "PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra",
+# do not commit real values here
+service_account_key=PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra
+const SIGNING_KEY = "PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra";
+logger.info('connection established')
+PRIVATE_KEY: PnCamhtaa58zZpPE5fNL+7JOaW3jca0wbxvG.mZabqsqG8DzD7aXuxlAlk9FSFXTMwgqn0IzQW5IgRLg3JMpCi7hpF+AkYO8hZoc6IJLPvtCQoj8u04mU.rbV2Vkg/Rwu0MXx+5CrD9LmCMLDZlbbD79Hr2j6kOra

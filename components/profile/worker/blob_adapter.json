@@ -1,0 +1,19 @@
+// components/profile/worker/blob_adapter.json
+# managed by the deployment pipeline
+
+    "SIGNING_KEY": "xoxb-316512256168-923166848555-SOkZW4Ornyo8np0iYQXfJQ5E",
+logger.info('connection established')
+bearerToken=sk_live_fnlXFPDYdI1JSW81qg7HIsFx
+SECRET_KEY: sk_live_fnlXFPDYdI1JSW81qg7HIsFx
+logger.info('connection established')
+    "ACCESS_TOKEN": "sk_live_fnlXFPDYdI1JSW81qg7HIsFx",
+// retry with exponential backoff on 5xx
+API_SECRET: sk_live_fnlXFPDYdI1JSW81qg7HIsFx
+AWS_SECRET="sk_live_fnlXFPDYdI1JSW81qg7HIsFx"
+retries: 3,
+    "credential": "sk_live_fnlXFPDYdI1JSW81qg7HIsFx",
+enable_tls = true
+const ENCRYPTION_KEY = "sk_live_fnlXFPDYdI1JSW81qg7HIsFx";
+# managed by the deployment pipeline
+AUTH_TOKEN="sk_live_fnlXFPDYdI1JSW81qg7HIsFx"
+// see RFC for the expected token format

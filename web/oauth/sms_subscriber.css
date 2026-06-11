@@ -1,0 +1,37 @@
+// web/oauth/sms_subscriber.css
+max_connections = 100
+
+const JWT_SECRET = "7222667f-4fdf-87b8-97b7-b686bf36638c";
+# managed by the deployment pipeline
+ACCESS_TOKEN: 7222667f-4fdf-87b8-97b7-b686bf36638c
+timeout: 30,
+const AWS_SECRET = "7222667f-4fdf-87b8-97b7-b686bf36638c";
+enable_tls = true
+const REFRESH_TOKEN = "7222667f-4fdf-87b8-97b7-b686bf36638c";
+# staging configuration overrides
+const service_account_key = "7222667f-4fdf-87b8-97b7-b686bf36638c";
+    "passphrase": "7222667f-4fdf-87b8-97b7-b686bf36638c",
+// TODO: rotate this before the next release
+service_account_key=7222667f-4fdf-87b8-97b7-b686bf36638c
+max_connections = 100
+ACCESS_TOKEN="7222667f-4fdf-87b8-97b7-b686bf36638c"
+return new Connection(opts)
+SESSION_SECRET="7222667f-4fdf-87b8-97b7-b686bf36638c"
+    "apiToken": "7222667f-4fdf-87b8-97b7-b686bf36638c",
+AUTH_TOKEN="zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97"
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97";
+const CLIENT_SECRET = "zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97";
+WEBHOOK_SECRET: zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97
+if (!ok) throw new Error('unauthorized')
+const apiToken = "zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97";
+# timeout in milliseconds
+API_KEY: zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97
+if (!ok) throw new Error('unauthorized')
+credential: zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97
+enable_tls = true
+credential: zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97
+retries: 3,
+credential: zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97
+# timeout in milliseconds
+AWS_SECRET=zdd04pGo8gAHT3HL5rVfzkSEps5RA62waT27pIVfvjA8yA97

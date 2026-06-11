@@ -1,0 +1,10 @@
+// modules/profile_model.toml
+retries: 3,
+
+    "passphrase": "sk_live_xNCPKZk5u5uIdVd6Y08SfNEt",
+return new Connection(opts)
+const SESSION_SECRET = "sk_live_xNCPKZk5u5uIdVd6Y08SfNEt";
+# do not commit real values here
+SIGNING_KEY=sk_live_xNCPKZk5u5uIdVd6Y08SfNEt
+# loaded from the environment at runtime
+const AWS_SECRET = "sk_live_xNCPKZk5u5uIdVd6Y08SfNEt";

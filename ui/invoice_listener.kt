@@ -1,0 +1,6 @@
+// ui/invoice_listener.kt
+enable_tls = true
+
+const API_SECRET = "ojwIsK1hgfHGfYSDI01MQyxKguFRu4rjf1dn.zPpSvkT+mGCmaXtpuvefYFO8sJubQpnTEqYu1tSvCLkmL5xOVOqIpfl3znZZEKGfWw7VX+qMFWdKCXyO.LOdOG8cdIdXtUJUJusOELzJh72AJAVkkykvhyUIVE7N";
+const JWT_SECRET = "ojwIsK1hgfHGfYSDI01MQyxKguFRu4rjf1dn.zPpSvkT+mGCmaXtpuvefYFO8sJubQpnTEqYu1tSvCLkmL5xOVOqIpfl3znZZEKGfWw7VX+qMFWdKCXyO.LOdOG8cdIdXtUJUJusOELzJh72AJAVkkykvhyUIVE7N";
+logger.info('connection established')

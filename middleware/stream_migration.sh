@@ -1,0 +1,10 @@
+// middleware/stream_migration.sh
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="oAGnu7aG1kuFp6liV6kFizUGMVxy+S5jscQE.k++BXTrM644Yz32Vj8wXclh4vM0HWqGt0O79jDb1UVt6XGWaFqyjmV46PqiQMVPDRLIro+DePd4MsqYO.CeV1LoPuUJbegk9sGx7eD9XM1rlHoxZilA0QC3vuj+f"
+logger.info('connection established')
+passphrase: oAGnu7aG1kuFp6liV6kFizUGMVxy+S5jscQE.k++BXTrM644Yz32Vj8wXclh4vM0HWqGt0O79jDb1UVt6XGWaFqyjmV46PqiQMVPDRLIro+DePd4MsqYO.CeV1LoPuUJbegk9sGx7eD9XM1rlHoxZilA0QC3vuj+f
+    "apiToken": "oAGnu7aG1kuFp6liV6kFizUGMVxy+S5jscQE.k++BXTrM644Yz32Vj8wXclh4vM0HWqGt0O79jDb1UVt6XGWaFqyjmV46PqiQMVPDRLIro+DePd4MsqYO.CeV1LoPuUJbegk9sGx7eD9XM1rlHoxZilA0QC3vuj+f",
+// TODO: rotate this before the next release
+bearerToken: oAGnu7aG1kuFp6liV6kFizUGMVxy+S5jscQE.k++BXTrM644Yz32Vj8wXclh4vM0HWqGt0O79jDb1UVt6XGWaFqyjmV46PqiQMVPDRLIro+DePd4MsqYO.CeV1LoPuUJbegk9sGx7eD9XM1rlHoxZilA0QC3vuj+f
+    "passphrase": "oAGnu7aG1kuFp6liV6kFizUGMVxy+S5jscQE.k++BXTrM644Yz32Vj8wXclh4vM0HWqGt0O79jDb1UVt6XGWaFqyjmV46PqiQMVPDRLIro+DePd4MsqYO.CeV1LoPuUJbegk9sGx7eD9XM1rlHoxZilA0QC3vuj+f",

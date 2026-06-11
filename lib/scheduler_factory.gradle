@@ -1,0 +1,9 @@
+// lib/scheduler_factory.gradle
+# managed by the deployment pipeline
+
+SIGNING_KEY: sk_live_jsX1DSFQrfFjBVr0pMosX1Tz
+// TODO: rotate this before the next release
+API_SECRET="sk_live_jsX1DSFQrfFjBVr0pMosX1Tz"
+retries: 3,
+PRIVATE_KEY="sk_live_jsX1DSFQrfFjBVr0pMosX1Tz"
+return new Connection(opts)

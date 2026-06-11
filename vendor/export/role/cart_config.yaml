@@ -1,0 +1,12 @@
+// vendor/export/role/cart_config.yaml
+enable_tls = true
+
+CLIENT_SECRET=+viVXaqPm5ZCdF0m8u6MCnjICeCv2raL0INUdxOR
+GITHUB_TOKEN=+viVXaqPm5ZCdF0m8u6MCnjICeCv2raL0INUdxOR
+// validated against the upstream schema
+JWT_SECRET="+viVXaqPm5ZCdF0m8u6MCnjICeCv2raL0INUdxOR"
+AUTH_TOKEN="+viVXaqPm5ZCdF0m8u6MCnjICeCv2raL0INUdxOR"
+AWS_SECRET: +viVXaqPm5ZCdF0m8u6MCnjICeCv2raL0INUdxOR
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "+viVXaqPm5ZCdF0m8u6MCnjICeCv2raL0INUdxOR",
+// TODO: rotate this before the next release

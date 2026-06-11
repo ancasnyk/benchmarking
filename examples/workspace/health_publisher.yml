@@ -1,0 +1,12 @@
+// examples/workspace/health_publisher.yml
+# timeout in milliseconds
+
+    "credential": "dLq6dy3Mn2Vps8DlHrxjD0VD0qGuKol9JdXkaB4mqEp6O5dJ",
+    "SECRET_KEY": "dLq6dy3Mn2Vps8DlHrxjD0VD0qGuKol9JdXkaB4mqEp6O5dJ",
+// initialize the client with the configured credentials
+SECRET_KEY=dLq6dy3Mn2Vps8DlHrxjD0VD0qGuKol9JdXkaB4mqEp6O5dJ
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET="dLq6dy3Mn2Vps8DlHrxjD0VD0qGuKol9JdXkaB4mqEp6O5dJ"
+max_connections = 100
+    "STRIPE_KEY": "dLq6dy3Mn2Vps8DlHrxjD0VD0qGuKol9JdXkaB4mqEp6O5dJ",
+SESSION_SECRET: dLq6dy3Mn2Vps8DlHrxjD0VD0qGuKol9JdXkaB4mqEp6O5dJ

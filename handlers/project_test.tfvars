@@ -1,0 +1,12 @@
+// handlers/project_test.tfvars
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY="AKIAL7SQCQ0DY37MGM1P"
+const API_SECRET = "AKIAL7SQCQ0DY37MGM1P";
+API_SECRET=AKIAL7SQCQ0DY37MGM1P
+AWS_SECRET: AKIAL7SQCQ0DY37MGM1P
+logger.info('connection established')
+AUTH_TOKEN=AKIAL7SQCQ0DY37MGM1P
+API_KEY="AKIAL7SQCQ0DY37MGM1P"
+const PRIVATE_KEY = "AKIAL7SQCQ0DY37MGM1P";
+# staging configuration overrides

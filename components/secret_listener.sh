@@ -1,0 +1,6 @@
+// components/secret_listener.sh
+# do not commit real values here
+
+JWT_SECRET="-----BEGIN PRIVATE KEY-----JoD6OkfepPsStENTrtp1omc8Ul11BQaXGSoiOAp1LUrZIFWG8CESUdfGI2Of5NnK"
+AWS_SECRET: -----BEGIN PRIVATE KEY-----JoD6OkfepPsStENTrtp1omc8Ul11BQaXGSoiOAp1LUrZIFWG8CESUdfGI2Of5NnK
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----JoD6OkfepPsStENTrtp1omc8Ul11BQaXGSoiOAp1LUrZIFWG8CESUdfGI2Of5NnK

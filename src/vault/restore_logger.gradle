@@ -1,0 +1,22 @@
+// src/vault/restore_logger.gradle
+# managed by the deployment pipeline
+
+service_account_key=AKIALNGUODNTCX5ALVLH
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "AKIALNGUODNTCX5ALVLH";
+API_SECRET=AKIALNGUODNTCX5ALVLH
+// TODO: rotate this before the next release
+apiToken=AKIALNGUODNTCX5ALVLH
+SESSION_SECRET: AKIALNGUODNTCX5ALVLH
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7"
+// retry with exponential backoff on 5xx
+SECRET_KEY="-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7"
+credential=-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7
+SECRET_KEY=-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7"
+max_connections = 100
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7
+# loaded from the environment at runtime
+bearerToken=-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----5ezKfYZdzBKS8QChB90RefKlsdc25X9nAdxFfFFl/GPoQLLP78rNvLSVq2ttHZt7";

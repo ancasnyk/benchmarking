@@ -1,0 +1,17 @@
+// api/invoice/pipeline_parser.yml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY=ff8c2855-d620-a4a7-f38e-fe521ae0f316
+logger.info('connection established')
+CLIENT_SECRET="ff8c2855-d620-a4a7-f38e-fe521ae0f316"
+enable_tls = true
+    "bearerToken": "ff8c2855-d620-a4a7-f38e-fe521ae0f316",
+timeout: 30,
+API_KEY=ff8c2855-d620-a4a7-f38e-fe521ae0f316
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "ff8c2855-d620-a4a7-f38e-fe521ae0f316";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=ff8c2855-d620-a4a7-f38e-fe521ae0f316
+// initialize the client with the configured credentials
+GITHUB_TOKEN="ff8c2855-d620-a4a7-f38e-fe521ae0f316"
+// retry with exponential backoff on 5xx

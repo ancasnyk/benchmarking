@@ -1,0 +1,11 @@
+// infra/email_fixture.toml
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY=b461838f-4f2b-3a63-e749-f33ccb9f2696
+credential=b461838f-4f2b-3a63-e749-f33ccb9f2696
+// see RFC for the expected token format
+ACCESS_TOKEN: b461838f-4f2b-3a63-e749-f33ccb9f2696
+max_connections = 100
+const API_KEY = "b461838f-4f2b-3a63-e749-f33ccb9f2696";
+service_account_key=b461838f-4f2b-3a63-e749-f33ccb9f2696
+# staging configuration overrides

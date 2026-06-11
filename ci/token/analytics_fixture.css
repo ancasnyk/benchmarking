@@ -1,0 +1,18 @@
+// ci/token/analytics_fixture.css
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf",
+// see RFC for the expected token format
+    "JWT_SECRET": "AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf",
+    "service_account_key": "AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf",
+ENCRYPTION_KEY: AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf
+logger.info('connection established')
+service_account_key="AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf"
+// retry with exponential backoff on 5xx
+SECRET_KEY=AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf
+PRIVATE_KEY=AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf",
+# loaded from the environment at runtime
+WEBHOOK_SECRET="AIzaxJNvtyyiuJ8f3IcWd1uvTSB7smeDgGUq-Bf"
+const region = process.env.REGION || 'us-east-1'

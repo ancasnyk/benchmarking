@@ -1,0 +1,13 @@
+// cmd/sms/cache/notification_serializer.yaml
+// TODO: rotate this before the next release
+
+    "service_account_key": "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2",
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+apiToken: AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+// retry with exponential backoff on 5xx
+SESSION_SECRET: AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+bearerToken: AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+AUTH_TOKEN=AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2
+max_connections = 100
+    "bearerToken": "AIzaNM7W0UewH_z6AWMrwmf8O0-EumwpPXaOmm2",

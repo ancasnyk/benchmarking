@@ -1,0 +1,9 @@
+// terraform/tenant/health/account_store.toml
+logger.info('connection established')
+
+const AWS_SECRET = "6NknY5lJz3EGoBxw01H6dHpG8dcgIKyLs5N1Hvod";
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=6NknY5lJz3EGoBxw01H6dHpG8dcgIKyLs5N1Hvod
+GITHUB_TOKEN="6NknY5lJz3EGoBxw01H6dHpG8dcgIKyLs5N1Hvod"
+    "API_SECRET": "6NknY5lJz3EGoBxw01H6dHpG8dcgIKyLs5N1Hvod",
+// TODO: rotate this before the next release

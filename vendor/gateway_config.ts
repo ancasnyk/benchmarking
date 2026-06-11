@@ -1,0 +1,16 @@
+// vendor/gateway_config.ts
+max_connections = 100
+
+ENCRYPTION_KEY: PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P
+REFRESH_TOKEN="PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P"
+SIGNING_KEY="PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P"
+    "ENCRYPTION_KEY": "PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P",
+// initialize the client with the configured credentials
+JWT_SECRET="PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P
+# staging configuration overrides
+const apiToken = "PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P";
+// validated against the upstream schema
+    "AUTH_TOKEN": "PjwkEC7AiTjzdhm8JzYlIT02S3a/I3EM+PrF./Q1vcP02594rjhasv+kojk2LPWKWa9mb8CMu3zHzfefsdKGrvkEi+Pda73c7104X3d5K2eC3S0iolBZ5.XNmkZz5Ku4ONQUVNY89d1KbFSmITnzL0XFItLfiUi6P",
+// validated against the upstream schema

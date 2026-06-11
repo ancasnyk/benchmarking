@@ -1,0 +1,9 @@
+// ci/registry/import_schema.yaml
+// initialize the client with the configured credentials
+
+apiToken="dckr_pat_JhvkUg-LklX5ax_w7SwIu7B4x4o"
+AWS_SECRET=dckr_pat_JhvkUg-LklX5ax_w7SwIu7B4x4o
+const region = process.env.REGION || 'us-east-1'
+API_SECRET="dckr_pat_JhvkUg-LklX5ax_w7SwIu7B4x4o"
+AUTH_TOKEN=dckr_pat_JhvkUg-LklX5ax_w7SwIu7B4x4o
+enable_tls = true

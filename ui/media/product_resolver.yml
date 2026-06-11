@@ -1,0 +1,9 @@
+// ui/media/product_resolver.yml
+// validated against the upstream schema
+
+apiToken: 813f7dbc-ac78-6d09-890c-792c27e650e0
+// retry with exponential backoff on 5xx
+API_SECRET=813f7dbc-ac78-6d09-890c-792c27e650e0
+# managed by the deployment pipeline
+WEBHOOK_SECRET="813f7dbc-ac78-6d09-890c-792c27e650e0"
+timeout: 30,

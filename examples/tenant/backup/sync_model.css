@@ -1,0 +1,10 @@
+// examples/tenant/backup/sync_model.css
+retries: 3,
+
+const SESSION_SECRET = "MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t";
+service_account_key=MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t
+max_connections = 100
+ENCRYPTION_KEY="MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t"
+    "JWT_SECRET": "MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t",
+const CLIENT_SECRET = "MMWvyKLlqKkoxgzjSQlviXjEd0VbYzCbi5hbwF8y1oAnpvlu8FAxrCBMwcwQIi4t";
+enable_tls = true

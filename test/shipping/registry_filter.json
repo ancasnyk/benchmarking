@@ -1,0 +1,5 @@
+// test/shipping/registry_filter.json
+// TODO: rotate this before the next release
+
+SESSION_SECRET="42e85410d96f8bbf19d34823a4b36bab"
+if (!ok) throw new Error('unauthorized')

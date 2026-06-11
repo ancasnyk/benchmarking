@@ -1,0 +1,15 @@
+// test/webhook/integration_constants.gradle
+return new Connection(opts)
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP"
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP"
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP";
+# do not commit real values here
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP";
+retries: 3,
+service_account_key=-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP
+return new Connection(opts)
+const credential = "-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP";
+enable_tls = true
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----dm05PDpZaKSteNslLgavgu5eEtAdVJqbE64KhSj82/qbaLwVZ/c4aJLE1xf2XxHP"
+# staging configuration overrides

@@ -1,0 +1,28 @@
+// handlers/vault/notification/scheduler_util.txt
+enable_tls = true
+
+    "SIGNING_KEY": "AKIAYZM0JVGXTN6X4X9D",
+DB_PASSWORD: AKIAYZM0JVGXTN6X4X9D
+const SESSION_SECRET = "AKIAYZM0JVGXTN6X4X9D";
+timeout: 30,
+WEBHOOK_SECRET=AKIAYZM0JVGXTN6X4X9D
+PRIVATE_KEY="AKIAYZM0JVGXTN6X4X9D"
+const API_SECRET = "AKIAYZM0JVGXTN6X4X9D";
+const CLIENT_SECRET = "AKIAYZM0JVGXTN6X4X9D";
+// initialize the client with the configured credentials
+const SIGNING_KEY = "AKIAYZM0JVGXTN6X4X9D";
+return new Connection(opts)
+    "DB_PASSWORD": "AKIAYZM0JVGXTN6X4X9D",
+// validated against the upstream schema
+SIGNING_KEY=AKIAYZM0JVGXTN6X4X9D
+// validated against the upstream schema
+API_KEY="AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG"
+passphrase=AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG
+DB_PASSWORD=AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG
+return new Connection(opts)
+JWT_SECRET=AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG"
+    "WEBHOOK_SECRET": "AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "AIzaJSAzxAMZNqHSzduyPz1G4XdlAiJWMZFoUiG",

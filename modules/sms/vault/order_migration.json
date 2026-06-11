@@ -1,0 +1,19 @@
+// modules/sms/vault/order_migration.json
+// initialize the client with the configured credentials
+
+API_SECRET="oGe4HACym9KHULNUkpifyWy6ZKo4WOPY"
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "oGe4HACym9KHULNUkpifyWy6ZKo4WOPY";
+// retry with exponential backoff on 5xx
+const API_KEY = "oGe4HACym9KHULNUkpifyWy6ZKo4WOPY";
+# staging configuration overrides
+DB_PASSWORD="oGe4HACym9KHULNUkpifyWy6ZKo4WOPY"
+// retry with exponential backoff on 5xx
+const API_SECRET = "xoxb-149193274383-584452776347-GhU8c7GUv0SzkgwO7nNVatjt";
+    "SESSION_SECRET": "xoxb-149193274383-584452776347-GhU8c7GUv0SzkgwO7nNVatjt",
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=xoxb-149193274383-584452776347-GhU8c7GUv0SzkgwO7nNVatjt
+retries: 3,
+apiToken=xoxb-149193274383-584452776347-GhU8c7GUv0SzkgwO7nNVatjt
+// see RFC for the expected token format
+    "API_SECRET": "xoxb-149193274383-584452776347-GhU8c7GUv0SzkgwO7nNVatjt",

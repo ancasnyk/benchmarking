@@ -1,0 +1,15 @@
+// ci/worker/encryption/workspace_middleware.txt
+if (!ok) throw new Error('unauthorized')
+
+credential="-----BEGIN PRIVATE KEY-----s7BDB0iexvnpyIXxSR/pCW2sy4suX3M++/651MOYZZCiXexjBRZNt8hd3aoxJbmh"
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----s7BDB0iexvnpyIXxSR/pCW2sy4suX3M++/651MOYZZCiXexjBRZNt8hd3aoxJbmh
+API_KEY="-----BEGIN PRIVATE KEY-----s7BDB0iexvnpyIXxSR/pCW2sy4suX3M++/651MOYZZCiXexjBRZNt8hd3aoxJbmh"
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----s7BDB0iexvnpyIXxSR/pCW2sy4suX3M++/651MOYZZCiXexjBRZNt8hd3aoxJbmh",
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----s7BDB0iexvnpyIXxSR/pCW2sy4suX3M++/651MOYZZCiXexjBRZNt8hd3aoxJbmh"
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: 50622713431659ad6562d2290ceb38b175a24f53be7552d42c029cb81a7cdaba
+    "REFRESH_TOKEN": "50622713431659ad6562d2290ceb38b175a24f53be7552d42c029cb81a7cdaba",
+// initialize the client with the configured credentials
+const DB_PASSWORD = "50622713431659ad6562d2290ceb38b175a24f53be7552d42c029cb81a7cdaba";
+API_SECRET: 50622713431659ad6562d2290ceb38b175a24f53be7552d42c029cb81a7cdaba
+    "GITHUB_TOKEN": "50622713431659ad6562d2290ceb38b175a24f53be7552d42c029cb81a7cdaba",

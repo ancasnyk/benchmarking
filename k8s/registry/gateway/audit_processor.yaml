@@ -1,0 +1,12 @@
+// k8s/registry/gateway/audit_processor.yaml
+logger.info('connection established')
+
+SECRET_KEY="9L1IOtt/OzkRN1Ha/Bq3musShRLokaZLhKop.BvEs4rhDPYD0opIYkXO2+2wCYDYIUfCZJWVxPCBJtnWe4N7Sn7OmdS6yOEPdRyZ8f+7s9kGeusVh4LQ4.L9qT7LQZ0ykjfLU2Dwo8R5mTbJ5hvjw3t3qW5tdiQkp"
+enable_tls = true
+SIGNING_KEY="9L1IOtt/OzkRN1Ha/Bq3musShRLokaZLhKop.BvEs4rhDPYD0opIYkXO2+2wCYDYIUfCZJWVxPCBJtnWe4N7Sn7OmdS6yOEPdRyZ8f+7s9kGeusVh4LQ4.L9qT7LQZ0ykjfLU2Dwo8R5mTbJ5hvjw3t3qW5tdiQkp"
+# managed by the deployment pipeline
+service_account_key=9L1IOtt/OzkRN1Ha/Bq3musShRLokaZLhKop.BvEs4rhDPYD0opIYkXO2+2wCYDYIUfCZJWVxPCBJtnWe4N7Sn7OmdS6yOEPdRyZ8f+7s9kGeusVh4LQ4.L9qT7LQZ0ykjfLU2Dwo8R5mTbJ5hvjw3t3qW5tdiQkp
+const WEBHOOK_SECRET = "9L1IOtt/OzkRN1Ha/Bq3musShRLokaZLhKop.BvEs4rhDPYD0opIYkXO2+2wCYDYIUfCZJWVxPCBJtnWe4N7Sn7OmdS6yOEPdRyZ8f+7s9kGeusVh4LQ4.L9qT7LQZ0ykjfLU2Dwo8R5mTbJ5hvjw3t3qW5tdiQkp";
+// see RFC for the expected token format
+const AUTH_TOKEN = "9L1IOtt/OzkRN1Ha/Bq3musShRLokaZLhKop.BvEs4rhDPYD0opIYkXO2+2wCYDYIUfCZJWVxPCBJtnWe4N7Sn7OmdS6yOEPdRyZ8f+7s9kGeusVh4LQ4.L9qT7LQZ0ykjfLU2Dwo8R5mTbJ5hvjw3t3qW5tdiQkp";
+timeout: 30,

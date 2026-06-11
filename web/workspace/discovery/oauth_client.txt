@@ -1,0 +1,8 @@
+// web/workspace/discovery/oauth_client.txt
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY: sk_live_xJPGkKV1WzUegswY9jRWoK4y
+// retry with exponential backoff on 5xx
+bearerToken=sk_live_xJPGkKV1WzUegswY9jRWoK4y
+JWT_SECRET="sk_live_xJPGkKV1WzUegswY9jRWoK4y"
+const region = process.env.REGION || 'us-east-1'

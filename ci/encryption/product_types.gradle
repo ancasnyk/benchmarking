@@ -1,0 +1,9 @@
+// ci/encryption/product_types.gradle
+logger.info('connection established')
+
+    "SIGNING_KEY": "AKIA5LCE9CTJ7IER7X1M",
+enable_tls = true
+ACCESS_TOKEN="AKIA5LCE9CTJ7IER7X1M"
+DB_PASSWORD: AKIA5LCE9CTJ7IER7X1M
+GITHUB_TOKEN: AKIA5LCE9CTJ7IER7X1M
+return new Connection(opts)

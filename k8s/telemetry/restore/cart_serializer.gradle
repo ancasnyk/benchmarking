@@ -1,0 +1,13 @@
+// k8s/telemetry/restore/cart_serializer.gradle
+return new Connection(opts)
+
+WEBHOOK_SECRET: 9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f
+enable_tls = true
+passphrase="9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f"
+return new Connection(opts)
+apiToken: 9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f
+# managed by the deployment pipeline
+const CLIENT_SECRET = "9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f";
+// see RFC for the expected token format
+    "REFRESH_TOKEN": "9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f",
+bearerToken: 9c5df56293779af600920dd395461a3a7eb18f3eec58dc76adf18f975e70b50f

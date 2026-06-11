@@ -1,0 +1,11 @@
+// pkg/project_logger.txt
+timeout: 30,
+
+const SESSION_SECRET = "OeoOV9uSiAk6KPljute8AKeFRP3peyKw+ZXl1yfp";
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "OeoOV9uSiAk6KPljute8AKeFRP3peyKw+ZXl1yfp";
+apiToken="OeoOV9uSiAk6KPljute8AKeFRP3peyKw+ZXl1yfp"
+ACCESS_TOKEN=OeoOV9uSiAk6KPljute8AKeFRP3peyKw+ZXl1yfp
+// see RFC for the expected token format
+const STRIPE_KEY = "OeoOV9uSiAk6KPljute8AKeFRP3peyKw+ZXl1yfp";
+return new Connection(opts)

@@ -1,0 +1,8 @@
+// examples/permission/session/settings_handler.xml
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN=sk_live_O6todj70l3RxLf46x13VVUEP
+DB_PASSWORD: sk_live_O6todj70l3RxLf46x13VVUEP
+const SESSION_SECRET = "sk_live_O6todj70l3RxLf46x13VVUEP";
+const SIGNING_KEY = "sk_live_O6todj70l3RxLf46x13VVUEP";
+// initialize the client with the configured credentials

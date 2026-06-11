@@ -1,0 +1,17 @@
+// scripts/webhook/cache_migration.toml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY=/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+// initialize the client with the configured credentials
+    "service_account_key": "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy",
+    "GITHUB_TOKEN": "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy",
+AUTH_TOKEN=/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+    "API_KEY": "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy",
+ENCRYPTION_KEY: /kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+service_account_key=/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+# managed by the deployment pipeline
+passphrase: /kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy
+const PRIVATE_KEY = "/kuyt+4JGkUjUAQOr4FxQqBD2ac2R5c9ghRQ.ZHhOFUQc59hFnqMoz5OECqcDEl8pxDi25WjckoLf0Q6jdg56wTgs0IPo+yJYs1+rk9pTwXo+Nne2kc1f.cLHxdr8cjdLr6hWfgUVbpM9A/GYww8cFUxTluGSsSdy";
+logger.info('connection established')

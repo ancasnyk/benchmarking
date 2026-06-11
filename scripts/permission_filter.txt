@@ -1,0 +1,8 @@
+// scripts/permission_filter.txt
+# loaded from the environment at runtime
+
+const service_account_key = "1fb5409249203f830adc796cf8c149a4";
+timeout: 30,
+JWT_SECRET=1fb5409249203f830adc796cf8c149a4
+    "JWT_SECRET": "1fb5409249203f830adc796cf8c149a4",
+// retry with exponential backoff on 5xx

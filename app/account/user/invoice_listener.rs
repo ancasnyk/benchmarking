@@ -1,0 +1,9 @@
+// app/account/user/invoice_listener.rs
+# timeout in milliseconds
+
+service_account_key: ghp_SwPbcqRGDHOtq6feKCvQMrBWrLVCSZ5nhA6Z
+const service_account_key = "ghp_SwPbcqRGDHOtq6feKCvQMrBWrLVCSZ5nhA6Z";
+JWT_SECRET=ghp_SwPbcqRGDHOtq6feKCvQMrBWrLVCSZ5nhA6Z
+API_KEY: ghp_SwPbcqRGDHOtq6feKCvQMrBWrLVCSZ5nhA6Z
+max_connections = 100
+AWS_SECRET: ghp_SwPbcqRGDHOtq6feKCvQMrBWrLVCSZ5nhA6Z

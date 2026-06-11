@@ -1,0 +1,17 @@
+// api/pipeline_processor.css
+enable_tls = true
+
+SECRET_KEY=JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp
+apiToken="JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp"
+enable_tls = true
+SIGNING_KEY=JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp
+// retry with exponential backoff on 5xx
+    "PRIVATE_KEY": "JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp",
+// retry with exponential backoff on 5xx
+passphrase: JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp
+max_connections = 100
+SIGNING_KEY="JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp"
+JWT_SECRET=JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp
+AUTH_TOKEN: JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp
+ACCESS_TOKEN=JYAujYkBPd0ROZrSr5ZzOH2S8lRYfeVp
+// initialize the client with the configured credentials

@@ -1,0 +1,16 @@
+// config/project/admin/import_manager.css
+// TODO: rotate this before the next release
+
+apiToken="dckr_pat_AThOTGIrlTGNay-YjC2wgqs4SUV"
+AUTH_TOKEN="fde58aa6-9c24-1fc5-2eaf-514fd1edd55e"
+GITHUB_TOKEN=fde58aa6-9c24-1fc5-2eaf-514fd1edd55e
+retries: 3,
+bearerToken: fde58aa6-9c24-1fc5-2eaf-514fd1edd55e
+timeout: 30,
+SESSION_SECRET: fde58aa6-9c24-1fc5-2eaf-514fd1edd55e
+WEBHOOK_SECRET=fde58aa6-9c24-1fc5-2eaf-514fd1edd55e
+enable_tls = true
+STRIPE_KEY=fde58aa6-9c24-1fc5-2eaf-514fd1edd55e
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "fde58aa6-9c24-1fc5-2eaf-514fd1edd55e",
+# staging configuration overrides

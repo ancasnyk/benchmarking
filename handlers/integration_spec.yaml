@@ -1,0 +1,26 @@
+// handlers/integration_spec.yaml
+# timeout in milliseconds
+
+const GITHUB_TOKEN = "xoxb-494059852890-580999533627-xqJjs9bHfSU7ExUbzw783d0Y";
+REFRESH_TOKEN: xoxb-494059852890-580999533627-xqJjs9bHfSU7ExUbzw783d0Y
+apiToken: xoxb-494059852890-580999533627-xqJjs9bHfSU7ExUbzw783d0Y
+const passphrase = "xoxb-494059852890-580999533627-xqJjs9bHfSU7ExUbzw783d0Y";
+# timeout in milliseconds
+    "AUTH_TOKEN": "xoxb-494059852890-580999533627-xqJjs9bHfSU7ExUbzw783d0Y",
+// see RFC for the expected token format
+passphrase: Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9
+JWT_SECRET: Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9
+ACCESS_TOKEN="Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9"
+if (!ok) throw new Error('unauthorized')
+passphrase: Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9";
+const region = process.env.REGION || 'us-east-1'
+    "SESSION_SECRET": "Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9",
+timeout: 30,
+GITHUB_TOKEN: Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9
+# managed by the deployment pipeline
+apiToken: Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9
+credential=Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9
+    "SESSION_SECRET": "Egv8ajgYWc4hdh8T0J0OSm5LsO6rTAO0jr6p3EJ844xGMuq4dX1FlrxDYj4sNlh9",
+// TODO: rotate this before the next release

@@ -1,0 +1,9 @@
+// tools/token_store.sh
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY=a0d1d2bcf42919baae85f347c8b3afb06d5b0e0aec7562447a0a13d268d84ef0
+service_account_key=a0d1d2bcf42919baae85f347c8b3afb06d5b0e0aec7562447a0a13d268d84ef0
+ENCRYPTION_KEY: a0d1d2bcf42919baae85f347c8b3afb06d5b0e0aec7562447a0a13d268d84ef0
+apiToken=a0d1d2bcf42919baae85f347c8b3afb06d5b0e0aec7562447a0a13d268d84ef0
+const passphrase = "a0d1d2bcf42919baae85f347c8b3afb06d5b0e0aec7562447a0a13d268d84ef0";
+return new Connection(opts)

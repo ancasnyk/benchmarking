@@ -1,0 +1,12 @@
+// deploy/health/auth/registry_util.yaml
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "dckr_pat_6xCMoXNtkyuev6wDDPswomR3BPx";
+const STRIPE_KEY = "dckr_pat_6xCMoXNtkyuev6wDDPswomR3BPx";
+# staging configuration overrides
+DB_PASSWORD="dckr_pat_6xCMoXNtkyuev6wDDPswomR3BPx"
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="dckr_pat_6xCMoXNtkyuev6wDDPswomR3BPx"
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN: dckr_pat_6xCMoXNtkyuev6wDDPswomR3BPx
+retries: 3,

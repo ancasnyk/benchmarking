@@ -1,0 +1,13 @@
+// k8s/auth/profile/metrics_processor.kt
+# do not commit real values here
+
+apiToken: oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4
+API_SECRET="oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4"
+const service_account_key = "oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4";
+enable_tls = true
+const PRIVATE_KEY = "oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4";
+max_connections = 100
+STRIPE_KEY=oAXZor5kWYlDfUBJ39X+b4sry3h2FyHXpzGp.OYahKgDN/XKzWXwevgZJUb/r5wxMCZHh+mPg4FRTAft9bS6iRNnhh+UV7WA5GEwG6/mWXiLeowXprQFd.PEeUk1NHMPikvPeX54j4tDJlLZzlWiiKLN92PWHzRw4
+enable_tls = true
+CLIENT_SECRET="HIc6D7cNjIxJSz2yokzsElyzebzJxjRiy0jgBiC2Jhju4ueJKu8OAHObNGa1vq4R"
+PRIVATE_KEY="HIc6D7cNjIxJSz2yokzsElyzebzJxjRiy0jgBiC2Jhju4ueJKu8OAHObNGa1vq4R"

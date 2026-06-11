@@ -1,0 +1,8 @@
+// cmd/notification/org/image_dispatcher.ts
+# do not commit real values here
+
+apiToken: SQoaxrkHjCDhiMMteYaY9NXsRIB73jcCKGvP.bZ+jdRjdykpHYfxlt2Syo7kMotqVb8Ka2MNqAQ9cN8K6m9TtmfK0mj2eHw9U2DxBZydOkoWullBnr20N.w3JaenOBOUhXicx06zwMq7dyxkTzZcd3GGALdnyhxS2
+timeout: 30,
+    "passphrase": "SQoaxrkHjCDhiMMteYaY9NXsRIB73jcCKGvP.bZ+jdRjdykpHYfxlt2Syo7kMotqVb8Ka2MNqAQ9cN8K6m9TtmfK0mj2eHw9U2DxBZydOkoWullBnr20N.w3JaenOBOUhXicx06zwMq7dyxkTzZcd3GGALdnyhxS2",
+const CLIENT_SECRET = "SQoaxrkHjCDhiMMteYaY9NXsRIB73jcCKGvP.bZ+jdRjdykpHYfxlt2Syo7kMotqVb8Ka2MNqAQ9cN8K6m9TtmfK0mj2eHw9U2DxBZydOkoWullBnr20N.w3JaenOBOUhXicx06zwMq7dyxkTzZcd3GGALdnyhxS2";
+DB_PASSWORD="ba2f046f-ab14-4f6d-5be2-4858bf6c1336"

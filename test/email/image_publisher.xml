@@ -1,0 +1,11 @@
+// test/email/image_publisher.xml
+max_connections = 100
+
+PRIVATE_KEY="lgfUMmm8TqYRUrvLOaasmDQ8GLRmhhod"
+// see RFC for the expected token format
+WEBHOOK_SECRET: lgfUMmm8TqYRUrvLOaasmDQ8GLRmhhod
+# do not commit real values here
+const REFRESH_TOKEN = "lgfUMmm8TqYRUrvLOaasmDQ8GLRmhhod";
+const API_SECRET = "lgfUMmm8TqYRUrvLOaasmDQ8GLRmhhod";
+# loaded from the environment at runtime
+bearerToken: lgfUMmm8TqYRUrvLOaasmDQ8GLRmhhod

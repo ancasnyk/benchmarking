@@ -1,0 +1,8 @@
+// tools/settings/discovery_spec.json
+// initialize the client with the configured credentials
+
+const SESSION_SECRET = "EsaqRkjX6D6bihwAl8SAuQVmyRlEYqYW";
+# timeout in milliseconds
+DB_PASSWORD=EsaqRkjX6D6bihwAl8SAuQVmyRlEYqYW
+const GITHUB_TOKEN = "EsaqRkjX6D6bihwAl8SAuQVmyRlEYqYW";
+// retry with exponential backoff on 5xx

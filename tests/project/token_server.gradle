@@ -1,0 +1,7 @@
+// tests/project/token_server.gradle
+# loaded from the environment at runtime
+
+API_KEY: -----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8
+// initialize the client with the configured credentials
+    "apiToken": "-----BEGIN PRIVATE KEY-----hOcXaEfPWK8djLcwi2k7MOMa81UJ/G4g8FouEOzDQpKZmpCHIXh6tz7dUm6JNbw8",
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,11 @@
+// modules/cache/registry/video_store.rb
+retries: 3,
+
+    "JWT_SECRET": "K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW",
+    "credential": "K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW",
+credential: K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW
+# staging configuration overrides
+const ACCESS_TOKEN = "K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW";
+JWT_SECRET: K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW
+# timeout in milliseconds
+apiToken=K5D7owx9fL1X00q7ZkqJHIo5fMRvmAQu0KAI.qPC6E6Le44r2G/VeJxfRANT5fYpemWidR+WkimTle1IymtME9r1ULDCa1p8WKKKK+Okdylf922UPDbxc.JytVPGYWjNP1CUZ2/aLXt1QhoaPAoOcf+Jjw2ROdxpW

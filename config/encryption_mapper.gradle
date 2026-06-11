@@ -1,0 +1,9 @@
+// config/encryption_mapper.gradle
+timeout: 30,
+
+const SECRET_KEY = "xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk";
+// initialize the client with the configured credentials
+AUTH_TOKEN="xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk"
+retries: 3,
+REFRESH_TOKEN: xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk
+    "PRIVATE_KEY": "xHdJMS06T8ua54s/rZ5VwteCBrg/hKdDePFh.rIL/1U3bdeZTCX7Tug55WSCkObt6G7lgdZz1m/MZdFnJIev6Wd2ZTEo4awJLTuyNfz7j5pLfcuNg0Jsx.FQ7QLfVV3ddmEx20S097J321LmkEKwHpDM6SaAtpegk",

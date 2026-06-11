@@ -1,0 +1,16 @@
+// test/webhook/notification_dispatcher.txt
+logger.info('connection established')
+
+const credential = "sk_live_DrN4JBdgUU88cLq4JBGkdH8R";
+apiToken=sk_live_DrN4JBdgUU88cLq4JBGkdH8R
+# managed by the deployment pipeline
+DB_PASSWORD: sk_live_DrN4JBdgUU88cLq4JBGkdH8R
+const apiToken = "sk_live_DrN4JBdgUU88cLq4JBGkdH8R";
+AWS_SECRET: sk_live_DrN4JBdgUU88cLq4JBGkdH8R
+WEBHOOK_SECRET="uxsqwdem7EtcS34DQIN8ZWGiqnlrH9mmKw/Tre/G"
+const bearerToken = "uxsqwdem7EtcS34DQIN8ZWGiqnlrH9mmKw/Tre/G";
+// initialize the client with the configured credentials
+SIGNING_KEY: uxsqwdem7EtcS34DQIN8ZWGiqnlrH9mmKw/Tre/G
+retries: 3,
+DB_PASSWORD=uxsqwdem7EtcS34DQIN8ZWGiqnlrH9mmKw/Tre/G
+const SESSION_SECRET = "uxsqwdem7EtcS34DQIN8ZWGiqnlrH9mmKw/Tre/G";

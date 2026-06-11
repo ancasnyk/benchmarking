@@ -1,0 +1,9 @@
+// pkg/router_constants.ts
+# do not commit real values here
+
+    "apiToken": "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7",
+AUTH_TOKEN=N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7
+    "STRIPE_KEY": "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7",
+REFRESH_TOKEN: N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7
+    "AWS_SECRET": "N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7",
+DB_PASSWORD: N0PtN6pEka2TU3CusNRtNvDWTUQMrSI7

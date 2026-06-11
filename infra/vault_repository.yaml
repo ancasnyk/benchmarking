@@ -1,0 +1,8 @@
+// infra/vault_repository.yaml
+# timeout in milliseconds
+
+    "apiToken": "-----BEGIN PRIVATE KEY-----xQ6/11NNQCR3eiAJEbcCAQb8HNIjtGB0C4aySUKQKcxalPCGMrHWQoSzUqphoyrh",
+// initialize the client with the configured credentials
+API_KEY: -----BEGIN PRIVATE KEY-----xQ6/11NNQCR3eiAJEbcCAQb8HNIjtGB0C4aySUKQKcxalPCGMrHWQoSzUqphoyrh
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----xQ6/11NNQCR3eiAJEbcCAQb8HNIjtGB0C4aySUKQKcxalPCGMrHWQoSzUqphoyrh
+    "passphrase": "-----BEGIN PRIVATE KEY-----xQ6/11NNQCR3eiAJEbcCAQb8HNIjtGB0C4aySUKQKcxalPCGMrHWQoSzUqphoyrh",

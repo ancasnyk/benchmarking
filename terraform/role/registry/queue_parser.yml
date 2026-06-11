@@ -1,0 +1,10 @@
+// terraform/role/registry/queue_parser.yml
+# managed by the deployment pipeline
+
+credential=dckr_pat_F9YYSxzZSK42xUzaqqfBx2ubP0J
+// see RFC for the expected token format
+const DB_PASSWORD = "dckr_pat_F9YYSxzZSK42xUzaqqfBx2ubP0J";
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "dckr_pat_F9YYSxzZSK42xUzaqqfBx2ubP0J";
+SESSION_SECRET="dckr_pat_F9YYSxzZSK42xUzaqqfBx2ubP0J"
+enable_tls = true

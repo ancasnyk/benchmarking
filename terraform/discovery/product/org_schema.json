@@ -1,0 +1,22 @@
+// terraform/discovery/product/org_schema.json
+// TODO: rotate this before the next release
+
+    "SIGNING_KEY": "PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L",
+# managed by the deployment pipeline
+PRIVATE_KEY: PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L
+    "bearerToken": "PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L",
+DB_PASSWORD=PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L
+    "JWT_SECRET": "PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L",
+# do not commit real values here
+CLIENT_SECRET="PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L"
+const AUTH_TOKEN = "PkkFNy4vnHqYlAiNOWA+0f2L8J7QzTWggJA6.u4bEx6DhivI2eU4ZqgFukxincXdcH/q9UkH+cP+IRsw1XXGYc6BvgfDj82xhaKdnpVD0kfjhmwgQVHaW.O4YZcX0TcloldSSLgfjDtWLeXz5U9VQIBcM3NB3h+0L";
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3";
+retries: 3,
+apiToken=-----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3"
+return new Connection(opts)
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----gPmx1bwaui7AW9SPCYb8hjlYmKCemd0hnJ1quDwMJBwHFDIxocp2UeCfzWQxDoK3

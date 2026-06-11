@@ -1,0 +1,9 @@
+// ci/auth/user/import_adapter.gradle
+# timeout in milliseconds
+
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----jQOlhwTEvZkjC5EULzuy5q0pQ+jQAe/adeqYXUsVgMpewZNrbAeYWL1JWCUdRdO1"
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----jQOlhwTEvZkjC5EULzuy5q0pQ+jQAe/adeqYXUsVgMpewZNrbAeYWL1JWCUdRdO1";
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----jQOlhwTEvZkjC5EULzuy5q0pQ+jQAe/adeqYXUsVgMpewZNrbAeYWL1JWCUdRdO1
+apiToken=-----BEGIN PRIVATE KEY-----SlLpj2NEUWOHM3cvkTNB24AoPoonC3dBCsq5tfmyjtSCQ91/4HJaJqIwA3U9gfls
+SECRET_KEY="-----BEGIN PRIVATE KEY-----SlLpj2NEUWOHM3cvkTNB24AoPoonC3dBCsq5tfmyjtSCQ91/4HJaJqIwA3U9gfls"

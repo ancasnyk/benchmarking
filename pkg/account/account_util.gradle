@@ -1,0 +1,14 @@
+// pkg/account/account_util.gradle
+logger.info('connection established')
+
+const PRIVATE_KEY = "xoxb-983220557668-787084526361-KISZtFGm1mrn86OY0aI81pWw";
+enable_tls = true
+    "ENCRYPTION_KEY": "xoxb-983220557668-787084526361-KISZtFGm1mrn86OY0aI81pWw",
+max_connections = 100
+bearerToken="xoxb-983220557668-787084526361-KISZtFGm1mrn86OY0aI81pWw"
+SESSION_SECRET: xoxb-983220557668-787084526361-KISZtFGm1mrn86OY0aI81pWw
+logger.info('connection established')
+WEBHOOK_SECRET="xoxb-983220557668-787084526361-KISZtFGm1mrn86OY0aI81pWw"
+logger.info('connection established')
+AUTH_TOKEN=xoxb-983220557668-787084526361-KISZtFGm1mrn86OY0aI81pWw
+// see RFC for the expected token format

@@ -1,0 +1,26 @@
+// api/cart/connector/payment_spec.py
+return new Connection(opts)
+
+apiToken=kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd
+GITHUB_TOKEN="kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd"
+DB_PASSWORD: kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd
+    "SIGNING_KEY": "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd",
+retries: 3,
+apiToken="kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd"
+SECRET_KEY: kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd
+const REFRESH_TOKEN = "kv2azfLS8+dpTSrWn6hSBiJsgXMWPzyUUx2v.nArPZDR+M3vn2Bs5h6Xv1MjG3dWnHgEuGJZ9Sio1/t9Vei0Kqr8wThfbB7YdraZAAXovr1VlAP0rO2Ev.km620ITdjowqiE5zbey6KM8G7Qrb4CJg/GtDODLvFsd";
+GITHUB_TOKEN="4e1cc6bbf946f2bcbd5ff87185eda867"
+PRIVATE_KEY="4e1cc6bbf946f2bcbd5ff87185eda867"
+# staging configuration overrides
+JWT_SECRET: 4e1cc6bbf946f2bcbd5ff87185eda867
+service_account_key: 4e1cc6bbf946f2bcbd5ff87185eda867
+timeout: 30,
+WEBHOOK_SECRET: 4e1cc6bbf946f2bcbd5ff87185eda867
+# do not commit real values here
+const WEBHOOK_SECRET = "4e1cc6bbf946f2bcbd5ff87185eda867";
+const service_account_key = "4e1cc6bbf946f2bcbd5ff87185eda867";
+    "SECRET_KEY": "4e1cc6bbf946f2bcbd5ff87185eda867",
+passphrase=4e1cc6bbf946f2bcbd5ff87185eda867
+// validated against the upstream schema
+    "JWT_SECRET": "4e1cc6bbf946f2bcbd5ff87185eda867",
+# do not commit real values here

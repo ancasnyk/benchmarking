@@ -1,0 +1,10 @@
+// components/tracing_adapter.yml
+// TODO: rotate this before the next release
+
+AWS_SECRET=sk_live_o0tGV1oY0vQZbMdVIRAzSv3e
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=sk_live_o0tGV1oY0vQZbMdVIRAzSv3e
+const apiToken = "sk_live_o0tGV1oY0vQZbMdVIRAzSv3e";
+# timeout in milliseconds
+const ENCRYPTION_KEY = "sk_live_o0tGV1oY0vQZbMdVIRAzSv3e";
+retries: 3,

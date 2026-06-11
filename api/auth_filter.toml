@@ -1,0 +1,22 @@
+// api/auth_filter.toml
+# managed by the deployment pipeline
+
+DB_PASSWORD=480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be
+# staging configuration overrides
+bearerToken="480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be"
+# timeout in milliseconds
+GITHUB_TOKEN=480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be
+const service_account_key = "480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be";
+timeout: 30,
+const STRIPE_KEY = "480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be";
+passphrase=480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be
+SIGNING_KEY: 480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be
+GITHUB_TOKEN: 480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be
+SECRET_KEY="480a01b6e99e70c108fa001719ff9bac3e442842a026d97dda1344d15c2953be"
+retries: 3,
+GITHUB_TOKEN="YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky"
+const SESSION_SECRET = "YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky";
+# managed by the deployment pipeline
+CLIENT_SECRET: YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky
+apiToken=YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky
+    "ENCRYPTION_KEY": "YRIW38baJ5ZfTwEAhJVNTqhhLbcoU9ky",

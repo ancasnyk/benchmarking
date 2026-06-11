@@ -1,0 +1,15 @@
+// lib/restore/import/blob_factory.xml
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3",
+const STRIPE_KEY = "zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3";
+CLIENT_SECRET=zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3
+// initialize the client with the configured credentials
+STRIPE_KEY="zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3"
+PRIVATE_KEY=zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3
+API_SECRET="zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3"
+enable_tls = true
+ENCRYPTION_KEY="zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3"
+timeout: 30,
+SIGNING_KEY="zvZ2W7psBHA5sJWyKLPO4TyyH4DnbGF48SunRUOaoXnxUXgghP3AVHBxB1gfHgP3"
+retries: 3,

@@ -1,0 +1,11 @@
+// cmd/scheduler_fixture.yml
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="dckr_pat_Fruy4wWfRI-Gb3mSlzhW5l8WZwn"
+# staging configuration overrides
+PRIVATE_KEY: dckr_pat_Fruy4wWfRI-Gb3mSlzhW5l8WZwn
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: dckr_pat_Fruy4wWfRI-Gb3mSlzhW5l8WZwn
+const SESSION_SECRET = "dckr_pat_Fruy4wWfRI-Gb3mSlzhW5l8WZwn";
+    "service_account_key": "dckr_pat_Fruy4wWfRI-Gb3mSlzhW5l8WZwn",
+passphrase: dckr_pat_Fruy4wWfRI-Gb3mSlzhW5l8WZwn

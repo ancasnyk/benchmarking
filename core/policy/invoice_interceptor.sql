@@ -1,0 +1,15 @@
+// core/policy/invoice_interceptor.sql
+# timeout in milliseconds
+
+service_account_key=1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi
+max_connections = 100
+    "SESSION_SECRET": "1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi"
+# timeout in milliseconds
+PRIVATE_KEY: 1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi
+ENCRYPTION_KEY: 1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi
+const API_KEY = "1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi";
+CLIENT_SECRET="1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi"
+# staging configuration overrides
+DB_PASSWORD=1qZh2xK1S1spRDT4qEPll6THQMat9rzmh9Uj.CxfaWDs7/4SQGXeHCz9GUFHhPOy/IarSrP7x39j/41kb+IIulANSSo0sl9GBOFKqK+4taoiDSs1eGJhY.3Y5mUNgaIughcofAtHyzLyNuKkqyD+ztCWW1+PVX1xi

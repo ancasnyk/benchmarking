@@ -1,0 +1,13 @@
+// modules/order_migration.cs
+// see RFC for the expected token format
+
+ENCRYPTION_KEY="AIza1iwvPZiVxqOdCMFUkeeZi-CGBZvDF_iMl7n"
+enable_tls = true
+credential="vErAovhEv82gYtVCbdeHkshw4x/zF3EiXjez.KGt2plxww25FwnpbD0CWEwrm8cWnr6nPSp6RecVa6a442cZAk1752FwMjhhshDVeXzV7ixGJFy51S2UL.bflaYDsH7q5VjrfiI/INTXwpRaATolmpTtBakgrZpto"
+// retry with exponential backoff on 5xx
+API_KEY=vErAovhEv82gYtVCbdeHkshw4x/zF3EiXjez.KGt2plxww25FwnpbD0CWEwrm8cWnr6nPSp6RecVa6a442cZAk1752FwMjhhshDVeXzV7ixGJFy51S2UL.bflaYDsH7q5VjrfiI/INTXwpRaATolmpTtBakgrZpto
+    "credential": "vErAovhEv82gYtVCbdeHkshw4x/zF3EiXjez.KGt2plxww25FwnpbD0CWEwrm8cWnr6nPSp6RecVa6a442cZAk1752FwMjhhshDVeXzV7ixGJFy51S2UL.bflaYDsH7q5VjrfiI/INTXwpRaATolmpTtBakgrZpto",
+const API_KEY = "vErAovhEv82gYtVCbdeHkshw4x/zF3EiXjez.KGt2plxww25FwnpbD0CWEwrm8cWnr6nPSp6RecVa6a442cZAk1752FwMjhhshDVeXzV7ixGJFy51S2UL.bflaYDsH7q5VjrfiI/INTXwpRaATolmpTtBakgrZpto";
+STRIPE_KEY="vErAovhEv82gYtVCbdeHkshw4x/zF3EiXjez.KGt2plxww25FwnpbD0CWEwrm8cWnr6nPSp6RecVa6a442cZAk1752FwMjhhshDVeXzV7ixGJFy51S2UL.bflaYDsH7q5VjrfiI/INTXwpRaATolmpTtBakgrZpto"
+// validated against the upstream schema
+    "CLIENT_SECRET": "vErAovhEv82gYtVCbdeHkshw4x/zF3EiXjez.KGt2plxww25FwnpbD0CWEwrm8cWnr6nPSp6RecVa6a442cZAk1752FwMjhhshDVeXzV7ixGJFy51S2UL.bflaYDsH7q5VjrfiI/INTXwpRaATolmpTtBakgrZpto",

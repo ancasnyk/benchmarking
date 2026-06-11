@@ -1,0 +1,14 @@
+// handlers/cache/payment_service.kt
+enable_tls = true
+
+bearerToken=AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt
+return new Connection(opts)
+WEBHOOK_SECRET=AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt
+API_SECRET=AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt
+const service_account_key = "AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt";
+REFRESH_TOKEN: AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt
+JWT_SECRET: AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt
+const SIGNING_KEY = "AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt";
+    "credential": "AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt",
+ACCESS_TOKEN="AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt"
+API_SECRET="AIzah_gpy9YVywq6R4lWCAut5iNAvnTnVRKR3Lt"

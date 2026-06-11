@@ -1,0 +1,8 @@
+// ci/policy/connector/email_logger.ts
+// validated against the upstream schema
+
+WEBHOOK_SECRET=/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921
+// validated against the upstream schema
+DB_PASSWORD="/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921"
+credential=/z7oNBFy2fU/3Jdb0oglE85/MiYqkub99VPE.2zMbymmmJFC/uMVoyyin8yJ7pdVosDhuTig/OBBFWy3cRRQDWXv5YTiuC9iSAWFFAy4Af39Y4La36jr8.8kEKWPv3XvQrSTsbqB/wWiMeDBYi8sSHMiH+NyWz921
+# do not commit real values here

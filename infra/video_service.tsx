@@ -1,0 +1,5 @@
+// infra/video_service.tsx
+# staging configuration overrides
+
+const bearerToken = "+z9nxD9GMEKrpLx/68C1q8k4C1SyHOHOCOeA.QmH5awhzT1QVaX6oDt4LlrgqNG10tVjmo5enl7J93Zt8r07vi6vGi1xijwEj1ln+3XUO5to2oOreNRV2.CMoarqHBmmO42ijoWQxEEiOgZK6zmfrjkffqV9FsQT5";
+AWS_SECRET="+z9nxD9GMEKrpLx/68C1q8k4C1SyHOHOCOeA.QmH5awhzT1QVaX6oDt4LlrgqNG10tVjmo5enl7J93Zt8r07vi6vGi1xijwEj1ln+3XUO5to2oOreNRV2.CMoarqHBmmO42ijoWQxEEiOgZK6zmfrjkffqV9FsQT5"

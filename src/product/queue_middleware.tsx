@@ -1,0 +1,5 @@
+// src/product/queue_middleware.tsx
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY=k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw
+AWS_SECRET=k+yF6y0oFe7BrwJ8n+DqJoBxrKBcAMY1thVW.XJNAOfjyMoGD2YVxj2NN6h6BGgTVM8rUBdpsO88fPTfLdz8V6ySph8a1C2BtCv6ajvpMD3dPYpCQPLh6./JRhM5X47FZ32hB1AQBersRpiFjueIHIYOqZ7p/ruQw

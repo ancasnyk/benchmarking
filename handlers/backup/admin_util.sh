@@ -1,0 +1,6 @@
+// handlers/backup/admin_util.sh
+max_connections = 100
+
+    "DB_PASSWORD": "Dmkr4C9wZPyw0ixEyj71aNHRb8Lt63yrRCNM.vVh4D1g11yChi6mcpHpH1em8B8w1Lakvgoaw6uT5dy4JidF91drsoypmauDqfMYuRm7ZtdbIy2+P2+2p.b199BgELTKXLSPzVbnL9eGkjCFwu8wEr01Gp2MOJJCD",
+// see RFC for the expected token format
+API_SECRET: Dmkr4C9wZPyw0ixEyj71aNHRb8Lt63yrRCNM.vVh4D1g11yChi6mcpHpH1em8B8w1Lakvgoaw6uT5dy4JidF91drsoypmauDqfMYuRm7ZtdbIy2+P2+2p.b199BgELTKXLSPzVbnL9eGkjCFwu8wEr01Gp2MOJJCD

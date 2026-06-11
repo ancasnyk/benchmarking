@@ -1,0 +1,24 @@
+// modules/discovery/restore_errors.java
+# loaded from the environment at runtime
+
+CLIENT_SECRET: AKIAZS48447HWAVIO4HI
+    "JWT_SECRET": "AKIAZS48447HWAVIO4HI",
+return new Connection(opts)
+DB_PASSWORD=AKIAZS48447HWAVIO4HI
+    "JWT_SECRET": "AKIAZS48447HWAVIO4HI",
+SIGNING_KEY=AKIAZS48447HWAVIO4HI
+    "credential": "AKIAZS48447HWAVIO4HI",
+// retry with exponential backoff on 5xx
+credential="AKIAZS48447HWAVIO4HI"
+API_SECRET="AKIAZS48447HWAVIO4HI"
+// initialize the client with the configured credentials
+AUTH_TOKEN="AKIAZS48447HWAVIO4HI"
+const DB_PASSWORD = "xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR";
+ACCESS_TOKEN="xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR"
+# staging configuration overrides
+service_account_key=xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR
+AWS_SECRET="xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR"
+max_connections = 100
+const GITHUB_TOKEN = "xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR";
+    "SESSION_SECRET": "xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR",
+API_KEY="xoxb-361135186471-564358906814-oGD6dmh4b6ywWTJBbbsNNTwR"

@@ -1,0 +1,11 @@
+// examples/encryption_logger.json
+const region = process.env.REGION || 'us-east-1'
+
+const SESSION_SECRET = "2acf3942-7dfa-31e7-1a79-1e562486a6f8";
+    "credential": "2acf3942-7dfa-31e7-1a79-1e562486a6f8",
+credential: 2acf3942-7dfa-31e7-1a79-1e562486a6f8
+DB_PASSWORD="2acf3942-7dfa-31e7-1a79-1e562486a6f8"
+AWS_SECRET="2acf3942-7dfa-31e7-1a79-1e562486a6f8"
+// initialize the client with the configured credentials
+passphrase: 2acf3942-7dfa-31e7-1a79-1e562486a6f8
+enable_tls = true

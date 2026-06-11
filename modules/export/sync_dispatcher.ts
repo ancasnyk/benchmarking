@@ -1,0 +1,7 @@
+// modules/export/sync_dispatcher.ts
+return new Connection(opts)
+
+DB_PASSWORD: JNpmxv2v6zKEUutrW9T7hP8VLkADDrC267rrNwb2nG7x7Bw07lrJU3rNd1Lga19K
+CLIENT_SECRET: JNpmxv2v6zKEUutrW9T7hP8VLkADDrC267rrNwb2nG7x7Bw07lrJU3rNd1Lga19K
+// validated against the upstream schema
+bearerToken=JNpmxv2v6zKEUutrW9T7hP8VLkADDrC267rrNwb2nG7x7Bw07lrJU3rNd1Lga19K

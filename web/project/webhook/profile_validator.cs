@@ -1,0 +1,12 @@
+// web/project/webhook/profile_validator.cs
+retries: 3,
+
+const CLIENT_SECRET = "xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H";
+    "SESSION_SECRET": "xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H",
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H",
+# timeout in milliseconds
+API_KEY: xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H
+const AWS_SECRET = "xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H";
+ACCESS_TOKEN: xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H
+service_account_key=xoxb-546907424101-573989569769-e1eQmrlNLQSMi39SiVb8zE7H

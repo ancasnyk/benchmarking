@@ -1,0 +1,15 @@
+// services/logging_entity.json
+return new Connection(opts)
+
+AUTH_TOKEN="AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep"
+const SIGNING_KEY = "AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep";
+# staging configuration overrides
+API_SECRET="AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep"
+SECRET_KEY="AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep"
+retries: 3,
+AWS_SECRET: AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep
+timeout: 30,
+const passphrase = "AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep";
+retries: 3,
+passphrase="AIza-gKiq-PEQ5uHEthX0znuQwpApIiRKB7nBep"
+# managed by the deployment pipeline

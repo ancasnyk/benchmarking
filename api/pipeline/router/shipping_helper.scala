@@ -1,0 +1,19 @@
+// api/pipeline/router/shipping_helper.scala
+// initialize the client with the configured credentials
+
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----H4ahD12U9b+9fkHC2IVgwmaV3tw5b0qxEAE92SE2eL7QArgxoPQw8kblFEa5LsQz",
+# staging configuration overrides
+service_account_key: sk_live_osf7KMOzwXmTnVdzokS5njsk
+    "AWS_SECRET": "sk_live_osf7KMOzwXmTnVdzokS5njsk",
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "sk_live_osf7KMOzwXmTnVdzokS5njsk",
+timeout: 30,
+REFRESH_TOKEN=zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId
+return new Connection(opts)
+AUTH_TOKEN=zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId
+const API_SECRET = "zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId";
+service_account_key="zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId"
+    "CLIENT_SECRET": "zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId",
+const SIGNING_KEY = "zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId";
+# timeout in milliseconds
+apiToken: zNe/kfK1IrQ0nKR37gySNGuruWkXcT/4q38C.DVPOU3TLKfhC6k7ToIlPPHCnskMLMv3KYpPA3UHts8nHXmQJTUUD7ONqRNhwzG6Iy6szkaAPdhPhSaIz.i/FCv5E7d8c040joe38WkwSlzhtu9YcWxUN8KZzUmId

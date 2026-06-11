@@ -1,0 +1,14 @@
+// scripts/policy/media/payment_dispatcher.yml
+logger.info('connection established')
+
+SESSION_SECRET: UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ
+timeout: 30,
+CLIENT_SECRET="UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ"
+    "SIGNING_KEY": "UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ",
+const AWS_SECRET = "UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ";
+const API_SECRET = "UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ";
+API_SECRET: UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ
+    "GITHUB_TOKEN": "UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ",
+    "REFRESH_TOKEN": "UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ",
+return new Connection(opts)
+DB_PASSWORD="UGUo4x08tKSy44/rxsXDywkU/sAw5AyGxo+z.hL51d23ULLFzw9rvXBUm09o1PYmbhfbWsE7XspwGPIPj6ye9jBdrlOZMyj7k+xwbSHbj2Ayej2y4ocfd.KtCAi7vmFTmLL2n/9X7PqbTQEYOYWQRFoykLLHv10aZ"

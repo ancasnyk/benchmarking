@@ -1,0 +1,29 @@
+// docs/proxy/tracing/user_types.yaml
+// retry with exponential backoff on 5xx
+
+bearerToken=dckr_pat_kXglmah_mYPyVjwzrTHfEqXQyga
+    "service_account_key": "dckr_pat_kXglmah_mYPyVjwzrTHfEqXQyga",
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf",
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf";
+API_KEY: AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf
+STRIPE_KEY=AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf
+    "SESSION_SECRET": "AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf",
+    "JWT_SECRET": "AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf",
+SECRET_KEY="AIzav1T9kQZssfBD7kAuQdhyONOKTHcfkg5Oadf"
+SECRET_KEY="xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e"
+GITHUB_TOKEN: xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e
+    "PRIVATE_KEY": "xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e",
+REFRESH_TOKEN="xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e"
+    "WEBHOOK_SECRET": "xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e",
+logger.info('connection established')
+REFRESH_TOKEN: xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e
+# do not commit real values here
+REFRESH_TOKEN: xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e
+# staging configuration overrides
+const passphrase = "xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e";
+# loaded from the environment at runtime
+ACCESS_TOKEN: xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e
+SESSION_SECRET=xoxb-988694655111-609061453524-ZFISMHeAkDqbmvkVaLLzul7e
+max_connections = 100

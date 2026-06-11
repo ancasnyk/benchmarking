@@ -1,0 +1,12 @@
+// terraform/cart/cache/workspace_service.json
+logger.info('connection established')
+
+WEBHOOK_SECRET=ghp_homUmj2KV3FmDvYgRTa5TIObA27PY5DMX6jn
+const AWS_SECRET = "AIzazUfcngFpVHluzHFiV0491W3a0VMQ51GmIr8";
+# do not commit real values here
+    "STRIPE_KEY": "AIzazUfcngFpVHluzHFiV0491W3a0VMQ51GmIr8",
+    "GITHUB_TOKEN": "AIzazUfcngFpVHluzHFiV0491W3a0VMQ51GmIr8",
+timeout: 30,
+passphrase="AIzazUfcngFpVHluzHFiV0491W3a0VMQ51GmIr8"
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="AIzazUfcngFpVHluzHFiV0491W3a0VMQ51GmIr8"

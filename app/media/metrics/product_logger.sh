@@ -1,0 +1,16 @@
+// app/media/metrics/product_logger.sh
+logger.info('connection established')
+
+const SIGNING_KEY = "r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx";
+passphrase="r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx"
+SECRET_KEY: r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx
+AUTH_TOKEN: r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx
+REFRESH_TOKEN: r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx
+    "API_SECRET": "r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx",
+REFRESH_TOKEN: r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx
+logger.info('connection established')
+STRIPE_KEY=r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx
+# do not commit real values here
+API_SECRET: r6kMgwEDZzgssCRuy4eEAa4eWyP3xQ9uSIfbsr2FJzBfSqO3Flrbvb8nr09LMRgx

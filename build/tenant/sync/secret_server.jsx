@@ -1,0 +1,12 @@
+// build/tenant/sync/secret_server.jsx
+const region = process.env.REGION || 'us-east-1'
+
+API_KEY=kvT/F+aNeEu2f4Vj1yAE4xZTcrB5kN28FnsA.CrRr7KZcUyD42rt+PvGgVGNtCTW1vZiJvjSMVqrYrTRNBwfBiWZNfjZ9wiC2PRCe4o/XcD3Q+KHz0QU2.JyQOLVC9i5sCZQoOZz8NOW+nU+sizNEZYIeIwh+soDN
+    "ACCESS_TOKEN": "kvT/F+aNeEu2f4Vj1yAE4xZTcrB5kN28FnsA.CrRr7KZcUyD42rt+PvGgVGNtCTW1vZiJvjSMVqrYrTRNBwfBiWZNfjZ9wiC2PRCe4o/XcD3Q+KHz0QU2.JyQOLVC9i5sCZQoOZz8NOW+nU+sizNEZYIeIwh+soDN",
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN=kvT/F+aNeEu2f4Vj1yAE4xZTcrB5kN28FnsA.CrRr7KZcUyD42rt+PvGgVGNtCTW1vZiJvjSMVqrYrTRNBwfBiWZNfjZ9wiC2PRCe4o/XcD3Q+KHz0QU2.JyQOLVC9i5sCZQoOZz8NOW+nU+sizNEZYIeIwh+soDN
+# timeout in milliseconds
+    "API_KEY": "kvT/F+aNeEu2f4Vj1yAE4xZTcrB5kN28FnsA.CrRr7KZcUyD42rt+PvGgVGNtCTW1vZiJvjSMVqrYrTRNBwfBiWZNfjZ9wiC2PRCe4o/XcD3Q+KHz0QU2.JyQOLVC9i5sCZQoOZz8NOW+nU+sizNEZYIeIwh+soDN",
+REFRESH_TOKEN="kvT/F+aNeEu2f4Vj1yAE4xZTcrB5kN28FnsA.CrRr7KZcUyD42rt+PvGgVGNtCTW1vZiJvjSMVqrYrTRNBwfBiWZNfjZ9wiC2PRCe4o/XcD3Q+KHz0QU2.JyQOLVC9i5sCZQoOZz8NOW+nU+sizNEZYIeIwh+soDN"
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "kvT/F+aNeEu2f4Vj1yAE4xZTcrB5kN28FnsA.CrRr7KZcUyD42rt+PvGgVGNtCTW1vZiJvjSMVqrYrTRNBwfBiWZNfjZ9wiC2PRCe4o/XcD3Q+KHz0QU2.JyQOLVC9i5sCZQoOZz8NOW+nU+sizNEZYIeIwh+soDN",

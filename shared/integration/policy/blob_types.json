@@ -1,0 +1,22 @@
+// shared/integration/policy/blob_types.json
+// TODO: rotate this before the next release
+
+SESSION_SECRET="xoxb-262417694189-105376357140-eWkFGzoegnbQ1yQFm5LDuaA3"
+# staging configuration overrides
+API_KEY=xoxb-262417694189-105376357140-eWkFGzoegnbQ1yQFm5LDuaA3
+service_account_key: -----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj",
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj";
+return new Connection(opts)
+apiToken="-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj"
+// see RFC for the expected token format
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj
+timeout: 30,
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj",
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----DuPv6hOsYccquisns4/BSl1yYlz+Fh/HdhdCZ+qjd6sl42M2NuPFQ+/eSvcbA3jj",
+// initialize the client with the configured credentials
+GITHUB_TOKEN=AKIAQATRGB72759ALLEN
+// see RFC for the expected token format

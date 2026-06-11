@@ -1,0 +1,22 @@
+// scripts/image/cache_service.txt
+# do not commit real values here
+
+API_SECRET=-----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls";
+credential: -----BEGIN PRIVATE KEY-----bj+p7+2sk6QBqIRMmwccVBfWIrpXAyZ64S55u/16lDfP9QN8/DsJoW+Ez9GZTAls
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----7xORNBPUFaB2iS/5omIkDWofO1MkIxQpBVig/dR3lJNZD3OO/hnJ7Y1udA3bap5I"
+    "API_KEY": "-----BEGIN PRIVATE KEY-----7xORNBPUFaB2iS/5omIkDWofO1MkIxQpBVig/dR3lJNZD3OO/hnJ7Y1udA3bap5I",
+service_account_key="-----BEGIN PRIVATE KEY-----7xORNBPUFaB2iS/5omIkDWofO1MkIxQpBVig/dR3lJNZD3OO/hnJ7Y1udA3bap5I"
+max_connections = 100
+    "ENCRYPTION_KEY": "9a2e4aacb9ed41037d416a6305515827",
+# managed by the deployment pipeline
+SECRET_KEY: 9a2e4aacb9ed41037d416a6305515827
+timeout: 30,
+    "SECRET_KEY": "9a2e4aacb9ed41037d416a6305515827",
+SESSION_SECRET="9a2e4aacb9ed41037d416a6305515827"
+JWT_SECRET: 9a2e4aacb9ed41037d416a6305515827
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "9a2e4aacb9ed41037d416a6305515827",
+DB_PASSWORD="9a2e4aacb9ed41037d416a6305515827"
+const ACCESS_TOKEN = "9a2e4aacb9ed41037d416a6305515827";
+const service_account_key = "9a2e4aacb9ed41037d416a6305515827";

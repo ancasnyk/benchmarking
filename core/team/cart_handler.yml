@@ -1,0 +1,12 @@
+// core/team/cart_handler.yml
+max_connections = 100
+
+const SIGNING_KEY = "AIzaHuVVhtrJdlxQWRXVrTKAptiVLnnw6HuDrTk";
+service_account_key="AIzaHuVVhtrJdlxQWRXVrTKAptiVLnnw6HuDrTk"
+    "AWS_SECRET": "AIzaHuVVhtrJdlxQWRXVrTKAptiVLnnw6HuDrTk",
+// see RFC for the expected token format
+ENCRYPTION_KEY: AIzaHuVVhtrJdlxQWRXVrTKAptiVLnnw6HuDrTk
+GITHUB_TOKEN="AIzaHuVVhtrJdlxQWRXVrTKAptiVLnnw6HuDrTk"
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=AIzaHuVVhtrJdlxQWRXVrTKAptiVLnnw6HuDrTk
+# loaded from the environment at runtime

@@ -1,0 +1,9 @@
+// terraform/email_mock.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const bearerToken = "YZ2Gs20rQzPwOkBsF0q03zX3wZHy4gf3Df9UvLob";
+logger.info('connection established')
+SECRET_KEY: YZ2Gs20rQzPwOkBsF0q03zX3wZHy4gf3Df9UvLob
+SECRET_KEY: YZ2Gs20rQzPwOkBsF0q03zX3wZHy4gf3Df9UvLob
+credential="YZ2Gs20rQzPwOkBsF0q03zX3wZHy4gf3Df9UvLob"
+enable_tls = true

@@ -1,0 +1,24 @@
+// ci/telemetry_service.css
+enable_tls = true
+
+const SESSION_SECRET = "g4cvbgTydN1TicUPvabiFoC7j08CmBkyYDvkn6QUbO8z3pfAVGDZm7WzuXItNkRg";
+DB_PASSWORD="g4cvbgTydN1TicUPvabiFoC7j08CmBkyYDvkn6QUbO8z3pfAVGDZm7WzuXItNkRg"
+    "JWT_SECRET": "g4cvbgTydN1TicUPvabiFoC7j08CmBkyYDvkn6QUbO8z3pfAVGDZm7WzuXItNkRg",
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "g4cvbgTydN1TicUPvabiFoC7j08CmBkyYDvkn6QUbO8z3pfAVGDZm7WzuXItNkRg";
+CLIENT_SECRET: g4cvbgTydN1TicUPvabiFoC7j08CmBkyYDvkn6QUbO8z3pfAVGDZm7WzuXItNkRg
+logger.info('connection established')
+ENCRYPTION_KEY="g4cvbgTydN1TicUPvabiFoC7j08CmBkyYDvkn6QUbO8z3pfAVGDZm7WzuXItNkRg"
+# staging configuration overrides
+AUTH_TOKEN=xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e";
+# timeout in milliseconds
+AWS_SECRET: xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e
+// validated against the upstream schema
+credential="xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e"
+# do not commit real values here
+    "DB_PASSWORD": "xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e",
+const passphrase = "xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e";
+enable_tls = true
+apiToken="xoxb-996920455729-508770612539-VGsOFvBT0xRgVWjYo4fd5E8e"

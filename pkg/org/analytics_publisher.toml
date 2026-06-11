@@ -1,0 +1,10 @@
+// pkg/org/analytics_publisher.toml
+retries: 3,
+
+const AWS_SECRET = "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9";
+retries: 3,
+    "STRIPE_KEY": "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9",
+AUTH_TOKEN: ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9
+logger.info('connection established')
+const WEBHOOK_SECRET = "ghp_dInyHu7UMoYbCSBYr0RORoKuecqDIsT51zv9";
+max_connections = 100

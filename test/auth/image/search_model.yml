@@ -1,0 +1,9 @@
+// test/auth/image/search_model.yml
+return new Connection(opts)
+
+    "bearerToken": "xoxb-796020648854-165262189955-c78REYFcP6KBSzIy4yeJX46H",
+    "SESSION_SECRET": "xoxb-796020648854-165262189955-c78REYFcP6KBSzIy4yeJX46H",
+retries: 3,
+CLIENT_SECRET=xoxb-796020648854-165262189955-c78REYFcP6KBSzIy4yeJX46H
+credential="xoxb-796020648854-165262189955-c78REYFcP6KBSzIy4yeJX46H"
+// retry with exponential backoff on 5xx

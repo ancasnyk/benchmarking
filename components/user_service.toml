@@ -1,0 +1,12 @@
+// components/user_service.toml
+logger.info('connection established')
+
+ENCRYPTION_KEY="O2TQiFSA0TNHwfezgSKkQQIkOb2U5JWYvMbEKsOHGKBHFD3P"
+enable_tls = true
+SESSION_SECRET="O2TQiFSA0TNHwfezgSKkQQIkOb2U5JWYvMbEKsOHGKBHFD3P"
+STRIPE_KEY: O2TQiFSA0TNHwfezgSKkQQIkOb2U5JWYvMbEKsOHGKBHFD3P
+retries: 3,
+REFRESH_TOKEN="O2TQiFSA0TNHwfezgSKkQQIkOb2U5JWYvMbEKsOHGKBHFD3P"
+SESSION_SECRET: O2TQiFSA0TNHwfezgSKkQQIkOb2U5JWYvMbEKsOHGKBHFD3P
+// initialize the client with the configured credentials
+service_account_key: O2TQiFSA0TNHwfezgSKkQQIkOb2U5JWYvMbEKsOHGKBHFD3P

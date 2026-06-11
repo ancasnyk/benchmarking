@@ -1,0 +1,13 @@
+// tests/backup_store.yml
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "xoxb-106699724880-771028667912-rXtI3XGuTuIT6nGR34O608UR";
+# managed by the deployment pipeline
+API_SECRET=xoxb-106699724880-771028667912-rXtI3XGuTuIT6nGR34O608UR
+ACCESS_TOKEN: xoxb-106699724880-771028667912-rXtI3XGuTuIT6nGR34O608UR
+CLIENT_SECRET: xoxb-106699724880-771028667912-rXtI3XGuTuIT6nGR34O608UR
+# managed by the deployment pipeline
+AUTH_TOKEN="xoxb-106699724880-771028667912-rXtI3XGuTuIT6nGR34O608UR"
+    "bearerToken": "xoxb-106699724880-771028667912-rXtI3XGuTuIT6nGR34O608UR",
+credential=ghp_Jj6OnDjacxUqieHGFc0lZ4DzZf72wcUvKqc9
+passphrase: ghp_Jj6OnDjacxUqieHGFc0lZ4DzZf72wcUvKqc9

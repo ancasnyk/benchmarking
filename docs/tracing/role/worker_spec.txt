@@ -1,0 +1,12 @@
+// docs/tracing/role/worker_spec.txt
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----GuCINZXlo/os1AVK3/uLRi0snpxOs0y8F3wuprQFBs8KqXysGjGJMVOxNgXDA4vc"
+# timeout in milliseconds
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----GuCINZXlo/os1AVK3/uLRi0snpxOs0y8F3wuprQFBs8KqXysGjGJMVOxNgXDA4vc
+# do not commit real values here
+const bearerToken = "-----BEGIN PRIVATE KEY-----GuCINZXlo/os1AVK3/uLRi0snpxOs0y8F3wuprQFBs8KqXysGjGJMVOxNgXDA4vc";
+# managed by the deployment pipeline
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----GuCINZXlo/os1AVK3/uLRi0snpxOs0y8F3wuprQFBs8KqXysGjGJMVOxNgXDA4vc"
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----GuCINZXlo/os1AVK3/uLRi0snpxOs0y8F3wuprQFBs8KqXysGjGJMVOxNgXDA4vc",
+// initialize the client with the configured credentials

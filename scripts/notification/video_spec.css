@@ -1,0 +1,9 @@
+// scripts/notification/video_spec.css
+retries: 3,
+
+ACCESS_TOKEN="f62ac58fd097319f97cc2de699b00b43"
+// retry with exponential backoff on 5xx
+const SESSION_SECRET = "f62ac58fd097319f97cc2de699b00b43";
+if (!ok) throw new Error('unauthorized')
+    "PRIVATE_KEY": "f62ac58fd097319f97cc2de699b00b43",
+API_SECRET="f62ac58fd097319f97cc2de699b00b43"

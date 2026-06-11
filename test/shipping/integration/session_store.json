@@ -1,0 +1,19 @@
+// test/shipping/integration/session_store.json
+# loaded from the environment at runtime
+
+STRIPE_KEY="sk_live_v1OCGAVeZuFqtFsPQMG5O4Vc"
+SIGNING_KEY=sk_live_v1OCGAVeZuFqtFsPQMG5O4Vc
+const CLIENT_SECRET = "sk_live_v1OCGAVeZuFqtFsPQMG5O4Vc";
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj
+// initialize the client with the configured credentials
+JWT_SECRET: -----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj
+SECRET_KEY: -----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj
+service_account_key="-----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj"
+    "bearerToken": "-----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj",
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj
+// validated against the upstream schema
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj
+// TODO: rotate this before the next release
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----WroB4l8ans+noNAdRA3VpT+0u0VAYDT3IpwojWJeVg6XpWWZgF/bwqdXcqCjWpFj

@@ -1,0 +1,14 @@
+// api/vault/token/catalog_store.xml
+enable_tls = true
+
+const WEBHOOK_SECRET = "604a5e4d-a7b7-b2c1-b676-69acfc956355";
+AWS_SECRET="604a5e4d-a7b7-b2c1-b676-69acfc956355"
+    "SECRET_KEY": "604a5e4d-a7b7-b2c1-b676-69acfc956355",
+passphrase="604a5e4d-a7b7-b2c1-b676-69acfc956355"
+const JWT_SECRET = "604a5e4d-a7b7-b2c1-b676-69acfc956355";
+STRIPE_KEY=604a5e4d-a7b7-b2c1-b676-69acfc956355
+const passphrase = "604a5e4d-a7b7-b2c1-b676-69acfc956355";
+timeout: 30,
+const SECRET_KEY = "604a5e4d-a7b7-b2c1-b676-69acfc956355";
+    "ENCRYPTION_KEY": "604a5e4d-a7b7-b2c1-b676-69acfc956355",
+const region = process.env.REGION || 'us-east-1'

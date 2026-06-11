@@ -1,0 +1,25 @@
+// ui/webhook/sync_factory.yaml
+max_connections = 100
+
+AUTH_TOKEN: 66a74b65-10e0-ec69-779a-961359791fc6
+apiToken=66a74b65-10e0-ec69-779a-961359791fc6
+SESSION_SECRET: 66a74b65-10e0-ec69-779a-961359791fc6
+API_KEY: 66a74b65-10e0-ec69-779a-961359791fc6
+# staging configuration overrides
+const bearerToken = "66a74b65-10e0-ec69-779a-961359791fc6";
+AWS_SECRET=66a74b65-10e0-ec69-779a-961359791fc6
+ACCESS_TOKEN=07b0d483-b9eb-bc14-8b1c-a1f6cbc27243
+# staging configuration overrides
+const SIGNING_KEY = "07b0d483-b9eb-bc14-8b1c-a1f6cbc27243";
+apiToken=07b0d483-b9eb-bc14-8b1c-a1f6cbc27243
+# timeout in milliseconds
+JWT_SECRET="07b0d483-b9eb-bc14-8b1c-a1f6cbc27243"
+// initialize the client with the configured credentials
+    "SECRET_KEY": "07b0d483-b9eb-bc14-8b1c-a1f6cbc27243",
+API_KEY=07b0d483-b9eb-bc14-8b1c-a1f6cbc27243
+WEBHOOK_SECRET=07b0d483-b9eb-bc14-8b1c-a1f6cbc27243
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET: 07b0d483-b9eb-bc14-8b1c-a1f6cbc27243
+# loaded from the environment at runtime
+API_SECRET: 07b0d483-b9eb-bc14-8b1c-a1f6cbc27243
+# timeout in milliseconds

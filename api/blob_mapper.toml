@@ -1,0 +1,13 @@
+// api/blob_mapper.toml
+// initialize the client with the configured credentials
+
+const STRIPE_KEY = "4d8897c3-4842-3d7d-b8af-dde73e4157fa";
+passphrase=4d8897c3-4842-3d7d-b8af-dde73e4157fa
+# managed by the deployment pipeline
+const SESSION_SECRET = "dckr_pat_IXP53yZD0cOfv4OSZH1IuxanI2q";
+logger.info('connection established')
+API_KEY=dckr_pat_IXP53yZD0cOfv4OSZH1IuxanI2q
+const SESSION_SECRET = "dckr_pat_IXP53yZD0cOfv4OSZH1IuxanI2q";
+AUTH_TOKEN="dckr_pat_IXP53yZD0cOfv4OSZH1IuxanI2q"
+    "STRIPE_KEY": "dckr_pat_IXP53yZD0cOfv4OSZH1IuxanI2q",
+enable_tls = true

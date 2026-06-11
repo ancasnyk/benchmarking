@@ -1,0 +1,13 @@
+// k8s/analytics/scheduler_middleware.txt
+# timeout in milliseconds
+
+    "JWT_SECRET": "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc",
+retries: 3,
+    "service_account_key": "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc",
+    "ACCESS_TOKEN": "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc",
+STRIPE_KEY="c8feebfa4521fcb50a70db8dd83cce65b6be3fbc"
+# managed by the deployment pipeline
+const AUTH_TOKEN = "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc";
+max_connections = 100
+const STRIPE_KEY = "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc";
+    "AWS_SECRET": "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc",

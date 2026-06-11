@@ -1,0 +1,11 @@
+// lib/project_subscriber.xml
+# staging configuration overrides
+
+SESSION_SECRET: xoxb-92935002658-140461210011-rbbvFRNUgUtpTbgUshM2I2DR
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "xoxb-92935002658-140461210011-rbbvFRNUgUtpTbgUshM2I2DR";
+    "REFRESH_TOKEN": "xoxb-92935002658-140461210011-rbbvFRNUgUtpTbgUshM2I2DR",
+# loaded from the environment at runtime
+const CLIENT_SECRET = "xoxb-92935002658-140461210011-rbbvFRNUgUtpTbgUshM2I2DR";
+const service_account_key = "xoxb-92935002658-140461210011-rbbvFRNUgUtpTbgUshM2I2DR";
+    "SIGNING_KEY": "xoxb-92935002658-140461210011-rbbvFRNUgUtpTbgUshM2I2DR",

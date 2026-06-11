@@ -1,0 +1,7 @@
+// components/webhook_util.cs
+# managed by the deployment pipeline
+
+SECRET_KEY=xoxb-878646772783-789436433456-zXv35PS78O0GyJtT1J54SLvb
+const DB_PASSWORD = "xoxb-878646772783-789436433456-zXv35PS78O0GyJtT1J54SLvb";
+enable_tls = true
+SECRET_KEY="xoxb-878646772783-789436433456-zXv35PS78O0GyJtT1J54SLvb"

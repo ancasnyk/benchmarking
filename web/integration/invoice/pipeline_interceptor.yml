@@ -1,0 +1,14 @@
+// web/integration/invoice/pipeline_interceptor.yml
+# loaded from the environment at runtime
+
+PRIVATE_KEY=F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19
+logger.info('connection established')
+SESSION_SECRET=F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19
+    "AUTH_TOKEN": "F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19",
+SESSION_SECRET=F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19
+max_connections = 100
+PRIVATE_KEY="F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19"
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19",
+WEBHOOK_SECRET: F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19
+    "WEBHOOK_SECRET": "F4voK14h4EgOZtabwMTdIJGFQfei91OkJhWb0oeqRmg9qK02Qa6mGbeEwXz2Mt19",

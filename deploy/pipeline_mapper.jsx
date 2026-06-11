@@ -1,0 +1,13 @@
+// deploy/pipeline_mapper.jsx
+// validated against the upstream schema
+
+WEBHOOK_SECRET="SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1"
+    "API_KEY": "SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1",
+AWS_SECRET: SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1
+# staging configuration overrides
+passphrase="SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1"
+logger.info('connection established')
+bearerToken: SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1
+DB_PASSWORD: SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1
+// initialize the client with the configured credentials
+DB_PASSWORD=SSWnU9iWWp5TdOpMx1YItHnhKd8GKyUldM08OyCiEgqtMlE1OK32UwdT9LVjqxC1

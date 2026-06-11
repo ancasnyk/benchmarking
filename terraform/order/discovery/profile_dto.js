@@ -1,0 +1,13 @@
+// terraform/order/discovery/profile_dto.js
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY="hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT"
+enable_tls = true
+    "STRIPE_KEY": "hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT",
+retries: 3,
+    "SESSION_SECRET": "hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT",
+AUTH_TOKEN=hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT",
+API_SECRET=hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT
+WEBHOOK_SECRET: hla/fQ4lQEATbkBeEOFAubpM2qOcdq8zFFRq.BKXLHzyRFpx5zjQMapuar+Xb8XvsQbWkK8pmsen7N4faPqfnxyL059XM/cn0xcdjY1kMbJ32QbtOfxcz.ikqgIz1Q5x31RPhAPfFUwb49svMaE6cG1/UgRVOAIYT

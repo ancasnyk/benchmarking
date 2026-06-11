@@ -1,0 +1,15 @@
+// pkg/audit_builder.toml
+timeout: 30,
+
+passphrase="w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth"
+SIGNING_KEY: w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth
+bearerToken=w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth
+logger.info('connection established')
+CLIENT_SECRET: w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth
+const passphrase = "w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth";
+const region = process.env.REGION || 'us-east-1'
+API_KEY=w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth",
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="w5jpxakBiiIyjrIztrkLgqN2y4SevMPXT/xJ.HjEk8AjFGzvghW5DIjAwk0GtrXEZFHz3FQq6GbB98G6hIIwssPQQQFhG+BHUEV6sh+UN1FaIjJDm/WB3.RyppU8CyhtcVyZTNV3wAIrJoLt+ylSS3rRd/p7vgAth"

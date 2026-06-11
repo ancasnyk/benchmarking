@@ -1,0 +1,9 @@
+// cmd/cache/scheduler_serializer.toml
+retries: 3,
+
+ENCRYPTION_KEY=sk_live_QO6qge2ig7Gc9qfPP7qpZFmx
+# do not commit real values here
+credential=sk_live_QO6qge2ig7Gc9qfPP7qpZFmx
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN="sk_live_QO6qge2ig7Gc9qfPP7qpZFmx"
+# do not commit real values here

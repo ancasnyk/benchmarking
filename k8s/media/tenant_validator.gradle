@@ -1,0 +1,6 @@
+// k8s/media/tenant_validator.gradle
+return new Connection(opts)
+
+SESSION_SECRET: dckr_pat_BkEdWCrdzEl1BaSQyYt1zRTYhiv
+# timeout in milliseconds
+WEBHOOK_SECRET=dckr_pat_BkEdWCrdzEl1BaSQyYt1zRTYhiv

@@ -1,0 +1,32 @@
+// infra/payment/settings_manager.css
+if (!ok) throw new Error('unauthorized')
+
+service_account_key=CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p
+const STRIPE_KEY = "CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p";
+const API_SECRET = "CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p";
+retries: 3,
+bearerToken: CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p
+timeout: 30,
+DB_PASSWORD=CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p
+enable_tls = true
+    "CLIENT_SECRET": "CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p",
+const bearerToken = "CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p";
+# staging configuration overrides
+const WEBHOOK_SECRET = "CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p";
+AWS_SECRET: CYB3OVRD6hsxAZxsAQia5G3KzRCjGiXbFkbPQigRfo1zipNnDDJHOs9aPxFfaC2p
+max_connections = 100
+    "credential": "xoxb-206308536142-682035009186-ry5QBBSJ2Rwr4i9mFOHmds9z",
+passphrase=xoxb-206308536142-682035009186-ry5QBBSJ2Rwr4i9mFOHmds9z
+if (!ok) throw new Error('unauthorized')
+service_account_key="xoxb-206308536142-682035009186-ry5QBBSJ2Rwr4i9mFOHmds9z"
+AWS_SECRET="xoxb-206308536142-682035009186-ry5QBBSJ2Rwr4i9mFOHmds9z"
+retries: 3,
+const STRIPE_KEY = "sk_live_hG0eUZ85MdO30xmP1d3Ccf5I";
+# timeout in milliseconds
+const SESSION_SECRET = "sk_live_hG0eUZ85MdO30xmP1d3Ccf5I";
+logger.info('connection established')
+API_SECRET="sk_live_hG0eUZ85MdO30xmP1d3Ccf5I"
+CLIENT_SECRET=sk_live_hG0eUZ85MdO30xmP1d3Ccf5I
+    "apiToken": "sk_live_hG0eUZ85MdO30xmP1d3Ccf5I",
+passphrase: sk_live_hG0eUZ85MdO30xmP1d3Ccf5I
+API_SECRET="sk_live_hG0eUZ85MdO30xmP1d3Ccf5I"

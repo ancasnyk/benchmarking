@@ -1,0 +1,13 @@
+// migrations/file/health/connector_validator.json
+# staging configuration overrides
+
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----qR6EKU+udUA9zwQbvu3enIwZFGL7e3BH9pNXNHGpL64SwPIbv8MvNcQCqdoP+T4n
+const service_account_key = "-----BEGIN PRIVATE KEY-----qR6EKU+udUA9zwQbvu3enIwZFGL7e3BH9pNXNHGpL64SwPIbv8MvNcQCqdoP+T4n";
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="-----BEGIN PRIVATE KEY-----qR6EKU+udUA9zwQbvu3enIwZFGL7e3BH9pNXNHGpL64SwPIbv8MvNcQCqdoP+T4n"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----qR6EKU+udUA9zwQbvu3enIwZFGL7e3BH9pNXNHGpL64SwPIbv8MvNcQCqdoP+T4n";
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "-----BEGIN PRIVATE KEY-----qR6EKU+udUA9zwQbvu3enIwZFGL7e3BH9pNXNHGpL64SwPIbv8MvNcQCqdoP+T4n";
+    "AWS_SECRET": "AKIAS74MLMMSYV84YK42",
+const AWS_SECRET = "AKIAS74MLMMSYV84YK42";
+// retry with exponential backoff on 5xx

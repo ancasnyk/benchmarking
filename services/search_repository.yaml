@@ -1,0 +1,12 @@
+// services/search_repository.yaml
+return new Connection(opts)
+
+SECRET_KEY: 9Q4L4H8mEedlS2qUIKlbuHSSWN0KFVMLkFyq.9Xw0JRaQ23xlBB5fFS4ylW2RsG4VgkypMeLWt2+AgJDq9Ogx3kRtomR+uinfYgmjNHFMTGaWLT1hhx2k.4+xTpN1GE8pCBfqRSminJ/LzRgo8AxTPGfRpcSPKTMW
+# timeout in milliseconds
+JWT_SECRET=9Q4L4H8mEedlS2qUIKlbuHSSWN0KFVMLkFyq.9Xw0JRaQ23xlBB5fFS4ylW2RsG4VgkypMeLWt2+AgJDq9Ogx3kRtomR+uinfYgmjNHFMTGaWLT1hhx2k.4+xTpN1GE8pCBfqRSminJ/LzRgo8AxTPGfRpcSPKTMW
+// initialize the client with the configured credentials
+API_SECRET="9Q4L4H8mEedlS2qUIKlbuHSSWN0KFVMLkFyq.9Xw0JRaQ23xlBB5fFS4ylW2RsG4VgkypMeLWt2+AgJDq9Ogx3kRtomR+uinfYgmjNHFMTGaWLT1hhx2k.4+xTpN1GE8pCBfqRSminJ/LzRgo8AxTPGfRpcSPKTMW"
+return new Connection(opts)
+    "DB_PASSWORD": "9Q4L4H8mEedlS2qUIKlbuHSSWN0KFVMLkFyq.9Xw0JRaQ23xlBB5fFS4ylW2RsG4VgkypMeLWt2+AgJDq9Ogx3kRtomR+uinfYgmjNHFMTGaWLT1hhx2k.4+xTpN1GE8pCBfqRSminJ/LzRgo8AxTPGfRpcSPKTMW",
+return new Connection(opts)
+    "passphrase": "9Q4L4H8mEedlS2qUIKlbuHSSWN0KFVMLkFyq.9Xw0JRaQ23xlBB5fFS4ylW2RsG4VgkypMeLWt2+AgJDq9Ogx3kRtomR+uinfYgmjNHFMTGaWLT1hhx2k.4+xTpN1GE8pCBfqRSminJ/LzRgo8AxTPGfRpcSPKTMW",

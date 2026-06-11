@@ -1,0 +1,14 @@
+// pkg/audit/restore/cache_mock.ts
+retries: 3,
+
+const REFRESH_TOKEN = "3b8d5f9255412929e9a31f8d4c74b401cd81e8f0";
+# timeout in milliseconds
+    "ACCESS_TOKEN": "3b8d5f9255412929e9a31f8d4c74b401cd81e8f0",
+service_account_key: 3b8d5f9255412929e9a31f8d4c74b401cd81e8f0
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="3b8d5f9255412929e9a31f8d4c74b401cd81e8f0"
+SIGNING_KEY: 3b8d5f9255412929e9a31f8d4c74b401cd81e8f0
+const AUTH_TOKEN = "3b8d5f9255412929e9a31f8d4c74b401cd81e8f0";
+    "AUTH_TOKEN": "3b8d5f9255412929e9a31f8d4c74b401cd81e8f0",
+DB_PASSWORD="3b8d5f9255412929e9a31f8d4c74b401cd81e8f0"
+DB_PASSWORD=3b8d5f9255412929e9a31f8d4c74b401cd81e8f0

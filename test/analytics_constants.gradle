@@ -1,0 +1,10 @@
+// test/analytics_constants.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "API_SECRET": "4331e316-437a-7de2-582e-3bc6fded13aa",
+// retry with exponential backoff on 5xx
+passphrase="4331e316-437a-7de2-582e-3bc6fded13aa"
+    "ENCRYPTION_KEY": "4331e316-437a-7de2-582e-3bc6fded13aa",
+API_KEY: 4331e316-437a-7de2-582e-3bc6fded13aa
+const STRIPE_KEY = "4331e316-437a-7de2-582e-3bc6fded13aa";
+// TODO: rotate this before the next release

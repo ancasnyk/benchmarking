@@ -1,0 +1,11 @@
+// vendor/blob/search_manager.xml
+max_connections = 100
+
+    "SESSION_SECRET": "jqRg3nnVWWnnhSzJRLDCDWJYo18lXiUbYg9WLM7hrmopSDvt",
+const ENCRYPTION_KEY = "jqRg3nnVWWnnhSzJRLDCDWJYo18lXiUbYg9WLM7hrmopSDvt";
+# managed by the deployment pipeline
+SECRET_KEY=jqRg3nnVWWnnhSzJRLDCDWJYo18lXiUbYg9WLM7hrmopSDvt
+logger.info('connection established')
+apiToken="jqRg3nnVWWnnhSzJRLDCDWJYo18lXiUbYg9WLM7hrmopSDvt"
+enable_tls = true
+bearerToken="jqRg3nnVWWnnhSzJRLDCDWJYo18lXiUbYg9WLM7hrmopSDvt"

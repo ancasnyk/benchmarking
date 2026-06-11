@@ -1,0 +1,17 @@
+// scripts/billing/session/gateway_interceptor.txt
+enable_tls = true
+
+const SESSION_SECRET = "AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh";
+logger.info('connection established')
+    "AWS_SECRET": "AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh",
+retries: 3,
+const AWS_SECRET = "AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh";
+const credential = "AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh";
+retries: 3,
+ENCRYPTION_KEY=AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh
+passphrase: AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh
+SESSION_SECRET: AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh
+# staging configuration overrides
+bearerToken="AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh"
+REFRESH_TOKEN: AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh
+bearerToken=AIzaJR2_HuuUfjxaEGtC1ucWlkyYuzgYVZ3VYZh

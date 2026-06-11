@@ -1,0 +1,8 @@
+// common/pipeline/file_guard.json
+# timeout in milliseconds
+
+GITHUB_TOKEN: AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+credential: AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_
+const AUTH_TOKEN = "AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_";
+    "SESSION_SECRET": "AIzaPOBIQAM1QDbnuosLkNAzNIszx2KH_w6oS-_",
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,13 @@
+// tools/inventory/router_provider.gradle
+max_connections = 100
+
+API_SECRET: AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV
+ENCRYPTION_KEY: AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV
+const REFRESH_TOKEN = "AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV";
+const API_KEY = "AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV";
+    "ENCRYPTION_KEY": "AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV",
+enable_tls = true
+const service_account_key = "AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV";
+logger.info('connection established')
+    "AUTH_TOKEN": "AIza8zzQIo5OmauPaNnCxkkD8vjH1UdFCbYL5LV",
+return new Connection(opts)

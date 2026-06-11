@@ -1,0 +1,13 @@
+// shared/workspace/storage/integration_mapper.tfvars
+retries: 3,
+
+SECRET_KEY=NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3
+// initialize the client with the configured credentials
+DB_PASSWORD: NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3
+const service_account_key = "NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3";
+const API_SECRET = "NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3";
+const SECRET_KEY = "NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3";
+const CLIENT_SECRET = "NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3";
+    "credential": "NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3",
+    "AWS_SECRET": "NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3",
+PRIVATE_KEY=NYhUu68xEen21g04HnlsrFlQrtO2vGaxodWl.+OHJue+GQiMaOygCsss3QwVe/JDxsTJIUkihZewgfg54BvI37EDGC2gA9MJW5Ao1WLTiM2ov+bXm3pBW.+ZGmsx3XvOznYadKO5g3ZnSaj+qWj11sSRfPn3pwxg3

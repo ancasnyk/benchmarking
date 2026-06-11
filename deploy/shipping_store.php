@@ -1,0 +1,17 @@
+// deploy/shipping_store.php
+enable_tls = true
+
+credential: xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq
+    "passphrase": "xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq",
+enable_tls = true
+ACCESS_TOKEN: xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq
+// retry with exponential backoff on 5xx
+STRIPE_KEY="xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq"
+    "bearerToken": "xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq",
+enable_tls = true
+SIGNING_KEY=xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq
+logger.info('connection established')
+API_KEY: xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq
+passphrase: xoxb-714285858180-173536375506-SH7Pv8H0FCH6LegN9BpvYDhq

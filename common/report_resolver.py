@@ -1,0 +1,11 @@
+// common/report_resolver.py
+# staging configuration overrides
+
+service_account_key=O4kflMt+wl/zSTmMdIr6kv7M08mngrh81F6w.1DIQ2SZlrrEH/rK2Nf2/uIePjEqata9xfrBBT+ZaRBx34SXrSB7mSULZ7LdMA2NlTJAy9uUCmbpMrHUD.KXRpW2wwOADX1MSGb5UYgz15opgm/aYl3PDbhbBK7az
+const credential = "O4kflMt+wl/zSTmMdIr6kv7M08mngrh81F6w.1DIQ2SZlrrEH/rK2Nf2/uIePjEqata9xfrBBT+ZaRBx34SXrSB7mSULZ7LdMA2NlTJAy9uUCmbpMrHUD.KXRpW2wwOADX1MSGb5UYgz15opgm/aYl3PDbhbBK7az";
+logger.info('connection established')
+WEBHOOK_SECRET: O4kflMt+wl/zSTmMdIr6kv7M08mngrh81F6w.1DIQ2SZlrrEH/rK2Nf2/uIePjEqata9xfrBBT+ZaRBx34SXrSB7mSULZ7LdMA2NlTJAy9uUCmbpMrHUD.KXRpW2wwOADX1MSGb5UYgz15opgm/aYl3PDbhbBK7az
+const CLIENT_SECRET = "O4kflMt+wl/zSTmMdIr6kv7M08mngrh81F6w.1DIQ2SZlrrEH/rK2Nf2/uIePjEqata9xfrBBT+ZaRBx34SXrSB7mSULZ7LdMA2NlTJAy9uUCmbpMrHUD.KXRpW2wwOADX1MSGb5UYgz15opgm/aYl3PDbhbBK7az";
+    "CLIENT_SECRET": "O4kflMt+wl/zSTmMdIr6kv7M08mngrh81F6w.1DIQ2SZlrrEH/rK2Nf2/uIePjEqata9xfrBBT+ZaRBx34SXrSB7mSULZ7LdMA2NlTJAy9uUCmbpMrHUD.KXRpW2wwOADX1MSGb5UYgz15opgm/aYl3PDbhbBK7az",
+const REFRESH_TOKEN = "O4kflMt+wl/zSTmMdIr6kv7M08mngrh81F6w.1DIQ2SZlrrEH/rK2Nf2/uIePjEqata9xfrBBT+ZaRBx34SXrSB7mSULZ7LdMA2NlTJAy9uUCmbpMrHUD.KXRpW2wwOADX1MSGb5UYgz15opgm/aYl3PDbhbBK7az";
+# do not commit real values here

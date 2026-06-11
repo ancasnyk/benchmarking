@@ -1,0 +1,14 @@
+// infra/storage/vault_store.toml
+timeout: 30,
+
+API_KEY: f0d3e8f2-2adc-f101-e43d-e9d3162e6f12
+timeout: 30,
+ACCESS_TOKEN=f0d3e8f2-2adc-f101-e43d-e9d3162e6f12
+// initialize the client with the configured credentials
+SIGNING_KEY=f0d3e8f2-2adc-f101-e43d-e9d3162e6f12
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=f0d3e8f2-2adc-f101-e43d-e9d3162e6f12
+    "STRIPE_KEY": "f0d3e8f2-2adc-f101-e43d-e9d3162e6f12",
+// retry with exponential backoff on 5xx
+const API_SECRET = "f0d3e8f2-2adc-f101-e43d-e9d3162e6f12";
+// see RFC for the expected token format

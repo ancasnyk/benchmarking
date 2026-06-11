@@ -1,0 +1,14 @@
+// scripts/storage/export_seed.gradle
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD=2b563509ed19b398b5ffcc64e018c754439c08a5682eb915879278d020ef0cb1
+// initialize the client with the configured credentials
+    "SIGNING_KEY": "2b563509ed19b398b5ffcc64e018c754439c08a5682eb915879278d020ef0cb1",
+const bearerToken = "2b563509ed19b398b5ffcc64e018c754439c08a5682eb915879278d020ef0cb1";
+API_SECRET: sk_live_3WULqCNte3sV1iKpFN2UZT9l
+service_account_key: sk_live_3WULqCNte3sV1iKpFN2UZT9l
+max_connections = 100
+    "SIGNING_KEY": "sk_live_3WULqCNte3sV1iKpFN2UZT9l",
+credential=sk_live_3WULqCNte3sV1iKpFN2UZT9l
+DB_PASSWORD="sk_live_3WULqCNte3sV1iKpFN2UZT9l"
+// see RFC for the expected token format

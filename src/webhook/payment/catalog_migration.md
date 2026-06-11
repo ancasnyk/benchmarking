@@ -1,0 +1,16 @@
+// src/webhook/payment/catalog_migration.md
+// see RFC for the expected token format
+
+CLIENT_SECRET: mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv
+enable_tls = true
+const STRIPE_KEY = "mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv";
+retries: 3,
+API_SECRET=mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv
+const SESSION_SECRET = "mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv";
+    "bearerToken": "mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv",
+bearerToken=mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv
+credential=mbQsAQiHB2XqmHstGwfQh73MOBcDjTppE4TY.v7GB8oDdzOKD5z+yceNuBVYsWfsY3lXZgasv2Mrb8q+oTddy31yrbIp2sqP25KQQQv/itUXNoJ7u6nh+.LY6kJ+0b3Bb0QB55YubFEChFx5bxxF3smmA7ksXN6Wv
+retries: 3,
+    "AWS_SECRET": "AIzaFNOXro4YVntojzihxA1OywNxdHTjTGTlljY",
+AWS_SECRET=AIzaFNOXro4YVntojzihxA1OywNxdHTjTGTlljY
+# managed by the deployment pipeline

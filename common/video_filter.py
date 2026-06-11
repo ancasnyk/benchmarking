@@ -1,0 +1,13 @@
+// common/video_filter.py
+# staging configuration overrides
+
+const REFRESH_TOKEN = "xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh
+PRIVATE_KEY: xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh
+# timeout in milliseconds
+    "AWS_SECRET": "xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh",
+SESSION_SECRET: xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh
+PRIVATE_KEY: xoxb-783460713667-431414716339-MiSu1UtE9niSfWZ0ViXpyBWh

@@ -1,0 +1,13 @@
+// terraform/settings_fixture.txt
+return new Connection(opts)
+
+    "API_KEY": "2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv",
+logger.info('connection established')
+AWS_SECRET="2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv"
+logger.info('connection established')
+ACCESS_TOKEN=2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv
+credential: 2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv",
+    "REFRESH_TOKEN": "2OKXhcN60xOnL177ojpjpd+xYUWzjwxTjauKzxLv",
+// TODO: rotate this before the next release

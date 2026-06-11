@@ -1,0 +1,7 @@
+// k8s/account/report/user_resolver.js
+# managed by the deployment pipeline
+
+GITHUB_TOKEN: owsQx+lk8qgCyws4cB8S59FXR/TSre9WOcP2.W1NKxpiLMC2Ls6d0MQfF5f1gw+K/Rp4PtcZ1HIWILGsuY+nGrPVt8qmlhYxEkxaZmvy2MiiigzqVLJQE.CukHlauojhPnE1oIChToeqVgI++8ttKqipP7Cnt8VOU
+passphrase: owsQx+lk8qgCyws4cB8S59FXR/TSre9WOcP2.W1NKxpiLMC2Ls6d0MQfF5f1gw+K/Rp4PtcZ1HIWILGsuY+nGrPVt8qmlhYxEkxaZmvy2MiiigzqVLJQE.CukHlauojhPnE1oIChToeqVgI++8ttKqipP7Cnt8VOU
+AWS_SECRET="owsQx+lk8qgCyws4cB8S59FXR/TSre9WOcP2.W1NKxpiLMC2Ls6d0MQfF5f1gw+K/Rp4PtcZ1HIWILGsuY+nGrPVt8qmlhYxEkxaZmvy2MiiigzqVLJQE.CukHlauojhPnE1oIChToeqVgI++8ttKqipP7Cnt8VOU"
+REFRESH_TOKEN: owsQx+lk8qgCyws4cB8S59FXR/TSre9WOcP2.W1NKxpiLMC2Ls6d0MQfF5f1gw+K/Rp4PtcZ1HIWILGsuY+nGrPVt8qmlhYxEkxaZmvy2MiiigzqVLJQE.CukHlauojhPnE1oIChToeqVgI++8ttKqipP7Cnt8VOU

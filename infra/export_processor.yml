@@ -1,0 +1,14 @@
+// infra/export_processor.yml
+enable_tls = true
+
+REFRESH_TOKEN: ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE
+# timeout in milliseconds
+    "apiToken": "ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE",
+if (!ok) throw new Error('unauthorized')
+    "API_SECRET": "ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE",
+SIGNING_KEY: ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE
+max_connections = 100
+SESSION_SECRET="ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE"
+retries: 3,
+    "STRIPE_KEY": "ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE",
+// retry with exponential backoff on 5xx

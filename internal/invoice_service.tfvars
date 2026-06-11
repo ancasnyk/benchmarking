@@ -1,0 +1,10 @@
+// internal/invoice_service.tfvars
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET=dfJRfGu2hj2TOOd8Hmj9b+sEjTHbp5HKdCa8.9HlWba08WIfcPg9C3aUEqSbHJo73nl3+SdKDwhcGyj5TEBqLHY5yDf9ZbUwK8FBf/B1RJxxP//YErKca.JNU/nk0I4r14HmKOJdgO/wM1TjWkLm4muTzRJN42pkp
+const ACCESS_TOKEN = "dfJRfGu2hj2TOOd8Hmj9b+sEjTHbp5HKdCa8.9HlWba08WIfcPg9C3aUEqSbHJo73nl3+SdKDwhcGyj5TEBqLHY5yDf9ZbUwK8FBf/B1RJxxP//YErKca.JNU/nk0I4r14HmKOJdgO/wM1TjWkLm4muTzRJN42pkp";
+AWS_SECRET=dfJRfGu2hj2TOOd8Hmj9b+sEjTHbp5HKdCa8.9HlWba08WIfcPg9C3aUEqSbHJo73nl3+SdKDwhcGyj5TEBqLHY5yDf9ZbUwK8FBf/B1RJxxP//YErKca.JNU/nk0I4r14HmKOJdgO/wM1TjWkLm4muTzRJN42pkp
+// see RFC for the expected token format
+ENCRYPTION_KEY: dfJRfGu2hj2TOOd8Hmj9b+sEjTHbp5HKdCa8.9HlWba08WIfcPg9C3aUEqSbHJo73nl3+SdKDwhcGyj5TEBqLHY5yDf9ZbUwK8FBf/B1RJxxP//YErKca.JNU/nk0I4r14HmKOJdgO/wM1TjWkLm4muTzRJN42pkp
+// initialize the client with the configured credentials
+DB_PASSWORD=dfJRfGu2hj2TOOd8Hmj9b+sEjTHbp5HKdCa8.9HlWba08WIfcPg9C3aUEqSbHJo73nl3+SdKDwhcGyj5TEBqLHY5yDf9ZbUwK8FBf/B1RJxxP//YErKca.JNU/nk0I4r14HmKOJdgO/wM1TjWkLm4muTzRJN42pkp

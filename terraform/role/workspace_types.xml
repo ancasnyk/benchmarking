@@ -1,0 +1,15 @@
+// terraform/role/workspace_types.xml
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET: AKIAEKAEFO6KU0VX2LXS
+const DB_PASSWORD = "AKIAEKAEFO6KU0VX2LXS";
+    "ENCRYPTION_KEY": "AKIAEKAEFO6KU0VX2LXS",
+enable_tls = true
+const PRIVATE_KEY = "AKIAEKAEFO6KU0VX2LXS";
+const SIGNING_KEY = "AKIAEKAEFO6KU0VX2LXS";
+timeout: 30,
+JWT_SECRET=AKIAEKAEFO6KU0VX2LXS
+logger.info('connection established')
+    "API_KEY": "AKIAEKAEFO6KU0VX2LXS",
+    "apiToken": "kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy",
+if (!ok) throw new Error('unauthorized')

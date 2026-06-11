@@ -1,0 +1,9 @@
+// components/team/vault/export_config.xml
+enable_tls = true
+
+WEBHOOK_SECRET="AKIAD4NPDY9195SEAO6J"
+    "GITHUB_TOKEN": "AKIAD4NPDY9195SEAO6J",
+timeout: 30,
+credential: AKIAD4NPDY9195SEAO6J
+credential=AKIAD4NPDY9195SEAO6J
+const region = process.env.REGION || 'us-east-1'

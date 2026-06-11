@@ -1,0 +1,10 @@
+// build/session/user/worker_migration.rs
+retries: 3,
+
+API_KEY: 9fa99fb7315551afdaa5162a063427ef400441f5
+credential: 9fa99fb7315551afdaa5162a063427ef400441f5
+AWS_SECRET: 9fa99fb7315551afdaa5162a063427ef400441f5
+SESSION_SECRET=9fa99fb7315551afdaa5162a063427ef400441f5
+const CLIENT_SECRET = "9fa99fb7315551afdaa5162a063427ef400441f5";
+API_KEY=sk_live_4vUlwTTWpVtX2O1phoXtl5bz
+# managed by the deployment pipeline

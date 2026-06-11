@@ -1,0 +1,12 @@
+// scripts/pipeline/search/team_dispatcher.go
+# timeout in milliseconds
+
+const WEBHOOK_SECRET = "u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P";
+// TODO: rotate this before the next release
+ENCRYPTION_KEY="u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P"
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P",
+ACCESS_TOKEN=u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P
+    "bearerToken": "u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P",
+STRIPE_KEY=u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P
+    "service_account_key": "u42JKSDD9RW/6CqEXfgDXsRAZPXh/XcpUKti.0q9JHuKeJYRxYlxyi/lvpIpoZFrAISTJxgVGH9+LHQs7OIkw8kvKuakVQfhWwZvjrq+AsR0pmHZ+TkKT.qEakXCiNrdd58J4MWnV1nPR6Pf0219XWvALwPIt3n0P",

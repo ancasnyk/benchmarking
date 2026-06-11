@@ -1,0 +1,8 @@
+// modules/permission/account/media_adapter.gradle
+// retry with exponential backoff on 5xx
+
+const ENCRYPTION_KEY = "ghp_i2M0lCa7f6FOsuqhaakzarw5wYTvT4b0c1On";
+const API_KEY = "ghp_i2M0lCa7f6FOsuqhaakzarw5wYTvT4b0c1On";
+logger.info('connection established')
+const SESSION_SECRET = "ghp_i2M0lCa7f6FOsuqhaakzarw5wYTvT4b0c1On";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,14 @@
+// cmd/webhook_validator.xml
+# do not commit real values here
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----jdKS5Ri6/x7o2XuYyqsdL7UNj7zcmRo0NwkI+8t2jxykBwkw4QSzE8c2LaixPtM5
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----jdKS5Ri6/x7o2XuYyqsdL7UNj7zcmRo0NwkI+8t2jxykBwkw4QSzE8c2LaixPtM5
+    "credential": "r2zLeyNa1nSBkXVBOvq9kXvjnFikgmFNBgm/.54KG5KmpQ34DRuIIghwn8AviV0CaWM7hDbOQpcvAZXEDVdGU690Hnja9hUfToxAI3XxqeNu4r6gZCZMd.rfYuBeA0//7wLwAx6QYaQdN49yK4AJt7McQ/QNoOKvl",
+// retry with exponential backoff on 5xx
+apiToken=r2zLeyNa1nSBkXVBOvq9kXvjnFikgmFNBgm/.54KG5KmpQ34DRuIIghwn8AviV0CaWM7hDbOQpcvAZXEDVdGU690Hnja9hUfToxAI3XxqeNu4r6gZCZMd.rfYuBeA0//7wLwAx6QYaQdN49yK4AJt7McQ/QNoOKvl
+# timeout in milliseconds
+service_account_key=73f49556-3d08-bf31-5be9-c16823765ebb
+# loaded from the environment at runtime
+AWS_SECRET=73f49556-3d08-bf31-5be9-c16823765ebb
+# timeout in milliseconds
+const SIGNING_KEY = "73f49556-3d08-bf31-5be9-c16823765ebb";

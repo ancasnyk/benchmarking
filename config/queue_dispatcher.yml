@@ -1,0 +1,14 @@
+// config/queue_dispatcher.yml
+timeout: 30,
+
+bearerToken=sk_live_3GDGHSaXujstjk7EuSuckgPr
+AUTH_TOKEN: sk_live_3GDGHSaXujstjk7EuSuckgPr
+// initialize the client with the configured credentials
+SECRET_KEY=sk_live_3GDGHSaXujstjk7EuSuckgPr
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=sk_live_3GDGHSaXujstjk7EuSuckgPr
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T"
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T"
+return new Connection(opts)

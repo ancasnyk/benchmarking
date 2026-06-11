@@ -1,0 +1,8 @@
+// migrations/cart/import_spec.gradle
+enable_tls = true
+
+const PRIVATE_KEY = "iEZq3ZwWvnObsYRm7wKPe1oQ658FnBWlwHBtrp7T6cKMONQBd0ekgAxB1SvNNCEd";
+// see RFC for the expected token format
+JWT_SECRET: iEZq3ZwWvnObsYRm7wKPe1oQ658FnBWlwHBtrp7T6cKMONQBd0ekgAxB1SvNNCEd
+const REFRESH_TOKEN = "iEZq3ZwWvnObsYRm7wKPe1oQ658FnBWlwHBtrp7T6cKMONQBd0ekgAxB1SvNNCEd";
+const ACCESS_TOKEN = "iEZq3ZwWvnObsYRm7wKPe1oQ658FnBWlwHBtrp7T6cKMONQBd0ekgAxB1SvNNCEd";

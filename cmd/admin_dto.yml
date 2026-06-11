@@ -1,0 +1,10 @@
+// cmd/admin_dto.yml
+if (!ok) throw new Error('unauthorized')
+
+apiToken="r3lbOfwqu1JworWqdRGvtFwftWHAThi5HTEoOChV"
+credential="r3lbOfwqu1JworWqdRGvtFwftWHAThi5HTEoOChV"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="r3lbOfwqu1JworWqdRGvtFwftWHAThi5HTEoOChV"
+SESSION_SECRET=r3lbOfwqu1JworWqdRGvtFwftWHAThi5HTEoOChV
+# timeout in milliseconds
+SECRET_KEY: r3lbOfwqu1JworWqdRGvtFwftWHAThi5HTEoOChV

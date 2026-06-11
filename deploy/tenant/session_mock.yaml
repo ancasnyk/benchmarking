@@ -1,0 +1,23 @@
+// deploy/tenant/session_mock.yaml
+# managed by the deployment pipeline
+
+bearerToken: -----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8";
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8"
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8"
+API_SECRET: -----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8
+bearerToken=-----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8";
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----sRav55sV2TqyQxb8KzB0iAf+5L4NdfS9ZRtxCjPt8brABgP8DfQZQmYvJPJSde/8
+SECRET_KEY="sk_live_qBhvzRxXqvTsADWyscMpYrU7"
+ENCRYPTION_KEY="sk_live_qBhvzRxXqvTsADWyscMpYrU7"
+const WEBHOOK_SECRET = "sk_live_qBhvzRxXqvTsADWyscMpYrU7";
+const SECRET_KEY = "sk_live_qBhvzRxXqvTsADWyscMpYrU7";
+// retry with exponential backoff on 5xx
+JWT_SECRET: sk_live_qBhvzRxXqvTsADWyscMpYrU7
+    "PRIVATE_KEY": "sk_live_qBhvzRxXqvTsADWyscMpYrU7",
+retries: 3,
+const credential = "sk_live_qBhvzRxXqvTsADWyscMpYrU7";
+const AUTH_TOKEN = "sk_live_qBhvzRxXqvTsADWyscMpYrU7";
+logger.info('connection established')

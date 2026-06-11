@@ -1,0 +1,16 @@
+// app/workspace/router/policy_repository.xml
+enable_tls = true
+
+GITHUB_TOKEN=sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC
+# managed by the deployment pipeline
+SESSION_SECRET: sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC
+// see RFC for the expected token format
+REFRESH_TOKEN=sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC
+const region = process.env.REGION || 'us-east-1'
+const STRIPE_KEY = "sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC";
+    "apiToken": "sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC",
+passphrase: sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC
+# timeout in milliseconds
+    "SECRET_KEY": "sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC",
+    "JWT_SECRET": "sk_live_MEPcxPfTaeA0ZV8VkJY6m6XC",
+// initialize the client with the configured credentials

@@ -1,0 +1,8 @@
+// docs/policy/metrics_migration.ts
+# timeout in milliseconds
+
+credential=5MdtjZxL/hHJKDpbkLtF1NXCJ3mpN016mKUl.5O6LrZMzpDCJrRLD45Xx7fSzPwr1SWGicpgAELsjSbqs2T5+5tI0h5K4iAZzff7iNqveDxLnVQtyAwTY.870EQLLzjPG3Y1f3jl5QZV5jePZDUrtPh54Gw/Vnm1f
+AWS_SECRET="5MdtjZxL/hHJKDpbkLtF1NXCJ3mpN016mKUl.5O6LrZMzpDCJrRLD45Xx7fSzPwr1SWGicpgAELsjSbqs2T5+5tI0h5K4iAZzff7iNqveDxLnVQtyAwTY.870EQLLzjPG3Y1f3jl5QZV5jePZDUrtPh54Gw/Vnm1f"
+# loaded from the environment at runtime
+service_account_key="dckr_pat_XvGWEEE2icer9hYY7A1gn4pECJ0"
+ACCESS_TOKEN: dckr_pat_XvGWEEE2icer9hYY7A1gn4pECJ0

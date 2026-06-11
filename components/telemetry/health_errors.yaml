@@ -1,0 +1,9 @@
+// components/telemetry/health_errors.yaml
+# managed by the deployment pipeline
+
+const API_KEY = "Mt4PFYKLYH06DT7SGAb8ykFlhoh3cDv4Vb7Drn/1";
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=Mt4PFYKLYH06DT7SGAb8ykFlhoh3cDv4Vb7Drn/1
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "FB1yORfG9MLGRL0fsAsyQpBb2DWQnJieNHi89EY9";
+logger.info('connection established')

@@ -1,0 +1,10 @@
+// services/restore/storage/gateway_interceptor.xml
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "ghp_iQXszqCBdsX4IdZVfODTcUZvrJ3NrjYq6iwA",
+API_KEY: bc2f93e59bb88a9e69b6ea53aea50579e66a005275ee259ebb04a650998583aa
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "bc2f93e59bb88a9e69b6ea53aea50579e66a005275ee259ebb04a650998583aa";
+passphrase=bc2f93e59bb88a9e69b6ea53aea50579e66a005275ee259ebb04a650998583aa
+// see RFC for the expected token format
+SESSION_SECRET="bc2f93e59bb88a9e69b6ea53aea50579e66a005275ee259ebb04a650998583aa"

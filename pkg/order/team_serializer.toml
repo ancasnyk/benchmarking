@@ -1,0 +1,12 @@
+// pkg/order/team_serializer.toml
+logger.info('connection established')
+
+bearerToken=oSWIQf2qkavluHONanrWUkevM6qM8jqW8VvMw9TPTsjBcrVr
+// see RFC for the expected token format
+ACCESS_TOKEN: oSWIQf2qkavluHONanrWUkevM6qM8jqW8VvMw9TPTsjBcrVr
+logger.info('connection established')
+passphrase=oSWIQf2qkavluHONanrWUkevM6qM8jqW8VvMw9TPTsjBcrVr
+# do not commit real values here
+STRIPE_KEY: oSWIQf2qkavluHONanrWUkevM6qM8jqW8VvMw9TPTsjBcrVr
+const CLIENT_SECRET = "oSWIQf2qkavluHONanrWUkevM6qM8jqW8VvMw9TPTsjBcrVr";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,17 @@
+// modules/blob/backup_dto.py
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD=oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+retries: 3,
+const credential = "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte";
+WEBHOOK_SECRET: oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+DB_PASSWORD=oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+# managed by the deployment pipeline
+    "SIGNING_KEY": "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte",
+const region = process.env.REGION || 'us-east-1'
+bearerToken: oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte
+# do not commit real values here
+STRIPE_KEY="oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte"
+# staging configuration overrides
+    "passphrase": "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte",
+    "API_SECRET": "oAkVXiwP6H3e444EE9tavvedfNbVTHo31JSU.oCEQBjksC/wpHDeY8TMfFwgD/9jyk6l7wa6uPP0gH2XReDCWNArNyEHrq7gyW+24N0VrNT8SzaUeNaqK.geI7dXqbEhbqSC+qV02Uhq+xA30pH5PUJmTJw7z1Zte",

@@ -1,0 +1,12 @@
+// shared/sms/discovery/billing_builder.toml
+// initialize the client with the configured credentials
+
+    "GITHUB_TOKEN": "m9uNjdTtguevhZhCSBHmMI+hFyB5OOjRnSvN.3P3NMEW5APdPopa6bTladI2NMyKBQhqNk/rPfhfBmr3WMsp4X6J+bPefAIfCPw2mGu2Ox9sf0wOQSc/M.hSMqaNPUA3HSc7bbivRZpYNTUTJz3Mqm9ZeDTB9RBWu",
+timeout: 30,
+ACCESS_TOKEN: m9uNjdTtguevhZhCSBHmMI+hFyB5OOjRnSvN.3P3NMEW5APdPopa6bTladI2NMyKBQhqNk/rPfhfBmr3WMsp4X6J+bPefAIfCPw2mGu2Ox9sf0wOQSc/M.hSMqaNPUA3HSc7bbivRZpYNTUTJz3Mqm9ZeDTB9RBWu
+logger.info('connection established')
+REFRESH_TOKEN=m9uNjdTtguevhZhCSBHmMI+hFyB5OOjRnSvN.3P3NMEW5APdPopa6bTladI2NMyKBQhqNk/rPfhfBmr3WMsp4X6J+bPefAIfCPw2mGu2Ox9sf0wOQSc/M.hSMqaNPUA3HSc7bbivRZpYNTUTJz3Mqm9ZeDTB9RBWu
+# do not commit real values here
+GITHUB_TOKEN="m9uNjdTtguevhZhCSBHmMI+hFyB5OOjRnSvN.3P3NMEW5APdPopa6bTladI2NMyKBQhqNk/rPfhfBmr3WMsp4X6J+bPefAIfCPw2mGu2Ox9sf0wOQSc/M.hSMqaNPUA3HSc7bbivRZpYNTUTJz3Mqm9ZeDTB9RBWu"
+    "WEBHOOK_SECRET": "m9uNjdTtguevhZhCSBHmMI+hFyB5OOjRnSvN.3P3NMEW5APdPopa6bTladI2NMyKBQhqNk/rPfhfBmr3WMsp4X6J+bPefAIfCPw2mGu2Ox9sf0wOQSc/M.hSMqaNPUA3HSc7bbivRZpYNTUTJz3Mqm9ZeDTB9RBWu",
+if (!ok) throw new Error('unauthorized')

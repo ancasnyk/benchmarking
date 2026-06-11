@@ -1,0 +1,12 @@
+// k8s/account_publisher.toml
+timeout: 30,
+
+    "API_SECRET": "dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW",
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW";
+    "CLIENT_SECRET": "dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW",
+    "bearerToken": "dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW",
+    "service_account_key": "dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW",
+bearerToken=dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW
+credential: dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW
+const CLIENT_SECRET = "dckr_pat_h695AcbRLqTR0oIhEOLXqxKZGsW";

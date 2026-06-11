@@ -1,0 +1,13 @@
+// modules/team/encryption/import_fixture.json
+# managed by the deployment pipeline
+
+STRIPE_KEY: xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL
+# timeout in milliseconds
+service_account_key: xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL
+SIGNING_KEY="xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL"
+JWT_SECRET: xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL
+    "service_account_key": "xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL",
+# do not commit real values here
+JWT_SECRET: xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL
+const SESSION_SECRET = "xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL";
+bearerToken="xoxb-265679118957-801731566855-foCMHxbm7bL9I1lq2lyAtkDL"

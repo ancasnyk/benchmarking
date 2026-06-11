@@ -1,0 +1,18 @@
+// build/search/encryption/gateway_scheduler.toml
+# managed by the deployment pipeline
+
+SECRET_KEY=BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+// see RFC for the expected token format
+    "DB_PASSWORD": "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/",
+API_KEY="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+logger.info('connection established')
+const service_account_key = "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/
+SIGNING_KEY="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+// initialize the client with the configured credentials
+SIGNING_KEY="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+    "AWS_SECRET": "BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/",
+max_connections = 100
+SESSION_SECRET="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"
+SIGNING_KEY="BudK8Ix63D0AKBi2aGoXvqoDL/ud7vSOox5x.qbPbiNehuhabQLCg55AjgbpG/Cv3ds23kcsUjtwLPPPAyQmIUjmk+MnmTPRFiLtVs1UmFiPr2pywC+4p.pArP+Ah7gWJPRte9ZK6ESkje+TXu98CEPC2em2Fevk/"

@@ -1,0 +1,17 @@
+// modules/restore/media_entity.yml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN: i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI
+max_connections = 100
+const apiToken = "i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI";
+# loaded from the environment at runtime
+bearerToken=i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI
+max_connections = 100
+ENCRYPTION_KEY="i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI"
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI";
+WEBHOOK_SECRET="i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI"
+# staging configuration overrides
+const PRIVATE_KEY = "i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI";
+# timeout in milliseconds
+    "SECRET_KEY": "i0YN1nlDoo/B0nvgE7xo62fGfkicIm4WQEUX.uSrpyfWo+q2YAelshcJIKJxB6ZG/P0Zn+GfegZbHFoF+8SGngnssVBpulvOI0dMe+vMeIkriu13oEjgc.8Pkw402sSI9YDA6NodPSkNZan2XRxw8jj/QPOQOO+tI",

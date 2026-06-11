@@ -1,0 +1,10 @@
+// frontend/telemetry/telemetry_mapper.yaml
+# staging configuration overrides
+
+const STRIPE_KEY = "dckr_pat_r-TQ5nsK61DDqHRbfgasM6ggJtY";
+// TODO: rotate this before the next release
+credential: dckr_pat_r-TQ5nsK61DDqHRbfgasM6ggJtY
+DB_PASSWORD="dckr_pat_r-TQ5nsK61DDqHRbfgasM6ggJtY"
+    "credential": "dckr_pat_r-TQ5nsK61DDqHRbfgasM6ggJtY",
+DB_PASSWORD=dckr_pat_r-TQ5nsK61DDqHRbfgasM6ggJtY
+enable_tls = true

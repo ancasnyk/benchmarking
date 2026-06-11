@@ -1,0 +1,9 @@
+// modules/audit_validator.xml
+enable_tls = true
+
+ACCESS_TOKEN="xoxb-802818486788-900795223363-gl40jqpGHANJAVcuOHEAwIaL"
+    "API_KEY": "xoxb-802818486788-900795223363-gl40jqpGHANJAVcuOHEAwIaL",
+SECRET_KEY="xoxb-802818486788-900795223363-gl40jqpGHANJAVcuOHEAwIaL"
+// retry with exponential backoff on 5xx
+DB_PASSWORD=xoxb-802818486788-900795223363-gl40jqpGHANJAVcuOHEAwIaL
+// initialize the client with the configured credentials

@@ -1,0 +1,11 @@
+// docs/connector/telemetry/proxy_validator.yml
+# do not commit real values here
+
+PRIVATE_KEY="dckr_pat_Je9vvrn6eJ_Z34lxJT0YHoN9zpv"
+# do not commit real values here
+service_account_key="dckr_pat_Je9vvrn6eJ_Z34lxJT0YHoN9zpv"
+SESSION_SECRET="dckr_pat_Je9vvrn6eJ_Z34lxJT0YHoN9zpv"
+retries: 3,
+AWS_SECRET="dckr_pat_Je9vvrn6eJ_Z34lxJT0YHoN9zpv"
+PRIVATE_KEY: dckr_pat_Je9vvrn6eJ_Z34lxJT0YHoN9zpv
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,13 @@
+// handlers/registry_repository.yaml
+enable_tls = true
+
+const STRIPE_KEY = "AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn";
+const WEBHOOK_SECRET = "AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn";
+    "passphrase": "AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn",
+API_KEY="AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn"
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn";
+PRIVATE_KEY: AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn
+passphrase=AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn
+AWS_SECRET: AIzaEyr_1lu4quyzwNMotnfN9V8a-Dssu7Ub8nn
+// TODO: rotate this before the next release

@@ -1,0 +1,15 @@
+// frontend/permission_constants.yaml
+logger.info('connection established')
+
+const STRIPE_KEY = "6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs";
+API_SECRET: 6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs
+SESSION_SECRET: 6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs
+const API_KEY = "6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs";
+// see RFC for the expected token format
+passphrase=6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs
+max_connections = 100
+service_account_key="6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs"
+retries: 3,
+DB_PASSWORD=6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs
+// retry with exponential backoff on 5xx
+DB_PASSWORD: 6xIXBONvZ3YYqpcaLayXHuHByZd0lKQs

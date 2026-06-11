@@ -1,0 +1,29 @@
+// frontend/vault_server.cs
+// initialize the client with the configured credentials
+
+    "WEBHOOK_SECRET": "y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR",
+    "service_account_key": "y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR",
+// see RFC for the expected token format
+ENCRYPTION_KEY="y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR"
+SESSION_SECRET="y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR"
+return new Connection(opts)
+service_account_key=y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR
+# staging configuration overrides
+const bearerToken = "y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR";
+SESSION_SECRET: y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR
+timeout: 30,
+const AWS_SECRET = "y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR";
+API_KEY="y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR"
+# timeout in milliseconds
+    "AUTH_TOKEN": "y2gESU7BwvHnP4Te2LRhUGXUOyGRZdieLGid.f5KcdOt5tnrHMZ841HRkJCOtEQZSdM2mkCQjH3mwJ9dK2sFOS+SRdDPjLByPoU+/MLuADEnab9pnMR3a.Gy5WGRUS24fOY4IQePAhaEv8D/C1HkOkdKEn+NR6PuR",
+max_connections = 100
+ACCESS_TOKEN="AIzaCls6n9Wlwl72FViut3joPj40wCULRbaL5YH"
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "AIzaCls6n9Wlwl72FViut3joPj40wCULRbaL5YH",
+    "API_SECRET": "AIzaCls6n9Wlwl72FViut3joPj40wCULRbaL5YH",
+const AWS_SECRET = "AIzaCls6n9Wlwl72FViut3joPj40wCULRbaL5YH";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: AIzaCls6n9Wlwl72FViut3joPj40wCULRbaL5YH
+# loaded from the environment at runtime
+DB_PASSWORD: AIzaCls6n9Wlwl72FViut3joPj40wCULRbaL5YH
+if (!ok) throw new Error('unauthorized')

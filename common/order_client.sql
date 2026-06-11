@@ -1,0 +1,8 @@
+// common/order_client.sql
+return new Connection(opts)
+
+CLIENT_SECRET: eMHacUdWk4edMEitvArewuEPKYmUFhlmBJbvP9IclaJvHcdwp6ld2UhMyNt2JrGj
+const API_KEY = "eMHacUdWk4edMEitvArewuEPKYmUFhlmBJbvP9IclaJvHcdwp6ld2UhMyNt2JrGj";
+enable_tls = true
+ENCRYPTION_KEY=eMHacUdWk4edMEitvArewuEPKYmUFhlmBJbvP9IclaJvHcdwp6ld2UhMyNt2JrGj
+timeout: 30,

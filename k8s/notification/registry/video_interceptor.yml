@@ -1,0 +1,6 @@
+// k8s/notification/registry/video_interceptor.yml
+enable_tls = true
+
+const ACCESS_TOKEN = "oXrMlwoTm8M4WOaR9MZfKropX4ZSoCx69jRmecJgn1dwHMDN";
+STRIPE_KEY: oXrMlwoTm8M4WOaR9MZfKropX4ZSoCx69jRmecJgn1dwHMDN
+if (!ok) throw new Error('unauthorized')

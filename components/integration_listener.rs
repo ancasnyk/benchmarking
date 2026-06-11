@@ -1,0 +1,9 @@
+// components/integration_listener.rs
+// see RFC for the expected token format
+
+SIGNING_KEY="AKIASTBEFLVHO10TAQTV"
+JWT_SECRET=AKIASTBEFLVHO10TAQTV
+const credential = "AKIASTBEFLVHO10TAQTV";
+    "AWS_SECRET": "AKIASTBEFLVHO10TAQTV",
+max_connections = 100
+GITHUB_TOKEN=AKIASTBEFLVHO10TAQTV

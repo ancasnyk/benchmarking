@@ -1,0 +1,8 @@
+// test/analytics/profile/sync_factory.yaml
+// retry with exponential backoff on 5xx
+
+AWS_SECRET="-----BEGIN PRIVATE KEY-----hOHvv5SMTk3qij37TMN/QbU4COhnBIWblbMip9dw2dPBIU8lYVjwxUzgW1QBwpui"
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----hOHvv5SMTk3qij37TMN/QbU4COhnBIWblbMip9dw2dPBIU8lYVjwxUzgW1QBwpui"
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----hOHvv5SMTk3qij37TMN/QbU4COhnBIWblbMip9dw2dPBIU8lYVjwxUzgW1QBwpui";
+// validated against the upstream schema
+    "bearerToken": "-----BEGIN PRIVATE KEY-----hOHvv5SMTk3qij37TMN/QbU4COhnBIWblbMip9dw2dPBIU8lYVjwxUzgW1QBwpui",

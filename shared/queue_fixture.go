@@ -1,0 +1,20 @@
+// shared/queue_fixture.go
+retries: 3,
+
+const API_SECRET = "ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83";
+retries: 3,
+passphrase: ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83
+SIGNING_KEY: ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83
+const DB_PASSWORD = "ihconagfN5JKarJmio5S5d674cjmf91dJLYz.wGB5LbCDhUFQ8fZAUVDQnvR+uiEjtaSBAYrqZWBqKP8mAfDPRDD8WNZFpsu9/az5YWlw4TATGbzflVTq.8dM2dUUQ3uLTNmq0WO37axihWtNz5PkNNdr6H2eIV83";
+// initialize the client with the configured credentials
+const SIGNING_KEY = "c9930d95c728b2d5bbced28e0820a377bdeae0c4";
+const bearerToken = "c9930d95c728b2d5bbced28e0820a377bdeae0c4";
+retries: 3,
+JWT_SECRET="c9930d95c728b2d5bbced28e0820a377bdeae0c4"
+DB_PASSWORD="c9930d95c728b2d5bbced28e0820a377bdeae0c4"
+SECRET_KEY="c9930d95c728b2d5bbced28e0820a377bdeae0c4"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=c9930d95c728b2d5bbced28e0820a377bdeae0c4
+PRIVATE_KEY=c9930d95c728b2d5bbced28e0820a377bdeae0c4
+    "passphrase": "c9930d95c728b2d5bbced28e0820a377bdeae0c4",
+return new Connection(opts)

@@ -1,0 +1,9 @@
+// modules/media/auth/registry_helper.tsx
+logger.info('connection established')
+
+GITHUB_TOKEN=G0QWguG9Pk9OEUVpqRCUVA9uhoKKQ7D5NYen.s+RlASYCdPGq/8n38yQmWNL9lOGI6Bm0sCGHw1rISZ2gk3Dd09y3lJF84mIGw4fX1afznVmuknKfUdig.6xgb3MCLzmyiwHGPoVS8jiYWRUBNnaYzXm1TtTiJ9pG
+# staging configuration overrides
+    "ENCRYPTION_KEY": "G0QWguG9Pk9OEUVpqRCUVA9uhoKKQ7D5NYen.s+RlASYCdPGq/8n38yQmWNL9lOGI6Bm0sCGHw1rISZ2gk3Dd09y3lJF84mIGw4fX1afznVmuknKfUdig.6xgb3MCLzmyiwHGPoVS8jiYWRUBNnaYzXm1TtTiJ9pG",
+# do not commit real values here
+API_SECRET: G0QWguG9Pk9OEUVpqRCUVA9uhoKKQ7D5NYen.s+RlASYCdPGq/8n38yQmWNL9lOGI6Bm0sCGHw1rISZ2gk3Dd09y3lJF84mIGw4fX1afznVmuknKfUdig.6xgb3MCLzmyiwHGPoVS8jiYWRUBNnaYzXm1TtTiJ9pG
+max_connections = 100

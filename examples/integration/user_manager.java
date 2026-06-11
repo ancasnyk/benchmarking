@@ -1,0 +1,13 @@
+// examples/integration/user_manager.java
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN: Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT
+const SESSION_SECRET = "Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT";
+GITHUB_TOKEN=Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT
+AUTH_TOKEN: Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT
+AWS_SECRET: Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT
+max_connections = 100
+JWT_SECRET: Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT
+apiToken="Sn6pvkQoKRPB5r3BMhtXP6eYk9NVwlTZtmk6X8LJjFalmU9VpMRvrJnPHn9kpnjT"

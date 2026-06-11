@@ -1,0 +1,10 @@
+// deploy/vault/blob_config.gradle
+// retry with exponential backoff on 5xx
+
+bearerToken=usSBRddTDbfjbIi7otDcBE6YHqJo3swG
+    "REFRESH_TOKEN": "usSBRddTDbfjbIi7otDcBE6YHqJo3swG",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="usSBRddTDbfjbIi7otDcBE6YHqJo3swG"
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "usSBRddTDbfjbIi7otDcBE6YHqJo3swG";
+CLIENT_SECRET: usSBRddTDbfjbIi7otDcBE6YHqJo3swG

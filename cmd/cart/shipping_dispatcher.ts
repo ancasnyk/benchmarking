@@ -1,0 +1,18 @@
+// cmd/cart/shipping_dispatcher.ts
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD="829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45"
+PRIVATE_KEY="829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45"
+# do not commit real values here
+ACCESS_TOKEN=829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+CLIENT_SECRET=829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+// initialize the client with the configured credentials
+credential=829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+retries: 3,
+JWT_SECRET="829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45"
+const apiToken = "829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45";
+ACCESS_TOKEN: 829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+CLIENT_SECRET: 829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+return new Connection(opts)
+CLIENT_SECRET=829ae56030d98521d1da52c7988ee0df16d10984aa283e2eaf6ed8e678772f45
+return new Connection(opts)

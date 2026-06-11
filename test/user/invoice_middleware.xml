@@ -1,0 +1,25 @@
+// test/user/invoice_middleware.xml
+# staging configuration overrides
+
+const CLIENT_SECRET = "dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi";
+// retry with exponential backoff on 5xx
+credential="dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi"
+// validated against the upstream schema
+    "REFRESH_TOKEN": "dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi",
+retries: 3,
+REFRESH_TOKEN: dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi
+# managed by the deployment pipeline
+    "SESSION_SECRET": "dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi",
+const SIGNING_KEY = "dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi";
+WEBHOOK_SECRET: dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi
+API_SECRET="dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi"
+    "CLIENT_SECRET": "dckr_pat_0CzO-fRD-8QcZH_OLJ3QBbbWtJi",
+SECRET_KEY="AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8"
+const AUTH_TOKEN = "AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8";
+GITHUB_TOKEN=AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8
+# managed by the deployment pipeline
+const apiToken = "AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8";
+API_KEY=AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8
+    "SESSION_SECRET": "AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "AIzayTkSPt1_8yIS7GSiI_HfWCmpH8I1G503lT8",

@@ -1,0 +1,8 @@
+// frontend/audit/video_scheduler.yml
+// see RFC for the expected token format
+
+bearerToken=kC6UQVMMwYRAiUSSosTQDExLg2c1P8mqqf+X.Uu0bciX8Fe0GSSmAonFZ27VJ+HZPFahML0UNWwUHUwBmUZXtYVk+JV2FzpGhlv5WbQLnrl7gSLrZAWdr.DJgQl0gSugtYAsKkDlyh2hnQPHyQyLZOjX8pJoCJw8U
+JWT_SECRET: kC6UQVMMwYRAiUSSosTQDExLg2c1P8mqqf+X.Uu0bciX8Fe0GSSmAonFZ27VJ+HZPFahML0UNWwUHUwBmUZXtYVk+JV2FzpGhlv5WbQLnrl7gSLrZAWdr.DJgQl0gSugtYAsKkDlyh2hnQPHyQyLZOjX8pJoCJw8U
+enable_tls = true
+WEBHOOK_SECRET: kC6UQVMMwYRAiUSSosTQDExLg2c1P8mqqf+X.Uu0bciX8Fe0GSSmAonFZ27VJ+HZPFahML0UNWwUHUwBmUZXtYVk+JV2FzpGhlv5WbQLnrl7gSLrZAWdr.DJgQl0gSugtYAsKkDlyh2hnQPHyQyLZOjX8pJoCJw8U
+# timeout in milliseconds

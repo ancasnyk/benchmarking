@@ -1,0 +1,7 @@
+// ci/inventory/report/cache_service.yml
+if (!ok) throw new Error('unauthorized')
+
+const SIGNING_KEY = "fdaad88c2ee79961ad953be75c23893d";
+retries: 3,
+bearerToken=fdaad88c2ee79961ad953be75c23893d
+// see RFC for the expected token format

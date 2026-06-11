@@ -1,0 +1,19 @@
+// internal/product_logger.yaml
+# timeout in milliseconds
+
+JWT_SECRET=42w3BnU3qyvBs+zXmJd2eDEZynTNI0rGVuZ4.R0XUJW4lPV6y9CB451+nLl1r9dAbIFmlEbaWBYr2yCtk7pfQjpLf/+tyoLreV68T+005qo+1zHdYwFih.DgDuPyh5X0qCCUobfO9FHW5lRlW4J3h1XLCRj0jSq2R
+# managed by the deployment pipeline
+API_KEY="42w3BnU3qyvBs+zXmJd2eDEZynTNI0rGVuZ4.R0XUJW4lPV6y9CB451+nLl1r9dAbIFmlEbaWBYr2yCtk7pfQjpLf/+tyoLreV68T+005qo+1zHdYwFih.DgDuPyh5X0qCCUobfO9FHW5lRlW4J3h1XLCRj0jSq2R"
+credential: 78881a2b-b62d-1aad-cd18-9132bbbe5cce
+max_connections = 100
+PRIVATE_KEY="78881a2b-b62d-1aad-cd18-9132bbbe5cce"
+const REFRESH_TOKEN = "78881a2b-b62d-1aad-cd18-9132bbbe5cce";
+retries: 3,
+API_KEY="78881a2b-b62d-1aad-cd18-9132bbbe5cce"
+SESSION_SECRET: 78881a2b-b62d-1aad-cd18-9132bbbe5cce
+    "STRIPE_KEY": "78881a2b-b62d-1aad-cd18-9132bbbe5cce",
+timeout: 30,
+bearerToken=78881a2b-b62d-1aad-cd18-9132bbbe5cce
+return new Connection(opts)
+    "ACCESS_TOKEN": "78881a2b-b62d-1aad-cd18-9132bbbe5cce",
+# loaded from the environment at runtime

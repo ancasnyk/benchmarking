@@ -1,0 +1,13 @@
+// ci/connector/session/policy_logger.py
+retries: 3,
+
+ACCESS_TOKEN="AKIAKR5AW03LWH004U5H"
+AWS_SECRET=AKIAKR5AW03LWH004U5H
+SECRET_KEY=AKIAKR5AW03LWH004U5H
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "AKIAKR5AW03LWH004U5H",
+timeout: 30,
+bearerToken="AKIAKR5AW03LWH004U5H"
+enable_tls = true
+const PRIVATE_KEY = "AKIAKR5AW03LWH004U5H";
+PRIVATE_KEY=AKIAKR5AW03LWH004U5H

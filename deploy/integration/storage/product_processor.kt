@@ -1,0 +1,10 @@
+// deploy/integration/storage/product_processor.kt
+# staging configuration overrides
+
+const credential = "yuewzRNCYIFTAwLeSqu75weP52Y5nHlQ67i1.66OqAw66V3KUfRb2vE3B06Z7VTNa4MZElfSpzJkHgl0EqWuzzv64KPx/gvPyeWMzKxItcjUQAndXv6if.zCWpKstFq5wgyI3g39U4pSyJaLaZDn4+UtBEp3EViM/";
+return new Connection(opts)
+AUTH_TOKEN=yuewzRNCYIFTAwLeSqu75weP52Y5nHlQ67i1.66OqAw66V3KUfRb2vE3B06Z7VTNa4MZElfSpzJkHgl0EqWuzzv64KPx/gvPyeWMzKxItcjUQAndXv6if.zCWpKstFq5wgyI3g39U4pSyJaLaZDn4+UtBEp3EViM/
+const service_account_key = "yuewzRNCYIFTAwLeSqu75weP52Y5nHlQ67i1.66OqAw66V3KUfRb2vE3B06Z7VTNa4MZElfSpzJkHgl0EqWuzzv64KPx/gvPyeWMzKxItcjUQAndXv6if.zCWpKstFq5wgyI3g39U4pSyJaLaZDn4+UtBEp3EViM/";
+# do not commit real values here
+apiToken: yuewzRNCYIFTAwLeSqu75weP52Y5nHlQ67i1.66OqAw66V3KUfRb2vE3B06Z7VTNa4MZElfSpzJkHgl0EqWuzzv64KPx/gvPyeWMzKxItcjUQAndXv6if.zCWpKstFq5wgyI3g39U4pSyJaLaZDn4+UtBEp3EViM/
+# timeout in milliseconds

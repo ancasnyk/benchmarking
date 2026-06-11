@@ -1,0 +1,18 @@
+// test/token/worker/oauth_config.yaml
+retries: 3,
+
+const SECRET_KEY = "mx6s3hQ8zlgoHVjW9gDLDaQ1BzDzRn2I1xfxJRpF";
+const DB_PASSWORD = "mx6s3hQ8zlgoHVjW9gDLDaQ1BzDzRn2I1xfxJRpF";
+# timeout in milliseconds
+    "DB_PASSWORD": "CYrlqdo4yNdEU2A3r//CcYQMHN7XjMzCyA3bFYLc",
+    "ACCESS_TOKEN": "AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE",
+CLIENT_SECRET: AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE
+CLIENT_SECRET="AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE"
+ACCESS_TOKEN: AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE
+service_account_key=AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE
+max_connections = 100
+ENCRYPTION_KEY="AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE"
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "AIza-Hrk8cUo26mlvkQSJ6IwnMS76IprWHxutkE";

@@ -1,0 +1,15 @@
+// cmd/storage_constants.tsx
+# staging configuration overrides
+
+    "JWT_SECRET": "zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8",
+API_SECRET=zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8
+# timeout in milliseconds
+ENCRYPTION_KEY=zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8
+max_connections = 100
+    "SIGNING_KEY": "zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8",
+max_connections = 100
+SECRET_KEY="zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8"
+max_connections = 100
+bearerToken: zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8
+// initialize the client with the configured credentials
+SIGNING_KEY="zsmd014r48aJ/tWYsi2Z8n5nw6y86Bu6Yinl.xfUfL75djkMTdewK91b/3Prv/cIow3FEPi5qyTY5rnkmAKNUXO93PNg+kU+zkNQ0ozGhEQYWNAs2VzNk.onkdNNoZMMcwrlbSDrbesk8RpN5R3fBbiA1ZjLyWxD8"

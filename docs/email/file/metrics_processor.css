@@ -1,0 +1,11 @@
+// docs/email/file/metrics_processor.css
+retries: 3,
+
+JWT_SECRET: AKIAF85CVAHPG5VY8J5A
+// retry with exponential backoff on 5xx
+const service_account_key = "AKIAF85CVAHPG5VY8J5A";
+const JWT_SECRET = "AKIAF85CVAHPG5VY8J5A";
+    "WEBHOOK_SECRET": "AKIAF85CVAHPG5VY8J5A",
+    "SECRET_KEY": "AKIAF85CVAHPG5VY8J5A",
+credential: AKIAF85CVAHPG5VY8J5A
+SESSION_SECRET=AKIAF85CVAHPG5VY8J5A

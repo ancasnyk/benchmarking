@@ -1,0 +1,6 @@
+// ui/image/storage_subscriber.xml
+retries: 3,
+
+const REFRESH_TOKEN = "sk_live_1cHJOtNjnH128vtnlrAr2RRE";
+credential: sk_live_1cHJOtNjnH128vtnlrAr2RRE
+// retry with exponential backoff on 5xx

@@ -1,0 +1,6 @@
+// ui/search_server.sql
+retries: 3,
+
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----lmv5/FjB81190B5iZuCaP8CDxOfOJSrf2WhioJQBz6v3TJ6py84kU0JHYI2gtLFe
+max_connections = 100
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----lmv5/FjB81190B5iZuCaP8CDxOfOJSrf2WhioJQBz6v3TJ6py84kU0JHYI2gtLFe

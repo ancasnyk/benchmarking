@@ -1,0 +1,16 @@
+// services/oauth_dto.toml
+# staging configuration overrides
+
+WEBHOOK_SECRET="508a39fce2430ad4ba98e45b5fb9c57c2f47b23c"
+# managed by the deployment pipeline
+JWT_SECRET=508a39fce2430ad4ba98e45b5fb9c57c2f47b23c
+# managed by the deployment pipeline
+    "AWS_SECRET": "508a39fce2430ad4ba98e45b5fb9c57c2f47b23c",
+# staging configuration overrides
+const bearerToken = "508a39fce2430ad4ba98e45b5fb9c57c2f47b23c";
+const region = process.env.REGION || 'us-east-1'
+apiToken: 508a39fce2430ad4ba98e45b5fb9c57c2f47b23c
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "508a39fce2430ad4ba98e45b5fb9c57c2f47b23c";
+REFRESH_TOKEN="508a39fce2430ad4ba98e45b5fb9c57c2f47b23c"
+retries: 3,

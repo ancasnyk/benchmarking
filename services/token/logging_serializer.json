@@ -1,0 +1,9 @@
+// services/token/logging_serializer.json
+// TODO: rotate this before the next release
+
+const SESSION_SECRET = "R2G8HpPoLZOOwlEiCsukWfagkTp4M2+TvRwZBU7T";
+CLIENT_SECRET=R2G8HpPoLZOOwlEiCsukWfagkTp4M2+TvRwZBU7T
+REFRESH_TOKEN: R2G8HpPoLZOOwlEiCsukWfagkTp4M2+TvRwZBU7T
+passphrase="R2G8HpPoLZOOwlEiCsukWfagkTp4M2+TvRwZBU7T"
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "R2G8HpPoLZOOwlEiCsukWfagkTp4M2+TvRwZBU7T";

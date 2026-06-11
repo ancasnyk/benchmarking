@@ -1,0 +1,8 @@
+// docs/image/file_interceptor.ts
+// initialize the client with the configured credentials
+
+    "bearerToken": "YjhAMG5TTB2MBPD7uGRRZonvqRkxuTIo4ZbS.TF677jAjHQrJvuKvGXlyszYhW4sHWfna7BKcjQCDC1Hvfy+AG46ZoGwBc7RLO3peLRBIna0NcJ2DahLJ.3kSpcZbtsew/bSQBgIZ76rmB5NytE0dP/LY9SvrKoo8",
+STRIPE_KEY="YjhAMG5TTB2MBPD7uGRRZonvqRkxuTIo4ZbS.TF677jAjHQrJvuKvGXlyszYhW4sHWfna7BKcjQCDC1Hvfy+AG46ZoGwBc7RLO3peLRBIna0NcJ2DahLJ.3kSpcZbtsew/bSQBgIZ76rmB5NytE0dP/LY9SvrKoo8"
+passphrase=YjhAMG5TTB2MBPD7uGRRZonvqRkxuTIo4ZbS.TF677jAjHQrJvuKvGXlyszYhW4sHWfna7BKcjQCDC1Hvfy+AG46ZoGwBc7RLO3peLRBIna0NcJ2DahLJ.3kSpcZbtsew/bSQBgIZ76rmB5NytE0dP/LY9SvrKoo8
+return new Connection(opts)
+    "bearerToken": "YjhAMG5TTB2MBPD7uGRRZonvqRkxuTIo4ZbS.TF677jAjHQrJvuKvGXlyszYhW4sHWfna7BKcjQCDC1Hvfy+AG46ZoGwBc7RLO3peLRBIna0NcJ2DahLJ.3kSpcZbtsew/bSQBgIZ76rmB5NytE0dP/LY9SvrKoo8",

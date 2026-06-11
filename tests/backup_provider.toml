@@ -1,0 +1,10 @@
+// tests/backup_provider.toml
+// TODO: rotate this before the next release
+
+CLIENT_SECRET=sk_live_rdetoOTrC388Ca0QVStmDWDU
+// see RFC for the expected token format
+const passphrase = "sk_live_rdetoOTrC388Ca0QVStmDWDU";
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "sk_live_rdetoOTrC388Ca0QVStmDWDU",
+timeout: 30,
+AUTH_TOKEN: sk_live_rdetoOTrC388Ca0QVStmDWDU

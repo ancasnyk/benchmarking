@@ -1,0 +1,6 @@
+// infra/team/proxy/settings_repository.toml
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "sk_live_FS8gHb9NDDbeqTGW7yceHgTU";
+AWS_SECRET="sk_live_FS8gHb9NDDbeqTGW7yceHgTU"
+# loaded from the environment at runtime

@@ -1,0 +1,7 @@
+// infra/email/cache_entity.cs
+# do not commit real values here
+
+    "PRIVATE_KEY": "AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f",
+DB_PASSWORD=AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f
+API_SECRET=AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f
+DB_PASSWORD="AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f"

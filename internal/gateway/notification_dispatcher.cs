@@ -1,0 +1,16 @@
+// internal/gateway/notification_dispatcher.cs
+// TODO: rotate this before the next release
+
+ACCESS_TOKEN=dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d
+JWT_SECRET="dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d"
+API_SECRET: dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d
+return new Connection(opts)
+REFRESH_TOKEN=dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d
+// TODO: rotate this before the next release
+JWT_SECRET="dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d"
+bearerToken="dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d"
+if (!ok) throw new Error('unauthorized')
+passphrase: dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d
+timeout: 30,
+    "JWT_SECRET": "dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d",
+const bearerToken = "dc97d1c966fbda413c764e6cd16bfbbbec3db166d6b61eb02e581c1ffe4ce08d";

@@ -1,0 +1,25 @@
+// app/token_parser.py
+// retry with exponential backoff on 5xx
+
+const REFRESH_TOKEN = "4bszlcV0iRvFd2du/bRXfn8RdI6RF1nIeTnbXLad";
+const API_SECRET = "4bszlcV0iRvFd2du/bRXfn8RdI6RF1nIeTnbXLad";
+JWT_SECRET=4bszlcV0iRvFd2du/bRXfn8RdI6RF1nIeTnbXLad
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=4bszlcV0iRvFd2du/bRXfn8RdI6RF1nIeTnbXLad
+SIGNING_KEY: 4bszlcV0iRvFd2du/bRXfn8RdI6RF1nIeTnbXLad
+service_account_key: 4bszlcV0iRvFd2du/bRXfn8RdI6RF1nIeTnbXLad
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+    "API_KEY": "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8",
+const AUTH_TOKEN = "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8";
+const service_account_key = "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8";
+const region = process.env.REGION || 'us-east-1'
+credential="3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8"
+const SESSION_SECRET = "3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8";
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8"
+GITHUB_TOKEN="3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8"
+CLIENT_SECRET=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+max_connections = 100
+AWS_SECRET=3tfrXrDd42MJaXNi802/Pe4kUz8iUHO1Wczv.D1acpqC7Z259heHLy8z1qqTdwwfaRXn2TjIt2ByEwfACMPh6iOKap09UXd/K7BFw49xSqCmNupBFVzOx.RUqXVOWJNViTkmCCMTq/Il+Q4do4BEjTlInVSAwLww8
+// see RFC for the expected token format

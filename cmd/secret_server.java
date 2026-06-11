@@ -1,0 +1,18 @@
+// cmd/secret_server.java
+# do not commit real values here
+
+passphrase: 6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV
+passphrase=6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV
+const credential = "6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV";
+    "apiToken": "6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV",
+// TODO: rotate this before the next release
+GITHUB_TOKEN: 6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV
+logger.info('connection established')
+    "SECRET_KEY": "6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV",
+PRIVATE_KEY=6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV
+const ENCRYPTION_KEY = "6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV";
+passphrase: 6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV
+service_account_key="6sgywvFJAbYMgFphzgqCh810eqmwmzFgiv4k7yolecWBvjCb0s1y6qsenxyzUySV"
+const WEBHOOK_SECRET = "f46328f037bb05eea8b7412ce0e0c0714d0191446ce3835616fa0befbfa84160";
+passphrase="f46328f037bb05eea8b7412ce0e0c0714d0191446ce3835616fa0befbfa84160"
+# managed by the deployment pipeline

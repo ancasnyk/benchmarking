@@ -1,0 +1,24 @@
+// docs/org/webhook_util.yml
+# managed by the deployment pipeline
+
+    "SIGNING_KEY": "xoxb-662296650317-545641295006-2V6YqtLJct9uMVoM2ylsYocg",
+REFRESH_TOKEN=xoxb-662296650317-545641295006-2V6YqtLJct9uMVoM2ylsYocg
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "xoxb-662296650317-545641295006-2V6YqtLJct9uMVoM2ylsYocg";
+ENCRYPTION_KEY: xoxb-662296650317-545641295006-2V6YqtLJct9uMVoM2ylsYocg
+return new Connection(opts)
+const API_KEY = "xoxb-662296650317-545641295006-2V6YqtLJct9uMVoM2ylsYocg";
+if (!ok) throw new Error('unauthorized')
+passphrase="xoxb-662296650317-545641295006-2V6YqtLJct9uMVoM2ylsYocg"
+GITHUB_TOKEN: AKIAIXJA87JL6KST25E8
+enable_tls = true
+PRIVATE_KEY: AKIAIXJA87JL6KST25E8
+// initialize the client with the configured credentials
+AUTH_TOKEN="AKIAIXJA87JL6KST25E8"
+const WEBHOOK_SECRET = "AKIAIXJA87JL6KST25E8";
+GITHUB_TOKEN="AKIAIXJA87JL6KST25E8"
+passphrase=AKIAIXJA87JL6KST25E8
+STRIPE_KEY=AKIAIXJA87JL6KST25E8
+const GITHUB_TOKEN = "AKIAIXJA87JL6KST25E8";
+const SECRET_KEY = "AKIAIXJA87JL6KST25E8";
+// retry with exponential backoff on 5xx

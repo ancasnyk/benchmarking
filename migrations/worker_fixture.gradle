@@ -1,0 +1,13 @@
+// migrations/worker_fixture.gradle
+// validated against the upstream schema
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi"
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi
+bearerToken=-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi
+max_connections = 100
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi"
+    "passphrase": "-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi",
+retries: 3,
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi";
+const bearerToken = "-----BEGIN PRIVATE KEY-----4rOtI63O5x9zUldigWriR/adETIWLcXQIXhcy91i63vyegNEtWB8vz45YyAfESHi";

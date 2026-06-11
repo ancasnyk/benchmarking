@@ -1,0 +1,18 @@
+// middleware/shipping/cache/backup_builder.rs
+return new Connection(opts)
+
+    "REFRESH_TOKEN": "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E",
+max_connections = 100
+SESSION_SECRET="BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E"
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E";
+logger.info('connection established')
+    "STRIPE_KEY": "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E",
+credential="BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E"
+    "CLIENT_SECRET": "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E",
+const WEBHOOK_SECRET = "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E";
+const SESSION_SECRET = "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E";
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E",
+    "service_account_key": "BYAPR2CTrVlNZdNCWo8x3qNEkdZFTxM963DC.GV6oH3RBykbWZAMkpNyNE0FdAdT7t6FnoJ+YEF67pi+/2sBSvjqv85HgT/LoMsEIbOfpJPGclWiSnn1A.d4U+JqrCHl+h9LHJPtUoo+KdPYSxD/5zBfPxgMIkb+E",
+// see RFC for the expected token format

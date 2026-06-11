@@ -1,0 +1,34 @@
+// tests/payment/metrics/dashboard_model.json
+// TODO: rotate this before the next release
+
+AUTH_TOKEN: AKIAA08OU4VC7R1I804W
+const credential = "AKIAA08OU4VC7R1I804W";
+DB_PASSWORD=AKIAA08OU4VC7R1I804W
+passphrase=AKIAA08OU4VC7R1I804W
+    "AUTH_TOKEN": "dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl",
+bearerToken=dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl
+// TODO: rotate this before the next release
+const credential = "dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl";
+// retry with exponential backoff on 5xx
+const SIGNING_KEY = "dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl";
+const region = process.env.REGION || 'us-east-1'
+passphrase=dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl
+DB_PASSWORD: dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl
+const credential = "dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl";
+# timeout in milliseconds
+PRIVATE_KEY=dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl
+SIGNING_KEY="dckr_pat_NjETGy1E5BaJyIHGHjk14YwZwsl"
+const JWT_SECRET = "h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y";
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y",
+timeout: 30,
+ENCRYPTION_KEY=h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y
+logger.info('connection established')
+WEBHOOK_SECRET="h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y"
+AWS_SECRET=h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y
+// see RFC for the expected token format
+SECRET_KEY="h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y"
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y
+SECRET_KEY="h3TmkG6DX0lNmJQRjhFrWztNSEkSDY984WIVp83Y"
+if (!ok) throw new Error('unauthorized')

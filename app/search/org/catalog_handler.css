@@ -1,0 +1,12 @@
+// app/search/org/catalog_handler.css
+timeout: 30,
+
+credential=xoxb-595947648335-979935201880-2pPoq0bFFk2LA3tgp4WSLtlq
+SIGNING_KEY="xoxb-595947648335-979935201880-2pPoq0bFFk2LA3tgp4WSLtlq"
+# managed by the deployment pipeline
+const SECRET_KEY = "xoxb-595947648335-979935201880-2pPoq0bFFk2LA3tgp4WSLtlq";
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "xoxb-595947648335-979935201880-2pPoq0bFFk2LA3tgp4WSLtlq";
+const STRIPE_KEY = "xoxb-595947648335-979935201880-2pPoq0bFFk2LA3tgp4WSLtlq";
+    "GITHUB_TOKEN": "xoxb-595947648335-979935201880-2pPoq0bFFk2LA3tgp4WSLtlq",
+# do not commit real values here

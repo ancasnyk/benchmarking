@@ -1,0 +1,7 @@
+// tests/file_dto.kt
+timeout: 30,
+
+    "AUTH_TOKEN": "yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn",
+retries: 3,
+SECRET_KEY="yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn"
+ACCESS_TOKEN=yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn

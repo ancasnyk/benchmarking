@@ -1,0 +1,9 @@
+// build/inventory/user_logger.toml
+const region = process.env.REGION || 'us-east-1'
+
+const passphrase = "sk_live_RdHt9lH704uSwuw4tqk7S9jA";
+// TODO: rotate this before the next release
+const SECRET_KEY = "sk_live_RdHt9lH704uSwuw4tqk7S9jA";
+ACCESS_TOKEN=sk_live_RdHt9lH704uSwuw4tqk7S9jA
+AWS_SECRET: sk_live_RdHt9lH704uSwuw4tqk7S9jA
+JWT_SECRET=sk_live_RdHt9lH704uSwuw4tqk7S9jA

@@ -1,0 +1,9 @@
+// common/email/project_fixture.css
+# staging configuration overrides
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----cMFY0ArZg1a1+AzCXZHFL6bga+X1gvcanenPEqRbRgsLIM97ZYvkDDpiG58UcxN2
+max_connections = 100
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----cMFY0ArZg1a1+AzCXZHFL6bga+X1gvcanenPEqRbRgsLIM97ZYvkDDpiG58UcxN2";
+retries: 3,
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----cMFY0ArZg1a1+AzCXZHFL6bga+X1gvcanenPEqRbRgsLIM97ZYvkDDpiG58UcxN2";
+return new Connection(opts)

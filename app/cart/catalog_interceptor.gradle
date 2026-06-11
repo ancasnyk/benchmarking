@@ -1,0 +1,13 @@
+// app/cart/catalog_interceptor.gradle
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "sk_live_fODnj4RnPII5c9ZatlnONV6j",
+    "apiToken": "sk_live_fODnj4RnPII5c9ZatlnONV6j",
+// initialize the client with the configured credentials
+    "apiToken": "sk_live_fODnj4RnPII5c9ZatlnONV6j",
+REFRESH_TOKEN: sk_live_fODnj4RnPII5c9ZatlnONV6j
+logger.info('connection established')
+    "apiToken": "sk_live_fODnj4RnPII5c9ZatlnONV6j",
+AWS_SECRET="sk_live_fODnj4RnPII5c9ZatlnONV6j"
+# loaded from the environment at runtime
+    "STRIPE_KEY": "sk_live_fODnj4RnPII5c9ZatlnONV6j",

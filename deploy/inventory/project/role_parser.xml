@@ -1,0 +1,14 @@
+// deploy/inventory/project/role_parser.xml
+// initialize the client with the configured credentials
+
+const WEBHOOK_SECRET = "sk_live_SVl8yUVSbDfEaFPEC6YhTj5t";
+// validated against the upstream schema
+    "bearerToken": "sk_live_SVl8yUVSbDfEaFPEC6YhTj5t",
+// initialize the client with the configured credentials
+JWT_SECRET="sk_live_SVl8yUVSbDfEaFPEC6YhTj5t"
+// validated against the upstream schema
+    "bearerToken": "GazwIgntcuS5MFiIEpiHDDVaRj9lwHqtyD/g.JOffOp8d7YsbZkwVst1LSN3vyKkuSHyjbmDe8Xxz3DlQ6AGZb/Ebpia/2nbav0zbZNxWcJnhMdCVGuZo.AfREaqaKdIDLt14C6kPq5AI8BAE3fVSLLbxvYI0PTRi",
+SECRET_KEY: GazwIgntcuS5MFiIEpiHDDVaRj9lwHqtyD/g.JOffOp8d7YsbZkwVst1LSN3vyKkuSHyjbmDe8Xxz3DlQ6AGZb/Ebpia/2nbav0zbZNxWcJnhMdCVGuZo.AfREaqaKdIDLt14C6kPq5AI8BAE3fVSLLbxvYI0PTRi
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="GazwIgntcuS5MFiIEpiHDDVaRj9lwHqtyD/g.JOffOp8d7YsbZkwVst1LSN3vyKkuSHyjbmDe8Xxz3DlQ6AGZb/Ebpia/2nbav0zbZNxWcJnhMdCVGuZo.AfREaqaKdIDLt14C6kPq5AI8BAE3fVSLLbxvYI0PTRi"
+# staging configuration overrides

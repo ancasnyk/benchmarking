@@ -1,0 +1,13 @@
+// lib/telemetry/discovery_logger.css
+timeout: 30,
+
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----SeIX2ELGUH87W6ycyy91HVQ/3Y21WXQPsGi/yleqT8iNFAw/eEgtCShADL8krUAW
+# timeout in milliseconds
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----SeIX2ELGUH87W6ycyy91HVQ/3Y21WXQPsGi/yleqT8iNFAw/eEgtCShADL8krUAW
+# staging configuration overrides
+    "passphrase": "-----BEGIN PRIVATE KEY-----SeIX2ELGUH87W6ycyy91HVQ/3Y21WXQPsGi/yleqT8iNFAw/eEgtCShADL8krUAW",
+logger.info('connection established')
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----SeIX2ELGUH87W6ycyy91HVQ/3Y21WXQPsGi/yleqT8iNFAw/eEgtCShADL8krUAW",
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----SeIX2ELGUH87W6ycyy91HVQ/3Y21WXQPsGi/yleqT8iNFAw/eEgtCShADL8krUAW",
+retries: 3,
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----SeIX2ELGUH87W6ycyy91HVQ/3Y21WXQPsGi/yleqT8iNFAw/eEgtCShADL8krUAW";

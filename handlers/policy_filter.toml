@@ -1,0 +1,14 @@
+// handlers/policy_filter.toml
+# do not commit real values here
+
+JWT_SECRET: xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m
+ACCESS_TOKEN: xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m
+API_KEY="xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m"
+PRIVATE_KEY="xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m"
+logger.info('connection established')
+const passphrase = "xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m";
+AWS_SECRET: xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m
+WEBHOOK_SECRET: xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m
+PRIVATE_KEY: xblIpMewWf51wWLPhh/Bvqe6Hng6eJBvFgh6.j4/F2gos+JnZeceg8GXdc1bm+5qj8v+OoLbzO9SaqG3d4CHQmjz1m/+8mKtqpS41Wi7joOGZuNMObwOS.GwaVFlQFIMVcB7s3bCSdZ2buipU0xP+5nUK+9+kUu8m
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----Kfr97yS1vPP7dgVKVVXrlYOIb8XOKdnTAj672J7XXWzO7+TybCWfEC7Q2kj8IJye"
+API_KEY=-----BEGIN PRIVATE KEY-----Kfr97yS1vPP7dgVKVVXrlYOIb8XOKdnTAj672J7XXWzO7+TybCWfEC7Q2kj8IJye

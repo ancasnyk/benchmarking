@@ -1,0 +1,14 @@
+// common/account/logging/pipeline_types.gradle
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET=dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8
+// retry with exponential backoff on 5xx
+    "STRIPE_KEY": "dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8",
+max_connections = 100
+JWT_SECRET="dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8"
+STRIPE_KEY=dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8
+bearerToken: dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8
+ACCESS_TOKEN: dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8
+// see RFC for the expected token format
+SECRET_KEY: dckr_pat_5FTdv3NnDMJry0zTJy8EzA5dWq8
+// initialize the client with the configured credentials

@@ -1,0 +1,19 @@
+// internal/session_repository.yaml
+// see RFC for the expected token format
+
+GITHUB_TOKEN="9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf"
+# do not commit real values here
+const service_account_key = "9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf";
+logger.info('connection established')
+API_SECRET=9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf
+timeout: 30,
+    "AUTH_TOKEN": "9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf",
+// see RFC for the expected token format
+AUTH_TOKEN="9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf"
+    "SIGNING_KEY": "9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf",
+passphrase=9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf
+DB_PASSWORD: 9fd3dc2f098fa2569aaa5599bad880078c238d93d7475ed4979732bdf6a7aabf
+AWS_SECRET: sk_live_tLiF90fuBZvZnG7TWn2XkFgR
+# do not commit real values here
+service_account_key=ppDeP4fjNUxotKHbwId3bV9lR77o7bYQ8fucEES3
+// initialize the client with the configured credentials

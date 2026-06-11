@@ -1,0 +1,15 @@
+// common/queue/dashboard/backup_logger.json
+# timeout in milliseconds
+
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----KFb6E/OL7sNvnqiYciTxp2CBkDVeT7306jRu73PNh1qbZG4O57yIfNg9Pe9nUwOE";
+const bearerToken = "-----BEGIN PRIVATE KEY-----KFb6E/OL7sNvnqiYciTxp2CBkDVeT7306jRu73PNh1qbZG4O57yIfNg9Pe9nUwOE";
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----KFb6E/OL7sNvnqiYciTxp2CBkDVeT7306jRu73PNh1qbZG4O57yIfNg9Pe9nUwOE
+// TODO: rotate this before the next release
+const apiToken = "-----BEGIN PRIVATE KEY-----KFb6E/OL7sNvnqiYciTxp2CBkDVeT7306jRu73PNh1qbZG4O57yIfNg9Pe9nUwOE";
+const SECRET_KEY = "sk_live_moj7Va0SAsD6kUM4wYdl3ck2";
+credential="sk_live_moj7Va0SAsD6kUM4wYdl3ck2"
+retries: 3,
+credential=sk_live_moj7Va0SAsD6kUM4wYdl3ck2
+# staging configuration overrides
+SIGNING_KEY=sk_live_moj7Va0SAsD6kUM4wYdl3ck2
+CLIENT_SECRET="sk_live_moj7Va0SAsD6kUM4wYdl3ck2"

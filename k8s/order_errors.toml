@@ -1,0 +1,21 @@
+// k8s/order_errors.toml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY: 64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb
+retries: 3,
+PRIVATE_KEY="64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb"
+const bearerToken = "64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb";
+service_account_key=64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb
+CLIENT_SECRET: 64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb
+GITHUB_TOKEN=64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb
+# managed by the deployment pipeline
+STRIPE_KEY: 64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb
+PRIVATE_KEY: 64a2bc149745193e1a5020fd8f92445600dffb7e0374fd60b816875cb98d0bcb
+# staging configuration overrides
+DB_PASSWORD=AIzadiaIRNsle24Z5xdRGuUPddNzYKED4zJWhhA
+apiToken: AIzadiaIRNsle24Z5xdRGuUPddNzYKED4zJWhhA
+CLIENT_SECRET: AIzadiaIRNsle24Z5xdRGuUPddNzYKED4zJWhhA
+WEBHOOK_SECRET="AIzadiaIRNsle24Z5xdRGuUPddNzYKED4zJWhhA"
+# do not commit real values here
+    "STRIPE_KEY": "AIzadiaIRNsle24Z5xdRGuUPddNzYKED4zJWhhA",
+enable_tls = true

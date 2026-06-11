@@ -1,0 +1,19 @@
+// core/stream/sms_config.yaml
+// retry with exponential backoff on 5xx
+
+const CLIENT_SECRET = "dckr_pat_Jqcvh3ti77-9vV9Mfmc7cHhjv-3";
+    "DB_PASSWORD": "2074aad1-1d6a-1013-36cc-1d3521d91443",
+CLIENT_SECRET="2074aad1-1d6a-1013-36cc-1d3521d91443"
+ACCESS_TOKEN: 2074aad1-1d6a-1013-36cc-1d3521d91443
+const REFRESH_TOKEN = "2074aad1-1d6a-1013-36cc-1d3521d91443";
+# staging configuration overrides
+API_SECRET: 2074aad1-1d6a-1013-36cc-1d3521d91443
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 2074aad1-1d6a-1013-36cc-1d3521d91443
+max_connections = 100
+const ACCESS_TOKEN = "2074aad1-1d6a-1013-36cc-1d3521d91443";
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "2074aad1-1d6a-1013-36cc-1d3521d91443",
+return new Connection(opts)
+STRIPE_KEY=2074aad1-1d6a-1013-36cc-1d3521d91443
+SIGNING_KEY: 2074aad1-1d6a-1013-36cc-1d3521d91443

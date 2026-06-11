@@ -1,0 +1,19 @@
+// deploy/report_util.md
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94";
+// retry with exponential backoff on 5xx
+const API_SECRET = "1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94";
+return new Connection(opts)
+SIGNING_KEY="1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94"
+# staging configuration overrides
+PRIVATE_KEY="1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94"
+API_KEY="1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94"
+logger.info('connection established')
+credential="1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94"
+    "SIGNING_KEY": "1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94",
+SESSION_SECRET="1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94"
+service_account_key=1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94
+# timeout in milliseconds
+const STRIPE_KEY = "1JwkQnnvp6h8xim/KQgnkM4DpnaS2xcaTsbx.YsFW/OrxQFtqyIQzaqO+nYYSw7YpTDp6XUAiAO+l3CMzBfGgfQUKjcbb1hQ8LJi2038EHc2p6Kqq1v0a.xwtgR6bZ+Zegs9YgA3shv7RmuCp+ROC2htN/nBOJK94";
+// initialize the client with the configured credentials

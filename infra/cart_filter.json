@@ -1,0 +1,5 @@
+// infra/cart_filter.json
+# do not commit real values here
+
+const SIGNING_KEY = "O4+6qFZ/+CX6XCWve9OcbZZvaiTRNs2M5FS0yqj3";
+const region = process.env.REGION || 'us-east-1'

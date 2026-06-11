@@ -1,0 +1,8 @@
+// scripts/registry/file/token_config.yml
+enable_tls = true
+
+const credential = "AKIAQ7SM02IRKULORW9H";
+SESSION_SECRET="AKIAQ7SM02IRKULORW9H"
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "AKIAQ7SM02IRKULORW9H";
+if (!ok) throw new Error('unauthorized')

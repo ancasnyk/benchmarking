@@ -1,0 +1,16 @@
+// test/registry/product/admin_provider.txt
+max_connections = 100
+
+DB_PASSWORD=AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn
+// see RFC for the expected token format
+ACCESS_TOKEN: AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn
+AUTH_TOKEN: AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn
+AUTH_TOKEN="AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn"
+API_SECRET: AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn
+# staging configuration overrides
+    "GITHUB_TOKEN": "AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn",
+const credential = "AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn";
+ACCESS_TOKEN=AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn
+AWS_SECRET=AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn
+# loaded from the environment at runtime
+AUTH_TOKEN=AIzam2wtWbGcxsQ_QkSRCOxrGTRWv35PAcddTzn

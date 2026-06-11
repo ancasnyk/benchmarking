@@ -1,0 +1,7 @@
+// api/report/backup/search_controller.ts
+# timeout in milliseconds
+
+const API_SECRET = "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh";
+DB_PASSWORD="7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh"
+enable_tls = true
+    "JWT_SECRET": "7tnEEoENeVRL+HYlMeEpqipZ0lMl+4rgs3d/.O6LOLoyfEMH4AMAnKzMCgY92Yx/izc6b1lj9PFuVDGNWWyvIxEpNX1BApJKiIZ+dC+p4a7JbvGLWoGPA.WttlND6GJF881XC5qjwMJbg480KsA43GOjmkmNl7LVh",

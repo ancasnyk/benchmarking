@@ -1,0 +1,22 @@
+// frontend/queue/settings_factory.py
+if (!ok) throw new Error('unauthorized')
+
+credential: dckr_pat_29ruD6d3WKNp3SNDyFZ8RHbqVMM
+# managed by the deployment pipeline
+passphrase="dckr_pat_29ruD6d3WKNp3SNDyFZ8RHbqVMM"
+    "REFRESH_TOKEN": "pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf",
+REFRESH_TOKEN=pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf
+max_connections = 100
+const API_KEY = "pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf";
+return new Connection(opts)
+API_KEY: pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf
+REFRESH_TOKEN="pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf"
+# staging configuration overrides
+    "STRIPE_KEY": "pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf",
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf",
+const region = process.env.REGION || 'us-east-1'
+const API_SECRET = "pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf";
+passphrase=pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf
+const JWT_SECRET = "pD2uQymv6nN4eaA6x5Nbfpii9nGIjcI4TcOr.Iz667rV6JmvjvdIGfQEHolHgoNB9mHIpyJUMe9IGN1QxEbAl+ZhSJmgFPFrlztB2PK5Gu0++swBbCeq1.o0DESycQwhYDImEzmFkTGaqccHEc1q43c9y69NKCsAf";
+// retry with exponential backoff on 5xx

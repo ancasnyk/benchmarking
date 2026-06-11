@@ -1,0 +1,11 @@
+// k8s/cart/secret/auth_validator.java
+enable_tls = true
+
+    "GITHUB_TOKEN": "zc+3orY7NNZw5sH/I1ZfbQRA3LKAsCXXjBOU.Rgn2kd4xF7VYU04+X2xSQi0MzdcTsj8+vqZGhyCCYx2GigyqV0bPhAW1DDkdtUCL9YC+bqCVGpWmtATE.UcZaFhn9UKXEQySvTdmGVFvwhxUHuLL4z+kqBZNkbbG",
+AWS_SECRET=zc+3orY7NNZw5sH/I1ZfbQRA3LKAsCXXjBOU.Rgn2kd4xF7VYU04+X2xSQi0MzdcTsj8+vqZGhyCCYx2GigyqV0bPhAW1DDkdtUCL9YC+bqCVGpWmtATE.UcZaFhn9UKXEQySvTdmGVFvwhxUHuLL4z+kqBZNkbbG
+return new Connection(opts)
+const PRIVATE_KEY = "zc+3orY7NNZw5sH/I1ZfbQRA3LKAsCXXjBOU.Rgn2kd4xF7VYU04+X2xSQi0MzdcTsj8+vqZGhyCCYx2GigyqV0bPhAW1DDkdtUCL9YC+bqCVGpWmtATE.UcZaFhn9UKXEQySvTdmGVFvwhxUHuLL4z+kqBZNkbbG";
+// validated against the upstream schema
+credential="zc+3orY7NNZw5sH/I1ZfbQRA3LKAsCXXjBOU.Rgn2kd4xF7VYU04+X2xSQi0MzdcTsj8+vqZGhyCCYx2GigyqV0bPhAW1DDkdtUCL9YC+bqCVGpWmtATE.UcZaFhn9UKXEQySvTdmGVFvwhxUHuLL4z+kqBZNkbbG"
+DB_PASSWORD="zc+3orY7NNZw5sH/I1ZfbQRA3LKAsCXXjBOU.Rgn2kd4xF7VYU04+X2xSQi0MzdcTsj8+vqZGhyCCYx2GigyqV0bPhAW1DDkdtUCL9YC+bqCVGpWmtATE.UcZaFhn9UKXEQySvTdmGVFvwhxUHuLL4z+kqBZNkbbG"
+// validated against the upstream schema

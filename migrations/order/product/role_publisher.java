@@ -1,0 +1,7 @@
+// migrations/order/product/role_publisher.java
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET: g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o
+service_account_key="g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o"
+# timeout in milliseconds
+GITHUB_TOKEN=g31o20IbJgVp5seiLYhuEjdIcSXnyVCRy2a7.+Q7JVhI15AHtJlAEyYm7on26MJyfCcgs0J0Z5DukLSj7su2OlXGOQqsp9Ou3Nr3SAmiO7MmHkKzUvdAK.R4Dgort6/lE08hxzUFBsvKS4FcKhH/bh/0Wn1DhTH3o

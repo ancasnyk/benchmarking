@@ -1,0 +1,14 @@
+// pkg/integration/proxy/profile_validator.rs
+# staging configuration overrides
+
+JWT_SECRET: YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh
+STRIPE_KEY: YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh
+enable_tls = true
+credential: YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh
+# timeout in milliseconds
+const bearerToken = "YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh";
+max_connections = 100
+ENCRYPTION_KEY: YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh
+ACCESS_TOKEN=YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh
+# managed by the deployment pipeline
+const SIGNING_KEY = "YD0RwRQT2qtHX5goY2VRonu2fwiK4PW5c8dRI4cKhjYjTbeohWTJ6FOEPDBXlbvh";

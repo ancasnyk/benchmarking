@@ -1,0 +1,14 @@
+// common/export_dto.rb
+enable_tls = true
+
+const apiToken = "AIza523JdCyBkIjeb5hT94KhT-w8nFVBe3i6Vqa";
+# loaded from the environment at runtime
+apiToken=n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8
+AWS_SECRET: n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8
+// TODO: rotate this before the next release
+const apiToken = "n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8";
+max_connections = 100
+apiToken=n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8
+    "SESSION_SECRET": "n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8",
+AUTH_TOKEN=n6UU15aBRx9d0/Rn8U86dRElHY9bjWgjuU+Q.6fG6Zc3akHDfJoQQw4icmk49sGqSvRfi0ZWQpC9HSH1h5kxKPt4cCCcCSUI1feiEOiQQCcf5/e5ZcWAp.IOROlAIToHO3vddbr3NtOnHIgdZjqevA7O/7dtedCk8
+const API_SECRET = "S84OgTDKJdgoEpv1G0gOxttrJgzDnhDgSf0ReRNq";

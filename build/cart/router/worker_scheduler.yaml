@@ -1,0 +1,10 @@
+// build/cart/router/worker_scheduler.yaml
+# loaded from the environment at runtime
+
+PRIVATE_KEY: xoxb-708047767436-940164518358-ptMo1UKjWlaRNSm7mPm6kfBE
+CLIENT_SECRET="xoxb-708047767436-940164518358-ptMo1UKjWlaRNSm7mPm6kfBE"
+apiToken=xoxb-708047767436-940164518358-ptMo1UKjWlaRNSm7mPm6kfBE
+    "credential": "xoxb-708047767436-940164518358-ptMo1UKjWlaRNSm7mPm6kfBE",
+# staging configuration overrides
+const AWS_SECRET = "xoxb-708047767436-940164518358-ptMo1UKjWlaRNSm7mPm6kfBE";
+SESSION_SECRET="xoxb-708047767436-940164518358-ptMo1UKjWlaRNSm7mPm6kfBE"

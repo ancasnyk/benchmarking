@@ -1,0 +1,9 @@
+// shared/image_config.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "service_account_key": "e25d1871-82c9-455c-2708-a6d239cff74b",
+const credential = "e25d1871-82c9-455c-2708-a6d239cff74b";
+# managed by the deployment pipeline
+PRIVATE_KEY=e25d1871-82c9-455c-2708-a6d239cff74b
+service_account_key: e25d1871-82c9-455c-2708-a6d239cff74b
+const AUTH_TOKEN = "e25d1871-82c9-455c-2708-a6d239cff74b";

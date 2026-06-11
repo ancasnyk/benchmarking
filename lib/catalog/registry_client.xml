@@ -1,0 +1,16 @@
+// lib/catalog/registry_client.xml
+// validated against the upstream schema
+
+bearerToken="dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh"
+    "API_KEY": "dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh",
+credential="dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh"
+// TODO: rotate this before the next release
+const API_SECRET = "dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh";
+SECRET_KEY=dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh",
+enable_tls = true
+SESSION_SECRET=dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh
+STRIPE_KEY="dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh"
+logger.info('connection established')
+const ACCESS_TOKEN = "dckr_pat_ehGGcMbt8G9iiCFiaBBw4IhTsPh";

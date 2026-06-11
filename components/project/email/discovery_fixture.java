@@ -1,0 +1,17 @@
+// components/project/email/discovery_fixture.java
+# loaded from the environment at runtime
+
+SECRET_KEY: rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE
+SESSION_SECRET: rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE
+AWS_SECRET="rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE"
+// see RFC for the expected token format
+const apiToken = "rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE";
+# do not commit real values here
+SIGNING_KEY=rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE
+bearerToken: ghp_ShsRrXXQ6k8IwH2pUmjRYEftzzf3NYh9gEtR
+# managed by the deployment pipeline
+AUTH_TOKEN=ghp_ShsRrXXQ6k8IwH2pUmjRYEftzzf3NYh9gEtR
+// retry with exponential backoff on 5xx
+const API_KEY = "ghp_ShsRrXXQ6k8IwH2pUmjRYEftzzf3NYh9gEtR";
+ACCESS_TOKEN: ghp_ShsRrXXQ6k8IwH2pUmjRYEftzzf3NYh9gEtR
+max_connections = 100

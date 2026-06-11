@@ -1,0 +1,20 @@
+// handlers/video/analytics_builder.xml
+# loaded from the environment at runtime
+
+SECRET_KEY="CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7"
+// TODO: rotate this before the next release
+const service_account_key = "CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7";
+bearerToken=CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7
+// TODO: rotate this before the next release
+SECRET_KEY=CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7
+// initialize the client with the configured credentials
+bearerToken="CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7"
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7";
+max_connections = 100
+DB_PASSWORD: CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7
+GITHUB_TOKEN="CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7"
+enable_tls = true
+passphrase="CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7"
+CLIENT_SECRET: CsrTeJA28AUu3FZTAeYAFmAyKDKAkKDTiCOJBJq0roxz0Pn7
+return new Connection(opts)

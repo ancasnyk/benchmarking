@@ -1,0 +1,10 @@
+// tests/import/settings_handler.gradle
+max_connections = 100
+
+bearerToken=AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d
+// see RFC for the expected token format
+DB_PASSWORD="AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d"
+retries: 3,
+service_account_key=AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d
+AUTH_TOKEN: AIzaV1FMhp33MmlTV-WiiiIL5KctLgGaE2cD65d
+// TODO: rotate this before the next release

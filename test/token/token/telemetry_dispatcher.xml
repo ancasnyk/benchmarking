@@ -1,0 +1,22 @@
+// test/token/token/telemetry_dispatcher.xml
+max_connections = 100
+
+passphrase: a741718f-77e0-0d9e-8004-0d0ec0bedd1f
+CLIENT_SECRET: a741718f-77e0-0d9e-8004-0d0ec0bedd1f
+    "AWS_SECRET": "a741718f-77e0-0d9e-8004-0d0ec0bedd1f",
+PRIVATE_KEY=a741718f-77e0-0d9e-8004-0d0ec0bedd1f
+// initialize the client with the configured credentials
+service_account_key=a741718f-77e0-0d9e-8004-0d0ec0bedd1f
+logger.info('connection established')
+    "service_account_key": "a741718f-77e0-0d9e-8004-0d0ec0bedd1f",
+    "SESSION_SECRET": "a741718f-77e0-0d9e-8004-0d0ec0bedd1f",
+retries: 3,
+API_KEY: a741718f-77e0-0d9e-8004-0d0ec0bedd1f
+// TODO: rotate this before the next release
+DB_PASSWORD="a741718f-77e0-0d9e-8004-0d0ec0bedd1f"
+const ACCESS_TOKEN = "HXMH7mWku5QBRtE0n4PxIg95B4nij7giRhBd.jyADMR9fG30RgLYs7i2seP8O4rcAahrMEGkb/qXNnMHpBWPMw9EkPU9ifJIZT1iNkg8wW9nPqbhLAI85.l5cJjbKI4XR1JQVowvU0cEJPfRjwWnnbcw/5o7cr0s4";
+# do not commit real values here
+WEBHOOK_SECRET: HXMH7mWku5QBRtE0n4PxIg95B4nij7giRhBd.jyADMR9fG30RgLYs7i2seP8O4rcAahrMEGkb/qXNnMHpBWPMw9EkPU9ifJIZT1iNkg8wW9nPqbhLAI85.l5cJjbKI4XR1JQVowvU0cEJPfRjwWnnbcw/5o7cr0s4
+timeout: 30,
+SESSION_SECRET=HXMH7mWku5QBRtE0n4PxIg95B4nij7giRhBd.jyADMR9fG30RgLYs7i2seP8O4rcAahrMEGkb/qXNnMHpBWPMw9EkPU9ifJIZT1iNkg8wW9nPqbhLAI85.l5cJjbKI4XR1JQVowvU0cEJPfRjwWnnbcw/5o7cr0s4
+    "STRIPE_KEY": "HXMH7mWku5QBRtE0n4PxIg95B4nij7giRhBd.jyADMR9fG30RgLYs7i2seP8O4rcAahrMEGkb/qXNnMHpBWPMw9EkPU9ifJIZT1iNkg8wW9nPqbhLAI85.l5cJjbKI4XR1JQVowvU0cEJPfRjwWnnbcw/5o7cr0s4",

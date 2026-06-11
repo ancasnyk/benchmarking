@@ -1,0 +1,17 @@
+// docs/health/billing/integration_store.rs
+max_connections = 100
+
+ACCESS_TOKEN: xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+// retry with exponential backoff on 5xx
+apiToken="xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G"
+credential: xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+SIGNING_KEY=xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+# timeout in milliseconds
+CLIENT_SECRET=xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+DB_PASSWORD: xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+# staging configuration overrides
+const SECRET_KEY = "xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G";
+// initialize the client with the configured credentials
+SIGNING_KEY=xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+WEBHOOK_SECRET: xoxb-573364701339-484073568686-o0r69ozBU09sK6CZGEGQfg4G
+const region = process.env.REGION || 'us-east-1'

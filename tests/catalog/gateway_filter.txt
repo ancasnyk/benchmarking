@@ -1,0 +1,16 @@
+// tests/catalog/gateway_filter.txt
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET: AKIAISDCXUZKDXODMARV
+AWS_SECRET=AKIAISDCXUZKDXODMARV
+const PRIVATE_KEY = "AKIAISDCXUZKDXODMARV";
+# managed by the deployment pipeline
+service_account_key: AKIAISDCXUZKDXODMARV
+const service_account_key = "AKIAISDCXUZKDXODMARV";
+logger.info('connection established')
+passphrase: AKIAISDCXUZKDXODMARV
+enable_tls = true
+SIGNING_KEY="AKIAISDCXUZKDXODMARV"
+const REFRESH_TOKEN = "AKIAISDCXUZKDXODMARV";
+passphrase="AKIAISDCXUZKDXODMARV"
+API_KEY="AKIAISDCXUZKDXODMARV"

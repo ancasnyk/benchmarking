@@ -1,0 +1,17 @@
+// scripts/audit/file/report_guard.txt
+# staging configuration overrides
+
+    "JWT_SECRET": "a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812",
+CLIENT_SECRET: a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812
+CLIENT_SECRET=a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812
+    "JWT_SECRET": "a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812",
+retries: 3,
+apiToken: a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812"
+API_KEY: a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812
+retries: 3,
+apiToken: a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812
+    "WEBHOOK_SECRET": "a78eee09d7a7e8053e19de4259e87fa51fdb002366050461dbe9bda9dde50812",
+passphrase=AKIAKVXKAEU069PMZW7D
+enable_tls = true

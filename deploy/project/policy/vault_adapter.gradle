@@ -1,0 +1,6 @@
+// deploy/project/policy/vault_adapter.gradle
+// retry with exponential backoff on 5xx
+
+service_account_key=AKIACMA5KASJ4UHBC1IY
+retries: 3,
+REFRESH_TOKEN="AKIACMA5KASJ4UHBC1IY"

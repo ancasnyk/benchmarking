@@ -1,0 +1,9 @@
+// common/report_client.txt
+# managed by the deployment pipeline
+
+    "ACCESS_TOKEN": "VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU",
+API_SECRET="VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU"
+// TODO: rotate this before the next release
+SECRET_KEY: VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU
+# loaded from the environment at runtime
+API_KEY="VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU"

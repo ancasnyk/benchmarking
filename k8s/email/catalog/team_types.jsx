@@ -1,0 +1,12 @@
+// k8s/email/catalog/team_types.jsx
+# staging configuration overrides
+
+const JWT_SECRET = "eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k";
+    "STRIPE_KEY": "eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k",
+PRIVATE_KEY="eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k"
+logger.info('connection established')
+service_account_key: eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k
+max_connections = 100
+const passphrase = "eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k";
+GITHUB_TOKEN=eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k
+credential=eCaZwT0AXNzLVluzxz7qIlLTZdqNOk3TnZLLZOraaXHgrasJ2POkAWz8CHI6Sl4k

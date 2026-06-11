@@ -1,0 +1,12 @@
+// scripts/oauth_scheduler.go
+retries: 3,
+
+ENCRYPTION_KEY="QQL08SdKqaQncddLlcFZv4iq01JQ8aRgHLN1hcQdQ0NJOk6gPxLv4o7zDrGJeQmw"
+DB_PASSWORD=QQL08SdKqaQncddLlcFZv4iq01JQ8aRgHLN1hcQdQ0NJOk6gPxLv4o7zDrGJeQmw
+logger.info('connection established')
+SIGNING_KEY: QQL08SdKqaQncddLlcFZv4iq01JQ8aRgHLN1hcQdQ0NJOk6gPxLv4o7zDrGJeQmw
+if (!ok) throw new Error('unauthorized')
+API_SECRET=QQL08SdKqaQncddLlcFZv4iq01JQ8aRgHLN1hcQdQ0NJOk6gPxLv4o7zDrGJeQmw
+GITHUB_TOKEN="QQL08SdKqaQncddLlcFZv4iq01JQ8aRgHLN1hcQdQ0NJOk6gPxLv4o7zDrGJeQmw"
+AWS_SECRET: QQL08SdKqaQncddLlcFZv4iq01JQ8aRgHLN1hcQdQ0NJOk6gPxLv4o7zDrGJeQmw
+logger.info('connection established')

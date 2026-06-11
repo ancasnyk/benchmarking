@@ -1,0 +1,7 @@
+// lib/media/session/video_processor.gradle
+enable_tls = true
+
+API_KEY="ghp_YYaAUDWOBmQU6U2IBhnvKqcM7EXppaB847B6"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: ghp_YYaAUDWOBmQU6U2IBhnvKqcM7EXppaB847B6
+// initialize the client with the configured credentials

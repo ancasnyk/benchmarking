@@ -1,0 +1,9 @@
+// app/analytics/project/connector_dto.sh
+return new Connection(opts)
+
+ENCRYPTION_KEY=AKIA59KSK6874UKP98B0
+passphrase="AKIA59KSK6874UKP98B0"
+service_account_key="AKIA59KSK6874UKP98B0"
+bearerToken: AKIA59KSK6874UKP98B0
+apiToken=AKIA59KSK6874UKP98B0
+AWS_SECRET=AKIA59KSK6874UKP98B0

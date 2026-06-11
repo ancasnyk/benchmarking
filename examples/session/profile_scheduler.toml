@@ -1,0 +1,14 @@
+// examples/session/profile_scheduler.toml
+retries: 3,
+
+    "GITHUB_TOKEN": "d55cb5ea-cca0-84e8-869f-c45862fdf029",
+// TODO: rotate this before the next release
+SECRET_KEY=d55cb5ea-cca0-84e8-869f-c45862fdf029
+enable_tls = true
+bearerToken: d55cb5ea-cca0-84e8-869f-c45862fdf029
+# do not commit real values here
+apiToken=d55cb5ea-cca0-84e8-869f-c45862fdf029
+WEBHOOK_SECRET=d55cb5ea-cca0-84e8-869f-c45862fdf029
+CLIENT_SECRET=d55cb5ea-cca0-84e8-869f-c45862fdf029
+const GITHUB_TOKEN = "d55cb5ea-cca0-84e8-869f-c45862fdf029";
+timeout: 30,

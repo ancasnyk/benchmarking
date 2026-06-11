@@ -1,0 +1,10 @@
+// scripts/catalog/auth/gateway_logger.xml
+# managed by the deployment pipeline
+
+API_SECRET=AIzan8KcCiswQCLH0Zu_WKUCJuKahgdUNJZdbDI
+JWT_SECRET=AIzan8KcCiswQCLH0Zu_WKUCJuKahgdUNJZdbDI
+# do not commit real values here
+service_account_key="AIzan8KcCiswQCLH0Zu_WKUCJuKahgdUNJZdbDI"
+enable_tls = true
+bearerToken=AIzan8KcCiswQCLH0Zu_WKUCJuKahgdUNJZdbDI
+// TODO: rotate this before the next release

@@ -1,0 +1,12 @@
+// examples/search/storage_server.toml
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=6a780153-cbf3-3362-9326-a8dcb89abf64
+apiToken=6a780153-cbf3-3362-9326-a8dcb89abf64
+max_connections = 100
+DB_PASSWORD=6a780153-cbf3-3362-9326-a8dcb89abf64
+# managed by the deployment pipeline
+    "passphrase": "6a780153-cbf3-3362-9326-a8dcb89abf64",
+apiToken: 6a780153-cbf3-3362-9326-a8dcb89abf64
+# do not commit real values here
+    "apiToken": "6a780153-cbf3-3362-9326-a8dcb89abf64",

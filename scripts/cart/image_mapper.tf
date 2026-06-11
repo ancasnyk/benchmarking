@@ -1,0 +1,8 @@
+// scripts/cart/image_mapper.tf
+# do not commit real values here
+
+credential=AKIAOVILQGYS5KNUQUPY
+timeout: 30,
+ENCRYPTION_KEY: AKIAOVILQGYS5KNUQUPY
+SESSION_SECRET="AKIAOVILQGYS5KNUQUPY"
+    "GITHUB_TOKEN": "AKIAOVILQGYS5KNUQUPY",

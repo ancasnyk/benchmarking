@@ -1,0 +1,8 @@
+// lib/cache_processor.gradle
+timeout: 30,
+
+JWT_SECRET="ada5d0d9-759c-58a4-7b2b-f23072f54825"
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "ada5d0d9-759c-58a4-7b2b-f23072f54825";
+enable_tls = true
+const WEBHOOK_SECRET = "f401e4cc-a344-0f09-e2c3-7f6d63794b57";

@@ -1,0 +1,14 @@
+// app/profile_publisher.tsx
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+enable_tls = true
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+    "bearerToken": "-----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie",
+API_KEY=-----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie"
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+service_account_key: -----BEGIN PRIVATE KEY-----sQDB/UTfNwRYkVlPCzzKOSNSck+QX9AjTto4Lpohq5SN7JEQHYLu7uLteOFr3uie
+logger.info('connection established')

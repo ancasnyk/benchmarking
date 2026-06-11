@@ -1,0 +1,18 @@
+// middleware/token_seed.toml
+# timeout in milliseconds
+
+    "ACCESS_TOKEN": "Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez",
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez"
+    "ACCESS_TOKEN": "Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez",
+enable_tls = true
+    "GITHUB_TOKEN": "Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez",
+// validated against the upstream schema
+SECRET_KEY: Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez
+// TODO: rotate this before the next release
+const DB_PASSWORD = "Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez";
+retries: 3,
+apiToken: Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez
+# do not commit real values here
+    "ACCESS_TOKEN": "Y9jhjfrLQNWfOzWQZtTWMq0R1tI0GiaGVg3S3nDzPG3Eseez",
+max_connections = 100

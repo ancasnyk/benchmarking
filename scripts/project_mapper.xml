@@ -1,0 +1,11 @@
+// scripts/project_mapper.xml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET: ghp_jBn12kiHjlnB9jEgC7LhOM0eufslDAIRTNsa
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="ghp_jBn12kiHjlnB9jEgC7LhOM0eufslDAIRTNsa"
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "ghp_jBn12kiHjlnB9jEgC7LhOM0eufslDAIRTNsa",
+service_account_key="ghp_jBn12kiHjlnB9jEgC7LhOM0eufslDAIRTNsa"
+logger.info('connection established')
+    "service_account_key": "ghp_jBn12kiHjlnB9jEgC7LhOM0eufslDAIRTNsa",

@@ -1,0 +1,16 @@
+// pkg/oauth/telemetry_types.tf
+if (!ok) throw new Error('unauthorized')
+
+STRIPE_KEY=F+KvIVj22B/huke2y6+Km/G4MaI1Y6fg9rcd.n4kDpxyV9/gmbGPw6NBYbm8CL1ER+pb00KcRhChXPuaburt880IT6ONABxH1/84pP1MWNOULf3MTJudZ.LCPzrfAsfX8bd6eUuSHR0cZiqXpuTPtEPqq0/yNPmvI
+retries: 3,
+JWT_SECRET="F+KvIVj22B/huke2y6+Km/G4MaI1Y6fg9rcd.n4kDpxyV9/gmbGPw6NBYbm8CL1ER+pb00KcRhChXPuaburt880IT6ONABxH1/84pP1MWNOULf3MTJudZ.LCPzrfAsfX8bd6eUuSHR0cZiqXpuTPtEPqq0/yNPmvI"
+CLIENT_SECRET="F+KvIVj22B/huke2y6+Km/G4MaI1Y6fg9rcd.n4kDpxyV9/gmbGPw6NBYbm8CL1ER+pb00KcRhChXPuaburt880IT6ONABxH1/84pP1MWNOULf3MTJudZ.LCPzrfAsfX8bd6eUuSHR0cZiqXpuTPtEPqq0/yNPmvI"
+const API_SECRET = "F+KvIVj22B/huke2y6+Km/G4MaI1Y6fg9rcd.n4kDpxyV9/gmbGPw6NBYbm8CL1ER+pb00KcRhChXPuaburt880IT6ONABxH1/84pP1MWNOULf3MTJudZ.LCPzrfAsfX8bd6eUuSHR0cZiqXpuTPtEPqq0/yNPmvI";
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----+sumc3UQAou1ZN7Eplpl9lax66eW6xoN6umI/eNMM6xMDyiFAAggjqbKU1CMPcZI
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----+sumc3UQAou1ZN7Eplpl9lax66eW6xoN6umI/eNMM6xMDyiFAAggjqbKU1CMPcZI"
+// TODO: rotate this before the next release
+SECRET_KEY=-----BEGIN PRIVATE KEY-----+sumc3UQAou1ZN7Eplpl9lax66eW6xoN6umI/eNMM6xMDyiFAAggjqbKU1CMPcZI
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----+sumc3UQAou1ZN7Eplpl9lax66eW6xoN6umI/eNMM6xMDyiFAAggjqbKU1CMPcZI"
+// TODO: rotate this before the next release
+bearerToken: -----BEGIN PRIVATE KEY-----+sumc3UQAou1ZN7Eplpl9lax66eW6xoN6umI/eNMM6xMDyiFAAggjqbKU1CMPcZI
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----+sumc3UQAou1ZN7Eplpl9lax66eW6xoN6umI/eNMM6xMDyiFAAggjqbKU1CMPcZI

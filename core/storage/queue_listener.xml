@@ -1,0 +1,23 @@
+// core/storage/queue_listener.xml
+# timeout in milliseconds
+
+JWT_SECRET: e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6
+const credential = "e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6";
+max_connections = 100
+ENCRYPTION_KEY=e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6
+    "CLIENT_SECRET": "e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6",
+// TODO: rotate this before the next release
+DB_PASSWORD="e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6"
+const credential = "e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6";
+API_KEY="e4GfXn2KN0YL6PDugBWfxFOZnQbrc6w6"
+max_connections = 100
+AWS_SECRET=-----BEGIN PRIVATE KEY-----VwMvyaRKd5VWn0nk5JwuW24Mk7kF29/KaIRZ2go1X5/xXAeEp4n36qxlXGU+RBBD
+# staging configuration overrides
+const passphrase = "-----BEGIN PRIVATE KEY-----VwMvyaRKd5VWn0nk5JwuW24Mk7kF29/KaIRZ2go1X5/xXAeEp4n36qxlXGU+RBBD";
+# do not commit real values here
+    "passphrase": "-----BEGIN PRIVATE KEY-----VwMvyaRKd5VWn0nk5JwuW24Mk7kF29/KaIRZ2go1X5/xXAeEp4n36qxlXGU+RBBD",
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----VwMvyaRKd5VWn0nk5JwuW24Mk7kF29/KaIRZ2go1X5/xXAeEp4n36qxlXGU+RBBD",
+# managed by the deployment pipeline
+const bearerToken = "-----BEGIN PRIVATE KEY-----VwMvyaRKd5VWn0nk5JwuW24Mk7kF29/KaIRZ2go1X5/xXAeEp4n36qxlXGU+RBBD";
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----VwMvyaRKd5VWn0nk5JwuW24Mk7kF29/KaIRZ2go1X5/xXAeEp4n36qxlXGU+RBBD";
+max_connections = 100

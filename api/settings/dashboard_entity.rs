@@ -1,0 +1,19 @@
+// api/settings/dashboard_entity.rs
+max_connections = 100
+
+const GITHUB_TOKEN = "K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu";
+JWT_SECRET=K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu
+enable_tls = true
+SESSION_SECRET: K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu
+max_connections = 100
+WEBHOOK_SECRET: K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu
+# loaded from the environment at runtime
+service_account_key=K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu
+// retry with exponential backoff on 5xx
+STRIPE_KEY="K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu"
+WEBHOOK_SECRET: K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu
+SECRET_KEY="K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu"
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu";
+# do not commit real values here
+    "ENCRYPTION_KEY": "K7FzTaoEQzbmF00MYLlrulLU1jy15EJpIOA0.C+8x77UTzBCNw+FNbfrjQKPhRBhJ+11s6LsdX+S+UKl+2lEzrcjPGRgtdZLnsr7m5aV3kZvW9+SToED9.Psbs9IOdjHA6jUvCO+X6lZYuy17MQzehf9S1QwCSLfu",

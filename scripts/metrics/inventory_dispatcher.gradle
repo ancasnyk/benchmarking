@@ -1,0 +1,8 @@
+// scripts/metrics/inventory_dispatcher.gradle
+if (!ok) throw new Error('unauthorized')
+
+passphrase="xoxb-289090735927-100477629200-z6WICCxTlj9Zb5pt7qFY5jaT"
+// TODO: rotate this before the next release
+const bearerToken = "xoxb-289090735927-100477629200-z6WICCxTlj9Zb5pt7qFY5jaT";
+enable_tls = true
+JWT_SECRET="xoxb-289090735927-100477629200-z6WICCxTlj9Zb5pt7qFY5jaT"

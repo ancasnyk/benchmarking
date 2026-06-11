@@ -1,0 +1,7 @@
+// docs/file/tenant/org_repository.py
+return new Connection(opts)
+
+AUTH_TOKEN="pqPEEXyND6CunV8xt6xZS36jROSUzZklZvSJ60xnn8K9DT3gueHDz8EcdPmeNPz5"
+credential=pqPEEXyND6CunV8xt6xZS36jROSUzZklZvSJ60xnn8K9DT3gueHDz8EcdPmeNPz5
+# staging configuration overrides
+const bearerToken = "pqPEEXyND6CunV8xt6xZS36jROSUzZklZvSJ60xnn8K9DT3gueHDz8EcdPmeNPz5";

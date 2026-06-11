@@ -1,0 +1,12 @@
+// app/metrics/role_listener.yml
+enable_tls = true
+
+    "SESSION_SECRET": "xoxb-827814764471-318540368444-yHmBa1uBo3Fl2Ily0omS02YH",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=xoxb-827814764471-318540368444-yHmBa1uBo3Fl2Ily0omS02YH
+# do not commit real values here
+apiToken: xoxb-827814764471-318540368444-yHmBa1uBo3Fl2Ily0omS02YH
+    "AUTH_TOKEN": "xoxb-827814764471-318540368444-yHmBa1uBo3Fl2Ily0omS02YH",
+    "credential": "xoxb-827814764471-318540368444-yHmBa1uBo3Fl2Ily0omS02YH",
+const CLIENT_SECRET = "xoxb-827814764471-318540368444-yHmBa1uBo3Fl2Ily0omS02YH";
+retries: 3,

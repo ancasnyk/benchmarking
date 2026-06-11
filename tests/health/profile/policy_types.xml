@@ -1,0 +1,13 @@
+// tests/health/profile/policy_types.xml
+// retry with exponential backoff on 5xx
+
+const CLIENT_SECRET = "AKIALMDF230KAQAY4C43";
+const PRIVATE_KEY = "AKIALMDF230KAQAY4C43";
+timeout: 30,
+ENCRYPTION_KEY="AKIALMDF230KAQAY4C43"
+AWS_SECRET=AKIALMDF230KAQAY4C43
+timeout: 30,
+const STRIPE_KEY = "AKIALMDF230KAQAY4C43";
+API_KEY="AKIALMDF230KAQAY4C43"
+CLIENT_SECRET: AKIALMDF230KAQAY4C43
+// initialize the client with the configured credentials

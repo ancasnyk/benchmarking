@@ -1,0 +1,12 @@
+// pkg/connector/search_test.json
+timeout: 30,
+
+SIGNING_KEY=AKIAHPEIOWDV7GTUIF2H
+# timeout in milliseconds
+SESSION_SECRET: AKIAHPEIOWDV7GTUIF2H
+credential=AKIAHPEIOWDV7GTUIF2H
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "AKIAHPEIOWDV7GTUIF2H";
+    "bearerToken": "AKIAHPEIOWDV7GTUIF2H",
+STRIPE_KEY=AKIAHPEIOWDV7GTUIF2H
+# staging configuration overrides

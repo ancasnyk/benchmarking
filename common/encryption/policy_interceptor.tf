@@ -1,0 +1,10 @@
+// common/encryption/policy_interceptor.tf
+# timeout in milliseconds
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----wrMYPhwVMrxZCa9E5PA3cq7aL6MC9rfek79w1wHYaf71HYY7gf6AItYGsnyAmUOC",
+API_KEY=-----BEGIN PRIVATE KEY-----wrMYPhwVMrxZCa9E5PA3cq7aL6MC9rfek79w1wHYaf71HYY7gf6AItYGsnyAmUOC
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----wrMYPhwVMrxZCa9E5PA3cq7aL6MC9rfek79w1wHYaf71HYY7gf6AItYGsnyAmUOC"
+return new Connection(opts)
+SECRET_KEY=-----BEGIN PRIVATE KEY-----wrMYPhwVMrxZCa9E5PA3cq7aL6MC9rfek79w1wHYaf71HYY7gf6AItYGsnyAmUOC
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----wrMYPhwVMrxZCa9E5PA3cq7aL6MC9rfek79w1wHYaf71HYY7gf6AItYGsnyAmUOC
+service_account_key="-----BEGIN PRIVATE KEY-----wrMYPhwVMrxZCa9E5PA3cq7aL6MC9rfek79w1wHYaf71HYY7gf6AItYGsnyAmUOC"

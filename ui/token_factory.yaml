@@ -1,0 +1,18 @@
+// ui/token_factory.yaml
+# staging configuration overrides
+
+    "service_account_key": "Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ",
+API_KEY=Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ
+const apiToken = "Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET="Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ"
+ENCRYPTION_KEY: Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ
+retries: 3,
+GITHUB_TOKEN="Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ"
+const passphrase = "Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ";
+// initialize the client with the configured credentials
+passphrase="Ny2rFSnByjxMiT5Jq4mmGu209sMs95BhXQxYSdsQ"
+# loaded from the environment at runtime
+DB_PASSWORD="sk_live_9263wHQvw3mbwiD536b46mwX"
+STRIPE_KEY=sk_live_9263wHQvw3mbwiD536b46mwX
+AWS_SECRET=sk_live_9263wHQvw3mbwiD536b46mwX

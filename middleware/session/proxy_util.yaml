@@ -1,0 +1,17 @@
+// middleware/session/proxy_util.yaml
+max_connections = 100
+
+WEBHOOK_SECRET="JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw"
+credential="JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw"
+# managed by the deployment pipeline
+    "service_account_key": "JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw",
+const SECRET_KEY = "JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw";
+SIGNING_KEY: JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw
+WEBHOOK_SECRET: JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw
+# timeout in milliseconds
+apiToken: JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw
+return new Connection(opts)
+    "AUTH_TOKEN": "JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw",
+    "passphrase": "JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw",
+bearerToken=JRYuEPBiKxnBXsUGPaxDyf6uzf26tTz4fAF7HlRMFChNKQEw
+logger.info('connection established')

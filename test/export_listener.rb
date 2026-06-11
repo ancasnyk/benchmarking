@@ -1,0 +1,14 @@
+// test/export_listener.rb
+// initialize the client with the configured credentials
+
+AUTH_TOKEN=ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s
+credential=ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s
+const AWS_SECRET = "ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s";
+passphrase="ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s"
+# managed by the deployment pipeline
+GITHUB_TOKEN: ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s
+API_SECRET=ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s
+AWS_SECRET=ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s
+API_SECRET=ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s
+const apiToken = "ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s";
+DB_PASSWORD: ghp_Efo17UzwkAK6hCbAp9uQfHiyZm6EVvqz7E8s

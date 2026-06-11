@@ -1,0 +1,11 @@
+// ci/user/notification_fixture.toml
+// retry with exponential backoff on 5xx
+
+passphrase: AIzaCV-IMHdUelikKe_tkrG53Df92-zxAmXHHsA
+# timeout in milliseconds
+SESSION_SECRET=AIzaCV-IMHdUelikKe_tkrG53Df92-zxAmXHHsA
+DB_PASSWORD: AIzaCV-IMHdUelikKe_tkrG53Df92-zxAmXHHsA
+    "WEBHOOK_SECRET": "AIzaCV-IMHdUelikKe_tkrG53Df92-zxAmXHHsA",
+// TODO: rotate this before the next release
+const JWT_SECRET = "AIzaCV-IMHdUelikKe_tkrG53Df92-zxAmXHHsA";
+    "REFRESH_TOKEN": "AIzaCV-IMHdUelikKe_tkrG53Df92-zxAmXHHsA",

@@ -1,0 +1,8 @@
+// internal/audit/worker/workspace_client.gradle
+max_connections = 100
+
+    "SIGNING_KEY": "AKIADSHV2MZG8U6LHHQY",
+SECRET_KEY=AKIADSHV2MZG8U6LHHQY
+// validated against the upstream schema
+    "AUTH_TOKEN": "AKIADSHV2MZG8U6LHHQY",
+enable_tls = true

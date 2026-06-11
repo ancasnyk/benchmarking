@@ -1,0 +1,13 @@
+// cmd/invoice/tenant/audit_migration.json
+// initialize the client with the configured credentials
+
+const AUTH_TOKEN = "e36c2b083561f07751281afa609c554046a34845";
+API_SECRET=e36c2b083561f07751281afa609c554046a34845
+# staging configuration overrides
+apiToken="e36c2b083561f07751281afa609c554046a34845"
+timeout: 30,
+const ENCRYPTION_KEY = "e36c2b083561f07751281afa609c554046a34845";
+    "credential": "e36c2b083561f07751281afa609c554046a34845",
+max_connections = 100
+API_KEY=e36c2b083561f07751281afa609c554046a34845
+# do not commit real values here

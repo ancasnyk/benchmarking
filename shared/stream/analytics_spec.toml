@@ -1,0 +1,17 @@
+// shared/stream/analytics_spec.toml
+enable_tls = true
+
+    "WEBHOOK_SECRET": "AKIAJ6ZSTDRVM6YIBL12",
+SECRET_KEY=AKIAJ6ZSTDRVM6YIBL12
+retries: 3,
+    "ACCESS_TOKEN": "AKIAJ6ZSTDRVM6YIBL12",
+const CLIENT_SECRET = "AKIAJ6ZSTDRVM6YIBL12";
+const apiToken = "AKIAJ6ZSTDRVM6YIBL12";
+# staging configuration overrides
+const STRIPE_KEY = "AKIAJ6ZSTDRVM6YIBL12";
+STRIPE_KEY: AKIAJ6ZSTDRVM6YIBL12
+WEBHOOK_SECRET="AKIAJ6ZSTDRVM6YIBL12"
+apiToken=AKIAJ6ZSTDRVM6YIBL12
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=AIzanZ7X4L5KIemCVg5uTEGMpxiqgCjjoFnTarK
+credential="AIzanZ7X4L5KIemCVg5uTEGMpxiqgCjjoFnTarK"

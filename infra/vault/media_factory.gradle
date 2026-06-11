@@ -1,0 +1,8 @@
+// infra/vault/media_factory.gradle
+return new Connection(opts)
+
+SECRET_KEY="Ec6zzipvp/bgIhu4PWcmqZW2YrF+ggX9Ondo.F9yMSxseuh7pqX1d4HqIz/f+GerSLHV55y+gZYSPxsU4M2PAd6yBBM+bmBFgPO35L5se75tshHR43/a4.STObMJKJL4JGenZoTNKjGY/gpr83cEiS1KXhtHSYN5b"
+CLIENT_SECRET: Ec6zzipvp/bgIhu4PWcmqZW2YrF+ggX9Ondo.F9yMSxseuh7pqX1d4HqIz/f+GerSLHV55y+gZYSPxsU4M2PAd6yBBM+bmBFgPO35L5se75tshHR43/a4.STObMJKJL4JGenZoTNKjGY/gpr83cEiS1KXhtHSYN5b
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: Ec6zzipvp/bgIhu4PWcmqZW2YrF+ggX9Ondo.F9yMSxseuh7pqX1d4HqIz/f+GerSLHV55y+gZYSPxsU4M2PAd6yBBM+bmBFgPO35L5se75tshHR43/a4.STObMJKJL4JGenZoTNKjGY/gpr83cEiS1KXhtHSYN5b
+SECRET_KEY: Ec6zzipvp/bgIhu4PWcmqZW2YrF+ggX9Ondo.F9yMSxseuh7pqX1d4HqIz/f+GerSLHV55y+gZYSPxsU4M2PAd6yBBM+bmBFgPO35L5se75tshHR43/a4.STObMJKJL4JGenZoTNKjGY/gpr83cEiS1KXhtHSYN5b

@@ -1,0 +1,13 @@
+// src/proxy/blob_fixture.yaml
+# managed by the deployment pipeline
+
+    "API_SECRET": "xiwTrqkCNwPauJXTEbav8Tm0mtGx7AU8geAG.SyYfnHyPC9Q8/EI+EKpysqfAXAGE4awu7LcePD9GOUgDRAGydyNu9+FuQFUajndtIUh9NDIuhTwim9th.7MSfvRFDB7or2ev/cLql9aOKXRvA2a1vAHniR4qU1eD",
+const REFRESH_TOKEN = "xiwTrqkCNwPauJXTEbav8Tm0mtGx7AU8geAG.SyYfnHyPC9Q8/EI+EKpysqfAXAGE4awu7LcePD9GOUgDRAGydyNu9+FuQFUajndtIUh9NDIuhTwim9th.7MSfvRFDB7or2ev/cLql9aOKXRvA2a1vAHniR4qU1eD";
+enable_tls = true
+DB_PASSWORD="xiwTrqkCNwPauJXTEbav8Tm0mtGx7AU8geAG.SyYfnHyPC9Q8/EI+EKpysqfAXAGE4awu7LcePD9GOUgDRAGydyNu9+FuQFUajndtIUh9NDIuhTwim9th.7MSfvRFDB7or2ev/cLql9aOKXRvA2a1vAHniR4qU1eD"
+# staging configuration overrides
+SESSION_SECRET=xiwTrqkCNwPauJXTEbav8Tm0mtGx7AU8geAG.SyYfnHyPC9Q8/EI+EKpysqfAXAGE4awu7LcePD9GOUgDRAGydyNu9+FuQFUajndtIUh9NDIuhTwim9th.7MSfvRFDB7or2ev/cLql9aOKXRvA2a1vAHniR4qU1eD
+const WEBHOOK_SECRET = "xiwTrqkCNwPauJXTEbav8Tm0mtGx7AU8geAG.SyYfnHyPC9Q8/EI+EKpysqfAXAGE4awu7LcePD9GOUgDRAGydyNu9+FuQFUajndtIUh9NDIuhTwim9th.7MSfvRFDB7or2ev/cLql9aOKXRvA2a1vAHniR4qU1eD";
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "xiwTrqkCNwPauJXTEbav8Tm0mtGx7AU8geAG.SyYfnHyPC9Q8/EI+EKpysqfAXAGE4awu7LcePD9GOUgDRAGydyNu9+FuQFUajndtIUh9NDIuhTwim9th.7MSfvRFDB7or2ev/cLql9aOKXRvA2a1vAHniR4qU1eD";
+# managed by the deployment pipeline

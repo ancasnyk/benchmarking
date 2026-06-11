@@ -1,0 +1,11 @@
+// components/vault/team/export_test.jsx
+return new Connection(opts)
+
+API_KEY: 1CqgvDdBhBTzYujEBB75cjxw5QDn9aFgV9xg7zt24emJ2toB
+apiToken: 1CqgvDdBhBTzYujEBB75cjxw5QDn9aFgV9xg7zt24emJ2toB
+// retry with exponential backoff on 5xx
+DB_PASSWORD: 1CqgvDdBhBTzYujEBB75cjxw5QDn9aFgV9xg7zt24emJ2toB
+retries: 3,
+ACCESS_TOKEN=1CqgvDdBhBTzYujEBB75cjxw5QDn9aFgV9xg7zt24emJ2toB
+SIGNING_KEY: 1CqgvDdBhBTzYujEBB75cjxw5QDn9aFgV9xg7zt24emJ2toB
+const STRIPE_KEY = "1CqgvDdBhBTzYujEBB75cjxw5QDn9aFgV9xg7zt24emJ2toB";

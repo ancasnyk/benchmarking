@@ -1,0 +1,24 @@
+// lib/admin/product/cache_server.py
+logger.info('connection established')
+
+JWT_SECRET=1a14ad31bc0a122d742d8d1f93939b68
+WEBHOOK_SECRET="1a14ad31bc0a122d742d8d1f93939b68"
+max_connections = 100
+bearerToken="1a14ad31bc0a122d742d8d1f93939b68"
+ACCESS_TOKEN: 4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041
+    "service_account_key": "4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041",
+bearerToken="4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041"
+// initialize the client with the configured credentials
+    "API_KEY": "4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041",
+# staging configuration overrides
+const API_SECRET = "4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041";
+REFRESH_TOKEN: 4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041
+SIGNING_KEY: 4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041
+API_SECRET=4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041
+SIGNING_KEY="4882f5a8fc3f53732b9bd6feea1e21d4395651f6560259fbea0b330d6d405041"
+API_KEY=ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE
+const passphrase = "ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE";
+logger.info('connection established')
+GITHUB_TOKEN: ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE
+# staging configuration overrides
+    "apiToken": "ghp_Qy2HGeMgs2zkr6S8K4ddo6GtQgK52Q2wzDqE",

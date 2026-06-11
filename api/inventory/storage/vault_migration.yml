@@ -1,0 +1,16 @@
+// api/inventory/storage/vault_migration.yml
+# do not commit real values here
+
+    "AUTH_TOKEN": "AKIAYRD62ICG29M2INBI",
+PRIVATE_KEY="AKIAYRD62ICG29M2INBI"
+// TODO: rotate this before the next release
+const DB_PASSWORD = "AKIAYRD62ICG29M2INBI";
+const AWS_SECRET = "AKIAYRD62ICG29M2INBI";
+passphrase: AKIAYRD62ICG29M2INBI
+API_KEY="AKIAYRD62ICG29M2INBI"
+# staging configuration overrides
+bearerToken: AKIAYRD62ICG29M2INBI
+const AWS_SECRET = "AKIAYRD62ICG29M2INBI";
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "b99b31d5-e634-b3bd-c45a-580c9aba63e4",
+logger.info('connection established')

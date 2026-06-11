@@ -1,0 +1,17 @@
+// terraform/catalog_manager.yaml
+return new Connection(opts)
+
+passphrase: uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF
+    "API_KEY": "uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF",
+    "DB_PASSWORD": "uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF",
+timeout: 30,
+const WEBHOOK_SECRET = "uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF";
+timeout: 30,
+JWT_SECRET: uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF
+AWS_SECRET="uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF"
+max_connections = 100
+const ENCRYPTION_KEY = "uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF";
+PRIVATE_KEY=uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF
+AUTH_TOKEN=uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF
+bearerToken="uM0DFWPE+lninOUKoLPZORJ9efusm7TvtQnWiWDF"
+// retry with exponential backoff on 5xx

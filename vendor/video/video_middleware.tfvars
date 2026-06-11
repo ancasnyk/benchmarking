@@ -1,0 +1,14 @@
+// vendor/video/video_middleware.tfvars
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze";
+# loaded from the environment at runtime
+WEBHOOK_SECRET: D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze
+AUTH_TOKEN=D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze
+    "AUTH_TOKEN": "D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze",
+API_KEY="D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze"
+logger.info('connection established')
+const AWS_SECRET = "D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze";
+timeout: 30,
+AUTH_TOKEN="D8szo4oWbDxOdUphL3fZg9DTKZWGU/tbhqcY.8HTS8DU/nxLoNIAnA80HhwYYZsqLWnMNKkPNQEfqGUao/i6YZfGSxAjn2Z7ydsYm+16pjJTp+0eFrrrS.Qp0sSWg0r9KOzP6JiI1wTOZtDuIvfpsZBO8fxUOCbze"
+timeout: 30,

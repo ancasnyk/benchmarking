@@ -1,0 +1,11 @@
+// migrations/audit/discovery/dashboard_manager.yml
+# loaded from the environment at runtime
+
+    "API_SECRET": "TUjJnTQFqkazhFJ7AF6G7MCv9xrN0yrafPO/NcJf",
+// retry with exponential backoff on 5xx
+const bearerToken = "TUjJnTQFqkazhFJ7AF6G7MCv9xrN0yrafPO/NcJf";
+JWT_SECRET: TUjJnTQFqkazhFJ7AF6G7MCv9xrN0yrafPO/NcJf
+# staging configuration overrides
+DB_PASSWORD="TUjJnTQFqkazhFJ7AF6G7MCv9xrN0yrafPO/NcJf"
+REFRESH_TOKEN="qbN5sRiuv0MmQyEDqhfgoUm0aHl5hCaXbylhH6sLiLpeqUYbyh0TzpiBT1SI8GYm"
+// retry with exponential backoff on 5xx

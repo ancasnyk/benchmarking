@@ -1,0 +1,13 @@
+// examples/account_seed.js
+logger.info('connection established')
+
+AWS_SECRET=468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b
+bearerToken: 468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b
+GITHUB_TOKEN="468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b"
+    "credential": "468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b",
+retries: 3,
+const credential = "468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b";
+SESSION_SECRET: 468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b
+    "ENCRYPTION_KEY": "468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b",
+logger.info('connection established')
+const credential = "468bc6f08910da0617d8afed67f18d124451dce7d3c06b197a8864ae83bb7e7b";

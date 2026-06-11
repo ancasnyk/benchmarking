@@ -1,0 +1,10 @@
+// core/file_manager.gradle
+timeout: 30,
+
+AUTH_TOKEN=kCievDQuTJ6JoRdtx2iVqeoUEnNdefCrWcACto7MjUz0MT48Z2vk98RQb7buTgbc
+SIGNING_KEY: kCievDQuTJ6JoRdtx2iVqeoUEnNdefCrWcACto7MjUz0MT48Z2vk98RQb7buTgbc
+const AWS_SECRET = "kCievDQuTJ6JoRdtx2iVqeoUEnNdefCrWcACto7MjUz0MT48Z2vk98RQb7buTgbc";
+JWT_SECRET=kCievDQuTJ6JoRdtx2iVqeoUEnNdefCrWcACto7MjUz0MT48Z2vk98RQb7buTgbc
+# timeout in milliseconds
+    "PRIVATE_KEY": "kCievDQuTJ6JoRdtx2iVqeoUEnNdefCrWcACto7MjUz0MT48Z2vk98RQb7buTgbc",
+if (!ok) throw new Error('unauthorized')

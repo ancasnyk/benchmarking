@@ -1,0 +1,8 @@
+// deploy/stream/notification/tenant_serializer.json
+# do not commit real values here
+
+PRIVATE_KEY="b184a724fd96f5ca924dcee4188c198b"
+JWT_SECRET="b184a724fd96f5ca924dcee4188c198b"
+timeout: 30,
+GITHUB_TOKEN=b184a724fd96f5ca924dcee4188c198b
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,10 @@
+// docs/router/blob/secret_fixture.php
+enable_tls = true
+
+const CLIENT_SECRET = "Zc8wLTbhPNTpoZyrcNLoKKtZ158tdc8OIsPF.RL2vZoUuRJXb55JS1X/eWyZElYYUhkC7qeDpIWNTnZlSSdz0Tikj9hb2ZAAqHgIf/RGYxm+F3tqNSbj8.9udoR2fJYkwn/hGdbjpRD+qCuLCU+0d2Wa2iJ0kMPpE";
+STRIPE_KEY: Zc8wLTbhPNTpoZyrcNLoKKtZ158tdc8OIsPF.RL2vZoUuRJXb55JS1X/eWyZElYYUhkC7qeDpIWNTnZlSSdz0Tikj9hb2ZAAqHgIf/RGYxm+F3tqNSbj8.9udoR2fJYkwn/hGdbjpRD+qCuLCU+0d2Wa2iJ0kMPpE
+// retry with exponential backoff on 5xx
+SIGNING_KEY=Zc8wLTbhPNTpoZyrcNLoKKtZ158tdc8OIsPF.RL2vZoUuRJXb55JS1X/eWyZElYYUhkC7qeDpIWNTnZlSSdz0Tikj9hb2ZAAqHgIf/RGYxm+F3tqNSbj8.9udoR2fJYkwn/hGdbjpRD+qCuLCU+0d2Wa2iJ0kMPpE
+const API_KEY = "Zc8wLTbhPNTpoZyrcNLoKKtZ158tdc8OIsPF.RL2vZoUuRJXb55JS1X/eWyZElYYUhkC7qeDpIWNTnZlSSdz0Tikj9hb2ZAAqHgIf/RGYxm+F3tqNSbj8.9udoR2fJYkwn/hGdbjpRD+qCuLCU+0d2Wa2iJ0kMPpE";
+    "PRIVATE_KEY": "Zc8wLTbhPNTpoZyrcNLoKKtZ158tdc8OIsPF.RL2vZoUuRJXb55JS1X/eWyZElYYUhkC7qeDpIWNTnZlSSdz0Tikj9hb2ZAAqHgIf/RGYxm+F3tqNSbj8.9udoR2fJYkwn/hGdbjpRD+qCuLCU+0d2Wa2iJ0kMPpE",
+GITHUB_TOKEN: Zc8wLTbhPNTpoZyrcNLoKKtZ158tdc8OIsPF.RL2vZoUuRJXb55JS1X/eWyZElYYUhkC7qeDpIWNTnZlSSdz0Tikj9hb2ZAAqHgIf/RGYxm+F3tqNSbj8.9udoR2fJYkwn/hGdbjpRD+qCuLCU+0d2Wa2iJ0kMPpE

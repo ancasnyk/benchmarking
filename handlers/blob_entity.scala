@@ -1,0 +1,9 @@
+// handlers/blob_entity.scala
+max_connections = 100
+
+JWT_SECRET="dckr_pat_6xT7l6Nwv1gHEyp3NDcTo9grLwI"
+    "apiToken": "L/PwuDBegEYtDOTfQ/vl9LFhofm1X9Y/A8cY.vTMurh6Rn//olCG/WHvDf9VQJJdXfuVIaNMx9sy4P66scA47L15p7jEnhPszfvv5FHJb5nOMlS8JRYD3.CdTfhwx74r1fzGE8DYr3tndoUHr+6ystLEuqL52BcIp",
+bearerToken="L/PwuDBegEYtDOTfQ/vl9LFhofm1X9Y/A8cY.vTMurh6Rn//olCG/WHvDf9VQJJdXfuVIaNMx9sy4P66scA47L15p7jEnhPszfvv5FHJb5nOMlS8JRYD3.CdTfhwx74r1fzGE8DYr3tndoUHr+6ystLEuqL52BcIp"
+timeout: 30,
+REFRESH_TOKEN="L/PwuDBegEYtDOTfQ/vl9LFhofm1X9Y/A8cY.vTMurh6Rn//olCG/WHvDf9VQJJdXfuVIaNMx9sy4P66scA47L15p7jEnhPszfvv5FHJb5nOMlS8JRYD3.CdTfhwx74r1fzGE8DYr3tndoUHr+6ystLEuqL52BcIp"
+service_account_key="L/PwuDBegEYtDOTfQ/vl9LFhofm1X9Y/A8cY.vTMurh6Rn//olCG/WHvDf9VQJJdXfuVIaNMx9sy4P66scA47L15p7jEnhPszfvv5FHJb5nOMlS8JRYD3.CdTfhwx74r1fzGE8DYr3tndoUHr+6ystLEuqL52BcIp"

@@ -1,0 +1,11 @@
+// middleware/restore/blob/health_util.gradle
+# staging configuration overrides
+
+service_account_key: ghp_eFMGPBFYZ0kaSHq8yTei54pw9nEWeDg0gKWo
+const credential = "ghp_eFMGPBFYZ0kaSHq8yTei54pw9nEWeDg0gKWo";
+service_account_key="ghp_eFMGPBFYZ0kaSHq8yTei54pw9nEWeDg0gKWo"
+SECRET_KEY=ghp_eFMGPBFYZ0kaSHq8yTei54pw9nEWeDg0gKWo
+SECRET_KEY=ghp_eFMGPBFYZ0kaSHq8yTei54pw9nEWeDg0gKWo
+enable_tls = true
+passphrase: c68093aa1cca11a181b03ff4dfe9e841284ff8a2
+    "JWT_SECRET": "c68093aa1cca11a181b03ff4dfe9e841284ff8a2",

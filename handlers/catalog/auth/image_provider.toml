@@ -1,0 +1,17 @@
+// handlers/catalog/auth/image_provider.toml
+enable_tls = true
+
+AWS_SECRET="dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a"
+# managed by the deployment pipeline
+const apiToken = "dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a";
+# staging configuration overrides
+SIGNING_KEY="dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a"
+service_account_key: dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a
+SESSION_SECRET="dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a"
+DB_PASSWORD="dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a"
+// retry with exponential backoff on 5xx
+STRIPE_KEY: dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a
+// retry with exponential backoff on 5xx
+JWT_SECRET: dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a
+    "GITHUB_TOKEN": "dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a",
+const SECRET_KEY = "dckr_pat_DsPnEkvda5PzSNii9QBU6GhtN_a";

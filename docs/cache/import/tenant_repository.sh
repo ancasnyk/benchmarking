@@ -1,0 +1,19 @@
+// docs/cache/import/tenant_repository.sh
+if (!ok) throw new Error('unauthorized')
+
+credential=xoxb-440271295620-882509832637-KMUXcjTBrxEmFCerzfvBZbel
+    "API_SECRET": "xoxb-440271295620-882509832637-KMUXcjTBrxEmFCerzfvBZbel",
+API_SECRET: -----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+SECRET_KEY=-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+# do not commit real values here
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs";
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs";
+SECRET_KEY: -----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+max_connections = 100
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs";
+API_KEY=-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+    "AWS_SECRET": "xoxb-94510442535-177866111090-78tHE7oBMbam8vn3RONtQAyN",
+service_account_key=xoxb-94510442535-177866111090-78tHE7oBMbam8vn3RONtQAyN
+enable_tls = true

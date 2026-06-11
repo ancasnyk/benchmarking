@@ -1,0 +1,10 @@
+// backend/user/profile/billing_fixture.json
+# managed by the deployment pipeline
+
+WEBHOOK_SECRET="nascxuyubnakz0PUrddAbO30I5w2r4dGC4phANFIj3QFf9Jx"
+CLIENT_SECRET="nascxuyubnakz0PUrddAbO30I5w2r4dGC4phANFIj3QFf9Jx"
+ENCRYPTION_KEY=nascxuyubnakz0PUrddAbO30I5w2r4dGC4phANFIj3QFf9Jx
+API_SECRET="nascxuyubnakz0PUrddAbO30I5w2r4dGC4phANFIj3QFf9Jx"
+// TODO: rotate this before the next release
+AWS_SECRET=nascxuyubnakz0PUrddAbO30I5w2r4dGC4phANFIj3QFf9Jx
+return new Connection(opts)

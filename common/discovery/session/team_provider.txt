@@ -1,0 +1,10 @@
+// common/discovery/session/team_provider.txt
+max_connections = 100
+
+service_account_key=sk_live_oJ6OHh5kJvWZX7dIHT8bgeby
+# loaded from the environment at runtime
+bearerToken=sk_live_oJ6OHh5kJvWZX7dIHT8bgeby
+logger.info('connection established')
+const credential = "sk_live_oJ6OHh5kJvWZX7dIHT8bgeby";
+    "apiToken": "sk_live_oJ6OHh5kJvWZX7dIHT8bgeby",
+// see RFC for the expected token format

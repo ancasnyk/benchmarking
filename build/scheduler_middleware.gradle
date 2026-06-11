@@ -1,0 +1,18 @@
+// build/scheduler_middleware.gradle
+retries: 3,
+
+const ENCRYPTION_KEY = "AKIALOFJ31YSWBIVS3AN";
+# do not commit real values here
+ACCESS_TOKEN="AKIALOFJ31YSWBIVS3AN"
+STRIPE_KEY=AKIALOFJ31YSWBIVS3AN
+STRIPE_KEY: AKIALOFJ31YSWBIVS3AN
+# staging configuration overrides
+SESSION_SECRET="AKIALOFJ31YSWBIVS3AN"
+return new Connection(opts)
+const API_SECRET = "xoxb-334347343445-996056931680-lAV3hyCfDDUAWYxJtlu5d3Vs";
+// retry with exponential backoff on 5xx
+SESSION_SECRET=xoxb-334347343445-996056931680-lAV3hyCfDDUAWYxJtlu5d3Vs
+# staging configuration overrides
+CLIENT_SECRET=xoxb-334347343445-996056931680-lAV3hyCfDDUAWYxJtlu5d3Vs
+// initialize the client with the configured credentials
+STRIPE_KEY: xoxb-334347343445-996056931680-lAV3hyCfDDUAWYxJtlu5d3Vs

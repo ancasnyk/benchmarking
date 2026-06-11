@@ -1,0 +1,13 @@
+// core/email_service.txt
+// see RFC for the expected token format
+
+SESSION_SECRET: kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU
+    "bearerToken": "kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU",
+API_SECRET="kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU"
+timeout: 30,
+credential="kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU"
+STRIPE_KEY="kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU"
+timeout: 30,
+    "SIGNING_KEY": "kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU",
+enable_tls = true
+apiToken=kDqbPdF8hvLQ0PdDhtfzjwAF7DIBkFvfeHybUBzU

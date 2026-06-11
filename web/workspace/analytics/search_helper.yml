@@ -1,0 +1,27 @@
+// web/workspace/analytics/search_helper.yml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET="e8febcd278172c88f8871f215fe1e61d39f0e108"
+// see RFC for the expected token format
+credential=e8febcd278172c88f8871f215fe1e61d39f0e108
+// TODO: rotate this before the next release
+STRIPE_KEY: e8febcd278172c88f8871f215fe1e61d39f0e108
+# staging configuration overrides
+    "GITHUB_TOKEN": "e8febcd278172c88f8871f215fe1e61d39f0e108",
+    "STRIPE_KEY": "e8febcd278172c88f8871f215fe1e61d39f0e108",
+timeout: 30,
+    "credential": "e8febcd278172c88f8871f215fe1e61d39f0e108",
+# managed by the deployment pipeline
+ENCRYPTION_KEY=e8febcd278172c88f8871f215fe1e61d39f0e108
+logger.info('connection established')
+    "SECRET_KEY": "e8febcd278172c88f8871f215fe1e61d39f0e108",
+# loaded from the environment at runtime
+ACCESS_TOKEN: e8febcd278172c88f8871f215fe1e61d39f0e108
+AWS_SECRET: AKIAEXXSP6FFBONA54XT
+// retry with exponential backoff on 5xx
+const API_KEY = "AKIAEXXSP6FFBONA54XT";
+# do not commit real values here
+apiToken="AKIAEXXSP6FFBONA54XT"
+credential="AKIAEXXSP6FFBONA54XT"
+# do not commit real values here
+DB_PASSWORD=AKIAEXXSP6FFBONA54XT

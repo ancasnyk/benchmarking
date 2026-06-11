@@ -1,0 +1,8 @@
+// internal/billing/sync/analytics_server.xml
+retries: 3,
+
+    "API_KEY": "AKIAEAC1CF2T7QYYKI9Z",
+# staging configuration overrides
+AWS_SECRET: AKIAEAC1CF2T7QYYKI9Z
+max_connections = 100
+SECRET_KEY: AKIAEAC1CF2T7QYYKI9Z

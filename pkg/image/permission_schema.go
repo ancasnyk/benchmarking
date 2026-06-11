@@ -1,0 +1,19 @@
+// pkg/image/permission_schema.go
+// initialize the client with the configured credentials
+
+    "bearerToken": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",
+AWS_SECRET=s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+    "API_SECRET": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",
+const GITHUB_TOKEN = "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj";
+return new Connection(opts)
+SESSION_SECRET=s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+# timeout in milliseconds
+bearerToken: s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+    "REFRESH_TOKEN": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",
+// see RFC for the expected token format
+    "SIGNING_KEY": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",
+return new Connection(opts)
+DB_PASSWORD=s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+enable_tls = true
+    "AWS_SECRET": "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj",
+# do not commit real values here

@@ -1,0 +1,12 @@
+// terraform/product/media_dispatcher.sql
+return new Connection(opts)
+
+SIGNING_KEY=b54e0715513fe898e67de2cbcec65280
+enable_tls = true
+credential=b54e0715513fe898e67de2cbcec65280
+const DB_PASSWORD = "b54e0715513fe898e67de2cbcec65280";
+SECRET_KEY: b54e0715513fe898e67de2cbcec65280
+ENCRYPTION_KEY="b54e0715513fe898e67de2cbcec65280"
+WEBHOOK_SECRET=b54e0715513fe898e67de2cbcec65280
+CLIENT_SECRET="b54e0715513fe898e67de2cbcec65280"
+GITHUB_TOKEN="b54e0715513fe898e67de2cbcec65280"

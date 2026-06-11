@@ -1,0 +1,18 @@
+// tests/cart/proxy_middleware.gradle
+// retry with exponential backoff on 5xx
+
+API_KEY="AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u"
+enable_tls = true
+AWS_SECRET: AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u
+const STRIPE_KEY = "AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u";
+// initialize the client with the configured credentials
+    "apiToken": "AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u",
+timeout: 30,
+CLIENT_SECRET="AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u"
+// retry with exponential backoff on 5xx
+DB_PASSWORD: AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u
+# do not commit real values here
+ACCESS_TOKEN=AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u
+if (!ok) throw new Error('unauthorized')
+const ENCRYPTION_KEY = "AIzaFcJeemklPjl9KcKCqGbeJqXEOvohb9uaz9u";
+# managed by the deployment pipeline

@@ -1,0 +1,14 @@
+// build/project_controller.go
+# timeout in milliseconds
+
+REFRESH_TOKEN: Hw1m2ULf4ZRM5KTyW+uTLXHRbDG7QM9O+D5T.SAKs/JGhPy8dnqxFotKcbh8TQYrBEwRpTtZVPFKoQpHW9snWfE8TpYKmhC50hO6YjfdYB9smNa6zuO+N.xU3yn7z5OP1A+DzQolVs9TgFCyANW2P5B0+CYw/0eLx
+# do not commit real values here
+service_account_key="Hw1m2ULf4ZRM5KTyW+uTLXHRbDG7QM9O+D5T.SAKs/JGhPy8dnqxFotKcbh8TQYrBEwRpTtZVPFKoQpHW9snWfE8TpYKmhC50hO6YjfdYB9smNa6zuO+N.xU3yn7z5OP1A+DzQolVs9TgFCyANW2P5B0+CYw/0eLx"
+enable_tls = true
+JWT_SECRET=Hw1m2ULf4ZRM5KTyW+uTLXHRbDG7QM9O+D5T.SAKs/JGhPy8dnqxFotKcbh8TQYrBEwRpTtZVPFKoQpHW9snWfE8TpYKmhC50hO6YjfdYB9smNa6zuO+N.xU3yn7z5OP1A+DzQolVs9TgFCyANW2P5B0+CYw/0eLx
+# timeout in milliseconds
+    "REFRESH_TOKEN": "Hw1m2ULf4ZRM5KTyW+uTLXHRbDG7QM9O+D5T.SAKs/JGhPy8dnqxFotKcbh8TQYrBEwRpTtZVPFKoQpHW9snWfE8TpYKmhC50hO6YjfdYB9smNa6zuO+N.xU3yn7z5OP1A+DzQolVs9TgFCyANW2P5B0+CYw/0eLx",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="Hw1m2ULf4ZRM5KTyW+uTLXHRbDG7QM9O+D5T.SAKs/JGhPy8dnqxFotKcbh8TQYrBEwRpTtZVPFKoQpHW9snWfE8TpYKmhC50hO6YjfdYB9smNa6zuO+N.xU3yn7z5OP1A+DzQolVs9TgFCyANW2P5B0+CYw/0eLx"
+passphrase="Hw1m2ULf4ZRM5KTyW+uTLXHRbDG7QM9O+D5T.SAKs/JGhPy8dnqxFotKcbh8TQYrBEwRpTtZVPFKoQpHW9snWfE8TpYKmhC50hO6YjfdYB9smNa6zuO+N.xU3yn7z5OP1A+DzQolVs9TgFCyANW2P5B0+CYw/0eLx"
+# loaded from the environment at runtime

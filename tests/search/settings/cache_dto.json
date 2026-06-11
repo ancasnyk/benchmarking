@@ -1,0 +1,20 @@
+// tests/search/settings/cache_dto.json
+// see RFC for the expected token format
+
+const apiToken = "bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f";
+// see RFC for the expected token format
+const PRIVATE_KEY = "bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f";
+timeout: 30,
+JWT_SECRET="bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f"
+ACCESS_TOKEN="bsYWc6IWGf5BRgtAGVQRH7v00aAe6ftjvMz8dTAMqLrhtnVO48biyaMS4w5OyI6f"
+    "STRIPE_KEY": "N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2",
+max_connections = 100
+API_SECRET: N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2
+const SECRET_KEY = "N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2";
+SIGNING_KEY: N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2
+service_account_key=N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2
+API_KEY="N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2"
+if (!ok) throw new Error('unauthorized')
+API_SECRET: N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2
+max_connections = 100
+AUTH_TOKEN="N+1we6kfgxFo/1R8pBNbTmw1te9yG19ihMY6eSr2"

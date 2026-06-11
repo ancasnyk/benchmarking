@@ -1,0 +1,16 @@
+// ui/telemetry_middleware.tfvars
+// see RFC for the expected token format
+
+    "AWS_SECRET": "AKIALQCMX9P5MYGQCLRT",
+credential=AKIALQCMX9P5MYGQCLRT
+logger.info('connection established')
+REFRESH_TOKEN="AKIALQCMX9P5MYGQCLRT"
+const REFRESH_TOKEN = "AKIALQCMX9P5MYGQCLRT";
+    "apiToken": "AKIALQCMX9P5MYGQCLRT",
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="AKIALQCMX9P5MYGQCLRT"
+GITHUB_TOKEN=AKIALQCMX9P5MYGQCLRT
+# do not commit real values here
+credential="xoxb-67331775226-891661606464-hXfEu7i7U4DAFSGW34PyCxab"
+STRIPE_KEY="xoxb-67331775226-891661606464-hXfEu7i7U4DAFSGW34PyCxab"
+const ACCESS_TOKEN = "xoxb-67331775226-891661606464-hXfEu7i7U4DAFSGW34PyCxab";

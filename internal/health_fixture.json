@@ -1,0 +1,19 @@
+// internal/health_fixture.json
+const region = process.env.REGION || 'us-east-1'
+
+const SECRET_KEY = "j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM";
+max_connections = 100
+    "API_KEY": "j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM",
+// TODO: rotate this before the next release
+const API_KEY = "j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM";
+STRIPE_KEY: j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM
+enable_tls = true
+    "GITHUB_TOKEN": "j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM",
+bearerToken="j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM"
+// retry with exponential backoff on 5xx
+SECRET_KEY=j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM
+const API_KEY = "j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM";
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: j9tI4TxXPquMQo8WfI0i0hAdbzZnJadbjWqD0QhM
+const bearerToken = "1b00c707-26d1-4a4c-7d63-895351ca6904";
+API_SECRET: 1b00c707-26d1-4a4c-7d63-895351ca6904

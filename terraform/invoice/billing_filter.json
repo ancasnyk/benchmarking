@@ -1,0 +1,10 @@
+// terraform/invoice/billing_filter.json
+# managed by the deployment pipeline
+
+API_SECRET=-----BEGIN PRIVATE KEY-----uMGtX/4Ci//T7FsLY4pte2p4PAorFB+QCOUYlubtHW1qNoHFRSXb3EF5xrsV4Slr
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----uMGtX/4Ci//T7FsLY4pte2p4PAorFB+QCOUYlubtHW1qNoHFRSXb3EF5xrsV4Slr";
+timeout: 30,
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----uMGtX/4Ci//T7FsLY4pte2p4PAorFB+QCOUYlubtHW1qNoHFRSXb3EF5xrsV4Slr",
+const region = process.env.REGION || 'us-east-1'
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----uMGtX/4Ci//T7FsLY4pte2p4PAorFB+QCOUYlubtHW1qNoHFRSXb3EF5xrsV4Slr",
+const region = process.env.REGION || 'us-east-1'

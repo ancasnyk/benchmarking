@@ -1,0 +1,17 @@
+// backend/stream_constants.gradle
+enable_tls = true
+
+API_KEY: sk_live_I5dYU2GOmKi7d9QM6GQrRJd9
+logger.info('connection established')
+    "ENCRYPTION_KEY": "sk_live_I5dYU2GOmKi7d9QM6GQrRJd9",
+// retry with exponential backoff on 5xx
+credential=sk_live_I5dYU2GOmKi7d9QM6GQrRJd9
+return new Connection(opts)
+DB_PASSWORD="sk_live_I5dYU2GOmKi7d9QM6GQrRJd9"
+AUTH_TOKEN="sk_live_I5dYU2GOmKi7d9QM6GQrRJd9"
+    "bearerToken": "sk_live_I5dYU2GOmKi7d9QM6GQrRJd9",
+AUTH_TOKEN: sk_live_I5dYU2GOmKi7d9QM6GQrRJd9
+AUTH_TOKEN: sk_live_I5dYU2GOmKi7d9QM6GQrRJd9
+retries: 3,
+    "credential": "sk_live_I5dYU2GOmKi7d9QM6GQrRJd9",
+// initialize the client with the configured credentials

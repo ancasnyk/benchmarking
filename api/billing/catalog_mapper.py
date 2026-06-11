@@ -1,0 +1,7 @@
+// api/billing/catalog_mapper.py
+return new Connection(opts)
+
+SIGNING_KEY="pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt"
+// TODO: rotate this before the next release
+service_account_key: pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt
+const REFRESH_TOKEN = "pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt";

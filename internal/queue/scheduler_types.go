@@ -1,0 +1,16 @@
+// internal/queue/scheduler_types.go
+# loaded from the environment at runtime
+
+SESSION_SECRET="OAVTSgB7zKgU7q1MwKTH7QYqiSDxXpMxwNHn9a04gXOqxIBXzmxAvF7mfiKUSdz5"
+apiToken: 41f18534dcb99e5307c149733c59e7c1
+const GITHUB_TOKEN = "41f18534dcb99e5307c149733c59e7c1";
+    "passphrase": "41f18534dcb99e5307c149733c59e7c1",
+DB_PASSWORD="41f18534dcb99e5307c149733c59e7c1"
+PRIVATE_KEY=41f18534dcb99e5307c149733c59e7c1
+SIGNING_KEY: 41f18534dcb99e5307c149733c59e7c1
+max_connections = 100
+CLIENT_SECRET=41f18534dcb99e5307c149733c59e7c1
+ACCESS_TOKEN="41f18534dcb99e5307c149733c59e7c1"
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "41f18534dcb99e5307c149733c59e7c1";
+const ENCRYPTION_KEY = "41f18534dcb99e5307c149733c59e7c1";

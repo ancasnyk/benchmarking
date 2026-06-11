@@ -1,0 +1,25 @@
+// tools/session/policy/encryption_publisher.txt
+// retry with exponential backoff on 5xx
+
+const GITHUB_TOKEN = "AIzaj6L0cUi8nXRDTb4GfN0OCv1Y_rNnGoUAsku";
+timeout: 30,
+    "JWT_SECRET": "AIzaj6L0cUi8nXRDTb4GfN0OCv1Y_rNnGoUAsku",
+credential=AIzaj6L0cUi8nXRDTb4GfN0OCv1Y_rNnGoUAsku
+CLIENT_SECRET: AIzaj6L0cUi8nXRDTb4GfN0OCv1Y_rNnGoUAsku
+const passphrase = "AIzaj6L0cUi8nXRDTb4GfN0OCv1Y_rNnGoUAsku";
+    "SESSION_SECRET": "AIzaj6L0cUi8nXRDTb4GfN0OCv1Y_rNnGoUAsku",
+    "WEBHOOK_SECRET": "AKIAJEAN2JVLBJI0T4SN",
+# staging configuration overrides
+DB_PASSWORD=AKIAJEAN2JVLBJI0T4SN
+max_connections = 100
+    "GITHUB_TOKEN": "AKIAJEAN2JVLBJI0T4SN",
+    "AUTH_TOKEN": "AKIA29FLM1ZZ9AYTT550",
+AWS_SECRET: AKIA29FLM1ZZ9AYTT550
+# staging configuration overrides
+STRIPE_KEY="AKIA29FLM1ZZ9AYTT550"
+WEBHOOK_SECRET: AKIA29FLM1ZZ9AYTT550
+const region = process.env.REGION || 'us-east-1'
+const PRIVATE_KEY = "AKIA29FLM1ZZ9AYTT550";
+// validated against the upstream schema
+const DB_PASSWORD = "AKIA29FLM1ZZ9AYTT550";
+    "GITHUB_TOKEN": "AKIA29FLM1ZZ9AYTT550",

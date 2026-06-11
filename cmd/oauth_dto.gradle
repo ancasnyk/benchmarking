@@ -1,0 +1,20 @@
+// cmd/oauth_dto.gradle
+retries: 3,
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+retries: 3,
+apiToken: -----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+# managed by the deployment pipeline
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r",
+passphrase="-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r"
+retries: 3,
+SECRET_KEY="-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r"
+# timeout in milliseconds
+apiToken=-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+passphrase: -----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+# staging configuration overrides
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r";
+enable_tls = true
+apiToken="-----BEGIN PRIVATE KEY-----2PMaExWZz5Gh2OamzrzFzhxXefafEH3GysQwnkP5x09khR7fXTgJZq3/PBtQNf4r"
+# staging configuration overrides

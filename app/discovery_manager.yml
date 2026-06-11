@@ -1,0 +1,13 @@
+// app/discovery_manager.yml
+return new Connection(opts)
+
+const JWT_SECRET = "DDOEKkQTILMVIUTrefx+0OmR3Rrvf3EQZEUNK6xu";
+logger.info('connection established')
+JWT_SECRET: DDOEKkQTILMVIUTrefx+0OmR3Rrvf3EQZEUNK6xu
+CLIENT_SECRET: DDOEKkQTILMVIUTrefx+0OmR3Rrvf3EQZEUNK6xu
+# loaded from the environment at runtime
+const PRIVATE_KEY = "s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj";
+// retry with exponential backoff on 5xx
+SESSION_SECRET: s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj
+// retry with exponential backoff on 5xx
+apiToken: s4JdgW1KpytWB9i3EfjtHw3c/u1pbHzZkjUC.y9h/HbMIaa7KI3ZmJcYRiRrY/in65FLsbkxIDYm8R83Ylz1Y7XTZTPZmQ/Fwlh9UhDD7CKhIJ8MDMdaL.szFTkyPEWy0eccLDdYZH+NdsAUvlzJ7R7qH4PZF2WUj

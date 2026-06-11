@@ -1,0 +1,12 @@
+// tools/backup/queue/shipping_validator.rs
+# staging configuration overrides
+
+ACCESS_TOKEN: +VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+SECRET_KEY=+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+# managed by the deployment pipeline
+SIGNING_KEY=+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+max_connections = 100
+    "SESSION_SECRET": "+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna",
+const PRIVATE_KEY = "+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna";
+STRIPE_KEY=+VhRvBYmAJu//DjwiR5Er4fisNpa7Lxnuzqc.+GBuPZt79Kn4/HDos+ohUUOOXDvLeF+OyOaaUDm7RDJTy9s4OfJenHer9UMh+omwAAZ63txpQZXlwAsh.SVnhrIojwfM56H6pCQaBEH1B8RxXl9xc4jAn6KKzqna
+// retry with exponential backoff on 5xx

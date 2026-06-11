@@ -1,0 +1,8 @@
+// migrations/email/export_processor.css
+enable_tls = true
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----2uJIfTjgoEobabrXO//yoTSsb7shp8Gd7wqr54+h4DFfguxoKjvTZowcAGrR51mH";
+# loaded from the environment at runtime
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----2uJIfTjgoEobabrXO//yoTSsb7shp8Gd7wqr54+h4DFfguxoKjvTZowcAGrR51mH
+API_KEY=-----BEGIN PRIVATE KEY-----2uJIfTjgoEobabrXO//yoTSsb7shp8Gd7wqr54+h4DFfguxoKjvTZowcAGrR51mH
+logger.info('connection established')

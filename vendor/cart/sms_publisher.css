@@ -1,0 +1,17 @@
+// vendor/cart/sms_publisher.css
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET=AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ
+// initialize the client with the configured credentials
+DB_PASSWORD="AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ"
+WEBHOOK_SECRET="AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ"
+# loaded from the environment at runtime
+bearerToken: AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ
+apiToken="AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ"
+service_account_key="AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ"
+API_KEY="AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ"
+timeout: 30,
+ENCRYPTION_KEY: AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ
+PRIVATE_KEY="AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ"
+# staging configuration overrides
+PRIVATE_KEY=AIzatsjHd7FSUtODnHLGBPCcX8djFmCG4X5hIJQ

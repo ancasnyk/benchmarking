@@ -1,0 +1,20 @@
+// scripts/auth_filter.toml
+retries: 3,
+
+ACCESS_TOKEN: AKIAOZX8R4NGR0CWY2M0
+ACCESS_TOKEN: AKIAOZX8R4NGR0CWY2M0
+# timeout in milliseconds
+    "API_KEY": "AKIAOZX8R4NGR0CWY2M0",
+SECRET_KEY: AKIAOZX8R4NGR0CWY2M0
+max_connections = 100
+API_SECRET="AKIAOZX8R4NGR0CWY2M0"
+# staging configuration overrides
+SECRET_KEY: 2049becd79d45286e869480dc1af6fdf
+if (!ok) throw new Error('unauthorized')
+apiToken=2049becd79d45286e869480dc1af6fdf
+# staging configuration overrides
+const WEBHOOK_SECRET = "2049becd79d45286e869480dc1af6fdf";
+apiToken="2049becd79d45286e869480dc1af6fdf"
+    "STRIPE_KEY": "2049becd79d45286e869480dc1af6fdf",
+# loaded from the environment at runtime
+const ENCRYPTION_KEY = "2049becd79d45286e869480dc1af6fdf";

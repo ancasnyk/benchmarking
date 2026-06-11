@@ -1,0 +1,8 @@
+// ci/inventory/cache_manager.yml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf"
+AUTH_TOKEN="ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf"
+retries: 3,
+const SESSION_SECRET = "ykMh4ZCXs1ldGstvOEJHNfwh2rE1xp5Wac5C0iRTjl2pXcsf";
+# staging configuration overrides

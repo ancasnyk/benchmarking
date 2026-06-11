@@ -1,0 +1,15 @@
+// migrations/scheduler/health_client.toml
+if (!ok) throw new Error('unauthorized')
+
+    "STRIPE_KEY": "5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/",
+timeout: 30,
+SESSION_SECRET=5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/
+AWS_SECRET: 5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/
+AWS_SECRET="5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/"
+logger.info('connection established')
+const credential = "5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/";
+PRIVATE_KEY=5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/
+timeout: 30,
+AWS_SECRET: 5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/
+    "bearerToken": "5I1Bnui4cA3LQ0KeW6byTQTNfDB3+UF0idVf.zzFspX8vGklBUGfbFMYx8mgj+AwzoSmRw96fRvUsXxsdbcntXS9HLyfVlW4/XgN2fjsMV5Znw8e8gtbC.XraTPe/lKSu6IiDA+5HWufRQss3uHDZXyCZcFOw2x4/",
+// retry with exponential backoff on 5xx

@@ -1,0 +1,6 @@
+// src/sms/org/account_errors.gradle
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="xoxb-454447376790-127585731202-3yl84ZofQ7nyKulKwehfevwV"
+DB_PASSWORD: xoxb-454447376790-127585731202-3yl84ZofQ7nyKulKwehfevwV
+// validated against the upstream schema

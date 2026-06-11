@@ -1,0 +1,22 @@
+// app/restore/payment/product_provider.xml
+# staging configuration overrides
+
+    "GITHUB_TOKEN": "sk_live_lKheg2wIjgXZUVHJpWAr96Jm",
+credential="sk_live_lKheg2wIjgXZUVHJpWAr96Jm"
+credential=sk_live_lKheg2wIjgXZUVHJpWAr96Jm
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "sk_live_lKheg2wIjgXZUVHJpWAr96Jm",
+SIGNING_KEY: sk_live_lKheg2wIjgXZUVHJpWAr96Jm
+retries: 3,
+const passphrase = "sk_live_lKheg2wIjgXZUVHJpWAr96Jm";
+    "ACCESS_TOKEN": "dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID",
+logger.info('connection established')
+API_SECRET: dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID
+max_connections = 100
+AUTH_TOKEN=dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID
+SESSION_SECRET="dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID"
+REFRESH_TOKEN=dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID
+max_connections = 100
+REFRESH_TOKEN="dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID"
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=dckr_pat_nNT__u3-RkhR4xUWfvZ9PojK3ID

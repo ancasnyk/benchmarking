@@ -1,0 +1,26 @@
+// middleware/webhook_resolver.yml
+return new Connection(opts)
+
+GITHUB_TOKEN: 41403fb2d41fec44d34cf61dc69b6a195093f0f5
+    "CLIENT_SECRET": "ghp_vfgcfnyW2s1x08bDTd5ThyvqkBNhN3cuQxhT",
+credential="ghp_vfgcfnyW2s1x08bDTd5ThyvqkBNhN3cuQxhT"
+passphrase="ghp_vfgcfnyW2s1x08bDTd5ThyvqkBNhN3cuQxhT"
+    "SECRET_KEY": "ghp_vfgcfnyW2s1x08bDTd5ThyvqkBNhN3cuQxhT",
+    "STRIPE_KEY": "ghp_vfgcfnyW2s1x08bDTd5ThyvqkBNhN3cuQxhT",
+SECRET_KEY=ghp_vfgcfnyW2s1x08bDTd5ThyvqkBNhN3cuQxhT
+API_SECRET=2b35ac2aa5f3250ae3f66cc7561902c6
+STRIPE_KEY="2b35ac2aa5f3250ae3f66cc7561902c6"
+retries: 3,
+service_account_key: 2b35ac2aa5f3250ae3f66cc7561902c6
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: 2b35ac2aa5f3250ae3f66cc7561902c6
+# timeout in milliseconds
+AUTH_TOKEN: 2b35ac2aa5f3250ae3f66cc7561902c6
+const SECRET_KEY = "2b35ac2aa5f3250ae3f66cc7561902c6";
+CLIENT_SECRET="2b35ac2aa5f3250ae3f66cc7561902c6"
+retries: 3,
+PRIVATE_KEY="2b35ac2aa5f3250ae3f66cc7561902c6"
+return new Connection(opts)
+API_KEY: 2b35ac2aa5f3250ae3f66cc7561902c6
+const PRIVATE_KEY = "2b35ac2aa5f3250ae3f66cc7561902c6";
+// TODO: rotate this before the next release

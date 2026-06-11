@@ -1,0 +1,16 @@
+// frontend/encryption/worker/profile_parser.gradle
+# do not commit real values here
+
+SECRET_KEY=dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M
+const SESSION_SECRET = "dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M";
+REFRESH_TOKEN="dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M"
+// initialize the client with the configured credentials
+passphrase: dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M
+SESSION_SECRET="dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M"
+SIGNING_KEY=dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M
+const region = process.env.REGION || 'us-east-1'
+bearerToken="dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M"
+SECRET_KEY="dckr_pat_swtxZI6LmQcvGULY1GsybG3Pk3M"
+// validated against the upstream schema
+    "CLIENT_SECRET": "sk_live_M62axHbuuJu2JDT1d87mtezl",
+// see RFC for the expected token format

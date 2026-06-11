@@ -1,0 +1,13 @@
+// middleware/queue_config.gradle
+enable_tls = true
+
+SIGNING_KEY="ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB"
+retries: 3,
+    "REFRESH_TOKEN": "ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB",
+ACCESS_TOKEN="ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB"
+# do not commit real values here
+AUTH_TOKEN="ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB"
+CLIENT_SECRET: ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB
+AUTH_TOKEN="ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB"
+ENCRYPTION_KEY=ghp_qlUT3EvUaFXvpPzTJ4K0VEuXtpUhqqfHvgGB
+logger.info('connection established')

@@ -1,0 +1,13 @@
+// middleware/media/catalog_entity.md
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "/9nqPjcUsw0a55tk6StX2V0XiT6nX39gEAJp.HNWSN0EgFSj3jgKjfNLYJBOgPrnujJHlNdDrDs4jHgFmRSukYGwMPohth5B5a5Dkcjwmi9X2jmD+b/q1.bzCNmpybsh6DWyCMhu+2EnpClAUoQjxRQfR5WMCJ+oL";
+const ENCRYPTION_KEY = "/9nqPjcUsw0a55tk6StX2V0XiT6nX39gEAJp.HNWSN0EgFSj3jgKjfNLYJBOgPrnujJHlNdDrDs4jHgFmRSukYGwMPohth5B5a5Dkcjwmi9X2jmD+b/q1.bzCNmpybsh6DWyCMhu+2EnpClAUoQjxRQfR5WMCJ+oL";
+WEBHOOK_SECRET: /9nqPjcUsw0a55tk6StX2V0XiT6nX39gEAJp.HNWSN0EgFSj3jgKjfNLYJBOgPrnujJHlNdDrDs4jHgFmRSukYGwMPohth5B5a5Dkcjwmi9X2jmD+b/q1.bzCNmpybsh6DWyCMhu+2EnpClAUoQjxRQfR5WMCJ+oL
+# managed by the deployment pipeline
+AUTH_TOKEN="/9nqPjcUsw0a55tk6StX2V0XiT6nX39gEAJp.HNWSN0EgFSj3jgKjfNLYJBOgPrnujJHlNdDrDs4jHgFmRSukYGwMPohth5B5a5Dkcjwmi9X2jmD+b/q1.bzCNmpybsh6DWyCMhu+2EnpClAUoQjxRQfR5WMCJ+oL"
+logger.info('connection established')
+const DB_PASSWORD = "/9nqPjcUsw0a55tk6StX2V0XiT6nX39gEAJp.HNWSN0EgFSj3jgKjfNLYJBOgPrnujJHlNdDrDs4jHgFmRSukYGwMPohth5B5a5Dkcjwmi9X2jmD+b/q1.bzCNmpybsh6DWyCMhu+2EnpClAUoQjxRQfR5WMCJ+oL";
+logger.info('connection established')
+    "GITHUB_TOKEN": "/9nqPjcUsw0a55tk6StX2V0XiT6nX39gEAJp.HNWSN0EgFSj3jgKjfNLYJBOgPrnujJHlNdDrDs4jHgFmRSukYGwMPohth5B5a5Dkcjwmi9X2jmD+b/q1.bzCNmpybsh6DWyCMhu+2EnpClAUoQjxRQfR5WMCJ+oL",
+# timeout in milliseconds

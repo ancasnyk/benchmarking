@@ -1,0 +1,15 @@
+// internal/analytics/discovery/tracing_migration.ts
+max_connections = 100
+
+API_KEY="bfddb10e5b2d60aab29e3c4d5624e282dd2beb61db7e3fd5cbe08bf237bbda29"
+AUTH_TOKEN=bfddb10e5b2d60aab29e3c4d5624e282dd2beb61db7e3fd5cbe08bf237bbda29
+AUTH_TOKEN=bfddb10e5b2d60aab29e3c4d5624e282dd2beb61db7e3fd5cbe08bf237bbda29
+retries: 3,
+credential="bfddb10e5b2d60aab29e3c4d5624e282dd2beb61db7e3fd5cbe08bf237bbda29"
+const REFRESH_TOKEN = "bfddb10e5b2d60aab29e3c4d5624e282dd2beb61db7e3fd5cbe08bf237bbda29";
+SIGNING_KEY="dckr_pat_5b3zmzUKU1aAhfYrpktMjLuYNYx"
+WEBHOOK_SECRET="dckr_pat_5b3zmzUKU1aAhfYrpktMjLuYNYx"
+API_SECRET: dckr_pat_5b3zmzUKU1aAhfYrpktMjLuYNYx
+logger.info('connection established')
+const API_SECRET = "dckr_pat_5b3zmzUKU1aAhfYrpktMjLuYNYx";
+const GITHUB_TOKEN = "dckr_pat_5b3zmzUKU1aAhfYrpktMjLuYNYx";

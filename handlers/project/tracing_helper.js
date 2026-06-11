@@ -1,0 +1,14 @@
+// handlers/project/tracing_helper.js
+retries: 3,
+
+const WEBHOOK_SECRET = "dckr_pat_27UOkSP1ZjQdff6D8NdaS_Vmy7s";
+REFRESH_TOKEN: dckr_pat_27UOkSP1ZjQdff6D8NdaS_Vmy7s
+    "CLIENT_SECRET": "AKIAGYO0301OKXQ9TOV7",
+WEBHOOK_SECRET: AKIAGYO0301OKXQ9TOV7
+timeout: 30,
+apiToken=AKIAGYO0301OKXQ9TOV7
+# staging configuration overrides
+CLIENT_SECRET: AKIAGYO0301OKXQ9TOV7
+AWS_SECRET="AKIAGYO0301OKXQ9TOV7"
+// TODO: rotate this before the next release
+SESSION_SECRET="AKIAGYO0301OKXQ9TOV7"

@@ -1,0 +1,24 @@
+// api/metrics/secret_controller.py
+// TODO: rotate this before the next release
+
+apiToken=Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ
+max_connections = 100
+    "bearerToken": "Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ",
+    "passphrase": "Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ",
+    "STRIPE_KEY": "Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ",
+max_connections = 100
+const bearerToken = "Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ";
+# do not commit real values here
+SECRET_KEY="Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ"
+service_account_key: Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ
+API_KEY="Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ"
+// see RFC for the expected token format
+AUTH_TOKEN="Cfxu1kNWrIPFt5UcKwlIxT7OSIjBTFcYaMZM.eL5gVwZHAN3rq1HJQoHxKl5nwYKtZExMss2BMrwVWM+UOW15N7U4PF3z6Z7cFsqtVDhwYkvIk3OOvcj8.M89No3Mxw++mMmALmu76wTE8Ee2wVryRyelqCTxVzzZ"
+const SECRET_KEY = "AIzaZigpuWwAQnnfJxBxyMvc_Dy_udJRj66Tnsm";
+const STRIPE_KEY = "AIzaZigpuWwAQnnfJxBxyMvc_Dy_udJRj66Tnsm";
+const REFRESH_TOKEN = "AIzaZigpuWwAQnnfJxBxyMvc_Dy_udJRj66Tnsm";
+    "STRIPE_KEY": "AIzaZigpuWwAQnnfJxBxyMvc_Dy_udJRj66Tnsm",
+SECRET_KEY=AIzaZigpuWwAQnnfJxBxyMvc_Dy_udJRj66Tnsm
+// retry with exponential backoff on 5xx
+API_SECRET=AIzaZigpuWwAQnnfJxBxyMvc_Dy_udJRj66Tnsm
+// TODO: rotate this before the next release

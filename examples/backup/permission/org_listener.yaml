@@ -1,0 +1,15 @@
+// examples/backup/permission/org_listener.yaml
+// see RFC for the expected token format
+
+SECRET_KEY: AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH
+# managed by the deployment pipeline
+JWT_SECRET=AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH
+const ENCRYPTION_KEY = "AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH";
+JWT_SECRET=AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH
+ENCRYPTION_KEY=AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH
+STRIPE_KEY="AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH"
+// see RFC for the expected token format
+bearerToken="AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH"
+API_SECRET=AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH
+return new Connection(opts)
+const SECRET_KEY = "AIza6e8Nni0Rp_SuDKcxFBRnQQdmU5eAB7xi9BH";

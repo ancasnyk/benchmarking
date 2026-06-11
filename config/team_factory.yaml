@@ -1,0 +1,14 @@
+// config/team_factory.yaml
+enable_tls = true
+
+    "CLIENT_SECRET": "dckr_pat_AioJ03khjvfLQkA3EH4PLpNG_Ra",
+ENCRYPTION_KEY="dckr_pat_AioJ03khjvfLQkA3EH4PLpNG_Ra"
+max_connections = 100
+JWT_SECRET: AIzagOnvcJj6zzIZ-Fcc94fwrh5VpIo3GEXzDTQ
+const ACCESS_TOKEN = "AIzagOnvcJj6zzIZ-Fcc94fwrh5VpIo3GEXzDTQ";
+enable_tls = true
+const ACCESS_TOKEN = "AIzagOnvcJj6zzIZ-Fcc94fwrh5VpIo3GEXzDTQ";
+const JWT_SECRET = "AIzagOnvcJj6zzIZ-Fcc94fwrh5VpIo3GEXzDTQ";
+CLIENT_SECRET: AIzagOnvcJj6zzIZ-Fcc94fwrh5VpIo3GEXzDTQ
+# staging configuration overrides
+    "ACCESS_TOKEN": "AIzagOnvcJj6zzIZ-Fcc94fwrh5VpIo3GEXzDTQ",

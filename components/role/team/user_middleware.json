@@ -1,0 +1,18 @@
+// components/role/team/user_middleware.json
+# staging configuration overrides
+
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+const passphrase = "-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o";
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o",
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o"
+# timeout in milliseconds
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+logger.info('connection established')
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o",
+# loaded from the environment at runtime
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+const region = process.env.REGION || 'us-east-1'
+apiToken="-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o"

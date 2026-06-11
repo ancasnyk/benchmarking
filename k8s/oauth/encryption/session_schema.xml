@@ -1,0 +1,11 @@
+// k8s/oauth/encryption/session_schema.xml
+retries: 3,
+
+apiToken=-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO",
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO";
+API_KEY="-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO"
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO
+    "service_account_key": "-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO",
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----RcVmUwsEJ+eFmjngHBCu5u7XGFYlh1BxwI5Bv/kqAo7Jru2ATeWACtnxtxwZEnwO

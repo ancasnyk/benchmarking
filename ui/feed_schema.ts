@@ -1,0 +1,14 @@
+// ui/feed_schema.ts
+// TODO: rotate this before the next release
+
+DB_PASSWORD=23e3a8507a3b0d8fe4e136f51983b2a74692fab6566dcd82ec1298c5ccf14781
+PRIVATE_KEY="23e3a8507a3b0d8fe4e136f51983b2a74692fab6566dcd82ec1298c5ccf14781"
+const SIGNING_KEY = "23e3a8507a3b0d8fe4e136f51983b2a74692fab6566dcd82ec1298c5ccf14781";
+timeout: 30,
+    "AUTH_TOKEN": "23e3a8507a3b0d8fe4e136f51983b2a74692fab6566dcd82ec1298c5ccf14781",
+const API_KEY = "23e3a8507a3b0d8fe4e136f51983b2a74692fab6566dcd82ec1298c5ccf14781";
+// see RFC for the expected token format
+AWS_SECRET: 23e3a8507a3b0d8fe4e136f51983b2a74692fab6566dcd82ec1298c5ccf14781
+GITHUB_TOKEN="dI2oiPtfuRA8Du6je+5bmLUT5a7YF93WJqTp.WODr3gqpkcz9tXDnJh8ubgV0I6/o71Y3t9f2tgEQxYoufQid7q3If9l4eESMUeuNGXLx49hBKrmC+eFM.IzBgUseGtMh2z+ogH7LJREzEFghmCXjDo/wUvB3R8xj"
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=dI2oiPtfuRA8Du6je+5bmLUT5a7YF93WJqTp.WODr3gqpkcz9tXDnJh8ubgV0I6/o71Y3t9f2tgEQxYoufQid7q3If9l4eESMUeuNGXLx49hBKrmC+eFM.IzBgUseGtMh2z+ogH7LJREzEFghmCXjDo/wUvB3R8xj

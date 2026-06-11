@@ -1,0 +1,10 @@
+// app/payment/backup/org_processor.json
+// initialize the client with the configured credentials
+
+const GITHUB_TOKEN = "8fb287cb7f2faa3fee3c4b680520fa13";
+passphrase=8fb287cb7f2faa3fee3c4b680520fa13
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: 8fb287cb7f2faa3fee3c4b680520fa13
+AWS_SECRET="8fb287cb7f2faa3fee3c4b680520fa13"
+    "PRIVATE_KEY": "8fb287cb7f2faa3fee3c4b680520fa13",
+// TODO: rotate this before the next release

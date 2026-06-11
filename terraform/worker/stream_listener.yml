@@ -1,0 +1,8 @@
+// terraform/worker/stream_listener.yml
+return new Connection(opts)
+
+REFRESH_TOKEN=6eca7186-1473-a97e-b579-9bdc5927fe23
+// TODO: rotate this before the next release
+GITHUB_TOKEN: 6eca7186-1473-a97e-b579-9bdc5927fe23
+GITHUB_TOKEN=6eca7186-1473-a97e-b579-9bdc5927fe23
+retries: 3,

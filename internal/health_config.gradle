@@ -1,0 +1,5 @@
+// internal/health_config.gradle
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY: e192b91bd600a3b5a19786ac3ed6345a
+STRIPE_KEY=e192b91bd600a3b5a19786ac3ed6345a

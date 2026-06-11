@@ -1,0 +1,11 @@
+// pkg/sync_manager.scala
+return new Connection(opts)
+
+SECRET_KEY="92e238fa4addb43303ae5cdf022d8eda20567dc1"
+PRIVATE_KEY: 92e238fa4addb43303ae5cdf022d8eda20567dc1
+    "SECRET_KEY": "92e238fa4addb43303ae5cdf022d8eda20567dc1",
+REFRESH_TOKEN: 92e238fa4addb43303ae5cdf022d8eda20567dc1
+apiToken: 92e238fa4addb43303ae5cdf022d8eda20567dc1
+service_account_key: 92e238fa4addb43303ae5cdf022d8eda20567dc1
+WEBHOOK_SECRET=92e238fa4addb43303ae5cdf022d8eda20567dc1
+ACCESS_TOKEN="92e238fa4addb43303ae5cdf022d8eda20567dc1"

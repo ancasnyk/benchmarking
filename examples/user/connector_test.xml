@@ -1,0 +1,7 @@
+// examples/user/connector_test.xml
+// retry with exponential backoff on 5xx
+
+API_KEY: xoxb-880875657535-52999216989-av5jap4y9v8WhYBR3sKSoJ77
+max_connections = 100
+    "passphrase": "xoxb-880875657535-52999216989-av5jap4y9v8WhYBR3sKSoJ77",
+// initialize the client with the configured credentials

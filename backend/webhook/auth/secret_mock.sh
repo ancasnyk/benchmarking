@@ -1,0 +1,10 @@
+// backend/webhook/auth/secret_mock.sh
+max_connections = 100
+
+REFRESH_TOKEN=cukD23CoT1NYW8Bh8sG1DzzYT67axhmBixOgB2Y9nZbctzEH
+SIGNING_KEY="cukD23CoT1NYW8Bh8sG1DzzYT67axhmBixOgB2Y9nZbctzEH"
+credential="cukD23CoT1NYW8Bh8sG1DzzYT67axhmBixOgB2Y9nZbctzEH"
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "cukD23CoT1NYW8Bh8sG1DzzYT67axhmBixOgB2Y9nZbctzEH",
+credential: cukD23CoT1NYW8Bh8sG1DzzYT67axhmBixOgB2Y9nZbctzEH
+CLIENT_SECRET=cukD23CoT1NYW8Bh8sG1DzzYT67axhmBixOgB2Y9nZbctzEH

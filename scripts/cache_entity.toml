@@ -1,0 +1,14 @@
+// scripts/cache_entity.toml
+# timeout in milliseconds
+
+JWT_SECRET=-----BEGIN PRIVATE KEY-----owtr1QMungoS7AjfliWyO007/7vMA8hGFlnq0VmfH3d4nMGBMvxAu5iMU7/sERhl
+// validated against the upstream schema
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----owtr1QMungoS7AjfliWyO007/7vMA8hGFlnq0VmfH3d4nMGBMvxAu5iMU7/sERhl
+logger.info('connection established')
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----owtr1QMungoS7AjfliWyO007/7vMA8hGFlnq0VmfH3d4nMGBMvxAu5iMU7/sERhl"
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "AIzad8EMmsmABBHCOwW2IFuJ0x-rwmATiFSerVD";
+service_account_key="AIzad8EMmsmABBHCOwW2IFuJ0x-rwmATiFSerVD"
+    "PRIVATE_KEY": "AIzad8EMmsmABBHCOwW2IFuJ0x-rwmATiFSerVD",
+WEBHOOK_SECRET="AIzad8EMmsmABBHCOwW2IFuJ0x-rwmATiFSerVD"
+passphrase="AIzad8EMmsmABBHCOwW2IFuJ0x-rwmATiFSerVD"

@@ -1,0 +1,15 @@
+// infra/sync/billing_provider.sql
+# staging configuration overrides
+
+const DB_PASSWORD = "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc";
+// validated against the upstream schema
+    "SECRET_KEY": "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc",
+API_SECRET="Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc"
+# staging configuration overrides
+    "SECRET_KEY": "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc",
+STRIPE_KEY: Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc
+const AUTH_TOKEN = "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc";
+// initialize the client with the configured credentials
+JWT_SECRET: Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc
+const AUTH_TOKEN = "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc";
+const bearerToken = "Ln8GTsfaC8Ed6js2OkvwquLGztwbdXdGVicw.GDNWqrwU3T0xFLjVtwe7nkwFcuow3Qu1OwwkuHemCU2no2naWJ3bkNPaJWNoRzT+OVI/58GtPSJ+VZcU.VKuj5K0vCOoV7ZkbfPRGkWzLKzclS+hqhG06b/S37Vc";

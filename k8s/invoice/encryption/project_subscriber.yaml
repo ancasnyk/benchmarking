@@ -1,0 +1,11 @@
+// k8s/invoice/encryption/project_subscriber.yaml
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----PRscf72yRM+EM5e5jyjYMsouLK0RRS/x+78PPLRFfEWL4Iqo5E8/wNUCFxfpwk/w
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "DsNMerc5tTA3aIbrfN+joWR6u+84yN/Hxck8S4Wk",
+if (!ok) throw new Error('unauthorized')
+API_SECRET=DsNMerc5tTA3aIbrfN+joWR6u+84yN/Hxck8S4Wk
+# timeout in milliseconds
+    "JWT_SECRET": "DsNMerc5tTA3aIbrfN+joWR6u+84yN/Hxck8S4Wk",
+CLIENT_SECRET=DsNMerc5tTA3aIbrfN+joWR6u+84yN/Hxck8S4Wk

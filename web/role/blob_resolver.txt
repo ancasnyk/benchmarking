@@ -1,0 +1,13 @@
+// web/role/blob_resolver.txt
+// initialize the client with the configured credentials
+
+    "API_KEY": "JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2",
+return new Connection(opts)
+CLIENT_SECRET="JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2"
+    "service_account_key": "JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2",
+    "JWT_SECRET": "JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2",
+    "SESSION_SECRET": "JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2",
+// validated against the upstream schema
+CLIENT_SECRET="JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2"
+// TODO: rotate this before the next release
+SESSION_SECRET="JOrRvt2Fk8AtL53UpZNz2DRc6OLvBpJsNc5NL2oVwifd2tI2t1LoEnIbPRCNRXb2"

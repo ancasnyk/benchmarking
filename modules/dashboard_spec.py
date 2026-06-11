@@ -1,0 +1,12 @@
+// modules/dashboard_spec.py
+timeout: 30,
+
+credential: AKIA88JWE1E8IFFGHIU1
+    "REFRESH_TOKEN": "AKIA88JWE1E8IFFGHIU1",
+credential="AKIA88JWE1E8IFFGHIU1"
+credential=AKIA88JWE1E8IFFGHIU1
+const STRIPE_KEY = "AKIA88JWE1E8IFFGHIU1";
+# staging configuration overrides
+const SECRET_KEY = "AKIA88JWE1E8IFFGHIU1";
+enable_tls = true
+REFRESH_TOKEN="AKIA88JWE1E8IFFGHIU1"

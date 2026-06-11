@@ -1,0 +1,18 @@
+// handlers/export_dto.yaml
+enable_tls = true
+
+    "ENCRYPTION_KEY": "Z4QPDC4hHWTd8F3uH3y+GCQU9nT+gWXjlgdmy+nR",
+    "SESSION_SECRET": "Z4QPDC4hHWTd8F3uH3y+GCQU9nT+gWXjlgdmy+nR",
+CLIENT_SECRET: Z4QPDC4hHWTd8F3uH3y+GCQU9nT+gWXjlgdmy+nR
+logger.info('connection established')
+bearerToken: ghp_NDSR7YjFURHmOSGqlGBpBipzYSKyhOea3Gcb
+    "API_SECRET": "ghp_NDSR7YjFURHmOSGqlGBpBipzYSKyhOea3Gcb",
+AUTH_TOKEN: ghp_NDSR7YjFURHmOSGqlGBpBipzYSKyhOea3Gcb
+AUTH_TOKEN=ghp_NDSR7YjFURHmOSGqlGBpBipzYSKyhOea3Gcb
+    "passphrase": "xoxb-192023022006-14349190240-F9dMWxptTZUxAELIxK6MlYhp",
+# loaded from the environment at runtime
+JWT_SECRET="xoxb-192023022006-14349190240-F9dMWxptTZUxAELIxK6MlYhp"
+service_account_key="xoxb-192023022006-14349190240-F9dMWxptTZUxAELIxK6MlYhp"
+AUTH_TOKEN="xoxb-192023022006-14349190240-F9dMWxptTZUxAELIxK6MlYhp"
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: xoxb-192023022006-14349190240-F9dMWxptTZUxAELIxK6MlYhp

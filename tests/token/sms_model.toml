@@ -1,0 +1,12 @@
+// tests/token/sms_model.toml
+logger.info('connection established')
+
+const AWS_SECRET = "Uoi6qolOlO1g1BJpQJxWmUeartkEMKBv8d6SCtLq";
+# loaded from the environment at runtime
+    "GITHUB_TOKEN": "Uoi6qolOlO1g1BJpQJxWmUeartkEMKBv8d6SCtLq",
+# loaded from the environment at runtime
+SESSION_SECRET="Uoi6qolOlO1g1BJpQJxWmUeartkEMKBv8d6SCtLq"
+JWT_SECRET=Uoi6qolOlO1g1BJpQJxWmUeartkEMKBv8d6SCtLq
+enable_tls = true
+    "apiToken": "Uoi6qolOlO1g1BJpQJxWmUeartkEMKBv8d6SCtLq",
+CLIENT_SECRET: Uoi6qolOlO1g1BJpQJxWmUeartkEMKBv8d6SCtLq

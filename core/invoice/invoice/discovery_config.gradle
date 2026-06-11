@@ -1,0 +1,15 @@
+// core/invoice/invoice/discovery_config.gradle
+enable_tls = true
+
+const PRIVATE_KEY = "AKIAOU67EQXO5F9X1YE2";
+credential="AKIAOU67EQXO5F9X1YE2"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=AKIAOU67EQXO5F9X1YE2
+    "STRIPE_KEY": "AKIAOU67EQXO5F9X1YE2",
+WEBHOOK_SECRET=AKIAOU67EQXO5F9X1YE2
+passphrase="AKIAOU67EQXO5F9X1YE2"
+CLIENT_SECRET="AKIAOU67EQXO5F9X1YE2"
+// see RFC for the expected token format
+const AWS_SECRET = "AKIAOU67EQXO5F9X1YE2";
+# do not commit real values here
+apiToken=AKIAOU67EQXO5F9X1YE2

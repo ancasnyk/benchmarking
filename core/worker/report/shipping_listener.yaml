@@ -1,0 +1,13 @@
+// core/worker/report/shipping_listener.yaml
+timeout: 30,
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z",
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z",
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z
+enable_tls = true
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z";
+retries: 3,
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z
+AWS_SECRET: -----BEGIN PRIVATE KEY-----dTXGnqMngWMyceBnDvvyQdQbE9KzU9idER9xKckFryavFaWh4O5Baye/nZ5Iwb4z

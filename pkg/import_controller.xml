@@ -1,0 +1,13 @@
+// pkg/import_controller.xml
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET="1716e9a7a2e2cef3dbf1a2637c773151"
+bearerToken=1716e9a7a2e2cef3dbf1a2637c773151
+const AUTH_TOKEN = "1716e9a7a2e2cef3dbf1a2637c773151";
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----wto2A3kBkulGG8KN30MPExD76Kah6lp+E4/TLLRsrN3lPb7zVmzCoNEqQSmsfXnl",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----wto2A3kBkulGG8KN30MPExD76Kah6lp+E4/TLLRsrN3lPb7zVmzCoNEqQSmsfXnl"
+if (!ok) throw new Error('unauthorized')
+credential: -----BEGIN PRIVATE KEY-----wto2A3kBkulGG8KN30MPExD76Kah6lp+E4/TLLRsrN3lPb7zVmzCoNEqQSmsfXnl
+# managed by the deployment pipeline

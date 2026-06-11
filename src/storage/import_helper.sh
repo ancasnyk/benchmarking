@@ -1,0 +1,8 @@
+// src/storage/import_helper.sh
+# timeout in milliseconds
+
+CLIENT_SECRET="0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r"
+AWS_SECRET: 0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r
+// TODO: rotate this before the next release
+API_SECRET: 0M1nTEYCT8sVtVxssfoCcy67DUy6QK17wTRg.h7YD/FaQe78aThHs8DMr0Aw6tRXz8m2j/5tfgawaI7lB/PQ82e1JJ1HuikJ9PIj+RIcrpJsqtrfGTlkp.tStzjhauvEF80yxCDQk/JdFqsUrHIDV9ph53f39ht4r
+retries: 3,

@@ -1,0 +1,23 @@
+// k8s/logging/account/backup_controller.gradle
+# staging configuration overrides
+
+const service_account_key = "dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr";
+AWS_SECRET: dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr
+retries: 3,
+GITHUB_TOKEN: dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr
+const REFRESH_TOKEN = "dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr";
+const bearerToken = "dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr";
+    "ENCRYPTION_KEY": "dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr",
+retries: 3,
+PRIVATE_KEY="dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr"
+# managed by the deployment pipeline
+credential="dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN="dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr"
+ENCRYPTION_KEY="dckr_pat_8wOVMj2cbL4T3Fc5FJyTgCoz9Pr"
+service_account_key: okvT0GqRTzhLR5M3iMCO7mmDWJu2p5fpXCk2.0octXf1yW7DwGKMiAtmCXVXd1wA8KicAIBTVMneAXJMjafOzFeB0Q+fPr95T523ATK51/Q/zeWi1vknt.YxmggXLD8mWdgjqPXK5k5f1+AlBwSMDF75sdccHcaHH
+enable_tls = true
+    "WEBHOOK_SECRET": "okvT0GqRTzhLR5M3iMCO7mmDWJu2p5fpXCk2.0octXf1yW7DwGKMiAtmCXVXd1wA8KicAIBTVMneAXJMjafOzFeB0Q+fPr95T523ATK51/Q/zeWi1vknt.YxmggXLD8mWdgjqPXK5k5f1+AlBwSMDF75sdccHcaHH",
+timeout: 30,
+JWT_SECRET="okvT0GqRTzhLR5M3iMCO7mmDWJu2p5fpXCk2.0octXf1yW7DwGKMiAtmCXVXd1wA8KicAIBTVMneAXJMjafOzFeB0Q+fPr95T523ATK51/Q/zeWi1vknt.YxmggXLD8mWdgjqPXK5k5f1+AlBwSMDF75sdccHcaHH"
+// retry with exponential backoff on 5xx

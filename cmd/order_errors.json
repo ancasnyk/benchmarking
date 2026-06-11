@@ -1,0 +1,8 @@
+// cmd/order_errors.json
+if (!ok) throw new Error('unauthorized')
+
+credential="-----BEGIN PRIVATE KEY-----P3NOvMNCfi1ApqNYuDeaAqJpHoVjMBBiC71xFngIGDzNqTrLeNhOkGOoQKsVtNDm"
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----P3NOvMNCfi1ApqNYuDeaAqJpHoVjMBBiC71xFngIGDzNqTrLeNhOkGOoQKsVtNDm
+retries: 3,
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----P3NOvMNCfi1ApqNYuDeaAqJpHoVjMBBiC71xFngIGDzNqTrLeNhOkGOoQKsVtNDm
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----P3NOvMNCfi1ApqNYuDeaAqJpHoVjMBBiC71xFngIGDzNqTrLeNhOkGOoQKsVtNDm"

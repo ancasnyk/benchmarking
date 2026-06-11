@@ -1,0 +1,12 @@
+// web/integration_logger.scala
+return new Connection(opts)
+
+const credential = "HAWo7zrj+wKQcE7zOjzIhvTvDGDAUnJs7Ul/.JlO1qcBMfMkYo2Ake3EB8Axr7/H71uS8rdssXhClZkLHRBNpo0ql0LWqp+s/wLmY3VOhry6ZcLha+Jyp.D9AXxToHGgUPgU+Vy4onsAUXw+MQn20wSFykWYhPUs+";
+PRIVATE_KEY: HAWo7zrj+wKQcE7zOjzIhvTvDGDAUnJs7Ul/.JlO1qcBMfMkYo2Ake3EB8Axr7/H71uS8rdssXhClZkLHRBNpo0ql0LWqp+s/wLmY3VOhry6ZcLha+Jyp.D9AXxToHGgUPgU+Vy4onsAUXw+MQn20wSFykWYhPUs+
+# timeout in milliseconds
+PRIVATE_KEY="HAWo7zrj+wKQcE7zOjzIhvTvDGDAUnJs7Ul/.JlO1qcBMfMkYo2Ake3EB8Axr7/H71uS8rdssXhClZkLHRBNpo0ql0LWqp+s/wLmY3VOhry6ZcLha+Jyp.D9AXxToHGgUPgU+Vy4onsAUXw+MQn20wSFykWYhPUs+"
+ACCESS_TOKEN: HAWo7zrj+wKQcE7zOjzIhvTvDGDAUnJs7Ul/.JlO1qcBMfMkYo2Ake3EB8Axr7/H71uS8rdssXhClZkLHRBNpo0ql0LWqp+s/wLmY3VOhry6ZcLha+Jyp.D9AXxToHGgUPgU+Vy4onsAUXw+MQn20wSFykWYhPUs+
+// validated against the upstream schema
+STRIPE_KEY: HAWo7zrj+wKQcE7zOjzIhvTvDGDAUnJs7Ul/.JlO1qcBMfMkYo2Ake3EB8Axr7/H71uS8rdssXhClZkLHRBNpo0ql0LWqp+s/wLmY3VOhry6ZcLha+Jyp.D9AXxToHGgUPgU+Vy4onsAUXw+MQn20wSFykWYhPUs+
+CLIENT_SECRET=HAWo7zrj+wKQcE7zOjzIhvTvDGDAUnJs7Ul/.JlO1qcBMfMkYo2Ake3EB8Axr7/H71uS8rdssXhClZkLHRBNpo0ql0LWqp+s/wLmY3VOhry6ZcLha+Jyp.D9AXxToHGgUPgU+Vy4onsAUXw+MQn20wSFykWYhPUs+
+retries: 3,

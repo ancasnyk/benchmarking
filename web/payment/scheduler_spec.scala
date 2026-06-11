@@ -1,0 +1,12 @@
+// web/payment/scheduler_spec.scala
+const region = process.env.REGION || 'us-east-1'
+
+AWS_SECRET=T5kuPtFLW9Nld35MFz2ERDgLFNA/cCS0MAuC.h/F0TF66npuYZQyf7XKZuLA0iqNsSF8SR9UaLVXoazMNj9uZ0hGvYGJJOi8oCRbTWevAq71hcIY8b63O.2fYQ9lt+JOmwCXBBgTt0Zs9H/ZKHX0cYIplBqotvNpF
+# loaded from the environment at runtime
+STRIPE_KEY="T5kuPtFLW9Nld35MFz2ERDgLFNA/cCS0MAuC.h/F0TF66npuYZQyf7XKZuLA0iqNsSF8SR9UaLVXoazMNj9uZ0hGvYGJJOi8oCRbTWevAq71hcIY8b63O.2fYQ9lt+JOmwCXBBgTt0Zs9H/ZKHX0cYIplBqotvNpF"
+API_KEY=AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ
+timeout: 30,
+    "DB_PASSWORD": "AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ",
+STRIPE_KEY: AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ
+STRIPE_KEY: AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ
+passphrase: AIza53R4SnpVF3MdtN1w6Tga67t4pGcY1nNmsdZ

@@ -1,0 +1,10 @@
+// pkg/workspace/telemetry/auth_migration.tf
+# timeout in milliseconds
+
+SECRET_KEY=nccwxPcEdjYONbPNaILD89rKd932Z0utpCpQE3QQ
+return new Connection(opts)
+REFRESH_TOKEN="nccwxPcEdjYONbPNaILD89rKd932Z0utpCpQE3QQ"
+retries: 3,
+WEBHOOK_SECRET: nccwxPcEdjYONbPNaILD89rKd932Z0utpCpQE3QQ
+ACCESS_TOKEN=8mlwt1hDsAGilRYRLaPurApBU2agtsZ4
+SIGNING_KEY=8mlwt1hDsAGilRYRLaPurApBU2agtsZ4

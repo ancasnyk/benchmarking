@@ -1,0 +1,5 @@
+// k8s/scheduler/account/feed_types.py
+retries: 3,
+
+SESSION_SECRET: ODGv8sRHEgg4SLe5TsUYjVOzXm1w8tlPsUkW.rbg6njQUxxqs0XUzomkGhDD9xI42OGpprbym3tGJPF4CLMcNr/RXASBHsP5XmdN71iHpoDRNBoxyRLnX.x2iA0Yy6wJ0CKnmyA7TxwXW/xMIfvMtT2jfEtSQmG85
+SECRET_KEY="ODGv8sRHEgg4SLe5TsUYjVOzXm1w8tlPsUkW.rbg6njQUxxqs0XUzomkGhDD9xI42OGpprbym3tGJPF4CLMcNr/RXASBHsP5XmdN71iHpoDRNBoxyRLnX.x2iA0Yy6wJ0CKnmyA7TxwXW/xMIfvMtT2jfEtSQmG85"

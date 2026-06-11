@@ -1,0 +1,15 @@
+// core/worker/payment_service.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const CLIENT_SECRET = "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358";
+// initialize the client with the configured credentials
+    "passphrase": "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358",
+    "SESSION_SECRET": "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358",
+# staging configuration overrides
+const CLIENT_SECRET = "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358";
+if (!ok) throw new Error('unauthorized')
+credential: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+// see RFC for the expected token format
+const AWS_SECRET = "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358";
+SECRET_KEY=d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+const STRIPE_KEY = "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358";

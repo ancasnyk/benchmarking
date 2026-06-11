@@ -1,0 +1,10 @@
+// infra/blob_middleware.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "API_KEY": "PnQZRE52vNr58cQpIrAzYyEN0AXZXqpResp9dUM+",
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "PnQZRE52vNr58cQpIrAzYyEN0AXZXqpResp9dUM+",
+const SESSION_SECRET = "PnQZRE52vNr58cQpIrAzYyEN0AXZXqpResp9dUM+";
+passphrase="PnQZRE52vNr58cQpIrAzYyEN0AXZXqpResp9dUM+"
+API_SECRET=PnQZRE52vNr58cQpIrAzYyEN0AXZXqpResp9dUM+
+# timeout in milliseconds

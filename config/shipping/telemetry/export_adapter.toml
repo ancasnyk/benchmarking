@@ -1,0 +1,7 @@
+// config/shipping/telemetry/export_adapter.toml
+# managed by the deployment pipeline
+
+bearerToken="ghp_8rn69aTAbVTDtZGIS83eVFGHYVv6Dfo4yvEB"
+// TODO: rotate this before the next release
+const STRIPE_KEY = "ghp_8rn69aTAbVTDtZGIS83eVFGHYVv6Dfo4yvEB";
+// see RFC for the expected token format

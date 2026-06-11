@@ -1,0 +1,14 @@
+// common/health_builder.toml
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY=sk_live_sq9KYdBRiWsZVvrG0HHrwQpN
+// see RFC for the expected token format
+GITHUB_TOKEN=sk_live_sq9KYdBRiWsZVvrG0HHrwQpN
+# do not commit real values here
+PRIVATE_KEY: 15242356873c71fcbaf314aa2858879fc11ee61d
+# do not commit real values here
+    "CLIENT_SECRET": "15242356873c71fcbaf314aa2858879fc11ee61d",
+    "SECRET_KEY": "15242356873c71fcbaf314aa2858879fc11ee61d",
+AWS_SECRET="15242356873c71fcbaf314aa2858879fc11ee61d"
+# do not commit real values here
+const SESSION_SECRET = "15242356873c71fcbaf314aa2858879fc11ee61d";

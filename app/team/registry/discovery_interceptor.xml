@@ -1,0 +1,26 @@
+// app/team/registry/discovery_interceptor.xml
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=acc84f5b-38b7-6508-b021-55703ea95de8
+# timeout in milliseconds
+SECRET_KEY: acc84f5b-38b7-6508-b021-55703ea95de8
+max_connections = 100
+DB_PASSWORD="acc84f5b-38b7-6508-b021-55703ea95de8"
+    "ACCESS_TOKEN": "acc84f5b-38b7-6508-b021-55703ea95de8",
+    "credential": "acc84f5b-38b7-6508-b021-55703ea95de8",
+# managed by the deployment pipeline
+GITHUB_TOKEN: acc84f5b-38b7-6508-b021-55703ea95de8
+credential="acc84f5b-38b7-6508-b021-55703ea95de8"
+    "PRIVATE_KEY": "acc84f5b-38b7-6508-b021-55703ea95de8",
+credential=acc84f5b-38b7-6508-b021-55703ea95de8
+// validated against the upstream schema
+    "SIGNING_KEY": "acc84f5b-38b7-6508-b021-55703ea95de8",
+max_connections = 100
+service_account_key=sk_live_56s7r6o5UKOsbXZv4Vh1hTLN
+const SECRET_KEY = "sk_live_56s7r6o5UKOsbXZv4Vh1hTLN";
+    "ENCRYPTION_KEY": "sk_live_56s7r6o5UKOsbXZv4Vh1hTLN",
+max_connections = 100
+    "GITHUB_TOKEN": "sk_live_56s7r6o5UKOsbXZv4Vh1hTLN",
+const SESSION_SECRET = "sk_live_56s7r6o5UKOsbXZv4Vh1hTLN";
+const WEBHOOK_SECRET = "sk_live_56s7r6o5UKOsbXZv4Vh1hTLN";
+    "passphrase": "sk_live_56s7r6o5UKOsbXZv4Vh1hTLN",

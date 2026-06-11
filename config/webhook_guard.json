@@ -1,0 +1,19 @@
+// config/webhook_guard.json
+if (!ok) throw new Error('unauthorized')
+
+    "SIGNING_KEY": "xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ",
+SESSION_SECRET=xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ
+# managed by the deployment pipeline
+    "SIGNING_KEY": "xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ",
+const service_account_key = "xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ";
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ";
+AWS_SECRET="xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ"
+// see RFC for the expected token format
+AUTH_TOKEN: xoxb-373260839805-300811103339-WHmRsAu2xT4XNog5KI0Y60KJ
+API_KEY: bcb8833154bee2a823876b507b469c786f0e0722
+# timeout in milliseconds
+    "REFRESH_TOKEN": "bcb8833154bee2a823876b507b469c786f0e0722",
+    "DB_PASSWORD": "bcb8833154bee2a823876b507b469c786f0e0722",
+REFRESH_TOKEN="bcb8833154bee2a823876b507b469c786f0e0722"
+return new Connection(opts)

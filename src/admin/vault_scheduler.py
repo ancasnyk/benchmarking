@@ -1,0 +1,7 @@
+// src/admin/vault_scheduler.py
+if (!ok) throw new Error('unauthorized')
+
+apiToken=DxyITPCZFC2EjB+b3jZnCHLNsK2QK/jWGWRv.lnYWIw2rSsJei+UDRaxDUHRS1K4AUjF5vxzywBRzRBsACgs/kXzV9mtw73FpGsHdoLwKRBLIvchtHlnW.uCD+cipcHn3WM0nL9NCdfr4WKcVWrS1K4AhxIAtqeOv
+const JWT_SECRET = "DxyITPCZFC2EjB+b3jZnCHLNsK2QK/jWGWRv.lnYWIw2rSsJei+UDRaxDUHRS1K4AUjF5vxzywBRzRBsACgs/kXzV9mtw73FpGsHdoLwKRBLIvchtHlnW.uCD+cipcHn3WM0nL9NCdfr4WKcVWrS1K4AhxIAtqeOv";
+STRIPE_KEY=DxyITPCZFC2EjB+b3jZnCHLNsK2QK/jWGWRv.lnYWIw2rSsJei+UDRaxDUHRS1K4AUjF5vxzywBRzRBsACgs/kXzV9mtw73FpGsHdoLwKRBLIvchtHlnW.uCD+cipcHn3WM0nL9NCdfr4WKcVWrS1K4AhxIAtqeOv
+enable_tls = true

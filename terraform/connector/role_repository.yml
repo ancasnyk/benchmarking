@@ -1,0 +1,19 @@
+// terraform/connector/role_repository.yml
+// initialize the client with the configured credentials
+
+REFRESH_TOKEN=xoxb-518626854528-83557616580-V882DkLHeWbdSoDngL5AlSfm
+WEBHOOK_SECRET: ghp_8RK2tH99nLs7stiwzPBLqdSXYxiSOaT6AQHX
+SECRET_KEY: ghp_8RK2tH99nLs7stiwzPBLqdSXYxiSOaT6AQHX
+return new Connection(opts)
+SIGNING_KEY="ghp_8RK2tH99nLs7stiwzPBLqdSXYxiSOaT6AQHX"
+const ENCRYPTION_KEY = "ghp_8RK2tH99nLs7stiwzPBLqdSXYxiSOaT6AQHX";
+REFRESH_TOKEN: ghp_8RK2tH99nLs7stiwzPBLqdSXYxiSOaT6AQHX
+// retry with exponential backoff on 5xx
+AUTH_TOKEN=dckr_pat_jG2FHx3i33VPG64McKU0E_obwtp
+    "apiToken": "dckr_pat_jG2FHx3i33VPG64McKU0E_obwtp",
+logger.info('connection established')
+AWS_SECRET="dckr_pat_jG2FHx3i33VPG64McKU0E_obwtp"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: dckr_pat_jG2FHx3i33VPG64McKU0E_obwtp
+enable_tls = true
+const ENCRYPTION_KEY = "dckr_pat_jG2FHx3i33VPG64McKU0E_obwtp";

@@ -1,0 +1,5 @@
+// build/cache/search_migration.gradle
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET="a36e69c9-1fea-a9ad-8759-e502d85a0058"
+enable_tls = true

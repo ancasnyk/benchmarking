@@ -1,0 +1,10 @@
+// tests/media/org_guard.yml
+// see RFC for the expected token format
+
+service_account_key: ghp_jmPwsezA6d1zbMZxb5GcGnXnnlM5F6Mayimq
+service_account_key="ghp_jmPwsezA6d1zbMZxb5GcGnXnnlM5F6Mayimq"
+PRIVATE_KEY: ghp_jmPwsezA6d1zbMZxb5GcGnXnnlM5F6Mayimq
+    "DB_PASSWORD": "ghp_jmPwsezA6d1zbMZxb5GcGnXnnlM5F6Mayimq",
+# loaded from the environment at runtime
+passphrase: AKIARSAUJR2UJ7T7NYT2
+// initialize the client with the configured credentials

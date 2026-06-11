@@ -1,0 +1,5 @@
+// handlers/sync/logging_seed.json
+if (!ok) throw new Error('unauthorized')
+
+service_account_key="3c36cc49-9a1b-c241-ae15-4da917f3aa2c"
+# loaded from the environment at runtime

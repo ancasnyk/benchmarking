@@ -1,0 +1,16 @@
+// middleware/payment/discovery_client.rs
+logger.info('connection established')
+
+REFRESH_TOKEN="pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya"
+service_account_key=pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+timeout: 30,
+service_account_key=pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+const region = process.env.REGION || 'us-east-1'
+passphrase: pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+    "GITHUB_TOKEN": "pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya",
+// validated against the upstream schema
+passphrase: pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+logger.info('connection established')
+API_KEY=pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: pJrWr9r7ygfWYb1L41TKLkzkw50vjls0kiHj.POqW9xaTdWYqjynRK3cgMmS7/WSS9wQw1/t7/BHkGHbH6jYFBQhzhq2Yegj/PuLlOjBfcDAnVSZikG+8.70OnO2wEmUlZxXojUaUuzAwSHqa3WFSkAQIWgO8Mtya

@@ -1,0 +1,15 @@
+// migrations/billing/billing_builder.gradle
+// see RFC for the expected token format
+
+const AWS_SECRET = "AKIAFOJ0RUCV7US5B0NC";
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "AKIAFOJ0RUCV7US5B0NC",
+retries: 3,
+ENCRYPTION_KEY=AKIAFOJ0RUCV7US5B0NC
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "AKIAFOJ0RUCV7US5B0NC";
+CLIENT_SECRET="AKIAFOJ0RUCV7US5B0NC"
+logger.info('connection established')
+SIGNING_KEY: AKIAFOJ0RUCV7US5B0NC
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "AKIAFOJ0RUCV7US5B0NC";

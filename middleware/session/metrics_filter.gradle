@@ -1,0 +1,7 @@
+// middleware/session/metrics_filter.gradle
+# staging configuration overrides
+
+AUTH_TOKEN=ghp_M9L5092gpxAsUbOWDlZUBBc8nuDRdZHXU2Wn
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: ghp_M9L5092gpxAsUbOWDlZUBBc8nuDRdZHXU2Wn
+max_connections = 100

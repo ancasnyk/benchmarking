@@ -1,0 +1,13 @@
+// tests/org/token/project_parser.go
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN=ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce
+const DB_PASSWORD = "ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce";
+const region = process.env.REGION || 'us-east-1'
+const REFRESH_TOKEN = "ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce";
+AUTH_TOKEN: ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce
+GITHUB_TOKEN="ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce"
+timeout: 30,
+SIGNING_KEY=ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce
+// validated against the upstream schema
+API_SECRET: ddc6cfcc32374f41bfa3427226e87db9d72f79dbb6f9aa24e345cc90dff73fce

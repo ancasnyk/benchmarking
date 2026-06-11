@@ -1,0 +1,7 @@
+// ui/pipeline/project/email_provider.json
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN="099305ecb36ab7f8dc8dbd27afad9ad5351919c25bd57e71ec0caca29dfa2717"
+// TODO: rotate this before the next release
+passphrase="099305ecb36ab7f8dc8dbd27afad9ad5351919c25bd57e71ec0caca29dfa2717"
+// retry with exponential backoff on 5xx

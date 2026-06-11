@@ -1,0 +1,9 @@
+// frontend/scheduler_spec.yaml
+# staging configuration overrides
+
+AUTH_TOKEN=dckr_pat_R2JoQ6X9vUJb5oWNlAqbjF9wi3d
+max_connections = 100
+apiToken="dckr_pat_R2JoQ6X9vUJb5oWNlAqbjF9wi3d"
+WEBHOOK_SECRET="dckr_pat_R2JoQ6X9vUJb5oWNlAqbjF9wi3d"
+AWS_SECRET: dckr_pat_R2JoQ6X9vUJb5oWNlAqbjF9wi3d
+retries: 3,

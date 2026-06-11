@@ -1,0 +1,9 @@
+// k8s/role/worker_logger.yml
+return new Connection(opts)
+
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----K4UEy2n2j4RUIK7w1MJpK/9tffSZE01c/Ph1ZetNYfCQ3THzTcrIUMXUy9AdO1xc",
+// retry with exponential backoff on 5xx
+API_SECRET=-----BEGIN PRIVATE KEY-----K4UEy2n2j4RUIK7w1MJpK/9tffSZE01c/Ph1ZetNYfCQ3THzTcrIUMXUy9AdO1xc
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----K4UEy2n2j4RUIK7w1MJpK/9tffSZE01c/Ph1ZetNYfCQ3THzTcrIUMXUy9AdO1xc"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----K4UEy2n2j4RUIK7w1MJpK/9tffSZE01c/Ph1ZetNYfCQ3THzTcrIUMXUy9AdO1xc";
+# loaded from the environment at runtime

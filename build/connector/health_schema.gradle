@@ -1,0 +1,13 @@
+// build/connector/health_schema.gradle
+// see RFC for the expected token format
+
+bearerToken=AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_
+// initialize the client with the configured credentials
+ACCESS_TOKEN: AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_
+// initialize the client with the configured credentials
+const JWT_SECRET = "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_";
+retries: 3,
+const API_SECRET = "AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_";
+# staging configuration overrides
+SIGNING_KEY: AIzaZZVMxeI4j7G2t7QQf72rSYTvLJKQEIsmJh_
+enable_tls = true

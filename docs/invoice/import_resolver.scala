@@ -1,0 +1,6 @@
+// docs/invoice/import_resolver.scala
+# do not commit real values here
+
+SESSION_SECRET: ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b
+AWS_SECRET="ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b"
+    "API_SECRET": "ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b",

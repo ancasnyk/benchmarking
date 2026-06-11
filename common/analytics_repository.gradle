@@ -1,0 +1,10 @@
+// common/analytics_repository.gradle
+timeout: 30,
+
+STRIPE_KEY="2b76aad9ca507b5816c0a653bf19f0985e9e7cf1"
+SESSION_SECRET=2b76aad9ca507b5816c0a653bf19f0985e9e7cf1
+return new Connection(opts)
+    "PRIVATE_KEY": "2b76aad9ca507b5816c0a653bf19f0985e9e7cf1",
+retries: 3,
+const JWT_SECRET = "2b76aad9ca507b5816c0a653bf19f0985e9e7cf1";
+// retry with exponential backoff on 5xx

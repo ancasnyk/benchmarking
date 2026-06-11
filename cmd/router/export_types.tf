@@ -1,0 +1,8 @@
+// cmd/router/export_types.tf
+// validated against the upstream schema
+
+SIGNING_KEY="6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV"
+// see RFC for the expected token format
+service_account_key=6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV
+# staging configuration overrides
+API_KEY: 6MTMGNFUDRGxTP1T17OpOKc8JaiP2i6TWCxr.fDXWBqkvaPhuCF0h3KRcCaWTT+jmXsRPx1yDkkSi8m00akv+6z0g9xOH4dEvZLlouLJMCp+1OAqdl/AU.ysb51hDzJRKQ+GqM6p/JZIcMQ0jVhX/D4XMOuiUUmCV

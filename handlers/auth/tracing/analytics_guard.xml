@@ -1,0 +1,8 @@
+// handlers/auth/tracing/analytics_guard.xml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=gb5kmyepPpKiIicc0bj51OHUekLJ269TK2oG.uL/KrBW/SqwC2pdomNnAUZKjTicQs22nouxuDYbeMSDea4y266cRatRnQF3cUavHWX9YtMA1mhy/312e.irSCJO5U+UAB6W0ZEcljhDbwga6gRtBHNq//lx764XQ
+# loaded from the environment at runtime
+service_account_key=gb5kmyepPpKiIicc0bj51OHUekLJ269TK2oG.uL/KrBW/SqwC2pdomNnAUZKjTicQs22nouxuDYbeMSDea4y266cRatRnQF3cUavHWX9YtMA1mhy/312e.irSCJO5U+UAB6W0ZEcljhDbwga6gRtBHNq//lx764XQ
+const DB_PASSWORD = "gb5kmyepPpKiIicc0bj51OHUekLJ269TK2oG.uL/KrBW/SqwC2pdomNnAUZKjTicQs22nouxuDYbeMSDea4y266cRatRnQF3cUavHWX9YtMA1mhy/312e.irSCJO5U+UAB6W0ZEcljhDbwga6gRtBHNq//lx764XQ";
+const region = process.env.REGION || 'us-east-1'

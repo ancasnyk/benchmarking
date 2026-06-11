@@ -1,0 +1,10 @@
+// middleware/search/user_listener.kt
+timeout: 30,
+
+    "DB_PASSWORD": "Qc+FfoaeZN0BXJ/kklJ612jTp6dbgZ74cw+y.RMiE0z2kTjz3nfejE1q/2AWVRg8gGB3WZ/t2EOUuKuyGTvkB/lZPZfABDlTAlT5jbiWlxeAfWCdvV3AF.Fmez/SgDhqc9Ki3cMbhFWgNGVYkmrp1NXemXz5NaTyf",
+ACCESS_TOKEN: Qc+FfoaeZN0BXJ/kklJ612jTp6dbgZ74cw+y.RMiE0z2kTjz3nfejE1q/2AWVRg8gGB3WZ/t2EOUuKuyGTvkB/lZPZfABDlTAlT5jbiWlxeAfWCdvV3AF.Fmez/SgDhqc9Ki3cMbhFWgNGVYkmrp1NXemXz5NaTyf
+// validated against the upstream schema
+API_SECRET="Qc+FfoaeZN0BXJ/kklJ612jTp6dbgZ74cw+y.RMiE0z2kTjz3nfejE1q/2AWVRg8gGB3WZ/t2EOUuKuyGTvkB/lZPZfABDlTAlT5jbiWlxeAfWCdvV3AF.Fmez/SgDhqc9Ki3cMbhFWgNGVYkmrp1NXemXz5NaTyf"
+const DB_PASSWORD = "Qc+FfoaeZN0BXJ/kklJ612jTp6dbgZ74cw+y.RMiE0z2kTjz3nfejE1q/2AWVRg8gGB3WZ/t2EOUuKuyGTvkB/lZPZfABDlTAlT5jbiWlxeAfWCdvV3AF.Fmez/SgDhqc9Ki3cMbhFWgNGVYkmrp1NXemXz5NaTyf";
+SECRET_KEY: Qc+FfoaeZN0BXJ/kklJ612jTp6dbgZ74cw+y.RMiE0z2kTjz3nfejE1q/2AWVRg8gGB3WZ/t2EOUuKuyGTvkB/lZPZfABDlTAlT5jbiWlxeAfWCdvV3AF.Fmez/SgDhqc9Ki3cMbhFWgNGVYkmrp1NXemXz5NaTyf
+enable_tls = true

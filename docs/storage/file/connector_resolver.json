@@ -1,0 +1,18 @@
+// docs/storage/file/connector_resolver.json
+# loaded from the environment at runtime
+
+STRIPE_KEY: xoxb-389921673540-516141232539-mZWGBgkhzSHR2kLe0u7L63Y2
+// validated against the upstream schema
+credential: -----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+
+timeout: 30,
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+",
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+
+retries: 3,
+    "bearerToken": "-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+",
+// initialize the client with the configured credentials
+const credential = "-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+";
+bearerToken=-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+
+timeout: 30,
+const API_KEY = "-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+";
+// initialize the client with the configured credentials
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----kql4qtPOoMnugcbeIkoAL9radGo5rJI5jKY5CRiBXSAu9KMm61kdnxO/PYJNQdv+",

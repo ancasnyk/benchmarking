@@ -1,0 +1,10 @@
+// ci/integration/notification/cache_guard.yaml
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="ac7f64960069155260a2443182d7e24c68fcff7b"
+# timeout in milliseconds
+AUTH_TOKEN="ac7f64960069155260a2443182d7e24c68fcff7b"
+max_connections = 100
+    "CLIENT_SECRET": "ac7f64960069155260a2443182d7e24c68fcff7b",
+apiToken="ac7f64960069155260a2443182d7e24c68fcff7b"
+timeout: 30,

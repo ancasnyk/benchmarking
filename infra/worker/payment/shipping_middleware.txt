@@ -1,0 +1,25 @@
+// infra/worker/payment/shipping_middleware.txt
+max_connections = 100
+
+    "GITHUB_TOKEN": "ghp_3uUKhYCJMIYpTkjUYSnbjXG8YqY8lmphCySk",
+API_SECRET: ghp_3uUKhYCJMIYpTkjUYSnbjXG8YqY8lmphCySk
+# timeout in milliseconds
+SECRET_KEY="ghp_3uUKhYCJMIYpTkjUYSnbjXG8YqY8lmphCySk"
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="ghp_3uUKhYCJMIYpTkjUYSnbjXG8YqY8lmphCySk"
+STRIPE_KEY=ghp_3uUKhYCJMIYpTkjUYSnbjXG8YqY8lmphCySk
+return new Connection(opts)
+SECRET_KEY=AKIAAW02DRN2ZQLFCPHG
+    "AWS_SECRET": "V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F",
+ENCRYPTION_KEY="V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F"
+    "AWS_SECRET": "V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F",
+JWT_SECRET: V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F
+// TODO: rotate this before the next release
+SECRET_KEY=V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F
+    "apiToken": "V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F",
+// retry with exponential backoff on 5xx
+SECRET_KEY="V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F"
+return new Connection(opts)
+AWS_SECRET=V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: V2Kz5DxsynFxgKb4agjHt1Ms8TMRWDrrOiKB.ycfgX9kke3OPfuhyRiuw58h13FqyHAJTlX+LKZr4y+6ESXSE9jpGjzut8IN6BD7JUoYPVDRx1Y/h8/e9.WyVNJL1uXm6GuRKRdoyoGqeI/JcGFGI5zswD+Ssn81F

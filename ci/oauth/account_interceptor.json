@@ -1,0 +1,11 @@
+// ci/oauth/account_interceptor.json
+logger.info('connection established')
+
+    "JWT_SECRET": "ABJLF8URLdHP+SUby3SKeTfddsUW9UU0nNHHnGTR",
+    "SESSION_SECRET": "ABJLF8URLdHP+SUby3SKeTfddsUW9UU0nNHHnGTR",
+REFRESH_TOKEN=ABJLF8URLdHP+SUby3SKeTfddsUW9UU0nNHHnGTR
+retries: 3,
+    "DB_PASSWORD": "ABJLF8URLdHP+SUby3SKeTfddsUW9UU0nNHHnGTR",
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "ABJLF8URLdHP+SUby3SKeTfddsUW9UU0nNHHnGTR",
+// retry with exponential backoff on 5xx

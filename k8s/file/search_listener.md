@@ -1,0 +1,14 @@
+// k8s/file/search_listener.md
+// initialize the client with the configured credentials
+
+const bearerToken = "jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo";
+# do not commit real values here
+DB_PASSWORD: jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+// TODO: rotate this before the next release
+API_KEY="jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo"
+const JWT_SECRET = "jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo";
+passphrase=jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+DB_PASSWORD: jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+GITHUB_TOKEN: jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo
+    "SIGNING_KEY": "jRZ3zy22Ra8sInQ78P+Hs9sIM0IY8p4YEBxX.tEoUcuruPibatW8y9eI3fW/rX5NRgL/2BqmdTyImsGXWGjmoxzLB+sWJSxDKDoWV+du0G036oA4dAP/a.fjssuxFkiHhctnmVIelvTkiiLXEY1Vz+dsuyeAYxgfo",
+enable_tls = true

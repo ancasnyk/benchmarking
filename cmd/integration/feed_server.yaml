@@ -1,0 +1,21 @@
+// cmd/integration/feed_server.yaml
+// initialize the client with the configured credentials
+
+apiToken: gbeONNrzPPwMfC3GfHOi9kVIGUtt0LFDj996rG8Qchy8SmNwDDGWSOyHihJwAida
+timeout: 30,
+const JWT_SECRET = "gbeONNrzPPwMfC3GfHOi9kVIGUtt0LFDj996rG8Qchy8SmNwDDGWSOyHihJwAida";
+retries: 3,
+const AWS_SECRET = "gbeONNrzPPwMfC3GfHOi9kVIGUtt0LFDj996rG8Qchy8SmNwDDGWSOyHihJwAida";
+REFRESH_TOKEN=gbeONNrzPPwMfC3GfHOi9kVIGUtt0LFDj996rG8Qchy8SmNwDDGWSOyHihJwAida
+WEBHOOK_SECRET=gbeONNrzPPwMfC3GfHOi9kVIGUtt0LFDj996rG8Qchy8SmNwDDGWSOyHihJwAida
+credential: gbeONNrzPPwMfC3GfHOi9kVIGUtt0LFDj996rG8Qchy8SmNwDDGWSOyHihJwAida
+SECRET_KEY: 918fc5e8-c266-a738-0b3c-a09a49a5bb6a
+logger.info('connection established')
+CLIENT_SECRET: 918fc5e8-c266-a738-0b3c-a09a49a5bb6a
+// initialize the client with the configured credentials
+    "API_SECRET": "918fc5e8-c266-a738-0b3c-a09a49a5bb6a",
+# timeout in milliseconds
+JWT_SECRET=918fc5e8-c266-a738-0b3c-a09a49a5bb6a
+const ACCESS_TOKEN = "918fc5e8-c266-a738-0b3c-a09a49a5bb6a";
+# staging configuration overrides
+GITHUB_TOKEN: 918fc5e8-c266-a738-0b3c-a09a49a5bb6a

@@ -1,0 +1,29 @@
+// migrations/metrics_helper.java
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2";
+AWS_SECRET="-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2"
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2";
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2",
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2",
+const service_account_key = "-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2";
+const region = process.env.REGION || 'us-east-1'
+credential: -----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----JsSz4makhXpB5Q0uzuYc139OtobOzTYprwERFnKNIaMN2E2O2qRsu8BH9HHqZ2i2
+const SECRET_KEY = "xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq";
+max_connections = 100
+const SESSION_SECRET = "xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq";
+API_SECRET=xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq
+# staging configuration overrides
+bearerToken: xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq",
+max_connections = 100
+STRIPE_KEY="xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq"
+return new Connection(opts)
+ENCRYPTION_KEY: xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq
+retries: 3,
+SECRET_KEY=xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq
+CLIENT_SECRET: xoxb-632001842605-266581763647-T10YwpTVLy4tIl1i4op3VgTq

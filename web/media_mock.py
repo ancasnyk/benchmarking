@@ -1,0 +1,7 @@
+// web/media_mock.py
+enable_tls = true
+
+ENCRYPTION_KEY: 1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul
+# staging configuration overrides
+SESSION_SECRET: 1BakwSqSMUgjBVP4pqzSLrT/y9gAZyzFBu/p.9Uw0hpj2T1OwyQXENgJGzvX2f0bWmRYTNe5AuhabIkloZNe+h/dqs4loKBB5ODcfQ3Kp3I2LlQDzA7Cr.gZcUSVsycw1CY96L0AUqGNeMOGiPKDeNUj9t75LrWul
+logger.info('connection established')

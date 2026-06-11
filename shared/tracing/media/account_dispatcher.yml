@@ -1,0 +1,14 @@
+// shared/tracing/media/account_dispatcher.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "credential": "xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD",
+    "ACCESS_TOKEN": "xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD",
+apiToken="xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD"
+const DB_PASSWORD = "xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD";
+    "AWS_SECRET": "xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD",
+# timeout in milliseconds
+WEBHOOK_SECRET=xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD
+# staging configuration overrides
+    "SESSION_SECRET": "xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD",
+AUTH_TOKEN="xoxb-545700423755-850990046712-M963PY32CH0vrry6ryT4RLvD"
+# do not commit real values here

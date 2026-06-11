@@ -1,0 +1,16 @@
+// web/tracing_filter.yml
+max_connections = 100
+
+ACCESS_TOKEN="dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs"
+logger.info('connection established')
+SIGNING_KEY: dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs
+// see RFC for the expected token format
+AUTH_TOKEN: dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs
+# staging configuration overrides
+    "SIGNING_KEY": "dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs",
+SESSION_SECRET="dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs"
+return new Connection(opts)
+AWS_SECRET=dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs
+ENCRYPTION_KEY="dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs"
+// see RFC for the expected token format
+const bearerToken = "dckr_pat_ZS9lIGt_4Nhtv-75Ci0KiT1kkOs";

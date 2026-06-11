@@ -1,0 +1,7 @@
+// services/email/profile/project_parser.php
+# staging configuration overrides
+
+PRIVATE_KEY="Gb1Y+LPjk6CiC9c8uTtdBr3H8Fi1awz4qhAZ.ov0xyh+F6C+IOfrpN2jRTs1gYjWCkJkDbsVH3U5p90qsnVJh34QHxFX179dEtxMQIJAsB+1OItw3G+he.LssIFWmZSqfWESUlWvz6Ur70KfXmJDXB6+7ihw3EyDj"
+logger.info('connection established')
+ENCRYPTION_KEY="Gb1Y+LPjk6CiC9c8uTtdBr3H8Fi1awz4qhAZ.ov0xyh+F6C+IOfrpN2jRTs1gYjWCkJkDbsVH3U5p90qsnVJh34QHxFX179dEtxMQIJAsB+1OItw3G+he.LssIFWmZSqfWESUlWvz6Ur70KfXmJDXB6+7ihw3EyDj"
+    "API_KEY": "Gb1Y+LPjk6CiC9c8uTtdBr3H8Fi1awz4qhAZ.ov0xyh+F6C+IOfrpN2jRTs1gYjWCkJkDbsVH3U5p90qsnVJh34QHxFX179dEtxMQIJAsB+1OItw3G+he.LssIFWmZSqfWESUlWvz6Ur70KfXmJDXB6+7ihw3EyDj",

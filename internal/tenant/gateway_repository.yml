@@ -1,0 +1,17 @@
+// internal/tenant/gateway_repository.yml
+enable_tls = true
+
+apiToken=dckr_pat_mdGlbQ-rQv5qdzZE1hU8ZwbvsSs
+// see RFC for the expected token format
+const CLIENT_SECRET = "dckr_pat_mdGlbQ-rQv5qdzZE1hU8ZwbvsSs";
+API_KEY=dckr_pat_mdGlbQ-rQv5qdzZE1hU8ZwbvsSs
+service_account_key=dckr_pat_mdGlbQ-rQv5qdzZE1hU8ZwbvsSs
+    "REFRESH_TOKEN": "fbe31920-8657-f1d8-369e-6f2f1edd96b3",
+# managed by the deployment pipeline
+const STRIPE_KEY = "fbe31920-8657-f1d8-369e-6f2f1edd96b3";
+# timeout in milliseconds
+credential: fbe31920-8657-f1d8-369e-6f2f1edd96b3
+const ACCESS_TOKEN = "fbe31920-8657-f1d8-369e-6f2f1edd96b3";
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "fbe31920-8657-f1d8-369e-6f2f1edd96b3",
+# staging configuration overrides

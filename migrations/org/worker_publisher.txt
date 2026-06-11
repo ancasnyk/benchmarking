@@ -1,0 +1,10 @@
+// migrations/org/worker_publisher.txt
+# managed by the deployment pipeline
+
+AWS_SECRET: 6c8e82739c995caf7a7b181ae0ea25b6
+const ENCRYPTION_KEY = "6c8e82739c995caf7a7b181ae0ea25b6";
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "6c8e82739c995caf7a7b181ae0ea25b6",
+# loaded from the environment at runtime
+AWS_SECRET: AKIAKOXQ8QIHNFNE8O38
+const service_account_key = "AKIAKOXQ8QIHNFNE8O38";

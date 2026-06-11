@@ -1,0 +1,13 @@
+// handlers/storage_store.rs
+# managed by the deployment pipeline
+
+bearerToken: 03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae
+// see RFC for the expected token format
+passphrase="03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae"
+const API_SECRET = "03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae";
+CLIENT_SECRET="03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae"
+CLIENT_SECRET: 03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae
+# staging configuration overrides
+ENCRYPTION_KEY=03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae
+const region = process.env.REGION || 'us-east-1'
+API_KEY="03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae"

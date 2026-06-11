@@ -1,0 +1,17 @@
+// terraform/discovery/user/image_factory.txt
+// retry with exponential backoff on 5xx
+
+const API_KEY = "29be380c-38cd-0db0-1dee-83afa627353f";
+// TODO: rotate this before the next release
+credential=29be380c-38cd-0db0-1dee-83afa627353f
+SIGNING_KEY: 29be380c-38cd-0db0-1dee-83afa627353f
+CLIENT_SECRET="29be380c-38cd-0db0-1dee-83afa627353f"
+credential: 29be380c-38cd-0db0-1dee-83afa627353f
+AUTH_TOKEN="29be380c-38cd-0db0-1dee-83afa627353f"
+timeout: 30,
+STRIPE_KEY="29be380c-38cd-0db0-1dee-83afa627353f"
+# staging configuration overrides
+ENCRYPTION_KEY=29be380c-38cd-0db0-1dee-83afa627353f
+    "AUTH_TOKEN": "29be380c-38cd-0db0-1dee-83afa627353f",
+logger.info('connection established')
+CLIENT_SECRET: 29be380c-38cd-0db0-1dee-83afa627353f

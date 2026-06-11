@@ -1,0 +1,19 @@
+// build/org/queue_server.toml
+return new Connection(opts)
+
+const SECRET_KEY = "AKIA4ZN4S6MDS6ABQ6Y9";
+    "ACCESS_TOKEN": "AKIA4ZN4S6MDS6ABQ6Y9",
+retries: 3,
+SESSION_SECRET="AKIA4ZN4S6MDS6ABQ6Y9"
+const DB_PASSWORD = "AKIA4ZN4S6MDS6ABQ6Y9";
+    "STRIPE_KEY": "AKIA4ZN4S6MDS6ABQ6Y9",
+logger.info('connection established')
+credential: AKIA4ZN4S6MDS6ABQ6Y9
+DB_PASSWORD="AKIA4ZN4S6MDS6ABQ6Y9"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: 94LrK3XtkyOLtA5u7jVfZO3/i0McfpQPmBMs.+YptuufvvHIjQ2GuWUS3zSorTu+hUsRe3gwuFjAN0L1Nxnpn3iu643nyyavVnHQCjOt5uqjgRaSvbVwT.VvdBaYObxz6R/BLaW54+UGF4b7cI4OGfT7Zb7CDoWLZ
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET: 94LrK3XtkyOLtA5u7jVfZO3/i0McfpQPmBMs.+YptuufvvHIjQ2GuWUS3zSorTu+hUsRe3gwuFjAN0L1Nxnpn3iu643nyyavVnHQCjOt5uqjgRaSvbVwT.VvdBaYObxz6R/BLaW54+UGF4b7cI4OGfT7Zb7CDoWLZ
+const bearerToken = "94LrK3XtkyOLtA5u7jVfZO3/i0McfpQPmBMs.+YptuufvvHIjQ2GuWUS3zSorTu+hUsRe3gwuFjAN0L1Nxnpn3iu643nyyavVnHQCjOt5uqjgRaSvbVwT.VvdBaYObxz6R/BLaW54+UGF4b7cI4OGfT7Zb7CDoWLZ";
+CLIENT_SECRET=94LrK3XtkyOLtA5u7jVfZO3/i0McfpQPmBMs.+YptuufvvHIjQ2GuWUS3zSorTu+hUsRe3gwuFjAN0L1Nxnpn3iu643nyyavVnHQCjOt5uqjgRaSvbVwT.VvdBaYObxz6R/BLaW54+UGF4b7cI4OGfT7Zb7CDoWLZ
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,8 @@
+// scripts/permission/account_subscriber.toml
+logger.info('connection established')
+
+CLIENT_SECRET: ghp_I2n6GtEjwbZloJlf8c6e6HgE0J9WKmQJ8Ait
+// initialize the client with the configured credentials
+const STRIPE_KEY = "ghp_I2n6GtEjwbZloJlf8c6e6HgE0J9WKmQJ8Ait";
+API_KEY="ghp_I2n6GtEjwbZloJlf8c6e6HgE0J9WKmQJ8Ait"
+logger.info('connection established')

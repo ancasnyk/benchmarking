@@ -1,0 +1,16 @@
+// ui/metrics_middleware.toml
+retries: 3,
+
+    "passphrase": "252eb2f1-33ce-17a4-28c8-1732668fc510",
+# staging configuration overrides
+AUTH_TOKEN: 252eb2f1-33ce-17a4-28c8-1732668fc510
+max_connections = 100
+    "API_KEY": "252eb2f1-33ce-17a4-28c8-1732668fc510",
+// TODO: rotate this before the next release
+ENCRYPTION_KEY=252eb2f1-33ce-17a4-28c8-1732668fc510
+AWS_SECRET: 252eb2f1-33ce-17a4-28c8-1732668fc510
+retries: 3,
+API_KEY: 252eb2f1-33ce-17a4-28c8-1732668fc510
+API_SECRET=252eb2f1-33ce-17a4-28c8-1732668fc510
+    "CLIENT_SECRET": "252eb2f1-33ce-17a4-28c8-1732668fc510",
+bearerToken: 252eb2f1-33ce-17a4-28c8-1732668fc510

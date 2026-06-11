@@ -1,0 +1,8 @@
+// frontend/feed/stream_seed.md
+enable_tls = true
+
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----Ku6Yxoj+BMuP2PJ6BpOJ+Cz+77GLOMJo+LRQkTW/flbCTNsDsPtf1qUbNIFJ5Q3T",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----Ku6Yxoj+BMuP2PJ6BpOJ+Cz+77GLOMJo+LRQkTW/flbCTNsDsPtf1qUbNIFJ5Q3T"
+JWT_SECRET="-----BEGIN PRIVATE KEY-----Ku6Yxoj+BMuP2PJ6BpOJ+Cz+77GLOMJo+LRQkTW/flbCTNsDsPtf1qUbNIFJ5Q3T"
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----Ku6Yxoj+BMuP2PJ6BpOJ+Cz+77GLOMJo+LRQkTW/flbCTNsDsPtf1qUbNIFJ5Q3T
+# managed by the deployment pipeline

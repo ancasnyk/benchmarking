@@ -1,0 +1,6 @@
+// cmd/feed_service.js
+return new Connection(opts)
+
+SECRET_KEY="yHbUdUNsZSZucFJ2PKLTCZRt4mRc2rC3jcHfeAHBdsKatriL6RhBV5MxIHlAJzQw"
+credential="yHbUdUNsZSZucFJ2PKLTCZRt4mRc2rC3jcHfeAHBdsKatriL6RhBV5MxIHlAJzQw"
+DB_PASSWORD: yHbUdUNsZSZucFJ2PKLTCZRt4mRc2rC3jcHfeAHBdsKatriL6RhBV5MxIHlAJzQw

@@ -1,0 +1,13 @@
+// ci/backup/analytics/proxy_constants.css
+logger.info('connection established')
+
+const API_KEY = "-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg";
+bearerToken="-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg"
+# timeout in milliseconds
+credential="-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg";
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg";
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg";
+    "apiToken": "-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg",
+JWT_SECRET=-----BEGIN PRIVATE KEY-----wk0iGZ3MF7FHth3nP97rVIoUUn9tG400Qpj05ZhkNXW7K7Vle5Rc1xBIKtrc8OLg
+// TODO: rotate this before the next release

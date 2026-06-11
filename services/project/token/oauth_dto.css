@@ -1,0 +1,18 @@
+// services/project/token/oauth_dto.css
+# staging configuration overrides
+
+    "ENCRYPTION_KEY": "DiH2lQoa1S3HVnSRhETOjif2aS3Sx9OpOmzIoLifMPn2tWdtJT2aySUunvi4oPP3",
+service_account_key="DiH2lQoa1S3HVnSRhETOjif2aS3Sx9OpOmzIoLifMPn2tWdtJT2aySUunvi4oPP3"
+STRIPE_KEY: DiH2lQoa1S3HVnSRhETOjif2aS3Sx9OpOmzIoLifMPn2tWdtJT2aySUunvi4oPP3
+// validated against the upstream schema
+const JWT_SECRET = "DiH2lQoa1S3HVnSRhETOjif2aS3Sx9OpOmzIoLifMPn2tWdtJT2aySUunvi4oPP3";
+API_SECRET="AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo"
+passphrase="AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo"
+PRIVATE_KEY="AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo"
+service_account_key=AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo
+retries: 3,
+credential=AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo
+// validated against the upstream schema
+AUTH_TOKEN: AIzavpeMh4QCMVA_muXwzj1N_EZFzahtvRegvTo

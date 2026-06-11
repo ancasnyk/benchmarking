@@ -1,0 +1,13 @@
+// docs/session/email_migration.css
+max_connections = 100
+
+    "ACCESS_TOKEN": "cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo",
+# staging configuration overrides
+ACCESS_TOKEN=cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo
+SESSION_SECRET: cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo
+const SIGNING_KEY = "cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo";
+# staging configuration overrides
+API_KEY="cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo"
+API_KEY=cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo
+const region = process.env.REGION || 'us-east-1'
+const AWS_SECRET = "cDycpE2fIGRRB+WJolO5ptn88rd8v+IwBg6y.i290eWscPRTx13cKQI3ftZD5Q0FrFNVocK+nOhkifZjSr5jHGJ+FUW9XyLxKu/UTBp9alUvgRzIlzGr9.Ndunhalip9Gp7GT1IooSSHlUZm8CLKKIrA2lLbJ9hlo";

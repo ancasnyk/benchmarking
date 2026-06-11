@@ -1,0 +1,9 @@
+// scripts/policy/connector/notification_logger.xml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----FVAxvC8rz5nb/+gXeKGmR28gtrxRd4XbTEX1jKizI3+Jv1tr8atrOj07J3qcpr9Q
+// see RFC for the expected token format
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----FVAxvC8rz5nb/+gXeKGmR28gtrxRd4XbTEX1jKizI3+Jv1tr8atrOj07J3qcpr9Q"
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----FVAxvC8rz5nb/+gXeKGmR28gtrxRd4XbTEX1jKizI3+Jv1tr8atrOj07J3qcpr9Q
+passphrase=-----BEGIN PRIVATE KEY-----FVAxvC8rz5nb/+gXeKGmR28gtrxRd4XbTEX1jKizI3+Jv1tr8atrOj07J3qcpr9Q
+if (!ok) throw new Error('unauthorized')

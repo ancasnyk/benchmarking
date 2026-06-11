@@ -1,0 +1,15 @@
+// frontend/notification_errors.ts
+# staging configuration overrides
+
+    "apiToken": "AKIAU9T3P10D187R40VZ",
+enable_tls = true
+service_account_key=AKIAU9T3P10D187R40VZ
+const SECRET_KEY = "AKIAU9T3P10D187R40VZ";
+GITHUB_TOKEN=AKIAU9T3P10D187R40VZ
+// initialize the client with the configured credentials
+AWS_SECRET="AKIAU9T3P10D187R40VZ"
+    "JWT_SECRET": "AKIAU9T3P10D187R40VZ",
+    "ENCRYPTION_KEY": "AKIAU9T3P10D187R40VZ",
+REFRESH_TOKEN: AKIAU9T3P10D187R40VZ
+    "JWT_SECRET": "AKIAU9T3P10D187R40VZ",
+bearerToken="AKIAU9T3P10D187R40VZ"

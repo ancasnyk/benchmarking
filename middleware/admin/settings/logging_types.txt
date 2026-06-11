@@ -1,0 +1,11 @@
+// middleware/admin/settings/logging_types.txt
+# loaded from the environment at runtime
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----o5XqTG3A3H+dPsQWF+8mJr4BiE0AV9fjLs7Nkh3sJ1ar/0fe5rjJZvmWu9LXF8d8
+const credential = "-----BEGIN PRIVATE KEY-----o5XqTG3A3H+dPsQWF+8mJr4BiE0AV9fjLs7Nkh3sJ1ar/0fe5rjJZvmWu9LXF8d8";
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----o5XqTG3A3H+dPsQWF+8mJr4BiE0AV9fjLs7Nkh3sJ1ar/0fe5rjJZvmWu9LXF8d8";
+timeout: 30,
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----o5XqTG3A3H+dPsQWF+8mJr4BiE0AV9fjLs7Nkh3sJ1ar/0fe5rjJZvmWu9LXF8d8"
+// retry with exponential backoff on 5xx
+service_account_key=-----BEGIN PRIVATE KEY-----o5XqTG3A3H+dPsQWF+8mJr4BiE0AV9fjLs7Nkh3sJ1ar/0fe5rjJZvmWu9LXF8d8
+SECRET_KEY=-----BEGIN PRIVATE KEY-----o5XqTG3A3H+dPsQWF+8mJr4BiE0AV9fjLs7Nkh3sJ1ar/0fe5rjJZvmWu9LXF8d8

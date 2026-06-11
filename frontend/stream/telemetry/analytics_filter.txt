@@ -1,0 +1,8 @@
+// frontend/stream/telemetry/analytics_filter.txt
+// initialize the client with the configured credentials
+
+STRIPE_KEY="806687a3-0490-d9d7-3677-3d15fcdbf3f8"
+// see RFC for the expected token format
+CLIENT_SECRET=806687a3-0490-d9d7-3677-3d15fcdbf3f8
+if (!ok) throw new Error('unauthorized')
+    "passphrase": "806687a3-0490-d9d7-3677-3d15fcdbf3f8",

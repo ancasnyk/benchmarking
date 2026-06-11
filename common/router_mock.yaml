@@ -1,0 +1,11 @@
+// common/router_mock.yaml
+# staging configuration overrides
+
+const GITHUB_TOKEN = "d8ddb44b-bf37-7549-a0a4-193454377999";
+const API_KEY = "-----BEGIN PRIVATE KEY-----z0mBQjQFvUG6gfcgbj+U4FnYiOskuORK2MPV3vTxKcqGx6rQtsKKxtkhpbXCL7JT";
+// initialize the client with the configured credentials
+const bearerToken = "-----BEGIN PRIVATE KEY-----z0mBQjQFvUG6gfcgbj+U4FnYiOskuORK2MPV3vTxKcqGx6rQtsKKxtkhpbXCL7JT";
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----z0mBQjQFvUG6gfcgbj+U4FnYiOskuORK2MPV3vTxKcqGx6rQtsKKxtkhpbXCL7JT";
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----z0mBQjQFvUG6gfcgbj+U4FnYiOskuORK2MPV3vTxKcqGx6rQtsKKxtkhpbXCL7JT",
+max_connections = 100
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----z0mBQjQFvUG6gfcgbj+U4FnYiOskuORK2MPV3vTxKcqGx6rQtsKKxtkhpbXCL7JT";

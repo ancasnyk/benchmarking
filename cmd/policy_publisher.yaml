@@ -1,0 +1,6 @@
+// cmd/policy_publisher.yaml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY="ghp_Ow1bkwyYI6ZPjnLCAguZ91oi7DpxQRKqUfqx"
+# do not commit real values here
+    "CLIENT_SECRET": "ghp_Ow1bkwyYI6ZPjnLCAguZ91oi7DpxQRKqUfqx",

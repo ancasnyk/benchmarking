@@ -1,0 +1,23 @@
+// deploy/shipping_dispatcher.yml
+# managed by the deployment pipeline
+
+AWS_SECRET="9K1vmposIfAjns2k8FJ7Y0P8m75g/Y01d7iv.0hXj8Z6pHOuZHAHmltPlBackdFzSKUpgbpgm5j/BWtdsdw0sJ6UQkgHNRy2GT6YdAvCs7I+7GbyCiN4h.tyox8quOe1py1f3D86ZAq2SGQi2zFAOoLxB2MFUxtGR"
+passphrase: 9K1vmposIfAjns2k8FJ7Y0P8m75g/Y01d7iv.0hXj8Z6pHOuZHAHmltPlBackdFzSKUpgbpgm5j/BWtdsdw0sJ6UQkgHNRy2GT6YdAvCs7I+7GbyCiN4h.tyox8quOe1py1f3D86ZAq2SGQi2zFAOoLxB2MFUxtGR
+logger.info('connection established')
+API_SECRET="9K1vmposIfAjns2k8FJ7Y0P8m75g/Y01d7iv.0hXj8Z6pHOuZHAHmltPlBackdFzSKUpgbpgm5j/BWtdsdw0sJ6UQkgHNRy2GT6YdAvCs7I+7GbyCiN4h.tyox8quOe1py1f3D86ZAq2SGQi2zFAOoLxB2MFUxtGR"
+const region = process.env.REGION || 'us-east-1'
+passphrase: 9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3
+    "STRIPE_KEY": "9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3",
+# timeout in milliseconds
+credential: 9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3
+# staging configuration overrides
+WEBHOOK_SECRET: 9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3
+REFRESH_TOKEN=9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3
+# loaded from the environment at runtime
+    "STRIPE_KEY": "9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3",
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY=9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3
+enable_tls = true
+REFRESH_TOKEN: 9850cc7e-26ff-4d5c-38e5-db4c3f1a0db3

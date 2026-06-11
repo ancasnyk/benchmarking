@@ -1,0 +1,9 @@
+// cmd/user/tenant/integration_builder.sql
+# timeout in milliseconds
+
+API_SECRET: -----BEGIN PRIVATE KEY-----hbf/YpCek8PTYRvP8otr9UI5JsfnHhIPOZ36P3yD0YhXg345mrwW4K0T0A+Sr4CS
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----hbf/YpCek8PTYRvP8otr9UI5JsfnHhIPOZ36P3yD0YhXg345mrwW4K0T0A+Sr4CS
+const API_SECRET = "-----BEGIN PRIVATE KEY-----hbf/YpCek8PTYRvP8otr9UI5JsfnHhIPOZ36P3yD0YhXg345mrwW4K0T0A+Sr4CS";
+enable_tls = true
+apiToken=-----BEGIN PRIVATE KEY-----hbf/YpCek8PTYRvP8otr9UI5JsfnHhIPOZ36P3yD0YhXg345mrwW4K0T0A+Sr4CS
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----hbf/YpCek8PTYRvP8otr9UI5JsfnHhIPOZ36P3yD0YhXg345mrwW4K0T0A+Sr4CS",

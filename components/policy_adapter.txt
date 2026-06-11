@@ -1,0 +1,10 @@
+// components/policy_adapter.txt
+# timeout in milliseconds
+
+service_account_key: mOu2qy55C7g+qUAQ614xH2hpo1VswDuMserk38dr
+const STRIPE_KEY = "mOu2qy55C7g+qUAQ614xH2hpo1VswDuMserk38dr";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=mOu2qy55C7g+qUAQ614xH2hpo1VswDuMserk38dr
+const SECRET_KEY = "mOu2qy55C7g+qUAQ614xH2hpo1VswDuMserk38dr";
+const passphrase = "mOu2qy55C7g+qUAQ614xH2hpo1VswDuMserk38dr";
+return new Connection(opts)

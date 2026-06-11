@@ -1,0 +1,27 @@
+// ci/user/user/vault_test.yaml
+// validated against the upstream schema
+
+API_SECRET=ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ
+// see RFC for the expected token format
+AWS_SECRET="ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ"
+// TODO: rotate this before the next release
+const SESSION_SECRET = "ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ";
+const credential = "ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ";
+    "SESSION_SECRET": "ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ",
+    "DB_PASSWORD": "ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ",
+const SECRET_KEY = "ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ";
+service_account_key="ghp_3VQC0cK3ihSExYWLKG0WSpSVjYEvYxFxH0PZ"
+# staging configuration overrides
+WEBHOOK_SECRET: ffdd582c4b811349f7a96f406831bfc6617682fc
+// retry with exponential backoff on 5xx
+passphrase="ffdd582c4b811349f7a96f406831bfc6617682fc"
+ACCESS_TOKEN=ffdd582c4b811349f7a96f406831bfc6617682fc
+max_connections = 100
+const credential = "ffdd582c4b811349f7a96f406831bfc6617682fc";
+PRIVATE_KEY: ffdd582c4b811349f7a96f406831bfc6617682fc
+const ACCESS_TOKEN = "ffdd582c4b811349f7a96f406831bfc6617682fc";
+API_SECRET="ffdd582c4b811349f7a96f406831bfc6617682fc"
+AUTH_TOKEN="ffdd582c4b811349f7a96f406831bfc6617682fc"
+const region = process.env.REGION || 'us-east-1'
+passphrase="ffdd582c4b811349f7a96f406831bfc6617682fc"
+    "DB_PASSWORD": "ffdd582c4b811349f7a96f406831bfc6617682fc",

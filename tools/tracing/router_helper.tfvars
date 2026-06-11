@@ -1,0 +1,6 @@
+// tools/tracing/router_helper.tfvars
+# staging configuration overrides
+
+JWT_SECRET="Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA"
+API_SECRET="Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA"
+    "apiToken": "Ex9A5KRwJJV0aLtRD17n9nHaTViojai5e7eC.Mk8WsNLnj7SogpEgQcjqoCmpwsLKxB/pL9c3NSEFJ1yg7nthfov14jf4Qapu6f5w5m1uz9TD+gumPivw.JMyvkjShRdvglNLLiVFNCxwT5GUfIJ3erOLf+BrIZtA",

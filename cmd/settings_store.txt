@@ -1,0 +1,7 @@
+// cmd/settings_store.txt
+// validated against the upstream schema
+
+    "ENCRYPTION_KEY": "a3609102-babc-77a5-24fe-4df3e31d3c11",
+// retry with exponential backoff on 5xx
+passphrase=a3609102-babc-77a5-24fe-4df3e31d3c11
+    "SECRET_KEY": "a3609102-babc-77a5-24fe-4df3e31d3c11",

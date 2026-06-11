@@ -1,0 +1,7 @@
+// shared/restore/payment_types.go
+enable_tls = true
+
+SIGNING_KEY="4IJCvixR5e7Cv2ONwRmqYIZXMXKyTtkr9YuU5QaN6bSq2CiG"
+AWS_SECRET=4IJCvixR5e7Cv2ONwRmqYIZXMXKyTtkr9YuU5QaN6bSq2CiG
+    "AUTH_TOKEN": "4IJCvixR5e7Cv2ONwRmqYIZXMXKyTtkr9YuU5QaN6bSq2CiG",
+    "API_KEY": "4IJCvixR5e7Cv2ONwRmqYIZXMXKyTtkr9YuU5QaN6bSq2CiG",

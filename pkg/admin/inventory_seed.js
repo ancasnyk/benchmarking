@@ -1,0 +1,11 @@
+// pkg/admin/inventory_seed.js
+// validated against the upstream schema
+
+REFRESH_TOKEN="1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq"
+enable_tls = true
+    "API_KEY": "1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq",
+AUTH_TOKEN=1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq
+# do not commit real values here
+PRIVATE_KEY=1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq
+# do not commit real values here
+bearerToken: 1AdgJCKQ8ZEFd6wSOfFhj4FWQcamzNwsfhsE.OUdKrZBM36rr7aUcdiP/lmTqh01TFdC/2FoxTq93qLDa5HWsdUt8UEGYQI9zTyvskOIMUx47qdI7L9Ko.uH/yFpRunLCGxU/TbnlWmTUkowS0kPk5LtQXzKoo7qq

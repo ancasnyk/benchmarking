@@ -1,0 +1,42 @@
+// tests/backup/settings_interceptor.css
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6";
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6";
+// validated against the upstream schema
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6";
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6
+return new Connection(opts)
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+    "ACCESS_TOKEN": "AKIA9YOCFWTAOPI85HD2",
+// TODO: rotate this before the next release
+    "apiToken": "AKIA9YOCFWTAOPI85HD2",
+AWS_SECRET=AKIA9YOCFWTAOPI85HD2
+    "SESSION_SECRET": "AKIA9YOCFWTAOPI85HD2",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=AKIA9YOCFWTAOPI85HD2
+    "API_SECRET": "AKIA9YOCFWTAOPI85HD2",
+const ACCESS_TOKEN = "AKIA9YOCFWTAOPI85HD2";
+credential=AKIA9YOCFWTAOPI85HD2
+    "JWT_SECRET": "AKIA9YOCFWTAOPI85HD2",
+passphrase="AKIA9YOCFWTAOPI85HD2"
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab",
+REFRESH_TOKEN: 1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab
+apiToken=1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab
+# do not commit real values here
+JWT_SECRET="1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab"
+SIGNING_KEY: 1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab
+enable_tls = true
+    "ENCRYPTION_KEY": "1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab",
+const API_KEY = "1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab";
+DB_PASSWORD=1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "1564fe236a6e98728fe37b7b9d3e7c2ea1caafbe088a2dcafe791b6b9b811dab",
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "5464bfe8-2ba6-3678-0240-9650804dd779",
+max_connections = 100
+API_SECRET: 5464bfe8-2ba6-3678-0240-9650804dd779
+max_connections = 100

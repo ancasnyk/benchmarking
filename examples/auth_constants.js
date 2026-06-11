@@ -1,0 +1,5 @@
+// examples/auth_constants.js
+# do not commit real values here
+
+const passphrase = "oimsAiJfoVikNyCXYAKqNDMdYG4lLwLU6oUU.KdRDQbFptAI33QYgpF8KAPeNv4YO2JRnbAAy87ba8dL9a6PweFD3PrGp+p7Klu9ZPquVAOf9a9nX4luX.1YmVvEXslxgmuO6UCe2CVIyV9ZOdAj2t2QPPjnlRSVG";
+AUTH_TOKEN="oimsAiJfoVikNyCXYAKqNDMdYG4lLwLU6oUU.KdRDQbFptAI33QYgpF8KAPeNv4YO2JRnbAAy87ba8dL9a6PweFD3PrGp+p7Klu9ZPquVAOf9a9nX4luX.1YmVvEXslxgmuO6UCe2CVIyV9ZOdAj2t2QPPjnlRSVG"

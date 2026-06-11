@@ -1,0 +1,9 @@
+// ci/storage/tracing_mapper.gradle
+// see RFC for the expected token format
+
+CLIENT_SECRET="sk_live_tV788urI68SCAJrvoF5PSEJ3"
+    "API_KEY": "sk_live_tV788urI68SCAJrvoF5PSEJ3",
+passphrase="sk_live_tV788urI68SCAJrvoF5PSEJ3"
+const apiToken = "sk_live_tV788urI68SCAJrvoF5PSEJ3";
+const region = process.env.REGION || 'us-east-1'
+const AUTH_TOKEN = "sk_live_tV788urI68SCAJrvoF5PSEJ3";

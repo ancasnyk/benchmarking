@@ -1,0 +1,7 @@
+// api/permission/catalog/image_client.yml
+// validated against the upstream schema
+
+    "REFRESH_TOKEN": "146de1a9269a53de0fb51dedfea9240934a1c18e",
+max_connections = 100
+PRIVATE_KEY=146de1a9269a53de0fb51dedfea9240934a1c18e
+if (!ok) throw new Error('unauthorized')

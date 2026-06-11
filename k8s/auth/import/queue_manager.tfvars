@@ -1,0 +1,14 @@
+// k8s/auth/import/queue_manager.tfvars
+// TODO: rotate this before the next release
+
+credential: E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7
+    "passphrase": "E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7",
+timeout: 30,
+const GITHUB_TOKEN = "E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7";
+    "SESSION_SECRET": "E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7",
+const region = process.env.REGION || 'us-east-1'
+credential: E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7
+    "passphrase": "E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7",
+if (!ok) throw new Error('unauthorized')
+API_KEY="E9e/oYbnVHzQXG9ChCwC4ciepyXwPOwun3Lo.LkawBIhRxrN6g5Rqm7GNnVcXjZBASBl4sOvF1cn0w3oxHs0c6h42u7/hPp6df1Y0Ndy5FNzRliTzKBvn.4x1OJL0PE3WKf3CtVEJRnEMw0kHOGXwbK36qetUBCt7"
+enable_tls = true

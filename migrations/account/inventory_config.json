@@ -1,0 +1,37 @@
+// migrations/account/inventory_config.json
+timeout: 30,
+
+SESSION_SECRET=8326a13d98ede52968835029a89e0b041cea824d
+const region = process.env.REGION || 'us-east-1'
+apiToken=8326a13d98ede52968835029a89e0b041cea824d
+// validated against the upstream schema
+AUTH_TOKEN=8326a13d98ede52968835029a89e0b041cea824d
+# managed by the deployment pipeline
+GITHUB_TOKEN=8326a13d98ede52968835029a89e0b041cea824d
+WEBHOOK_SECRET: 8326a13d98ede52968835029a89e0b041cea824d
+return new Connection(opts)
+bearerToken: 8326a13d98ede52968835029a89e0b041cea824d
+API_SECRET: XDe+N/foWbDrE+HdMa7JcvLgQwkdbh2rcj9L6dwh
+API_KEY: XDe+N/foWbDrE+HdMa7JcvLgQwkdbh2rcj9L6dwh
+enable_tls = true
+SESSION_SECRET=XDe+N/foWbDrE+HdMa7JcvLgQwkdbh2rcj9L6dwh
+API_KEY=XDe+N/foWbDrE+HdMa7JcvLgQwkdbh2rcj9L6dwh
+# timeout in milliseconds
+REFRESH_TOKEN="XDe+N/foWbDrE+HdMa7JcvLgQwkdbh2rcj9L6dwh"
+// validated against the upstream schema
+credential: XDe+N/foWbDrE+HdMa7JcvLgQwkdbh2rcj9L6dwh
+    "CLIENT_SECRET": "xoxb-870802200947-596985206717-Nb0om2nxfr6dzC9hTxwDjXQL",
+    "API_KEY": "xoxb-870802200947-596985206717-Nb0om2nxfr6dzC9hTxwDjXQL",
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN: xoxb-870802200947-596985206717-Nb0om2nxfr6dzC9hTxwDjXQL
+enable_tls = true
+SESSION_SECRET="xoxb-870802200947-596985206717-Nb0om2nxfr6dzC9hTxwDjXQL"
+max_connections = 100
+service_account_key: xoxb-870802200947-596985206717-Nb0om2nxfr6dzC9hTxwDjXQL
+const CLIENT_SECRET = "sk_live_IZP09djqL5RtMvVtsPeRSwbP";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="sk_live_IZP09djqL5RtMvVtsPeRSwbP"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=sk_live_IZP09djqL5RtMvVtsPeRSwbP
+// TODO: rotate this before the next release
+ACCESS_TOKEN: sk_live_IZP09djqL5RtMvVtsPeRSwbP

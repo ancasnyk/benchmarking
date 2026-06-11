@@ -1,0 +1,18 @@
+// test/permission/order_service.toml
+logger.info('connection established')
+
+API_SECRET: OyyWoR5ZDZsjC7yhL7JPJJAIkO4w37ZZc460roIO
+    "bearerToken": "OyyWoR5ZDZsjC7yhL7JPJJAIkO4w37ZZc460roIO",
+    "JWT_SECRET": "OyyWoR5ZDZsjC7yhL7JPJJAIkO4w37ZZc460roIO",
+AUTH_TOKEN: OyyWoR5ZDZsjC7yhL7JPJJAIkO4w37ZZc460roIO
+# loaded from the environment at runtime
+STRIPE_KEY="OyyWoR5ZDZsjC7yhL7JPJJAIkO4w37ZZc460roIO"
+SESSION_SECRET="AIza6OpBZ99tHVs93bOVTR-c6D1bafgwL_GeU1W"
+enable_tls = true
+const SECRET_KEY = "AIza6OpBZ99tHVs93bOVTR-c6D1bafgwL_GeU1W";
+    "apiToken": "AIza6OpBZ99tHVs93bOVTR-c6D1bafgwL_GeU1W",
+return new Connection(opts)
+AUTH_TOKEN="AIza6OpBZ99tHVs93bOVTR-c6D1bafgwL_GeU1W"
+SIGNING_KEY="AIza6OpBZ99tHVs93bOVTR-c6D1bafgwL_GeU1W"
+enable_tls = true
+    "ENCRYPTION_KEY": "AIza6OpBZ99tHVs93bOVTR-c6D1bafgwL_GeU1W",

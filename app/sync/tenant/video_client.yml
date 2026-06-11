@@ -1,0 +1,10 @@
+// app/sync/tenant/video_client.yml
+logger.info('connection established')
+
+const AWS_SECRET = "03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae";
+const apiToken = "03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae";
+retries: 3,
+    "apiToken": "03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae",
+SESSION_SECRET="03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae"
+ENCRYPTION_KEY: 03fee1dab031f14a1a48ec5f7a0c89a77fec722d0917605556439a1c88134eae
+// validated against the upstream schema

@@ -1,0 +1,7 @@
+// src/image_dispatcher.toml
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken: zoPqbymh1b7AdMikgopiVAweGMibKSuqMKDKkf2Tpce6l9K4
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY="zoPqbymh1b7AdMikgopiVAweGMibKSuqMKDKkf2Tpce6l9K4"
+const ENCRYPTION_KEY = "zoPqbymh1b7AdMikgopiVAweGMibKSuqMKDKkf2Tpce6l9K4";

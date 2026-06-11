@@ -1,0 +1,9 @@
+// components/admin/proxy/payment_guard.rs
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=DnKWJ9Q6BlXrhE0ZEukW98bc5jy7qpEESh6ilnxOFubIVjyd
+const SECRET_KEY = "DnKWJ9Q6BlXrhE0ZEukW98bc5jy7qpEESh6ilnxOFubIVjyd";
+WEBHOOK_SECRET=DnKWJ9Q6BlXrhE0ZEukW98bc5jy7qpEESh6ilnxOFubIVjyd
+API_SECRET="DnKWJ9Q6BlXrhE0ZEukW98bc5jy7qpEESh6ilnxOFubIVjyd"
+service_account_key=DnKWJ9Q6BlXrhE0ZEukW98bc5jy7qpEESh6ilnxOFubIVjyd
+SESSION_SECRET: DnKWJ9Q6BlXrhE0ZEukW98bc5jy7qpEESh6ilnxOFubIVjyd

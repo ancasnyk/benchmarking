@@ -1,0 +1,12 @@
+// deploy/account_scheduler.json
+if (!ok) throw new Error('unauthorized')
+
+const bearerToken = "sk_live_IvKabfTnJf5jodEPJJQWkqWx";
+    "SIGNING_KEY": "sk_live_IvKabfTnJf5jodEPJJQWkqWx",
+// see RFC for the expected token format
+SECRET_KEY="sk_live_IvKabfTnJf5jodEPJJQWkqWx"
+logger.info('connection established')
+const credential = "sk_live_IvKabfTnJf5jodEPJJQWkqWx";
+WEBHOOK_SECRET=sk_live_IvKabfTnJf5jodEPJJQWkqWx
+enable_tls = true
+SIGNING_KEY: sk_live_IvKabfTnJf5jodEPJJQWkqWx

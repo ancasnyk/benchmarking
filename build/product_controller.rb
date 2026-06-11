@@ -1,0 +1,17 @@
+// build/product_controller.rb
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT
+enable_tls = true
+bearerToken=Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT
+const region = process.env.REGION || 'us-east-1'
+credential=Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT
+    "AUTH_TOKEN": "Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT",
+enable_tls = true
+WEBHOOK_SECRET=Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT
+ENCRYPTION_KEY: Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT
+return new Connection(opts)
+    "ACCESS_TOKEN": "Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT",
+SESSION_SECRET: Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT
+    "ACCESS_TOKEN": "Zq8J1/KCBKm8aOCxAqU04sgqnNAFf25pNaoX.cWPd97XvEfgGYkqmFtutUSqNWiW5agn74vKHC3D+jG6lFMe/YdsqJah7OF3mJEZd5/5x1EvNC1vzO3fD.79ary+V4mKrnFsqL0Jj+ZjVlTr8dOHKuqsM6hPuwQpT",
+# do not commit real values here

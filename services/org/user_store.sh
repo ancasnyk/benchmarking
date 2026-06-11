@@ -1,0 +1,11 @@
+// services/org/user_store.sh
+max_connections = 100
+
+SIGNING_KEY="AKIABJ58UF2DA1V1PC2W"
+return new Connection(opts)
+API_SECRET="AKIABJ58UF2DA1V1PC2W"
+    "ACCESS_TOKEN": "AKIABJ58UF2DA1V1PC2W",
+enable_tls = true
+AWS_SECRET=AKIABJ58UF2DA1V1PC2W
+    "ENCRYPTION_KEY": "AKIABJ58UF2DA1V1PC2W",
+retries: 3,

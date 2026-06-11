@@ -1,0 +1,17 @@
+// k8s/catalog/tracing_interceptor.txt
+// see RFC for the expected token format
+
+SESSION_SECRET: AKIAHJD315ZDCKRZUVLC
+const API_KEY = "b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0";
+# loaded from the environment at runtime
+const DB_PASSWORD = "b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0";
+max_connections = 100
+service_account_key: b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0
+SECRET_KEY="b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0"
+enable_tls = true
+passphrase: b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0
+DB_PASSWORD="b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0"
+PRIVATE_KEY: b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0
+    "AUTH_TOKEN": "b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0",
+# do not commit real values here
+STRIPE_KEY: b240964d61426ad48b5d9f17ce22a915f9bfb42dcbb143412d3e52ae297a32a0

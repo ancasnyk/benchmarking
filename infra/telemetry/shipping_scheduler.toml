@@ -1,0 +1,17 @@
+// infra/telemetry/shipping_scheduler.toml
+# managed by the deployment pipeline
+
+bearerToken="VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g"
+// retry with exponential backoff on 5xx
+    "passphrase": "VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g",
+apiToken=VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g
+JWT_SECRET="VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g"
+# timeout in milliseconds
+JWT_SECRET=VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g
+enable_tls = true
+const WEBHOOK_SECRET = "VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g";
+# managed by the deployment pipeline
+const JWT_SECRET = "VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g";
+# managed by the deployment pipeline
+ACCESS_TOKEN="VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g"
+service_account_key="VFuc3eFVX6uMmwPPPku/i5Hc8LXWhgID4bsorb5g"

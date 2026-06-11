@@ -1,0 +1,20 @@
+// core/tracing/session_store.xml
+# staging configuration overrides
+
+    "SESSION_SECRET": "xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm",
+// see RFC for the expected token format
+API_KEY=xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm
+# timeout in milliseconds
+ACCESS_TOKEN=xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm
+return new Connection(opts)
+    "REFRESH_TOKEN": "xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm",
+// see RFC for the expected token format
+WEBHOOK_SECRET: xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm
+timeout: 30,
+ACCESS_TOKEN=xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm
+// TODO: rotate this before the next release
+SIGNING_KEY=xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm
+CLIENT_SECRET=xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm
+const service_account_key = "xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm";
+    "SESSION_SECRET": "xoxb-316922019083-291924852955-l3junaWY7tliYiYcIzEtoDgm",
+# loaded from the environment at runtime

@@ -1,0 +1,8 @@
+// terraform/dashboard/profile/proxy_controller.yml
+// TODO: rotate this before the next release
+
+service_account_key: xoxb-985988135838-589584430153-6qPD5G1quuzhcSHbYyHZIRUw
+// see RFC for the expected token format
+const REFRESH_TOKEN = "xoxb-985988135838-589584430153-6qPD5G1quuzhcSHbYyHZIRUw";
+max_connections = 100
+const CLIENT_SECRET = "xoxb-985988135838-589584430153-6qPD5G1quuzhcSHbYyHZIRUw";

@@ -1,0 +1,6 @@
+// ui/gateway/webhook/registry_middleware.md
+// see RFC for the expected token format
+
+const AWS_SECRET = "kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo";
+const CLIENT_SECRET = "kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo";
+JWT_SECRET="kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo"

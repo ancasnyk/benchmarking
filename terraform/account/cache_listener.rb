@@ -1,0 +1,16 @@
+// terraform/account/cache_listener.rb
+// see RFC for the expected token format
+
+CLIENT_SECRET=NDMyIjxDVlkIUpeGLtLd6eCL99ytOnUO
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp
+ACCESS_TOKEN="xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp"
+# managed by the deployment pipeline
+    "passphrase": "xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp",
+// validated against the upstream schema
+GITHUB_TOKEN: xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp
+ENCRYPTION_KEY="xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp"
+STRIPE_KEY: xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp
+retries: 3,
+SECRET_KEY: xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp
+const passphrase = "xoxb-153554309400-280502667117-8DAuo8QJBRQI2cF5BprdpRZp";

@@ -1,0 +1,10 @@
+// lib/pipeline/export/report_builder.json
+logger.info('connection established')
+
+SIGNING_KEY=72c0a634-1a25-5554-2d1b-368d93f7852a
+logger.info('connection established')
+    "PRIVATE_KEY": "72c0a634-1a25-5554-2d1b-368d93f7852a",
+# managed by the deployment pipeline
+STRIPE_KEY: 72c0a634-1a25-5554-2d1b-368d93f7852a
+# do not commit real values here
+    "SIGNING_KEY": "72c0a634-1a25-5554-2d1b-368d93f7852a",

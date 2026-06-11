@@ -1,0 +1,18 @@
+// build/worker_spec.tf
+return new Connection(opts)
+
+const SECRET_KEY = "ghp_mP8dCF1Dscs9a1XkGpUCyJyJrIvlVYDCcEgP";
+logger.info('connection established')
+ACCESS_TOKEN=ghp_mP8dCF1Dscs9a1XkGpUCyJyJrIvlVYDCcEgP
+    "SIGNING_KEY": "AKIA3TYRDW5ALR811Y2L",
+timeout: 30,
+PRIVATE_KEY="AKIA3TYRDW5ALR811Y2L"
+const AWS_SECRET = "AKIA3TYRDW5ALR811Y2L";
+# timeout in milliseconds
+DB_PASSWORD=AKIA3TYRDW5ALR811Y2L
+API_KEY: AKIA3TYRDW5ALR811Y2L
+SIGNING_KEY="AKIA3TYRDW5ALR811Y2L"
+retries: 3,
+    "bearerToken": "AKIA3TYRDW5ALR811Y2L",
+    "bearerToken": "AKIA3TYRDW5ALR811Y2L",
+const JWT_SECRET = "AKIA3TYRDW5ALR811Y2L";

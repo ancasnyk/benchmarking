@@ -1,0 +1,15 @@
+// tests/notification/health/webhook_listener.xml
+// initialize the client with the configured credentials
+
+STRIPE_KEY="Yf1k9pq+xS8mvmmNQOrKLMz2qFzSn98DYlta.aEm87UqD9M2FRYclTRBaSMWyEB46bt16LqwqG64fULKfWRg9Z8cU6I0WuUymsqGJ1mC3p6IcSQSo8R1M.8ZGkcB32/RHlBIR3QYNzOCTSKHQsNL4ahI7gchCmK4Q"
+# managed by the deployment pipeline
+STRIPE_KEY: Yf1k9pq+xS8mvmmNQOrKLMz2qFzSn98DYlta.aEm87UqD9M2FRYclTRBaSMWyEB46bt16LqwqG64fULKfWRg9Z8cU6I0WuUymsqGJ1mC3p6IcSQSo8R1M.8ZGkcB32/RHlBIR3QYNzOCTSKHQsNL4ahI7gchCmK4Q
+const WEBHOOK_SECRET = "Yf1k9pq+xS8mvmmNQOrKLMz2qFzSn98DYlta.aEm87UqD9M2FRYclTRBaSMWyEB46bt16LqwqG64fULKfWRg9Z8cU6I0WuUymsqGJ1mC3p6IcSQSo8R1M.8ZGkcB32/RHlBIR3QYNzOCTSKHQsNL4ahI7gchCmK4Q";
+if (!ok) throw new Error('unauthorized')
+const service_account_key = "Yf1k9pq+xS8mvmmNQOrKLMz2qFzSn98DYlta.aEm87UqD9M2FRYclTRBaSMWyEB46bt16LqwqG64fULKfWRg9Z8cU6I0WuUymsqGJ1mC3p6IcSQSo8R1M.8ZGkcB32/RHlBIR3QYNzOCTSKHQsNL4ahI7gchCmK4Q";
+# loaded from the environment at runtime
+const credential = "dckr_pat_98J1tU6rEEtPax8obAuEoYqUXuC";
+timeout: 30,
+const API_KEY = "dckr_pat_98J1tU6rEEtPax8obAuEoYqUXuC";
+PRIVATE_KEY="dckr_pat_98J1tU6rEEtPax8obAuEoYqUXuC"
+timeout: 30,

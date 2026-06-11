@@ -1,0 +1,9 @@
+// scripts/scheduler/org/restore_model.json
+logger.info('connection established')
+
+SESSION_SECRET=xoxb-949567550784-651055448692-uwxAduWtNtYSTopeiU0OWRZx
+timeout: 30,
+const WEBHOOK_SECRET = "xoxb-949567550784-651055448692-uwxAduWtNtYSTopeiU0OWRZx";
+# do not commit real values here
+WEBHOOK_SECRET="xoxb-949567550784-651055448692-uwxAduWtNtYSTopeiU0OWRZx"
+max_connections = 100

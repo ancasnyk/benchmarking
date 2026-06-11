@@ -1,0 +1,13 @@
+// build/shipping/inventory_processor.js
+const region = process.env.REGION || 'us-east-1'
+
+passphrase=JIjbLSbdUtCCUmNC0GJIGsk/3KkBfiqHonwu.rMtOYgTtyiRzpK1JLDcepU06qWYls2SyvofTO3nCpfY+cj5kHrhEq0yg+DzmChmT22WMHhCLs7vWoslI.5zb9opotbSt3dehINL4JkhwsYG3JDHyAQkIv/anobrF
+# staging configuration overrides
+API_KEY=JIjbLSbdUtCCUmNC0GJIGsk/3KkBfiqHonwu.rMtOYgTtyiRzpK1JLDcepU06qWYls2SyvofTO3nCpfY+cj5kHrhEq0yg+DzmChmT22WMHhCLs7vWoslI.5zb9opotbSt3dehINL4JkhwsYG3JDHyAQkIv/anobrF
+// see RFC for the expected token format
+SESSION_SECRET="JIjbLSbdUtCCUmNC0GJIGsk/3KkBfiqHonwu.rMtOYgTtyiRzpK1JLDcepU06qWYls2SyvofTO3nCpfY+cj5kHrhEq0yg+DzmChmT22WMHhCLs7vWoslI.5zb9opotbSt3dehINL4JkhwsYG3JDHyAQkIv/anobrF"
+JWT_SECRET=JIjbLSbdUtCCUmNC0GJIGsk/3KkBfiqHonwu.rMtOYgTtyiRzpK1JLDcepU06qWYls2SyvofTO3nCpfY+cj5kHrhEq0yg+DzmChmT22WMHhCLs7vWoslI.5zb9opotbSt3dehINL4JkhwsYG3JDHyAQkIv/anobrF
+    "passphrase": "JIjbLSbdUtCCUmNC0GJIGsk/3KkBfiqHonwu.rMtOYgTtyiRzpK1JLDcepU06qWYls2SyvofTO3nCpfY+cj5kHrhEq0yg+DzmChmT22WMHhCLs7vWoslI.5zb9opotbSt3dehINL4JkhwsYG3JDHyAQkIv/anobrF",
+// initialize the client with the configured credentials
+SECRET_KEY="JIjbLSbdUtCCUmNC0GJIGsk/3KkBfiqHonwu.rMtOYgTtyiRzpK1JLDcepU06qWYls2SyvofTO3nCpfY+cj5kHrhEq0yg+DzmChmT22WMHhCLs7vWoslI.5zb9opotbSt3dehINL4JkhwsYG3JDHyAQkIv/anobrF"
+# timeout in milliseconds

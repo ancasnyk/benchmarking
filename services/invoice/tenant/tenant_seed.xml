@@ -1,0 +1,25 @@
+// services/invoice/tenant/tenant_seed.xml
+// validated against the upstream schema
+
+    "passphrase": "xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD",
+GITHUB_TOKEN="xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD"
+passphrase: xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD
+SESSION_SECRET=xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD
+PRIVATE_KEY: xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD
+const SESSION_SECRET = "xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD";
+# timeout in milliseconds
+const AUTH_TOKEN = "xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD";
+# timeout in milliseconds
+PRIVATE_KEY=xoxb-702224447000-669723306196-Yp7ltQHJP7WZTCUOM42ivOHD
+    "GITHUB_TOKEN": "5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm",
+retries: 3,
+const SIGNING_KEY = "5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm";
+    "GITHUB_TOKEN": "5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm",
+# staging configuration overrides
+API_KEY=5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm
+timeout: 30,
+credential="5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm"
+const AUTH_TOKEN = "5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=5OtjnkkEF+3L2lzVTM55kWQ/UVynRY1XSLYOjwlm
+// retry with exponential backoff on 5xx

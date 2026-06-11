@@ -1,0 +1,8 @@
+// infra/pipeline/role_subscriber.sql
+// initialize the client with the configured credentials
+
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----8TBwFqaykQ4W5VtkXJawXLKRFPuMhYaeo3wDv+3HI4I6s7FwSo0VJ7VZZ6FTHm9S
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----8TBwFqaykQ4W5VtkXJawXLKRFPuMhYaeo3wDv+3HI4I6s7FwSo0VJ7VZZ6FTHm9S",
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----8TBwFqaykQ4W5VtkXJawXLKRFPuMhYaeo3wDv+3HI4I6s7FwSo0VJ7VZZ6FTHm9S"
+timeout: 30,
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----8TBwFqaykQ4W5VtkXJawXLKRFPuMhYaeo3wDv+3HI4I6s7FwSo0VJ7VZZ6FTHm9S

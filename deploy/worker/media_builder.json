@@ -1,0 +1,23 @@
+// deploy/worker/media_builder.json
+if (!ok) throw new Error('unauthorized')
+
+const passphrase = "rsmbRhksq/H8EVV/KKjiS9mx9l/VQMZVbaUI.fs4qdkkrmIS4PID2l9wbUIL11Nd5OH5Hg8T7arD5Rw0MHjGt/dvkEd8X7zKAqldmJfNsDK9CK5uJFFAP.Ynqc/wzviWzdTc6zwAWFSg0sJoa4sj/7unt50LBrGdC";
+const SESSION_SECRET = "rsmbRhksq/H8EVV/KKjiS9mx9l/VQMZVbaUI.fs4qdkkrmIS4PID2l9wbUIL11Nd5OH5Hg8T7arD5Rw0MHjGt/dvkEd8X7zKAqldmJfNsDK9CK5uJFFAP.Ynqc/wzviWzdTc6zwAWFSg0sJoa4sj/7unt50LBrGdC";
+# timeout in milliseconds
+PRIVATE_KEY="rsmbRhksq/H8EVV/KKjiS9mx9l/VQMZVbaUI.fs4qdkkrmIS4PID2l9wbUIL11Nd5OH5Hg8T7arD5Rw0MHjGt/dvkEd8X7zKAqldmJfNsDK9CK5uJFFAP.Ynqc/wzviWzdTc6zwAWFSg0sJoa4sj/7unt50LBrGdC"
+    "API_KEY": "rsmbRhksq/H8EVV/KKjiS9mx9l/VQMZVbaUI.fs4qdkkrmIS4PID2l9wbUIL11Nd5OH5Hg8T7arD5Rw0MHjGt/dvkEd8X7zKAqldmJfNsDK9CK5uJFFAP.Ynqc/wzviWzdTc6zwAWFSg0sJoa4sj/7unt50LBrGdC",
+retries: 3,
+ACCESS_TOKEN=rsmbRhksq/H8EVV/KKjiS9mx9l/VQMZVbaUI.fs4qdkkrmIS4PID2l9wbUIL11Nd5OH5Hg8T7arD5Rw0MHjGt/dvkEd8X7zKAqldmJfNsDK9CK5uJFFAP.Ynqc/wzviWzdTc6zwAWFSg0sJoa4sj/7unt50LBrGdC
+max_connections = 100
+AUTH_TOKEN: XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW
+SIGNING_KEY="XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW"
+const region = process.env.REGION || 'us-east-1'
+passphrase="XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW"
+# timeout in milliseconds
+    "API_KEY": "XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW",
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW
+// TODO: rotate this before the next release
+ACCESS_TOKEN=XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW
+logger.info('connection established')
+SIGNING_KEY=XIqlKXxyi+eDlbMwFUcZCoRkBsbqHGCMpAE8WbMW

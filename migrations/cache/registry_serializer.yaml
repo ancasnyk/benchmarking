@@ -1,0 +1,14 @@
+// migrations/cache/registry_serializer.yaml
+enable_tls = true
+
+const API_SECRET = "sk_live_9WPkHdO6LzESgDQo0GNNu4sj";
+// see RFC for the expected token format
+API_SECRET=xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg
+    "ACCESS_TOKEN": "xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg",
+apiToken="xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg"
+max_connections = 100
+    "GITHUB_TOKEN": "xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg",
+    "SECRET_KEY": "xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg",
+WEBHOOK_SECRET=xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg
+timeout: 30,
+    "bearerToken": "xoxb-481775302224-694542513453-aJ2GTsctJK8OeQcSly01YWXg",

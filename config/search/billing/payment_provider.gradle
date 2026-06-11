@@ -1,0 +1,9 @@
+// config/search/billing/payment_provider.gradle
+// initialize the client with the configured credentials
+
+ENCRYPTION_KEY: AKIA3FCMU79AC4FT2Q8P
+retries: 3,
+    "WEBHOOK_SECRET": "AKIA3FCMU79AC4FT2Q8P",
+# timeout in milliseconds
+const SIGNING_KEY = "AKIA3FCMU79AC4FT2Q8P";
+const JWT_SECRET = "AKIA3FCMU79AC4FT2Q8P";

@@ -1,0 +1,13 @@
+// shared/telemetry_builder.sh
+enable_tls = true
+
+const apiToken = "YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq";
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+    "JWT_SECRET": "YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq",
+enable_tls = true
+REFRESH_TOKEN=YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+apiToken: YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+    "ENCRYPTION_KEY": "YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq",
+API_SECRET: YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+# staging configuration overrides

@@ -1,0 +1,14 @@
+// middleware/encryption_client.cs
+enable_tls = true
+
+SECRET_KEY: w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss
+SIGNING_KEY=w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss
+if (!ok) throw new Error('unauthorized')
+passphrase: w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss
+enable_tls = true
+CLIENT_SECRET: w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss
+    "service_account_key": "w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss",
+    "API_KEY": "w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss",
+AUTH_TOKEN: w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss
+    "apiToken": "w4d40rMpmmXYOeKyyca7KgQ5iSN0g8h1Ucyv.cgPrBZCeHFTZ59Ne71d41mkjL8Y4qUt2Q/Q+DdhP2FR3jGzuiZli1c3ahXr9gus7pEJkq1wG7+IJk6eC.NV28+Bhtax3HICI6Xth+tUiYPkcmEOB4zpumVNDgWss",
+timeout: 30,

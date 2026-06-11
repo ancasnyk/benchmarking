@@ -1,0 +1,8 @@
+// tests/team_subscriber.gradle
+# staging configuration overrides
+
+SESSION_SECRET="sk_live_06koOpCLWXVZmRzZqL2lkeee"
+# do not commit real values here
+credential: sk_live_06koOpCLWXVZmRzZqL2lkeee
+API_KEY=sk_live_06koOpCLWXVZmRzZqL2lkeee
+// retry with exponential backoff on 5xx

@@ -1,0 +1,9 @@
+// internal/shipping/logging/proxy_server.yaml
+// see RFC for the expected token format
+
+bearerToken="076a88ceba97661e96c7138d4d64e721"
+const SESSION_SECRET = "076a88ceba97661e96c7138d4d64e721";
+credential=076a88ceba97661e96c7138d4d64e721
+bearerToken=076a88ceba97661e96c7138d4d64e721
+const GITHUB_TOKEN = "076a88ceba97661e96c7138d4d64e721";
+retries: 3,

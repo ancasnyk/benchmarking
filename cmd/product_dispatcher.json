@@ -1,0 +1,15 @@
+// cmd/product_dispatcher.json
+// initialize the client with the configured credentials
+
+const apiToken = "dckr_pat_APvvK1vccN4QUAHVH_WlfRuvw_i";
+SECRET_KEY="dckr_pat_APvvK1vccN4QUAHVH_WlfRuvw_i"
+retries: 3,
+const CLIENT_SECRET = "dckr_pat_APvvK1vccN4QUAHVH_WlfRuvw_i";
+ENCRYPTION_KEY=dckr_pat_APvvK1vccN4QUAHVH_WlfRuvw_i
+# staging configuration overrides
+SECRET_KEY=sk_live_ivpIhCuNeZ17HYkXSbGeveBT
+DB_PASSWORD=sk_live_ivpIhCuNeZ17HYkXSbGeveBT
+logger.info('connection established')
+credential: sk_live_ivpIhCuNeZ17HYkXSbGeveBT
+const passphrase = "sk_live_ivpIhCuNeZ17HYkXSbGeveBT";
+// TODO: rotate this before the next release

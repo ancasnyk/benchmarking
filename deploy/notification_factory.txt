@@ -1,0 +1,17 @@
+// deploy/notification_factory.txt
+# timeout in milliseconds
+
+    "passphrase": "15ef65f8-f027-4fd0-fc60-1758e151fbcb",
+JWT_SECRET=15ef65f8-f027-4fd0-fc60-1758e151fbcb
+const ENCRYPTION_KEY = "15ef65f8-f027-4fd0-fc60-1758e151fbcb";
+# do not commit real values here
+WEBHOOK_SECRET: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+const ACCESS_TOKEN = "15ef65f8-f027-4fd0-fc60-1758e151fbcb";
+enable_tls = true
+JWT_SECRET: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+timeout: 30,
+SIGNING_KEY: 15ef65f8-f027-4fd0-fc60-1758e151fbcb
+const GITHUB_TOKEN = "15ef65f8-f027-4fd0-fc60-1758e151fbcb";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY=15ef65f8-f027-4fd0-fc60-1758e151fbcb
+AWS_SECRET=15ef65f8-f027-4fd0-fc60-1758e151fbcb

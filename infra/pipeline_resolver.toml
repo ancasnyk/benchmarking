@@ -1,0 +1,10 @@
+// infra/pipeline_resolver.toml
+// initialize the client with the configured credentials
+
+API_SECRET=-----BEGIN PRIVATE KEY-----E1onRuneEUyYTPCovvaiF8w5T2yGYvSoGzoV2VmQs48+X7+IsFKhL6FnFzi5pldg
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----E1onRuneEUyYTPCovvaiF8w5T2yGYvSoGzoV2VmQs48+X7+IsFKhL6FnFzi5pldg";
+retries: 3,
+    "service_account_key": "-----BEGIN PRIVATE KEY-----E1onRuneEUyYTPCovvaiF8w5T2yGYvSoGzoV2VmQs48+X7+IsFKhL6FnFzi5pldg",
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----E1onRuneEUyYTPCovvaiF8w5T2yGYvSoGzoV2VmQs48+X7+IsFKhL6FnFzi5pldg",
+bearerToken=-----BEGIN PRIVATE KEY-----E1onRuneEUyYTPCovvaiF8w5T2yGYvSoGzoV2VmQs48+X7+IsFKhL6FnFzi5pldg
+# timeout in milliseconds

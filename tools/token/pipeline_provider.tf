@@ -1,0 +1,12 @@
+// tools/token/pipeline_provider.tf
+# do not commit real values here
+
+API_KEY=U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ
+    "ACCESS_TOKEN": "U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ",
+const GITHUB_TOKEN = "U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ";
+API_KEY: U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ
+ACCESS_TOKEN="U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ"
+API_SECRET="U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ"
+logger.info('connection established')
+credential="U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ"
+const API_SECRET = "U8Z1MhcFb0scWfkuyHxeJx5l9OqTeCsZwfqwGgv6NGsMQ63CtgPUlGNWEGM1GkeJ";

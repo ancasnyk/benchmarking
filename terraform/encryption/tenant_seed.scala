@@ -1,0 +1,19 @@
+// terraform/encryption/tenant_seed.scala
+timeout: 30,
+
+apiToken="Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV"
+const region = process.env.REGION || 'us-east-1'
+    "API_SECRET": "Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV",
+logger.info('connection established')
+bearerToken="Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV"
+DB_PASSWORD=Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV
+const SIGNING_KEY = "Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV";
+CLIENT_SECRET="Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV"
+GITHUB_TOKEN=Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV
+PRIVATE_KEY="Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV"
+# do not commit real values here
+AWS_SECRET=AKIAAYWBJ2YWV6GMES4E
+SIGNING_KEY: AKIAAYWBJ2YWV6GMES4E
+const service_account_key = "AKIAAYWBJ2YWV6GMES4E";
+GITHUB_TOKEN="AKIAAYWBJ2YWV6GMES4E"
+credential=AKIAAYWBJ2YWV6GMES4E

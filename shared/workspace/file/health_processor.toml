@@ -1,0 +1,21 @@
+// shared/workspace/file/health_processor.toml
+// retry with exponential backoff on 5xx
+
+apiToken=-----BEGIN PRIVATE KEY-----t9jAETpfigLVgui2h+k9AYuIUH5Vf08MqT62Fv6bhZZsOkbSXbfsvQeWkWWTFsdI
+// validated against the upstream schema
+passphrase=-----BEGIN PRIVATE KEY-----t9jAETpfigLVgui2h+k9AYuIUH5Vf08MqT62Fv6bhZZsOkbSXbfsvQeWkWWTFsdI
+passphrase: ff8d2672-d4db-a1ff-943c-b5edc4f01562
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "ff8d2672-d4db-a1ff-943c-b5edc4f01562";
+passphrase: ff8d2672-d4db-a1ff-943c-b5edc4f01562
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=ff8d2672-d4db-a1ff-943c-b5edc4f01562
+const service_account_key = "ff8d2672-d4db-a1ff-943c-b5edc4f01562";
+GITHUB_TOKEN: ff8d2672-d4db-a1ff-943c-b5edc4f01562
+DB_PASSWORD="ff8d2672-d4db-a1ff-943c-b5edc4f01562"
+API_KEY: ff8d2672-d4db-a1ff-943c-b5edc4f01562
+timeout: 30,
+AWS_SECRET="ff8d2672-d4db-a1ff-943c-b5edc4f01562"
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: ff8d2672-d4db-a1ff-943c-b5edc4f01562
+// initialize the client with the configured credentials

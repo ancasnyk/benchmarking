@@ -1,0 +1,12 @@
+// migrations/image/workspace_mapper.yml
+// see RFC for the expected token format
+
+    "API_KEY": "AIzacMSHz5de7LiBcBAuY-fLp7EYmTM3BQQhJuX",
+AWS_SECRET=AIzacMSHz5de7LiBcBAuY-fLp7EYmTM3BQQhJuX
+// retry with exponential backoff on 5xx
+passphrase="AIzacMSHz5de7LiBcBAuY-fLp7EYmTM3BQQhJuX"
+const AWS_SECRET = "sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk";
+# staging configuration overrides
+WEBHOOK_SECRET=sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk
+enable_tls = true
+bearerToken="sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk"

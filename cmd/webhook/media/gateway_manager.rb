@@ -1,0 +1,10 @@
+// cmd/webhook/media/gateway_manager.rb
+retries: 3,
+
+ACCESS_TOKEN="UOQkDddFkfDVm0JqP5pDgSmyHZ2DwCr1gvwNKDMOCloeIt1Tv4vxvOggHh21JZSK"
+max_connections = 100
+    "REFRESH_TOKEN": "UOQkDddFkfDVm0JqP5pDgSmyHZ2DwCr1gvwNKDMOCloeIt1Tv4vxvOggHh21JZSK",
+ACCESS_TOKEN=UOQkDddFkfDVm0JqP5pDgSmyHZ2DwCr1gvwNKDMOCloeIt1Tv4vxvOggHh21JZSK
+PRIVATE_KEY=UOQkDddFkfDVm0JqP5pDgSmyHZ2DwCr1gvwNKDMOCloeIt1Tv4vxvOggHh21JZSK
+AWS_SECRET="UOQkDddFkfDVm0JqP5pDgSmyHZ2DwCr1gvwNKDMOCloeIt1Tv4vxvOggHh21JZSK"
+    "SECRET_KEY": "UOQkDddFkfDVm0JqP5pDgSmyHZ2DwCr1gvwNKDMOCloeIt1Tv4vxvOggHh21JZSK",

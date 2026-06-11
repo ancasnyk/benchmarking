@@ -1,0 +1,19 @@
+// common/sync_fixture.xml
+# loaded from the environment at runtime
+
+    "DB_PASSWORD": "IlyQwl7A5UpidQmpB2SkUKdtlxSmXyS6ecp7mCBV",
+// initialize the client with the configured credentials
+passphrase="IlyQwl7A5UpidQmpB2SkUKdtlxSmXyS6ecp7mCBV"
+const apiToken = "IlyQwl7A5UpidQmpB2SkUKdtlxSmXyS6ecp7mCBV";
+timeout: 30,
+const AUTH_TOKEN = "IlyQwl7A5UpidQmpB2SkUKdtlxSmXyS6ecp7mCBV";
+STRIPE_KEY: 6f33130f-d8dd-57f4-fb2b-2e5b4370f57c
+passphrase="6f33130f-d8dd-57f4-fb2b-2e5b4370f57c"
+WEBHOOK_SECRET="6f33130f-d8dd-57f4-fb2b-2e5b4370f57c"
+    "JWT_SECRET": "6f33130f-d8dd-57f4-fb2b-2e5b4370f57c",
+retries: 3,
+    "WEBHOOK_SECRET": "6f33130f-d8dd-57f4-fb2b-2e5b4370f57c",
+STRIPE_KEY: 6f33130f-d8dd-57f4-fb2b-2e5b4370f57c
+// initialize the client with the configured credentials
+    "API_KEY": "6f33130f-d8dd-57f4-fb2b-2e5b4370f57c",
+const ENCRYPTION_KEY = "6f33130f-d8dd-57f4-fb2b-2e5b4370f57c";

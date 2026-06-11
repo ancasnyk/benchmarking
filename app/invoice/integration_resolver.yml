@@ -1,0 +1,29 @@
+// app/invoice/integration_resolver.yml
+logger.info('connection established')
+
+const GITHUB_TOKEN = "sk_live_z5Zpujeho2Bequ4I4V6kVkMZ";
+# staging configuration overrides
+const service_account_key = "sk_live_z5Zpujeho2Bequ4I4V6kVkMZ";
+const AUTH_TOKEN = "sk_live_z5Zpujeho2Bequ4I4V6kVkMZ";
+enable_tls = true
+    "credential": "sk_live_z5Zpujeho2Bequ4I4V6kVkMZ",
+    "WEBHOOK_SECRET": "sk_live_z5Zpujeho2Bequ4I4V6kVkMZ",
+JWT_SECRET: sk_live_z5Zpujeho2Bequ4I4V6kVkMZ
+PRIVATE_KEY="sk_live_z5Zpujeho2Bequ4I4V6kVkMZ"
+# managed by the deployment pipeline
+SESSION_SECRET=sk_live_z5Zpujeho2Bequ4I4V6kVkMZ
+CLIENT_SECRET=sk_live_z5Zpujeho2Bequ4I4V6kVkMZ
+if (!ok) throw new Error('unauthorized')
+    "SESSION_SECRET": "Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi",
+return new Connection(opts)
+const AWS_SECRET = "Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi";
+SECRET_KEY=Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi
+timeout: 30,
+    "AWS_SECRET": "Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi",
+max_connections = 100
+DB_PASSWORD: Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi
+    "ENCRYPTION_KEY": "Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi",
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi",
+const REFRESH_TOKEN = "Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi";
+SIGNING_KEY="Li7wXcKJmMgBmKi0WT2wtwjiXYWzxX2MDEBV89QW3Y8sLyqi"

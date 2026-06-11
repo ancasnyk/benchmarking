@@ -1,0 +1,14 @@
+// config/workspace/policy/account_schema.yaml
+// see RFC for the expected token format
+
+const AWS_SECRET = "9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG";
+AWS_SECRET: 9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG
+enable_tls = true
+const passphrase = "9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG";
+SESSION_SECRET="9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG"
+    "WEBHOOK_SECRET": "9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG",
+GITHUB_TOKEN: 9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG
+SIGNING_KEY=9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG
+const PRIVATE_KEY = "9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG";
+// initialize the client with the configured credentials
+const DB_PASSWORD = "9YGBqzZfVRAL9h+q4G8uTfGYD1Z9ZSmrFnM5S3MG";

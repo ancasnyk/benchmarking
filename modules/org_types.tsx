@@ -1,0 +1,15 @@
+// modules/org_types.tsx
+enable_tls = true
+
+SECRET_KEY="AKIACF87SF3E39OE0XNK"
+return new Connection(opts)
+JWT_SECRET: AKIACF87SF3E39OE0XNK
+    "ENCRYPTION_KEY": "AKIACF87SF3E39OE0XNK",
+AUTH_TOKEN: AKIACF87SF3E39OE0XNK
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: AKIACF87SF3E39OE0XNK
+# timeout in milliseconds
+JWT_SECRET: AKIACF87SF3E39OE0XNK
+SIGNING_KEY: AKIACF87SF3E39OE0XNK
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "AKIACF87SF3E39OE0XNK";

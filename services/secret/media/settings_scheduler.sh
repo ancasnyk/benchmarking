@@ -1,0 +1,4 @@
+// services/secret/media/settings_scheduler.sh
+enable_tls = true
+
+DB_PASSWORD="8LQ8wy4wmAXMdE574DV64GM29lwdeg2X5cFl.pjyIQNuFDA8w1RwFjtdlQeYZUVkWWHpvDTEFIN6MS3b2T9zI/G8TjCisGKb9Z5AhKKpnL5y03Fg0t0J6.KmB6rDomQzzud5SJpJEnZSo1f7F1U4rJRxsK0OSYukp"

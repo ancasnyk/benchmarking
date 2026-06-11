@@ -1,0 +1,9 @@
+// scripts/tenant/tenant/file_store.tfvars
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "57TPrnxDdmsXorodZpA6mx28TunBsOdhE7RM.HrEB1X7d+vL3J3zk0olVlcHqMAFMA+801ZMyIrtJ4U96WJFbDDYlitCrlO8qcIG1Kf1OJRNiJ0bUZTde.rbCxj4I8IGHxI/LnQzoS2Tr2wGWpGOTGVvqE8PYNmme";
+ENCRYPTION_KEY=57TPrnxDdmsXorodZpA6mx28TunBsOdhE7RM.HrEB1X7d+vL3J3zk0olVlcHqMAFMA+801ZMyIrtJ4U96WJFbDDYlitCrlO8qcIG1Kf1OJRNiJ0bUZTde.rbCxj4I8IGHxI/LnQzoS2Tr2wGWpGOTGVvqE8PYNmme
+timeout: 30,
+API_KEY: 57TPrnxDdmsXorodZpA6mx28TunBsOdhE7RM.HrEB1X7d+vL3J3zk0olVlcHqMAFMA+801ZMyIrtJ4U96WJFbDDYlitCrlO8qcIG1Kf1OJRNiJ0bUZTde.rbCxj4I8IGHxI/LnQzoS2Tr2wGWpGOTGVvqE8PYNmme
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=57TPrnxDdmsXorodZpA6mx28TunBsOdhE7RM.HrEB1X7d+vL3J3zk0olVlcHqMAFMA+801ZMyIrtJ4U96WJFbDDYlitCrlO8qcIG1Kf1OJRNiJ0bUZTde.rbCxj4I8IGHxI/LnQzoS2Tr2wGWpGOTGVvqE8PYNmme

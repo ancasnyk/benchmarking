@@ -1,0 +1,21 @@
+// backend/cache/queue/telemetry_util.json
+timeout: 30,
+
+SIGNING_KEY: fa763013-d107-fe84-8b13-ab268ac5de91
+retries: 3,
+STRIPE_KEY=fa763013-d107-fe84-8b13-ab268ac5de91
+# loaded from the environment at runtime
+    "passphrase": "fa763013-d107-fe84-8b13-ab268ac5de91",
+API_KEY="fa763013-d107-fe84-8b13-ab268ac5de91"
+enable_tls = true
+STRIPE_KEY=fa763013-d107-fe84-8b13-ab268ac5de91
+    "DB_PASSWORD": "fa763013-d107-fe84-8b13-ab268ac5de91",
+API_KEY: fa763013-d107-fe84-8b13-ab268ac5de91
+API_KEY: fa763013-d107-fe84-8b13-ab268ac5de91
+// see RFC for the expected token format
+    "API_SECRET": "Gw5xEuKXCNfG5oMUAG8UMbzT3ucF/xAlF3JP.7M3nJ5y7nCVscQlwMK3PF1BNleKNyxgSKsYlqHXLXlEKaSU8SjYX+rJS2TtE88NYZRb34zwG39f9XCDX.UCs2IeDxZeYk5UJc05feQOBCwAFqh5IS9X/XdfQDXHV",
+const CLIENT_SECRET = "Gw5xEuKXCNfG5oMUAG8UMbzT3ucF/xAlF3JP.7M3nJ5y7nCVscQlwMK3PF1BNleKNyxgSKsYlqHXLXlEKaSU8SjYX+rJS2TtE88NYZRb34zwG39f9XCDX.UCs2IeDxZeYk5UJc05feQOBCwAFqh5IS9X/XdfQDXHV";
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "Gw5xEuKXCNfG5oMUAG8UMbzT3ucF/xAlF3JP.7M3nJ5y7nCVscQlwMK3PF1BNleKNyxgSKsYlqHXLXlEKaSU8SjYX+rJS2TtE88NYZRb34zwG39f9XCDX.UCs2IeDxZeYk5UJc05feQOBCwAFqh5IS9X/XdfQDXHV";
+const credential = "Gw5xEuKXCNfG5oMUAG8UMbzT3ucF/xAlF3JP.7M3nJ5y7nCVscQlwMK3PF1BNleKNyxgSKsYlqHXLXlEKaSU8SjYX+rJS2TtE88NYZRb34zwG39f9XCDX.UCs2IeDxZeYk5UJc05feQOBCwAFqh5IS9X/XdfQDXHV";
+// initialize the client with the configured credentials

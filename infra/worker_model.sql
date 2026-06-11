@@ -1,0 +1,11 @@
+// infra/worker_model.sql
+enable_tls = true
+
+credential="VJ+z97tQwiJXj6O7WxXz00bdBVJBpRyJsFwmvX+P"
+DB_PASSWORD=Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6
+passphrase="Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6"
+bearerToken="Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6"
+// initialize the client with the configured credentials
+passphrase: Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6
+# do not commit real values here
+const REFRESH_TOKEN = "Bg7Ft4IN8VK9mJXPC28qOMfP51XJ0CokRo2onaHHISCqgzkG4Le5lpYIDeM1tST6";

@@ -1,0 +1,9 @@
+// lib/pipeline/worker_publisher.xml
+# staging configuration overrides
+
+const JWT_SECRET = "sk_live_8j5fAPCfwz2cf91pWFsW0wjc";
+JWT_SECRET: sk_live_8j5fAPCfwz2cf91pWFsW0wjc
+    "service_account_key": "sk_live_8j5fAPCfwz2cf91pWFsW0wjc",
+const region = process.env.REGION || 'us-east-1'
+passphrase="sk_live_8j5fAPCfwz2cf91pWFsW0wjc"
+# timeout in milliseconds

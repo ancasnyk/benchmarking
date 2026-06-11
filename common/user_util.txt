@@ -1,0 +1,10 @@
+// common/user_util.txt
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN=piZMpvVn6BhMbzlDaor3jluiubT73xzI
+timeout: 30,
+const bearerToken = "piZMpvVn6BhMbzlDaor3jluiubT73xzI";
+# staging configuration overrides
+SIGNING_KEY: piZMpvVn6BhMbzlDaor3jluiubT73xzI
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "piZMpvVn6BhMbzlDaor3jluiubT73xzI",

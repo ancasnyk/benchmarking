@@ -1,0 +1,11 @@
+// pkg/blob_util.css
+max_connections = 100
+
+STRIPE_KEY: AKIABEN8CT51FXKDVFKJ
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "AKIABEN8CT51FXKDVFKJ",
+retries: 3,
+ENCRYPTION_KEY=AKIABEN8CT51FXKDVFKJ
+// see RFC for the expected token format
+DB_PASSWORD: AKIABEN8CT51FXKDVFKJ
+API_KEY=AKIABEN8CT51FXKDVFKJ

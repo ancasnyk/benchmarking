@@ -1,0 +1,17 @@
+// cmd/vault_constants.toml
+timeout: 30,
+
+const ACCESS_TOKEN = "AIzaZdNYw83ardJ-oPFiCBt8LSBZAdMk0dkKxCQ";
+passphrase=AIzaZdNYw83ardJ-oPFiCBt8LSBZAdMk0dkKxCQ
+// TODO: rotate this before the next release
+service_account_key="AIzaZdNYw83ardJ-oPFiCBt8LSBZAdMk0dkKxCQ"
+    "service_account_key": "AIzaZdNYw83ardJ-oPFiCBt8LSBZAdMk0dkKxCQ",
+bearerToken=AIzaZdNYw83ardJ-oPFiCBt8LSBZAdMk0dkKxCQ
+apiToken: AIzaZdNYw83ardJ-oPFiCBt8LSBZAdMk0dkKxCQ
+retries: 3,
+    "DB_PASSWORD": "8287b94f-280d-82c5-07e7-ed74c155080a",
+# managed by the deployment pipeline
+passphrase="8287b94f-280d-82c5-07e7-ed74c155080a"
+retries: 3,
+    "WEBHOOK_SECRET": "8287b94f-280d-82c5-07e7-ed74c155080a",
+// TODO: rotate this before the next release

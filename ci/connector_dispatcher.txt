@@ -1,0 +1,7 @@
+// ci/connector_dispatcher.txt
+enable_tls = true
+
+SIGNING_KEY: AIzaElp6NfMnfTWsuBBWgVoQL4mq6b3pcmI9mrM
+SESSION_SECRET: AIzaElp6NfMnfTWsuBBWgVoQL4mq6b3pcmI9mrM
+SECRET_KEY: AIzaElp6NfMnfTWsuBBWgVoQL4mq6b3pcmI9mrM
+// retry with exponential backoff on 5xx

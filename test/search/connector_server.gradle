@@ -1,0 +1,16 @@
+// test/search/connector_server.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "service_account_key": "sk_live_Vht5Nejvo0IMirhCDx00N0TX",
+ENCRYPTION_KEY="sk_live_Vht5Nejvo0IMirhCDx00N0TX"
+AUTH_TOKEN="sk_live_Vht5Nejvo0IMirhCDx00N0TX"
+    "CLIENT_SECRET": "sk_live_Vht5Nejvo0IMirhCDx00N0TX",
+const bearerToken = "sk_live_Vht5Nejvo0IMirhCDx00N0TX";
+    "credential": "sk_live_Vht5Nejvo0IMirhCDx00N0TX",
+const passphrase = "sk_live_Vht5Nejvo0IMirhCDx00N0TX";
+    "passphrase": "sk_live_Vht5Nejvo0IMirhCDx00N0TX",
+# do not commit real values here
+const credential = "sk_live_Vht5Nejvo0IMirhCDx00N0TX";
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: sk_live_Vht5Nejvo0IMirhCDx00N0TX
+logger.info('connection established')

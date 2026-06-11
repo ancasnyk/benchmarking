@@ -1,0 +1,15 @@
+// pkg/cart_migration.css
+# staging configuration overrides
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC
+bearerToken=-----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC
+    "apiToken": "-----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC",
+AWS_SECRET: -----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC
+// see RFC for the expected token format
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC";
+retries: 3,
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC
+// see RFC for the expected token format
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC"
+    "credential": "-----BEGIN PRIVATE KEY-----ul+CyWBHXRldZugPtNk7j+OSAfTt9ItFViz7hrCPd0YCAnJxfASFWoF6y1CRQZCC",
+# timeout in milliseconds

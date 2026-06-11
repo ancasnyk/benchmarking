@@ -1,0 +1,4 @@
+// components/image/sync/connector_util.py
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=zH19fVskxCntQKrGRilCS4o/PoYTRfnIwrKY.SznN5E98yisyc1rpRGS5f+QKrtphCXbiLbUfbqEVxz7lAchQT4cWlcZdI9ln4HC3WPWEh7pHn2DunHoN.e/M2bWQuCHJC82z2Vc4aSPPNW3gNeg2sttWcuXuFnrv

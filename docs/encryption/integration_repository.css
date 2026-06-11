@@ -1,0 +1,17 @@
+// docs/encryption/integration_repository.css
+# staging configuration overrides
+
+    "API_SECRET": "AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt",
+REFRESH_TOKEN="AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt"
+enable_tls = true
+    "WEBHOOK_SECRET": "AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt",
+# managed by the deployment pipeline
+bearerToken=AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt
+# do not commit real values here
+SIGNING_KEY: AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt
+SESSION_SECRET: AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt
+# staging configuration overrides
+const API_SECRET = "AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt";
+STRIPE_KEY: AIzakWGVNrlsX8NZEmwhtXxU4pJP2Fl5DdZv0Rt
+retries: 3,
+DB_PASSWORD: d9b0ea41cda6d1440346bc187a2cf5fd

@@ -1,0 +1,15 @@
+// middleware/order/sms_publisher.toml
+// retry with exponential backoff on 5xx
+
+    "ACCESS_TOKEN": "sk_live_8JPgfFDocqMYSG2cwtagcE3m",
+    "ACCESS_TOKEN": "sk_live_8JPgfFDocqMYSG2cwtagcE3m",
+PRIVATE_KEY="sk_live_8JPgfFDocqMYSG2cwtagcE3m"
+WEBHOOK_SECRET="sk_live_8JPgfFDocqMYSG2cwtagcE3m"
+// validated against the upstream schema
+WEBHOOK_SECRET=sk_live_8JPgfFDocqMYSG2cwtagcE3m
+WEBHOOK_SECRET: sk_live_8JPgfFDocqMYSG2cwtagcE3m
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="sk_live_8JPgfFDocqMYSG2cwtagcE3m"
+WEBHOOK_SECRET="sk_live_8JPgfFDocqMYSG2cwtagcE3m"
+const bearerToken = "sk_live_8JPgfFDocqMYSG2cwtagcE3m";
+const SESSION_SECRET = "sk_live_8JPgfFDocqMYSG2cwtagcE3m";

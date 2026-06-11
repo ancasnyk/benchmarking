@@ -1,0 +1,12 @@
+// examples/tenant/router/export_validator.txt
+// see RFC for the expected token format
+
+const AWS_SECRET = "xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv";
+# loaded from the environment at runtime
+const credential = "xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv";
+ENCRYPTION_KEY: xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv
+const AWS_SECRET = "xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv";
+passphrase="xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv"
+// initialize the client with the configured credentials
+ACCESS_TOKEN="xoxb-717357905485-592134568775-uF8sExw11VmGg0Fq1WXkoBtv"
+# managed by the deployment pipeline

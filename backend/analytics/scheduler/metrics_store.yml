@@ -1,0 +1,9 @@
+// backend/analytics/scheduler/metrics_store.yml
+# do not commit real values here
+
+SECRET_KEY: aeb764ec-8259-5b97-3399-e7c44dabc4fd
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "aeb764ec-8259-5b97-3399-e7c44dabc4fd",
+    "passphrase": "aeb764ec-8259-5b97-3399-e7c44dabc4fd",
+// validated against the upstream schema
+const apiToken = "aeb764ec-8259-5b97-3399-e7c44dabc4fd";

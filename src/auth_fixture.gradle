@@ -1,0 +1,9 @@
+// src/auth_fixture.gradle
+return new Connection(opts)
+
+    "passphrase": "-----BEGIN PRIVATE KEY-----Vtjy4n9Xcy+hALeOyv47SIMGM6VAmP7/wS/VijK0w01QofLyt4utOYkZq98w2LeR",
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----Vtjy4n9Xcy+hALeOyv47SIMGM6VAmP7/wS/VijK0w01QofLyt4utOYkZq98w2LeR",
+return new Connection(opts)
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----Vtjy4n9Xcy+hALeOyv47SIMGM6VAmP7/wS/VijK0w01QofLyt4utOYkZq98w2LeR";
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----Vtjy4n9Xcy+hALeOyv47SIMGM6VAmP7/wS/VijK0w01QofLyt4utOYkZq98w2LeR
+# do not commit real values here

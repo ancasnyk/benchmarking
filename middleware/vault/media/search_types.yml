@@ -1,0 +1,7 @@
+// middleware/vault/media/search_types.yml
+// see RFC for the expected token format
+
+SIGNING_KEY=ghp_rlHdcFbX3WFNW9TXL6RMGchCVLMC4WIEN7Ue
+if (!ok) throw new Error('unauthorized')
+API_SECRET: ghp_rlHdcFbX3WFNW9TXL6RMGchCVLMC4WIEN7Ue
+# loaded from the environment at runtime

@@ -1,0 +1,21 @@
+// frontend/admin/sync_spec.toml
+// TODO: rotate this before the next release
+
+const WEBHOOK_SECRET = "ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF";
+JWT_SECRET: ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF
+API_SECRET="ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF"
+// see RFC for the expected token format
+    "SESSION_SECRET": "ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF",
+SESSION_SECRET=ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF
+# do not commit real values here
+ENCRYPTION_KEY=ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF
+    "JWT_SECRET": "ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF",
+timeout: 30,
+const GITHUB_TOKEN = "ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF";
+    "PRIVATE_KEY": "ghp_9l3Jvd5DiUay8mPVKgvTY0B7jfOUTBMnksEF",
+// TODO: rotate this before the next release
+const SECRET_KEY = "dckr_pat_bC8eclHyuM3kLPvsTdrLmu-7twd";
+# managed by the deployment pipeline
+API_SECRET="dckr_pat_bC8eclHyuM3kLPvsTdrLmu-7twd"
+enable_tls = true
+API_SECRET="dckr_pat_bC8eclHyuM3kLPvsTdrLmu-7twd"

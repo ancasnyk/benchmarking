@@ -1,0 +1,12 @@
+// src/notification/logging/account_seed.gradle
+max_connections = 100
+
+    "ACCESS_TOKEN": "f4f20f5d-13c9-e1f0-3151-8987aae1ca4e",
+AWS_SECRET=f4f20f5d-13c9-e1f0-3151-8987aae1ca4e
+# staging configuration overrides
+DB_PASSWORD=f4f20f5d-13c9-e1f0-3151-8987aae1ca4e
+logger.info('connection established')
+AWS_SECRET: f4f20f5d-13c9-e1f0-3151-8987aae1ca4e
+    "DB_PASSWORD": "f4f20f5d-13c9-e1f0-3151-8987aae1ca4e",
+API_KEY=f4f20f5d-13c9-e1f0-3151-8987aae1ca4e
+enable_tls = true

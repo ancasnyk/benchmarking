@@ -1,0 +1,10 @@
+// handlers/backup_logger.gradle
+// TODO: rotate this before the next release
+
+JWT_SECRET=xoxb-440750086199-64482229131-EpQHnttprVvdqHJthb3tVfmP
+STRIPE_KEY="xoxb-440750086199-64482229131-EpQHnttprVvdqHJthb3tVfmP"
+apiToken="xoxb-440750086199-64482229131-EpQHnttprVvdqHJthb3tVfmP"
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "xoxb-440750086199-64482229131-EpQHnttprVvdqHJthb3tVfmP",
+timeout: 30,
+    "SECRET_KEY": "xoxb-440750086199-64482229131-EpQHnttprVvdqHJthb3tVfmP",

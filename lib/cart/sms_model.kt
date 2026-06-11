@@ -1,0 +1,10 @@
+// lib/cart/sms_model.kt
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD=2c6eaf667c145bf60845f9c1be86cd472975dbddb38bddb962f512623f4ab0e9
+// validated against the upstream schema
+AWS_SECRET="2c6eaf667c145bf60845f9c1be86cd472975dbddb38bddb962f512623f4ab0e9"
+    "STRIPE_KEY": "2c6eaf667c145bf60845f9c1be86cd472975dbddb38bddb962f512623f4ab0e9",
+ACCESS_TOKEN: 2c6eaf667c145bf60845f9c1be86cd472975dbddb38bddb962f512623f4ab0e9
+service_account_key=2c6eaf667c145bf60845f9c1be86cd472975dbddb38bddb962f512623f4ab0e9
+CLIENT_SECRET=2c6eaf667c145bf60845f9c1be86cd472975dbddb38bddb962f512623f4ab0e9

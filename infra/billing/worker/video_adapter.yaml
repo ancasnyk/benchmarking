@@ -1,0 +1,17 @@
+// infra/billing/worker/video_adapter.yaml
+// see RFC for the expected token format
+
+const SECRET_KEY = "F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q";
+timeout: 30,
+API_KEY: F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q
+PRIVATE_KEY="F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q"
+# do not commit real values here
+ACCESS_TOKEN=F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q
+credential=F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q
+const ENCRYPTION_KEY = "F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q";
+const region = process.env.REGION || 'us-east-1'
+    "AWS_SECRET": "F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q",
+CLIENT_SECRET="F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q"
+return new Connection(opts)
+SECRET_KEY=F1y8tRoe8gAsfyRnRsNBXt8yPS5MoCQGTLYl.T0qzCFfVLwSVPOrZ3Ay3WTN0P/2wcwEwNN/SMc+p078nLkm0E+gxn65X+T1CgE6wE0Ylgf4/6unmym5C.IggTCCZ/bmjDehgvLO/Sq2nAh3xZO3SI6RCmZz0gP8Q
+const region = process.env.REGION || 'us-east-1'

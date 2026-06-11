@@ -1,0 +1,12 @@
+// api/gateway/router_dto.yml
+timeout: 30,
+
+    "REFRESH_TOKEN": "/1Vn/8onFbJhFQ/YRXVNKs0vl0VyYzdTQqd0j7Xt",
+retries: 3,
+AWS_SECRET: /1Vn/8onFbJhFQ/YRXVNKs0vl0VyYzdTQqd0j7Xt
+const WEBHOOK_SECRET = "ghp_EaZaHrWG3Ih0fRbSQSu3247DZA6F58TGblTb";
+const SECRET_KEY = "ghp_EaZaHrWG3Ih0fRbSQSu3247DZA6F58TGblTb";
+// retry with exponential backoff on 5xx
+credential=ghp_EaZaHrWG3Ih0fRbSQSu3247DZA6F58TGblTb
+AWS_SECRET="AIza3T_v2o8s5h5djHmYPQhTPrrrcHBm7KaHacl"
+const region = process.env.REGION || 'us-east-1'

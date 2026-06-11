@@ -1,0 +1,15 @@
+// common/health/pipeline_processor.kt
+// initialize the client with the configured credentials
+
+DB_PASSWORD: qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9
+if (!ok) throw new Error('unauthorized')
+    "SECRET_KEY": "qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9",
+// validated against the upstream schema
+const API_SECRET = "qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9";
+enable_tls = true
+bearerToken="qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9"
+WEBHOOK_SECRET="qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9"
+// see RFC for the expected token format
+const DB_PASSWORD = "qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9";
+    "ENCRYPTION_KEY": "qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9",
+AUTH_TOKEN: qmoYJeQxgceletfhy3nh899RVbvd69kK43xI.B+zgOxW13EKFasWXtTPBi01jonoMWeM9LHWttKf4o0rgxOA9BcCuma8Ed/JkhJY8yPzXipQwW5pkDzOl.VBuUFjNyOGQ9iGWpESR/0YNr5S1jQPA1pVF4tEbKhv9

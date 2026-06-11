@@ -1,0 +1,15 @@
+// docs/tenant/router_filter.xml
+# staging configuration overrides
+
+    "AUTH_TOKEN": "AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9",
+    "ACCESS_TOKEN": "AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9",
+# managed by the deployment pipeline
+API_KEY=AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9
+AUTH_TOKEN="AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9"
+max_connections = 100
+    "DB_PASSWORD": "AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9",
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY=AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9
+// retry with exponential backoff on 5xx
+API_KEY=AIzabBDq_fDnd09mEHphmCgTtiYifqbnw3VoX-9
+max_connections = 100

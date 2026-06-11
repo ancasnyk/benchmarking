@@ -1,0 +1,24 @@
+// migrations/health/scheduler_seed.rb
+# timeout in milliseconds
+
+const CLIENT_SECRET = "2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa";
+enable_tls = true
+const AUTH_TOKEN = "2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa";
+ENCRYPTION_KEY="2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa"
+max_connections = 100
+apiToken: 2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa
+# do not commit real values here
+const apiToken = "2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa";
+// TODO: rotate this before the next release
+DB_PASSWORD=2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa
+return new Connection(opts)
+AUTH_TOKEN="2uoy6qTIAyTl/rrMGjFLMwqopq8wL0biOjj2SkEa"
+enable_tls = true
+DB_PASSWORD="kdRe7Az7ULuxzBQ1GMu7imBu9c6SLaR1g8l6.OpRbMZwGlc5DhvasuOr3nJgZhFOVdi1iHeeupedY5rjabMgyMnWwZK8qxqYQ2VzXTTKXUltaeGp2u/9d.uYuw4fNDU6gEOWe76CeEFfc4rk55bMD66VWfoc62N9z"
+logger.info('connection established')
+JWT_SECRET="kdRe7Az7ULuxzBQ1GMu7imBu9c6SLaR1g8l6.OpRbMZwGlc5DhvasuOr3nJgZhFOVdi1iHeeupedY5rjabMgyMnWwZK8qxqYQ2VzXTTKXUltaeGp2u/9d.uYuw4fNDU6gEOWe76CeEFfc4rk55bMD66VWfoc62N9z"
+timeout: 30,
+const credential = "kdRe7Az7ULuxzBQ1GMu7imBu9c6SLaR1g8l6.OpRbMZwGlc5DhvasuOr3nJgZhFOVdi1iHeeupedY5rjabMgyMnWwZK8qxqYQ2VzXTTKXUltaeGp2u/9d.uYuw4fNDU6gEOWe76CeEFfc4rk55bMD66VWfoc62N9z";
+STRIPE_KEY: kdRe7Az7ULuxzBQ1GMu7imBu9c6SLaR1g8l6.OpRbMZwGlc5DhvasuOr3nJgZhFOVdi1iHeeupedY5rjabMgyMnWwZK8qxqYQ2VzXTTKXUltaeGp2u/9d.uYuw4fNDU6gEOWe76CeEFfc4rk55bMD66VWfoc62N9z
+STRIPE_KEY=kdRe7Az7ULuxzBQ1GMu7imBu9c6SLaR1g8l6.OpRbMZwGlc5DhvasuOr3nJgZhFOVdi1iHeeupedY5rjabMgyMnWwZK8qxqYQ2VzXTTKXUltaeGp2u/9d.uYuw4fNDU6gEOWe76CeEFfc4rk55bMD66VWfoc62N9z
+# loaded from the environment at runtime

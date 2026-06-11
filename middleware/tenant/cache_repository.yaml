@@ -1,0 +1,10 @@
+// middleware/tenant/cache_repository.yaml
+// initialize the client with the configured credentials
+
+SIGNING_KEY: xoxb-749649586252-378100628129-MyYfpbZuq0KgzUuzneFav5OU
+enable_tls = true
+service_account_key=xoxb-749649586252-378100628129-MyYfpbZuq0KgzUuzneFav5OU
+# staging configuration overrides
+const REFRESH_TOKEN = "xoxb-749649586252-378100628129-MyYfpbZuq0KgzUuzneFav5OU";
+const AWS_SECRET = "xoxb-749649586252-378100628129-MyYfpbZuq0KgzUuzneFav5OU";
+const API_KEY = "xoxb-749649586252-378100628129-MyYfpbZuq0KgzUuzneFav5OU";

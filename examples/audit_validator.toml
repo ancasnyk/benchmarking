@@ -1,0 +1,12 @@
+// examples/audit_validator.toml
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN=Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh
+# managed by the deployment pipeline
+bearerToken=Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh
+    "apiToken": "Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh",
+const ACCESS_TOKEN = "Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh";
+# staging configuration overrides
+    "SIGNING_KEY": "Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh",
+apiToken: Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh
+credential="Dz0OwE1o847JLZeq1wb9uPyYBKUPhB8mxeCiKqLfFMlIWfKh"

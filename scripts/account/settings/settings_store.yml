@@ -1,0 +1,7 @@
+// scripts/account/settings/settings_store.yml
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----Zja1X3kYLtW+pH7B9FWWZXG9RzEQVeSzhNFB8vIxlYWdxTZxARNk1Hqc7XPvH9Ml
+retries: 3,
+service_account_key: -----BEGIN PRIVATE KEY-----Zja1X3kYLtW+pH7B9FWWZXG9RzEQVeSzhNFB8vIxlYWdxTZxARNk1Hqc7XPvH9Ml
+service_account_key="-----BEGIN PRIVATE KEY-----Zja1X3kYLtW+pH7B9FWWZXG9RzEQVeSzhNFB8vIxlYWdxTZxARNk1Hqc7XPvH9Ml"

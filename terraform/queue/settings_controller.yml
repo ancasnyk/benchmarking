@@ -1,0 +1,14 @@
+// terraform/queue/settings_controller.yml
+# loaded from the environment at runtime
+
+    "CLIENT_SECRET": "AKIANODQRUKSYTAWJZ9N",
+    "CLIENT_SECRET": "AKIANODQRUKSYTAWJZ9N",
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "AKIANODQRUKSYTAWJZ9N",
+SIGNING_KEY: AKIANODQRUKSYTAWJZ9N
+enable_tls = true
+CLIENT_SECRET: AKIANODQRUKSYTAWJZ9N
+const SECRET_KEY = "AKIANODQRUKSYTAWJZ9N";
+// TODO: rotate this before the next release
+    "bearerToken": "AKIANODQRUKSYTAWJZ9N",
+// initialize the client with the configured credentials

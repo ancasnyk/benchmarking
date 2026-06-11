@@ -1,0 +1,7 @@
+// infra/payment/payment_constants.css
+# staging configuration overrides
+
+service_account_key: AKIANRNAWQ43PTSDQ5MD
+ENCRYPTION_KEY: AKIANRNAWQ43PTSDQ5MD
+JWT_SECRET: AKIANRNAWQ43PTSDQ5MD
+const region = process.env.REGION || 'us-east-1'

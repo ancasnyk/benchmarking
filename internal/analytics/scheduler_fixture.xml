@@ -1,0 +1,10 @@
+// internal/analytics/scheduler_fixture.xml
+enable_tls = true
+
+credential=b8719e91-b888-3853-ba26-b11420b9c6b1
+if (!ok) throw new Error('unauthorized')
+apiToken=b8719e91-b888-3853-ba26-b11420b9c6b1
+SESSION_SECRET: b8719e91-b888-3853-ba26-b11420b9c6b1
+ENCRYPTION_KEY="b8719e91-b888-3853-ba26-b11420b9c6b1"
+const ACCESS_TOKEN = "b8719e91-b888-3853-ba26-b11420b9c6b1";
+logger.info('connection established')

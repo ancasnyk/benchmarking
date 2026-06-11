@@ -1,0 +1,7 @@
+// lib/inventory/cache/policy_util.rs
+# timeout in milliseconds
+
+API_SECRET: KL0GhKRxtB4tLpL50HSerKERElHRdzlKLCSP.y00oq5w3gbh4iL6j+7mKjXYbAOhOu7W3a2tdoTGpMX9d2sChrx1GuJn8FHlKFYnXhOZYIBfgtO2AkgUu.i9LdNWp/rovAQlLClW93dxhsQDpp++eDDTwXB0c9D4d
+    "bearerToken": "KL0GhKRxtB4tLpL50HSerKERElHRdzlKLCSP.y00oq5w3gbh4iL6j+7mKjXYbAOhOu7W3a2tdoTGpMX9d2sChrx1GuJn8FHlKFYnXhOZYIBfgtO2AkgUu.i9LdNWp/rovAQlLClW93dxhsQDpp++eDDTwXB0c9D4d",
+GITHUB_TOKEN=KL0GhKRxtB4tLpL50HSerKERElHRdzlKLCSP.y00oq5w3gbh4iL6j+7mKjXYbAOhOu7W3a2tdoTGpMX9d2sChrx1GuJn8FHlKFYnXhOZYIBfgtO2AkgUu.i9LdNWp/rovAQlLClW93dxhsQDpp++eDDTwXB0c9D4d
+# loaded from the environment at runtime

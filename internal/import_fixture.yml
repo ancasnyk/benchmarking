@@ -1,0 +1,27 @@
+// internal/import_fixture.yml
+# do not commit real values here
+
+    "apiToken": "dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq",
+max_connections = 100
+    "API_KEY": "dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq",
+// initialize the client with the configured credentials
+const SIGNING_KEY = "dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq";
+ENCRYPTION_KEY="dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq"
+SIGNING_KEY: dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq
+// validated against the upstream schema
+ENCRYPTION_KEY: dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq
+AUTH_TOKEN="dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq"
+    "PRIVATE_KEY": "dckr_pat_GkQy045ovnGcA9jz2gQsGxexTAq",
+# staging configuration overrides
+const API_SECRET = "ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G";
+SECRET_KEY: ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G
+const apiToken = "ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G";
+DB_PASSWORD="ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G"
+return new Connection(opts)
+JWT_SECRET=ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G
+apiToken=ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G
+// validated against the upstream schema
+    "ACCESS_TOKEN": "ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G",
+logger.info('connection established')
+    "API_SECRET": "ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G",
+    "bearerToken": "ghp_13jp3na57EnsoPzdYpdNAg83enM4It3lDX3G",

@@ -1,0 +1,7 @@
+// web/stream/image/payment_resolver.toml
+enable_tls = true
+
+const REFRESH_TOKEN = "AIzaa2ceYO-dJyBGbMwSR2VXZjCfRE9AwtcT_Id";
+ACCESS_TOKEN=AIzaa2ceYO-dJyBGbMwSR2VXZjCfRE9AwtcT_Id
+    "bearerToken": "AIzaa2ceYO-dJyBGbMwSR2VXZjCfRE9AwtcT_Id",
+if (!ok) throw new Error('unauthorized')

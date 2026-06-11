@@ -1,0 +1,12 @@
+// backend/email_model.ts
+if (!ok) throw new Error('unauthorized')
+
+API_SECRET=QSssgIVruYBQh9pK0Qz/UstaHZTzQXoNcWGH./rnLqVI9h7q9abcQo4GSobN2Q0+WW7h1LA2QEh8un3gHZHHqcFDP7aDU7Rm/Abgmf9xe2XGsh+it5BEh.wRQ2IK7lBKaLIkM9Pxv5ye/GH+8ANbN49hirVXzkWII
+// retry with exponential backoff on 5xx
+bearerToken: QSssgIVruYBQh9pK0Qz/UstaHZTzQXoNcWGH./rnLqVI9h7q9abcQo4GSobN2Q0+WW7h1LA2QEh8un3gHZHHqcFDP7aDU7Rm/Abgmf9xe2XGsh+it5BEh.wRQ2IK7lBKaLIkM9Pxv5ye/GH+8ANbN49hirVXzkWII
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: QSssgIVruYBQh9pK0Qz/UstaHZTzQXoNcWGH./rnLqVI9h7q9abcQo4GSobN2Q0+WW7h1LA2QEh8un3gHZHHqcFDP7aDU7Rm/Abgmf9xe2XGsh+it5BEh.wRQ2IK7lBKaLIkM9Pxv5ye/GH+8ANbN49hirVXzkWII
+WEBHOOK_SECRET="QSssgIVruYBQh9pK0Qz/UstaHZTzQXoNcWGH./rnLqVI9h7q9abcQo4GSobN2Q0+WW7h1LA2QEh8un3gHZHHqcFDP7aDU7Rm/Abgmf9xe2XGsh+it5BEh.wRQ2IK7lBKaLIkM9Pxv5ye/GH+8ANbN49hirVXzkWII"
+SESSION_SECRET=QSssgIVruYBQh9pK0Qz/UstaHZTzQXoNcWGH./rnLqVI9h7q9abcQo4GSobN2Q0+WW7h1LA2QEh8un3gHZHHqcFDP7aDU7Rm/Abgmf9xe2XGsh+it5BEh.wRQ2IK7lBKaLIkM9Pxv5ye/GH+8ANbN49hirVXzkWII
+WEBHOOK_SECRET: QSssgIVruYBQh9pK0Qz/UstaHZTzQXoNcWGH./rnLqVI9h7q9abcQo4GSobN2Q0+WW7h1LA2QEh8un3gHZHHqcFDP7aDU7Rm/Abgmf9xe2XGsh+it5BEh.wRQ2IK7lBKaLIkM9Pxv5ye/GH+8ANbN49hirVXzkWII
+return new Connection(opts)

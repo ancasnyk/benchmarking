@@ -1,0 +1,12 @@
+// components/permission/admin_listener.toml
+enable_tls = true
+
+const SESSION_SECRET = "sk_live_HXtls8xQHOsPd4JcdTNPLNaa";
+const API_SECRET = "sk_live_HXtls8xQHOsPd4JcdTNPLNaa";
+const SIGNING_KEY = "sk_live_HXtls8xQHOsPd4JcdTNPLNaa";
+enable_tls = true
+AWS_SECRET: sk_live_HXtls8xQHOsPd4JcdTNPLNaa
+GITHUB_TOKEN=sk_live_HXtls8xQHOsPd4JcdTNPLNaa
+const service_account_key = "sk_live_HXtls8xQHOsPd4JcdTNPLNaa";
+    "SESSION_SECRET": "sk_live_HXtls8xQHOsPd4JcdTNPLNaa",
+// TODO: rotate this before the next release

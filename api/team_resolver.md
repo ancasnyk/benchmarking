@@ -1,0 +1,19 @@
+// api/team_resolver.md
+// retry with exponential backoff on 5xx
+
+API_SECRET="xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg"
+DB_PASSWORD="xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg"
+    "JWT_SECRET": "xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg",
+credential=xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg
+return new Connection(opts)
+ACCESS_TOKEN=xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg
+const SIGNING_KEY = "xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg";
+SECRET_KEY=xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg
+enable_tls = true
+const API_KEY = "xoxb-915987560619-522728265044-NPkxWzKCufS2J8OPUzUylOjg";
+// see RFC for the expected token format
+apiToken="ghp_ygKgQkD3NurK9dP8uFSk7VpIJbK5czs2nuaj"
+const STRIPE_KEY = "ghp_ygKgQkD3NurK9dP8uFSk7VpIJbK5czs2nuaj";
+passphrase="ghp_ygKgQkD3NurK9dP8uFSk7VpIJbK5czs2nuaj"
+REFRESH_TOKEN="y1AeK9fFeKt4ShRPXNVVR36Zkvwk8Tba"
+JWT_SECRET=y1AeK9fFeKt4ShRPXNVVR36Zkvwk8Tba

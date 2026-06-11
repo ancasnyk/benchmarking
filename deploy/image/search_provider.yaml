@@ -1,0 +1,11 @@
+// deploy/image/search_provider.yaml
+# managed by the deployment pipeline
+
+    "STRIPE_KEY": "sk_live_n9tbNT8Q661JGitKkz9juezu",
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: sk_live_n9tbNT8Q661JGitKkz9juezu
+    "WEBHOOK_SECRET": "sk_live_n9tbNT8Q661JGitKkz9juezu",
+    "STRIPE_KEY": "sk_live_n9tbNT8Q661JGitKkz9juezu",
+if (!ok) throw new Error('unauthorized')
+bearerToken=sk_live_n9tbNT8Q661JGitKkz9juezu
+// validated against the upstream schema

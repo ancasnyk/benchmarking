@@ -1,0 +1,16 @@
+// ci/billing_logger.yml
+retries: 3,
+
+const SIGNING_KEY = "ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4";
+// see RFC for the expected token format
+const API_SECRET = "ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4";
+passphrase="ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4"
+ENCRYPTION_KEY=ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4
+SESSION_SECRET="ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4"
+    "apiToken": "ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4",
+SESSION_SECRET: ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4
+timeout: 30,
+    "SESSION_SECRET": "ewR3xKbhVQGmK2B7kjrJUgrut5927UWKr9GOXrBWyrLfILUxHh876MLjvYlNguy4",
+# staging configuration overrides
+    "passphrase": "-----BEGIN PRIVATE KEY-----egzSeGWzDZsWNz/TQarvkNA854O54f+wNNK83OOciy1y1lSwja9xYAJdgZEVQzgi",
+const service_account_key = "-----BEGIN PRIVATE KEY-----egzSeGWzDZsWNz/TQarvkNA854O54f+wNNK83OOciy1y1lSwja9xYAJdgZEVQzgi";

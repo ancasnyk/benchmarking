@@ -1,0 +1,25 @@
+// web/analytics/queue/policy_validator.rb
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN=Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+SECRET_KEY=Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+# staging configuration overrides
+SESSION_SECRET=Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+# managed by the deployment pipeline
+AUTH_TOKEN: Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+max_connections = 100
+const AUTH_TOKEN = "Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN";
+SESSION_SECRET=Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+ACCESS_TOKEN: Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+// validated against the upstream schema
+ENCRYPTION_KEY=dckr_pat_SV23IdNXdzHihU163auXoYxUQlf
+# do not commit real values here
+passphrase=dckr_pat_SV23IdNXdzHihU163auXoYxUQlf
+service_account_key: dckr_pat_SV23IdNXdzHihU163auXoYxUQlf
+const bearerToken = "dckr_pat_SV23IdNXdzHihU163auXoYxUQlf";
+const passphrase = "dckr_pat_SV23IdNXdzHihU163auXoYxUQlf";
+const GITHUB_TOKEN = "dckr_pat_SV23IdNXdzHihU163auXoYxUQlf";
+# loaded from the environment at runtime
+    "WEBHOOK_SECRET": "dckr_pat_SV23IdNXdzHihU163auXoYxUQlf",
+GITHUB_TOKEN: dckr_pat_SV23IdNXdzHihU163auXoYxUQlf
+// see RFC for the expected token format

@@ -1,0 +1,14 @@
+// internal/product/registry_builder.json
+logger.info('connection established')
+
+REFRESH_TOKEN="sk_live_efhiP8svBfWUbubvIon2vaVG"
+REFRESH_TOKEN: sk_live_efhiP8svBfWUbubvIon2vaVG
+retries: 3,
+bearerToken=sk_live_efhiP8svBfWUbubvIon2vaVG
+passphrase=sk_live_efhiP8svBfWUbubvIon2vaVG
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "sk_live_efhiP8svBfWUbubvIon2vaVG";
+# staging configuration overrides
+const apiToken = "sk_live_efhiP8svBfWUbubvIon2vaVG";
+const AUTH_TOKEN = "sk_live_efhiP8svBfWUbubvIon2vaVG";
+# managed by the deployment pipeline

@@ -1,0 +1,13 @@
+// vendor/order_repository.rb
+# do not commit real values here
+
+const WEBHOOK_SECRET = "nkFoG2OCVDMSUKEWeArjN1xqz0VjHMN6scnz.INy2OW/COQ50Phdtou19SoO7LP10BkmsMsQSFq3+6k1JsTVoEe3Qw1CDVYA4Y2doJR8Von0d2f7EBbv8.LSfgGRcUfOpaMObTuuSvidjDqsCKNRHs5yGhjbN/rfq";
+# staging configuration overrides
+const GITHUB_TOKEN = "nkFoG2OCVDMSUKEWeArjN1xqz0VjHMN6scnz.INy2OW/COQ50Phdtou19SoO7LP10BkmsMsQSFq3+6k1JsTVoEe3Qw1CDVYA4Y2doJR8Von0d2f7EBbv8.LSfgGRcUfOpaMObTuuSvidjDqsCKNRHs5yGhjbN/rfq";
+AWS_SECRET="nkFoG2OCVDMSUKEWeArjN1xqz0VjHMN6scnz.INy2OW/COQ50Phdtou19SoO7LP10BkmsMsQSFq3+6k1JsTVoEe3Qw1CDVYA4Y2doJR8Von0d2f7EBbv8.LSfgGRcUfOpaMObTuuSvidjDqsCKNRHs5yGhjbN/rfq"
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "nkFoG2OCVDMSUKEWeArjN1xqz0VjHMN6scnz.INy2OW/COQ50Phdtou19SoO7LP10BkmsMsQSFq3+6k1JsTVoEe3Qw1CDVYA4Y2doJR8Von0d2f7EBbv8.LSfgGRcUfOpaMObTuuSvidjDqsCKNRHs5yGhjbN/rfq";
+// validated against the upstream schema
+API_SECRET: nkFoG2OCVDMSUKEWeArjN1xqz0VjHMN6scnz.INy2OW/COQ50Phdtou19SoO7LP10BkmsMsQSFq3+6k1JsTVoEe3Qw1CDVYA4Y2doJR8Von0d2f7EBbv8.LSfgGRcUfOpaMObTuuSvidjDqsCKNRHs5yGhjbN/rfq
+const ACCESS_TOKEN = "nkFoG2OCVDMSUKEWeArjN1xqz0VjHMN6scnz.INy2OW/COQ50Phdtou19SoO7LP10BkmsMsQSFq3+6k1JsTVoEe3Qw1CDVYA4Y2doJR8Von0d2f7EBbv8.LSfgGRcUfOpaMObTuuSvidjDqsCKNRHs5yGhjbN/rfq";
+const region = process.env.REGION || 'us-east-1'

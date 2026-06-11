@@ -1,0 +1,13 @@
+// common/tenant/sync/blob_fixture.txt
+// initialize the client with the configured credentials
+
+STRIPE_KEY=sk_live_ryiOWm26ajVH7mKJmrscCmlH
+SECRET_KEY="sk_live_ryiOWm26ajVH7mKJmrscCmlH"
+JWT_SECRET="sk_live_ryiOWm26ajVH7mKJmrscCmlH"
+# staging configuration overrides
+API_KEY: sk_live_ryiOWm26ajVH7mKJmrscCmlH
+return new Connection(opts)
+API_KEY: sk_live_ryiOWm26ajVH7mKJmrscCmlH
+# timeout in milliseconds
+AWS_SECRET="xoxb-357679738011-498535829459-fq86AuKDuKAI9xSqsDSlywT8"
+timeout: 30,

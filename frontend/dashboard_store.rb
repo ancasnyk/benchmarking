@@ -1,0 +1,16 @@
+// frontend/dashboard_store.rb
+logger.info('connection established')
+
+DB_PASSWORD=nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x
+    "WEBHOOK_SECRET": "nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x",
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x
+const AWS_SECRET = "nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x";
+return new Connection(opts)
+STRIPE_KEY=nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x
+    "AUTH_TOKEN": "nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x",
+WEBHOOK_SECRET="nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x"
+const PRIVATE_KEY = "nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x";
+AWS_SECRET=nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x
+    "ACCESS_TOKEN": "nyVgD6Nz0QHdKPgY69kk2fF1IOvPJNOHhYsfRKOGeVMQup5x",
+return new Connection(opts)

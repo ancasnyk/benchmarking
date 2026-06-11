@@ -1,0 +1,32 @@
+// ui/backup_server.xml
+timeout: 30,
+
+GITHUB_TOKEN: AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV
+service_account_key="AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV"
+SIGNING_KEY=AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV
+max_connections = 100
+PRIVATE_KEY="AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV"
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV";
+# staging configuration overrides
+SESSION_SECRET="AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV"
+    "SECRET_KEY": "AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV",
+// initialize the client with the configured credentials
+    "SECRET_KEY": "AIzaoWg4qoZDJFNVMI00ySoC_yVENDTNTa5IAWV",
+    "SECRET_KEY": "AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi",
+GITHUB_TOKEN: AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi
+enable_tls = true
+AWS_SECRET=AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi
+API_KEY="AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi
+SESSION_SECRET="AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi"
+const SIGNING_KEY = "AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi";
+# staging configuration overrides
+const SESSION_SECRET = "AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi";
+    "SECRET_KEY": "AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi",
+# staging configuration overrides
+    "GITHUB_TOKEN": "AIzaGoy_YYWnC5Dh4xvVN6QexodlkjH22-JPZDi",
+const bearerToken = "dckr_pat_ZH_Bg8oXTufIeBDSCXCm1AtJ2sw";
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "dckr_pat_ZH_Bg8oXTufIeBDSCXCm1AtJ2sw";

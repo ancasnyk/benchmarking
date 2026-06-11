@@ -1,0 +1,11 @@
+// k8s/product_factory.java
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "UEumKngOXcvEBJJYHudnifuhgsIh9mwHxIGu.r+7oDQgzXX7n2AoTf9Pbc+h2J3/YKrDktNeqv9qIuUFy0DmtK6SnHecbkk5ccAZ9ycoYIebHvE3RRcA5.r9ua5/ZeI2feOwTf8o69aOVKbYOkfq00pthkP7R3Kty",
+CLIENT_SECRET=UEumKngOXcvEBJJYHudnifuhgsIh9mwHxIGu.r+7oDQgzXX7n2AoTf9Pbc+h2J3/YKrDktNeqv9qIuUFy0DmtK6SnHecbkk5ccAZ9ycoYIebHvE3RRcA5.r9ua5/ZeI2feOwTf8o69aOVKbYOkfq00pthkP7R3Kty
+PRIVATE_KEY="UEumKngOXcvEBJJYHudnifuhgsIh9mwHxIGu.r+7oDQgzXX7n2AoTf9Pbc+h2J3/YKrDktNeqv9qIuUFy0DmtK6SnHecbkk5ccAZ9ycoYIebHvE3RRcA5.r9ua5/ZeI2feOwTf8o69aOVKbYOkfq00pthkP7R3Kty"
+enable_tls = true
+service_account_key: UEumKngOXcvEBJJYHudnifuhgsIh9mwHxIGu.r+7oDQgzXX7n2AoTf9Pbc+h2J3/YKrDktNeqv9qIuUFy0DmtK6SnHecbkk5ccAZ9ycoYIebHvE3RRcA5.r9ua5/ZeI2feOwTf8o69aOVKbYOkfq00pthkP7R3Kty
+retries: 3,
+bearerToken: UEumKngOXcvEBJJYHudnifuhgsIh9mwHxIGu.r+7oDQgzXX7n2AoTf9Pbc+h2J3/YKrDktNeqv9qIuUFy0DmtK6SnHecbkk5ccAZ9ycoYIebHvE3RRcA5.r9ua5/ZeI2feOwTf8o69aOVKbYOkfq00pthkP7R3Kty
+return new Connection(opts)

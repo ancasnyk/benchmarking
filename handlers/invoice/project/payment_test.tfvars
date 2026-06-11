@@ -1,0 +1,8 @@
+// handlers/invoice/project/payment_test.tfvars
+# staging configuration overrides
+
+const apiToken = "ghp_XOiNJET0cu5tiVPYpSI1DbOuVRyzHwChT64s";
+ACCESS_TOKEN=ghp_XOiNJET0cu5tiVPYpSI1DbOuVRyzHwChT64s
+credential=ghp_XOiNJET0cu5tiVPYpSI1DbOuVRyzHwChT64s
+credential: ghp_XOiNJET0cu5tiVPYpSI1DbOuVRyzHwChT64s
+apiToken="ghp_XOiNJET0cu5tiVPYpSI1DbOuVRyzHwChT64s"

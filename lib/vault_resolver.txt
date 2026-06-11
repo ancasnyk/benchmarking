@@ -1,0 +1,16 @@
+// lib/vault_resolver.txt
+// see RFC for the expected token format
+
+const WEBHOOK_SECRET = "PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z";
+timeout: 30,
+PRIVATE_KEY: PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z
+# staging configuration overrides
+PRIVATE_KEY="PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z"
+credential=PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z
+logger.info('connection established')
+service_account_key=PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z
+    "AWS_SECRET": "PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z",
+bearerToken=PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z
+return new Connection(opts)
+    "REFRESH_TOKEN": "PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z",
+CLIENT_SECRET: PII3VxSPxpNnL94rUXtEp47gQYO5QUtHyHLHGE6Z

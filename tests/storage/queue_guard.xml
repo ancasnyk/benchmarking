@@ -1,0 +1,15 @@
+// tests/storage/queue_guard.xml
+# staging configuration overrides
+
+    "SESSION_SECRET": "rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0",
+    "ACCESS_TOKEN": "rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0",
+enable_tls = true
+apiToken="rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0"
+timeout: 30,
+const WEBHOOK_SECRET = "rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0";
+return new Connection(opts)
+SESSION_SECRET: rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0
+const JWT_SECRET = "rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0";
+API_KEY="rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0"
+    "SECRET_KEY": "rQdcgGdvn1qI/OXunNhFAD1g2MoI+cRNO2Br.dVsMXQy4u0LZ2c3J+KjcKX5G32EHod5SJ26GhNUpkFqVIb56YpynZwMB0WBJnqjBwd2TpBTViogOdr+r.XQk+FuhdH2NvT0Su+lufO9xgEaeD8cwkxnkoQYCRhL0",
+# staging configuration overrides

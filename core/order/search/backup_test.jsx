@@ -1,0 +1,8 @@
+// core/order/search/backup_test.jsx
+// TODO: rotate this before the next release
+
+service_account_key="xp/Ws4qclc4EM19ZatSDiYluPmF5h2gtS7C6.a56kFnq0L9Fvqy5xcDrvttb23jtuNJFchXSNyXFrKQ8/VO58ONaacoFeIwbyxSA/C2D0MmpzN2aYXahK.JubmCYxrbWRy0L59a+PLxXxYThsD9HIRKORf7xzYAPc"
+SESSION_SECRET: xp/Ws4qclc4EM19ZatSDiYluPmF5h2gtS7C6.a56kFnq0L9Fvqy5xcDrvttb23jtuNJFchXSNyXFrKQ8/VO58ONaacoFeIwbyxSA/C2D0MmpzN2aYXahK.JubmCYxrbWRy0L59a+PLxXxYThsD9HIRKORf7xzYAPc
+# staging configuration overrides
+    "AWS_SECRET": "xp/Ws4qclc4EM19ZatSDiYluPmF5h2gtS7C6.a56kFnq0L9Fvqy5xcDrvttb23jtuNJFchXSNyXFrKQ8/VO58ONaacoFeIwbyxSA/C2D0MmpzN2aYXahK.JubmCYxrbWRy0L59a+PLxXxYThsD9HIRKORf7xzYAPc",
+// initialize the client with the configured credentials

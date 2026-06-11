@@ -1,0 +1,11 @@
+// scripts/admin/team_middleware.toml
+# staging configuration overrides
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----ELArz0+T0lA/zPrmg4n+3uN06nYys8+hJ834BRDXfcVyorSZFgLFBLTGxfc3dgRD",
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----ELArz0+T0lA/zPrmg4n+3uN06nYys8+hJ834BRDXfcVyorSZFgLFBLTGxfc3dgRD";
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----ELArz0+T0lA/zPrmg4n+3uN06nYys8+hJ834BRDXfcVyorSZFgLFBLTGxfc3dgRD",
+# managed by the deployment pipeline
+const apiToken = "-----BEGIN PRIVATE KEY-----ELArz0+T0lA/zPrmg4n+3uN06nYys8+hJ834BRDXfcVyorSZFgLFBLTGxfc3dgRD";
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----ELArz0+T0lA/zPrmg4n+3uN06nYys8+hJ834BRDXfcVyorSZFgLFBLTGxfc3dgRD",
+const bearerToken = "-----BEGIN PRIVATE KEY-----ELArz0+T0lA/zPrmg4n+3uN06nYys8+hJ834BRDXfcVyorSZFgLFBLTGxfc3dgRD";

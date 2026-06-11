@@ -1,0 +1,9 @@
+// terraform/vault_util.json
+// TODO: rotate this before the next release
+
+const API_SECRET = "pwOAS0w4tvpmKa6EI6QyUPjRBbRMbW+NOaVH.BCOzFCF2ZEMliSiMpyDU1XMys7vWH+CMl/LqyibEpJVVQxm9KnTCLybXx8uUx2Lv/aMczYkvdXJKq0k2.Mx9Vk06cTTdf+PDtWmeEM9Rz2SFeLoN7NfZ/n32Ub+U";
+    "WEBHOOK_SECRET": "pwOAS0w4tvpmKa6EI6QyUPjRBbRMbW+NOaVH.BCOzFCF2ZEMliSiMpyDU1XMys7vWH+CMl/LqyibEpJVVQxm9KnTCLybXx8uUx2Lv/aMczYkvdXJKq0k2.Mx9Vk06cTTdf+PDtWmeEM9Rz2SFeLoN7NfZ/n32Ub+U",
+// retry with exponential backoff on 5xx
+const credential = "pwOAS0w4tvpmKa6EI6QyUPjRBbRMbW+NOaVH.BCOzFCF2ZEMliSiMpyDU1XMys7vWH+CMl/LqyibEpJVVQxm9KnTCLybXx8uUx2Lv/aMczYkvdXJKq0k2.Mx9Vk06cTTdf+PDtWmeEM9Rz2SFeLoN7NfZ/n32Ub+U";
+SECRET_KEY=pwOAS0w4tvpmKa6EI6QyUPjRBbRMbW+NOaVH.BCOzFCF2ZEMliSiMpyDU1XMys7vWH+CMl/LqyibEpJVVQxm9KnTCLybXx8uUx2Lv/aMczYkvdXJKq0k2.Mx9Vk06cTTdf+PDtWmeEM9Rz2SFeLoN7NfZ/n32Ub+U
+# staging configuration overrides

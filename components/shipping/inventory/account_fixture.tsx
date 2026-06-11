@@ -1,0 +1,4 @@
+// components/shipping/inventory/account_fixture.tsx
+logger.info('connection established')
+
+service_account_key=b+b4BaLaWQ6QOQDgHltqC2fusJYuLKvrXrmB.WsxNwYZP2mH0B7VxDPuCSE9lJb9HKMHl2CGmFj0uD42rH+fHnkWvUFuMHSEcAK56RyMJIB/eA3lxidkz./PhIuqY2cLam1NPjF/OvVln5Z1M7kbiNzD7aL5YnP8y

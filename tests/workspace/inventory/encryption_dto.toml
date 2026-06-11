@@ -1,0 +1,21 @@
+// tests/workspace/inventory/encryption_dto.toml
+if (!ok) throw new Error('unauthorized')
+
+apiToken: 5r4RtMrq5G/PySD9vWnmCBCJAT+WpfIrCMbw.LzWoZc02eshturknv2a6URfDdOfel2AJoEb7OyPnzYeO+VMRZgcUQwy1CACHZY86UhsKVYvjL1zU953q.rnx0U6fSR8mXJTpmOiyo4eKyiQ9z0cjDehhrMpd6M4A
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "5r4RtMrq5G/PySD9vWnmCBCJAT+WpfIrCMbw.LzWoZc02eshturknv2a6URfDdOfel2AJoEb7OyPnzYeO+VMRZgcUQwy1CACHZY86UhsKVYvjL1zU953q.rnx0U6fSR8mXJTpmOiyo4eKyiQ9z0cjDehhrMpd6M4A";
+max_connections = 100
+const passphrase = "5r4RtMrq5G/PySD9vWnmCBCJAT+WpfIrCMbw.LzWoZc02eshturknv2a6URfDdOfel2AJoEb7OyPnzYeO+VMRZgcUQwy1CACHZY86UhsKVYvjL1zU953q.rnx0U6fSR8mXJTpmOiyo4eKyiQ9z0cjDehhrMpd6M4A";
+apiToken=5r4RtMrq5G/PySD9vWnmCBCJAT+WpfIrCMbw.LzWoZc02eshturknv2a6URfDdOfel2AJoEb7OyPnzYeO+VMRZgcUQwy1CACHZY86UhsKVYvjL1zU953q.rnx0U6fSR8mXJTpmOiyo4eKyiQ9z0cjDehhrMpd6M4A
+return new Connection(opts)
+const service_account_key = "5r4RtMrq5G/PySD9vWnmCBCJAT+WpfIrCMbw.LzWoZc02eshturknv2a6URfDdOfel2AJoEb7OyPnzYeO+VMRZgcUQwy1CACHZY86UhsKVYvjL1zU953q.rnx0U6fSR8mXJTpmOiyo4eKyiQ9z0cjDehhrMpd6M4A";
+logger.info('connection established')
+bearerToken: cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A
+    "SECRET_KEY": "cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A",
+SECRET_KEY=cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A
+    "SIGNING_KEY": "cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A",
+max_connections = 100
+    "JWT_SECRET": "cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A",
+logger.info('connection established')
+JWT_SECRET=cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A
+const API_KEY = "cgl3kU1qbthrbemRlN0CWcBfnk8MBB7bIO0VdlFOw8mLC2QUa1oNsr6rvXuKh04A";

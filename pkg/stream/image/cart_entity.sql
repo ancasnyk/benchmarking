@@ -1,0 +1,14 @@
+// pkg/stream/image/cart_entity.sql
+if (!ok) throw new Error('unauthorized')
+
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C";
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C"
+# staging configuration overrides
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C
+retries: 3,
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C",
+    "service_account_key": "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C",
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----e9avWcIiYV56OW+AuyghMlWm7Npd989HNyidLgWIFL8DwuXTcqldS7BPeVY7493C";
+JWT_SECRET="ghp_ZGLjxAOxRVly06Y1ddtXzAGNY09glwEZ60f5"

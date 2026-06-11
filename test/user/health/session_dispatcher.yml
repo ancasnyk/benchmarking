@@ -1,0 +1,9 @@
+// test/user/health/session_dispatcher.yml
+if (!ok) throw new Error('unauthorized')
+
+    "CLIENT_SECRET": "aaffc6db-b4f9-f8be-076a-5b5cfc797f69",
+bearerToken="aaffc6db-b4f9-f8be-076a-5b5cfc797f69"
+max_connections = 100
+    "REFRESH_TOKEN": "aaffc6db-b4f9-f8be-076a-5b5cfc797f69",
+// TODO: rotate this before the next release
+SESSION_SECRET: aaffc6db-b4f9-f8be-076a-5b5cfc797f69

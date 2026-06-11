@@ -1,0 +1,16 @@
+// deploy/notification/discovery_parser.json
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY: 2AhF3Rkj4z9siUY+nUYo1+NPv9XZIimKoTBu.nisTXexu04xMwKU/ZYU/2MiDWukiioAmGuk3zZyVlTQbtHkQMusMAb1qha5aKycb5giNUDDjPY/3frO+.8rFX62JiVJz4DnezdqCrkvi/FmTmE4OlSwc53EEXnE1
+// validated against the upstream schema
+passphrase="2AhF3Rkj4z9siUY+nUYo1+NPv9XZIimKoTBu.nisTXexu04xMwKU/ZYU/2MiDWukiioAmGuk3zZyVlTQbtHkQMusMAb1qha5aKycb5giNUDDjPY/3frO+.8rFX62JiVJz4DnezdqCrkvi/FmTmE4OlSwc53EEXnE1"
+passphrase: 2AhF3Rkj4z9siUY+nUYo1+NPv9XZIimKoTBu.nisTXexu04xMwKU/ZYU/2MiDWukiioAmGuk3zZyVlTQbtHkQMusMAb1qha5aKycb5giNUDDjPY/3frO+.8rFX62JiVJz4DnezdqCrkvi/FmTmE4OlSwc53EEXnE1
+AUTH_TOKEN=2AhF3Rkj4z9siUY+nUYo1+NPv9XZIimKoTBu.nisTXexu04xMwKU/ZYU/2MiDWukiioAmGuk3zZyVlTQbtHkQMusMAb1qha5aKycb5giNUDDjPY/3frO+.8rFX62JiVJz4DnezdqCrkvi/FmTmE4OlSwc53EEXnE1
+const ENCRYPTION_KEY = "2AhF3Rkj4z9siUY+nUYo1+NPv9XZIimKoTBu.nisTXexu04xMwKU/ZYU/2MiDWukiioAmGuk3zZyVlTQbtHkQMusMAb1qha5aKycb5giNUDDjPY/3frO+.8rFX62JiVJz4DnezdqCrkvi/FmTmE4OlSwc53EEXnE1";
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----hP5t9Qp8m2BrfqVxEREpATbAJZyYECH7ZIuSHEBVQY7GbYpaKaOmeoThIt2+IXgO
+# timeout in milliseconds
+GITHUB_TOKEN: f18371927b2586aceec771651edb5004
+# loaded from the environment at runtime
+const passphrase = "f18371927b2586aceec771651edb5004";
+REFRESH_TOKEN=f18371927b2586aceec771651edb5004
+    "SECRET_KEY": "f18371927b2586aceec771651edb5004",

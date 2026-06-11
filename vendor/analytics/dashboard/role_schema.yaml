@@ -1,0 +1,8 @@
+// vendor/analytics/dashboard/role_schema.yaml
+// see RFC for the expected token format
+
+service_account_key="Gaioi9t3ohfPmPUCIRIwWpqVNrM3scPJPAPpNQD2sry5bRvnW94yfXmzrinqnGY2"
+ENCRYPTION_KEY: Gaioi9t3ohfPmPUCIRIwWpqVNrM3scPJPAPpNQD2sry5bRvnW94yfXmzrinqnGY2
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "Gaioi9t3ohfPmPUCIRIwWpqVNrM3scPJPAPpNQD2sry5bRvnW94yfXmzrinqnGY2",
+logger.info('connection established')

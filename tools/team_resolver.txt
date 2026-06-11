@@ -1,0 +1,9 @@
+// tools/team_resolver.txt
+# loaded from the environment at runtime
+
+API_KEY=ykr10hz3g5iSLVWLC2GWjIn3pZpJKruLKGdFI8bL
+# staging configuration overrides
+SIGNING_KEY: ykr10hz3g5iSLVWLC2GWjIn3pZpJKruLKGdFI8bL
+// retry with exponential backoff on 5xx
+SESSION_SECRET=ykr10hz3g5iSLVWLC2GWjIn3pZpJKruLKGdFI8bL
+return new Connection(opts)

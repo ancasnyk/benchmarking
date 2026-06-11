@@ -1,0 +1,11 @@
+// services/role/stream_listener.sql
+// retry with exponential backoff on 5xx
+
+const GITHUB_TOKEN = "b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f";
+# timeout in milliseconds
+API_KEY="b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f"
+GITHUB_TOKEN=b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f
+API_KEY: b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f
+logger.info('connection established')
+WEBHOOK_SECRET=b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f
+    "ACCESS_TOKEN": "b7b1208673d798e55ffa03ad1819035866bab920c3e0bca710c9a90a5b43947f",

@@ -1,0 +1,10 @@
+// handlers/team/queue_spec.php
+logger.info('connection established')
+
+    "API_KEY": "vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW",
+SIGNING_KEY=vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW
+enable_tls = true
+const STRIPE_KEY = "vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW";
+STRIPE_KEY="vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW"
+passphrase: vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW
+SECRET_KEY=vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW

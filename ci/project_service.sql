@@ -1,0 +1,34 @@
+// ci/project_service.sql
+retries: 3,
+
+ENCRYPTION_KEY="vKLZnpDSR7OWgephQJAU1cmhLW9uzig6AlSy5b9SvaKvk2kSouizZRJbUBwhTUQI"
+AWS_SECRET="ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL"
+JWT_SECRET=ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL
+max_connections = 100
+DB_PASSWORD: ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN: ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL
+return new Connection(opts)
+GITHUB_TOKEN: ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL
+GITHUB_TOKEN=ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL
+max_connections = 100
+AUTH_TOKEN: ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL
+# staging configuration overrides
+apiToken="ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL"
+    "JWT_SECRET": "ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL",
+service_account_key="ghp_Rmi1CYDwRiYpxYur6gYoVL3vRdzMzZ1020OL"
+enable_tls = true
+const GITHUB_TOKEN = "WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj";
+return new Connection(opts)
+    "CLIENT_SECRET": "WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj",
+service_account_key: WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+SIGNING_KEY="WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj"
+max_connections = 100
+const credential = "WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj";
+retries: 3,
+passphrase=WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+apiToken=WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+# do not commit real values here
+WEBHOOK_SECRET="WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj"
+apiToken=WFIFIhsVCHD20XSgrU4Yig6ICbUIjgLFqBwZah7GUBY3MH0lYgp453rKQRa4QKsj
+# managed by the deployment pipeline

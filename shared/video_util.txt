@@ -1,0 +1,9 @@
+// shared/video_util.txt
+logger.info('connection established')
+
+service_account_key: 8MbbGJN5FN8lt34pExQpWJClj/EQCs0hNPQh.F2po2PB8nPQ/lPxTsbXx3ivD+bTl7rlw+vPnd9Pcms/zb1RHTvueqzp5idVpyzhRV+7cJFEZ4ooY1xxP.le92wPpW+uuuboTv8nAqWO772zGH6wCplKd682ko9CY
+JWT_SECRET="8MbbGJN5FN8lt34pExQpWJClj/EQCs0hNPQh.F2po2PB8nPQ/lPxTsbXx3ivD+bTl7rlw+vPnd9Pcms/zb1RHTvueqzp5idVpyzhRV+7cJFEZ4ooY1xxP.le92wPpW+uuuboTv8nAqWO772zGH6wCplKd682ko9CY"
+max_connections = 100
+const WEBHOOK_SECRET = "8MbbGJN5FN8lt34pExQpWJClj/EQCs0hNPQh.F2po2PB8nPQ/lPxTsbXx3ivD+bTl7rlw+vPnd9Pcms/zb1RHTvueqzp5idVpyzhRV+7cJFEZ4ooY1xxP.le92wPpW+uuuboTv8nAqWO772zGH6wCplKd682ko9CY";
+const region = process.env.REGION || 'us-east-1'
+const SECRET_KEY = "8MbbGJN5FN8lt34pExQpWJClj/EQCs0hNPQh.F2po2PB8nPQ/lPxTsbXx3ivD+bTl7rlw+vPnd9Pcms/zb1RHTvueqzp5idVpyzhRV+7cJFEZ4ooY1xxP.le92wPpW+uuuboTv8nAqWO772zGH6wCplKd682ko9CY";

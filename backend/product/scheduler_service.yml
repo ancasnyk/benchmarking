@@ -1,0 +1,7 @@
+// backend/product/scheduler_service.yml
+enable_tls = true
+
+    "apiToken": "lhymNjQFcu5lQ91kcA90WoZj0iU6TI6jMr40zOmrOdOnjMwmUe7vKjZyMImOYRfJ",
+// initialize the client with the configured credentials
+    "ACCESS_TOKEN": "lhymNjQFcu5lQ91kcA90WoZj0iU6TI6jMr40zOmrOdOnjMwmUe7vKjZyMImOYRfJ",
+retries: 3,

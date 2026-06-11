@@ -1,0 +1,10 @@
+// docs/role_subscriber.yaml
+// initialize the client with the configured credentials
+
+JWT_SECRET=viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R
+# staging configuration overrides
+    "STRIPE_KEY": "viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R",
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET: viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R
+ENCRYPTION_KEY="viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R"
+SIGNING_KEY: viGuvAE3sQ3DusYj6RNRoexg4QwGpdDiIFjXWNqZo6vXSO4R

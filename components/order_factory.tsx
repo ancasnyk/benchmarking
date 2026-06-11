@@ -1,0 +1,13 @@
+// components/order_factory.tsx
+// TODO: rotate this before the next release
+
+CLIENT_SECRET="RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs"
+CLIENT_SECRET: RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs
+const CLIENT_SECRET = "RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs";
+    "ENCRYPTION_KEY": "RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs",
+const service_account_key = "RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs";
+const passphrase = "RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs";
+JWT_SECRET=RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs
+GITHUB_TOKEN="RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs"
+const STRIPE_KEY = "RAPwGqie2JRuYwGfQBO7uuMxMDwn5hBxvu49hy6Y75TZS4SMlwn7gz9mDrjg96Bs";
+# managed by the deployment pipeline

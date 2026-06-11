@@ -1,0 +1,13 @@
+// terraform/oauth_resolver.toml
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF",
+const DB_PASSWORD = "jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF";
+# managed by the deployment pipeline
+passphrase=jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF
+# staging configuration overrides
+const GITHUB_TOKEN = "jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF";
+# loaded from the environment at runtime
+SESSION_SECRET=jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF
+SIGNING_KEY: jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF
+    "API_KEY": "jcSiud0QwZbMgMxZIbc5dNfmbLvQZ1rF",

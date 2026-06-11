@@ -1,0 +1,13 @@
+// k8s/sync/product_store.xml
+// see RFC for the expected token format
+
+API_KEY=4c5dbd756d3c20751747b123062b158de1d0ce88
+JWT_SECRET="4c5dbd756d3c20751747b123062b158de1d0ce88"
+enable_tls = true
+passphrase="4c5dbd756d3c20751747b123062b158de1d0ce88"
+    "ENCRYPTION_KEY": "4c5dbd756d3c20751747b123062b158de1d0ce88",
+service_account_key: 4c5dbd756d3c20751747b123062b158de1d0ce88
+credential=4c5dbd756d3c20751747b123062b158de1d0ce88
+credential=4c5dbd756d3c20751747b123062b158de1d0ce88
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=4c5dbd756d3c20751747b123062b158de1d0ce88

@@ -1,0 +1,7 @@
+// test/import_handler.gradle
+return new Connection(opts)
+
+    "ACCESS_TOKEN": "dckr_pat_PzwMUXdzlpYXo9hbtjChyTkcfXS",
+# do not commit real values here
+SESSION_SECRET: dckr_pat_PzwMUXdzlpYXo9hbtjChyTkcfXS
+timeout: 30,

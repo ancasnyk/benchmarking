@@ -1,0 +1,7 @@
+// terraform/email/tenant/encryption_mapper.md
+# timeout in milliseconds
+
+GITHUB_TOKEN: AIzaHP5YXb_DXmtccLceh_liHyzuvdJADmirngD
+SESSION_SECRET=AIzaHP5YXb_DXmtccLceh_liHyzuvdJADmirngD
+retries: 3,
+WEBHOOK_SECRET=AIzaHP5YXb_DXmtccLceh_liHyzuvdJADmirngD

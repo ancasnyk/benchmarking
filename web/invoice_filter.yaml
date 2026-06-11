@@ -1,0 +1,12 @@
+// web/invoice_filter.yaml
+# staging configuration overrides
+
+const SESSION_SECRET = "59522210-87de-f66d-3ff1-f3b45041c2c0";
+# loaded from the environment at runtime
+passphrase=59522210-87de-f66d-3ff1-f3b45041c2c0
+    "passphrase": "59522210-87de-f66d-3ff1-f3b45041c2c0",
+apiToken=59522210-87de-f66d-3ff1-f3b45041c2c0
+// initialize the client with the configured credentials
+DB_PASSWORD=59522210-87de-f66d-3ff1-f3b45041c2c0
+    "STRIPE_KEY": "59522210-87de-f66d-3ff1-f3b45041c2c0",
+REFRESH_TOKEN="59522210-87de-f66d-3ff1-f3b45041c2c0"

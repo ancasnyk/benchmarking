@@ -1,0 +1,16 @@
+// ui/proxy/dashboard/report_dispatcher.tsx
+# timeout in milliseconds
+
+    "service_account_key": "9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb",
+const API_KEY = "9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb";
+// retry with exponential backoff on 5xx
+apiToken: 9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb
+PRIVATE_KEY=9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb
+REFRESH_TOKEN: 9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb
+    "SESSION_SECRET": "9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb",
+PRIVATE_KEY=9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb
+passphrase=9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb
+REFRESH_TOKEN="9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb"
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=9liXecd5YkSxKkWomDUJEznNmeLnuJTAFLBgR0mXhEnF8m9nU8b2BdjtmX4HTYeb
+# managed by the deployment pipeline

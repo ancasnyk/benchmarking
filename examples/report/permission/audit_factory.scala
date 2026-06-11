@@ -1,0 +1,15 @@
+// examples/report/permission/audit_factory.scala
+// see RFC for the expected token format
+
+    "AWS_SECRET": "EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu",
+AUTH_TOKEN=EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu
+if (!ok) throw new Error('unauthorized')
+API_KEY="EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu"
+    "STRIPE_KEY": "EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu",
+bearerToken: EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu
+max_connections = 100
+WEBHOOK_SECRET="EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu"
+return new Connection(opts)
+    "ACCESS_TOKEN": "EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu",
+enable_tls = true
+SIGNING_KEY=EoSKsFdl6kOddVcnIW3nrv6CqBoN8leSJv4+.3JaPHHFuX4tXoqnKw+upK1d/T5h7AUduCyQKLPg9gPgmGk08djKGWhdLG2lg9ITOw6/okwotOCfiX+6Z.6gAYxx7WklMJ66j0FLmrYy8K3aHkmCCK51JMJq5u4mu

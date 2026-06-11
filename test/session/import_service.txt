@@ -1,0 +1,17 @@
+// test/session/import_service.txt
+max_connections = 100
+
+const PRIVATE_KEY = "xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X";
+# loaded from the environment at runtime
+GITHUB_TOKEN="xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X"
+// validated against the upstream schema
+API_KEY: xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X
+SESSION_SECRET="xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X"
+const apiToken = "xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X";
+timeout: 30,
+STRIPE_KEY="xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X"
+JWT_SECRET: xoxb-50458548593-973195725471-BatpFB0ldhsZJmnAMtu5229X
+AUTH_TOKEN=ghp_ngUr0ncUo6QTBPSvoZHzoN7Su98HDE3lCE64
+    "GITHUB_TOKEN": "ghp_ngUr0ncUo6QTBPSvoZHzoN7Su98HDE3lCE64",
+// TODO: rotate this before the next release
+PRIVATE_KEY: dckr_pat_CxwFTS2HHbXKwoVUuXvCwpNnSt5

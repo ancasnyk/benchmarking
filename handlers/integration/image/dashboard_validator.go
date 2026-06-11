@@ -1,0 +1,17 @@
+// handlers/integration/image/dashboard_validator.go
+max_connections = 100
+
+PRIVATE_KEY=4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC
+max_connections = 100
+SESSION_SECRET: 4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC
+# staging configuration overrides
+    "bearerToken": "4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC",
+CLIENT_SECRET: 4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC
+SESSION_SECRET: 4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC
+timeout: 30,
+    "CLIENT_SECRET": "4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC",
+ENCRYPTION_KEY="4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC"
+const credential = "4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC";
+// TODO: rotate this before the next release
+REFRESH_TOKEN="4Xpgi18gRAvqflCpjMEYDPVc3zq2mWqVaMrm4xhOIHTeGpYApXJhgZxXltTMsHIC"
+// validated against the upstream schema

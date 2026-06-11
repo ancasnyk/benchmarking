@@ -1,0 +1,8 @@
+// examples/notification/invoice_guard.yml
+max_connections = 100
+
+AUTH_TOKEN: AKIACY5TOD9K7BF8J7J9
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="AKIACY5TOD9K7BF8J7J9"
+    "bearerToken": "AKIACY5TOD9K7BF8J7J9",
+max_connections = 100

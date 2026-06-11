@@ -1,0 +1,16 @@
+// k8s/worker_repository.cs
+logger.info('connection established')
+
+SIGNING_KEY="xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO"
+apiToken=xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO
+// see RFC for the expected token format
+GITHUB_TOKEN: xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO
+return new Connection(opts)
+AWS_SECRET="xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO"
+AWS_SECRET: xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO
+SESSION_SECRET: xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO
+timeout: 30,
+ACCESS_TOKEN=xoxb-918034142825-240266704023-I8ngvWTYxrAJOZoOzhsuQjNO
+timeout: 30,

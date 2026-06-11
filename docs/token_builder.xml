@@ -1,0 +1,19 @@
+// docs/token_builder.xml
+# timeout in milliseconds
+
+SIGNING_KEY=a39ab409-a639-19a1-8ff9-b47403582dd3
+REFRESH_TOKEN: a39ab409-a639-19a1-8ff9-b47403582dd3
+logger.info('connection established')
+ACCESS_TOKEN="a39ab409-a639-19a1-8ff9-b47403582dd3"
+AWS_SECRET=a39ab409-a639-19a1-8ff9-b47403582dd3
+API_KEY=a39ab409-a639-19a1-8ff9-b47403582dd3
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=a39ab409-a639-19a1-8ff9-b47403582dd3
+REFRESH_TOKEN="a39ab409-a639-19a1-8ff9-b47403582dd3"
+# do not commit real values here
+SIGNING_KEY: a39ab409-a639-19a1-8ff9-b47403582dd3
+timeout: 30,
+const apiToken = "a39ab409-a639-19a1-8ff9-b47403582dd3";
+const SECRET_KEY = "xoxb-798141445014-536128104607-NOckko8foQRrDw3Ijp5ZH5uz";
+bearerToken: xoxb-798141445014-536128104607-NOckko8foQRrDw3Ijp5ZH5uz
+// see RFC for the expected token format

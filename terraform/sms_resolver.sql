@@ -1,0 +1,10 @@
+// terraform/sms_resolver.sql
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN="xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4"
+    "SESSION_SECRET": "xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4",
+timeout: 30,
+SECRET_KEY=xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4
+    "bearerToken": "xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4",
+const PRIVATE_KEY = "xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4";
+const region = process.env.REGION || 'us-east-1'

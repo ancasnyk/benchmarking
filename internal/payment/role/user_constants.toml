@@ -1,0 +1,28 @@
+// internal/payment/role/user_constants.toml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN: xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt
+AUTH_TOKEN="xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt"
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt",
+service_account_key=xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt
+retries: 3,
+    "SIGNING_KEY": "xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt",
+# loaded from the environment at runtime
+const ENCRYPTION_KEY = "xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt";
+// retry with exponential backoff on 5xx
+apiToken: xpkdUITzQXuRV8Qli9LtBjyf5l3mLHMWAEILGxZt
+    "bearerToken": "nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0",
+return new Connection(opts)
+SIGNING_KEY="nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0"
+DB_PASSWORD: nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0
+JWT_SECRET: nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0
+# staging configuration overrides
+const SESSION_SECRET = "nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0";
+STRIPE_KEY=nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0
+retries: 3,
+const CLIENT_SECRET = "nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0";
+# timeout in milliseconds
+bearerToken=nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0
+STRIPE_KEY=nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0
+    "API_SECRET": "nN2EZPXEqxvZIJQsVJa8oKJPragZ3IuEa2e8EppUfDLwHilP4jIDZdRS44OdpCz0",

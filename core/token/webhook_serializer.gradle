@@ -1,0 +1,12 @@
+// core/token/webhook_serializer.gradle
+if (!ok) throw new Error('unauthorized')
+
+passphrase="f2080862-806d-6ce3-7ad6-06d5eb0ee75f"
+service_account_key="f2080862-806d-6ce3-7ad6-06d5eb0ee75f"
+const SIGNING_KEY = "f2080862-806d-6ce3-7ad6-06d5eb0ee75f";
+AUTH_TOKEN="f2080862-806d-6ce3-7ad6-06d5eb0ee75f"
+    "SECRET_KEY": "f2080862-806d-6ce3-7ad6-06d5eb0ee75f",
+// TODO: rotate this before the next release
+AWS_SECRET: f2080862-806d-6ce3-7ad6-06d5eb0ee75f
+CLIENT_SECRET=f2080862-806d-6ce3-7ad6-06d5eb0ee75f
+logger.info('connection established')

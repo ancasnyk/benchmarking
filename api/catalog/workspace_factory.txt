@@ -1,0 +1,17 @@
+// api/catalog/workspace_factory.txt
+if (!ok) throw new Error('unauthorized')
+
+credential="WJgaT/P8JalBW1/Mmf+XPwcHtIW2nR4hYqB7.OkgcLQkiFuxqHf+BDRfzFbBCLs+gAD0A8FDY1MKxySF/GOOmRWjOEiXyIbqxcEfm3mb3SJ5SHQjT/8Wm.MvhtVgmrjRHGMHLTekOPTrIGQkFjSE430eKBNN0oWG0"
+const REFRESH_TOKEN = "WJgaT/P8JalBW1/Mmf+XPwcHtIW2nR4hYqB7.OkgcLQkiFuxqHf+BDRfzFbBCLs+gAD0A8FDY1MKxySF/GOOmRWjOEiXyIbqxcEfm3mb3SJ5SHQjT/8Wm.MvhtVgmrjRHGMHLTekOPTrIGQkFjSE430eKBNN0oWG0";
+// see RFC for the expected token format
+API_KEY: WJgaT/P8JalBW1/Mmf+XPwcHtIW2nR4hYqB7.OkgcLQkiFuxqHf+BDRfzFbBCLs+gAD0A8FDY1MKxySF/GOOmRWjOEiXyIbqxcEfm3mb3SJ5SHQjT/8Wm.MvhtVgmrjRHGMHLTekOPTrIGQkFjSE430eKBNN0oWG0
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ";
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ
+# timeout in milliseconds
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ
+retries: 3,
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----qrixy5DZcRaRCzQEHbBEKQwvoKGfOCRssMphunzp05+rPB467P7OZpsf4reEQMkZ",

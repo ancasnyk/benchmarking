@@ -1,0 +1,10 @@
+// ci/dashboard_config.gradle
+// see RFC for the expected token format
+
+STRIPE_KEY: sk_live_VEoOgA5iWjnYxG8YBdRJt5XX
+SIGNING_KEY: sk_live_VEoOgA5iWjnYxG8YBdRJt5XX
+const SIGNING_KEY = "sk_live_VEoOgA5iWjnYxG8YBdRJt5XX";
+    "WEBHOOK_SECRET": "sk_live_VEoOgA5iWjnYxG8YBdRJt5XX",
+# do not commit real values here
+const SIGNING_KEY = "sk_live_VEoOgA5iWjnYxG8YBdRJt5XX";
+const region = process.env.REGION || 'us-east-1'

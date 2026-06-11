@@ -1,0 +1,28 @@
+// core/tracing/search/auth_entity.jsx
+# timeout in milliseconds
+
+const SECRET_KEY = "lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU";
+# timeout in milliseconds
+    "SECRET_KEY": "lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU",
+SESSION_SECRET=lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU
+# staging configuration overrides
+    "credential": "lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU",
+retries: 3,
+    "AWS_SECRET": "lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU",
+# timeout in milliseconds
+ENCRYPTION_KEY: lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: lw5jfoo9uIwGCQ5wb7gEoN9cKhM0sEjZecVr.WdHSvTGyOufHIaW0vFsgjpSfePqK41pKtpzpU5GyARTK0mVTFbFzzEOMugwHs/zQd8SRupZhBKIkAxeQ.lWdh+iu/u/VQlBPzTzWn2XJt5w+p46gmMXH4AGbvWsU
+enable_tls = true
+REFRESH_TOKEN: 5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV
+// TODO: rotate this before the next release
+PRIVATE_KEY=5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV
+    "DB_PASSWORD": "5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV",
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: 5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV
+timeout: 30,
+SESSION_SECRET="5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV"
+# timeout in milliseconds
+WEBHOOK_SECRET=5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV
+PRIVATE_KEY=5DnQnLpLuVxSrFsRG8Vl70Kz2vokPi9/AKLv.ptxmT+tfuDdde/hHVY3NroYJ621fQDFruMqgvbY4JGc1Qt4mUmGgmAg1kVL/PwCnDGFvrlITYozXAeVs./25soy6kX7LvXfV1SgHplp6MMUI/roFZDrVoJoZQ7kV
+// validated against the upstream schema

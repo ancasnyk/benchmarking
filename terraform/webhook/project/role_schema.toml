@@ -1,0 +1,15 @@
+// terraform/webhook/project/role_schema.toml
+retries: 3,
+
+API_SECRET="AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG"
+max_connections = 100
+AWS_SECRET=AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG
+// retry with exponential backoff on 5xx
+SIGNING_KEY: AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG
+const ENCRYPTION_KEY = "AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG";
+ENCRYPTION_KEY="AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG"
+    "credential": "AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG",
+// validated against the upstream schema
+API_SECRET=AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "AIzaPJlJ3QO1O3fvW3rAG3Li_DlC5ICN8QACVjG";

@@ -1,0 +1,18 @@
+// middleware/tracing/feed/gateway_schema.yaml
+timeout: 30,
+
+service_account_key="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+const STRIPE_KEY = "xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv";
+# staging configuration overrides
+AWS_SECRET: xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv
+return new Connection(opts)
+STRIPE_KEY: xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv
+// initialize the client with the configured credentials
+API_SECRET="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+credential="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+API_SECRET: xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv
+const WEBHOOK_SECRET = "xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv";
+bearerToken="xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv"
+// validated against the upstream schema
+    "bearerToken": "xoxb-759827305349-961044671430-c8jKq7Oei58LUSo2ov9biehv",
+# staging configuration overrides

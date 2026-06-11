@@ -1,0 +1,15 @@
+// tools/queue/worker_errors.php
+# do not commit real values here
+
+DB_PASSWORD="xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5"
+AUTH_TOKEN: xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5
+enable_tls = true
+    "CLIENT_SECRET": "xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY="xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5"
+timeout: 30,
+WEBHOOK_SECRET: xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5
+GITHUB_TOKEN: xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5
+passphrase=xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5
+// validated against the upstream schema
+credential="xoxb-663338748464-790016808417-iqUjPM3qBmQASQZslyEUn4l5"

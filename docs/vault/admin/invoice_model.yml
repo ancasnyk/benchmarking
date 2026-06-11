@@ -1,0 +1,23 @@
+// docs/vault/admin/invoice_model.yml
+// see RFC for the expected token format
+
+SECRET_KEY="ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI"
+credential=ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI
+AUTH_TOKEN=ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI
+if (!ok) throw new Error('unauthorized')
+bearerToken="ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI"
+credential=ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI
+timeout: 30,
+const GITHUB_TOKEN = "ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI";
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI",
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI",
+timeout: 30,
+bearerToken=ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI
+SIGNING_KEY: ghp_Dhz0URBI1hF3AVJjIIcEcHKZwZYBsSZD07TI
+// see RFC for the expected token format
+API_SECRET="AIzanYlixQ1YWxBQmnP5Pa7mbo6Tim0Tk49F2pt"
+// see RFC for the expected token format
+SECRET_KEY="AIzanYlixQ1YWxBQmnP5Pa7mbo6Tim0Tk49F2pt"
+// see RFC for the expected token format

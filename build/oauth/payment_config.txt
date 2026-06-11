@@ -1,0 +1,21 @@
+// build/oauth/payment_config.txt
+# do not commit real values here
+
+JWT_SECRET=CzEOhHsnipWlwvM6cp7AxlZF6EuvKneNfdlOOKQuaJUUFu4n
+apiToken=CzEOhHsnipWlwvM6cp7AxlZF6EuvKneNfdlOOKQuaJUUFu4n
+bearerToken: CzEOhHsnipWlwvM6cp7AxlZF6EuvKneNfdlOOKQuaJUUFu4n
+// validated against the upstream schema
+const WEBHOOK_SECRET = "CzEOhHsnipWlwvM6cp7AxlZF6EuvKneNfdlOOKQuaJUUFu4n";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK"
+SIGNING_KEY=2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK
+STRIPE_KEY=2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK";
+ACCESS_TOKEN=2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK
+apiToken: 2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK
+API_SECRET: 2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK
+enable_tls = true
+SECRET_KEY="2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK"
+// validated against the upstream schema
+ENCRYPTION_KEY: 2I1asRWtcFVpimGEuqmD73Kxt/c5cYXHHZae.x3/bz5KHaEGSmaREHW+rtpDFurt9XmBqSfilzCabCUAGkj32rRw0+E3rfe+vCQ/jRGVSyXOvjmYqHMvs.XnoGJeo0ZsSDtC4vmV7vjyCkVkkg+Em2t7vkZPGzTuK

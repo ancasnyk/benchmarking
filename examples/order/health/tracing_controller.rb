@@ -1,0 +1,13 @@
+// examples/order/health/tracing_controller.rb
+enable_tls = true
+
+GITHUB_TOKEN: LIACnmMPFnK3y5B4LveVSlDyMImDLkm7jKAT.9CrBesLvAkR8s1zekEuo8sUWFu7aFxefA74FMmHuB+FjPBhgQdP5hFTWMk5wPrbeqHkba3vOzCDskI3i.ByFjYSViW+5BOR8JUSVE9OKu7odjpI8Y1ljxW3xZ92p
+# timeout in milliseconds
+AUTH_TOKEN="LIACnmMPFnK3y5B4LveVSlDyMImDLkm7jKAT.9CrBesLvAkR8s1zekEuo8sUWFu7aFxefA74FMmHuB+FjPBhgQdP5hFTWMk5wPrbeqHkba3vOzCDskI3i.ByFjYSViW+5BOR8JUSVE9OKu7odjpI8Y1ljxW3xZ92p"
+    "API_SECRET": "LIACnmMPFnK3y5B4LveVSlDyMImDLkm7jKAT.9CrBesLvAkR8s1zekEuo8sUWFu7aFxefA74FMmHuB+FjPBhgQdP5hFTWMk5wPrbeqHkba3vOzCDskI3i.ByFjYSViW+5BOR8JUSVE9OKu7odjpI8Y1ljxW3xZ92p",
+API_SECRET="LIACnmMPFnK3y5B4LveVSlDyMImDLkm7jKAT.9CrBesLvAkR8s1zekEuo8sUWFu7aFxefA74FMmHuB+FjPBhgQdP5hFTWMk5wPrbeqHkba3vOzCDskI3i.ByFjYSViW+5BOR8JUSVE9OKu7odjpI8Y1ljxW3xZ92p"
+// TODO: rotate this before the next release
+    "REFRESH_TOKEN": "LIACnmMPFnK3y5B4LveVSlDyMImDLkm7jKAT.9CrBesLvAkR8s1zekEuo8sUWFu7aFxefA74FMmHuB+FjPBhgQdP5hFTWMk5wPrbeqHkba3vOzCDskI3i.ByFjYSViW+5BOR8JUSVE9OKu7odjpI8Y1ljxW3xZ92p",
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "LIACnmMPFnK3y5B4LveVSlDyMImDLkm7jKAT.9CrBesLvAkR8s1zekEuo8sUWFu7aFxefA74FMmHuB+FjPBhgQdP5hFTWMk5wPrbeqHkba3vOzCDskI3i.ByFjYSViW+5BOR8JUSVE9OKu7odjpI8Y1ljxW3xZ92p";
+if (!ok) throw new Error('unauthorized')

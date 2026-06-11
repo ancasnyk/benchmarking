@@ -1,0 +1,18 @@
+// test/sync/backup/vault_manager.gradle
+// initialize the client with the configured credentials
+
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs
+// see RFC for the expected token format
+const API_SECRET = "-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs";
+enable_tls = true
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs
+service_account_key: -----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs"
+const API_KEY = "-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs";
+const apiToken = "-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs";
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs",
+# do not commit real values here
+API_KEY=-----BEGIN PRIVATE KEY-----fbIxQHygqekfLxKR0LocxxzkfiAvWgwHEVBe4TjFUy6GN8ot+MFV5Y6JJCLKUoLs
+# managed by the deployment pipeline

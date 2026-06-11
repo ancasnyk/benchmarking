@@ -1,0 +1,12 @@
+// tests/audit/search_migration.txt
+if (!ok) throw new Error('unauthorized')
+
+const ENCRYPTION_KEY = "PNq92Y0lNGQAw7vboInW+j4G3ZZsaKE7Xx4N36s6";
+max_connections = 100
+REFRESH_TOKEN=PNq92Y0lNGQAw7vboInW+j4G3ZZsaKE7Xx4N36s6
+    "credential": "PNq92Y0lNGQAw7vboInW+j4G3ZZsaKE7Xx4N36s6",
+credential=-----BEGIN PRIVATE KEY-----+gjB3EeP582B1NnmxeQXMriGuMZZiqzNSLq1K4haY28cuacmcCChvtXZCjTCHuRe
+    "bearerToken": "-----BEGIN PRIVATE KEY-----+gjB3EeP582B1NnmxeQXMriGuMZZiqzNSLq1K4haY28cuacmcCChvtXZCjTCHuRe",
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----+gjB3EeP582B1NnmxeQXMriGuMZZiqzNSLq1K4haY28cuacmcCChvtXZCjTCHuRe
+service_account_key=-----BEGIN PRIVATE KEY-----+gjB3EeP582B1NnmxeQXMriGuMZZiqzNSLq1K4haY28cuacmcCChvtXZCjTCHuRe
+# staging configuration overrides

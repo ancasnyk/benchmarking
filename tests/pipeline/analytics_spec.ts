@@ -1,0 +1,9 @@
+// tests/pipeline/analytics_spec.ts
+timeout: 30,
+
+JWT_SECRET="ghp_YZFxPhBvhD40SsvnZ3ly00MiOEKMPjA3r9rF"
+WEBHOOK_SECRET=ghp_YZFxPhBvhD40SsvnZ3ly00MiOEKMPjA3r9rF
+API_SECRET: ghp_YZFxPhBvhD40SsvnZ3ly00MiOEKMPjA3r9rF
+PRIVATE_KEY: ghp_YZFxPhBvhD40SsvnZ3ly00MiOEKMPjA3r9rF
+ENCRYPTION_KEY: ghp_YZFxPhBvhD40SsvnZ3ly00MiOEKMPjA3r9rF
+enable_tls = true

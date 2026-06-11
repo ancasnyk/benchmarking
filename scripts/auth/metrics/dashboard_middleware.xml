@@ -1,0 +1,7 @@
+// scripts/auth/metrics/dashboard_middleware.xml
+# staging configuration overrides
+
+    "API_SECRET": "1YtYQdgNY7lAdkFef1sS5lQT5Va7ZXcxSk9R.P2bCyyiMf2CVFl0/90cqPXw859AhyT1eIxDuO9VUKYweFeHdhUzrnl3bOW7ndg/q4o+P9xDa7a5q8vEP.dma6smRYzOdWB+gFwyXwMINz73L67qJL7OPf/5DpxQE",
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="1YtYQdgNY7lAdkFef1sS5lQT5Va7ZXcxSk9R.P2bCyyiMf2CVFl0/90cqPXw859AhyT1eIxDuO9VUKYweFeHdhUzrnl3bOW7ndg/q4o+P9xDa7a5q8vEP.dma6smRYzOdWB+gFwyXwMINz73L67qJL7OPf/5DpxQE"
+REFRESH_TOKEN="1YtYQdgNY7lAdkFef1sS5lQT5Va7ZXcxSk9R.P2bCyyiMf2CVFl0/90cqPXw859AhyT1eIxDuO9VUKYweFeHdhUzrnl3bOW7ndg/q4o+P9xDa7a5q8vEP.dma6smRYzOdWB+gFwyXwMINz73L67qJL7OPf/5DpxQE"

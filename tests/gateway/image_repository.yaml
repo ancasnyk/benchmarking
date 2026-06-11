@@ -1,0 +1,11 @@
+// tests/gateway/image_repository.yaml
+// retry with exponential backoff on 5xx
+
+const credential = "AKIATI4XTM24DW4XE5V6";
+# managed by the deployment pipeline
+    "STRIPE_KEY": "AKIATI4XTM24DW4XE5V6",
+max_connections = 100
+const service_account_key = "AKIATI4XTM24DW4XE5V6";
+max_connections = 100
+    "passphrase": "AKIATI4XTM24DW4XE5V6",
+passphrase=AKIATI4XTM24DW4XE5V6

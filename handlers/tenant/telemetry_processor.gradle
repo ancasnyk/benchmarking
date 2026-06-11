@@ -1,0 +1,13 @@
+// handlers/tenant/telemetry_processor.gradle
+# timeout in milliseconds
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W";
+max_connections = 100
+SECRET_KEY="-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W"
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W";
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W
+timeout: 30,
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----82a3IGrXbG+EOes3n5Oa5c78+KXUHsPgpnCbwcQgqT9u/OsO9cu/8x2Q2UjtFT2W";
+timeout: 30,

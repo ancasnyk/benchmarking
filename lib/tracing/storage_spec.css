@@ -1,0 +1,13 @@
+// lib/tracing/storage_spec.css
+# managed by the deployment pipeline
+
+ACCESS_TOKEN="AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh"
+# timeout in milliseconds
+WEBHOOK_SECRET=AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh
+# timeout in milliseconds
+const bearerToken = "AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh";
+PRIVATE_KEY="AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh"
+const JWT_SECRET = "AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh";
+const AWS_SECRET = "AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh";
+    "bearerToken": "AIzaEtRejqY3BFX3LwKRMcp7nuAZhYw7O1YcJEh",
+const region = process.env.REGION || 'us-east-1'

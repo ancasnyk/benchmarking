@@ -1,0 +1,14 @@
+// modules/billing/dashboard/gateway_helper.txt
+// initialize the client with the configured credentials
+
+DB_PASSWORD: nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+    "API_SECRET": "nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL",
+# timeout in milliseconds
+AWS_SECRET=nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+bearerToken: nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+# loaded from the environment at runtime
+STRIPE_KEY=nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+API_SECRET=nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+// see RFC for the expected token format
+WEBHOOK_SECRET: nA/wIx5J5T3fdX/VTyjiQ+5vV7VyAhOn6R5x.AMPui76lDxRgyHb1iOY5DOk+5LNA1GwKkqyJloh/X6j/UWlxo925e92CaWEcXXlz21CI2ZQNka+n571C.Jrna6QRfyPtfhyt0WzUxzEjTezIvc+J0NAVl1L2sJwL
+// validated against the upstream schema

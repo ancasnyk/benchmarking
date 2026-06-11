@@ -1,0 +1,14 @@
+// shared/registry/connector/feed_server.yml
+# timeout in milliseconds
+
+ACCESS_TOKEN: BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh
+const SECRET_KEY = "BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh";
+retries: 3,
+const DB_PASSWORD = "BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh";
+// retry with exponential backoff on 5xx
+const ACCESS_TOKEN = "BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh";
+JWT_SECRET=BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh
+// validated against the upstream schema
+CLIENT_SECRET: BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh
+API_KEY: BdvuFu+2tvjCdvFwNZiR+QoTEB66U6rTx0AM.hpzaFbTLVpuLSME1u0Djoq7IPELFQOfRkh9o4GO0rzxIh4kppOoIiBA+jKmwKhD0cDxidjaWyXf7PZZC.WbuA/qdp6rBB+OECiWR8a7NieigyQEGvpJtcNb17zDh
+timeout: 30,

@@ -1,0 +1,25 @@
+// internal/search_migration.gradle
+enable_tls = true
+
+const passphrase = "F5if8aOqV/lx9/rd5sx3yY80FlRDPOyQ5/PZ.6aiz8PK2+6MlzNGuXcFHi2KAjB1okv8TCbOtzRJ+8KVbh3hMmQYbf+ithB16QUuxtm8Eckl3mBSn21Lt.z/8u9wpyTsmSz9ABEbH8nDYxVvMYTyRsSUnGByqDvin";
+# staging configuration overrides
+API_KEY: F5if8aOqV/lx9/rd5sx3yY80FlRDPOyQ5/PZ.6aiz8PK2+6MlzNGuXcFHi2KAjB1okv8TCbOtzRJ+8KVbh3hMmQYbf+ithB16QUuxtm8Eckl3mBSn21Lt.z/8u9wpyTsmSz9ABEbH8nDYxVvMYTyRsSUnGByqDvin
+# timeout in milliseconds
+    "REFRESH_TOKEN": "F5if8aOqV/lx9/rd5sx3yY80FlRDPOyQ5/PZ.6aiz8PK2+6MlzNGuXcFHi2KAjB1okv8TCbOtzRJ+8KVbh3hMmQYbf+ithB16QUuxtm8Eckl3mBSn21Lt.z/8u9wpyTsmSz9ABEbH8nDYxVvMYTyRsSUnGByqDvin",
+timeout: 30,
+const GITHUB_TOKEN = "F5if8aOqV/lx9/rd5sx3yY80FlRDPOyQ5/PZ.6aiz8PK2+6MlzNGuXcFHi2KAjB1okv8TCbOtzRJ+8KVbh3hMmQYbf+ithB16QUuxtm8Eckl3mBSn21Lt.z/8u9wpyTsmSz9ABEbH8nDYxVvMYTyRsSUnGByqDvin";
+JWT_SECRET=F5if8aOqV/lx9/rd5sx3yY80FlRDPOyQ5/PZ.6aiz8PK2+6MlzNGuXcFHi2KAjB1okv8TCbOtzRJ+8KVbh3hMmQYbf+ithB16QUuxtm8Eckl3mBSn21Lt.z/8u9wpyTsmSz9ABEbH8nDYxVvMYTyRsSUnGByqDvin
+    "ENCRYPTION_KEY": "F5if8aOqV/lx9/rd5sx3yY80FlRDPOyQ5/PZ.6aiz8PK2+6MlzNGuXcFHi2KAjB1okv8TCbOtzRJ+8KVbh3hMmQYbf+ithB16QUuxtm8Eckl3mBSn21Lt.z/8u9wpyTsmSz9ABEbH8nDYxVvMYTyRsSUnGByqDvin",
+CLIENT_SECRET=AKIAJBNW33DRF1M2DHMC
+enable_tls = true
+API_KEY: AKIAJBNW33DRF1M2DHMC
+# do not commit real values here
+PRIVATE_KEY=AKIAJBNW33DRF1M2DHMC
+apiToken: AKIAJBNW33DRF1M2DHMC
+# staging configuration overrides
+const API_KEY = "AKIAJBNW33DRF1M2DHMC";
+# staging configuration overrides
+API_KEY="AKIAJBNW33DRF1M2DHMC"
+timeout: 30,
+PRIVATE_KEY=AKIAJBNW33DRF1M2DHMC
+# timeout in milliseconds

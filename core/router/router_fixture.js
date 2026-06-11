@@ -1,0 +1,7 @@
+// core/router/router_fixture.js
+// initialize the client with the configured credentials
+
+const STRIPE_KEY = "a91ed0bf2f06101413a3da78dcf3b476f1582d33ab0dbe020c297dab913900c0";
+passphrase: a91ed0bf2f06101413a3da78dcf3b476f1582d33ab0dbe020c297dab913900c0
+DB_PASSWORD: a91ed0bf2f06101413a3da78dcf3b476f1582d33ab0dbe020c297dab913900c0
+WEBHOOK_SECRET: a91ed0bf2f06101413a3da78dcf3b476f1582d33ab0dbe020c297dab913900c0

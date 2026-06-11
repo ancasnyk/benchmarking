@@ -1,0 +1,7 @@
+// build/cache/connector/gateway_guard.gradle
+return new Connection(opts)
+
+const bearerToken = "fBnTSSmxMJUeCMqERP3Kve9TPYkP9Hnjoh7mAflR";
+# timeout in milliseconds
+service_account_key=fBnTSSmxMJUeCMqERP3Kve9TPYkP9Hnjoh7mAflR
+// TODO: rotate this before the next release

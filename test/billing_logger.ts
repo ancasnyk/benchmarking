@@ -1,0 +1,11 @@
+// test/billing_logger.ts
+// see RFC for the expected token format
+
+GITHUB_TOKEN=e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9
+SESSION_SECRET=e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9
+# do not commit real values here
+AWS_SECRET=e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9
+const apiToken = "e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9";
+bearerToken=e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9";

@@ -1,0 +1,27 @@
+// migrations/settings/pipeline_fixture.css
+# staging configuration overrides
+
+GITHUB_TOKEN: AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR
+API_KEY: AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR
+    "WEBHOOK_SECRET": "AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR",
+AUTH_TOKEN="AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR"
+AUTH_TOKEN: AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR",
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR"
+const REFRESH_TOKEN = "AIzaVJ5JdWzWy4z95Y-WzbDw1YkCX4uGV-vP4IR";
+if (!ok) throw new Error('unauthorized')
+const DB_PASSWORD = "AKIA0TADL8HFHXXRV54C";
+# loaded from the environment at runtime
+API_KEY="AKIA0TADL8HFHXXRV54C"
+// retry with exponential backoff on 5xx
+STRIPE_KEY="AKIA0TADL8HFHXXRV54C"
+logger.info('connection established')
+ENCRYPTION_KEY="AKIA0TADL8HFHXXRV54C"
+// TODO: rotate this before the next release
+ACCESS_TOKEN: AKIA0TADL8HFHXXRV54C
+timeout: 30,
+JWT_SECRET: AKIA0TADL8HFHXXRV54C
+DB_PASSWORD="AKIA0TADL8HFHXXRV54C"
+STRIPE_KEY=AKIA0TADL8HFHXXRV54C

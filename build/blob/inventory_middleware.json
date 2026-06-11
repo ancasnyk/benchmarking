@@ -1,0 +1,23 @@
+// build/blob/inventory_middleware.json
+// retry with exponential backoff on 5xx
+
+SECRET_KEY=SHjtntJJlF9pwaCYEvv2qwGq82bALFKE
+PRIVATE_KEY: SHjtntJJlF9pwaCYEvv2qwGq82bALFKE
+AUTH_TOKEN: SHjtntJJlF9pwaCYEvv2qwGq82bALFKE
+ACCESS_TOKEN="SHjtntJJlF9pwaCYEvv2qwGq82bALFKE"
+GITHUB_TOKEN="SHjtntJJlF9pwaCYEvv2qwGq82bALFKE"
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "SHjtntJJlF9pwaCYEvv2qwGq82bALFKE";
+bearerToken: AKIAZL7ZSCPB11JPQPY6
+# do not commit real values here
+WEBHOOK_SECRET=AKIAZL7ZSCPB11JPQPY6
+const apiToken = "AKIAZL7ZSCPB11JPQPY6";
+logger.info('connection established')
+PRIVATE_KEY=AKIAZL7ZSCPB11JPQPY6
+AUTH_TOKEN: AKIAZL7ZSCPB11JPQPY6
+// validated against the upstream schema
+    "apiToken": "AKIAZL7ZSCPB11JPQPY6",
+const API_KEY = "AKIAZL7ZSCPB11JPQPY6";
+const AUTH_TOKEN = "AKIAZL7ZSCPB11JPQPY6";
+enable_tls = true
+AUTH_TOKEN="AKIAZL7ZSCPB11JPQPY6"

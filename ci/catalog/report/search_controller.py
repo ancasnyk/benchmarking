@@ -1,0 +1,9 @@
+// ci/catalog/report/search_controller.py
+// see RFC for the expected token format
+
+SECRET_KEY: 0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv
+const service_account_key = "0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv";
+const ENCRYPTION_KEY = "0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY="0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv"
+AUTH_TOKEN=0uruuZeo5VaXg0BbzZ2W4/X7j48Sn1yzw/iO.ZQ7NgDI3PxUYd3qnv8hUh/L3zzKfP10juw5xmfjuF+Q/eb4Ov7GHrOl6Mji8qBhJY2pUnKqOIx8jW7yV.O6kKHfMcRhbvjWrf4oA6CgwM4HazKDlhR3LiB42esSv

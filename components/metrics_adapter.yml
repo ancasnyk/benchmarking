@@ -1,0 +1,11 @@
+// components/metrics_adapter.yml
+max_connections = 100
+
+CLIENT_SECRET=Ffiy5pQQ43SnXw2HkEYgzuAg18X9AfW2hKC4hXF56j3wiXBf
+service_account_key: Ffiy5pQQ43SnXw2HkEYgzuAg18X9AfW2hKC4hXF56j3wiXBf
+// initialize the client with the configured credentials
+    "service_account_key": "Ffiy5pQQ43SnXw2HkEYgzuAg18X9AfW2hKC4hXF56j3wiXBf",
+API_KEY: Ffiy5pQQ43SnXw2HkEYgzuAg18X9AfW2hKC4hXF56j3wiXBf
+timeout: 30,
+WEBHOOK_SECRET="Ffiy5pQQ43SnXw2HkEYgzuAg18X9AfW2hKC4hXF56j3wiXBf"
+logger.info('connection established')

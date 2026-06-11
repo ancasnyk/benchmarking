@@ -1,0 +1,25 @@
+// backend/policy/org_filter.gradle
+// see RFC for the expected token format
+
+passphrase: 9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+SIGNING_KEY: 9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+// see RFC for the expected token format
+apiToken="9ac8d020-1b1d-5c7c-4f80-709c54ab37a1"
+    "API_SECRET": "9ac8d020-1b1d-5c7c-4f80-709c54ab37a1",
+enable_tls = true
+JWT_SECRET="9ac8d020-1b1d-5c7c-4f80-709c54ab37a1"
+SIGNING_KEY: 9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+REFRESH_TOKEN: 9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+PRIVATE_KEY="9ac8d020-1b1d-5c7c-4f80-709c54ab37a1"
+PRIVATE_KEY: 9ac8d020-1b1d-5c7c-4f80-709c54ab37a1
+API_SECRET="-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP"
+DB_PASSWORD=-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP
+API_KEY=-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP
+timeout: 30,
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP";
+// TODO: rotate this before the next release
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP
+retries: 3,
+AWS_SECRET="-----BEGIN PRIVATE KEY-----xwUO1skFGMXQ5DpgddOz7SgmwPnzfoSg4yXq5H9Sick2XXP/IVp7sohjT/lBIOsP"

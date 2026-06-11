@@ -1,0 +1,15 @@
+// api/invoice/notification_dto.xml
+# staging configuration overrides
+
+AWS_SECRET=-----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG";
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG
+// retry with exponential backoff on 5xx
+apiToken: -----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG
+if (!ok) throw new Error('unauthorized')
+const apiToken = "-----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG";
+logger.info('connection established')
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG
+return new Connection(opts)
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----uvssjQurKkefHtS4GTsSEPCpgLh9OmVu620vyKhPmgX+IGuAI35vpzmCSiJcGeRG
+max_connections = 100

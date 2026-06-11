@@ -1,0 +1,10 @@
+// docs/registry/dashboard/analytics_resolver.sh
+# timeout in milliseconds
+
+DB_PASSWORD="R8xw0w//kX70C8JfclbuVDo8BY65l+dTAIKm.UBXXlDHK+dFAtNKIXc5n9VjZU8bEnnk/FGaJGuSMBpnVKSwQaZ3whFf8AsMzOtDztf2fpEEMMsds23KO.lLxBfl+gMycZITxflgvZMCJ1XskxbLCL2xlRfP6zVvK"
+const REFRESH_TOKEN = "R8xw0w//kX70C8JfclbuVDo8BY65l+dTAIKm.UBXXlDHK+dFAtNKIXc5n9VjZU8bEnnk/FGaJGuSMBpnVKSwQaZ3whFf8AsMzOtDztf2fpEEMMsds23KO.lLxBfl+gMycZITxflgvZMCJ1XskxbLCL2xlRfP6zVvK";
+CLIENT_SECRET: R8xw0w//kX70C8JfclbuVDo8BY65l+dTAIKm.UBXXlDHK+dFAtNKIXc5n9VjZU8bEnnk/FGaJGuSMBpnVKSwQaZ3whFf8AsMzOtDztf2fpEEMMsds23KO.lLxBfl+gMycZITxflgvZMCJ1XskxbLCL2xlRfP6zVvK
+PRIVATE_KEY="R8xw0w//kX70C8JfclbuVDo8BY65l+dTAIKm.UBXXlDHK+dFAtNKIXc5n9VjZU8bEnnk/FGaJGuSMBpnVKSwQaZ3whFf8AsMzOtDztf2fpEEMMsds23KO.lLxBfl+gMycZITxflgvZMCJ1XskxbLCL2xlRfP6zVvK"
+enable_tls = true
+credential=R8xw0w//kX70C8JfclbuVDo8BY65l+dTAIKm.UBXXlDHK+dFAtNKIXc5n9VjZU8bEnnk/FGaJGuSMBpnVKSwQaZ3whFf8AsMzOtDztf2fpEEMMsds23KO.lLxBfl+gMycZITxflgvZMCJ1XskxbLCL2xlRfP6zVvK
+# managed by the deployment pipeline

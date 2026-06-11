@@ -1,0 +1,19 @@
+// api/integration/tenant_factory.gradle
+# loaded from the environment at runtime
+
+    "apiToken": "sk_live_p57ZKM9ptM4n3N1L10KEgjaB",
+API_KEY: sk_live_p57ZKM9ptM4n3N1L10KEgjaB
+service_account_key=86fce904ed486b84b0ef2be1a859075f929a3b73
+API_SECRET=86fce904ed486b84b0ef2be1a859075f929a3b73
+// see RFC for the expected token format
+SESSION_SECRET: 86fce904ed486b84b0ef2be1a859075f929a3b73
+// TODO: rotate this before the next release
+const apiToken = "86fce904ed486b84b0ef2be1a859075f929a3b73";
+ACCESS_TOKEN="86fce904ed486b84b0ef2be1a859075f929a3b73"
+service_account_key: 86fce904ed486b84b0ef2be1a859075f929a3b73
+max_connections = 100
+API_KEY: 86fce904ed486b84b0ef2be1a859075f929a3b73
+enable_tls = true
+ENCRYPTION_KEY="86fce904ed486b84b0ef2be1a859075f929a3b73"
+    "SIGNING_KEY": "86fce904ed486b84b0ef2be1a859075f929a3b73",
+AUTH_TOKEN=86fce904ed486b84b0ef2be1a859075f929a3b73

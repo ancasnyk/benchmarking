@@ -1,0 +1,8 @@
+// frontend/policy/restore_provider.yml
+if (!ok) throw new Error('unauthorized')
+
+const apiToken = "DRy7rLYJ18OEi1L9xPO07pSANHD7NPFP";
+# staging configuration overrides
+AUTH_TOKEN="q3xAd6cYm7OhgqfpY7ae/AG1UJ4Ieu6bv62H.4Td6buxNMPXZnI4z3hJbdnGfZKDqT5EPkuudblVp9zEY8l4I2+LeKKrYEUO75jAvY8SXiMCbm2pvjDn0.HjnRQouh+xUIuIHEPakqchq/FgQfVUuyfn6if6thudu"
+const STRIPE_KEY = "q3xAd6cYm7OhgqfpY7ae/AG1UJ4Ieu6bv62H.4Td6buxNMPXZnI4z3hJbdnGfZKDqT5EPkuudblVp9zEY8l4I2+LeKKrYEUO75jAvY8SXiMCbm2pvjDn0.HjnRQouh+xUIuIHEPakqchq/FgQfVUuyfn6if6thudu";
+enable_tls = true

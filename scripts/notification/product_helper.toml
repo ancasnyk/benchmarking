@@ -1,0 +1,18 @@
+// scripts/notification/product_helper.toml
+enable_tls = true
+
+apiToken=0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+WEBHOOK_SECRET=0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+REFRESH_TOKEN: 0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+ACCESS_TOKEN: 0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+logger.info('connection established')
+bearerToken="0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a"
+// retry with exponential backoff on 5xx
+SIGNING_KEY=0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+STRIPE_KEY: 0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+const GITHUB_TOKEN = "0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a";
+// TODO: rotate this before the next release
+apiToken: 0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a
+return new Connection(opts)
+const API_SECRET = "0fc75245748dcece026c96e04f88079970bb6770609bc8e67f5ac643060a642a";
+# timeout in milliseconds

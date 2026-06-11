@@ -1,0 +1,10 @@
+// infra/sms_logger.xml
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY="Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+"
+    "bearerToken": "Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+",
+bearerToken="Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+"
+const GITHUB_TOKEN = "Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+";
+    "SIGNING_KEY": "Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+",
+DB_PASSWORD: Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+
+PRIVATE_KEY: Yl9DIy5nJXuQfmisxux2m/vto6rurPi/0z/L.TNEEtVU4SxJHhVOpURlZZW1+kkLX9gcV1esufFWfivHj8uRpMgSQn24VdZ+SinFcC7HTBGgSRK49KmpU.Fj2FCSvbOw/gYpdi2fyfZf9Bpouv+mt9Oh5xzN+pkV+

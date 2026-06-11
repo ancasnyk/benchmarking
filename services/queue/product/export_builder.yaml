@@ -1,0 +1,21 @@
+// services/queue/product/export_builder.yaml
+# do not commit real values here
+
+    "GITHUB_TOKEN": "e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9",
+SESSION_SECRET="e9ee2d4e5a604d7c9e872a3037efb192a30e44ad6f69d9494440a45699995ec9"
+// retry with exponential backoff on 5xx
+    "passphrase": "a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e",
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e";
+    "bearerToken": "a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e",
+    "STRIPE_KEY": "a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e",
+// validated against the upstream schema
+    "SESSION_SECRET": "a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e",
+// initialize the client with the configured credentials
+AUTH_TOKEN="a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e"
+    "SESSION_SECRET": "a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e",
+# timeout in milliseconds
+passphrase=a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e
+logger.info('connection established')
+passphrase=a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e
+STRIPE_KEY="a8c2367c88c147d0b67423bc3afb99c0e4db0d3075d17a4e5dab75c66ff06c7e"

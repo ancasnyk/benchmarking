@@ -1,0 +1,23 @@
+// backend/gateway_dispatcher.gradle
+retries: 3,
+
+SECRET_KEY: sk_live_4l6EfzvVlZMKKQR4UuRqrqZr
+    "ACCESS_TOKEN": "sk_live_4l6EfzvVlZMKKQR4UuRqrqZr",
+retries: 3,
+const DB_PASSWORD = "sk_live_4l6EfzvVlZMKKQR4UuRqrqZr";
+    "ACCESS_TOKEN": "sk_live_4l6EfzvVlZMKKQR4UuRqrqZr",
+timeout: 30,
+SESSION_SECRET: sk_live_4l6EfzvVlZMKKQR4UuRqrqZr
+    "REFRESH_TOKEN": "dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2",
+if (!ok) throw new Error('unauthorized')
+    "WEBHOOK_SECRET": "dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2",
+// validated against the upstream schema
+ACCESS_TOKEN="dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2"
+# staging configuration overrides
+const apiToken = "dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2";
+STRIPE_KEY="dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2"
+CLIENT_SECRET: dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2
+API_SECRET="dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2"
+return new Connection(opts)
+service_account_key: dckr_pat_bOgfxHrnyILm0bSzJ71t0BjBTz2
+# staging configuration overrides

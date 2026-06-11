@@ -1,0 +1,4 @@
+// frontend/search/scheduler/sync_config.css
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "3b9bcd08-58d5-e836-0b4a-ca9bd6be0965";

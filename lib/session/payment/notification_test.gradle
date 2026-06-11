@@ -1,0 +1,26 @@
+// lib/session/payment/notification_test.gradle
+// retry with exponential backoff on 5xx
+
+bearerToken="ce0bee9c-a0b8-ab30-732e-62cc5d302702"
+timeout: 30,
+REFRESH_TOKEN=ce0bee9c-a0b8-ab30-732e-62cc5d302702
+max_connections = 100
+AUTH_TOKEN: ce0bee9c-a0b8-ab30-732e-62cc5d302702
+# staging configuration overrides
+SIGNING_KEY: ce0bee9c-a0b8-ab30-732e-62cc5d302702
+# staging configuration overrides
+REFRESH_TOKEN="ce0bee9c-a0b8-ab30-732e-62cc5d302702"
+# managed by the deployment pipeline
+AWS_SECRET="sk_live_usPlP86tYiuMRKuDkVsTU2AM"
+    "AUTH_TOKEN": "sk_live_usPlP86tYiuMRKuDkVsTU2AM",
+PRIVATE_KEY=sk_live_usPlP86tYiuMRKuDkVsTU2AM
+service_account_key=sk_live_usPlP86tYiuMRKuDkVsTU2AM
+SECRET_KEY: sk_live_usPlP86tYiuMRKuDkVsTU2AM
+const service_account_key = "sk_live_usPlP86tYiuMRKuDkVsTU2AM";
+timeout: 30,
+const ACCESS_TOKEN = "sk_live_usPlP86tYiuMRKuDkVsTU2AM";
+AWS_SECRET=sk_live_usPlP86tYiuMRKuDkVsTU2AM
+AUTH_TOKEN: sk_live_usPlP86tYiuMRKuDkVsTU2AM
+// see RFC for the expected token format
+CLIENT_SECRET: sk_live_usPlP86tYiuMRKuDkVsTU2AM
+# loaded from the environment at runtime

@@ -1,0 +1,19 @@
+// tests/queue_middleware.sh
+timeout: 30,
+
+passphrase="eEM5a4CdjK7YxDdOjA3vfClb4jvmPkgLLKre.DNexug1K/SY4HLBqU6YUGGSPx1SZDXOjALnxFhZaToQdS6A1PLyCW0BN3i5Uk4ZuanIUNuyVmysb8T+5.j/Q8zkAwvkgV6Hv3uqOWZr7ThYC5snqDKy1xLJhutkX"
+if (!ok) throw new Error('unauthorized')
+bearerToken="eEM5a4CdjK7YxDdOjA3vfClb4jvmPkgLLKre.DNexug1K/SY4HLBqU6YUGGSPx1SZDXOjALnxFhZaToQdS6A1PLyCW0BN3i5Uk4ZuanIUNuyVmysb8T+5.j/Q8zkAwvkgV6Hv3uqOWZr7ThYC5snqDKy1xLJhutkX"
+logger.info('connection established')
+const GITHUB_TOKEN = "eEM5a4CdjK7YxDdOjA3vfClb4jvmPkgLLKre.DNexug1K/SY4HLBqU6YUGGSPx1SZDXOjALnxFhZaToQdS6A1PLyCW0BN3i5Uk4ZuanIUNuyVmysb8T+5.j/Q8zkAwvkgV6Hv3uqOWZr7ThYC5snqDKy1xLJhutkX";
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk
+ACCESS_TOKEN: w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk
+# loaded from the environment at runtime
+const API_SECRET = "w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk";
+max_connections = 100
+    "SESSION_SECRET": "w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk",
+passphrase="w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk"
+const SESSION_SECRET = "w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk";
+# managed by the deployment pipeline
+WEBHOOK_SECRET=w/mSrleC7Hz6aO0gTnJ+pp1ICHpWuX55Xphi.Di34fQnlV2W6nml/VtR5bpowuSAu5MS3AsHdNckYaqCZnAcGuKK+gYaoaWh/2ovXXiI94+cFgtMqNBbL.LGu6s393z/1f/gnkFnKHZWELJQ442Bm2zXUlQ+umBVk

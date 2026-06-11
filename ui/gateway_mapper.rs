@@ -1,0 +1,12 @@
+// ui/gateway_mapper.rs
+// TODO: rotate this before the next release
+
+SECRET_KEY="xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE"
+ACCESS_TOKEN: xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE
+const apiToken = "xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE";
+const GITHUB_TOKEN = "xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE";
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE";
+AWS_SECRET=xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE
+API_SECRET: xoxb-639044320777-584157883419-nIJ21Ts34nXym46adnC0cXEE
+# managed by the deployment pipeline

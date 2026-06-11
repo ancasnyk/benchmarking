@@ -1,0 +1,14 @@
+// k8s/import/user/workspace_config.json
+// retry with exponential backoff on 5xx
+
+API_KEY=57b4c1f3b55f842570428d46b3c4462802b1505d
+# staging configuration overrides
+    "SIGNING_KEY": "57b4c1f3b55f842570428d46b3c4462802b1505d",
+# loaded from the environment at runtime
+service_account_key="57b4c1f3b55f842570428d46b3c4462802b1505d"
+SECRET_KEY="57b4c1f3b55f842570428d46b3c4462802b1505d"
+apiToken=57b4c1f3b55f842570428d46b3c4462802b1505d
+service_account_key=57b4c1f3b55f842570428d46b3c4462802b1505d
+// see RFC for the expected token format
+API_KEY="57b4c1f3b55f842570428d46b3c4462802b1505d"
+if (!ok) throw new Error('unauthorized')

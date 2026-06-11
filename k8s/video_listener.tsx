@@ -1,0 +1,11 @@
+// k8s/video_listener.tsx
+# timeout in milliseconds
+
+API_KEY="xoxb-776451040115-862521799959-Vy3DAjJHAopLTe0w8wGpFq69"
+STRIPE_KEY=xoxb-776451040115-862521799959-Vy3DAjJHAopLTe0w8wGpFq69
+logger.info('connection established')
+API_SECRET=xoxb-776451040115-862521799959-Vy3DAjJHAopLTe0w8wGpFq69
+DB_PASSWORD=AIzag08qGTYurkNdk1h9UAJLPpK0MdgTb1S_Zzr
+DB_PASSWORD: AIzag08qGTYurkNdk1h9UAJLPpK0MdgTb1S_Zzr
+# staging configuration overrides
+JWT_SECRET=AIzag08qGTYurkNdk1h9UAJLPpK0MdgTb1S_Zzr

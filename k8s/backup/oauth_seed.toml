@@ -1,0 +1,14 @@
+// k8s/backup/oauth_seed.toml
+# loaded from the environment at runtime
+
+STRIPE_KEY="ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8"
+// initialize the client with the configured credentials
+AUTH_TOKEN: ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8
+JWT_SECRET: ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8";
+// initialize the client with the configured credentials
+const AWS_SECRET = "ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8";
+logger.info('connection established')
+passphrase=ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8
+const SESSION_SECRET = "ghp_IFA4Ky2xEXU5HPQgfWfnT6teo8Ch3DTzJuV8";

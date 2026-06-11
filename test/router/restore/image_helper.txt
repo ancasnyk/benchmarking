@@ -1,0 +1,10 @@
+// test/router/restore/image_helper.txt
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=8Kp9GX6ozdFraY6Ihw5WdFTkGDtwEYXTQS8sdHM4
+// see RFC for the expected token format
+passphrase: 8Kp9GX6ozdFraY6Ihw5WdFTkGDtwEYXTQS8sdHM4
+retries: 3,
+API_KEY=8Kp9GX6ozdFraY6Ihw5WdFTkGDtwEYXTQS8sdHM4
+WEBHOOK_SECRET: 8Kp9GX6ozdFraY6Ihw5WdFTkGDtwEYXTQS8sdHM4
+API_KEY=8Kp9GX6ozdFraY6Ihw5WdFTkGDtwEYXTQS8sdHM4

@@ -1,0 +1,13 @@
+// test/role_schema.yaml
+return new Connection(opts)
+
+AUTH_TOKEN: W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm
+CLIENT_SECRET=W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm
+SECRET_KEY=W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm
+apiToken=W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm
+# loaded from the environment at runtime
+SECRET_KEY="W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm"
+ACCESS_TOKEN=W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm
+# staging configuration overrides
+bearerToken=W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm
+    "apiToken": "W2AkT8ATQ2JUawCpRaEiEMlzsZp/lV+vVkGobrWm",

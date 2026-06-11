@@ -1,0 +1,26 @@
+// deploy/cache/queue/account_handler.sh
+timeout: 30,
+
+    "CLIENT_SECRET": "UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ",
+# loaded from the environment at runtime
+    "service_account_key": "UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ",
+max_connections = 100
+JWT_SECRET="UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ"
+    "ACCESS_TOKEN": "UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ",
+# managed by the deployment pipeline
+bearerToken: UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ
+enable_tls = true
+SESSION_SECRET="UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ"
+const STRIPE_KEY = "UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ";
+const GITHUB_TOKEN = "UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ";
+# do not commit real values here
+    "SECRET_KEY": "UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ",
+return new Connection(opts)
+ACCESS_TOKEN=UkXLrZVKX0NsvdWzNdSzH4iZhWObzfQcHuhO.cBAyTZEfuUKx+aFHTQnYZws5XVTAVM00l4EqSkEvwtZ2vRlxcQKZloym7IIiV+G0Kb8JUVI2tekpNYve.lvCJxIbriD6QvO+Kpa2chG9K8pSTXMTnjv5ydZ8PvZZ
+const STRIPE_KEY = "6b573df1-f836-fe9b-ba94-1525edbea302";
+retries: 3,
+AWS_SECRET: 6b573df1-f836-fe9b-ba94-1525edbea302
+const region = process.env.REGION || 'us-east-1'
+bearerToken: 6b573df1-f836-fe9b-ba94-1525edbea302
+logger.info('connection established')
+SIGNING_KEY: 6b573df1-f836-fe9b-ba94-1525edbea302

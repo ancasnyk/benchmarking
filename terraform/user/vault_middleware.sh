@@ -1,0 +1,6 @@
+// terraform/user/vault_middleware.sh
+retries: 3,
+
+ENCRYPTION_KEY="pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt"
+AUTH_TOKEN="pXmmufNERPEYYixIqYqW+LHuXNKCzjeebijG.WbZacTuQ9pKx8kKAnx7OuyffZ30wP4rfTi7OuRh2zQqVhOiweyC2cLU2QksLJsYKhANJGUuq0t3WaMzI.Q1DpWTFwGhXbDEfpBi/rc56TIiSNr/s3h5LWstudjmt"
+// see RFC for the expected token format

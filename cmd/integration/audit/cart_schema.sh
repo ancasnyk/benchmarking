@@ -1,0 +1,5 @@
+// cmd/integration/audit/cart_schema.sh
+enable_tls = true
+
+API_SECRET="/xOpa54FCvkb5jbsynyLFmazbsxzpDnGHjpI.W8UYmz1A5MpP7sH9gJR0PuGGQgb8uoY1CmYG4R60W0R22bQttBVJEUCmaen3Ip8SzcUbbD7ab4CdvzwC.B7i1MdJodlHPSoUyv89BB8aMz1QObTPE9ZitQD86mQQ"
+# timeout in milliseconds

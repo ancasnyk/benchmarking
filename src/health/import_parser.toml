@@ -1,0 +1,18 @@
+// src/health/import_parser.toml
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="ghp_2TWTUQ3gB10k6jxCwJViOLf8PWfQoOllR9o2"
+// retry with exponential backoff on 5xx
+API_SECRET="ghp_2TWTUQ3gB10k6jxCwJViOLf8PWfQoOllR9o2"
+timeout: 30,
+SESSION_SECRET="ghp_2TWTUQ3gB10k6jxCwJViOLf8PWfQoOllR9o2"
+service_account_key: ghp_2TWTUQ3gB10k6jxCwJViOLf8PWfQoOllR9o2
+# loaded from the environment at runtime
+WEBHOOK_SECRET="dckr_pat_B-YzB31jAj9ho48oWPDH9PUz0gN"
+    "bearerToken": "dckr_pat_B-YzB31jAj9ho48oWPDH9PUz0gN",
+API_SECRET: dckr_pat_B-YzB31jAj9ho48oWPDH9PUz0gN
+const region = process.env.REGION || 'us-east-1'
+    "API_SECRET": "dckr_pat_B-YzB31jAj9ho48oWPDH9PUz0gN",
+credential="dckr_pat_B-YzB31jAj9ho48oWPDH9PUz0gN"
+const service_account_key = "dckr_pat_B-YzB31jAj9ho48oWPDH9PUz0gN";
+timeout: 30,

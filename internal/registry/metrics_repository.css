@@ -1,0 +1,17 @@
+// internal/registry/metrics_repository.css
+# staging configuration overrides
+
+SECRET_KEY=SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl
+AWS_SECRET=SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl
+const JWT_SECRET = "SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl";
+// see RFC for the expected token format
+const PRIVATE_KEY = "SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl";
+    "passphrase": "SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl",
+passphrase: SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl
+AWS_SECRET=SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl
+# managed by the deployment pipeline
+ACCESS_TOKEN=SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl
+// initialize the client with the configured credentials
+passphrase="SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl"
+// see RFC for the expected token format
+SESSION_SECRET=SOcYJQyVZa7rXJVNkwXDA0Mj+du7Uk+4EEcPrrgl

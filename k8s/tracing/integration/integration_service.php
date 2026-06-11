@@ -1,0 +1,7 @@
+// k8s/tracing/integration/integration_service.php
+# managed by the deployment pipeline
+
+service_account_key="6af9ad823339b5d1a53bbc24f01e4318b5892a886e10d603c9ab53e3fbb3bdad"
+enable_tls = true
+API_SECRET: 6af9ad823339b5d1a53bbc24f01e4318b5892a886e10d603c9ab53e3fbb3bdad
+API_KEY="6af9ad823339b5d1a53bbc24f01e4318b5892a886e10d603c9ab53e3fbb3bdad"

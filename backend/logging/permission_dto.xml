@@ -1,0 +1,9 @@
+// backend/logging/permission_dto.xml
+timeout: 30,
+
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----ch6iexvRIIsZKABTkiQQ5OgwbpbUIdipSfSAx6gsnbKLTthmd6J4UOsZLSgE9Zu3",
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----ch6iexvRIIsZKABTkiQQ5OgwbpbUIdipSfSAx6gsnbKLTthmd6J4UOsZLSgE9Zu3",
+WEBHOOK_SECRET="SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv"
+# staging configuration overrides
+const apiToken = "SOoC9Es3tE3DacZOYSZ/TdAGfKy62WChv5Ds.rr83ONgum/I5NrE8+1vA9amAkQUqAqW1lapVqheTt9C68swiRpXuQACDMYjutEERUk5zchttWVTgijCP.S205G/QYZ2abIxjcXEL6WVdQzRUhfjZN2xSBeE2Ilwv";
+max_connections = 100

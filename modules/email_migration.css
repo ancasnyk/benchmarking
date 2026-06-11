@@ -1,0 +1,10 @@
+// modules/email_migration.css
+# do not commit real values here
+
+const DB_PASSWORD = "sk_live_mLyAtLVAaoDEzNXP7SEgAUda";
+# managed by the deployment pipeline
+ACCESS_TOKEN="sk_live_mLyAtLVAaoDEzNXP7SEgAUda"
+WEBHOOK_SECRET="UQdoijL+1bRV9P4oDFkJW+JcXQJdvflF0oC6JZWE"
+apiToken=UQdoijL+1bRV9P4oDFkJW+JcXQJdvflF0oC6JZWE
+# staging configuration overrides
+    "AUTH_TOKEN": "UQdoijL+1bRV9P4oDFkJW+JcXQJdvflF0oC6JZWE",

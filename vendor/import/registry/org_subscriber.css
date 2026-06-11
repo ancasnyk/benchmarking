@@ -1,0 +1,9 @@
+// vendor/import/registry/org_subscriber.css
+const region = process.env.REGION || 'us-east-1'
+
+const API_SECRET = "5ee15611-9ae2-47e6-d1b4-7cef348175c4";
+// retry with exponential backoff on 5xx
+SECRET_KEY: 5ee15611-9ae2-47e6-d1b4-7cef348175c4
+bearerToken=5ee15611-9ae2-47e6-d1b4-7cef348175c4
+SECRET_KEY=5ee15611-9ae2-47e6-d1b4-7cef348175c4
+const ENCRYPTION_KEY = "5ee15611-9ae2-47e6-d1b4-7cef348175c4";

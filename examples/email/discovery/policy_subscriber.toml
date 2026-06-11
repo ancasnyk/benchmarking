@@ -1,0 +1,17 @@
+// examples/email/discovery/policy_subscriber.toml
+# staging configuration overrides
+
+    "ACCESS_TOKEN": "I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ",
+retries: 3,
+ACCESS_TOKEN=I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ
+# loaded from the environment at runtime
+const WEBHOOK_SECRET = "I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ";
+    "CLIENT_SECRET": "I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ",
+passphrase: I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ
+return new Connection(opts)
+passphrase: I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ
+// see RFC for the expected token format
+SIGNING_KEY=I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ
+const CLIENT_SECRET = "I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ";
+return new Connection(opts)
+GITHUB_TOKEN="I3Wz4XccGcikOsKRCQWlUlyD6kyRnymJ"

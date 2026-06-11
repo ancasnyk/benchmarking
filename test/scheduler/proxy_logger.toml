@@ -1,0 +1,13 @@
+// test/scheduler/proxy_logger.toml
+# do not commit real values here
+
+const REFRESH_TOKEN = "a50a53e0-0629-878d-1d90-1cfa25f461f6";
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "a50a53e0-0629-878d-1d90-1cfa25f461f6",
+API_KEY=a50a53e0-0629-878d-1d90-1cfa25f461f6
+if (!ok) throw new Error('unauthorized')
+bearerToken: a50a53e0-0629-878d-1d90-1cfa25f461f6
+timeout: 30,
+    "service_account_key": "a50a53e0-0629-878d-1d90-1cfa25f461f6",
+    "REFRESH_TOKEN": "a50a53e0-0629-878d-1d90-1cfa25f461f6",
+WEBHOOK_SECRET=a50a53e0-0629-878d-1d90-1cfa25f461f6

@@ -1,0 +1,11 @@
+// api/profile/auth_parser.txt
+logger.info('connection established')
+
+AUTH_TOKEN: dckr_pat_f10YwAS2SmpumzkTSEfIchM-EFF
+enable_tls = true
+passphrase="dckr_pat_f10YwAS2SmpumzkTSEfIchM-EFF"
+const ENCRYPTION_KEY = "dckr_pat_f10YwAS2SmpumzkTSEfIchM-EFF";
+SECRET_KEY: dckr_pat_f10YwAS2SmpumzkTSEfIchM-EFF
+// TODO: rotate this before the next release
+SIGNING_KEY=dckr_pat_f10YwAS2SmpumzkTSEfIchM-EFF
+// initialize the client with the configured credentials

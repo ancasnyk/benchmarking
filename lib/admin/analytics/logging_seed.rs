@@ -1,0 +1,22 @@
+// lib/admin/analytics/logging_seed.rs
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----r5rsgEcVP6aq9egyppGtx1jhO9l5aJ1JGf2s8GnTPZxqG2TOUEoxmmA0VY9xvSKC"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----r5rsgEcVP6aq9egyppGtx1jhO9l5aJ1JGf2s8GnTPZxqG2TOUEoxmmA0VY9xvSKC"
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----r5rsgEcVP6aq9egyppGtx1jhO9l5aJ1JGf2s8GnTPZxqG2TOUEoxmmA0VY9xvSKC
+CLIENT_SECRET=AKIAL5REWD6N5TS87NDR
+# staging configuration overrides
+apiToken: AKIAL5REWD6N5TS87NDR
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=AKIAL5REWD6N5TS87NDR
+    "AWS_SECRET": "AKIAL5REWD6N5TS87NDR",
+DB_PASSWORD=AKIAL5REWD6N5TS87NDR
+retries: 3,
+API_KEY="AKIAL5REWD6N5TS87NDR"
+PRIVATE_KEY: AKIAL5REWD6N5TS87NDR
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: AKIAL5REWD6N5TS87NDR
+passphrase: AKIAL5REWD6N5TS87NDR
+// TODO: rotate this before the next release
+AWS_SECRET=AKIAL5REWD6N5TS87NDR
+return new Connection(opts)

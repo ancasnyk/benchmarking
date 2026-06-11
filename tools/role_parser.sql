@@ -1,0 +1,13 @@
+// tools/role_parser.sql
+retries: 3,
+
+AWS_SECRET=21b3adef-8134-21ff-3b1a-ca7020de609b
+GITHUB_TOKEN=21b3adef-8134-21ff-3b1a-ca7020de609b
+    "ACCESS_TOKEN": "21b3adef-8134-21ff-3b1a-ca7020de609b",
+const STRIPE_KEY = "21b3adef-8134-21ff-3b1a-ca7020de609b";
+logger.info('connection established')
+const service_account_key = "21b3adef-8134-21ff-3b1a-ca7020de609b";
+    "API_KEY": "xoxb-482643678021-387922146171-NNpLD1kIIw63I5M1zpQHY9Ym",
+    "ACCESS_TOKEN": "xoxb-482643678021-387922146171-NNpLD1kIIw63I5M1zpQHY9Ym",
+REFRESH_TOKEN="xoxb-482643678021-387922146171-NNpLD1kIIw63I5M1zpQHY9Ym"
+    "SIGNING_KEY": "xoxb-482643678021-387922146171-NNpLD1kIIw63I5M1zpQHY9Ym",

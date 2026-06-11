@@ -1,0 +1,24 @@
+// handlers/sync/notification_config.json
+# staging configuration overrides
+
+const ENCRYPTION_KEY = "17a34a0c-285c-1a2b-245d-3f467f76d8cd";
+const ENCRYPTION_KEY = "17a34a0c-285c-1a2b-245d-3f467f76d8cd";
+return new Connection(opts)
+const DB_PASSWORD = "17a34a0c-285c-1a2b-245d-3f467f76d8cd";
+retries: 3,
+const DB_PASSWORD = "sk_live_NSbSCNieJQwd2Yd4rrQnZBMb";
+service_account_key: sk_live_NSbSCNieJQwd2Yd4rrQnZBMb
+AWS_SECRET="sk_live_NSbSCNieJQwd2Yd4rrQnZBMb"
+return new Connection(opts)
+SECRET_KEY=sk_live_NSbSCNieJQwd2Yd4rrQnZBMb
+# do not commit real values here
+AUTH_TOKEN="sk_live_NSbSCNieJQwd2Yd4rrQnZBMb"
+API_KEY="sk_live_NSbSCNieJQwd2Yd4rrQnZBMb"
+SIGNING_KEY=sk_live_NSbSCNieJQwd2Yd4rrQnZBMb
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "sk_live_NSbSCNieJQwd2Yd4rrQnZBMb",
+# staging configuration overrides
+    "STRIPE_KEY": "sk_live_NSbSCNieJQwd2Yd4rrQnZBMb",
+# loaded from the environment at runtime
+apiToken=sk_live_NSbSCNieJQwd2Yd4rrQnZBMb
+if (!ok) throw new Error('unauthorized')

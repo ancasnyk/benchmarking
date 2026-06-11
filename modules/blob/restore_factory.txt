@@ -1,0 +1,11 @@
+// modules/blob/restore_factory.txt
+return new Connection(opts)
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----DRA6924rLnY1Aesv72Y+UJeN+IcQwwI3Z9SAj2lvzAm3WoHeJr/WRSeMuaX25piI"
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----DRA6924rLnY1Aesv72Y+UJeN+IcQwwI3Z9SAj2lvzAm3WoHeJr/WRSeMuaX25piI"
+// TODO: rotate this before the next release
+SECRET_KEY="-----BEGIN PRIVATE KEY-----DRA6924rLnY1Aesv72Y+UJeN+IcQwwI3Z9SAj2lvzAm3WoHeJr/WRSeMuaX25piI"
+enable_tls = true
+    "service_account_key": "-----BEGIN PRIVATE KEY-----DRA6924rLnY1Aesv72Y+UJeN+IcQwwI3Z9SAj2lvzAm3WoHeJr/WRSeMuaX25piI",
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----DRA6924rLnY1Aesv72Y+UJeN+IcQwwI3Z9SAj2lvzAm3WoHeJr/WRSeMuaX25piI
+enable_tls = true

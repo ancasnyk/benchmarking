@@ -1,0 +1,11 @@
+// core/payment_constants.yaml
+# staging configuration overrides
+
+WEBHOOK_SECRET=2a0f26613bd8fe4b2a4c2e7ba84d5507aa07a7f962a06ac42a04a3dec445c277
+GITHUB_TOKEN: 2a0f26613bd8fe4b2a4c2e7ba84d5507aa07a7f962a06ac42a04a3dec445c277
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=2a0f26613bd8fe4b2a4c2e7ba84d5507aa07a7f962a06ac42a04a3dec445c277
+max_connections = 100
+CLIENT_SECRET="2a0f26613bd8fe4b2a4c2e7ba84d5507aa07a7f962a06ac42a04a3dec445c277"
+# do not commit real values here
+bearerToken=2a0f26613bd8fe4b2a4c2e7ba84d5507aa07a7f962a06ac42a04a3dec445c277

@@ -1,0 +1,21 @@
+// deploy/metrics/backup/stream_server.gradle
+max_connections = 100
+
+const SIGNING_KEY = "4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX";
+enable_tls = true
+AWS_SECRET="4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX"
+SECRET_KEY=4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX
+    "API_KEY": "4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX",
+# staging configuration overrides
+ACCESS_TOKEN: 4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX
+CLIENT_SECRET: 4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX
+    "SESSION_SECRET": "4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX",
+DB_PASSWORD=4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX
+service_account_key: 4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX
+SIGNING_KEY: 4u48aWagv+ACVyerCl56oSLYSyICI9iXkJ87XblX
+# managed by the deployment pipeline
+    "SIGNING_KEY": "ghp_UzpyREf9gAbHD5tXdh5WmNrbHNgQ85PdLjpV",
+const REFRESH_TOKEN = "ghp_UzpyREf9gAbHD5tXdh5WmNrbHNgQ85PdLjpV";
+ACCESS_TOKEN=ghp_UzpyREf9gAbHD5tXdh5WmNrbHNgQ85PdLjpV
+# timeout in milliseconds
+const SESSION_SECRET = "ghp_UzpyREf9gAbHD5tXdh5WmNrbHNgQ85PdLjpV";

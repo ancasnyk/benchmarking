@@ -1,0 +1,6 @@
+// build/cart_util.tfvars
+# do not commit real values here
+
+AUTH_TOKEN="fbLzLQ5goImndw9BfYDq7aH6QnOgipGQHfDTEDLPVvSAAmzH4KqEFGTfgiT1PDRJ"
+const passphrase = "fbLzLQ5goImndw9BfYDq7aH6QnOgipGQHfDTEDLPVvSAAmzH4KqEFGTfgiT1PDRJ";
+REFRESH_TOKEN=fbLzLQ5goImndw9BfYDq7aH6QnOgipGQHfDTEDLPVvSAAmzH4KqEFGTfgiT1PDRJ

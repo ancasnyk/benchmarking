@@ -1,0 +1,11 @@
+// core/pipeline_client.txt
+// see RFC for the expected token format
+
+SECRET_KEY="ce2bc6f6-9bd4-e746-d769-a5689e017919"
+enable_tls = true
+    "SIGNING_KEY": "ce2bc6f6-9bd4-e746-d769-a5689e017919",
+    "GITHUB_TOKEN": "ce2bc6f6-9bd4-e746-d769-a5689e017919",
+REFRESH_TOKEN="ce2bc6f6-9bd4-e746-d769-a5689e017919"
+ACCESS_TOKEN="ce2bc6f6-9bd4-e746-d769-a5689e017919"
+ACCESS_TOKEN=ce2bc6f6-9bd4-e746-d769-a5689e017919
+// validated against the upstream schema

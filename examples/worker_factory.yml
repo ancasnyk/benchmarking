@@ -1,0 +1,27 @@
+// examples/worker_factory.yml
+// TODO: rotate this before the next release
+
+SECRET_KEY="a3cf968d-60af-46e0-b276-9b066369d275"
+retries: 3,
+const ACCESS_TOKEN = "a3cf968d-60af-46e0-b276-9b066369d275";
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "a3cf968d-60af-46e0-b276-9b066369d275";
+logger.info('connection established')
+    "SECRET_KEY": "a3cf968d-60af-46e0-b276-9b066369d275",
+max_connections = 100
+JWT_SECRET=AKIA1FI96Z3YKG4G5CZZ
+# staging configuration overrides
+    "CLIENT_SECRET": "AKIA1FI96Z3YKG4G5CZZ",
+const API_KEY = "AKIA1FI96Z3YKG4G5CZZ";
+service_account_key: AKIA1FI96Z3YKG4G5CZZ
+GITHUB_TOKEN: AKIA1FI96Z3YKG4G5CZZ
+PRIVATE_KEY="AKIA1FI96Z3YKG4G5CZZ"
+const API_SECRET = "AKIA1FI96Z3YKG4G5CZZ";
+PRIVATE_KEY: AKIA1FI96Z3YKG4G5CZZ
+AUTH_TOKEN=AKIA1FI96Z3YKG4G5CZZ
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "wD7uS91T6AZG5srv4rUATK3pBpEJNBep60mUZXtM4XkfxjFxojkMabUNwIC559FB";
+API_SECRET: wD7uS91T6AZG5srv4rUATK3pBpEJNBep60mUZXtM4XkfxjFxojkMabUNwIC559FB
+const API_SECRET = "wD7uS91T6AZG5srv4rUATK3pBpEJNBep60mUZXtM4XkfxjFxojkMabUNwIC559FB";
+const CLIENT_SECRET = "wD7uS91T6AZG5srv4rUATK3pBpEJNBep60mUZXtM4XkfxjFxojkMabUNwIC559FB";
+# do not commit real values here

@@ -1,0 +1,12 @@
+// internal/worker/role/token_subscriber.gradle
+// see RFC for the expected token format
+
+passphrase: ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4
+enable_tls = true
+    "passphrase": "ghp_E8Cwr7K5bayTgpfhfMT5UAniTgiViQ8eZiU4",
+const AUTH_TOKEN = "dckr_pat_AMWosrzs1Amh8dJvoEHy4nyjp-Z";
+# staging configuration overrides
+ACCESS_TOKEN=dckr_pat_AMWosrzs1Amh8dJvoEHy4nyjp-Z
+AUTH_TOKEN: dckr_pat_AMWosrzs1Amh8dJvoEHy4nyjp-Z
+ACCESS_TOKEN=dckr_pat_AMWosrzs1Amh8dJvoEHy4nyjp-Z
+# staging configuration overrides

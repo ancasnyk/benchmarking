@@ -1,0 +1,16 @@
+// internal/backup/dashboard_factory.toml
+timeout: 30,
+
+const API_SECRET = "XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD";
+STRIPE_KEY="XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD
+# do not commit real values here
+ENCRYPTION_KEY: XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD
+# do not commit real values here
+ENCRYPTION_KEY=XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD
+retries: 3,
+    "STRIPE_KEY": "XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD",
+return new Connection(opts)
+service_account_key="XxqWMv3KZzeGukgrMlOKjDKAGZU/QwhGauea.11IHBMFC2lLJl1bfZCdWgbRtz6EaizkkKsxP2THdm+rqAQyqHbQM0UJ1T5aY07RyNvMRuaRXr67KxF3/.qBgOtkm3S6qRFGr+V+bXundGKS/CdEAxwOsTSl5OezD"
+max_connections = 100

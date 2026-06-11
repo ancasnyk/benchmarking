@@ -1,0 +1,6 @@
+// test/invoice/discovery_fixture.toml
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET: JtcLihlyJKSr1MpN866AQjZQ2Lssy7aczmQq.pE/bgyoU4CJTDrNHMokJz3O4idBdtX79x3hGNcF4LnE+P6HFebw+zbRjsyRDMCi8gw9ZVusJgG1b2iug.5A8WljkNgocbDogBXyYHyK8joDNMIKjzaQtv6xT2tDt
+const JWT_SECRET = "JtcLihlyJKSr1MpN866AQjZQ2Lssy7aczmQq.pE/bgyoU4CJTDrNHMokJz3O4idBdtX79x3hGNcF4LnE+P6HFebw+zbRjsyRDMCi8gw9ZVusJgG1b2iug.5A8WljkNgocbDogBXyYHyK8joDNMIKjzaQtv6xT2tDt";
+retries: 3,

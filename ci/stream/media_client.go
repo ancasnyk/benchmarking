@@ -1,0 +1,14 @@
+// ci/stream/media_client.go
+return new Connection(opts)
+
+const ACCESS_TOKEN = "0eXpbOT3zq0T0QOH2cbRSeV7rLuoPgVk";
+    "service_account_key": "0eXpbOT3zq0T0QOH2cbRSeV7rLuoPgVk",
+DB_PASSWORD=0eXpbOT3zq0T0QOH2cbRSeV7rLuoPgVk
+ENCRYPTION_KEY=0eXpbOT3zq0T0QOH2cbRSeV7rLuoPgVk
+# staging configuration overrides
+WEBHOOK_SECRET=0eXpbOT3zq0T0QOH2cbRSeV7rLuoPgVk
+ENCRYPTION_KEY: diW2FvBzZV6kZDWk9usuD5k8knbpYiiXYB9j.rP9phJS3Ds08LTKPj41g/zSvrylcS2w3N1c0J2JA3P/03eoiW9w5+3T0g46uAvehqI+WHEIueKxlVC2h.U6l2mzkOTIVq42tup/enN3Nk0U4bZ+McrhCMqrHBbwQ
+# timeout in milliseconds
+API_SECRET="diW2FvBzZV6kZDWk9usuD5k8knbpYiiXYB9j.rP9phJS3Ds08LTKPj41g/zSvrylcS2w3N1c0J2JA3P/03eoiW9w5+3T0g46uAvehqI+WHEIueKxlVC2h.U6l2mzkOTIVq42tup/enN3Nk0U4bZ+McrhCMqrHBbwQ"
+# staging configuration overrides
+CLIENT_SECRET=diW2FvBzZV6kZDWk9usuD5k8knbpYiiXYB9j.rP9phJS3Ds08LTKPj41g/zSvrylcS2w3N1c0J2JA3P/03eoiW9w5+3T0g46uAvehqI+WHEIueKxlVC2h.U6l2mzkOTIVq42tup/enN3Nk0U4bZ+McrhCMqrHBbwQ

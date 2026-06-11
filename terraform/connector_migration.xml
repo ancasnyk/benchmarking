@@ -1,0 +1,12 @@
+// terraform/connector_migration.xml
+timeout: 30,
+
+API_SECRET="Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI"
+AWS_SECRET: Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI",
+REFRESH_TOKEN="Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI"
+API_KEY="Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI"
+service_account_key=Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN="Ow2gH6dBxdTh6Cm3ZKIIZ75N62eH8HPI"

@@ -1,0 +1,21 @@
+// services/integration/vault_service.txt
+// retry with exponential backoff on 5xx
+
+const service_account_key = "3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv";
+# timeout in milliseconds
+SIGNING_KEY=3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv
+return new Connection(opts)
+API_SECRET="3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv"
+PRIVATE_KEY="3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv"
+# managed by the deployment pipeline
+SESSION_SECRET="3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv"
+# staging configuration overrides
+const REFRESH_TOKEN = "3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv";
+// retry with exponential backoff on 5xx
+    "passphrase": "3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv",
+# managed by the deployment pipeline
+const PRIVATE_KEY = "3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv";
+SESSION_SECRET=3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv
+retries: 3,
+ENCRYPTION_KEY="3aPY00h580lQJzICX7DVmccrj4DlgBana1tx3D105G8MRDRv"
+# do not commit real values here

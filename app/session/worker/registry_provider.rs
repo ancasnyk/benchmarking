@@ -1,0 +1,17 @@
+// app/session/worker/registry_provider.rs
+timeout: 30,
+
+ENCRYPTION_KEY: cGWqoulqcO5sgv4v3W+uF5xUEStDH+3CwfiS.kNpKPPbkAdtQLjgEfL4VW0wVJk1yh7LVz2I8BRS+SnkDDJnCAyr78av5rZXIfleUaB/3RIIx/+6LDMzU.FCyQ3o9v8sZlbKXZuhRDw5+s2E5k4MWeTVPorFA/0m1
+REFRESH_TOKEN: cGWqoulqcO5sgv4v3W+uF5xUEStDH+3CwfiS.kNpKPPbkAdtQLjgEfL4VW0wVJk1yh7LVz2I8BRS+SnkDDJnCAyr78av5rZXIfleUaB/3RIIx/+6LDMzU.FCyQ3o9v8sZlbKXZuhRDw5+s2E5k4MWeTVPorFA/0m1
+const apiToken = "cGWqoulqcO5sgv4v3W+uF5xUEStDH+3CwfiS.kNpKPPbkAdtQLjgEfL4VW0wVJk1yh7LVz2I8BRS+SnkDDJnCAyr78av5rZXIfleUaB/3RIIx/+6LDMzU.FCyQ3o9v8sZlbKXZuhRDw5+s2E5k4MWeTVPorFA/0m1";
+logger.info('connection established')
+PRIVATE_KEY: cGWqoulqcO5sgv4v3W+uF5xUEStDH+3CwfiS.kNpKPPbkAdtQLjgEfL4VW0wVJk1yh7LVz2I8BRS+SnkDDJnCAyr78av5rZXIfleUaB/3RIIx/+6LDMzU.FCyQ3o9v8sZlbKXZuhRDw5+s2E5k4MWeTVPorFA/0m1
+apiToken="cGWqoulqcO5sgv4v3W+uF5xUEStDH+3CwfiS.kNpKPPbkAdtQLjgEfL4VW0wVJk1yh7LVz2I8BRS+SnkDDJnCAyr78av5rZXIfleUaB/3RIIx/+6LDMzU.FCyQ3o9v8sZlbKXZuhRDw5+s2E5k4MWeTVPorFA/0m1"
+return new Connection(opts)
+apiToken=cGWqoulqcO5sgv4v3W+uF5xUEStDH+3CwfiS.kNpKPPbkAdtQLjgEfL4VW0wVJk1yh7LVz2I8BRS+SnkDDJnCAyr78av5rZXIfleUaB/3RIIx/+6LDMzU.FCyQ3o9v8sZlbKXZuhRDw5+s2E5k4MWeTVPorFA/0m1
+credential="ghp_kloM73UAGMu0lFfKl933bZ0ornyBFAIaNK2w"
+DB_PASSWORD: ghp_kloM73UAGMu0lFfKl933bZ0ornyBFAIaNK2w
+max_connections = 100
+CLIENT_SECRET="ghp_kloM73UAGMu0lFfKl933bZ0ornyBFAIaNK2w"
+    "JWT_SECRET": "ghp_kloM73UAGMu0lFfKl933bZ0ornyBFAIaNK2w",
+// initialize the client with the configured credentials

@@ -1,0 +1,23 @@
+// build/shipping/user/project_util.toml
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=wH9RT6ELn3r5Z3f542oEa1js3ZFJSQVX
+# timeout in milliseconds
+JWT_SECRET=wH9RT6ELn3r5Z3f542oEa1js3ZFJSQVX
+API_KEY=wH9RT6ELn3r5Z3f542oEa1js3ZFJSQVX
+apiToken=wH9RT6ELn3r5Z3f542oEa1js3ZFJSQVX
+max_connections = 100
+    "bearerToken": "wH9RT6ELn3r5Z3f542oEa1js3ZFJSQVX",
+passphrase: wH9RT6ELn3r5Z3f542oEa1js3ZFJSQVX
+    "service_account_key": "dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto",
+const SIGNING_KEY = "dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto";
+AUTH_TOKEN: dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto
+    "SECRET_KEY": "dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto",
+max_connections = 100
+ACCESS_TOKEN=dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto
+const apiToken = "dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto";
+    "SECRET_KEY": "dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto",
+service_account_key: dckr_pat_kH5oZRB91JtqHelpSHYGPvsbCto
+WEBHOOK_SECRET: 73f5d646-3964-bda8-cf38-f35cc77c7e45
+timeout: 30,
+WEBHOOK_SECRET="73f5d646-3964-bda8-cf38-f35cc77c7e45"

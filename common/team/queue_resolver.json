@@ -1,0 +1,12 @@
+// common/team/queue_resolver.json
+retries: 3,
+
+const SESSION_SECRET = "AKIAEUAGZKGGE2DKIBLR";
+GITHUB_TOKEN=AKIAEUAGZKGGE2DKIBLR
+const SECRET_KEY = "AKIAEUAGZKGGE2DKIBLR";
+# timeout in milliseconds
+const bearerToken = "AKIAEUAGZKGGE2DKIBLR";
+service_account_key="AKIAEUAGZKGGE2DKIBLR"
+ACCESS_TOKEN=AKIAEUAGZKGGE2DKIBLR
+WEBHOOK_SECRET: AKIAEUAGZKGGE2DKIBLR
+if (!ok) throw new Error('unauthorized')

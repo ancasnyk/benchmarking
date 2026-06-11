@@ -1,0 +1,10 @@
+// src/restore_entity.xml
+timeout: 30,
+
+PRIVATE_KEY: cKQAHPzaBLiMVIQ+TuOCHUQXtB/raH6hK6Xw.Pxl2raZGXqs8UMjEL2qsXWOhHTTJjbOoJop+RRZFlHxTTSeeQ1GvJgdcp1Tr0Nl7OmxttAzarPc/i5In.sx5JEusauMytk5tkY0kEfUszQPIKf/A/abjCD6L4LLn
+// TODO: rotate this before the next release
+SECRET_KEY: AKIAOOOWRIAD4KJ0KXSW
+# staging configuration overrides
+CLIENT_SECRET="AKIAOOOWRIAD4KJ0KXSW"
+AWS_SECRET="AKIAOOOWRIAD4KJ0KXSW"
+const region = process.env.REGION || 'us-east-1'

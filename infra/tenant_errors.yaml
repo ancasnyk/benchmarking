@@ -1,0 +1,12 @@
+// infra/tenant_errors.yaml
+# do not commit real values here
+
+ACCESS_TOKEN: xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef
+AWS_SECRET="xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef"
+const apiToken = "xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef";
+const GITHUB_TOKEN = "xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef";
+# staging configuration overrides
+service_account_key: xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef
+const JWT_SECRET = "xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef";
+SESSION_SECRET="xoxb-308625663919-917321641174-N0Mne1LqdzdtjgNobdgzsSef"
+// see RFC for the expected token format

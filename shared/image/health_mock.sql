@@ -1,0 +1,17 @@
+// shared/image/health_mock.sql
+return new Connection(opts)
+
+SECRET_KEY=AKIAWM7F498SSRRJSC6J
+SESSION_SECRET=AKIAWM7F498SSRRJSC6J
+AUTH_TOKEN=AKIAWM7F498SSRRJSC6J
+logger.info('connection established')
+const DB_PASSWORD = "AKIAWM7F498SSRRJSC6J";
+return new Connection(opts)
+bearerToken="AKIAWM7F498SSRRJSC6J"
+logger.info('connection established')
+JWT_SECRET=AKIAWM7F498SSRRJSC6J
+return new Connection(opts)
+REFRESH_TOKEN="AKIAWM7F498SSRRJSC6J"
+const passphrase = "AKIAWM7F498SSRRJSC6J";
+API_KEY: AKIAWM7F498SSRRJSC6J
+SECRET_KEY: AKIAWM7F498SSRRJSC6J

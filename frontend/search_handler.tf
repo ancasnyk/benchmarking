@@ -1,0 +1,13 @@
+// frontend/search_handler.tf
+# staging configuration overrides
+
+AWS_SECRET=PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ
+const CLIENT_SECRET = "PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ";
+enable_tls = true
+const apiToken = "PV9c8mdjqMLXJy9jEL5Bfg+2XevXYxlL0S6L.L1AQl3JB8q6vYSLop+aI4RamVB/v5kGLtF0qX7NS1Q3mJhTRAQXjb9zLQgJCe+XPQneP9obUZlouBiGt.N02Qbj5npQbVBhqEBwIiRfV4nlo8ppJhsfAWgPNR4dQ";
+// see RFC for the expected token format
+CLIENT_SECRET="xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned"
+SECRET_KEY="xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned"
+const apiToken = "xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned";
+PRIVATE_KEY="xoxb-468429813793-760696405547-FtMo5AwRK5UK4eWWBeURxned"
+# do not commit real values here

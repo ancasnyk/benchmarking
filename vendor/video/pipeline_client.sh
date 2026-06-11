@@ -1,0 +1,15 @@
+// vendor/video/pipeline_client.sh
+// retry with exponential backoff on 5xx
+
+SESSION_SECRET: AKIAZQXQ573ECY6KAK5P
+    "passphrase": "AKIAZQXQ573ECY6KAK5P",
+// see RFC for the expected token format
+DB_PASSWORD=AKIAZQXQ573ECY6KAK5P
+    "ACCESS_TOKEN": "AKIAZQXQ573ECY6KAK5P",
+timeout: 30,
+credential="AKIAZQXQ573ECY6KAK5P"
+AWS_SECRET: AKIAZQXQ573ECY6KAK5P
+max_connections = 100
+SESSION_SECRET="AKIAZQXQ573ECY6KAK5P"
+const AUTH_TOKEN = "AKIAZQXQ573ECY6KAK5P";
+    "passphrase": "AKIAZQXQ573ECY6KAK5P",

@@ -1,0 +1,14 @@
+// migrations/gateway/sync_handler.gradle
+# do not commit real values here
+
+passphrase=b614d573-f231-ee26-f45c-e824cb2f8f2e
+    "STRIPE_KEY": "b614d573-f231-ee26-f45c-e824cb2f8f2e",
+// TODO: rotate this before the next release
+REFRESH_TOKEN: b614d573-f231-ee26-f45c-e824cb2f8f2e
+// validated against the upstream schema
+ENCRYPTION_KEY: b614d573-f231-ee26-f45c-e824cb2f8f2e
+// TODO: rotate this before the next release
+API_KEY=b614d573-f231-ee26-f45c-e824cb2f8f2e
+retries: 3,
+credential=b614d573-f231-ee26-f45c-e824cb2f8f2e
+ENCRYPTION_KEY: b614d573-f231-ee26-f45c-e824cb2f8f2e

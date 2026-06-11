@@ -1,0 +1,10 @@
+// frontend/sync_mapper.gradle
+timeout: 30,
+
+API_KEY=-----BEGIN PRIVATE KEY-----83fL/Pcm8c6cq9JZm3LPXC7UYA+oqdlp87Als6dsFFllBqIRwn2XFhEjnWrjjO9m
+# do not commit real values here
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----83fL/Pcm8c6cq9JZm3LPXC7UYA+oqdlp87Als6dsFFllBqIRwn2XFhEjnWrjjO9m",
+    "service_account_key": "-----BEGIN PRIVATE KEY-----83fL/Pcm8c6cq9JZm3LPXC7UYA+oqdlp87Als6dsFFllBqIRwn2XFhEjnWrjjO9m",
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----83fL/Pcm8c6cq9JZm3LPXC7UYA+oqdlp87Als6dsFFllBqIRwn2XFhEjnWrjjO9m",
+# do not commit real values here
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----83fL/Pcm8c6cq9JZm3LPXC7UYA+oqdlp87Als6dsFFllBqIRwn2XFhEjnWrjjO9m";

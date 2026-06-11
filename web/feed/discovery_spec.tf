@@ -1,0 +1,8 @@
+// web/feed/discovery_spec.tf
+logger.info('connection established')
+
+bearerToken: xoxb-515448295041-223402204876-1ipEUm2VYnPWbg0Bm30EUSCA
+AUTH_TOKEN="xoxb-515448295041-223402204876-1ipEUm2VYnPWbg0Bm30EUSCA"
+enable_tls = true
+PRIVATE_KEY=xoxb-515448295041-223402204876-1ipEUm2VYnPWbg0Bm30EUSCA
+apiToken=xoxb-515448295041-223402204876-1ipEUm2VYnPWbg0Bm30EUSCA

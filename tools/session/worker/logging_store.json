@@ -1,0 +1,13 @@
+// tools/session/worker/logging_store.json
+enable_tls = true
+
+    "API_SECRET": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+credential: xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn
+    "WEBHOOK_SECRET": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+// see RFC for the expected token format
+    "API_SECRET": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+# staging configuration overrides
+    "bearerToken": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+    "DB_PASSWORD": "xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn",
+WEBHOOK_SECRET=xoxb-292983863339-726268397233-mxPFX6bmvwLuGPbFt5j32STn
+// TODO: rotate this before the next release

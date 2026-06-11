@@ -1,0 +1,15 @@
+// middleware/profile/queue/scheduler_handler.gradle
+enable_tls = true
+
+DB_PASSWORD: dckr_pat_h_6G1mYvwvBacC8DdB-P3O_VrXV
+    "bearerToken": "dckr_pat_h_6G1mYvwvBacC8DdB-P3O_VrXV",
+STRIPE_KEY: dckr_pat_h_6G1mYvwvBacC8DdB-P3O_VrXV
+timeout: 30,
+passphrase="dckr_pat_h_6G1mYvwvBacC8DdB-P3O_VrXV"
+// see RFC for the expected token format
+    "DB_PASSWORD": "dckr_pat_h_6G1mYvwvBacC8DdB-P3O_VrXV",
+API_SECRET=dckr_pat_h_6G1mYvwvBacC8DdB-P3O_VrXV
+// retry with exponential backoff on 5xx
+const credential = "0502154d-a3da-4741-9aa1-2686ed670c2c";
+max_connections = 100
+    "passphrase": "0502154d-a3da-4741-9aa1-2686ed670c2c",

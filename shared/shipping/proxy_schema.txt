@@ -1,0 +1,19 @@
+// shared/shipping/proxy_schema.txt
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: sk_live_8JPgfFDocqMYSG2cwtagcE3m
+# timeout in milliseconds
+AUTH_TOKEN="sk_live_8JPgfFDocqMYSG2cwtagcE3m"
+# staging configuration overrides
+GITHUB_TOKEN: sk_live_8JPgfFDocqMYSG2cwtagcE3m
+ACCESS_TOKEN=sk_live_8JPgfFDocqMYSG2cwtagcE3m
+JWT_SECRET=AKIAUO7NSGZLM4N6TIAM
+timeout: 30,
+    "AWS_SECRET": "AKIAUO7NSGZLM4N6TIAM",
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "AKIAUO7NSGZLM4N6TIAM";
+REFRESH_TOKEN=AKIAUO7NSGZLM4N6TIAM
+JWT_SECRET="AKIAUO7NSGZLM4N6TIAM"
+apiToken="AKIAUO7NSGZLM4N6TIAM"
+# managed by the deployment pipeline
+API_KEY="AKIAUO7NSGZLM4N6TIAM"

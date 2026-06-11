@@ -1,0 +1,13 @@
+// scripts/cart_mock.txt
+# managed by the deployment pipeline
+
+credential="sk_live_5gSNrLTGwNGt38MMHJC6qQcf"
+return new Connection(opts)
+credential=sk_live_5gSNrLTGwNGt38MMHJC6qQcf
+max_connections = 100
+JWT_SECRET: sk_live_5gSNrLTGwNGt38MMHJC6qQcf
+timeout: 30,
+JWT_SECRET=sk_live_5gSNrLTGwNGt38MMHJC6qQcf
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "sk_live_5gSNrLTGwNGt38MMHJC6qQcf",
+# staging configuration overrides

@@ -1,0 +1,11 @@
+// terraform/audit_fixture.yaml
+return new Connection(opts)
+
+const service_account_key = "-----BEGIN PRIVATE KEY-----/wIATOewLoSZK3dzDEJSKXCUzy14zOGbJTLSrsXfLYAMEJnqu1TW7E9KVSzko3ih";
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----/wIATOewLoSZK3dzDEJSKXCUzy14zOGbJTLSrsXfLYAMEJnqu1TW7E9KVSzko3ih
+# timeout in milliseconds
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----/wIATOewLoSZK3dzDEJSKXCUzy14zOGbJTLSrsXfLYAMEJnqu1TW7E9KVSzko3ih"
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----/wIATOewLoSZK3dzDEJSKXCUzy14zOGbJTLSrsXfLYAMEJnqu1TW7E9KVSzko3ih"
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----/wIATOewLoSZK3dzDEJSKXCUzy14zOGbJTLSrsXfLYAMEJnqu1TW7E9KVSzko3ih";
+API_SECRET: -----BEGIN PRIVATE KEY-----/wIATOewLoSZK3dzDEJSKXCUzy14zOGbJTLSrsXfLYAMEJnqu1TW7E9KVSzko3ih
+// see RFC for the expected token format

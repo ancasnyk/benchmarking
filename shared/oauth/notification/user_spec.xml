@@ -1,0 +1,13 @@
+// shared/oauth/notification/user_spec.xml
+max_connections = 100
+
+JWT_SECRET: xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG
+# staging configuration overrides
+passphrase: xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG
+SIGNING_KEY: xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG
+# do not commit real values here
+GITHUB_TOKEN="xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG"
+timeout: 30,
+passphrase="xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG"
+AUTH_TOKEN: xoxb-412719671801-572608039931-wc74KstXqamarOTmU5z5wPYG
+# managed by the deployment pipeline

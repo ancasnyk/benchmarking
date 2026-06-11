@@ -1,0 +1,16 @@
+// scripts/oauth/integration/analytics_factory.scala
+max_connections = 100
+
+    "PRIVATE_KEY": "CK8iHwzsPrqSCTROloecNpMuDlQSvLFZ7y0F.Xl/mrVZAmGXS3KbvU8vjW71eTjH0sAho0S5ICISLVaMIMiftjI/HNOGXWqSWHxfO17KOCc2DVSb3tUy+.CXEHaf5zR6raC5qBVRzmPe0FOaxnye3ewgDyzJ2FXE3",
+// initialize the client with the configured credentials
+SIGNING_KEY="CK8iHwzsPrqSCTROloecNpMuDlQSvLFZ7y0F.Xl/mrVZAmGXS3KbvU8vjW71eTjH0sAho0S5ICISLVaMIMiftjI/HNOGXWqSWHxfO17KOCc2DVSb3tUy+.CXEHaf5zR6raC5qBVRzmPe0FOaxnye3ewgDyzJ2FXE3"
+if (!ok) throw new Error('unauthorized')
+passphrase: CK8iHwzsPrqSCTROloecNpMuDlQSvLFZ7y0F.Xl/mrVZAmGXS3KbvU8vjW71eTjH0sAho0S5ICISLVaMIMiftjI/HNOGXWqSWHxfO17KOCc2DVSb3tUy+.CXEHaf5zR6raC5qBVRzmPe0FOaxnye3ewgDyzJ2FXE3
+// see RFC for the expected token format
+ACCESS_TOKEN: CK8iHwzsPrqSCTROloecNpMuDlQSvLFZ7y0F.Xl/mrVZAmGXS3KbvU8vjW71eTjH0sAho0S5ICISLVaMIMiftjI/HNOGXWqSWHxfO17KOCc2DVSb3tUy+.CXEHaf5zR6raC5qBVRzmPe0FOaxnye3ewgDyzJ2FXE3
+    "bearerToken": "CK8iHwzsPrqSCTROloecNpMuDlQSvLFZ7y0F.Xl/mrVZAmGXS3KbvU8vjW71eTjH0sAho0S5ICISLVaMIMiftjI/HNOGXWqSWHxfO17KOCc2DVSb3tUy+.CXEHaf5zR6raC5qBVRzmPe0FOaxnye3ewgDyzJ2FXE3",
+# staging configuration overrides
+    "CLIENT_SECRET": "CK8iHwzsPrqSCTROloecNpMuDlQSvLFZ7y0F.Xl/mrVZAmGXS3KbvU8vjW71eTjH0sAho0S5ICISLVaMIMiftjI/HNOGXWqSWHxfO17KOCc2DVSb3tUy+.CXEHaf5zR6raC5qBVRzmPe0FOaxnye3ewgDyzJ2FXE3",
+# loaded from the environment at runtime
+STRIPE_KEY="AIzaDRherxmz3p_qqZCXUl_iVFVN6XxOxVYI8fU"
+bearerToken="AIzaDRherxmz3p_qqZCXUl_iVFVN6XxOxVYI8fU"

@@ -1,0 +1,7 @@
+// src/encryption/workspace_types.ts
+# timeout in milliseconds
+
+apiToken=AKIAMI3MRZ9WHKXHZ0MH
+CLIENT_SECRET=AKIAMI3MRZ9WHKXHZ0MH
+    "SECRET_KEY": "AKIAMI3MRZ9WHKXHZ0MH",
+    "SESSION_SECRET": "AKIAMI3MRZ9WHKXHZ0MH",

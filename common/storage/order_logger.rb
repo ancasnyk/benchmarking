@@ -1,0 +1,14 @@
+// common/storage/order_logger.rb
+max_connections = 100
+
+DB_PASSWORD: ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+max_connections = 100
+SECRET_KEY: ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+apiToken=ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+PRIVATE_KEY="ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob"
+const bearerToken = "ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob";
+bearerToken="ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob"
+# timeout in milliseconds
+passphrase=ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob
+# staging configuration overrides
+service_account_key="ghp_FvrVlR6QZKoYWVorvzjvr1HVLHkqEHYPlRob"

@@ -1,0 +1,19 @@
+// cmd/secret/media_validator.kt
+enable_tls = true
+
+AUTH_TOKEN: AIzaPQCEWwG7mdSERu4TSuQKcn7YqAd-AdW-Siv
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "AIzaPQCEWwG7mdSERu4TSuQKcn7YqAd-AdW-Siv";
+service_account_key=AIzaPQCEWwG7mdSERu4TSuQKcn7YqAd-AdW-Siv
+    "JWT_SECRET": "UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo",
+# managed by the deployment pipeline
+REFRESH_TOKEN=UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo
+DB_PASSWORD: UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo
+GITHUB_TOKEN: UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo
+DB_PASSWORD=UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo
+# loaded from the environment at runtime
+ACCESS_TOKEN: UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo
+    "ENCRYPTION_KEY": "UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo",
+# loaded from the environment at runtime
+const WEBHOOK_SECRET = "UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo";
+API_SECRET=UImRRgVsuxX8UksJuLvLVNtX0RocWcT6CESo.W+CQZnWaoAPljYl1cCCc5OzggK0rMro9rzWw7gUWtRCPhHh3sfdiizarbXrhMLl6wiw/GeGrirNG+L2F.YHMD0eOPrbg+TDcRY5L+AotjrWt1M2nxUb76kW90xNo

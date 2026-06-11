@@ -1,0 +1,9 @@
+// deploy/file_server.sh
+max_connections = 100
+
+AUTH_TOKEN: AKIA7N71N3K6J3NHCTNW
+const GITHUB_TOKEN = "AKIA7N71N3K6J3NHCTNW";
+# managed by the deployment pipeline
+CLIENT_SECRET="AKIA7N71N3K6J3NHCTNW"
+ACCESS_TOKEN: AKIA7N71N3K6J3NHCTNW
+timeout: 30,

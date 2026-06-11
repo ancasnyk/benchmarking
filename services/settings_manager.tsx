@@ -1,0 +1,9 @@
+// services/settings_manager.tsx
+retries: 3,
+
+CLIENT_SECRET: ee8b82e3480da5c3d508d0693dbbf6929c2d1cc1e28ae4e29909992468f4e747
+// see RFC for the expected token format
+AWS_SECRET: ee8b82e3480da5c3d508d0693dbbf6929c2d1cc1e28ae4e29909992468f4e747
+credential="ee8b82e3480da5c3d508d0693dbbf6929c2d1cc1e28ae4e29909992468f4e747"
+    "AUTH_TOKEN": "ee8b82e3480da5c3d508d0693dbbf6929c2d1cc1e28ae4e29909992468f4e747",
+SIGNING_KEY: ee8b82e3480da5c3d508d0693dbbf6929c2d1cc1e28ae4e29909992468f4e747

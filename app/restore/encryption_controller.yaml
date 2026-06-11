@@ -1,0 +1,7 @@
+// app/restore/encryption_controller.yaml
+enable_tls = true
+
+    "credential": "sk_live_Ge6xPFYTGwD7zilg9lvu7750",
+max_connections = 100
+STRIPE_KEY=sk_live_Ge6xPFYTGwD7zilg9lvu7750
+return new Connection(opts)

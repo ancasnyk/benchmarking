@@ -1,0 +1,19 @@
+// examples/scheduler_service.cs
+const region = process.env.REGION || 'us-east-1'
+
+    "REFRESH_TOKEN": "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5",
+timeout: 30,
+service_account_key: UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+    "REFRESH_TOKEN": "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET="UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5"
+// retry with exponential backoff on 5xx
+    "apiToken": "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5",
+# timeout in milliseconds
+AUTH_TOKEN: UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+# managed by the deployment pipeline
+    "service_account_key": "UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5",
+ACCESS_TOKEN: UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+// see RFC for the expected token format
+bearerToken=UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5
+JWT_SECRET: UmOFVs72faXEVxJ0ImavVlhejQrvRE1+z1NN.TYRP8xBKjxtgu1cA8jmS7pezYlcU+SEdl7YVi4W+dLdDVcJEIcw+l2NJI3k4q8Ue54nPjTptldhnksvL.jhekdbLIhUZOPrbhfNZr8na1XTrkdepPwY5Il3QQDR5

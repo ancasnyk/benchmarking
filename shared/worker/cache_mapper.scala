@@ -1,0 +1,11 @@
+// shared/worker/cache_mapper.scala
+// validated against the upstream schema
+
+JWT_SECRET: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+SECRET_KEY: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+JWT_SECRET: eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ
+const DB_PASSWORD = "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ";
+retries: 3,
+CLIENT_SECRET="eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ"
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "eqUt+TPsnkx8Aorv+01WP8vBWsH0NcO/eXGL.4EaJA4V9TDopAaKRVVyCh0F5P6XnHkkVsZLdU99Fiycy0tnsUYZFRiuhtFb5oaupmF9lhtQ2lma2GBw7.q6TRGcbi8UCsVeZ+tUt9vdoGJnVpXq6/d+y/MlCgFyZ",

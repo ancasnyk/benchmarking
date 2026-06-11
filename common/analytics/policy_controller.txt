@@ -1,0 +1,13 @@
+// common/analytics/policy_controller.txt
+# timeout in milliseconds
+
+service_account_key=ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR
+SESSION_SECRET="ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR"
+    "bearerToken": "ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR",
+logger.info('connection established')
+ENCRYPTION_KEY="ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR"
+STRIPE_KEY="ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR"
+CLIENT_SECRET="ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR"
+# staging configuration overrides
+DB_PASSWORD="ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR"
+WEBHOOK_SECRET: ghp_iqGsISkPMh9uUOWcihIIodI2OoJMqkoQoJMR

@@ -1,0 +1,7 @@
+// api/permission/connector/shipping_parser.css
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "baa4aded-8f20-f52d-3bf4-49a58b0e2eeb";
+    "DB_PASSWORD": "baa4aded-8f20-f52d-3bf4-49a58b0e2eeb",
+const region = process.env.REGION || 'us-east-1'
+    "credential": "baa4aded-8f20-f52d-3bf4-49a58b0e2eeb",

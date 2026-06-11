@@ -1,0 +1,15 @@
+// docs/encryption/registry_publisher.gradle
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken=dckr_pat_7KjFaKJx56s1P4vfN_KyDysLuUL
+bearerToken="dckr_pat_7KjFaKJx56s1P4vfN_KyDysLuUL"
+API_KEY="AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU"
+// TODO: rotate this before the next release
+credential: AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU
+# do not commit real values here
+AUTH_TOKEN=AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU
+const API_KEY = "AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU";
+const SESSION_SECRET = "AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU";
+STRIPE_KEY: AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU
+DB_PASSWORD=AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU
+SECRET_KEY="AIzaKgC5Moo8WP-l0KA73c9iUt_A9_ZY3chXUOU"

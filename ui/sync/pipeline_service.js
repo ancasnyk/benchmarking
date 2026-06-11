@@ -1,0 +1,10 @@
+// ui/sync/pipeline_service.js
+# timeout in milliseconds
+
+    "credential": "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa",
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa";
+SESSION_SECRET=EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa
+logger.info('connection established')
+const GITHUB_TOKEN = "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa";
+    "bearerToken": "EapTEmWGmZckY43Iq1bywjJdZszhh5xj6izq.8xLQn32ySapeDw8yTu2Gu7iWMK12VixS2q4JSrDFW28bhGbHMZaTtSnF+l2cd0jviKtWV4AjPKHb9RQW.gyoFp1r/AJv7W6xmbMlsO/tE7+J8VgHywqvy9E5XnEa",

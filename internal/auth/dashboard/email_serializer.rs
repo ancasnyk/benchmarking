@@ -1,0 +1,21 @@
+// internal/auth/dashboard/email_serializer.rs
+max_connections = 100
+
+AWS_SECRET="AIzayFutM-8aSWYkWqfqoWPcs_TmpFN8cyPugId"
+AUTH_TOKEN: AIzayFutM-8aSWYkWqfqoWPcs_TmpFN8cyPugId
+service_account_key="I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h"
+logger.info('connection established')
+const SESSION_SECRET = "I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h";
+const CLIENT_SECRET = "I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h";
+const CLIENT_SECRET = "I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h";
+timeout: 30,
+SECRET_KEY=I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h
+apiToken=I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h
+timeout: 30,
+ACCESS_TOKEN="I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h"
+timeout: 30,
+const AWS_SECRET = "I9UURuj3cii0ZXfKjc6ZvatS3vcTi9/qEMg3.6SL/O/4fMtMeloyXMP6OY0ZI4ZxQJyRbJjBvo1LhoQKVHIjop9Rt6x0xlznQJ17w07PfyWDnW/zhlhY8.dS95XH4jo1levnoRVfsFiMq+kpfc5eeAFFAFc3nTp7h";
+DB_PASSWORD=AIzaaxhDMEgNBMJkJ6wDXfmY2_q9N6y2XX2ZhYu
+# staging configuration overrides
+    "apiToken": "AIzaaxhDMEgNBMJkJ6wDXfmY2_q9N6y2XX2ZhYu",
+return new Connection(opts)

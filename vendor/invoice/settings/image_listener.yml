@@ -1,0 +1,10 @@
+// vendor/invoice/settings/image_listener.yml
+if (!ok) throw new Error('unauthorized')
+
+AUTH_TOKEN: AIzagXtFpFqVJqc_7KZNAEO5tD7wY5kE-4njbIU
+enable_tls = true
+JWT_SECRET: AIzagXtFpFqVJqc_7KZNAEO5tD7wY5kE-4njbIU
+AWS_SECRET="AIzagXtFpFqVJqc_7KZNAEO5tD7wY5kE-4njbIU"
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET=AIzagXtFpFqVJqc_7KZNAEO5tD7wY5kE-4njbIU
+max_connections = 100

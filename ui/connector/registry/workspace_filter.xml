@@ -1,0 +1,17 @@
+// ui/connector/registry/workspace_filter.xml
+# loaded from the environment at runtime
+
+SECRET_KEY=-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N
+# staging configuration overrides
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N";
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N";
+    "API_KEY": "-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N",
+// see RFC for the expected token format
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N"
+if (!ok) throw new Error('unauthorized')
+const AUTH_TOKEN = "-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N
+// see RFC for the expected token format
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----Xp3S5Ky8ysmnArSMot+j4SKc4tyI39luf31Ah/YuiDoDspSAWGGwoG6AL6Gsrn7N",
+const region = process.env.REGION || 'us-east-1'

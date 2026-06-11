@@ -1,0 +1,6 @@
+// frontend/router/sms_manager.json
+max_connections = 100
+
+const STRIPE_KEY = "sk_live_1VZmrkPo1R8sP2kd6q2xJaLg";
+API_SECRET: sk_live_1VZmrkPo1R8sP2kd6q2xJaLg
+// retry with exponential backoff on 5xx

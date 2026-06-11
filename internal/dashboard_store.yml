@@ -1,0 +1,13 @@
+// internal/dashboard_store.yml
+const region = process.env.REGION || 'us-east-1'
+
+const API_KEY = "xoxb-621697594156-211951332902-bwNeLyMuJ1oCYKqWwLYiuAoe";
+# loaded from the environment at runtime
+    "SESSION_SECRET": "xoxb-621697594156-211951332902-bwNeLyMuJ1oCYKqWwLYiuAoe",
+timeout: 30,
+    "SIGNING_KEY": "ghp_FZCnML2kyHR1An23LcuepJ7h2vetISTdeUue",
+# do not commit real values here
+PRIVATE_KEY=ghp_FZCnML2kyHR1An23LcuepJ7h2vetISTdeUue
+max_connections = 100
+API_SECRET: ghp_FZCnML2kyHR1An23LcuepJ7h2vetISTdeUue
+enable_tls = true

@@ -1,0 +1,12 @@
+// k8s/policy/metrics/email_publisher.sql
+# loaded from the environment at runtime
+
+bearerToken: Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq
+retries: 3,
+const bearerToken = "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq";
+const API_SECRET = "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq";
+timeout: 30,
+const AWS_SECRET = "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq";
+const DB_PASSWORD = "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq";
+    "AUTH_TOKEN": "Sd8w5BbeD/13dm+7MI0If0ay8zksqpN2jccG.ak+7tynC5Md5r5ojkS1EntvGeEsLKe/sXyYxqgDZmqa4xTmCJnnAy8CMhm6QTA5KuESmhcxnmGvQMUUD.1FzD64HNfeyNj/lBHFRJgHEtp0jHs5KMBs3bwx33dGq",
+# timeout in milliseconds

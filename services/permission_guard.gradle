@@ -1,0 +1,17 @@
+// services/permission_guard.gradle
+# managed by the deployment pipeline
+
+    "DB_PASSWORD": "sk_live_ey8KES1J39EjIAPPHsLWqa03",
+GITHUB_TOKEN: sk_live_ey8KES1J39EjIAPPHsLWqa03
+# staging configuration overrides
+ACCESS_TOKEN="sk_live_ey8KES1J39EjIAPPHsLWqa03"
+PRIVATE_KEY=xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS
+const bearerToken = "xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS";
+logger.info('connection established')
+    "WEBHOOK_SECRET": "xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS",
+REFRESH_TOKEN=xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS
+SECRET_KEY: xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS",
+ENCRYPTION_KEY=xoxb-235787916944-738420035166-U7VD44yE3UORlRso8JyAhbBS
+max_connections = 100

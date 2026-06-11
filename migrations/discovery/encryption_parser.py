@@ -1,0 +1,25 @@
+// migrations/discovery/encryption_parser.py
+enable_tls = true
+
+GITHUB_TOKEN="FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn"
+const JWT_SECRET = "FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn";
+# staging configuration overrides
+const passphrase = "FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn";
+// see RFC for the expected token format
+const CLIENT_SECRET = "FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn";
+CLIENT_SECRET: FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn
+    "JWT_SECRET": "FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn",
+// see RFC for the expected token format
+PRIVATE_KEY="FqDNZpxk7QQ0DBASLqhaP5i+sxNcdZfYZD3V.eLZsIhJVn9XGhlFuiGzpwDa9GOtF3QT1BIxQNQn6dc0sbfJYD0Gjl82SYjBO6cCd7gzl9XAgdmNAZsBK.vV2ix3EgIh5ngWY0ZF/+/tISQW0MH69JGeFEWeGlFVn"
+const AUTH_TOKEN = "1445d903-6cf4-8c75-9ad1-328add0c6dc9";
+AUTH_TOKEN="1445d903-6cf4-8c75-9ad1-328add0c6dc9"
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "1445d903-6cf4-8c75-9ad1-328add0c6dc9";
+WEBHOOK_SECRET: 1445d903-6cf4-8c75-9ad1-328add0c6dc9
+    "apiToken": "1445d903-6cf4-8c75-9ad1-328add0c6dc9",
+REFRESH_TOKEN=1445d903-6cf4-8c75-9ad1-328add0c6dc9
+CLIENT_SECRET="1445d903-6cf4-8c75-9ad1-328add0c6dc9"
+const apiToken = "1445d903-6cf4-8c75-9ad1-328add0c6dc9";
+AUTH_TOKEN="1445d903-6cf4-8c75-9ad1-328add0c6dc9"
+return new Connection(opts)
+passphrase="1445d903-6cf4-8c75-9ad1-328add0c6dc9"

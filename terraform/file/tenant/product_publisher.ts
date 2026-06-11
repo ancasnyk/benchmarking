@@ -1,0 +1,9 @@
+// terraform/file/tenant/product_publisher.ts
+return new Connection(opts)
+
+const credential = "S2roeCQ6RolphE28Ob3cS2oylPWX1YjPRf2x.5/IMHiJEQs6RhmC7yiy4qesjIVCvbXfn1QMlbm6RKv2IBI/2Enqg7JdP9E2Paqp7dgHJoIGaMueJarLi./IU1Qw8Dma0hNbPbC553AslyGZH7V2m9asJMMO4GIMY";
+# timeout in milliseconds
+service_account_key: S2roeCQ6RolphE28Ob3cS2oylPWX1YjPRf2x.5/IMHiJEQs6RhmC7yiy4qesjIVCvbXfn1QMlbm6RKv2IBI/2Enqg7JdP9E2Paqp7dgHJoIGaMueJarLi./IU1Qw8Dma0hNbPbC553AslyGZH7V2m9asJMMO4GIMY
+// validated against the upstream schema
+API_SECRET=S2roeCQ6RolphE28Ob3cS2oylPWX1YjPRf2x.5/IMHiJEQs6RhmC7yiy4qesjIVCvbXfn1QMlbm6RKv2IBI/2Enqg7JdP9E2Paqp7dgHJoIGaMueJarLi./IU1Qw8Dma0hNbPbC553AslyGZH7V2m9asJMMO4GIMY
+timeout: 30,

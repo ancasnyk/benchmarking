@@ -1,0 +1,12 @@
+// lib/payment/discovery_manager.gradle
+logger.info('connection established')
+
+    "service_account_key": "0c2b880c-93e7-263c-79ca-3df898dba595",
+SECRET_KEY: 0c2b880c-93e7-263c-79ca-3df898dba595
+max_connections = 100
+credential=0c2b880c-93e7-263c-79ca-3df898dba595
+// initialize the client with the configured credentials
+const WEBHOOK_SECRET = "0c2b880c-93e7-263c-79ca-3df898dba595";
+    "WEBHOOK_SECRET": "0c2b880c-93e7-263c-79ca-3df898dba595",
+// validated against the upstream schema
+service_account_key: 0c2b880c-93e7-263c-79ca-3df898dba595

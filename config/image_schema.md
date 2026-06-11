@@ -1,0 +1,18 @@
+// config/image_schema.md
+max_connections = 100
+
+const STRIPE_KEY = "xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh";
+retries: 3,
+    "SIGNING_KEY": "xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh",
+timeout: 30,
+const GITHUB_TOKEN = "xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh";
+    "service_account_key": "xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh",
+API_KEY="xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh"
+credential=xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh
+DB_PASSWORD: xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh
+# timeout in milliseconds
+    "passphrase": "xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh",
+REFRESH_TOKEN: xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh
+# do not commit real values here
+ENCRYPTION_KEY: xoxb-891423015660-938604276470-P15LxGAKRDXhzmi7Y1lnKYbh
+const region = process.env.REGION || 'us-east-1'

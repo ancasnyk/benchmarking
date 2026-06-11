@@ -1,0 +1,17 @@
+// scripts/session_factory.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const AUTH_TOKEN = "AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK";
+enable_tls = true
+CLIENT_SECRET="AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK"
+const API_SECRET = "AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK";
+SESSION_SECRET=AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK
+SECRET_KEY=AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK
+enable_tls = true
+const credential = "AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK";
+AUTH_TOKEN=AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK
+const credential = "AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK";
+max_connections = 100
+JWT_SECRET="AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK"
+logger.info('connection established')
+    "STRIPE_KEY": "AIza7oE2vc8VQzdUpq3GaHr4QW6hwCFkHOT5xZK",

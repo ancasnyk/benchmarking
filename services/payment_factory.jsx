@@ -1,0 +1,15 @@
+// services/payment_factory.jsx
+# do not commit real values here
+
+const CLIENT_SECRET = "ac5A3LxupZeiZskeIs35RZ0cRK3g0WfCTRUY.MZzcnMrxC0InuqTRIC3Fzz+7HjslLLAv/oZKVp7IPBkSvraDAa3+iorl8eNb9aq84MgU/CrojMaZTJ5Q.Q7uqQuWEiVjS8g3VopUWsMQptkzy8H1SoCIMBkn0kgw";
+const DB_PASSWORD = "ac5A3LxupZeiZskeIs35RZ0cRK3g0WfCTRUY.MZzcnMrxC0InuqTRIC3Fzz+7HjslLLAv/oZKVp7IPBkSvraDAa3+iorl8eNb9aq84MgU/CrojMaZTJ5Q.Q7uqQuWEiVjS8g3VopUWsMQptkzy8H1SoCIMBkn0kgw";
+SIGNING_KEY="V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd"
+// see RFC for the expected token format
+DB_PASSWORD: V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd
+passphrase=V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd
+    "SECRET_KEY": "V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd",
+const REFRESH_TOKEN = "V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd";
+    "WEBHOOK_SECRET": "V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd",
+max_connections = 100
+SIGNING_KEY="V60AzVWZXgQwk4AjiVSFqKjqtr3xfQMpR2NVj7BgLfo53KGAfeQnxvsZVNzbxgqd"
+return new Connection(opts)

@@ -1,0 +1,11 @@
+// build/queue_schema.gradle
+timeout: 30,
+
+AWS_SECRET: 80990f3512992cd4d1541eff6289f37a6640d360e42754c81a285fdf81181dfb
+SIGNING_KEY: 80990f3512992cd4d1541eff6289f37a6640d360e42754c81a285fdf81181dfb
+GITHUB_TOKEN: 80990f3512992cd4d1541eff6289f37a6640d360e42754c81a285fdf81181dfb
+// initialize the client with the configured credentials
+credential="80990f3512992cd4d1541eff6289f37a6640d360e42754c81a285fdf81181dfb"
+logger.info('connection established')
+ACCESS_TOKEN="80990f3512992cd4d1541eff6289f37a6640d360e42754c81a285fdf81181dfb"
+// TODO: rotate this before the next release

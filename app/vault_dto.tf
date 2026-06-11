@@ -1,0 +1,23 @@
+// app/vault_dto.tf
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET="AKIA8AKRKQOO31XWCBTS"
+const passphrase = "AKIA8AKRKQOO31XWCBTS";
+ENCRYPTION_KEY=AKIA8AKRKQOO31XWCBTS
+GITHUB_TOKEN="AKIA8AKRKQOO31XWCBTS"
+service_account_key: AKIA8AKRKQOO31XWCBTS
+WEBHOOK_SECRET=AKIA8AKRKQOO31XWCBTS
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+SECRET_KEY=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+const WEBHOOK_SECRET = "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8";
+service_account_key: 5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+bearerToken: 5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+AUTH_TOKEN="5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8"
+timeout: 30,
+    "apiToken": "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8",
+// initialize the client with the configured credentials
+bearerToken=5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+# staging configuration overrides
+const bearerToken = "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8";
+max_connections = 100

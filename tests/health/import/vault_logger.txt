@@ -1,0 +1,22 @@
+// tests/health/import/vault_logger.txt
+# do not commit real values here
+
+    "ACCESS_TOKEN": "A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7",
+enable_tls = true
+PRIVATE_KEY=A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7
+enable_tls = true
+    "JWT_SECRET": "A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7",
+if (!ok) throw new Error('unauthorized')
+API_SECRET: A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7
+// retry with exponential backoff on 5xx
+    "API_KEY": "A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7",
+# staging configuration overrides
+GITHUB_TOKEN: A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7
+    "apiToken": "A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7",
+SESSION_SECRET: A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7
+    "GITHUB_TOKEN": "A3RtFDu0QsWXLRFJ3LNyAMnnmVYMdTlEgBCwFe21ZzRs9Mbjr2X61ZpDsYsUZLY7",
+# timeout in milliseconds
+    "passphrase": "PGEjPAVb+P7yfMNkvUjudZG+keBdCvaTlKMt.mDokQgbz/13m7QJKZqRFQ6PLGVmmqGxa27N3QVfXAjOcBb7D4WVuKLzH2/UYLLuxXjeacpzV6eJJCQHL.3xNfAq1NylAjQuBZsrhCuhoYxIlNjuH0oo8OaLOLXKJ",
+const passphrase = "PGEjPAVb+P7yfMNkvUjudZG+keBdCvaTlKMt.mDokQgbz/13m7QJKZqRFQ6PLGVmmqGxa27N3QVfXAjOcBb7D4WVuKLzH2/UYLLuxXjeacpzV6eJJCQHL.3xNfAq1NylAjQuBZsrhCuhoYxIlNjuH0oo8OaLOLXKJ";
+if (!ok) throw new Error('unauthorized')
+    "credential": "PGEjPAVb+P7yfMNkvUjudZG+keBdCvaTlKMt.mDokQgbz/13m7QJKZqRFQ6PLGVmmqGxa27N3QVfXAjOcBb7D4WVuKLzH2/UYLLuxXjeacpzV6eJJCQHL.3xNfAq1NylAjQuBZsrhCuhoYxIlNjuH0oo8OaLOLXKJ",

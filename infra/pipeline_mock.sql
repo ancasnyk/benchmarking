@@ -1,0 +1,14 @@
+// infra/pipeline_mock.sql
+# do not commit real values here
+
+const ENCRYPTION_KEY = "ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98";
+service_account_key="ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98"
+# timeout in milliseconds
+SECRET_KEY="ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98"
+credential: ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98"
+logger.info('connection established')
+service_account_key=ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98
+JWT_SECRET=ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98
+service_account_key="ac9dc4a9d597bead473df22551cc29f4279df80fbc0839fa53294ddf0685ae98"

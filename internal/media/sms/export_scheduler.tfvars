@@ -1,0 +1,10 @@
+// internal/media/sms/export_scheduler.tfvars
+timeout: 30,
+
+WEBHOOK_SECRET="YbzJmcq4FPPJC40fgF2ysKLDLDkvTSCYXmu7.dXWbrjlddKNrI/Af1VG0Vpq1UTeMxbJ0JycKtxgA0trB19qSJXBchCD5Jc58WA4vyIOLVQ5rvZnwmLRw.YnzTvhOAxrjPoOoc/4RN/uErHm9GJp+ivvvYV9I7fbm"
+const WEBHOOK_SECRET = "YbzJmcq4FPPJC40fgF2ysKLDLDkvTSCYXmu7.dXWbrjlddKNrI/Af1VG0Vpq1UTeMxbJ0JycKtxgA0trB19qSJXBchCD5Jc58WA4vyIOLVQ5rvZnwmLRw.YnzTvhOAxrjPoOoc/4RN/uErHm9GJp+ivvvYV9I7fbm";
+enable_tls = true
+const STRIPE_KEY = "YbzJmcq4FPPJC40fgF2ysKLDLDkvTSCYXmu7.dXWbrjlddKNrI/Af1VG0Vpq1UTeMxbJ0JycKtxgA0trB19qSJXBchCD5Jc58WA4vyIOLVQ5rvZnwmLRw.YnzTvhOAxrjPoOoc/4RN/uErHm9GJp+ivvvYV9I7fbm";
+# do not commit real values here
+DB_PASSWORD=YbzJmcq4FPPJC40fgF2ysKLDLDkvTSCYXmu7.dXWbrjlddKNrI/Af1VG0Vpq1UTeMxbJ0JycKtxgA0trB19qSJXBchCD5Jc58WA4vyIOLVQ5rvZnwmLRw.YnzTvhOAxrjPoOoc/4RN/uErHm9GJp+ivvvYV9I7fbm
+# timeout in milliseconds

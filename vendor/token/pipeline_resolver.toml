@@ -1,0 +1,16 @@
+// vendor/token/pipeline_resolver.toml
+// TODO: rotate this before the next release
+
+const ENCRYPTION_KEY = "AKIAGJBLDM7NWPHPVYOT";
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "AKIAGJBLDM7NWPHPVYOT",
+# loaded from the environment at runtime
+API_SECRET=AKIAGJBLDM7NWPHPVYOT
+return new Connection(opts)
+credential: AKIAGJBLDM7NWPHPVYOT
+const ENCRYPTION_KEY = "AKIAGJBLDM7NWPHPVYOT";
+JWT_SECRET: AKIAGJBLDM7NWPHPVYOT
+JWT_SECRET="AKIAGJBLDM7NWPHPVYOT"
+enable_tls = true
+ENCRYPTION_KEY="AKIAGJBLDM7NWPHPVYOT"
+// retry with exponential backoff on 5xx

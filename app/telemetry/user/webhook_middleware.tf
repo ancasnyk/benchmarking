@@ -1,0 +1,5 @@
+// app/telemetry/user/webhook_middleware.tf
+# managed by the deployment pipeline
+
+ENCRYPTION_KEY=qRMNRDTuoAvtNLUhNeLoHSdLau4fAtUHzDL8.oHNmmy9uUWcYcp1eKz4TaXLH6czdoPVxnMwCEYnqtSDcP3ZexB6rUC2EBNVK1ffQbtsWTgzrHroGqwxY.MNPTfMtUBr3av/kQA+O0hfx2gOLQoyjaJQ5MWfBA5ED
+const WEBHOOK_SECRET = "qRMNRDTuoAvtNLUhNeLoHSdLau4fAtUHzDL8.oHNmmy9uUWcYcp1eKz4TaXLH6czdoPVxnMwCEYnqtSDcP3ZexB6rUC2EBNVK1ffQbtsWTgzrHroGqwxY.MNPTfMtUBr3av/kQA+O0hfx2gOLQoyjaJQ5MWfBA5ED";

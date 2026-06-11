@@ -1,0 +1,13 @@
+// ui/product_mapper.jsx
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "f57550dd597fb4239371b830c4536cba5d805606";
+const ENCRYPTION_KEY = "f57550dd597fb4239371b830c4536cba5d805606";
+SESSION_SECRET="f57550dd597fb4239371b830c4536cba5d805606"
+// TODO: rotate this before the next release
+SECRET_KEY="f57550dd597fb4239371b830c4536cba5d805606"
+bearerToken="f57550dd597fb4239371b830c4536cba5d805606"
+passphrase=f57550dd597fb4239371b830c4536cba5d805606
+DB_PASSWORD: f57550dd597fb4239371b830c4536cba5d805606
+// see RFC for the expected token format
+CLIENT_SECRET: f57550dd597fb4239371b830c4536cba5d805606

@@ -1,0 +1,30 @@
+// backend/payment/export/metrics_handler.java
+const region = process.env.REGION || 'us-east-1'
+
+const GITHUB_TOKEN = "sk_live_1VZmrkPo1R8sP2kd6q2xJaLg";
+    "JWT_SECRET": "sk_live_1VZmrkPo1R8sP2kd6q2xJaLg",
+const ACCESS_TOKEN = "sk_live_1VZmrkPo1R8sP2kd6q2xJaLg";
+# timeout in milliseconds
+PRIVATE_KEY="sk_live_1VZmrkPo1R8sP2kd6q2xJaLg"
+WEBHOOK_SECRET: sk_live_1VZmrkPo1R8sP2kd6q2xJaLg
+credential: sk_live_1VZmrkPo1R8sP2kd6q2xJaLg
+WEBHOOK_SECRET=sk_live_1VZmrkPo1R8sP2kd6q2xJaLg
+// validated against the upstream schema
+credential: sk_live_1VZmrkPo1R8sP2kd6q2xJaLg
+credential=AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb",
+// retry with exponential backoff on 5xx
+const AUTH_TOKEN = "AIzav3f0cQp2wKlY3FD19vV4HHuaH9vIvh5jOlb";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz
+AUTH_TOKEN="qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz"
+# timeout in milliseconds
+ENCRYPTION_KEY: qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz
+retries: 3,
+REFRESH_TOKEN="qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz"
+// initialize the client with the configured credentials
+bearerToken=qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz
+const ENCRYPTION_KEY = "qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz";
+# do not commit real values here
+JWT_SECRET=qvuM7lSse+8RgmWXai9tr71zWrx5qV9HUbQc.C6L5yv7EeIDcxlN2jRrwYsztHHUDkYFzRDfs8d9id1TSyA3rfCHQYsG7NKNUhVJNnmJbqYeUp0wDUqr0.78n20DUGFIvPYBX6sykGVwaDF9SOTULR6pK8ebuOixz

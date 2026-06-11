@@ -1,0 +1,8 @@
+// middleware/tracing_spec.tf
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY="aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh"
+JWT_SECRET=aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh
+    "SIGNING_KEY": "aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh",
+credential: aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh
+bearerToken: aviBlzfTcWmALbsFS1hWTgqyUelhX5+m0ypI.v5sHL/QHxEV5kBXVi9a3nfL23beQfxN4xl9tl0fjpqdpHmFBs3KCGwVwkmk/RzilRWcDAmnQWNAqtvRj.GOhr2VzrWIHXWgCwLT/BW/MWPpM5s3IFgZh9DuGyeGh

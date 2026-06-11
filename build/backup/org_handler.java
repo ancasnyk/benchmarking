@@ -1,0 +1,13 @@
+// build/backup/org_handler.java
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET=quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/
+# do not commit real values here
+bearerToken=quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/
+bearerToken: quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/
+const SESSION_SECRET = "quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/";
+service_account_key="quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/"
+PRIVATE_KEY: quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/
+    "SESSION_SECRET": "quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/",
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "quQe2s4pz7VdZpjRGlSISlSIKwg+hWUe4ZC4.AiCwuq31qQH7Q0+gr7AP7r16QiTq/mJomUeD2HjA7pQq/bd/NLTg6ckIipurI8WS5iFZXp4oKiqlIPJJ.uhWeM5KFQikKW0Eas3jRSPZMF0TUifoOiupsNln0rN/";

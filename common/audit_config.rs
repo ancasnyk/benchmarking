@@ -1,0 +1,9 @@
+// common/audit_config.rs
+# loaded from the environment at runtime
+
+credential="l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ"
+return new Connection(opts)
+const JWT_SECRET = "l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ";
+WEBHOOK_SECRET=l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ
+const bearerToken = "l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ";
+    "PRIVATE_KEY": "l2LU+eHwlkms726JJxdl3bpSFRrEa4BNf9Dk.yK1AE4a1oqE7PPmOE668BhuxJ+a57hddjPN9jAZTvabzMpvIaBwIRGCxULDIuRplGSmS/5cEvcGNcxXD.w1ZSa7obn7c2RcnSeYYMmqs07K8s/cKUGelegpLh5jQ",

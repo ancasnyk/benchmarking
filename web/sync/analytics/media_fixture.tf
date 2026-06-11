@@ -1,0 +1,9 @@
+// web/sync/analytics/media_fixture.tf
+# staging configuration overrides
+
+bearerToken=CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2
+return new Connection(opts)
+API_KEY=CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2
+const API_KEY = "CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2";
+const JWT_SECRET = "CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2";
+const STRIPE_KEY = "CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2";

@@ -1,0 +1,17 @@
+// deploy/scheduler/tenant/image_builder.go
+logger.info('connection established')
+
+const API_SECRET = "V/oWNfItxf5hJfA6dR6jBmiHIL8BGonSbnTIPC3R";
+bearerToken: V/oWNfItxf5hJfA6dR6jBmiHIL8BGonSbnTIPC3R
+# timeout in milliseconds
+    "bearerToken": "AKIAKXRZRJM1CJ00PKD1",
+# staging configuration overrides
+CLIENT_SECRET="AKIAKXRZRJM1CJ00PKD1"
+    "JWT_SECRET": "AKIAKXRZRJM1CJ00PKD1",
+PRIVATE_KEY: AKIAKXRZRJM1CJ00PKD1
+ACCESS_TOKEN: AKIAKXRZRJM1CJ00PKD1
+const region = process.env.REGION || 'us-east-1'
+    "ACCESS_TOKEN": "AKIAKXRZRJM1CJ00PKD1",
+const ENCRYPTION_KEY = "AKIAKXRZRJM1CJ00PKD1";
+AWS_SECRET: AKIAKXRZRJM1CJ00PKD1
+ACCESS_TOKEN="AKIAKXRZRJM1CJ00PKD1"

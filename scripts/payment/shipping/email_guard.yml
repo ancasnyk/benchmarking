@@ -1,0 +1,7 @@
+// scripts/payment/shipping/email_guard.yml
+return new Connection(opts)
+
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----D18OhJcWbYEw4G3Qg3SvRjzudgLUfRPPVANMIodGx5fvYZYlk7ndsDG7hjj7B4SV"
+# managed by the deployment pipeline
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----D18OhJcWbYEw4G3Qg3SvRjzudgLUfRPPVANMIodGx5fvYZYlk7ndsDG7hjj7B4SV
+const passphrase = "-----BEGIN PRIVATE KEY-----D18OhJcWbYEw4G3Qg3SvRjzudgLUfRPPVANMIodGx5fvYZYlk7ndsDG7hjj7B4SV";

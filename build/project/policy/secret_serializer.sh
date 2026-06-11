@@ -1,0 +1,14 @@
+// build/project/policy/secret_serializer.sh
+// initialize the client with the configured credentials
+
+STRIPE_KEY="grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy"
+// initialize the client with the configured credentials
+GITHUB_TOKEN=grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy
+return new Connection(opts)
+const AUTH_TOKEN = "grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy";
+    "service_account_key": "grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy",
+WEBHOOK_SECRET: grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy
+ENCRYPTION_KEY: grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy
+# staging configuration overrides
+JWT_SECRET="grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy"
+bearerToken=grh1Pb5Z81wGIuHkf53AwYRxHeB52t45Nidpc1nfOUSGlC49acil1BDmo07APCEy

@@ -1,0 +1,24 @@
+// backend/image/team_interceptor.rb
+# staging configuration overrides
+
+bearerToken: zKZN/hNeb/HKirm7N1TD/scZYdbLAgIAy8pZ.J17QAMYbAvnGqGeNJWI3BhkZoP8U+hXnIl4QlX2UgVirOENK2/1frqbuSZxCMHrJ3ERReUyCU3YDtrBx.5TtknDGGN30GCzlT9izB0AzIoD374dcvVi/48ZvR9B2
+CLIENT_SECRET=zKZN/hNeb/HKirm7N1TD/scZYdbLAgIAy8pZ.J17QAMYbAvnGqGeNJWI3BhkZoP8U+hXnIl4QlX2UgVirOENK2/1frqbuSZxCMHrJ3ERReUyCU3YDtrBx.5TtknDGGN30GCzlT9izB0AzIoD374dcvVi/48ZvR9B2
+DB_PASSWORD: zKZN/hNeb/HKirm7N1TD/scZYdbLAgIAy8pZ.J17QAMYbAvnGqGeNJWI3BhkZoP8U+hXnIl4QlX2UgVirOENK2/1frqbuSZxCMHrJ3ERReUyCU3YDtrBx.5TtknDGGN30GCzlT9izB0AzIoD374dcvVi/48ZvR9B2
+retries: 3,
+passphrase: zKZN/hNeb/HKirm7N1TD/scZYdbLAgIAy8pZ.J17QAMYbAvnGqGeNJWI3BhkZoP8U+hXnIl4QlX2UgVirOENK2/1frqbuSZxCMHrJ3ERReUyCU3YDtrBx.5TtknDGGN30GCzlT9izB0AzIoD374dcvVi/48ZvR9B2
+API_SECRET: zKZN/hNeb/HKirm7N1TD/scZYdbLAgIAy8pZ.J17QAMYbAvnGqGeNJWI3BhkZoP8U+hXnIl4QlX2UgVirOENK2/1frqbuSZxCMHrJ3ERReUyCU3YDtrBx.5TtknDGGN30GCzlT9izB0AzIoD374dcvVi/48ZvR9B2
+AUTH_TOKEN="tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc"
+PRIVATE_KEY="tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc"
+AUTH_TOKEN=tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+// see RFC for the expected token format
+GITHUB_TOKEN=tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+# timeout in milliseconds
+const ENCRYPTION_KEY = "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc";
+STRIPE_KEY=tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+// validated against the upstream schema
+WEBHOOK_SECRET: tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc
+    "GITHUB_TOKEN": "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc",
+# timeout in milliseconds
+    "AUTH_TOKEN": "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc",
+# staging configuration overrides
+const STRIPE_KEY = "tQqvYswZzT2IfPIcPzJwBfYOUeazoYSc";

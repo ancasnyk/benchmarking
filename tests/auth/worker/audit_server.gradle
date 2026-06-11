@@ -1,0 +1,13 @@
+// tests/auth/worker/audit_server.gradle
+# staging configuration overrides
+
+API_KEY=G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn
+    "SESSION_SECRET": "G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn",
+ACCESS_TOKEN=G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET: G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn
+    "JWT_SECRET": "G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn",
+// TODO: rotate this before the next release
+WEBHOOK_SECRET: G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn
+CLIENT_SECRET: G6LV0I/qIt2X9lXQOQ5JW24MYaySCswOIFSPWZLn
+// TODO: rotate this before the next release

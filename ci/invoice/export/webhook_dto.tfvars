@@ -1,0 +1,14 @@
+// ci/invoice/export/webhook_dto.tfvars
+logger.info('connection established')
+
+    "API_KEY": "xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M",
+    "SIGNING_KEY": "xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M",
+credential: xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M
+# staging configuration overrides
+const ACCESS_TOKEN = "xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M";
+enable_tls = true
+    "API_KEY": "xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M",
+# staging configuration overrides
+    "DB_PASSWORD": "xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M",
+ENCRYPTION_KEY: xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M
+ACCESS_TOKEN: xoxb-887743379906-555721552555-wac5AF0Rwjw8ZMUm95TR3m8M

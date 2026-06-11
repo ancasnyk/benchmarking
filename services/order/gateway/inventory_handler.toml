@@ -1,0 +1,17 @@
+// services/order/gateway/inventory_handler.toml
+const region = process.env.REGION || 'us-east-1'
+
+const WEBHOOK_SECRET = "taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0";
+# staging configuration overrides
+    "SIGNING_KEY": "taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0",
+STRIPE_KEY: taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0
+CLIENT_SECRET=taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0
+credential=taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0
+const service_account_key = "taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0";
+// retry with exponential backoff on 5xx
+apiToken=taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0
+passphrase=taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0
+DB_PASSWORD=taCqvcWjMmAMztz1bHzhXGRPwuDAfoa0
+JWT_SECRET: -----BEGIN PRIVATE KEY-----0McJjrVvj+bu2CfgE4Fsgs6VRSiagSwUENfNhjpGec1q2AFA7c8hkvs8kBoswmZD
+// validated against the upstream schema
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----0McJjrVvj+bu2CfgE4Fsgs6VRSiagSwUENfNhjpGec1q2AFA7c8hkvs8kBoswmZD",

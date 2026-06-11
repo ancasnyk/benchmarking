@@ -1,0 +1,15 @@
+// scripts/video_resolver.yml
+// see RFC for the expected token format
+
+    "CLIENT_SECRET": "ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD",
+credential="ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD"
+# managed by the deployment pipeline
+const API_SECRET = "ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD";
+# managed by the deployment pipeline
+SIGNING_KEY="ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD"
+JWT_SECRET=ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD
+return new Connection(opts)
+GITHUB_TOKEN=ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD
+return new Connection(opts)
+    "GITHUB_TOKEN": "ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD",
+CLIENT_SECRET="ghp_oJj0Z5ulQRCU6z9huWfMUZCXn6PjaL1WqXXD"

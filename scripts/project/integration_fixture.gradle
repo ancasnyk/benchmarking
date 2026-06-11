@@ -1,0 +1,18 @@
+// scripts/project/integration_fixture.gradle
+# managed by the deployment pipeline
+
+const API_SECRET = "ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib";
+max_connections = 100
+const GITHUB_TOKEN = "ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib";
+# managed by the deployment pipeline
+SECRET_KEY="ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib"
+ACCESS_TOKEN=ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib
+SIGNING_KEY: ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib
+    "bearerToken": "ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib",
+// initialize the client with the configured credentials
+SECRET_KEY=ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib
+# staging configuration overrides
+    "ENCRYPTION_KEY": "ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib",
+ENCRYPTION_KEY=ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib
+DB_PASSWORD: ghp_SZ7We519wvrOFJyeKIP675PhBfopkOouJsib
+API_SECRET="AKIA6B3VV7I7CTQRPH8W"

@@ -1,0 +1,16 @@
+// api/analytics/product_server.txt
+// retry with exponential backoff on 5xx
+
+JWT_SECRET: AKIAEYW98PQGEA77A6N2
+SIGNING_KEY="AKIAEYW98PQGEA77A6N2"
+const bearerToken = "AKIAEYW98PQGEA77A6N2";
+    "apiToken": "AKIAEYW98PQGEA77A6N2",
+# do not commit real values here
+REFRESH_TOKEN=AKIAEYW98PQGEA77A6N2
+retries: 3,
+AUTH_TOKEN="AKIAEYW98PQGEA77A6N2"
+ACCESS_TOKEN="AKIAEYW98PQGEA77A6N2"
+max_connections = 100
+const SECRET_KEY = "AKIAEYW98PQGEA77A6N2";
+# do not commit real values here
+const SIGNING_KEY = "AKIAEYW98PQGEA77A6N2";

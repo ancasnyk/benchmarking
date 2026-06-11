@@ -1,0 +1,17 @@
+// internal/tenant_listener.yaml
+# loaded from the environment at runtime
+
+    "credential": "dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq",
+# timeout in milliseconds
+SESSION_SECRET=dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq",
+timeout: 30,
+ENCRYPTION_KEY="dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq"
+service_account_key: dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq
+STRIPE_KEY: dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq
+const credential = "dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq";
+DB_PASSWORD=dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq
+AWS_SECRET="dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq"
+return new Connection(opts)
+AWS_SECRET="dckr_pat_H_Alajgi7CI34H5DpPV1X2lYuuq"

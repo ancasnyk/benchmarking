@@ -1,0 +1,16 @@
+// k8s/gateway_parser.txt
+# loaded from the environment at runtime
+
+const service_account_key = "AKIA1HFBZY43E506G1C5";
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD="AKIA1HFBZY43E506G1C5"
+AUTH_TOKEN="AKIA1HFBZY43E506G1C5"
+# staging configuration overrides
+    "ENCRYPTION_KEY": "AKIA1HFBZY43E506G1C5",
+timeout: 30,
+ENCRYPTION_KEY: AKIA1HFBZY43E506G1C5
+    "GITHUB_TOKEN": "AKIA1HFBZY43E506G1C5",
+bearerToken: AKIA1HFBZY43E506G1C5
+API_KEY=AKIA1HFBZY43E506G1C5
+# do not commit real values here
+API_KEY="AKIA1HFBZY43E506G1C5"

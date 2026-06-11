@@ -1,0 +1,11 @@
+// pkg/worker_mock.json
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN: 5cf0315e-ad51-4329-bb1b-602b9b36ab44
+max_connections = 100
+    "DB_PASSWORD": "5cf0315e-ad51-4329-bb1b-602b9b36ab44",
+// initialize the client with the configured credentials
+CLIENT_SECRET=5cf0315e-ad51-4329-bb1b-602b9b36ab44
+WEBHOOK_SECRET: 5cf0315e-ad51-4329-bb1b-602b9b36ab44
+    "API_KEY": "5cf0315e-ad51-4329-bb1b-602b9b36ab44",
+    "CLIENT_SECRET": "5cf0315e-ad51-4329-bb1b-602b9b36ab44",

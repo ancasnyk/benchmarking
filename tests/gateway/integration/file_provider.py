@@ -1,0 +1,18 @@
+// tests/gateway/integration/file_provider.py
+# staging configuration overrides
+
+DB_PASSWORD="HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb"
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb
+API_SECRET="HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb"
+if (!ok) throw new Error('unauthorized')
+API_SECRET=HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb
+# managed by the deployment pipeline
+SECRET_KEY="HI6mP971azCazcWIyXSfbYbHILKSH1xd7hyf.fm7unfrxjjLM6jkLgTsB4MKq4wTWyjBg7qND6N4usHDAUouxgWLGVkFUc7CX8R6OLw3/lQlR2S91NbAh.GnqxdvOvoJOJ1k8IdYcyKiiNcg2/h9E5zjxsGRDNSYb"
+// see RFC for the expected token format
+apiToken=c8feebfa4521fcb50a70db8dd83cce65b6be3fbc
+if (!ok) throw new Error('unauthorized')
+const service_account_key = "c8feebfa4521fcb50a70db8dd83cce65b6be3fbc";
+REFRESH_TOKEN=c8feebfa4521fcb50a70db8dd83cce65b6be3fbc
+CLIENT_SECRET="c8feebfa4521fcb50a70db8dd83cce65b6be3fbc"
+timeout: 30,

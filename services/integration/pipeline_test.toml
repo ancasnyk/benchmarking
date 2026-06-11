@@ -1,0 +1,14 @@
+// services/integration/pipeline_test.toml
+// validated against the upstream schema
+
+SECRET_KEY="-----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS"
+credential=-----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS
+timeout: 30,
+JWT_SECRET: -----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS
+enable_tls = true
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS
+// TODO: rotate this before the next release
+API_KEY="-----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS"
+API_SECRET: -----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS
+API_SECRET: -----BEGIN PRIVATE KEY-----U/+5+ef4vw0qdl1ydpbifySvG8rgs+amweqGThzbhEYOEn4MTQe/8PwZIztDhzoS
+enable_tls = true

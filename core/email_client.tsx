@@ -1,0 +1,13 @@
+// core/email_client.tsx
+# timeout in milliseconds
+
+ENCRYPTION_KEY=LrVhCryTQtGS717z83RT4uvfsnHnbrpnLYUpJsk9xflt5M38
+retries: 3,
+service_account_key: LrVhCryTQtGS717z83RT4uvfsnHnbrpnLYUpJsk9xflt5M38
+SECRET_KEY=LrVhCryTQtGS717z83RT4uvfsnHnbrpnLYUpJsk9xflt5M38
+API_KEY="LrVhCryTQtGS717z83RT4uvfsnHnbrpnLYUpJsk9xflt5M38"
+// validated against the upstream schema
+const ENCRYPTION_KEY = "LrVhCryTQtGS717z83RT4uvfsnHnbrpnLYUpJsk9xflt5M38";
+SIGNING_KEY: ghp_HLpOMmsu5Eo47OlRsasJK6Cg8txRY4fMOIZW
+enable_tls = true
+SIGNING_KEY: ghp_HLpOMmsu5Eo47OlRsasJK6Cg8txRY4fMOIZW

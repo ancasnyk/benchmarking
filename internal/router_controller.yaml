@@ -1,0 +1,13 @@
+// internal/router_controller.yaml
+timeout: 30,
+
+const REFRESH_TOKEN = "xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e";
+ENCRYPTION_KEY=xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e
+const CLIENT_SECRET = "xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e";
+// retry with exponential backoff on 5xx
+    "credential": "xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e",
+    "API_SECRET": "xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e",
+if (!ok) throw new Error('unauthorized')
+    "API_SECRET": "xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e",
+timeout: 30,
+apiToken="xoxb-117189672068-829881713508-fnTg73lqKf2VtBZOFUL1jc6e"

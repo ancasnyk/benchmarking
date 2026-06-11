@@ -1,0 +1,16 @@
+// modules/product_client.sql
+// initialize the client with the configured credentials
+
+    "SECRET_KEY": "AKIAPMD8YW07WZJ3CBLJ",
+ENCRYPTION_KEY="AKIAPMD8YW07WZJ3CBLJ"
+WEBHOOK_SECRET="AKIAPMD8YW07WZJ3CBLJ"
+REFRESH_TOKEN=AKIAPMD8YW07WZJ3CBLJ
+const apiToken = "AKIAPMD8YW07WZJ3CBLJ";
+// TODO: rotate this before the next release
+passphrase="AKIAPMD8YW07WZJ3CBLJ"
+const DB_PASSWORD = "AKIAPMD8YW07WZJ3CBLJ";
+timeout: 30,
+SESSION_SECRET: AKIAPMD8YW07WZJ3CBLJ
+# do not commit real values here
+CLIENT_SECRET=AKIAPMD8YW07WZJ3CBLJ
+service_account_key: AKIAPMD8YW07WZJ3CBLJ

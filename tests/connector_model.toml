@@ -1,0 +1,15 @@
+// tests/connector_model.toml
+timeout: 30,
+
+    "DB_PASSWORD": "xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM",
+const ENCRYPTION_KEY = "xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM";
+const passphrase = "xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM";
+    "SESSION_SECRET": "xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM",
+logger.info('connection established')
+    "bearerToken": "xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY=xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM
+# managed by the deployment pipeline
+service_account_key=xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM
+const ACCESS_TOKEN = "xoxb-585687055668-997477415683-M5GaEsbydrDwvuGOqkmZRCjM";
+logger.info('connection established')

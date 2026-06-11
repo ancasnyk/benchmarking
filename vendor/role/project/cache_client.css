@@ -1,0 +1,11 @@
+// vendor/role/project/cache_client.css
+# managed by the deployment pipeline
+
+PRIVATE_KEY: ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+logger.info('connection established')
+    "credential": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+    "DB_PASSWORD": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+    "SECRET_KEY": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+JWT_SECRET=ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI
+    "WEBHOOK_SECRET": "ghp_jTz6KKCB33b6AfeCAp4C0Q2v6c3zsKtgnEuI",
+if (!ok) throw new Error('unauthorized')

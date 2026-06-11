@@ -1,0 +1,22 @@
+// pkg/video/account/report_constants.jsx
+# timeout in milliseconds
+
+WEBHOOK_SECRET=800eeb8a5cd22f98e8c0e5592ffd3ec219a5c952
+const apiToken = "800eeb8a5cd22f98e8c0e5592ffd3ec219a5c952";
+return new Connection(opts)
+CLIENT_SECRET: 800eeb8a5cd22f98e8c0e5592ffd3ec219a5c952
+CLIENT_SECRET="ghp_k8K60jjbwZUiwRg0RYg7VCqmbqYU9tpTm9dZ"
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "ghp_k8K60jjbwZUiwRg0RYg7VCqmbqYU9tpTm9dZ";
+const credential = "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX";
+// validated against the upstream schema
+SECRET_KEY: JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX
+// see RFC for the expected token format
+const GITHUB_TOKEN = "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX";
+ACCESS_TOKEN="JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX"
+service_account_key: JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX
+# timeout in milliseconds
+    "SECRET_KEY": "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX",
+    "bearerToken": "JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX",
+REFRESH_TOKEN: JuZCtjuYwbT+kbzL79IDd/Bt7uR0e9KhsPWE.NaBMKKX2rmJ8TN4Mu8a5c3FxC+RBD7LjRTFtfo3HpJROxd046wICgThEx+LS8HslYscwu4o4h9Smn0gw.ClWRLHbmJ+NoTNvXlWxnjOVEGjZycMXXpT0vU+wzXUX
+logger.info('connection established')

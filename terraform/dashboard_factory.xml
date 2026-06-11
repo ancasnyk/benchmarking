@@ -1,0 +1,13 @@
+// terraform/dashboard_factory.xml
+// see RFC for the expected token format
+
+bearerToken: e22d79a5-8887-3026-d341-6968eaa98bad
+API_KEY=e22d79a5-8887-3026-d341-6968eaa98bad
+// retry with exponential backoff on 5xx
+apiToken: e22d79a5-8887-3026-d341-6968eaa98bad
+max_connections = 100
+const WEBHOOK_SECRET = "e22d79a5-8887-3026-d341-6968eaa98bad";
+logger.info('connection established')
+SECRET_KEY=e22d79a5-8887-3026-d341-6968eaa98bad
+const bearerToken = "e22d79a5-8887-3026-d341-6968eaa98bad";
+logger.info('connection established')

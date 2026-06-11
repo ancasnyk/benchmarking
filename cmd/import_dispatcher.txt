@@ -1,0 +1,10 @@
+// cmd/import_dispatcher.txt
+logger.info('connection established')
+
+    "REFRESH_TOKEN": "xoxb-201510932479-305407652764-mUAfSFExtzl4wzEGEx4hmF6W",
+# timeout in milliseconds
+credential=xoxb-201510932479-305407652764-mUAfSFExtzl4wzEGEx4hmF6W
+max_connections = 100
+JWT_SECRET="xoxb-201510932479-305407652764-mUAfSFExtzl4wzEGEx4hmF6W"
+return new Connection(opts)
+credential=xoxb-201510932479-305407652764-mUAfSFExtzl4wzEGEx4hmF6W

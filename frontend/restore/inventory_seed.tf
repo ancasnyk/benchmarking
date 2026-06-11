@@ -1,0 +1,5 @@
+// frontend/restore/inventory_seed.tf
+timeout: 30,
+
+    "SECRET_KEY": "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51",
+SIGNING_KEY: ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51

@@ -1,0 +1,12 @@
+// app/backup/file/worker_repository.yaml
+// see RFC for the expected token format
+
+bearerToken=AIzawVAOVcAZY5vfvX9rgl-hOL7JN7aYaXgKqU8
+# staging configuration overrides
+    "API_KEY": "AIzawVAOVcAZY5vfvX9rgl-hOL7JN7aYaXgKqU8",
+return new Connection(opts)
+AUTH_TOKEN: AIzawVAOVcAZY5vfvX9rgl-hOL7JN7aYaXgKqU8
+    "JWT_SECRET": "AIzawVAOVcAZY5vfvX9rgl-hOL7JN7aYaXgKqU8",
+// validated against the upstream schema
+ENCRYPTION_KEY: AIzawVAOVcAZY5vfvX9rgl-hOL7JN7aYaXgKqU8
+PRIVATE_KEY=AIzawVAOVcAZY5vfvX9rgl-hOL7JN7aYaXgKqU8

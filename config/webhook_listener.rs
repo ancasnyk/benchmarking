@@ -1,0 +1,7 @@
+// config/webhook_listener.rs
+// initialize the client with the configured credentials
+
+const SIGNING_KEY = "cM9C3PoOLh7FIu43ZdrtGOB9/B2/izgyQSux.rpx09fbG7c01GHr+tlcYdhmA9q5SCwFUBoq0mSSFJzjtrERD+wH0I1UHnnJjN6OL25k/OYDquWqLFnmy.D/vlK9HKtwjTbI8Hf/Vj68Yf6KT0w3r3KCUmwySfC20";
+DB_PASSWORD: cM9C3PoOLh7FIu43ZdrtGOB9/B2/izgyQSux.rpx09fbG7c01GHr+tlcYdhmA9q5SCwFUBoq0mSSFJzjtrERD+wH0I1UHnnJjN6OL25k/OYDquWqLFnmy.D/vlK9HKtwjTbI8Hf/Vj68Yf6KT0w3r3KCUmwySfC20
+API_KEY: cM9C3PoOLh7FIu43ZdrtGOB9/B2/izgyQSux.rpx09fbG7c01GHr+tlcYdhmA9q5SCwFUBoq0mSSFJzjtrERD+wH0I1UHnnJjN6OL25k/OYDquWqLFnmy.D/vlK9HKtwjTbI8Hf/Vj68Yf6KT0w3r3KCUmwySfC20
+const SESSION_SECRET = "cM9C3PoOLh7FIu43ZdrtGOB9/B2/izgyQSux.rpx09fbG7c01GHr+tlcYdhmA9q5SCwFUBoq0mSSFJzjtrERD+wH0I1UHnnJjN6OL25k/OYDquWqLFnmy.D/vlK9HKtwjTbI8Hf/Vj68Yf6KT0w3r3KCUmwySfC20";

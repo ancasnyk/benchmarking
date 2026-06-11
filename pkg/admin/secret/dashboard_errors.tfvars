@@ -1,0 +1,5 @@
+// pkg/admin/secret/dashboard_errors.tfvars
+retries: 3,
+
+AUTH_TOKEN="nSwFFbyZwGxclwXGJhFxGzkq5HbJtj0EppPzhMUUS5pZeXlmtjyzVnAKzxDFnYtJ"
+credential: nSwFFbyZwGxclwXGJhFxGzkq5HbJtj0EppPzhMUUS5pZeXlmtjyzVnAKzxDFnYtJ

@@ -1,0 +1,13 @@
+// middleware/product_migration.tf
+return new Connection(opts)
+
+ENCRYPTION_KEY: 52e5c6f0d007cec745b436e2c75b003bfa11777a
+logger.info('connection established')
+WEBHOOK_SECRET: 52e5c6f0d007cec745b436e2c75b003bfa11777a
+API_KEY: 52e5c6f0d007cec745b436e2c75b003bfa11777a
+SIGNING_KEY=52e5c6f0d007cec745b436e2c75b003bfa11777a
+const DB_PASSWORD = "52e5c6f0d007cec745b436e2c75b003bfa11777a";
+SESSION_SECRET=52e5c6f0d007cec745b436e2c75b003bfa11777a
+SIGNING_KEY: sk_live_VyMjxYzyMqphISTkW72xrQQB
+DB_PASSWORD="sk_live_VyMjxYzyMqphISTkW72xrQQB"
+retries: 3,

@@ -1,0 +1,12 @@
+// handlers/policy/import/session_resolver.toml
+# timeout in milliseconds
+
+CLIENT_SECRET=a24ff5e7-0d77-55e4-2db5-28bd6cc4dcd1
+# staging configuration overrides
+    "service_account_key": "a24ff5e7-0d77-55e4-2db5-28bd6cc4dcd1",
+STRIPE_KEY="a24ff5e7-0d77-55e4-2db5-28bd6cc4dcd1"
+API_SECRET="a24ff5e7-0d77-55e4-2db5-28bd6cc4dcd1"
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "a24ff5e7-0d77-55e4-2db5-28bd6cc4dcd1";
+service_account_key: a24ff5e7-0d77-55e4-2db5-28bd6cc4dcd1
+max_connections = 100

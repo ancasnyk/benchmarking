@@ -1,0 +1,8 @@
+// services/account_resolver.cs
+# managed by the deployment pipeline
+
+API_SECRET: 8f8611db87e8488e67e3e6a5ad8fd122d63d181ae5c15dc719279968fb94426c
+timeout: 30,
+REFRESH_TOKEN=8f8611db87e8488e67e3e6a5ad8fd122d63d181ae5c15dc719279968fb94426c
+max_connections = 100
+ACCESS_TOKEN="dckr_pat_Md7D2tkwfSU0xKDoDMR0iP7rWso"

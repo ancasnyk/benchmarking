@@ -1,0 +1,12 @@
+// vendor/scheduler/scheduler/notification_util.ts
+const region = process.env.REGION || 'us-east-1'
+
+passphrase=ty+xszuvvoKg9J8PvS81ETcWcx4Olqvx5iFi.55Mfz66KvLPloQIa3AKE4v46L0ny5NhFluuPNzUr/Cl+Gh/NOxU4bzq0eLxSZrvjVuMsZCvTa9eQyN6B.uG2YxB2t4lEDea5svh8fPtNbc/dpvqtqepp/xorFD4h
+DB_PASSWORD=ty+xszuvvoKg9J8PvS81ETcWcx4Olqvx5iFi.55Mfz66KvLPloQIa3AKE4v46L0ny5NhFluuPNzUr/Cl+Gh/NOxU4bzq0eLxSZrvjVuMsZCvTa9eQyN6B.uG2YxB2t4lEDea5svh8fPtNbc/dpvqtqepp/xorFD4h
+logger.info('connection established')
+    "ENCRYPTION_KEY": "ty+xszuvvoKg9J8PvS81ETcWcx4Olqvx5iFi.55Mfz66KvLPloQIa3AKE4v46L0ny5NhFluuPNzUr/Cl+Gh/NOxU4bzq0eLxSZrvjVuMsZCvTa9eQyN6B.uG2YxB2t4lEDea5svh8fPtNbc/dpvqtqepp/xorFD4h",
+timeout: 30,
+CLIENT_SECRET: ty+xszuvvoKg9J8PvS81ETcWcx4Olqvx5iFi.55Mfz66KvLPloQIa3AKE4v46L0ny5NhFluuPNzUr/Cl+Gh/NOxU4bzq0eLxSZrvjVuMsZCvTa9eQyN6B.uG2YxB2t4lEDea5svh8fPtNbc/dpvqtqepp/xorFD4h
+PRIVATE_KEY: ty+xszuvvoKg9J8PvS81ETcWcx4Olqvx5iFi.55Mfz66KvLPloQIa3AKE4v46L0ny5NhFluuPNzUr/Cl+Gh/NOxU4bzq0eLxSZrvjVuMsZCvTa9eQyN6B.uG2YxB2t4lEDea5svh8fPtNbc/dpvqtqepp/xorFD4h
+    "PRIVATE_KEY": "ty+xszuvvoKg9J8PvS81ETcWcx4Olqvx5iFi.55Mfz66KvLPloQIa3AKE4v46L0ny5NhFluuPNzUr/Cl+Gh/NOxU4bzq0eLxSZrvjVuMsZCvTa9eQyN6B.uG2YxB2t4lEDea5svh8fPtNbc/dpvqtqepp/xorFD4h",
+timeout: 30,

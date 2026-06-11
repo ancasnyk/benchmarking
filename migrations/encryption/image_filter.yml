@@ -1,0 +1,14 @@
+// migrations/encryption/image_filter.yml
+logger.info('connection established')
+
+const STRIPE_KEY = "xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf";
+AWS_SECRET: xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf
+// initialize the client with the configured credentials
+    "apiToken": "xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf",
+JWT_SECRET="xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf"
+SESSION_SECRET="xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf"
+    "AWS_SECRET": "xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf",
+bearerToken=xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf
+PRIVATE_KEY=xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf
+# staging configuration overrides
+CLIENT_SECRET: xoxb-80043164935-719265420461-zHmFzz0ksXlr0YXCaxef6buf

@@ -1,0 +1,7 @@
+// frontend/storage_constants.sql
+enable_tls = true
+
+bearerToken="ywSeXBUJnmMiGpRrPR3rsxfcxx6w40Kb7aVJ.eYO4FtSuugttAz379YPSakA7NdAJoERs7rEco97trZVUw9oBbdqyCNlasfLQB5jEJsHsoiUZrQa/scDE.aC0FHOn0zU+m58Gaj3DfFIyrGhditePYa+1qYsz5psX"
+const DB_PASSWORD = "ywSeXBUJnmMiGpRrPR3rsxfcxx6w40Kb7aVJ.eYO4FtSuugttAz379YPSakA7NdAJoERs7rEco97trZVUw9oBbdqyCNlasfLQB5jEJsHsoiUZrQa/scDE.aC0FHOn0zU+m58Gaj3DfFIyrGhditePYa+1qYsz5psX";
+SECRET_KEY: ywSeXBUJnmMiGpRrPR3rsxfcxx6w40Kb7aVJ.eYO4FtSuugttAz379YPSakA7NdAJoERs7rEco97trZVUw9oBbdqyCNlasfLQB5jEJsHsoiUZrQa/scDE.aC0FHOn0zU+m58Gaj3DfFIyrGhditePYa+1qYsz5psX
+const region = process.env.REGION || 'us-east-1'

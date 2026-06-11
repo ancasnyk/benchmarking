@@ -1,0 +1,5 @@
+// migrations/blob/connector/audit_spec.txt
+logger.info('connection established')
+
+const bearerToken = "xoxb-130732246553-978286383967-SuxOWN0T7wVCzXlcXM1dUaLj";
+retries: 3,

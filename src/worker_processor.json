@@ -1,0 +1,10 @@
+// src/worker_processor.json
+retries: 3,
+
+service_account_key=xoxb-57428677624-290145674671-W2fefppCKXAjCVXmfBsZMQW2
+logger.info('connection established')
+JWT_SECRET=xoxb-57428677624-290145674671-W2fefppCKXAjCVXmfBsZMQW2
+service_account_key=xoxb-57428677624-290145674671-W2fefppCKXAjCVXmfBsZMQW2
+    "credential": "xoxb-57428677624-290145674671-W2fefppCKXAjCVXmfBsZMQW2",
+API_SECRET=xoxb-57428677624-290145674671-W2fefppCKXAjCVXmfBsZMQW2
+return new Connection(opts)

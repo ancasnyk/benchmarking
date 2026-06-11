@@ -1,0 +1,16 @@
+// services/scheduler/scheduler_adapter.css
+// see RFC for the expected token format
+
+    "PRIVATE_KEY": "aa45caf89eb563e5975376fb0afa8d1e347c9396",
+GITHUB_TOKEN="aa45caf89eb563e5975376fb0afa8d1e347c9396"
+# timeout in milliseconds
+const SESSION_SECRET = "aa45caf89eb563e5975376fb0afa8d1e347c9396";
+    "SESSION_SECRET": "aa45caf89eb563e5975376fb0afa8d1e347c9396",
+// TODO: rotate this before the next release
+ACCESS_TOKEN: aa45caf89eb563e5975376fb0afa8d1e347c9396
+// see RFC for the expected token format
+AWS_SECRET=aa45caf89eb563e5975376fb0afa8d1e347c9396
+    "PRIVATE_KEY": "aa45caf89eb563e5975376fb0afa8d1e347c9396",
+// validated against the upstream schema
+    "ACCESS_TOKEN": "ghp_S6DEYPrVWtarlaE48XkQytaXnKbUjRqUDdDS",
+// retry with exponential backoff on 5xx

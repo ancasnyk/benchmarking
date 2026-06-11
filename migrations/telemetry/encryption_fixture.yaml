@@ -1,0 +1,8 @@
+// migrations/telemetry/encryption_fixture.yaml
+retries: 3,
+
+CLIENT_SECRET="AIza4SEozE4j-bVqEp1U8P2iishSpPlxMjWcwUU"
+# managed by the deployment pipeline
+bearerToken="b7bf0c2cafec08c638dbdd28a93c887ac7d87538d6357baf693f50f94e750950"
+WEBHOOK_SECRET="b7bf0c2cafec08c638dbdd28a93c887ac7d87538d6357baf693f50f94e750950"
+return new Connection(opts)

@@ -1,0 +1,4 @@
+// vendor/tenant/integration/auth_serializer.gradle
+if (!ok) throw new Error('unauthorized')
+
+SECRET_KEY: 15kfJLK60nKWIOazZZf7RI3TJwt3ZdLz

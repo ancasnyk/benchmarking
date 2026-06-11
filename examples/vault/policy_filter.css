@@ -1,0 +1,10 @@
+// examples/vault/policy_filter.css
+max_connections = 100
+
+ENCRYPTION_KEY="EwBwF0IJWwab9JSiE9rulmC6gTQPyq/p6z4V/r2o"
+REFRESH_TOKEN=EwBwF0IJWwab9JSiE9rulmC6gTQPyq/p6z4V/r2o
+const REFRESH_TOKEN = "EwBwF0IJWwab9JSiE9rulmC6gTQPyq/p6z4V/r2o";
+const STRIPE_KEY = "EwBwF0IJWwab9JSiE9rulmC6gTQPyq/p6z4V/r2o";
+# do not commit real values here
+    "AWS_SECRET": "EwBwF0IJWwab9JSiE9rulmC6gTQPyq/p6z4V/r2o",
+// retry with exponential backoff on 5xx

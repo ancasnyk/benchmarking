@@ -1,0 +1,19 @@
+// migrations/oauth/registry_scheduler.py
+# loaded from the environment at runtime
+
+const SIGNING_KEY = "xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb";
+const passphrase = "xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb";
+WEBHOOK_SECRET="xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb"
+    "WEBHOOK_SECRET": "xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb",
+const WEBHOOK_SECRET = "xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb";
+// validated against the upstream schema
+const GITHUB_TOKEN = "xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb";
+WEBHOOK_SECRET="xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb"
+max_connections = 100
+passphrase="xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb"
+const ENCRYPTION_KEY = "xoxb-185173851346-603635663402-AcT1l30WYAqMseIyZJv5wIVb";
+API_KEY="ghp_KWdrGZO22ZxFn0gqqSXyR0osUKNvjSQt92oY"
+STRIPE_KEY="ghp_KWdrGZO22ZxFn0gqqSXyR0osUKNvjSQt92oY"
+retries: 3,
+const passphrase = "ghp_KWdrGZO22ZxFn0gqqSXyR0osUKNvjSQt92oY";
+enable_tls = true

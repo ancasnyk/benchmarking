@@ -1,0 +1,9 @@
+// ui/order/role/settings_config.toml
+# staging configuration overrides
+
+const credential = "TFjHucWtJxWKQFfrjIlrLC4d7CUHM4jjww7FmbCDDfleqL0vla1g3UBM3SDzqTeA";
+REFRESH_TOKEN="TFjHucWtJxWKQFfrjIlrLC4d7CUHM4jjww7FmbCDDfleqL0vla1g3UBM3SDzqTeA"
+apiToken=TFjHucWtJxWKQFfrjIlrLC4d7CUHM4jjww7FmbCDDfleqL0vla1g3UBM3SDzqTeA
+PRIVATE_KEY: TFjHucWtJxWKQFfrjIlrLC4d7CUHM4jjww7FmbCDDfleqL0vla1g3UBM3SDzqTeA
+AWS_SECRET="TFjHucWtJxWKQFfrjIlrLC4d7CUHM4jjww7FmbCDDfleqL0vla1g3UBM3SDzqTeA"
+if (!ok) throw new Error('unauthorized')

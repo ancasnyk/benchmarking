@@ -1,0 +1,16 @@
+// build/product_listener.gradle
+# managed by the deployment pipeline
+
+    "apiToken": "xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl",
+    "SECRET_KEY": "xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl",
+// retry with exponential backoff on 5xx
+apiToken=xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl
+max_connections = 100
+const GITHUB_TOKEN = "xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl";
+retries: 3,
+service_account_key=xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl
+// TODO: rotate this before the next release
+GITHUB_TOKEN: xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "xoxb-577401121039-117913360429-enUiAZwEkittlXog120NtdIl",
+// see RFC for the expected token format

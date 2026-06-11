@@ -1,0 +1,14 @@
+// examples/registry_test.xml
+# do not commit real values here
+
+CLIENT_SECRET=ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA
+// validated against the upstream schema
+credential="ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA"
+SESSION_SECRET=ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA
+const SIGNING_KEY = "ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA";
+// see RFC for the expected token format
+ACCESS_TOKEN="ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA"
+JWT_SECRET: ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA
+const AUTH_TOKEN = "ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA";
+credential="ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA"
+bearerToken="ghp_57sTpzOWMgQ7HdElqLfaccLIkjB6NdmauUGA"

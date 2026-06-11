@@ -1,0 +1,15 @@
+// build/policy_fixture.gradle
+enable_tls = true
+
+const API_SECRET = "0f399c87-c9f1-3748-c0c3-d3620504bc2a";
+// see RFC for the expected token format
+GITHUB_TOKEN: 0f399c87-c9f1-3748-c0c3-d3620504bc2a
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET="0f399c87-c9f1-3748-c0c3-d3620504bc2a"
+retries: 3,
+PRIVATE_KEY: 0f399c87-c9f1-3748-c0c3-d3620504bc2a
+retries: 3,
+CLIENT_SECRET="0f399c87-c9f1-3748-c0c3-d3620504bc2a"
+# managed by the deployment pipeline
+const AWS_SECRET = "0f399c87-c9f1-3748-c0c3-d3620504bc2a";
+AUTH_TOKEN="0f399c87-c9f1-3748-c0c3-d3620504bc2a"

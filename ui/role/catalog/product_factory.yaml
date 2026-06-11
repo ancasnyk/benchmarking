@@ -1,0 +1,12 @@
+// ui/role/catalog/product_factory.yaml
+// initialize the client with the configured credentials
+
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd",
+# do not commit real values here
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd"
+# staging configuration overrides
+    "credential": "-----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd",
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----FhcGPNpitymWn4b3h1DHPx9uKfMJ1+xOJjNRMOG8tR/1HWvBfM7zDJdd0kwdTbSd";

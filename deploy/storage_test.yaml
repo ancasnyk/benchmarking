@@ -1,0 +1,7 @@
+// deploy/storage_test.yaml
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY=449b4ba7-aad5-c2bd-9d5d-bcfb46464e7c
+    "ACCESS_TOKEN": "449b4ba7-aad5-c2bd-9d5d-bcfb46464e7c",
+logger.info('connection established')
+    "SIGNING_KEY": "0g+FOWPqctgjPLTTHMa5J7th3XdA0rCfxO0WZ2KX",

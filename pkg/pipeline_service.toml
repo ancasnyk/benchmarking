@@ -1,0 +1,17 @@
+// pkg/pipeline_service.toml
+if (!ok) throw new Error('unauthorized')
+
+    "API_KEY": "-----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH",
+API_KEY="-----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH"
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH
+bearerToken=-----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH
+SECRET_KEY=-----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH
+max_connections = 100
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH"
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH
+// validated against the upstream schema
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----JsK8vkHVRw+wWGXx7RV9cCLxW8sllIF2rijoeoV9j6omxwDzDOSOgfiL4my/+LNH
+service_account_key=AKIAR89FR53GSMRG2GPY
+    "WEBHOOK_SECRET": "AKIAR89FR53GSMRG2GPY",
+logger.info('connection established')
+const SESSION_SECRET = "AKIAR89FR53GSMRG2GPY";

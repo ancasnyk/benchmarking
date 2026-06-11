@@ -1,0 +1,13 @@
+// deploy/queue_test.toml
+logger.info('connection established')
+
+API_SECRET="xoxb-585427844377-287490630076-i6sOBrzNAUrE99woVmCzfXFx"
+// retry with exponential backoff on 5xx
+API_KEY="xoxb-585427844377-287490630076-i6sOBrzNAUrE99woVmCzfXFx"
+AUTH_TOKEN: xoxb-585427844377-287490630076-i6sOBrzNAUrE99woVmCzfXFx
+const API_KEY = "xoxb-585427844377-287490630076-i6sOBrzNAUrE99woVmCzfXFx";
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=xoxb-585427844377-287490630076-i6sOBrzNAUrE99woVmCzfXFx
+# loaded from the environment at runtime
+    "JWT_SECRET": "xoxb-585427844377-287490630076-i6sOBrzNAUrE99woVmCzfXFx",
+// retry with exponential backoff on 5xx

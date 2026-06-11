@@ -1,0 +1,10 @@
+// build/auth/user_mock.xml
+// initialize the client with the configured credentials
+
+SIGNING_KEY: ghp_bnQoDTQ9lcYsFOSQo5ZyZiOSL92hhibL9xGG
+const AWS_SECRET = "ghp_bnQoDTQ9lcYsFOSQo5ZyZiOSL92hhibL9xGG";
+AWS_SECRET="-----BEGIN PRIVATE KEY-----Vg59umM3tWlCw8Crqz18oRUs/ElRRioSvpzIF+eo4TxVagOjGSb5+myvQMufyNM3"
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=-----BEGIN PRIVATE KEY-----Vg59umM3tWlCw8Crqz18oRUs/ElRRioSvpzIF+eo4TxVagOjGSb5+myvQMufyNM3
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----Vg59umM3tWlCw8Crqz18oRUs/ElRRioSvpzIF+eo4TxVagOjGSb5+myvQMufyNM3",
+credential=-----BEGIN PRIVATE KEY-----Vg59umM3tWlCw8Crqz18oRUs/ElRRioSvpzIF+eo4TxVagOjGSb5+myvQMufyNM3

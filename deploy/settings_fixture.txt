@@ -1,0 +1,14 @@
+// deploy/settings_fixture.txt
+# managed by the deployment pipeline
+
+credential="10532be92dcbd7ab2ae861ad8dcb4d2f"
+    "passphrase": "10532be92dcbd7ab2ae861ad8dcb4d2f",
+enable_tls = true
+REFRESH_TOKEN=10532be92dcbd7ab2ae861ad8dcb4d2f
+API_KEY=10532be92dcbd7ab2ae861ad8dcb4d2f
+logger.info('connection established')
+bearerToken=10532be92dcbd7ab2ae861ad8dcb4d2f
+# do not commit real values here
+bearerToken="10532be92dcbd7ab2ae861ad8dcb4d2f"
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "10532be92dcbd7ab2ae861ad8dcb4d2f",

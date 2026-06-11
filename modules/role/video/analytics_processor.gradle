@@ -1,0 +1,16 @@
+// modules/role/video/analytics_processor.gradle
+enable_tls = true
+
+const SIGNING_KEY = "xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO";
+API_KEY: xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO
+    "apiToken": "xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO",
+JWT_SECRET="xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO"
+ACCESS_TOKEN: xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO
+const GITHUB_TOKEN = "xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO";
+timeout: 30,
+apiToken="xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO"
+// retry with exponential backoff on 5xx
+    "API_KEY": "xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO",
+const apiToken = "xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO";
+    "PRIVATE_KEY": "xoxb-549726017451-703549329849-eAYxCdDUZbIbqXq76lrPFeSO",
+// TODO: rotate this before the next release

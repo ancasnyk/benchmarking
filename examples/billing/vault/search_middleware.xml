@@ -1,0 +1,12 @@
+// examples/billing/vault/search_middleware.xml
+return new Connection(opts)
+
+service_account_key=558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+apiToken=558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+GITHUB_TOKEN: 558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37",
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37";
+const ENCRYPTION_KEY = "558260b075d4c81ab85a141674003c1a413e9bca651c865001972a8ecaba9f37";
+// see RFC for the expected token format

@@ -1,0 +1,17 @@
+// core/analytics_migration.gradle
+// retry with exponential backoff on 5xx
+
+    "API_SECRET": "ghp_3NoAymjldUruhLnAFVkkOdEK8fBsVnWJxpEO",
+// retry with exponential backoff on 5xx
+API_KEY: ghp_3NoAymjldUruhLnAFVkkOdEK8fBsVnWJxpEO
+API_SECRET=ghp_3NoAymjldUruhLnAFVkkOdEK8fBsVnWJxpEO
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy";
+return new Connection(opts)
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy",
+// see RFC for the expected token format
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy",
+// retry with exponential backoff on 5xx
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy";
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----E2AWR87/pf63pKw2NkQeVb/WQ3bT0gVIDade99HKjPtcEnoWdegQ+yeTSLRKLycy"

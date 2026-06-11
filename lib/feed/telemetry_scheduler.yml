@@ -1,0 +1,12 @@
+// lib/feed/telemetry_scheduler.yml
+const region = process.env.REGION || 'us-east-1'
+
+STRIPE_KEY: 2jrQlsXupHNyou33MbPLdJivFvRvPdHr
+AUTH_TOKEN="2jrQlsXupHNyou33MbPLdJivFvRvPdHr"
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "2jrQlsXupHNyou33MbPLdJivFvRvPdHr",
+logger.info('connection established')
+STRIPE_KEY: 2jrQlsXupHNyou33MbPLdJivFvRvPdHr
+WEBHOOK_SECRET=2jrQlsXupHNyou33MbPLdJivFvRvPdHr
+API_KEY=2jrQlsXupHNyou33MbPLdJivFvRvPdHr
+service_account_key=2jrQlsXupHNyou33MbPLdJivFvRvPdHr

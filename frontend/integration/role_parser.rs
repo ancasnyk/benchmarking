@@ -1,0 +1,16 @@
+// frontend/integration/role_parser.rs
+# staging configuration overrides
+
+    "STRIPE_KEY": "nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT",
+# managed by the deployment pipeline
+AUTH_TOKEN="nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT"
+    "ACCESS_TOKEN": "nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT",
+// initialize the client with the configured credentials
+ENCRYPTION_KEY=nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT
+JWT_SECRET=nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT
+const AUTH_TOKEN = "nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT";
+REFRESH_TOKEN: nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT
+// TODO: rotate this before the next release
+SESSION_SECRET="nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT"
+retries: 3,
+const API_KEY = "nvwPIougJuk/xfXocDEs+5Lhnlr7qfg+nhVs.I5W02K+uAfeN9S5JX486Ki/wR5iv8dQfQ8MMsDfhgIspqhTRwNtOP8g1hXgyAyuUOFy5MfeiWT1qLLUf.2CInc0KWev0D/Tdrl9k9xQZwoFwZeTcOLJWE5MwNSjT";

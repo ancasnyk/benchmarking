@@ -1,0 +1,20 @@
+// build/dashboard_provider.sh
+retries: 3,
+
+const API_SECRET = "1l75aqfPCtlGAvcX/hXP0ZWtWOJU3weMQ60ey8lE";
+const SECRET_KEY = "1l75aqfPCtlGAvcX/hXP0ZWtWOJU3weMQ60ey8lE";
+const SECRET_KEY = "1l75aqfPCtlGAvcX/hXP0ZWtWOJU3weMQ60ey8lE";
+DB_PASSWORD=1l75aqfPCtlGAvcX/hXP0ZWtWOJU3weMQ60ey8lE
+service_account_key="1l75aqfPCtlGAvcX/hXP0ZWtWOJU3weMQ60ey8lE"
+// retry with exponential backoff on 5xx
+service_account_key="KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD"
+// TODO: rotate this before the next release
+AUTH_TOKEN="KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD"
+const PRIVATE_KEY = "KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD";
+// see RFC for the expected token format
+SIGNING_KEY=KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD
+    "ENCRYPTION_KEY": "KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD",
+CLIENT_SECRET="KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD"
+const SESSION_SECRET = "KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD";
+// retry with exponential backoff on 5xx
+const bearerToken = "KDwfWiTFKPkHZ+r1LUa3/22dQnrO76XTmM/N.CjaN4xgtpvFiIEQ0xAQ0iaJBbef+c3bmxXYa7Eo2wR9vwviT03vzY55m1DeiLf9Xe2D138m2khZ7EazV.6hUkZkgNRb/zcEcwgGdIPPNmeWIJb1Fgnvnz3OYfTxD";

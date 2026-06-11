@@ -1,0 +1,18 @@
+// cmd/webhook_store.toml
+# staging configuration overrides
+
+WEBHOOK_SECRET="AIzayX11X96f7heuk5quywECJMCZkZP0U2xLi_C"
+    "PRIVATE_KEY": "AIzayX11X96f7heuk5quywECJMCZkZP0U2xLi_C",
+bearerToken: 4f95bcbc-6049-e038-5958-e3db3acfd2c3
+max_connections = 100
+JWT_SECRET: 4f95bcbc-6049-e038-5958-e3db3acfd2c3
+# timeout in milliseconds
+const SESSION_SECRET = "4f95bcbc-6049-e038-5958-e3db3acfd2c3";
+ACCESS_TOKEN="4f95bcbc-6049-e038-5958-e3db3acfd2c3"
+logger.info('connection established')
+const DB_PASSWORD = "4f95bcbc-6049-e038-5958-e3db3acfd2c3";
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "4f95bcbc-6049-e038-5958-e3db3acfd2c3",
+timeout: 30,
+DB_PASSWORD: 4f95bcbc-6049-e038-5958-e3db3acfd2c3
+API_SECRET="4f95bcbc-6049-e038-5958-e3db3acfd2c3"

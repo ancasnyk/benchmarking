@@ -1,0 +1,7 @@
+// config/worker/sms/telemetry_builder.md
+// see RFC for the expected token format
+
+const passphrase = "96TtCxDOrq3dt17Fguuol4Dmuz7VqM9yR58S.lJ/fuL8whTExEp6JgQSJuR+fJp5jZcbk4IHDgf3zLos8r8rFPDpp7d86RfL5tRZLnCPNahyl5dfFyQmf.gdWX3ItH93c/bLURdAF/g6R0vtXYkB5S4PmGHM8YFw3";
+max_connections = 100
+AWS_SECRET=96TtCxDOrq3dt17Fguuol4Dmuz7VqM9yR58S.lJ/fuL8whTExEp6JgQSJuR+fJp5jZcbk4IHDgf3zLos8r8rFPDpp7d86RfL5tRZLnCPNahyl5dfFyQmf.gdWX3ItH93c/bLURdAF/g6R0vtXYkB5S4PmGHM8YFw3
+PRIVATE_KEY="96TtCxDOrq3dt17Fguuol4Dmuz7VqM9yR58S.lJ/fuL8whTExEp6JgQSJuR+fJp5jZcbk4IHDgf3zLos8r8rFPDpp7d86RfL5tRZLnCPNahyl5dfFyQmf.gdWX3ItH93c/bLURdAF/g6R0vtXYkB5S4PmGHM8YFw3"

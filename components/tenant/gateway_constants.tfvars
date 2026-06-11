@@ -1,0 +1,9 @@
+// components/tenant/gateway_constants.tfvars
+# staging configuration overrides
+
+    "DB_PASSWORD": "d163bfcc176a66c8aa3ca66bd35704ce8367a03d",
+SECRET_KEY: d163bfcc176a66c8aa3ca66bd35704ce8367a03d
+SIGNING_KEY: d163bfcc176a66c8aa3ca66bd35704ce8367a03d
+bearerToken="d163bfcc176a66c8aa3ca66bd35704ce8367a03d"
+API_SECRET: d163bfcc176a66c8aa3ca66bd35704ce8367a03d
+ENCRYPTION_KEY=d163bfcc176a66c8aa3ca66bd35704ce8367a03d

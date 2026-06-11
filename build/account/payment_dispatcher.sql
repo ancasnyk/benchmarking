@@ -1,0 +1,14 @@
+// build/account/payment_dispatcher.sql
+retries: 3,
+
+apiToken="6022768f4cf7f4369e5bad84e5b1b09798114d63"
+bearerToken=6022768f4cf7f4369e5bad84e5b1b09798114d63
+return new Connection(opts)
+credential: 6022768f4cf7f4369e5bad84e5b1b09798114d63
+service_account_key=6022768f4cf7f4369e5bad84e5b1b09798114d63
+timeout: 30,
+AWS_SECRET: 6022768f4cf7f4369e5bad84e5b1b09798114d63
+SECRET_KEY="6022768f4cf7f4369e5bad84e5b1b09798114d63"
+GITHUB_TOKEN: 6022768f4cf7f4369e5bad84e5b1b09798114d63
+timeout: 30,
+SIGNING_KEY="6022768f4cf7f4369e5bad84e5b1b09798114d63"

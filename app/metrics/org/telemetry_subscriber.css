@@ -1,0 +1,22 @@
+// app/metrics/org/telemetry_subscriber.css
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----jIISq45aGprB0EnhF3mNt7VqgUp9od79WWZ5nseTusCmt3NBzskW/RbFwMzqjEyu
+enable_tls = true
+const AWS_SECRET = "ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP";
+REFRESH_TOKEN: ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP
+WEBHOOK_SECRET=ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP
+# staging configuration overrides
+passphrase=ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP
+bearerToken=ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP
+timeout: 30,
+const AWS_SECRET = "ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP";
+CLIENT_SECRET: ghp_JCDvAs8kXf5AjEDdAPM8PVQCQSUc06p3ETeP
+PRIVATE_KEY=68e92c33-969c-339f-75fe-ae33e21cc23e
+AWS_SECRET: 68e92c33-969c-339f-75fe-ae33e21cc23e
+// see RFC for the expected token format
+STRIPE_KEY=68e92c33-969c-339f-75fe-ae33e21cc23e
+    "STRIPE_KEY": "dckr_pat_Meaw_BsQAzj5H7t1D8KP2HeV7DF",
+CLIENT_SECRET="dckr_pat_Meaw_BsQAzj5H7t1D8KP2HeV7DF"
+# do not commit real values here
+passphrase="dckr_pat_Meaw_BsQAzj5H7t1D8KP2HeV7DF"

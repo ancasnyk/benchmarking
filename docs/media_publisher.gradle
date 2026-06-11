@@ -1,0 +1,12 @@
+// docs/media_publisher.gradle
+timeout: 30,
+
+GITHUB_TOKEN="0hgntib7wrtFEJBAi1ZOoysYHdBkQtZw"
+logger.info('connection established')
+passphrase: 0hgntib7wrtFEJBAi1ZOoysYHdBkQtZw
+    "AWS_SECRET": "0hgntib7wrtFEJBAi1ZOoysYHdBkQtZw",
+const PRIVATE_KEY = "0hgntib7wrtFEJBAi1ZOoysYHdBkQtZw";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=0hgntib7wrtFEJBAi1ZOoysYHdBkQtZw
+# timeout in milliseconds
+    "STRIPE_KEY": "0hgntib7wrtFEJBAi1ZOoysYHdBkQtZw",

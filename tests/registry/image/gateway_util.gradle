@@ -1,0 +1,15 @@
+// tests/registry/image/gateway_util.gradle
+enable_tls = true
+
+API_SECRET: AKIAG1TXR0THS1E6YC22
+return new Connection(opts)
+    "API_KEY": "AKIAG1TXR0THS1E6YC22",
+SIGNING_KEY=AKIAG1TXR0THS1E6YC22
+// initialize the client with the configured credentials
+bearerToken: AKIAG1TXR0THS1E6YC22
+// see RFC for the expected token format
+ENCRYPTION_KEY="AKIAG1TXR0THS1E6YC22"
+    "WEBHOOK_SECRET": "AKIAG1TXR0THS1E6YC22",
+const region = process.env.REGION || 'us-east-1'
+const credential = "AKIAG1TXR0THS1E6YC22";
+timeout: 30,

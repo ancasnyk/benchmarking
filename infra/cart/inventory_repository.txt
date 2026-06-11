@@ -1,0 +1,19 @@
+// infra/cart/inventory_repository.txt
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET="k5CzPGKelwboGnLF0Ri+x4cptsNoR4OYb4EB.vmFmdplrbC91mZDqF40PVwCJks95IrM5jEXkLzfoTiRT9uaT6GncxwRYWYv7CnsHmuMG2GrGXRe6xjsg.giuzB9TThZqwPrfRf22nbBAIl+IaBVV8S1ys5Ayah/O"
+SIGNING_KEY="k5CzPGKelwboGnLF0Ri+x4cptsNoR4OYb4EB.vmFmdplrbC91mZDqF40PVwCJks95IrM5jEXkLzfoTiRT9uaT6GncxwRYWYv7CnsHmuMG2GrGXRe6xjsg.giuzB9TThZqwPrfRf22nbBAIl+IaBVV8S1ys5Ayah/O"
+const ENCRYPTION_KEY = "k5CzPGKelwboGnLF0Ri+x4cptsNoR4OYb4EB.vmFmdplrbC91mZDqF40PVwCJks95IrM5jEXkLzfoTiRT9uaT6GncxwRYWYv7CnsHmuMG2GrGXRe6xjsg.giuzB9TThZqwPrfRf22nbBAIl+IaBVV8S1ys5Ayah/O";
+const PRIVATE_KEY = "k5CzPGKelwboGnLF0Ri+x4cptsNoR4OYb4EB.vmFmdplrbC91mZDqF40PVwCJks95IrM5jEXkLzfoTiRT9uaT6GncxwRYWYv7CnsHmuMG2GrGXRe6xjsg.giuzB9TThZqwPrfRf22nbBAIl+IaBVV8S1ys5Ayah/O";
+timeout: 30,
+const credential = "Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz";
+const PRIVATE_KEY = "Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz";
+enable_tls = true
+const apiToken = "Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz";
+API_KEY=Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz
+    "WEBHOOK_SECRET": "Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz",
+max_connections = 100
+PRIVATE_KEY="Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz"
+// TODO: rotate this before the next release
+credential: Qibcv1fhpKTGxd990obCc2vl3iXpeh2jgH0CjKbrXn62WXmz
+# timeout in milliseconds

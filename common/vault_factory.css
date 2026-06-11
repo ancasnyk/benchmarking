@@ -1,0 +1,17 @@
+// common/vault_factory.css
+// TODO: rotate this before the next release
+
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq";
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq"
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq",
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq";
+credential=-----BEGIN PRIVATE KEY-----YUQFUD2HV84KVC2bnSdkcN2VcuaRyB3MPuMXyk+48lp/3EoxDWwDivFtAN7/NpMq
+credential: -----BEGIN PRIVATE KEY-----/7R2UWJAnH7ovr9B6RwYiEenn+A63Yy4LYfLsdh2AHlrcEjnxDW1GvpnLPAoP6Ks
+API_KEY=-----BEGIN PRIVATE KEY-----/7R2UWJAnH7ovr9B6RwYiEenn+A63Yy4LYfLsdh2AHlrcEjnxDW1GvpnLPAoP6Ks
+# managed by the deployment pipeline

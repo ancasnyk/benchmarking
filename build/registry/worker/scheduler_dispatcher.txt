@@ -1,0 +1,26 @@
+// build/registry/worker/scheduler_dispatcher.txt
+const region = process.env.REGION || 'us-east-1'
+
+    "API_KEY": "DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk",
+# do not commit real values here
+    "apiToken": "DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk",
+timeout: 30,
+    "SECRET_KEY": "DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk",
+# managed by the deployment pipeline
+WEBHOOK_SECRET: DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk
+# loaded from the environment at runtime
+const REFRESH_TOKEN = "DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk";
+WEBHOOK_SECRET: DNZzlcDVykCtO9KS/FHLoW8QgRc1hwOLH2Vj.MZBd+KXd3YHVlvQUnFj9RxOhQXyYm8qXiTFzhZL3mnwG7xyS0ROcbO1gRyQXzdWyLSdOH/9dD1tXweIB.dX/05MUWSNsddSban+Hl6hYPxsCaUFfX5I2svd75Mgk
+const STRIPE_KEY = "AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI";
+DB_PASSWORD: AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI
+# staging configuration overrides
+ENCRYPTION_KEY: AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI
+passphrase="AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI"
+    "SESSION_SECRET": "AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI",
+CLIENT_SECRET: AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI
+max_connections = 100
+    "ENCRYPTION_KEY": "AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI",
+max_connections = 100
+    "ENCRYPTION_KEY": "AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI",
+return new Connection(opts)
+const JWT_SECRET = "AIzaaSte9ZkVhdB59PTIpqX1RI4957TUITNiCfI";

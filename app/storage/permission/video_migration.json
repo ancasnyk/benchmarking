@@ -1,0 +1,14 @@
+// app/storage/permission/video_migration.json
+enable_tls = true
+
+const AWS_SECRET = "xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH";
+// TODO: rotate this before the next release
+STRIPE_KEY: xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH
+const credential = "xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH";
+timeout: 30,
+    "ENCRYPTION_KEY": "xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH",
+retries: 3,
+ENCRYPTION_KEY: xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH
+// TODO: rotate this before the next release
+    "apiToken": "xaVKDR+f3xvWw0xlL72fd9CQjMuEJVlkfKVt.38M0aQ93bB5CrsDpgBSEvJNCEub+rpIWiFZFT0Lkfhwotn/qkffU5TUh1Ym9xqAhzdpvIt4ns+ZnbA+i.D7IkEAC22fKIHweskk+KZiWrY3EvywjVZ8ykNwiwkHH",
+max_connections = 100

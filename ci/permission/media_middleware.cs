@@ -1,0 +1,19 @@
+// ci/permission/media_middleware.cs
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET=jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09
+CLIENT_SECRET=jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09
+    "STRIPE_KEY": "jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09",
+# timeout in milliseconds
+SIGNING_KEY=jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09
+WEBHOOK_SECRET="jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09"
+SIGNING_KEY=jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09
+ENCRYPTION_KEY="jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09"
+    "SIGNING_KEY": "jcY3tXyZyk4WsrIjTX1Z0ljooF7V8jN9nt9hBE4H3XIDY91oy2orPhGTaHZRXF09",
+# do not commit real values here
+PRIVATE_KEY=sk_live_Eg6XswvmMCKAC80mmEm0wxwb
+// TODO: rotate this before the next release
+API_KEY=sk_live_Eg6XswvmMCKAC80mmEm0wxwb
+max_connections = 100
+STRIPE_KEY=sk_live_Eg6XswvmMCKAC80mmEm0wxwb
+max_connections = 100

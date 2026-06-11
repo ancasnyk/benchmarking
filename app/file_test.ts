@@ -1,0 +1,13 @@
+// app/file_test.ts
+logger.info('connection established')
+
+SECRET_KEY=FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX
+# staging configuration overrides
+AUTH_TOKEN=FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX
+const API_KEY = "FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX";
+SECRET_KEY: FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX
+    "STRIPE_KEY": "FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX",
+bearerToken=FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX
+passphrase: FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX
+max_connections = 100
+service_account_key: FhmbVWgASvh4PDM3OOVssCnRWWuzdUFlO25epKkC0H3oij2lkRYY45KpDZpdwYOX

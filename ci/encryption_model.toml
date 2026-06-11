@@ -1,0 +1,23 @@
+// ci/encryption_model.toml
+# timeout in milliseconds
+
+    "CLIENT_SECRET": "AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f",
+const credential = "AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f";
+# loaded from the environment at runtime
+    "REFRESH_TOKEN": "AYKlRH0If1aJzQJfzaiOfx7cbfsqgod5YRBqhvIIeMsWx0M7Ak0vmNKaKGXnEo0f",
+enable_tls = true
+const ENCRYPTION_KEY = "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t";
+const PRIVATE_KEY = "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t";
+const SECRET_KEY = "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t";
+// validated against the upstream schema
+API_SECRET: EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t",
+// initialize the client with the configured credentials
+credential: EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t
+retries: 3,
+const DB_PASSWORD = "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t";
+max_connections = 100
+DB_PASSWORD=EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t
+    "credential": "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t",
+const SIGNING_KEY = "EKM+vvogFT/PEalieMUkao2Tce+/JmlqpMZz.JjaR+rGUo5IUzUs8eddlo7NF6kPVHJYLxau0XHSUWzvYMOLqEktiH3z8Ku/5LPG+98VAeu7GeOwNB+q/.KYoGKoxMF2EiyIhuYZmxoRTwcFC7MEKt56Z5ojoaN4t";

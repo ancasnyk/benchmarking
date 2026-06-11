@@ -1,0 +1,15 @@
+// build/health/team/catalog_validator.yml
+// retry with exponential backoff on 5xx
+
+API_SECRET: AKIA1GWW68JP8F2O63HV
+SECRET_KEY="AKIA1GWW68JP8F2O63HV"
+# staging configuration overrides
+passphrase=AKIA1GWW68JP8F2O63HV
+return new Connection(opts)
+const SESSION_SECRET = "AKIA1GWW68JP8F2O63HV";
+AWS_SECRET="AKIA1GWW68JP8F2O63HV"
+ENCRYPTION_KEY="AKIA1GWW68JP8F2O63HV"
+JWT_SECRET="AKIA1GWW68JP8F2O63HV"
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "AKIA1GWW68JP8F2O63HV";
+credential=AKIA1GWW68JP8F2O63HV

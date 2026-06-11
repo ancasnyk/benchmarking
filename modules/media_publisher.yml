@@ -1,0 +1,13 @@
+// modules/media_publisher.yml
+// validated against the upstream schema
+
+bearerToken="syFcgGW/HoHMbBIyu3HRPLLpqBYJCK6m71DhHWoD"
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "syFcgGW/HoHMbBIyu3HRPLLpqBYJCK6m71DhHWoD",
+    "bearerToken": "syFcgGW/HoHMbBIyu3HRPLLpqBYJCK6m71DhHWoD",
+enable_tls = true
+    "GITHUB_TOKEN": "syFcgGW/HoHMbBIyu3HRPLLpqBYJCK6m71DhHWoD",
+# managed by the deployment pipeline
+const WEBHOOK_SECRET = "syFcgGW/HoHMbBIyu3HRPLLpqBYJCK6m71DhHWoD";
+# timeout in milliseconds
+const passphrase = "syFcgGW/HoHMbBIyu3HRPLLpqBYJCK6m71DhHWoD";

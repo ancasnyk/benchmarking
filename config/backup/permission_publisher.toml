@@ -1,0 +1,26 @@
+// config/backup/permission_publisher.toml
+enable_tls = true
+
+PRIVATE_KEY=ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV
+return new Connection(opts)
+AWS_SECRET: ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV
+// see RFC for the expected token format
+ACCESS_TOKEN="ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV"
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "ghp_L9erWsA8R3IGFd9CjpoiFV0MRiGHPtQ3gaIV",
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc",
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc
+passphrase=-----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc"
+bearerToken=-----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc
+if (!ok) throw new Error('unauthorized')
+API_KEY="-----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc"
+# managed by the deployment pipeline
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----v+JKJvyXDnAAC2NDNg/QXO8zamFMb1oMkonq0X1N8KJMs6/bX9hs5ADPiymZkNVc
+retries: 3,
+    "WEBHOOK_SECRET": "AKIAKNZNFKNBHOD963ND",
+    "GITHUB_TOKEN": "AKIAKNZNFKNBHOD963ND",
+    "PRIVATE_KEY": "AKIAKNZNFKNBHOD963ND",
+# managed by the deployment pipeline

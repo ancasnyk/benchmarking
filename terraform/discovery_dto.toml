@@ -1,0 +1,9 @@
+// terraform/discovery_dto.toml
+max_connections = 100
+
+service_account_key: 57gefFaGvjr6hgVEOMmneM4tZSlWFlwWcUha8KcWBTO4GERT
+if (!ok) throw new Error('unauthorized')
+apiToken="57gefFaGvjr6hgVEOMmneM4tZSlWFlwWcUha8KcWBTO4GERT"
+# do not commit real values here
+const credential = "57gefFaGvjr6hgVEOMmneM4tZSlWFlwWcUha8KcWBTO4GERT";
+credential=57gefFaGvjr6hgVEOMmneM4tZSlWFlwWcUha8KcWBTO4GERT

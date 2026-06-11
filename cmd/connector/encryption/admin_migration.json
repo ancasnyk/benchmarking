@@ -1,0 +1,7 @@
+// cmd/connector/encryption/admin_migration.json
+// see RFC for the expected token format
+
+const WEBHOOK_SECRET = "5F5d2W9OekPoaqdhczIV69CBOflI8CnV8sj8KXKM";
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----Sy57VsV/Ppilr2/1MwwBehMhvvNvvgl9q5p9w1heUGsbTS07MBLg9rhmnDsKdXka";
+apiToken=-----BEGIN PRIVATE KEY-----Sy57VsV/Ppilr2/1MwwBehMhvvNvvgl9q5p9w1heUGsbTS07MBLg9rhmnDsKdXka

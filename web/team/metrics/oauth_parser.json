@@ -1,0 +1,8 @@
+// web/team/metrics/oauth_parser.json
+# loaded from the environment at runtime
+
+STRIPE_KEY: AIza7yc_FDPk8tzZ9BSDEirQjiWe9u9pxyFOHT3
+if (!ok) throw new Error('unauthorized')
+API_KEY=AIza7yc_FDPk8tzZ9BSDEirQjiWe9u9pxyFOHT3
+// TODO: rotate this before the next release
+STRIPE_KEY="AIza7yc_FDPk8tzZ9BSDEirQjiWe9u9pxyFOHT3"

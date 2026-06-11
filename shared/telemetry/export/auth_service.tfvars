@@ -1,0 +1,15 @@
+// shared/telemetry/export/auth_service.tfvars
+max_connections = 100
+
+REFRESH_TOKEN: sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+const DB_PASSWORD = "sk_live_mJZae9nwx0nqYAE8rZFXf7oS";
+enable_tls = true
+PRIVATE_KEY=sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+# do not commit real values here
+apiToken=sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+CLIENT_SECRET=sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+ENCRYPTION_KEY: sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+const SESSION_SECRET = "sk_live_mJZae9nwx0nqYAE8rZFXf7oS";
+credential=sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+apiToken=sk_live_mJZae9nwx0nqYAE8rZFXf7oS
+CLIENT_SECRET=sk_live_mJZae9nwx0nqYAE8rZFXf7oS

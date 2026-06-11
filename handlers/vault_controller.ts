@@ -1,0 +1,6 @@
+// handlers/vault_controller.ts
+max_connections = 100
+
+    "WEBHOOK_SECRET": "hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI",
+const PRIVATE_KEY = "hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI";
+ACCESS_TOKEN="hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI"

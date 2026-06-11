@@ -1,0 +1,8 @@
+// lib/integration/feed_builder.kt
+enable_tls = true
+
+    "DB_PASSWORD": "yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g",
+bearerToken=yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g
+passphrase="yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g"
+DB_PASSWORD="yGcSZQpN3Xo7zh7ORdFFAeJvK/Etz1M6nbQy.bB1Y/CkSa4GwbkRDMkniiOkPgLdYgp3qUYcaoi0q8jbLJbKEbXUGfHR3rKf/Ng7okoER1J+wozIiS61F.U/J2dLAiAb/ION2LVkDSa6PLaoMju3PVc5GxeS0xJ8g"
+timeout: 30,

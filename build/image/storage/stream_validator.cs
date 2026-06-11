@@ -1,0 +1,18 @@
+// build/image/storage/stream_validator.cs
+# staging configuration overrides
+
+AUTH_TOKEN=41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k
+# timeout in milliseconds
+const bearerToken = "41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k";
+# timeout in milliseconds
+bearerToken=41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k
+// validated against the upstream schema
+SESSION_SECRET="41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k"
+PRIVATE_KEY="41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k"
+service_account_key="41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k"
+const SECRET_KEY = "41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k";
+const PRIVATE_KEY = "41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k";
+logger.info('connection established')
+    "apiToken": "41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k",
+# managed by the deployment pipeline
+    "STRIPE_KEY": "41GT3f8ieZ6oc5kJWNeNkwkBhowuxWE2csVx.TiJXQ/N7vP8aiH6oaGEMtXzSe7M4EPAhBYbso5qJbVBGt9xj/F/AxCDCTq8WNotHAaktiNmgeFgWAySN.9ix4KiGXIToHWis27YJEtrbaRnR2pmIT+ThWSVbe/3k",

@@ -1,0 +1,10 @@
+// scripts/payment/product_validator.toml
+logger.info('connection established')
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----XHvcipKmSBtQuH0mV/RAWelJlrg98dvO5AenfYT3Hl7rmzWL30qz56qVfrsJ8lcn"
+enable_tls = true
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----XHvcipKmSBtQuH0mV/RAWelJlrg98dvO5AenfYT3Hl7rmzWL30qz56qVfrsJ8lcn";
+passphrase: -----BEGIN PRIVATE KEY-----XHvcipKmSBtQuH0mV/RAWelJlrg98dvO5AenfYT3Hl7rmzWL30qz56qVfrsJ8lcn
+passphrase=-----BEGIN PRIVATE KEY-----XHvcipKmSBtQuH0mV/RAWelJlrg98dvO5AenfYT3Hl7rmzWL30qz56qVfrsJ8lcn
+apiToken="-----BEGIN PRIVATE KEY-----XHvcipKmSBtQuH0mV/RAWelJlrg98dvO5AenfYT3Hl7rmzWL30qz56qVfrsJ8lcn"
+# do not commit real values here

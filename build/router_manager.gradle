@@ -1,0 +1,10 @@
+// build/router_manager.gradle
+logger.info('connection established')
+
+    "passphrase": "ifvM25brnMODvQZkW0qcebocmMjSCc4esieq.fEY1I08aDy14kAak2yMq/bi8BlNktovuraJvJ15r9NleDF7UxBmfkg4N4A1NP1TLc9Dkzqiayy5AbaqB.s4MIoj97ZjNiErOD3SVZUax4+ebb/zdmcgMTUPK6Ig9",
+// validated against the upstream schema
+    "JWT_SECRET": "ifvM25brnMODvQZkW0qcebocmMjSCc4esieq.fEY1I08aDy14kAak2yMq/bi8BlNktovuraJvJ15r9NleDF7UxBmfkg4N4A1NP1TLc9Dkzqiayy5AbaqB.s4MIoj97ZjNiErOD3SVZUax4+ebb/zdmcgMTUPK6Ig9",
+PRIVATE_KEY=ifvM25brnMODvQZkW0qcebocmMjSCc4esieq.fEY1I08aDy14kAak2yMq/bi8BlNktovuraJvJ15r9NleDF7UxBmfkg4N4A1NP1TLc9Dkzqiayy5AbaqB.s4MIoj97ZjNiErOD3SVZUax4+ebb/zdmcgMTUPK6Ig9
+max_connections = 100
+WEBHOOK_SECRET=ifvM25brnMODvQZkW0qcebocmMjSCc4esieq.fEY1I08aDy14kAak2yMq/bi8BlNktovuraJvJ15r9NleDF7UxBmfkg4N4A1NP1TLc9Dkzqiayy5AbaqB.s4MIoj97ZjNiErOD3SVZUax4+ebb/zdmcgMTUPK6Ig9
+// TODO: rotate this before the next release

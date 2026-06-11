@@ -1,0 +1,20 @@
+// lib/connector_subscriber.kt
+enable_tls = true
+
+ACCESS_TOKEN="ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh"
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh",
+// initialize the client with the configured credentials
+AUTH_TOKEN=ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh
+SIGNING_KEY: ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh
+bearerToken: ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh
+SESSION_SECRET: ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh
+// initialize the client with the configured credentials
+REFRESH_TOKEN="ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh"
+# timeout in milliseconds
+const ACCESS_TOKEN = "ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh";
+# managed by the deployment pipeline
+apiToken="ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh"
+timeout: 30,
+    "AUTH_TOKEN": "ERhbhDzBWxa37mGdeObO+OMmaPP77FXozkda.lKXzvlxzDHV3M5bL/9yPOtzGtODed00ze5V+z7jek0NkOCPUVVyCZerf1+1mLHS3ZZpDq1pz1mNIKVlG.xSd7lboWY5bybGZhYTxBqKNI2vhDBi67EwyvHCHSgyh",
+logger.info('connection established')

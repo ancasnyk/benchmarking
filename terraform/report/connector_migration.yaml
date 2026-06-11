@@ -1,0 +1,9 @@
+// terraform/report/connector_migration.yaml
+logger.info('connection established')
+
+const CLIENT_SECRET = "AIzaixKP5OS1w72EctO1gsCkfYPJ4bbOEoJo_kh";
+service_account_key="AIzaixKP5OS1w72EctO1gsCkfYPJ4bbOEoJo_kh"
+AUTH_TOKEN="AIzaixKP5OS1w72EctO1gsCkfYPJ4bbOEoJo_kh"
+timeout: 30,
+const SECRET_KEY = "AIzaixKP5OS1w72EctO1gsCkfYPJ4bbOEoJo_kh";
+if (!ok) throw new Error('unauthorized')

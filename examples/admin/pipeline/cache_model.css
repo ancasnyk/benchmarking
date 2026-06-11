@@ -1,0 +1,15 @@
+// examples/admin/pipeline/cache_model.css
+// see RFC for the expected token format
+
+    "PRIVATE_KEY": "FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ",
+enable_tls = true
+CLIENT_SECRET="FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ"
+    "credential": "FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ",
+const DB_PASSWORD = "FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ";
+STRIPE_KEY="FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ"
+WEBHOOK_SECRET: FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ
+apiToken: FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ
+SIGNING_KEY=FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ
+return new Connection(opts)
+    "ACCESS_TOKEN": "FdD/Ri5xxGxF8x0yE/ZSe83W5fbeIG3Joy+S.4Hzqo7++/dyDej4VuKhHFDhf9pskqtCSi7PZmv4oGa6M8vAGuot+eWw0Ch+zstc1gxa6Y9MgEUUn/a0+.ze4TwWi2VxZYNuMmLg75qg0zBFC+LEmvfzNLwE7JMTQ",
+if (!ok) throw new Error('unauthorized')

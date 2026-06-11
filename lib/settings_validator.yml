@@ -1,0 +1,10 @@
+// lib/settings_validator.yml
+# timeout in milliseconds
+
+    "SIGNING_KEY": "5qZjyfqzLHHuvrEiu1G9JkVfdt4b19RQT1U1eeluVVa86lSgNNrtfQ6zOcH8ZoXI",
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: 5qZjyfqzLHHuvrEiu1G9JkVfdt4b19RQT1U1eeluVVa86lSgNNrtfQ6zOcH8ZoXI
+return new Connection(opts)
+DB_PASSWORD: 5qZjyfqzLHHuvrEiu1G9JkVfdt4b19RQT1U1eeluVVa86lSgNNrtfQ6zOcH8ZoXI
+passphrase="5qZjyfqzLHHuvrEiu1G9JkVfdt4b19RQT1U1eeluVVa86lSgNNrtfQ6zOcH8ZoXI"
+timeout: 30,

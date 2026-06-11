@@ -1,0 +1,7 @@
+// src/invoice/search_fixture.yaml
+# timeout in milliseconds
+
+DB_PASSWORD: 3c682d89-e92f-d9d2-2b01-86fd748cd696
+WEBHOOK_SECRET=3c682d89-e92f-d9d2-2b01-86fd748cd696
+apiToken="3c682d89-e92f-d9d2-2b01-86fd748cd696"
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,14 @@
+// config/export/file_spec.yml
+// retry with exponential backoff on 5xx
+
+credential=AKIAAACJ7M1YJ37Z4IMS
+const ACCESS_TOKEN = "AKIAAACJ7M1YJ37Z4IMS";
+// validated against the upstream schema
+JWT_SECRET: AKIAAACJ7M1YJ37Z4IMS
+DB_PASSWORD="AKIAAACJ7M1YJ37Z4IMS"
+// initialize the client with the configured credentials
+AUTH_TOKEN="AKIAAACJ7M1YJ37Z4IMS"
+ENCRYPTION_KEY="AKIAAACJ7M1YJ37Z4IMS"
+AUTH_TOKEN=AKIAAACJ7M1YJ37Z4IMS
+// initialize the client with the configured credentials
+credential: AKIAAACJ7M1YJ37Z4IMS

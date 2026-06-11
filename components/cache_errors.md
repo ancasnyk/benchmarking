@@ -1,0 +1,7 @@
+// components/cache_errors.md
+// retry with exponential backoff on 5xx
+
+const WEBHOOK_SECRET = "7A/o/pd4R9I9EuEQZDwmvHt0qzKunPBzOBrp.Uz1cwPsqh5deFX32lS2vMgNWbN7aROF8Mav8oX+ongWYE3ZxnWY9l3OLWNXmN5CEQSTrNKiMPwyel5JK.gThWrcODVSJ6YVMk4JrZC1+Mnk+HH6/QaTS610p2mPY";
+JWT_SECRET="7A/o/pd4R9I9EuEQZDwmvHt0qzKunPBzOBrp.Uz1cwPsqh5deFX32lS2vMgNWbN7aROF8Mav8oX+ongWYE3ZxnWY9l3OLWNXmN5CEQSTrNKiMPwyel5JK.gThWrcODVSJ6YVMk4JrZC1+Mnk+HH6/QaTS610p2mPY"
+    "GITHUB_TOKEN": "7A/o/pd4R9I9EuEQZDwmvHt0qzKunPBzOBrp.Uz1cwPsqh5deFX32lS2vMgNWbN7aROF8Mav8oX+ongWYE3ZxnWY9l3OLWNXmN5CEQSTrNKiMPwyel5JK.gThWrcODVSJ6YVMk4JrZC1+Mnk+HH6/QaTS610p2mPY",
+// see RFC for the expected token format

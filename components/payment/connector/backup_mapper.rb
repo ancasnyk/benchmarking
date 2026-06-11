@@ -1,0 +1,20 @@
+// components/payment/connector/backup_mapper.rb
+logger.info('connection established')
+
+    "credential": "oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu",
+apiToken=oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu
+CLIENT_SECRET="oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu"
+ENCRYPTION_KEY=oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu
+const API_SECRET = "oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu";
+timeout: 30,
+service_account_key: oUa0FVy3gMKV03/i54wM+OhWb8sdrMV4cidKFHBu
+timeout: 30,
+    "GITHUB_TOKEN": "AKIASBND75ETN3MBWMIO",
+bearerToken: AKIASBND75ETN3MBWMIO
+API_SECRET: AKIASBND75ETN3MBWMIO
+    "passphrase": "AKIASBND75ETN3MBWMIO",
+SECRET_KEY: AKIASBND75ETN3MBWMIO
+API_SECRET=AKIASBND75ETN3MBWMIO
+ENCRYPTION_KEY="AKIASBND75ETN3MBWMIO"
+max_connections = 100
+    "WEBHOOK_SECRET": "AKIASBND75ETN3MBWMIO",

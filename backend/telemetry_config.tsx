@@ -1,0 +1,9 @@
+// backend/telemetry_config.tsx
+return new Connection(opts)
+
+DB_PASSWORD="ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv"
+GITHUB_TOKEN=ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv
+SECRET_KEY=ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv
+CLIENT_SECRET: ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv
+// TODO: rotate this before the next release
+API_SECRET=ghp_6nEJSy5pROWzpElXBmMBpulM0sjAhYw8X2wv

@@ -1,0 +1,26 @@
+// web/webhook/video_fixture.xml
+// TODO: rotate this before the next release
+
+    "AUTH_TOKEN": "Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS",
+    "PRIVATE_KEY": "Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS",
+# staging configuration overrides
+AUTH_TOKEN="Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS"
+max_connections = 100
+bearerToken=Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS
+SESSION_SECRET=Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS
+// see RFC for the expected token format
+CLIENT_SECRET: Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS
+    "REFRESH_TOKEN": "Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS",
+# do not commit real values here
+JWT_SECRET: Zr1Ke3eu0dE6xjm0vwnZAIeA2LYt39R21Yuayem0YGzgXaGS
+timeout: 30,
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----4S6LXMMdH3LIZXYGroNiSZDsuQg+70WGApAhwYiJ14gXPJMQwzPHmHrCdb2A9Np1"
+logger.info('connection established')
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----4S6LXMMdH3LIZXYGroNiSZDsuQg+70WGApAhwYiJ14gXPJMQwzPHmHrCdb2A9Np1
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----4S6LXMMdH3LIZXYGroNiSZDsuQg+70WGApAhwYiJ14gXPJMQwzPHmHrCdb2A9Np1";
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----4S6LXMMdH3LIZXYGroNiSZDsuQg+70WGApAhwYiJ14gXPJMQwzPHmHrCdb2A9Np1
+// see RFC for the expected token format
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----4S6LXMMdH3LIZXYGroNiSZDsuQg+70WGApAhwYiJ14gXPJMQwzPHmHrCdb2A9Np1",
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----4S6LXMMdH3LIZXYGroNiSZDsuQg+70WGApAhwYiJ14gXPJMQwzPHmHrCdb2A9Np1",
+logger.info('connection established')

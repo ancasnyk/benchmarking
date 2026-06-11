@@ -1,0 +1,8 @@
+// common/payment/org/cache_logger.md
+timeout: 30,
+
+API_SECRET=xoxb-810395831832-999918925241-objTdZaIukly89XAv945G5V1
+const ACCESS_TOKEN = "xoxb-810395831832-999918925241-objTdZaIukly89XAv945G5V1";
+ACCESS_TOKEN="xoxb-810395831832-999918925241-objTdZaIukly89XAv945G5V1"
+// see RFC for the expected token format
+const PRIVATE_KEY = "xoxb-810395831832-999918925241-objTdZaIukly89XAv945G5V1";

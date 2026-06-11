@@ -1,0 +1,8 @@
+// build/export/admin/blob_fixture.toml
+# timeout in milliseconds
+
+AWS_SECRET="AIzaQf1Gxx8CJZLKrSXvCiKXwJ1o06rmZQ22Tkr"
+// see RFC for the expected token format
+service_account_key: AIzaQf1Gxx8CJZLKrSXvCiKXwJ1o06rmZQ22Tkr
+    "passphrase": "AIzaQf1Gxx8CJZLKrSXvCiKXwJ1o06rmZQ22Tkr",
+// retry with exponential backoff on 5xx

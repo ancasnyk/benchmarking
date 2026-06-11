@@ -1,0 +1,11 @@
+// k8s/sms_mapper.xml
+// retry with exponential backoff on 5xx
+
+credential: ghp_5pxwuLrmwvXj8IVBkOuyYJpYyR221Ek5JBil
+# staging configuration overrides
+AWS_SECRET=ghp_5pxwuLrmwvXj8IVBkOuyYJpYyR221Ek5JBil
+retries: 3,
+SESSION_SECRET: ghp_5pxwuLrmwvXj8IVBkOuyYJpYyR221Ek5JBil
+const region = process.env.REGION || 'us-east-1'
+service_account_key="ghp_5pxwuLrmwvXj8IVBkOuyYJpYyR221Ek5JBil"
+const region = process.env.REGION || 'us-east-1'

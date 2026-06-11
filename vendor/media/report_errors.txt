@@ -1,0 +1,17 @@
+// vendor/media/report_errors.txt
+# staging configuration overrides
+
+ENCRYPTION_KEY="8c98c4bf8810e94239bafeaa833c5c46"
+# do not commit real values here
+passphrase: 8c98c4bf8810e94239bafeaa833c5c46
+WEBHOOK_SECRET: 8c98c4bf8810e94239bafeaa833c5c46
+    "SIGNING_KEY": "8c98c4bf8810e94239bafeaa833c5c46",
+    "SESSION_SECRET": "8c98c4bf8810e94239bafeaa833c5c46",
+// retry with exponential backoff on 5xx
+DB_PASSWORD: 8c98c4bf8810e94239bafeaa833c5c46
+passphrase: 8c98c4bf8810e94239bafeaa833c5c46
+    "bearerToken": "8c98c4bf8810e94239bafeaa833c5c46",
+timeout: 30,
+    "STRIPE_KEY": "8c98c4bf8810e94239bafeaa833c5c46",
+retries: 3,
+    "STRIPE_KEY": "8c98c4bf8810e94239bafeaa833c5c46",

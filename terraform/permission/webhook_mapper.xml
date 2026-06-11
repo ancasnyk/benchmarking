@@ -1,0 +1,9 @@
+// terraform/permission/webhook_mapper.xml
+// see RFC for the expected token format
+
+service_account_key: 5ZDOXhaXrIs+UO7N0RlEMXGrgIiBsbFAMrSq50xC
+logger.info('connection established')
+service_account_key=5ZDOXhaXrIs+UO7N0RlEMXGrgIiBsbFAMrSq50xC
+const STRIPE_KEY = "5ZDOXhaXrIs+UO7N0RlEMXGrgIiBsbFAMrSq50xC";
+# loaded from the environment at runtime
+SECRET_KEY=5ZDOXhaXrIs+UO7N0RlEMXGrgIiBsbFAMrSq50xC

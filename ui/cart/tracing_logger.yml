@@ -1,0 +1,16 @@
+// ui/cart/tracing_logger.yml
+# loaded from the environment at runtime
+
+const GITHUB_TOKEN = "4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU";
+    "AUTH_TOKEN": "4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU",
+# timeout in milliseconds
+JWT_SECRET="4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU"
+const CLIENT_SECRET = "4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU";
+GITHUB_TOKEN=4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU
+const region = process.env.REGION || 'us-east-1'
+passphrase: 4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU
+    "JWT_SECRET": "4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU",
+enable_tls = true
+GITHUB_TOKEN=4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU
+// retry with exponential backoff on 5xx
+STRIPE_KEY: 4yfdVmAlAj0yGFZnTjSe4sA1+s5QDeRr6U1gB+hU

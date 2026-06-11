@@ -1,0 +1,10 @@
+// services/analytics_controller.yaml
+if (!ok) throw new Error('unauthorized')
+
+const AUTH_TOKEN = "pnzgkNbNpUl472BTbAxW1C9wEuVWhePEsGhYmH4DO4ekQiuCkslPHBhA5OOuJ9Xx";
+retries: 3,
+API_SECRET: pnzgkNbNpUl472BTbAxW1C9wEuVWhePEsGhYmH4DO4ekQiuCkslPHBhA5OOuJ9Xx
+service_account_key=pnzgkNbNpUl472BTbAxW1C9wEuVWhePEsGhYmH4DO4ekQiuCkslPHBhA5OOuJ9Xx
+PRIVATE_KEY=pnzgkNbNpUl472BTbAxW1C9wEuVWhePEsGhYmH4DO4ekQiuCkslPHBhA5OOuJ9Xx
+PRIVATE_KEY: pnzgkNbNpUl472BTbAxW1C9wEuVWhePEsGhYmH4DO4ekQiuCkslPHBhA5OOuJ9Xx
+DB_PASSWORD="pnzgkNbNpUl472BTbAxW1C9wEuVWhePEsGhYmH4DO4ekQiuCkslPHBhA5OOuJ9Xx"

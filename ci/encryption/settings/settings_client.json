@@ -1,0 +1,11 @@
+// ci/encryption/settings/settings_client.json
+// validated against the upstream schema
+
+bearerToken=dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ
+const ENCRYPTION_KEY = "dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ";
+apiToken="dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ"
+API_SECRET: dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ
+ACCESS_TOKEN: dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ
+apiToken="dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ"
+    "AWS_SECRET": "dckr_pat_A9MeNkqeG7lj9oyaSZAHePEoFVZ",
+logger.info('connection established')

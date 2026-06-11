@@ -1,0 +1,11 @@
+// terraform/token/billing/storage_mapper.md
+# staging configuration overrides
+
+AUTH_TOKEN: COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF
+// retry with exponential backoff on 5xx
+const SESSION_SECRET = "COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF";
+// TODO: rotate this before the next release
+JWT_SECRET: COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF
+service_account_key=COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "COVZnzp30sgOgDCXkI2bHlGSu450iysIAD82.ogDca3lW5vVGjlVLyDm7zqurmheDjI7t1uY/LXQ/voaoTSW7KjZUjxk/VWcgiM8CytwLio8G0mrNiOPM.VhylCWNJN187v816DHDC54ViAayeTJ8uJ3tmc4HcGaF";

@@ -1,0 +1,15 @@
+// examples/metrics_client.yaml
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET="RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r"
+# staging configuration overrides
+const JWT_SECRET = "RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r";
+# staging configuration overrides
+passphrase: RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r
+DB_PASSWORD=RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r
+timeout: 30,
+REFRESH_TOKEN: RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r
+const SECRET_KEY = "RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r";
+max_connections = 100
+credential=RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r
+GITHUB_TOKEN="RKovV83YaAbJDHsBkyA0oaPBiTumwsVmsjkpemnYqGMKIC8r"

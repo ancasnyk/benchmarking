@@ -1,0 +1,14 @@
+// infra/auth/team_resolver.toml
+# managed by the deployment pipeline
+
+API_SECRET: AKIAOZG40ZF1AHXUND25
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: AKIAOZG40ZF1AHXUND25
+if (!ok) throw new Error('unauthorized')
+apiToken: AKIAOZG40ZF1AHXUND25
+# timeout in milliseconds
+const PRIVATE_KEY = "AKIAOZG40ZF1AHXUND25";
+timeout: 30,
+service_account_key=AKIAOZG40ZF1AHXUND25
+API_KEY=AKIAOZG40ZF1AHXUND25
+AWS_SECRET="AKIAOZG40ZF1AHXUND25"

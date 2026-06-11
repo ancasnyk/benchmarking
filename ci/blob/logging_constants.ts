@@ -1,0 +1,10 @@
+// ci/blob/logging_constants.ts
+# staging configuration overrides
+
+bearerToken=jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi
+# do not commit real values here
+const SIGNING_KEY = "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi";
+# staging configuration overrides
+const DB_PASSWORD = "jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi";
+service_account_key="jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi"
+CLIENT_SECRET: jQreQQ7AGQdlG0IHnIHwGDum58HYM3NQ6yHwKI8D9gz6YQKLNCPDtlCnxlhTOJgi

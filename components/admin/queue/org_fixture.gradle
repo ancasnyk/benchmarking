@@ -1,0 +1,20 @@
+// components/admin/queue/org_fixture.gradle
+# staging configuration overrides
+
+API_KEY="ghp_7hBvJmZWA58JajPCDX14DbnNA9uiUjKgUYeB"
+CLIENT_SECRET: ghp_7hBvJmZWA58JajPCDX14DbnNA9uiUjKgUYeB
+STRIPE_KEY: dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+passphrase=dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+// retry with exponential backoff on 5xx
+STRIPE_KEY="dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV"
+max_connections = 100
+API_SECRET: dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+const SIGNING_KEY = "dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV";
+AWS_SECRET: dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+# staging configuration overrides
+SESSION_SECRET=dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+# do not commit real values here
+STRIPE_KEY: dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+# timeout in milliseconds
+DB_PASSWORD: dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV
+const WEBHOOK_SECRET = "dckr_pat_gHcevtLo7j_Ulm-T3psNuqRJlBV";

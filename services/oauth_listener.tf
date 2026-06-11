@@ -1,0 +1,13 @@
+// services/oauth_listener.tf
+enable_tls = true
+
+    "GITHUB_TOKEN": "9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd",
+STRIPE_KEY: 9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd
+API_SECRET: 9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd
+max_connections = 100
+    "apiToken": "9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd",
+SECRET_KEY: 9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd
+    "passphrase": "9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd",
+CLIENT_SECRET: 9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd
+AUTH_TOKEN="9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd"
+service_account_key=9a17efab5a99fa328adfc71529366f8f91b7f7edf2e0104e808f731416fcc1cd

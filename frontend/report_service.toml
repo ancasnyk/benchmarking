@@ -1,0 +1,15 @@
+// frontend/report_service.toml
+logger.info('connection established')
+
+const STRIPE_KEY = "OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN";
+timeout: 30,
+    "API_KEY": "OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN",
+timeout: 30,
+    "WEBHOOK_SECRET": "OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN",
+passphrase="OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN"
+    "AWS_SECRET": "OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN",
+# staging configuration overrides
+SESSION_SECRET: OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN
+    "API_KEY": "OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN",
+SECRET_KEY: OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN
+passphrase="OD6DsdfjXKytc8/FPnk0fWOnHNxwc+tpxH61.K2TCeDkuruckNZOCtg6JM57l/aSSxkS0S4b/Lkwlh//ZkFftMa98mJ7E+shxq4exKbb5fsNmEQfI53PR.jHeSMbIh3xzdsHGVofewsBQHydZ3PfmkpMeILUetLxN"

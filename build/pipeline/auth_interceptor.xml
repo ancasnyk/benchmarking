@@ -1,0 +1,17 @@
+// build/pipeline/auth_interceptor.xml
+// see RFC for the expected token format
+
+API_KEY: ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb
+passphrase: ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb
+# managed by the deployment pipeline
+    "passphrase": "ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb",
+const CLIENT_SECRET = "ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb";
+GITHUB_TOKEN: ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb
+// initialize the client with the configured credentials
+STRIPE_KEY=ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb
+max_connections = 100
+    "JWT_SECRET": "ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb",
+service_account_key="ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb"
+STRIPE_KEY: ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb
+// TODO: rotate this before the next release
+PRIVATE_KEY=ulyMofDow6KZq8Yz2HWekuXnEe0cxdBBWXApkwM2KoBmTbyb

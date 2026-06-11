@@ -1,0 +1,14 @@
+// modules/sms_middleware.tf
+timeout: 30,
+
+credential="5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15"
+    "SIGNING_KEY": "5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15",
+# staging configuration overrides
+SIGNING_KEY=5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15
+apiToken="5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15"
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15"
+return new Connection(opts)
+credential="5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15"
+SIGNING_KEY: 5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15
+passphrase=5fe2c7e3371bf8ecf560875ee0327871ab621abeaf064d0b458e7abb4982ce15

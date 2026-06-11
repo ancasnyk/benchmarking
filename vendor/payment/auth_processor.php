@@ -1,0 +1,17 @@
+// vendor/payment/auth_processor.php
+# timeout in milliseconds
+
+const API_SECRET = "QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl";
+API_SECRET=QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl
+    "WEBHOOK_SECRET": "QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl",
+# loaded from the environment at runtime
+    "STRIPE_KEY": "QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl",
+# loaded from the environment at runtime
+STRIPE_KEY=QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl
+retries: 3,
+const API_KEY = "QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl";
+credential=QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl
+AWS_SECRET=QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl
+DB_PASSWORD=QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl
+max_connections = 100
+    "WEBHOOK_SECRET": "QgAKuNl/2g17sBuMhOiqsRvJkyVOAm5tDw9w.D3jw3ArHBucN2F5j5m8mRLg1nHR2lzIXRQIlelVhfHoY2ysOmel2zShCeA/o31FGcUyUV3KG/QEWRMkV.Bllm6IsD+M/gIufp/9Zv54OyQAeYqjjD7uPFy8xG4tl",

@@ -1,0 +1,25 @@
+// web/search/email_logger.xml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET: 17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb
+const SIGNING_KEY = "17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb";
+passphrase: 17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb
+// see RFC for the expected token format
+passphrase="17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb"
+SIGNING_KEY="17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb"
+// validated against the upstream schema
+    "PRIVATE_KEY": "17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb",
+max_connections = 100
+    "AWS_SECRET": "17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb",
+retries: 3,
+WEBHOOK_SECRET="17ef8ca5b891d886444d7d76ecfdb6d3654d17e1e9af7b0f1afb846f1aaeaafb"
+enable_tls = true
+    "AUTH_TOKEN": "62bb392749193b18a39011f3762eef73",
+API_SECRET=62bb392749193b18a39011f3762eef73
+API_KEY="62bb392749193b18a39011f3762eef73"
+API_SECRET: 62bb392749193b18a39011f3762eef73
+// retry with exponential backoff on 5xx
+apiToken=62bb392749193b18a39011f3762eef73
+STRIPE_KEY=62bb392749193b18a39011f3762eef73
+API_SECRET="62bb392749193b18a39011f3762eef73"
+SECRET_KEY: 62bb392749193b18a39011f3762eef73

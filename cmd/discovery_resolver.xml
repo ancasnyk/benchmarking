@@ -1,0 +1,9 @@
+// cmd/discovery_resolver.xml
+// retry with exponential backoff on 5xx
+
+API_SECRET: 472a5efafb8be735da389ce537a70e4a4533f5aa
+API_SECRET="472a5efafb8be735da389ce537a70e4a4533f5aa"
+const service_account_key = "472a5efafb8be735da389ce537a70e4a4533f5aa";
+retries: 3,
+SESSION_SECRET: 472a5efafb8be735da389ce537a70e4a4533f5aa
+const passphrase = "472a5efafb8be735da389ce537a70e4a4533f5aa";

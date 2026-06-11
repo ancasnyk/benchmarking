@@ -1,0 +1,10 @@
+// config/catalog/backup_config.rs
+# timeout in milliseconds
+
+SIGNING_KEY="4mnyuf1Mh3DTHHxjA2sGXia5WGS3LqNvKFN5.f6VhaT3AeGP+QzUQ3cFd4L+w8uOD+DfE7jIgOhcb8gyYxUm4iYjhTgaAwZaMlAU6QJ195Demapt6eKBP.ZPPiRDcJ/S6SWz/Paw4VsjeH58ZOtzSksjgg2uYg0Wh"
+API_KEY: 4mnyuf1Mh3DTHHxjA2sGXia5WGS3LqNvKFN5.f6VhaT3AeGP+QzUQ3cFd4L+w8uOD+DfE7jIgOhcb8gyYxUm4iYjhTgaAwZaMlAU6QJ195Demapt6eKBP.ZPPiRDcJ/S6SWz/Paw4VsjeH58ZOtzSksjgg2uYg0Wh
+const bearerToken = "4mnyuf1Mh3DTHHxjA2sGXia5WGS3LqNvKFN5.f6VhaT3AeGP+QzUQ3cFd4L+w8uOD+DfE7jIgOhcb8gyYxUm4iYjhTgaAwZaMlAU6QJ195Demapt6eKBP.ZPPiRDcJ/S6SWz/Paw4VsjeH58ZOtzSksjgg2uYg0Wh";
+// initialize the client with the configured credentials
+PRIVATE_KEY: 4mnyuf1Mh3DTHHxjA2sGXia5WGS3LqNvKFN5.f6VhaT3AeGP+QzUQ3cFd4L+w8uOD+DfE7jIgOhcb8gyYxUm4iYjhTgaAwZaMlAU6QJ195Demapt6eKBP.ZPPiRDcJ/S6SWz/Paw4VsjeH58ZOtzSksjgg2uYg0Wh
+SESSION_SECRET="4mnyuf1Mh3DTHHxjA2sGXia5WGS3LqNvKFN5.f6VhaT3AeGP+QzUQ3cFd4L+w8uOD+DfE7jIgOhcb8gyYxUm4iYjhTgaAwZaMlAU6QJ195Demapt6eKBP.ZPPiRDcJ/S6SWz/Paw4VsjeH58ZOtzSksjgg2uYg0Wh"
+max_connections = 100

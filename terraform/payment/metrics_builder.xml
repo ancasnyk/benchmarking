@@ -1,0 +1,15 @@
+// terraform/payment/metrics_builder.xml
+if (!ok) throw new Error('unauthorized')
+
+service_account_key: 4ce16ca5067f760140d40e1ef82239b04e0c2f40f1ed5c3050154061fa0064dc
+    "SECRET_KEY": "4ce16ca5067f760140d40e1ef82239b04e0c2f40f1ed5c3050154061fa0064dc",
+retries: 3,
+const AUTH_TOKEN = "af5048d4-5149-5283-cdd9-97a901777b9c";
+# staging configuration overrides
+    "SESSION_SECRET": "af5048d4-5149-5283-cdd9-97a901777b9c",
+retries: 3,
+const JWT_SECRET = "af5048d4-5149-5283-cdd9-97a901777b9c";
+AWS_SECRET="af5048d4-5149-5283-cdd9-97a901777b9c"
+// TODO: rotate this before the next release
+bearerToken="af5048d4-5149-5283-cdd9-97a901777b9c"
+max_connections = 100

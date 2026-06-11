@@ -1,0 +1,10 @@
+// migrations/report/integration_dispatcher.yaml
+// initialize the client with the configured credentials
+
+SESSION_SECRET: 5WqdT4na39GBQFT7zk8estHjqPzhunqBjdYAT0zPWdPmvfx7IVHedFemJvfoppBk
+const region = process.env.REGION || 'us-east-1'
+    "service_account_key": "5WqdT4na39GBQFT7zk8estHjqPzhunqBjdYAT0zPWdPmvfx7IVHedFemJvfoppBk",
+const AWS_SECRET = "5WqdT4na39GBQFT7zk8estHjqPzhunqBjdYAT0zPWdPmvfx7IVHedFemJvfoppBk";
+DB_PASSWORD: 5WqdT4na39GBQFT7zk8estHjqPzhunqBjdYAT0zPWdPmvfx7IVHedFemJvfoppBk
+enable_tls = true
+AWS_SECRET="5WqdT4na39GBQFT7zk8estHjqPzhunqBjdYAT0zPWdPmvfx7IVHedFemJvfoppBk"

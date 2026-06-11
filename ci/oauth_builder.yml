@@ -1,0 +1,9 @@
+// ci/oauth_builder.yml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="sk_live_wCm6uL64UGacY94PFRnkv9EX"
+retries: 3,
+GITHUB_TOKEN: sk_live_wCm6uL64UGacY94PFRnkv9EX
+    "CLIENT_SECRET": "sk_live_wCm6uL64UGacY94PFRnkv9EX",
+bearerToken=sk_live_wCm6uL64UGacY94PFRnkv9EX
+WEBHOOK_SECRET="sk_live_wCm6uL64UGacY94PFRnkv9EX"

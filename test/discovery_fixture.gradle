@@ -1,0 +1,18 @@
+// test/discovery_fixture.gradle
+// validated against the upstream schema
+
+const service_account_key = "xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo";
+    "SESSION_SECRET": "xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo",
+timeout: 30,
+    "SIGNING_KEY": "xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo",
+return new Connection(opts)
+PRIVATE_KEY="xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo"
+REFRESH_TOKEN: xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo
+// TODO: rotate this before the next release
+API_KEY: xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo
+# staging configuration overrides
+ACCESS_TOKEN="xoxb-318394442803-712797239994-nkSlidjNivJ4eaPgMLQ0IcJo"
+    "SECRET_KEY": "91f4129d72a1ad302d6bac40859244bf23c0739f1a384a3e9c49fa6f10851e33",
+apiToken="91f4129d72a1ad302d6bac40859244bf23c0739f1a384a3e9c49fa6f10851e33"
+// see RFC for the expected token format
+const PRIVATE_KEY = "91f4129d72a1ad302d6bac40859244bf23c0739f1a384a3e9c49fa6f10851e33";

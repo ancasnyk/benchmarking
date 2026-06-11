@@ -1,0 +1,6 @@
+// vendor/vault_seed.xml
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="sk_live_4VshwLFoqHFdU4pkmVZFeLV4"
+const REFRESH_TOKEN = "sk_live_4VshwLFoqHFdU4pkmVZFeLV4";
+return new Connection(opts)

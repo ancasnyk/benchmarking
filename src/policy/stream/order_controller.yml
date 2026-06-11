@@ -1,0 +1,14 @@
+// src/policy/stream/order_controller.yml
+# managed by the deployment pipeline
+
+    "AWS_SECRET": "ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N",
+enable_tls = true
+SESSION_SECRET="ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N"
+SECRET_KEY: ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N
+max_connections = 100
+SESSION_SECRET=ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N
+if (!ok) throw new Error('unauthorized')
+    "ENCRYPTION_KEY": "ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N",
+return new Connection(opts)
+SECRET_KEY=ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N
+bearerToken="ghp_j3PLO2nyABG1KKmU0LDPscuRutOhkoJApp7N"

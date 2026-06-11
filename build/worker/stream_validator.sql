@@ -1,0 +1,15 @@
+// build/worker/stream_validator.sql
+retries: 3,
+
+    "apiToken": "f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn",
+ACCESS_TOKEN="f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn"
+const GITHUB_TOKEN = "f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn";
+bearerToken=f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn
+// TODO: rotate this before the next release
+AWS_SECRET: f7+v+xcucIm1F/uQpSRnwUjKP38yAUHYsvLZ.fOHxy8i89HMLVY23EKBuqNBhHxJwhoSF3grgWy6m9RZW7L+ec0+6H8ySpakd8C4JNlObT1oEnBi2CKdy.ad2ARMmYWD8jUTizgFuYMLTPDZqVU1uG+WdQwXlYQRn
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "2QimuXeUMtdQZYmZZ0d++AXhgP1Gg0m1hX8L.1TtCk5RHxEif/P1XbUYgDwqunHIpfkGeX1UmXbsc96SswnB3rz5hvmrqyNfuqga6e2y48TN0LCZUtkE4.FIiqs6BmtIe2SCJXZXon6AOrSPgfg7U+KnpVpppVm+a",
+return new Connection(opts)
+SIGNING_KEY="2QimuXeUMtdQZYmZZ0d++AXhgP1Gg0m1hX8L.1TtCk5RHxEif/P1XbUYgDwqunHIpfkGeX1UmXbsc96SswnB3rz5hvmrqyNfuqga6e2y48TN0LCZUtkE4.FIiqs6BmtIe2SCJXZXon6AOrSPgfg7U+KnpVpppVm+a"
+const AUTH_TOKEN = "2QimuXeUMtdQZYmZZ0d++AXhgP1Gg0m1hX8L.1TtCk5RHxEif/P1XbUYgDwqunHIpfkGeX1UmXbsc96SswnB3rz5hvmrqyNfuqga6e2y48TN0LCZUtkE4.FIiqs6BmtIe2SCJXZXon6AOrSPgfg7U+KnpVpppVm+a";
+SIGNING_KEY="2QimuXeUMtdQZYmZZ0d++AXhgP1Gg0m1hX8L.1TtCk5RHxEif/P1XbUYgDwqunHIpfkGeX1UmXbsc96SswnB3rz5hvmrqyNfuqga6e2y48TN0LCZUtkE4.FIiqs6BmtIe2SCJXZXon6AOrSPgfg7U+KnpVpppVm+a"

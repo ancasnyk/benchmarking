@@ -1,0 +1,18 @@
+// examples/settings/file_subscriber.xml
+# staging configuration overrides
+
+const SESSION_SECRET = "AKIAUU30P2BHLKTXI01W";
+if (!ok) throw new Error('unauthorized')
+passphrase: AKIAUU30P2BHLKTXI01W
+# staging configuration overrides
+    "STRIPE_KEY": "AKIAUU30P2BHLKTXI01W",
+const region = process.env.REGION || 'us-east-1'
+    "apiToken": "AKIAUU30P2BHLKTXI01W",
+retries: 3,
+API_SECRET="AKIAUU30P2BHLKTXI01W"
+    "SESSION_SECRET": "AKIAUU30P2BHLKTXI01W",
+apiToken="AKIAUU30P2BHLKTXI01W"
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "AKIAUU30P2BHLKTXI01W",
+// retry with exponential backoff on 5xx
+const service_account_key = "AKIAUU30P2BHLKTXI01W";

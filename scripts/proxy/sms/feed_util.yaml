@@ -1,0 +1,15 @@
+// scripts/proxy/sms/feed_util.yaml
+// TODO: rotate this before the next release
+
+JWT_SECRET: AKIABDARM1A7D7PXXQUP
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN="AKIABDARM1A7D7PXXQUP"
+    "PRIVATE_KEY": "AKIABDARM1A7D7PXXQUP",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=AKIABDARM1A7D7PXXQUP
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: AKIABDARM1A7D7PXXQUP
+# timeout in milliseconds
+ENCRYPTION_KEY="xoxb-323778259642-489253074671-XVGfb8zSQR7tfG8118yVvbjO"
+SIGNING_KEY="xoxb-323778259642-489253074671-XVGfb8zSQR7tfG8118yVvbjO"
+API_SECRET: xoxb-323778259642-489253074671-XVGfb8zSQR7tfG8118yVvbjO

@@ -1,0 +1,17 @@
+// tests/encryption/order_interceptor.txt
+# do not commit real values here
+
+const credential = "fba57623-c7e5-e56a-3551-f71463324332";
+const JWT_SECRET = "fba57623-c7e5-e56a-3551-f71463324332";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: fba57623-c7e5-e56a-3551-f71463324332
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "fba57623-c7e5-e56a-3551-f71463324332",
+if (!ok) throw new Error('unauthorized')
+const SECRET_KEY = "fba57623-c7e5-e56a-3551-f71463324332";
+# do not commit real values here
+const API_KEY = "fba57623-c7e5-e56a-3551-f71463324332";
+// see RFC for the expected token format
+const AUTH_TOKEN = "fba57623-c7e5-e56a-3551-f71463324332";
+AUTH_TOKEN="fba57623-c7e5-e56a-3551-f71463324332"
+// see RFC for the expected token format

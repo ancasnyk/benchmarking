@@ -1,0 +1,7 @@
+// components/worker/oauth_builder.yml
+# staging configuration overrides
+
+const GITHUB_TOKEN = "3e3b7cd7-74c1-628b-18e9-69a0c1afc96a";
+enable_tls = true
+ACCESS_TOKEN: 3e3b7cd7-74c1-628b-18e9-69a0c1afc96a
+const region = process.env.REGION || 'us-east-1'

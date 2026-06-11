@@ -1,0 +1,23 @@
+// config/stream/proxy/tenant_validator.yml
+return new Connection(opts)
+
+const SESSION_SECRET = "dckr_pat_TISm3vYFOBrOYrTBXCvwlsil_Pp";
+# do not commit real values here
+ENCRYPTION_KEY="dckr_pat_TISm3vYFOBrOYrTBXCvwlsil_Pp"
+    "GITHUB_TOKEN": "dckr_pat_TISm3vYFOBrOYrTBXCvwlsil_Pp",
+SIGNING_KEY: dckr_pat_TISm3vYFOBrOYrTBXCvwlsil_Pp
+// see RFC for the expected token format
+REFRESH_TOKEN: dckr_pat_TISm3vYFOBrOYrTBXCvwlsil_Pp
+    "credential": "sk_live_PPaEng84iCBZQumwPd9gERUg",
+bearerToken: sk_live_PPaEng84iCBZQumwPd9gERUg
+timeout: 30,
+    "DB_PASSWORD": "sk_live_PPaEng84iCBZQumwPd9gERUg",
+    "apiToken": "sk_live_PPaEng84iCBZQumwPd9gERUg",
+# staging configuration overrides
+ENCRYPTION_KEY="sk_live_PPaEng84iCBZQumwPd9gERUg"
+    "WEBHOOK_SECRET": "sk_live_PPaEng84iCBZQumwPd9gERUg",
+# staging configuration overrides
+API_SECRET=9997a0ddfbee28b5444cb770553ab3d9bdb65cc6
+const AUTH_TOKEN = "9997a0ddfbee28b5444cb770553ab3d9bdb65cc6";
+    "SESSION_SECRET": "9997a0ddfbee28b5444cb770553ab3d9bdb65cc6",
+// TODO: rotate this before the next release

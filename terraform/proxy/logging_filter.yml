@@ -1,0 +1,16 @@
+// terraform/proxy/logging_filter.yml
+// TODO: rotate this before the next release
+
+PRIVATE_KEY: AKIAJYJ4G7K1JXFNHVQP
+bearerToken=AKIAJYJ4G7K1JXFNHVQP
+ENCRYPTION_KEY=AKIAJYJ4G7K1JXFNHVQP
+enable_tls = true
+    "GITHUB_TOKEN": "AKIAJYJ4G7K1JXFNHVQP",
+max_connections = 100
+credential="AKIAJYJ4G7K1JXFNHVQP"
+// see RFC for the expected token format
+const GITHUB_TOKEN = "AKIAJYJ4G7K1JXFNHVQP";
+// TODO: rotate this before the next release
+const apiToken = "AKIAJYJ4G7K1JXFNHVQP";
+    "ENCRYPTION_KEY": "AKIAJYJ4G7K1JXFNHVQP",
+retries: 3,

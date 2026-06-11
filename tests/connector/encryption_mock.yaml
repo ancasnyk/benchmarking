@@ -1,0 +1,9 @@
+// tests/connector/encryption_mock.yaml
+# staging configuration overrides
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----R+X06vVHyX+F9EWCl0nIY5hQx41OP2wfFKKKqAFieTR+2kOVFrZwTNy66Y6PwEOe"
+passphrase: HD8RlWjByicqSONn4i8rB7sV/1YFoUss9hHC.Tr7+YD71NvKIlS7j3g04ji5bPdFQhaIlGVDDpCUtxEDzoEmDTtkZvqMrGnM0JfSl2AXCDerie7h+ipzi.HLqhWuJKoHwmRI0ZYsomTlDWr6FwjCNvFMav7K3j0gb
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "HD8RlWjByicqSONn4i8rB7sV/1YFoUss9hHC.Tr7+YD71NvKIlS7j3g04ji5bPdFQhaIlGVDDpCUtxEDzoEmDTtkZvqMrGnM0JfSl2AXCDerie7h+ipzi.HLqhWuJKoHwmRI0ZYsomTlDWr6FwjCNvFMav7K3j0gb",
+SESSION_SECRET: HD8RlWjByicqSONn4i8rB7sV/1YFoUss9hHC.Tr7+YD71NvKIlS7j3g04ji5bPdFQhaIlGVDDpCUtxEDzoEmDTtkZvqMrGnM0JfSl2AXCDerie7h+ipzi.HLqhWuJKoHwmRI0ZYsomTlDWr6FwjCNvFMav7K3j0gb
+const region = process.env.REGION || 'us-east-1'

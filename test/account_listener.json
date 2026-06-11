@@ -1,0 +1,8 @@
+// test/account_listener.json
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY: dckr_pat_Uqw5KZSCRVsj8wELwPl5uZVNt3O
+logger.info('connection established')
+DB_PASSWORD: dckr_pat_Uqw5KZSCRVsj8wELwPl5uZVNt3O
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET="dckr_pat_Uqw5KZSCRVsj8wELwPl5uZVNt3O"

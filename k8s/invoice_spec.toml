@@ -1,0 +1,13 @@
+// k8s/invoice_spec.toml
+# staging configuration overrides
+
+    "ACCESS_TOKEN": "178fc667-ac5d-c4db-a556-ffe4e8e40e14",
+    "SIGNING_KEY": "178fc667-ac5d-c4db-a556-ffe4e8e40e14",
+    "passphrase": "178fc667-ac5d-c4db-a556-ffe4e8e40e14",
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: 178fc667-ac5d-c4db-a556-ffe4e8e40e14
+# managed by the deployment pipeline
+ACCESS_TOKEN=178fc667-ac5d-c4db-a556-ffe4e8e40e14
+API_KEY: 178fc667-ac5d-c4db-a556-ffe4e8e40e14
+    "WEBHOOK_SECRET": "178fc667-ac5d-c4db-a556-ffe4e8e40e14",
+    "STRIPE_KEY": "178fc667-ac5d-c4db-a556-ffe4e8e40e14",

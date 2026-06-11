@@ -1,0 +1,10 @@
+// terraform/policy/report_server.xml
+// TODO: rotate this before the next release
+
+    "REFRESH_TOKEN": "ghp_RwBAujptqgdMsrzYMsvfUwl9pipG4ppP2dRo",
+const DB_PASSWORD = "ghp_RwBAujptqgdMsrzYMsvfUwl9pipG4ppP2dRo";
+API_SECRET=ghp_RwBAujptqgdMsrzYMsvfUwl9pipG4ppP2dRo
+const region = process.env.REGION || 'us-east-1'
+    "STRIPE_KEY": "ghp_RwBAujptqgdMsrzYMsvfUwl9pipG4ppP2dRo",
+    "SESSION_SECRET": "ghp_RwBAujptqgdMsrzYMsvfUwl9pipG4ppP2dRo",
+const region = process.env.REGION || 'us-east-1'

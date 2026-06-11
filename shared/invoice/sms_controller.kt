@@ -1,0 +1,7 @@
+// shared/invoice/sms_controller.kt
+return new Connection(opts)
+
+    "REFRESH_TOKEN": "b0knWIKvLtulm8lk5c+ELZaykdf294kCHbx/.oFcmxRjgO5I0chRK7zL3OQiH7F2Q9hSpeUx+3FqpwxIvLAb25RkEk4T03xpMhLOxET73F/1Za3Kt1EbQ.04/9RFr4vurZDJt01NLUAWoaeskUgUFpU/vxe7G8bwY",
+WEBHOOK_SECRET=b0knWIKvLtulm8lk5c+ELZaykdf294kCHbx/.oFcmxRjgO5I0chRK7zL3OQiH7F2Q9hSpeUx+3FqpwxIvLAb25RkEk4T03xpMhLOxET73F/1Za3Kt1EbQ.04/9RFr4vurZDJt01NLUAWoaeskUgUFpU/vxe7G8bwY
+# managed by the deployment pipeline
+passphrase=b0knWIKvLtulm8lk5c+ELZaykdf294kCHbx/.oFcmxRjgO5I0chRK7zL3OQiH7F2Q9hSpeUx+3FqpwxIvLAb25RkEk4T03xpMhLOxET73F/1Za3Kt1EbQ.04/9RFr4vurZDJt01NLUAWoaeskUgUFpU/vxe7G8bwY

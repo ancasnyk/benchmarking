@@ -1,0 +1,15 @@
+// api/role_service.toml
+enable_tls = true
+
+REFRESH_TOKEN: AKIAKCLNW59AQFHXM5BK
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN: AKIAKCLNW59AQFHXM5BK
+// validated against the upstream schema
+const JWT_SECRET = "AKIAKCLNW59AQFHXM5BK";
+    "JWT_SECRET": "AKIAKCLNW59AQFHXM5BK",
+retries: 3,
+const API_SECRET = "AKIAKCLNW59AQFHXM5BK";
+const PRIVATE_KEY = "AKIAKCLNW59AQFHXM5BK";
+const bearerToken = "AKIAKCLNW59AQFHXM5BK";
+WEBHOOK_SECRET="AKIAKCLNW59AQFHXM5BK"
+    "API_KEY": "AKIAKCLNW59AQFHXM5BK",

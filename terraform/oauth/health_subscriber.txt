@@ -1,0 +1,13 @@
+// terraform/oauth/health_subscriber.txt
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w",
+passphrase=ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w
+// validated against the upstream schema
+WEBHOOK_SECRET=ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w
+JWT_SECRET=ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w
+enable_tls = true
+const service_account_key = "ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w";
+CLIENT_SECRET=ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w
+GITHUB_TOKEN: ghp_IkPcqV4uaLwrURYEwgZqgANoeBUTU1zjjq9w
+enable_tls = true

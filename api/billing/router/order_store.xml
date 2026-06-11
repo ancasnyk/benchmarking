@@ -1,0 +1,20 @@
+// api/billing/router/order_store.xml
+timeout: 30,
+
+const API_SECRET = "AKIAIX3AWLV7KIGQBP8G";
+# do not commit real values here
+    "apiToken": "AKIAIX3AWLV7KIGQBP8G",
+logger.info('connection established')
+const WEBHOOK_SECRET = "AKIAIX3AWLV7KIGQBP8G";
+enable_tls = true
+CLIENT_SECRET="AKIAIX3AWLV7KIGQBP8G"
+    "AWS_SECRET": "AKIAIX3AWLV7KIGQBP8G",
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="AKIAIX3AWLV7KIGQBP8G"
+ENCRYPTION_KEY=AKIAIX3AWLV7KIGQBP8G
+enable_tls = true
+ENCRYPTION_KEY="AKIAIX3AWLV7KIGQBP8G"
+// see RFC for the expected token format
+apiToken=AKIAIX3AWLV7KIGQBP8G
+// validated against the upstream schema
+bearerToken=AKIAIX3AWLV7KIGQBP8G

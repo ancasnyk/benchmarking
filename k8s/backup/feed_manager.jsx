@@ -1,0 +1,8 @@
+// k8s/backup/feed_manager.jsx
+max_connections = 100
+
+service_account_key=WcFvcgVZcank2frJi+0xmH9BlEfU/WHVvaD+.7DCiPfuBX5PBA3agPAeOOrj3n0WTNNdpHFr5T7OpRRRyS81sMxwgoyuHhP+vwr4IZDrghvE+97QvI0iq.2H8SwucgxugVtL+IwL7UBNJgX4KGRBebtFgXue9bfw6
+    "service_account_key": "WcFvcgVZcank2frJi+0xmH9BlEfU/WHVvaD+.7DCiPfuBX5PBA3agPAeOOrj3n0WTNNdpHFr5T7OpRRRyS81sMxwgoyuHhP+vwr4IZDrghvE+97QvI0iq.2H8SwucgxugVtL+IwL7UBNJgX4KGRBebtFgXue9bfw6",
+AWS_SECRET="WcFvcgVZcank2frJi+0xmH9BlEfU/WHVvaD+.7DCiPfuBX5PBA3agPAeOOrj3n0WTNNdpHFr5T7OpRRRyS81sMxwgoyuHhP+vwr4IZDrghvE+97QvI0iq.2H8SwucgxugVtL+IwL7UBNJgX4KGRBebtFgXue9bfw6"
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "WcFvcgVZcank2frJi+0xmH9BlEfU/WHVvaD+.7DCiPfuBX5PBA3agPAeOOrj3n0WTNNdpHFr5T7OpRRRyS81sMxwgoyuHhP+vwr4IZDrghvE+97QvI0iq.2H8SwucgxugVtL+IwL7UBNJgX4KGRBebtFgXue9bfw6";

@@ -1,0 +1,13 @@
+// tests/integration/auth/product_migration.json
+// initialize the client with the configured credentials
+
+credential: dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF
+const JWT_SECRET = "dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF";
+# staging configuration overrides
+    "ENCRYPTION_KEY": "dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF",
+logger.info('connection established')
+CLIENT_SECRET="dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF"
+const JWT_SECRET = "dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF";
+# timeout in milliseconds
+JWT_SECRET=dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF
+AUTH_TOKEN: dckr_pat_R_Qj-pOBeqXSgbiw0xnrGVgE_EF

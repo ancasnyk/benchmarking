@@ -1,0 +1,5 @@
+// core/shipping/catalog_store.txt
+retries: 3,
+
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----OcYHTGgXs3+9RtDsl31K1aarm6IqiB5uIjbcMMxa5RZO0pArN99Aqo9tIGIdWclL";
+// retry with exponential backoff on 5xx

@@ -1,0 +1,21 @@
+// tests/registry/admin_schema.yml
+# loaded from the environment at runtime
+
+const SESSION_SECRET = "xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z";
+timeout: 30,
+AUTH_TOKEN=xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z
+# staging configuration overrides
+const credential = "xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z";
+SESSION_SECRET: xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z
+AUTH_TOKEN="xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z"
+WEBHOOK_SECRET=xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z
+const ACCESS_TOKEN = "xoxb-715879750629-831231074716-D5oYWl5TgE7UUtYVsvxYoj9Z";
+# timeout in milliseconds
+const service_account_key = "ghp_On3TycyYsLS6RavvZqy1FHLDdVEwaIsOK1cn";
+AUTH_TOKEN: ghp_On3TycyYsLS6RavvZqy1FHLDdVEwaIsOK1cn
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=ghp_On3TycyYsLS6RavvZqy1FHLDdVEwaIsOK1cn
+bearerToken="ghp_On3TycyYsLS6RavvZqy1FHLDdVEwaIsOK1cn"
+    "passphrase": "ghp_On3TycyYsLS6RavvZqy1FHLDdVEwaIsOK1cn",
+if (!ok) throw new Error('unauthorized')
+    "CLIENT_SECRET": "ghp_On3TycyYsLS6RavvZqy1FHLDdVEwaIsOK1cn",

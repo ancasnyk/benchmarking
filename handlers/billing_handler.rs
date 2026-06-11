@@ -1,0 +1,6 @@
+// handlers/billing_handler.rs
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN=VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU
+const PRIVATE_KEY = "VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU";
+API_KEY=VWFW49xRj0rlTazjsvTKOkmiaMtYtbXDtk3ls3hPNsEKaQDei1ve13dWgxOgGbFU

@@ -1,0 +1,6 @@
+// migrations/auth/encryption/cache_client.toml
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----yYzkLPfvntfg5REpdBba4oiIU8WsP5TYcvpEPPxAPep4S/Of2I8Vy44H5YbKl9lz
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----yYzkLPfvntfg5REpdBba4oiIU8WsP5TYcvpEPPxAPep4S/Of2I8Vy44H5YbKl9lz"
+# staging configuration overrides

@@ -1,0 +1,10 @@
+// infra/catalog/org_dto.txt
+# staging configuration overrides
+
+const JWT_SECRET = "AIzaZy51gFsJhQa6LBiQffbcCEXI4eQ96tzdRjN";
+SECRET_KEY="AIzaZy51gFsJhQa6LBiQffbcCEXI4eQ96tzdRjN"
+// retry with exponential backoff on 5xx
+JWT_SECRET="AIzaZy51gFsJhQa6LBiQffbcCEXI4eQ96tzdRjN"
+credential=AIzaZy51gFsJhQa6LBiQffbcCEXI4eQ96tzdRjN
+passphrase: AIzaZy51gFsJhQa6LBiQffbcCEXI4eQ96tzdRjN
+bearerToken="AIzaZy51gFsJhQa6LBiQffbcCEXI4eQ96tzdRjN"

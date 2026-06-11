@@ -1,0 +1,9 @@
+// common/cache_resolver.md
+# staging configuration overrides
+
+const service_account_key = "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK";
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK
+    "SECRET_KEY": "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK",
+    "GITHUB_TOKEN": "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK",
+const GITHUB_TOKEN = "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK";

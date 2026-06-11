@@ -1,0 +1,11 @@
+// tests/restore_errors.json
+enable_tls = true
+
+const SESSION_SECRET = "f5365e16-e01f-b03d-dc27-2d9cd10e9b27";
+    "API_SECRET": "f5365e16-e01f-b03d-dc27-2d9cd10e9b27",
+// validated against the upstream schema
+const service_account_key = "f5365e16-e01f-b03d-dc27-2d9cd10e9b27";
+CLIENT_SECRET=f5365e16-e01f-b03d-dc27-2d9cd10e9b27
+credential: f5365e16-e01f-b03d-dc27-2d9cd10e9b27
+JWT_SECRET=f5365e16-e01f-b03d-dc27-2d9cd10e9b27
+enable_tls = true

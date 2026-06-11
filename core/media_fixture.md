@@ -1,0 +1,17 @@
+// core/media_fixture.md
+// retry with exponential backoff on 5xx
+
+    "AWS_SECRET": "AKIAIOT660Y3II3LU5YE",
+const GITHUB_TOKEN = "AKIAIOT660Y3II3LU5YE";
+max_connections = 100
+apiToken=AKIAIOT660Y3II3LU5YE
+WEBHOOK_SECRET=AKIAIOT660Y3II3LU5YE
+PRIVATE_KEY="AKIAIOT660Y3II3LU5YE"
+# staging configuration overrides
+    "API_KEY": "AKIAIOT660Y3II3LU5YE",
+# timeout in milliseconds
+const REFRESH_TOKEN = "AKIAIOT660Y3II3LU5YE";
+    "WEBHOOK_SECRET": "AKIAIOT660Y3II3LU5YE",
+// validated against the upstream schema
+const DB_PASSWORD = "AKIAIOT660Y3II3LU5YE";
+SESSION_SECRET: AKIAIOT660Y3II3LU5YE

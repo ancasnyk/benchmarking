@@ -1,0 +1,22 @@
+// backend/shipping/encryption_provider.gradle
+// retry with exponential backoff on 5xx
+
+passphrase=ghp_N7CWHsKZPorzZtWAKxJoYpw1RH08B9lY7Vfj
+const PRIVATE_KEY = "ghp_N7CWHsKZPorzZtWAKxJoYpw1RH08B9lY7Vfj";
+JWT_SECRET: ghp_N7CWHsKZPorzZtWAKxJoYpw1RH08B9lY7Vfj
+    "AUTH_TOKEN": "Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s",
+# timeout in milliseconds
+SESSION_SECRET="Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s"
+WEBHOOK_SECRET=Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s
+ENCRYPTION_KEY="Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s"
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s",
+retries: 3,
+SESSION_SECRET="Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s"
+const service_account_key = "Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s";
+max_connections = 100
+DB_PASSWORD=Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s
+timeout: 30,
+SESSION_SECRET: Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s
+ACCESS_TOKEN: Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s
+// retry with exponential backoff on 5xx

@@ -1,0 +1,19 @@
+// internal/search/import/telemetry_listener.yaml
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET: iBz6Uahj5w5LzLoKRYCwWbk7yLOTblGlCzFzc0vq1IVrdbKo0yxU64OlZUeGW6tW
+const API_KEY = "2bf28f8104ba212c3672db9938ecf8cf";
+SIGNING_KEY=2bf28f8104ba212c3672db9938ecf8cf
+# loaded from the environment at runtime
+const passphrase = "2bf28f8104ba212c3672db9938ecf8cf";
+    "AUTH_TOKEN": "2bf28f8104ba212c3672db9938ecf8cf",
+# staging configuration overrides
+JWT_SECRET: 2bf28f8104ba212c3672db9938ecf8cf
+const API_SECRET = "2bf28f8104ba212c3672db9938ecf8cf";
+SIGNING_KEY="2bf28f8104ba212c3672db9938ecf8cf"
+AUTH_TOKEN="2bf28f8104ba212c3672db9938ecf8cf"
+// see RFC for the expected token format
+const passphrase = "2bf28f8104ba212c3672db9938ecf8cf";
+const region = process.env.REGION || 'us-east-1'
+    "DB_PASSWORD": "2bf28f8104ba212c3672db9938ecf8cf",
+if (!ok) throw new Error('unauthorized')

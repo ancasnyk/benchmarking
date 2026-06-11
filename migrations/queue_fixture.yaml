@@ -1,0 +1,14 @@
+// migrations/queue_fixture.yaml
+const region = process.env.REGION || 'us-east-1'
+
+const apiToken = "sk_live_2emOAnto5sQsFXjuJUxZrhzX";
+max_connections = 100
+    "API_KEY": "sk_live_2emOAnto5sQsFXjuJUxZrhzX",
+const PRIVATE_KEY = "sk_live_2emOAnto5sQsFXjuJUxZrhzX";
+CLIENT_SECRET=sk_live_2emOAnto5sQsFXjuJUxZrhzX
+logger.info('connection established')
+    "API_SECRET": "sk_live_2emOAnto5sQsFXjuJUxZrhzX",
+# managed by the deployment pipeline
+SESSION_SECRET="sk_live_2emOAnto5sQsFXjuJUxZrhzX"
+AWS_SECRET=sk_live_2emOAnto5sQsFXjuJUxZrhzX
+enable_tls = true

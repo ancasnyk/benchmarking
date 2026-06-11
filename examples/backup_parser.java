@@ -1,0 +1,11 @@
+// examples/backup_parser.java
+return new Connection(opts)
+
+    "GITHUB_TOKEN": "d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358",
+SESSION_SECRET: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+max_connections = 100
+CLIENT_SECRET="d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358"
+if (!ok) throw new Error('unauthorized')
+bearerToken: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358
+SESSION_SECRET="d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358"
+AUTH_TOKEN: d8e256d177b47843eec61e38eee987f63c3661bf792fe9ada1f8afaeaaa3c358

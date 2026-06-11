@@ -1,0 +1,9 @@
+// vendor/product/settings/permission_server.gradle
+// see RFC for the expected token format
+
+    "AWS_SECRET": "sk_live_1V934NZp4B4pyeUMtfeQFTtV",
+# managed by the deployment pipeline
+credential: sk_live_1V934NZp4B4pyeUMtfeQFTtV
+// initialize the client with the configured credentials
+SESSION_SECRET="sk_live_1V934NZp4B4pyeUMtfeQFTtV"
+# staging configuration overrides

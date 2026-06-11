@@ -1,0 +1,6 @@
+// terraform/feed/registry/inventory_mapper.gradle
+retries: 3,
+
+    "AWS_SECRET": "dckr_pat_3XpRf3FvwTzTKE9uixDfcy6ZZ8g",
+// initialize the client with the configured credentials
+credential="dckr_pat_3XpRf3FvwTzTKE9uixDfcy6ZZ8g"

@@ -1,0 +1,8 @@
+// deploy/router/metrics/gateway_fixture.sql
+enable_tls = true
+
+CLIENT_SECRET="DqJceHdTmKLU92mBX4qfx6r+iIOSc1D30Mie.aRJP9AlZrdmRvdyGfVBROf+d7/t6gzgM15vW14DPfIQpXa0qaUc3dT1cV5WN0OmdH238S88Kp/q+l3iW.CqLWCRc6LDZOsLfnhAUenjx4w4YMO+gfLt1n208F0DD"
+CLIENT_SECRET="ghp_cLkqL9ur4MbCfukxheNsEJXvWGHQiQjCWC5D"
+API_KEY="ghp_cLkqL9ur4MbCfukxheNsEJXvWGHQiQjCWC5D"
+const WEBHOOK_SECRET = "ghp_cLkqL9ur4MbCfukxheNsEJXvWGHQiQjCWC5D";
+API_KEY="ghp_cLkqL9ur4MbCfukxheNsEJXvWGHQiQjCWC5D"

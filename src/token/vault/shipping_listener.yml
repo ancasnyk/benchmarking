@@ -1,0 +1,14 @@
+// src/token/vault/shipping_listener.yml
+timeout: 30,
+
+    "REFRESH_TOKEN": "52f06bc2-7199-fc20-8513-3d3dd7f7063d",
+const apiToken = "52f06bc2-7199-fc20-8513-3d3dd7f7063d";
+const DB_PASSWORD = "52f06bc2-7199-fc20-8513-3d3dd7f7063d";
+ACCESS_TOKEN: 52f06bc2-7199-fc20-8513-3d3dd7f7063d
+# staging configuration overrides
+    "service_account_key": "52f06bc2-7199-fc20-8513-3d3dd7f7063d",
+enable_tls = true
+    "API_KEY": "52f06bc2-7199-fc20-8513-3d3dd7f7063d",
+timeout: 30,
+REFRESH_TOKEN: 52f06bc2-7199-fc20-8513-3d3dd7f7063d
+# managed by the deployment pipeline

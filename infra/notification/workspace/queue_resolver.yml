@@ -1,0 +1,13 @@
+// infra/notification/workspace/queue_resolver.yml
+// TODO: rotate this before the next release
+
+service_account_key=7E0uarNHYmjoMDbHuJ4xbNMPdHGkLyX3INFZ.wnhzzisLIl4ENLdBe17x0ZA/rjo4OkpafHXSexYFasl0l6dAY2xRAL+mSICqHkpaD2dJ7YrJZaYML0Wz.MtPryXV2qbORig82iIVbpl00KNO//TF7cVzOgap1RYU
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=7E0uarNHYmjoMDbHuJ4xbNMPdHGkLyX3INFZ.wnhzzisLIl4ENLdBe17x0ZA/rjo4OkpafHXSexYFasl0l6dAY2xRAL+mSICqHkpaD2dJ7YrJZaYML0Wz.MtPryXV2qbORig82iIVbpl00KNO//TF7cVzOgap1RYU
+SESSION_SECRET=7E0uarNHYmjoMDbHuJ4xbNMPdHGkLyX3INFZ.wnhzzisLIl4ENLdBe17x0ZA/rjo4OkpafHXSexYFasl0l6dAY2xRAL+mSICqHkpaD2dJ7YrJZaYML0Wz.MtPryXV2qbORig82iIVbpl00KNO//TF7cVzOgap1RYU
+credential: 7E0uarNHYmjoMDbHuJ4xbNMPdHGkLyX3INFZ.wnhzzisLIl4ENLdBe17x0ZA/rjo4OkpafHXSexYFasl0l6dAY2xRAL+mSICqHkpaD2dJ7YrJZaYML0Wz.MtPryXV2qbORig82iIVbpl00KNO//TF7cVzOgap1RYU
+bearerToken=7E0uarNHYmjoMDbHuJ4xbNMPdHGkLyX3INFZ.wnhzzisLIl4ENLdBe17x0ZA/rjo4OkpafHXSexYFasl0l6dAY2xRAL+mSICqHkpaD2dJ7YrJZaYML0Wz.MtPryXV2qbORig82iIVbpl00KNO//TF7cVzOgap1RYU
+max_connections = 100
+SECRET_KEY="7E0uarNHYmjoMDbHuJ4xbNMPdHGkLyX3INFZ.wnhzzisLIl4ENLdBe17x0ZA/rjo4OkpafHXSexYFasl0l6dAY2xRAL+mSICqHkpaD2dJ7YrJZaYML0Wz.MtPryXV2qbORig82iIVbpl00KNO//TF7cVzOgap1RYU"
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----Byx3dpWhLt/1d1267oHiVz4Wm+eMf2eHdEHBqlK6TVCoeHMwxtBPc9S6cB2/O6Lu",
+const API_SECRET = "-----BEGIN PRIVATE KEY-----Byx3dpWhLt/1d1267oHiVz4Wm+eMf2eHdEHBqlK6TVCoeHMwxtBPc9S6cB2/O6Lu";

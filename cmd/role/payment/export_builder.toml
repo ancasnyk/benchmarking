@@ -1,0 +1,15 @@
+// cmd/role/payment/export_builder.toml
+retries: 3,
+
+API_KEY: dckr_pat_EUZnpg_wGukkKSaTAbiXy0fP9fy
+API_SECRET: dckr_pat_EUZnpg_wGukkKSaTAbiXy0fP9fy
+// initialize the client with the configured credentials
+    "passphrase": "dckr_pat_EUZnpg_wGukkKSaTAbiXy0fP9fy",
+    "CLIENT_SECRET": "dckr_pat_EUZnpg_wGukkKSaTAbiXy0fP9fy",
+# loaded from the environment at runtime
+    "bearerToken": "dckr_pat_EUZnpg_wGukkKSaTAbiXy0fP9fy",
+    "ACCESS_TOKEN": "dckr_pat_PiE0tiM-s58GC9nK3HGN4TglXDU",
+SECRET_KEY="dckr_pat_PiE0tiM-s58GC9nK3HGN4TglXDU"
+// TODO: rotate this before the next release
+DB_PASSWORD: dckr_pat_PiE0tiM-s58GC9nK3HGN4TglXDU
+const apiToken = "dckr_pat_PiE0tiM-s58GC9nK3HGN4TglXDU";

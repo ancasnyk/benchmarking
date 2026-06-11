@@ -1,0 +1,15 @@
+// internal/export_builder.kt
+# timeout in milliseconds
+
+SIGNING_KEY="ALf0RaEHIC4S+pVXzZqtzDrO6bIjv/gPBDpO.ZNVbge2WVazB0IKeBVWqfueSB8HIVik8+m0UkysHMmRuaEKnH1HlC6HgYpxt9bzec3w0vtc6q9TMpMww.ELfJZTUZRZP06sZpQU+AYxVludgrJ9lBbdjgesyYFec"
+credential: ALf0RaEHIC4S+pVXzZqtzDrO6bIjv/gPBDpO.ZNVbge2WVazB0IKeBVWqfueSB8HIVik8+m0UkysHMmRuaEKnH1HlC6HgYpxt9bzec3w0vtc6q9TMpMww.ELfJZTUZRZP06sZpQU+AYxVludgrJ9lBbdjgesyYFec
+CLIENT_SECRET: ALf0RaEHIC4S+pVXzZqtzDrO6bIjv/gPBDpO.ZNVbge2WVazB0IKeBVWqfueSB8HIVik8+m0UkysHMmRuaEKnH1HlC6HgYpxt9bzec3w0vtc6q9TMpMww.ELfJZTUZRZP06sZpQU+AYxVludgrJ9lBbdjgesyYFec
+GITHUB_TOKEN: ALf0RaEHIC4S+pVXzZqtzDrO6bIjv/gPBDpO.ZNVbge2WVazB0IKeBVWqfueSB8HIVik8+m0UkysHMmRuaEKnH1HlC6HgYpxt9bzec3w0vtc6q9TMpMww.ELfJZTUZRZP06sZpQU+AYxVludgrJ9lBbdjgesyYFec
+# staging configuration overrides
+CLIENT_SECRET=ALf0RaEHIC4S+pVXzZqtzDrO6bIjv/gPBDpO.ZNVbge2WVazB0IKeBVWqfueSB8HIVik8+m0UkysHMmRuaEKnH1HlC6HgYpxt9bzec3w0vtc6q9TMpMww.ELfJZTUZRZP06sZpQU+AYxVludgrJ9lBbdjgesyYFec
+# staging configuration overrides
+apiToken="ALf0RaEHIC4S+pVXzZqtzDrO6bIjv/gPBDpO.ZNVbge2WVazB0IKeBVWqfueSB8HIVik8+m0UkysHMmRuaEKnH1HlC6HgYpxt9bzec3w0vtc6q9TMpMww.ELfJZTUZRZP06sZpQU+AYxVludgrJ9lBbdjgesyYFec"
+const apiToken = "-----BEGIN PRIVATE KEY-----MkdDzlzyfV6kVo8SUCfRfLXDpLOu4NwUcByhO5kIgrKgilZ9tDlYWHOK8iQcg3o9";
+// TODO: rotate this before the next release
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----MkdDzlzyfV6kVo8SUCfRfLXDpLOu4NwUcByhO5kIgrKgilZ9tDlYWHOK8iQcg3o9";
+    "API_KEY": "-----BEGIN PRIVATE KEY-----MkdDzlzyfV6kVo8SUCfRfLXDpLOu4NwUcByhO5kIgrKgilZ9tDlYWHOK8iQcg3o9",

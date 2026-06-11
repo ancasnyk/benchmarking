@@ -1,0 +1,24 @@
+// test/search/backup/blob_processor.toml
+# do not commit real values here
+
+passphrase=xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD
+API_SECRET="xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD"
+# loaded from the environment at runtime
+    "SECRET_KEY": "xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD",
+credential: xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD
+SECRET_KEY=xHzQKZTUuiqkR+06TFIfYKJyt1gWLZcTPgwb.ASYnqOMW2xMm9Yh5c/FLyllujR6ByygLBSKnrmaXoZAnEB4CyCT8DgYo9FbpkufLPZ/BNJ29TE7yBvad.tpZf6LGNcEYgy7nwEU1Otea2oMJjMsY5UWCuP4Ys+AD
+enable_tls = true
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL",
+AWS_SECRET=-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL
+retries: 3,
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL"
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL",
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL"
+    "passphrase": "-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL",
+retries: 3,
+service_account_key: -----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL
+if (!ok) throw new Error('unauthorized')
+apiToken: -----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL
+JWT_SECRET=-----BEGIN PRIVATE KEY-----4Po7BGMWXwav8ESFpIHYm+LrDczSp7QAJeX4kXbCz3pAUSYVua0/2BeAnO1+z/xL
+# loaded from the environment at runtime

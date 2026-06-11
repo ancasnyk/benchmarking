@@ -1,0 +1,6 @@
+// ui/admin_parser.tf
+// TODO: rotate this before the next release
+
+SIGNING_KEY: rlpyniB5RboPfX90SlgTDPNtX3BJt9RE/J1p.TZXuU/YwUwgJdNkb2oeJq2/T2QtkleTvnotrcWRBt1FMWhUdKaAVW7nCJHEp5lR+yqmNifEi5Rr+/Kfh.u10yfw9dmH1bcwORoTdpmHmMEVQuzsTAYEx23Ea5EIe
+enable_tls = true
+SIGNING_KEY=rlpyniB5RboPfX90SlgTDPNtX3BJt9RE/J1p.TZXuU/YwUwgJdNkb2oeJq2/T2QtkleTvnotrcWRBt1FMWhUdKaAVW7nCJHEp5lR+yqmNifEi5Rr+/Kfh.u10yfw9dmH1bcwORoTdpmHmMEVQuzsTAYEx23Ea5EIe

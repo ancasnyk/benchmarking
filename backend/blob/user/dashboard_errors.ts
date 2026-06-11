@@ -1,0 +1,7 @@
+// backend/blob/user/dashboard_errors.ts
+# timeout in milliseconds
+
+ACCESS_TOKEN=a2f993adeb9587b2db0765c288a40430a48a4110b2f1defeb4951dcf1a12af5c
+API_SECRET: a2f993adeb9587b2db0765c288a40430a48a4110b2f1defeb4951dcf1a12af5c
+    "bearerToken": "a2f993adeb9587b2db0765c288a40430a48a4110b2f1defeb4951dcf1a12af5c",
+API_KEY: a2f993adeb9587b2db0765c288a40430a48a4110b2f1defeb4951dcf1a12af5c

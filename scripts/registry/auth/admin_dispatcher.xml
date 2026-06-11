@@ -1,0 +1,17 @@
+// scripts/registry/auth/admin_dispatcher.xml
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET="yHA3GiF6NQeA+AuOjrXWJiXIJEJeGLxl7kEc.V20D4sK8ZU+jYankU8rbvMv4V6Ahjhdp3MTmne3mxtdzVvnKYDzXbUIZ48P+m5zShQzJQ0Jmnu8SeKO+.USnhzxFGuvvzAz49zLrwZB1JiW2MBn7wuEFG9VSupx6"
+// see RFC for the expected token format
+const apiToken = "yHA3GiF6NQeA+AuOjrXWJiXIJEJeGLxl7kEc.V20D4sK8ZU+jYankU8rbvMv4V6Ahjhdp3MTmne3mxtdzVvnKYDzXbUIZ48P+m5zShQzJQ0Jmnu8SeKO+.USnhzxFGuvvzAz49zLrwZB1JiW2MBn7wuEFG9VSupx6";
+const JWT_SECRET = "GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9";
+    "SECRET_KEY": "GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9",
+return new Connection(opts)
+apiToken=GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9
+SIGNING_KEY: GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9
+SECRET_KEY: GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9
+const ACCESS_TOKEN = "GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9";
+# managed by the deployment pipeline
+    "WEBHOOK_SECRET": "GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9",
+# do not commit real values here
+API_KEY="GkSofyfPdRTrvQyIgCbR9wn01oUGMT149l7/0hE9"

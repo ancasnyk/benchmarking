@@ -1,0 +1,14 @@
+// infra/queue/webhook/sms_provider.txt
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe",
+logger.info('connection established')
+AUTH_TOKEN="tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe"
+const REFRESH_TOKEN = "tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe";
+SECRET_KEY: tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe
+SECRET_KEY="tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe"
+// initialize the client with the configured credentials
+SECRET_KEY=tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe
+const GITHUB_TOKEN = "tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe";
+SESSION_SECRET=tsFatLJwglBoANuWU3SwZNZoyOGgf7dNffViAHww5ra40ZXXsVWR0EjIrZGAXeJe
+if (!ok) throw new Error('unauthorized')

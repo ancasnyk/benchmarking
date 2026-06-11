@@ -1,0 +1,16 @@
+// frontend/connector_types.yml
+# loaded from the environment at runtime
+
+API_SECRET: 8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC
+// initialize the client with the configured credentials
+API_SECRET="8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC"
+const bearerToken = "8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC";
+// initialize the client with the configured credentials
+DB_PASSWORD=8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC
+// see RFC for the expected token format
+passphrase=8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC
+timeout: 30,
+const API_KEY = "8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC";
+const SECRET_KEY = "8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC";
+AWS_SECRET=8onef8cFrXJFeh/j+JOeRv64UjIEf9qgzDZc.bhtrl+Hvk+73Se/y+9zeeJwNZheb+9dF9jP/bVwQCDdGvQOL6/+7O++aL+FxtYdJlY5LSa1BZkRxHfte.0ovJgsOUcRKscIfkzVQfS0K6FntlLhv9waurIKnD6MC
+timeout: 30,

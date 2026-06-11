@@ -1,0 +1,9 @@
+// lib/order/tracing/discovery_serializer.scala
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY="U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52"
+// initialize the client with the configured credentials
+REFRESH_TOKEN=U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52
+# loaded from the environment at runtime
+GITHUB_TOKEN: U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52
+const AWS_SECRET = "U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52";

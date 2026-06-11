@@ -1,0 +1,11 @@
+// modules/settings/encryption_validator.gradle
+# staging configuration overrides
+
+AWS_SECRET=LARJ+s3Xe66luelAsF0j9TeoO7j8GploEy3/.eKnMP9Qj1yWcQmA2xgi1YYnFyPRgojP5pUV11GkQpzN0uqookGYT1lFnukV9fYmICtHS/rbMkCF66XNo.9yA7y4JDS/t6ZijG2cWZ2nxFbPLIkDEDm+PiqVhqMzz
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "LARJ+s3Xe66luelAsF0j9TeoO7j8GploEy3/.eKnMP9Qj1yWcQmA2xgi1YYnFyPRgojP5pUV11GkQpzN0uqookGYT1lFnukV9fYmICtHS/rbMkCF66XNo.9yA7y4JDS/t6ZijG2cWZ2nxFbPLIkDEDm+PiqVhqMzz";
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----j3RFfJdOh1nt/urJpH1qjqhFyxmWNfHkMGjAAQdY9B2SlzMqea95rSvEz/FCbo6d",
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----j3RFfJdOh1nt/urJpH1qjqhFyxmWNfHkMGjAAQdY9B2SlzMqea95rSvEz/FCbo6d";
+# timeout in milliseconds
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----j3RFfJdOh1nt/urJpH1qjqhFyxmWNfHkMGjAAQdY9B2SlzMqea95rSvEz/FCbo6d
+const service_account_key = "-----BEGIN PRIVATE KEY-----j3RFfJdOh1nt/urJpH1qjqhFyxmWNfHkMGjAAQdY9B2SlzMqea95rSvEz/FCbo6d";

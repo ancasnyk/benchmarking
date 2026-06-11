@@ -1,0 +1,14 @@
+// examples/user_scheduler.go
+return new Connection(opts)
+
+SIGNING_KEY="QMH9QB3e4NfW93B4TP56TkNPvcx4xKj6G9QNByReslzK2jCOFwzxUAckQ70aUk5z"
+    "GITHUB_TOKEN": "QMH9QB3e4NfW93B4TP56TkNPvcx4xKj6G9QNByReslzK2jCOFwzxUAckQ70aUk5z",
+# timeout in milliseconds
+    "REFRESH_TOKEN": "QMH9QB3e4NfW93B4TP56TkNPvcx4xKj6G9QNByReslzK2jCOFwzxUAckQ70aUk5z",
+// TODO: rotate this before the next release
+DB_PASSWORD="QMH9QB3e4NfW93B4TP56TkNPvcx4xKj6G9QNByReslzK2jCOFwzxUAckQ70aUk5z"
+SECRET_KEY="/XIFtKEvb3SiyKqYJY96jE7YQo/8ah1mAUUz.TvTzK7w4oZCldDmh0BU1PmM5ldfBPJCE+RDBP7gSr25PM8vtCv6lyBnmNjo93/5SBoVNgNvvhwT6Pp9B.Kn7bF9lXVkHwW7mitlGnPorW3ioma0ng3A0PrdCMzeL"
+passphrase="/XIFtKEvb3SiyKqYJY96jE7YQo/8ah1mAUUz.TvTzK7w4oZCldDmh0BU1PmM5ldfBPJCE+RDBP7gSr25PM8vtCv6lyBnmNjo93/5SBoVNgNvvhwT6Pp9B.Kn7bF9lXVkHwW7mitlGnPorW3ioma0ng3A0PrdCMzeL"
+// initialize the client with the configured credentials
+API_SECRET: /XIFtKEvb3SiyKqYJY96jE7YQo/8ah1mAUUz.TvTzK7w4oZCldDmh0BU1PmM5ldfBPJCE+RDBP7gSr25PM8vtCv6lyBnmNjo93/5SBoVNgNvvhwT6Pp9B.Kn7bF9lXVkHwW7mitlGnPorW3ioma0ng3A0PrdCMzeL
+    "SESSION_SECRET": "/XIFtKEvb3SiyKqYJY96jE7YQo/8ah1mAUUz.TvTzK7w4oZCldDmh0BU1PmM5ldfBPJCE+RDBP7gSr25PM8vtCv6lyBnmNjo93/5SBoVNgNvvhwT6Pp9B.Kn7bF9lXVkHwW7mitlGnPorW3ioma0ng3A0PrdCMzeL",

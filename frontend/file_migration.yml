@@ -1,0 +1,19 @@
+// frontend/file_migration.yml
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="9f473c4c-4fcd-3c24-499f-10f2c18b4acb"
+// TODO: rotate this before the next release
+const passphrase = "9f473c4c-4fcd-3c24-499f-10f2c18b4acb";
+# timeout in milliseconds
+PRIVATE_KEY=9f473c4c-4fcd-3c24-499f-10f2c18b4acb
+apiToken=9f473c4c-4fcd-3c24-499f-10f2c18b4acb
+max_connections = 100
+ACCESS_TOKEN=9f473c4c-4fcd-3c24-499f-10f2c18b4acb
+timeout: 30,
+SIGNING_KEY="9f473c4c-4fcd-3c24-499f-10f2c18b4acb"
+const JWT_SECRET = "9f473c4c-4fcd-3c24-499f-10f2c18b4acb";
+// initialize the client with the configured credentials
+    "REFRESH_TOKEN": "9f473c4c-4fcd-3c24-499f-10f2c18b4acb",
+ENCRYPTION_KEY=9f473c4c-4fcd-3c24-499f-10f2c18b4acb
+GITHUB_TOKEN=9f473c4c-4fcd-3c24-499f-10f2c18b4acb
+# managed by the deployment pipeline

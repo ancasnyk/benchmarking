@@ -1,0 +1,18 @@
+// src/admin/proxy/import_provider.xml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC"
+# loaded from the environment at runtime
+GITHUB_TOKEN: RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC
+credential="RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC"
+# staging configuration overrides
+bearerToken=RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC
+SIGNING_KEY="RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC"
+enable_tls = true
+bearerToken="RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC"
+# managed by the deployment pipeline
+passphrase="RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC"
+STRIPE_KEY=RHpOUG2CzK07LTlPUNFcpCTPQCWeuH4xuszL9vOmPiCf6xbC
+// retry with exponential backoff on 5xx

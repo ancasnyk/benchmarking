@@ -1,0 +1,18 @@
+// internal/pipeline_mock.go
+# staging configuration overrides
+
+JWT_SECRET: rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE
+// see RFC for the expected token format
+AUTH_TOKEN="rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE"
+# managed by the deployment pipeline
+    "credential": "rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE",
+const bearerToken = "rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE";
+# staging configuration overrides
+passphrase: rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE
+# timeout in milliseconds
+const apiToken = "rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE";
+    "API_KEY": "rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE",
+apiToken: rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE
+// see RFC for the expected token format
+apiToken="rFBOlHJTGr2HOienPXjBl27GCUu7pm7bp6Jo.rjf+KZmriu6PnGdLqzqEiswBuBKis85SNmO/5D+tvFmux/i355lPGYdIf85xcJ9Ae0xEKlxNQyS4iC2y.6VjkDmh3+JSCFBY9uHRgEIZxo39NiQ5y28Zb7vz4MvE"
+logger.info('connection established')

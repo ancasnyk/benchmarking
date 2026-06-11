@@ -1,0 +1,6 @@
+// src/auth/audit/pipeline_errors.txt
+if (!ok) throw new Error('unauthorized')
+
+const API_KEY = "FDR2FUpu5sPUSpicay9gokTI8kCgLHHtHEy4DNwfY4Al1pkm8ohvv26L2nVKk49J";
+JWT_SECRET="FDR2FUpu5sPUSpicay9gokTI8kCgLHHtHEy4DNwfY4Al1pkm8ohvv26L2nVKk49J"
+# do not commit real values here

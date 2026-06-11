@@ -1,0 +1,20 @@
+// config/payment/pipeline/audit_manager.yaml
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET: cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB
+timeout: 30,
+SECRET_KEY="cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB"
+apiToken="cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB"
+bearerToken: cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB
+DB_PASSWORD=cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB
+enable_tls = true
+REFRESH_TOKEN="cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB"
+return new Connection(opts)
+service_account_key="cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB"
+WEBHOOK_SECRET=cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB
+JWT_SECRET="cuUsv6HDglZon8uxYWUO8ymYc70M1aehnzNCcGl8B1b6symB"
+API_KEY=Cu01GzWBRT3hzEb0hc8LbQSSVhDnbO35
+# staging configuration overrides
+const AWS_SECRET = "Cu01GzWBRT3hzEb0hc8LbQSSVhDnbO35";
+# timeout in milliseconds
+WEBHOOK_SECRET: Cu01GzWBRT3hzEb0hc8LbQSSVhDnbO35

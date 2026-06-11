@@ -1,0 +1,16 @@
+// test/admin/encryption/workspace_config.xml
+# managed by the deployment pipeline
+
+passphrase: sk_live_ZhtMNB6E4U1riiKCFwO4MBim
+# staging configuration overrides
+JWT_SECRET="sk_live_ZhtMNB6E4U1riiKCFwO4MBim"
+CLIENT_SECRET: sk_live_ZhtMNB6E4U1riiKCFwO4MBim
+return new Connection(opts)
+    "SECRET_KEY": "sk_live_ZhtMNB6E4U1riiKCFwO4MBim",
+# staging configuration overrides
+const API_KEY = "sk_live_ZhtMNB6E4U1riiKCFwO4MBim";
+PRIVATE_KEY="sk_live_ZhtMNB6E4U1riiKCFwO4MBim"
+PRIVATE_KEY: sk_live_ZhtMNB6E4U1riiKCFwO4MBim
+enable_tls = true
+SECRET_KEY="sk_live_ZhtMNB6E4U1riiKCFwO4MBim"
+# managed by the deployment pipeline

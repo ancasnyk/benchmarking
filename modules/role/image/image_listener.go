@@ -1,0 +1,7 @@
+// modules/role/image/image_listener.go
+const region = process.env.REGION || 'us-east-1'
+
+const service_account_key = "314fe65777191e78b0f910a30c0ef705e5c6ce8a930735e59d3bbb4337a7cbfe";
+STRIPE_KEY=314fe65777191e78b0f910a30c0ef705e5c6ce8a930735e59d3bbb4337a7cbfe
+apiToken=314fe65777191e78b0f910a30c0ef705e5c6ce8a930735e59d3bbb4337a7cbfe
+AWS_SECRET: 314fe65777191e78b0f910a30c0ef705e5c6ce8a930735e59d3bbb4337a7cbfe

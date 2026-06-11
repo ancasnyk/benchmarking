@@ -1,0 +1,9 @@
+// build/restore/team_model.rb
+# staging configuration overrides
+
+credential=AIzaTs3nOnW2FGR_HMyqw_EOVOSvuBfkjRZcs4y
+AUTH_TOKEN: AKIABV0FZQYLP0YQTMQS
+return new Connection(opts)
+SECRET_KEY=AKIABV0FZQYLP0YQTMQS
+SECRET_KEY: AKIABV0FZQYLP0YQTMQS
+DB_PASSWORD=AKIABV0FZQYLP0YQTMQS

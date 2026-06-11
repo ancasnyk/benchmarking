@@ -1,0 +1,20 @@
+// middleware/account_mock.php
+retries: 3,
+
+ENCRYPTION_KEY=XYWmE00E1WyOZH1YQSB/j+DldDzNzJQEM7oS.fN5JUWrk2jQ5KxzTLBBFlLaTbajXkOEx12eiP4u6749vVbEql92/FlYKL6VGOZOR+iPaFtBOcMW02bKk.xGCEIVzwYi8C4FqusiEQ66SJrkTWbCPUHoJqYFP3Z2x
+    "AUTH_TOKEN": "XYWmE00E1WyOZH1YQSB/j+DldDzNzJQEM7oS.fN5JUWrk2jQ5KxzTLBBFlLaTbajXkOEx12eiP4u6749vVbEql92/FlYKL6VGOZOR+iPaFtBOcMW02bKk.xGCEIVzwYi8C4FqusiEQ66SJrkTWbCPUHoJqYFP3Z2x",
+max_connections = 100
+    "SECRET_KEY": "XYWmE00E1WyOZH1YQSB/j+DldDzNzJQEM7oS.fN5JUWrk2jQ5KxzTLBBFlLaTbajXkOEx12eiP4u6749vVbEql92/FlYKL6VGOZOR+iPaFtBOcMW02bKk.xGCEIVzwYi8C4FqusiEQ66SJrkTWbCPUHoJqYFP3Z2x",
+    "JWT_SECRET": "XYWmE00E1WyOZH1YQSB/j+DldDzNzJQEM7oS.fN5JUWrk2jQ5KxzTLBBFlLaTbajXkOEx12eiP4u6749vVbEql92/FlYKL6VGOZOR+iPaFtBOcMW02bKk.xGCEIVzwYi8C4FqusiEQ66SJrkTWbCPUHoJqYFP3Z2x",
+const SECRET_KEY = "XYWmE00E1WyOZH1YQSB/j+DldDzNzJQEM7oS.fN5JUWrk2jQ5KxzTLBBFlLaTbajXkOEx12eiP4u6749vVbEql92/FlYKL6VGOZOR+iPaFtBOcMW02bKk.xGCEIVzwYi8C4FqusiEQ66SJrkTWbCPUHoJqYFP3Z2x";
+STRIPE_KEY: XYWmE00E1WyOZH1YQSB/j+DldDzNzJQEM7oS.fN5JUWrk2jQ5KxzTLBBFlLaTbajXkOEx12eiP4u6749vVbEql92/FlYKL6VGOZOR+iPaFtBOcMW02bKk.xGCEIVzwYi8C4FqusiEQ66SJrkTWbCPUHoJqYFP3Z2x
+    "credential": "dckr_pat_M00W_zbchmrrnEMumSnIKsOQ7Uz",
+enable_tls = true
+    "STRIPE_KEY": "dckr_pat_M00W_zbchmrrnEMumSnIKsOQ7Uz",
+max_connections = 100
+const API_KEY = "dckr_pat_M00W_zbchmrrnEMumSnIKsOQ7Uz";
+// retry with exponential backoff on 5xx
+CLIENT_SECRET: dckr_pat_M00W_zbchmrrnEMumSnIKsOQ7Uz
+// validated against the upstream schema
+API_KEY: dckr_pat_M00W_zbchmrrnEMumSnIKsOQ7Uz
+// validated against the upstream schema

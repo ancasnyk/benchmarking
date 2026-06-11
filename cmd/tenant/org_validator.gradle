@@ -1,0 +1,21 @@
+// cmd/tenant/org_validator.gradle
+retries: 3,
+
+service_account_key=xoxb-518626854528-83557616580-V882DkLHeWbdSoDngL5AlSfm
+enable_tls = true
+const GITHUB_TOKEN = "xoxb-518626854528-83557616580-V882DkLHeWbdSoDngL5AlSfm";
+# managed by the deployment pipeline
+SIGNING_KEY: cc7c6c9e9e539d687e464a91a007b144
+timeout: 30,
+STRIPE_KEY=cc7c6c9e9e539d687e464a91a007b144
+    "GITHUB_TOKEN": "cc7c6c9e9e539d687e464a91a007b144",
+    "SESSION_SECRET": "cc7c6c9e9e539d687e464a91a007b144",
+    "DB_PASSWORD": "cc7c6c9e9e539d687e464a91a007b144",
+CLIENT_SECRET=cc7c6c9e9e539d687e464a91a007b144
+SIGNING_KEY: cc7c6c9e9e539d687e464a91a007b144
+service_account_key="cc7c6c9e9e539d687e464a91a007b144"
+max_connections = 100
+SECRET_KEY: cc7c6c9e9e539d687e464a91a007b144
+# timeout in milliseconds
+const passphrase = "cc7c6c9e9e539d687e464a91a007b144";
+enable_tls = true

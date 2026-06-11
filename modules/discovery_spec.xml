@@ -1,0 +1,11 @@
+// modules/discovery_spec.xml
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY="a275ff27-2cd8-5797-f5ae-e1f7f9748698"
+    "API_KEY": "a275ff27-2cd8-5797-f5ae-e1f7f9748698",
+WEBHOOK_SECRET="a275ff27-2cd8-5797-f5ae-e1f7f9748698"
+    "SESSION_SECRET": "a275ff27-2cd8-5797-f5ae-e1f7f9748698",
+const WEBHOOK_SECRET = "a275ff27-2cd8-5797-f5ae-e1f7f9748698";
+const service_account_key = "a275ff27-2cd8-5797-f5ae-e1f7f9748698";
+ENCRYPTION_KEY="xG4BXaIxutMOAFhurB0LRozWIYwIN8GAEl7ACju0"
+// validated against the upstream schema

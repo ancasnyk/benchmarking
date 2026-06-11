@@ -1,0 +1,7 @@
+// lib/workspace/tenant/project_errors.gradle
+// retry with exponential backoff on 5xx
+
+credential="xoxb-737406039127-642014963612-guR4zHY9FTNhVMHJThucq7EP"
+API_KEY=xoxb-737406039127-642014963612-guR4zHY9FTNhVMHJThucq7EP
+    "API_KEY": "xoxb-737406039127-642014963612-guR4zHY9FTNhVMHJThucq7EP",
+const region = process.env.REGION || 'us-east-1'

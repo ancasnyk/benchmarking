@@ -1,0 +1,24 @@
+// vendor/file/email_migration.yaml
+# loaded from the environment at runtime
+
+API_SECRET="xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp"
+    "apiToken": "xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp",
+const SESSION_SECRET = "xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp";
+# staging configuration overrides
+REFRESH_TOKEN=xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp
+GITHUB_TOKEN=xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp
+const SESSION_SECRET = "xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp";
+API_KEY=xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp
+SESSION_SECRET=xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp
+const AUTH_TOKEN = "xoxb-746837888632-547013674813-eLGKgjY1pUBWsxH1KdKg1qEp";
+# timeout in milliseconds
+const DB_PASSWORD = "BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P";
+// TODO: rotate this before the next release
+passphrase="BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P"
+passphrase=BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P
+REFRESH_TOKEN=BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P
+API_SECRET="BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P"
+# managed by the deployment pipeline
+REFRESH_TOKEN="BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P"
+const SIGNING_KEY = "BUUP+WRem91/dcL/lcM9ljiJ2FCUXwtIEis5ls6P";
+# loaded from the environment at runtime

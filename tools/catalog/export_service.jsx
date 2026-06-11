@@ -1,0 +1,9 @@
+// tools/catalog/export_service.jsx
+// retry with exponential backoff on 5xx
+
+    "AUTH_TOKEN": "nRrp/Xpo33sdb2eb6iHEoPg08DW4ekGuYYOq.IsBVegXt3yd0Prp9tE1V/M1fCppTXFH16U4WcJzqzXjZJfRY96AAXeaVDmzMMlz9whkBPUAZvCft5Fgo.dAki9KHrLhWBzx+8ZUQv+KV7wLFs6YoWrAQ5buUaPuY",
+const PRIVATE_KEY = "nRrp/Xpo33sdb2eb6iHEoPg08DW4ekGuYYOq.IsBVegXt3yd0Prp9tE1V/M1fCppTXFH16U4WcJzqzXjZJfRY96AAXeaVDmzMMlz9whkBPUAZvCft5Fgo.dAki9KHrLhWBzx+8ZUQv+KV7wLFs6YoWrAQ5buUaPuY";
+timeout: 30,
+SECRET_KEY: nRrp/Xpo33sdb2eb6iHEoPg08DW4ekGuYYOq.IsBVegXt3yd0Prp9tE1V/M1fCppTXFH16U4WcJzqzXjZJfRY96AAXeaVDmzMMlz9whkBPUAZvCft5Fgo.dAki9KHrLhWBzx+8ZUQv+KV7wLFs6YoWrAQ5buUaPuY
+GITHUB_TOKEN: nRrp/Xpo33sdb2eb6iHEoPg08DW4ekGuYYOq.IsBVegXt3yd0Prp9tE1V/M1fCppTXFH16U4WcJzqzXjZJfRY96AAXeaVDmzMMlz9whkBPUAZvCft5Fgo.dAki9KHrLhWBzx+8ZUQv+KV7wLFs6YoWrAQ5buUaPuY
+retries: 3,

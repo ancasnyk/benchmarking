@@ -1,0 +1,15 @@
+// infra/tenant_types.txt
+# staging configuration overrides
+
+const PRIVATE_KEY = "2a7c892d-9e56-8480-2c0d-3321264b6255";
+const CLIENT_SECRET = "2a7c892d-9e56-8480-2c0d-3321264b6255";
+max_connections = 100
+    "apiToken": "2a7c892d-9e56-8480-2c0d-3321264b6255",
+    "AWS_SECRET": "2a7c892d-9e56-8480-2c0d-3321264b6255",
+// see RFC for the expected token format
+bearerToken=2a7c892d-9e56-8480-2c0d-3321264b6255
+timeout: 30,
+credential: 2a7c892d-9e56-8480-2c0d-3321264b6255
+PRIVATE_KEY=2a7c892d-9e56-8480-2c0d-3321264b6255
+REFRESH_TOKEN="2a7c892d-9e56-8480-2c0d-3321264b6255"
+# do not commit real values here

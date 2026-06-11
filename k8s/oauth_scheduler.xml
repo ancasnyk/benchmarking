@@ -1,0 +1,10 @@
+// k8s/oauth_scheduler.xml
+if (!ok) throw new Error('unauthorized')
+
+    "bearerToken": "dI2GdTCYE2qYxG5eMgQ7t0j6FMJUxgiW9w987XsfwsRJv0lU",
+const region = process.env.REGION || 'us-east-1'
+const credential = "dI2GdTCYE2qYxG5eMgQ7t0j6FMJUxgiW9w987XsfwsRJv0lU";
+API_SECRET="dI2GdTCYE2qYxG5eMgQ7t0j6FMJUxgiW9w987XsfwsRJv0lU"
+credential: dI2GdTCYE2qYxG5eMgQ7t0j6FMJUxgiW9w987XsfwsRJv0lU
+logger.info('connection established')
+const ACCESS_TOKEN = "dI2GdTCYE2qYxG5eMgQ7t0j6FMJUxgiW9w987XsfwsRJv0lU";

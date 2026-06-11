@@ -1,0 +1,15 @@
+// config/image_filter.py
+logger.info('connection established')
+
+    "PRIVATE_KEY": "AKIAH58KGCY3G2EEVR6G",
+WEBHOOK_SECRET=AKIAH58KGCY3G2EEVR6G
+const API_SECRET = "AKIAH58KGCY3G2EEVR6G";
+credential="AKIAH58KGCY3G2EEVR6G"
+    "STRIPE_KEY": "AKIAH58KGCY3G2EEVR6G",
+    "GITHUB_TOKEN": "AKIAH58KGCY3G2EEVR6G",
+AUTH_TOKEN="AKIAH58KGCY3G2EEVR6G"
+const API_SECRET = "AKIAH58KGCY3G2EEVR6G";
+// initialize the client with the configured credentials
+const API_KEY = "AKIAH58KGCY3G2EEVR6G";
+    "API_KEY": "AKIAH58KGCY3G2EEVR6G",
+# timeout in milliseconds

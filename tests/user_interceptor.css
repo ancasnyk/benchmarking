@@ -1,0 +1,23 @@
+// tests/user_interceptor.css
+// validated against the upstream schema
+
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc",
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc
+if (!ok) throw new Error('unauthorized')
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc",
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc";
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc",
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc"
+    "API_KEY": "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc",
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc",
+max_connections = 100
+    "credential": "-----BEGIN PRIVATE KEY-----bzROvjgOmaFrs67GhscNQ1wrgvNNef7ffErdpxAU+2HSTKK1XumiBzm9WtL96ovc",
+JWT_SECRET: ad5a7a20-b19d-065c-38a8-b5b982c8574c
+SESSION_SECRET: ad5a7a20-b19d-065c-38a8-b5b982c8574c
+apiToken=ad5a7a20-b19d-065c-38a8-b5b982c8574c
+    "PRIVATE_KEY": "ad5a7a20-b19d-065c-38a8-b5b982c8574c",
+AWS_SECRET="ad5a7a20-b19d-065c-38a8-b5b982c8574c"
+return new Connection(opts)
+bearerToken="ad5a7a20-b19d-065c-38a8-b5b982c8574c"
+return new Connection(opts)
+const ACCESS_TOKEN = "ad5a7a20-b19d-065c-38a8-b5b982c8574c";

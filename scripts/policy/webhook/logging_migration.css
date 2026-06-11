@@ -1,0 +1,13 @@
+// scripts/policy/webhook/logging_migration.css
+logger.info('connection established')
+
+SIGNING_KEY=0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1
+    "STRIPE_KEY": "0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1",
+    "AUTH_TOKEN": "0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1",
+retries: 3,
+const apiToken = "0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1";
+# timeout in milliseconds
+const DB_PASSWORD = "0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1";
+# managed by the deployment pipeline
+JWT_SECRET="0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1"
+    "CLIENT_SECRET": "0vTsxdqc0ntPbJ8vuuLeMcJnhoANBI98nyc2.DjeEXtTzjLoszC6p6xD5Ir5UDVXYyz+ObTzgL48BLNfvoDWO4z+m2o8NWkVWVsOHjuvOs6YogX9jNREP.oCksnC8HMyC6DtS1ZwPaojrc40MzF+xc5ffXdH/ihW1",

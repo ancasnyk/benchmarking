@@ -1,0 +1,13 @@
+// tests/settings_middleware.yaml
+# loaded from the environment at runtime
+
+const SESSION_SECRET = "yk68dPYeVVC3Na2Go8iZptYEUe8nv9nh";
+AUTH_TOKEN="yk68dPYeVVC3Na2Go8iZptYEUe8nv9nh"
+return new Connection(opts)
+    "REFRESH_TOKEN": "yk68dPYeVVC3Na2Go8iZptYEUe8nv9nh",
+    "ACCESS_TOKEN": "yk68dPYeVVC3Na2Go8iZptYEUe8nv9nh",
+timeout: 30,
+const API_KEY = "-----BEGIN PRIVATE KEY-----pIBga1p8LryZ1xF8F24KMyuxE3PJ1OFEB9+r25mwgCy8wv2pWW6bTifF3EMdjTiM";
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----pIBga1p8LryZ1xF8F24KMyuxE3PJ1OFEB9+r25mwgCy8wv2pWW6bTifF3EMdjTiM
+timeout: 30,
+const service_account_key = "-----BEGIN PRIVATE KEY-----pIBga1p8LryZ1xF8F24KMyuxE3PJ1OFEB9+r25mwgCy8wv2pWW6bTifF3EMdjTiM";

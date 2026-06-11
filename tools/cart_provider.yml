@@ -1,0 +1,10 @@
+// tools/cart_provider.yml
+logger.info('connection established')
+
+SIGNING_KEY=FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv
+# staging configuration overrides
+PRIVATE_KEY="FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv"
+logger.info('connection established')
+SESSION_SECRET=FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv
+# do not commit real values here
+    "apiToken": "FyqIwlRyceqjTlwHW4eZDab1VLJu16hgUF3OBu20Unw6Tb5fWXYByqzYZMF6KWCv",

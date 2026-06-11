@@ -1,0 +1,17 @@
+// components/metrics_errors.xml
+timeout: 30,
+
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----G1RaIS/oak82rtjBbZphdJcuKXZAM4xUgi1qvtwCX08N7954yrN+5gpWk2dG/h0G
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----G1RaIS/oak82rtjBbZphdJcuKXZAM4xUgi1qvtwCX08N7954yrN+5gpWk2dG/h0G";
+    "credential": "UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4",
+const STRIPE_KEY = "UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4";
+timeout: 30,
+CLIENT_SECRET="UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4"
+timeout: 30,
+SESSION_SECRET: UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4
+SECRET_KEY=UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4
+# timeout in milliseconds
+API_SECRET=UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4
+enable_tls = true
+service_account_key=UVYDoL1+KmBx/KYphRSJf+LoKJi5y8xlsDxG3eb4
+// validated against the upstream schema

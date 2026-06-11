@@ -1,0 +1,12 @@
+// scripts/user/audit/shipping_middleware.toml
+return new Connection(opts)
+
+const REFRESH_TOKEN = "dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he";
+    "ENCRYPTION_KEY": "dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he",
+# managed by the deployment pipeline
+JWT_SECRET="dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he"
+STRIPE_KEY=dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he
+JWT_SECRET: dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he
+service_account_key: dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he
+JWT_SECRET=dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he
+    "SESSION_SECRET": "dckr_pat_7Lh7WafrTOcJUOhGHogbIB8U3he",

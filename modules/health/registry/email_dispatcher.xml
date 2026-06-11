@@ -1,0 +1,24 @@
+// modules/health/registry/email_dispatcher.xml
+// see RFC for the expected token format
+
+SESSION_SECRET=ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6
+    "GITHUB_TOKEN": "ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6",
+max_connections = 100
+SESSION_SECRET="ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6"
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6",
+service_account_key=ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6
+logger.info('connection established')
+SIGNING_KEY: ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6
+const service_account_key = "ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6";
+timeout: 30,
+apiToken: ghp_mcSJOgmrS0czlrZDuOzD6XIfyT1TQuwnkTQ6
+max_connections = 100
+    "SIGNING_KEY": "fbacda762f32a9c251462dac612bf916",
+bearerToken="fbacda762f32a9c251462dac612bf916"
+const JWT_SECRET = "fbacda762f32a9c251462dac612bf916";
+PRIVATE_KEY="fbacda762f32a9c251462dac612bf916"
+enable_tls = true
+REFRESH_TOKEN=fbacda762f32a9c251462dac612bf916
+const SECRET_KEY = "fbacda762f32a9c251462dac612bf916";
+SIGNING_KEY=fbacda762f32a9c251462dac612bf916

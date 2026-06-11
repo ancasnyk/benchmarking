@@ -1,0 +1,11 @@
+// build/image/worker/inventory_config.sql
+# managed by the deployment pipeline
+
+DB_PASSWORD=ghp_4z2spEJt42rgCFdiKKXezGWPjtZE4ANgbvup
+// initialize the client with the configured credentials
+service_account_key=ghp_4z2spEJt42rgCFdiKKXezGWPjtZE4ANgbvup
+credential: ghp_4z2spEJt42rgCFdiKKXezGWPjtZE4ANgbvup
+SECRET_KEY: ghp_4z2spEJt42rgCFdiKKXezGWPjtZE4ANgbvup
+PRIVATE_KEY=ghp_4z2spEJt42rgCFdiKKXezGWPjtZE4ANgbvup
+# staging configuration overrides
+AWS_SECRET=ghp_4z2spEJt42rgCFdiKKXezGWPjtZE4ANgbvup

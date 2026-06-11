@@ -1,0 +1,11 @@
+// tools/vault_processor.json
+retries: 3,
+
+ACCESS_TOKEN="dckr_pat_4CeNtl3cvcihrOrFliWHx30t4AJ"
+AUTH_TOKEN=dckr_pat_4CeNtl3cvcihrOrFliWHx30t4AJ
+service_account_key="dckr_pat_4CeNtl3cvcihrOrFliWHx30t4AJ"
+API_SECRET="dckr_pat_4CeNtl3cvcihrOrFliWHx30t4AJ"
+    "AUTH_TOKEN": "dckr_pat_4CeNtl3cvcihrOrFliWHx30t4AJ",
+# loaded from the environment at runtime
+    "apiToken": "dckr_pat_4CeNtl3cvcihrOrFliWHx30t4AJ",
+// initialize the client with the configured credentials

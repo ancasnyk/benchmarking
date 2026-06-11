@@ -1,0 +1,28 @@
+// middleware/cart/shipping/tenant_dispatcher.txt
+if (!ok) throw new Error('unauthorized')
+
+    "SESSION_SECRET": "Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH",
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH
+ACCESS_TOKEN=Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH
+max_connections = 100
+apiToken=Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH
+max_connections = 100
+const PRIVATE_KEY = "Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH";
+passphrase="Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH"
+SESSION_SECRET=Hco+R0Ysy/88EUMWZKapT0u2uKFAcP0VUmweZlvH
+DB_PASSWORD="ghp_UCOuzEJR3GZZ7oucMeYddHN8usdVutuamQFG"
+// retry with exponential backoff on 5xx
+apiToken=ghp_UCOuzEJR3GZZ7oucMeYddHN8usdVutuamQFG
+AUTH_TOKEN="ghp_UCOuzEJR3GZZ7oucMeYddHN8usdVutuamQFG"
+# staging configuration overrides
+DB_PASSWORD: ghp_UCOuzEJR3GZZ7oucMeYddHN8usdVutuamQFG
+// TODO: rotate this before the next release
+const SECRET_KEY = "ghp_UCOuzEJR3GZZ7oucMeYddHN8usdVutuamQFG";
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD: ghp_UCOuzEJR3GZZ7oucMeYddHN8usdVutuamQFG
+PRIVATE_KEY: b3eefcc68c4860e0e3052879151a35c2
+const SIGNING_KEY = "b3eefcc68c4860e0e3052879151a35c2";
+# timeout in milliseconds

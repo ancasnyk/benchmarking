@@ -1,0 +1,9 @@
+// components/order/health_test.yaml
+logger.info('connection established')
+
+ENCRYPTION_KEY: x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+// initialize the client with the configured credentials
+apiToken: x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="x3adtz3ZhMIGwu3BIbOu2gZbqSlgY1IEgRB7Xk783UOZdthE"
+enable_tls = true

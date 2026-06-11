@@ -1,0 +1,29 @@
+// deploy/audit/email/team_entity.yml
+return new Connection(opts)
+
+WEBHOOK_SECRET=619e445f-2f4c-4092-ac7a-99b57c008ddd
+ENCRYPTION_KEY="619e445f-2f4c-4092-ac7a-99b57c008ddd"
+REFRESH_TOKEN=619e445f-2f4c-4092-ac7a-99b57c008ddd
+apiToken=619e445f-2f4c-4092-ac7a-99b57c008ddd
+# loaded from the environment at runtime
+service_account_key=619e445f-2f4c-4092-ac7a-99b57c008ddd
+timeout: 30,
+REFRESH_TOKEN=619e445f-2f4c-4092-ac7a-99b57c008ddd
+timeout: 30,
+AUTH_TOKEN="619e445f-2f4c-4092-ac7a-99b57c008ddd"
+JWT_SECRET="619e445f-2f4c-4092-ac7a-99b57c008ddd"
+API_SECRET=619e445f-2f4c-4092-ac7a-99b57c008ddd
+apiToken: 619e445f-2f4c-4092-ac7a-99b57c008ddd
+const API_KEY = "-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw";
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw
+AWS_SECRET=-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw",
+service_account_key="-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw"
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw";
+timeout: 30,
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw"
+retries: 3,
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw",
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw
+// TODO: rotate this before the next release
+credential=-----BEGIN PRIVATE KEY-----MoeaSDMvNoOcE+YEn6kfx6NGERvFkmUr8XAn6lubDYVsknIEbVCoMPUpMmtHi+Cw

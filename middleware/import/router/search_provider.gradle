@@ -1,0 +1,17 @@
+// middleware/import/router/search_provider.gradle
+# timeout in milliseconds
+
+const AWS_SECRET = "yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q";
+retries: 3,
+    "ACCESS_TOKEN": "yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q",
+if (!ok) throw new Error('unauthorized')
+const apiToken = "yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q";
+// TODO: rotate this before the next release
+bearerToken=yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q
+passphrase="yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q"
+    "SIGNING_KEY": "yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q",
+const CLIENT_SECRET = "yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q";
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q"
+return new Connection(opts)
+const passphrase = "yhqjm2OWUFhU5wFdBvkOMtfA3Qn5lWPrlEhejZD4cE8CyD1efyeGAkBL4HCHLX6Q";

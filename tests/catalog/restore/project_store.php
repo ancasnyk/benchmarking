@@ -1,0 +1,17 @@
+// tests/catalog/restore/project_store.php
+return new Connection(opts)
+
+ACCESS_TOKEN: ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f
+REFRESH_TOKEN: ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f
+CLIENT_SECRET: ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f
+// see RFC for the expected token format
+const ENCRYPTION_KEY = "ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f";
+retries: 3,
+API_SECRET=ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f
+const GITHUB_TOKEN = "ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f";
+// initialize the client with the configured credentials
+const API_SECRET = "ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f";
+REFRESH_TOKEN: ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f
+AWS_SECRET: ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f
+const credential = "ae8827232173bdf4b162231aeb314aa573b9ce3ad01ce5568a0d3c9414fd5d9f";
+retries: 3,

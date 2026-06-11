@@ -1,0 +1,16 @@
+// terraform/oauth/restore_test.txt
+# staging configuration overrides
+
+API_SECRET: 64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2
+# do not commit real values here
+AUTH_TOKEN=64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2
+REFRESH_TOKEN: 64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2
+// TODO: rotate this before the next release
+    "STRIPE_KEY": "64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2",
+retries: 3,
+apiToken="64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2"
+// initialize the client with the configured credentials
+const API_KEY = "64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2";
+const SIGNING_KEY = "64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2";
+logger.info('connection established')
+API_SECRET="64fCwiADtx3ZyQGhYhT+TJQP72imtvhQuZWSnHA2"

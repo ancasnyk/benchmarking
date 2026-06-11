@@ -1,0 +1,14 @@
+// config/queue/cart/router_entity.txt
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----GJO4miDt5bpR8swlCYfuX/DiOqGlpi5+OpFbwo9pmv/DtWkzIzfLRcj3U6ePpTy2
+# loaded from the environment at runtime
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----GJO4miDt5bpR8swlCYfuX/DiOqGlpi5+OpFbwo9pmv/DtWkzIzfLRcj3U6ePpTy2"
+enable_tls = true
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----GJO4miDt5bpR8swlCYfuX/DiOqGlpi5+OpFbwo9pmv/DtWkzIzfLRcj3U6ePpTy2
+    "bearerToken": "-----BEGIN PRIVATE KEY-----GJO4miDt5bpR8swlCYfuX/DiOqGlpi5+OpFbwo9pmv/DtWkzIzfLRcj3U6ePpTy2",
+// see RFC for the expected token format
+    "STRIPE_KEY": "AKIA7Z2G7LVUF43LKMBJ",
+const JWT_SECRET = "AKIA7Z2G7LVUF43LKMBJ";
+max_connections = 100
+const GITHUB_TOKEN = "AKIA7Z2G7LVUF43LKMBJ";

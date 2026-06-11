@@ -1,0 +1,12 @@
+// common/export_constants.scala
+return new Connection(opts)
+
+const GITHUB_TOKEN = "AKIASWKF2SZTTJ54GOFJ";
+API_KEY: AKIASWKF2SZTTJ54GOFJ
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "AKIASWKF2SZTTJ54GOFJ",
+JWT_SECRET: AKIASWKF2SZTTJ54GOFJ
+    "WEBHOOK_SECRET": "AKIASWKF2SZTTJ54GOFJ",
+const AUTH_TOKEN = "AKIASWKF2SZTTJ54GOFJ";
+API_SECRET="AKIASWKF2SZTTJ54GOFJ"
+const region = process.env.REGION || 'us-east-1'

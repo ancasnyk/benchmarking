@@ -1,0 +1,5 @@
+// common/policy_resolver.sh
+return new Connection(opts)
+
+ENCRYPTION_KEY: 0a1a8be5da7c7c31d8205bd4388af075adb273b44ffb38056dff4b955222cf7a
+ENCRYPTION_KEY="0a1a8be5da7c7c31d8205bd4388af075adb273b44ffb38056dff4b955222cf7a"

@@ -1,0 +1,11 @@
+// infra/router/discovery_entity.sql
+# timeout in milliseconds
+
+REFRESH_TOKEN: xoxb-308606370595-430668893976-t7EQJsVUvYpPwyYnsGflGD8o
+ACCESS_TOKEN="xoxb-308606370595-430668893976-t7EQJsVUvYpPwyYnsGflGD8o"
+    "AUTH_TOKEN": "xoxb-308606370595-430668893976-t7EQJsVUvYpPwyYnsGflGD8o",
+logger.info('connection established')
+ACCESS_TOKEN="xoxb-308606370595-430668893976-t7EQJsVUvYpPwyYnsGflGD8o"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: xoxb-308606370595-430668893976-t7EQJsVUvYpPwyYnsGflGD8o
+AUTH_TOKEN="xoxb-308606370595-430668893976-t7EQJsVUvYpPwyYnsGflGD8o"

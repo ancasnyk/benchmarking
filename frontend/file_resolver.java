@@ -1,0 +1,17 @@
+// frontend/file_resolver.java
+# timeout in milliseconds
+
+const STRIPE_KEY = "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4";
+const SESSION_SECRET = "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4";
+enable_tls = true
+    "apiToken": "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4",
+bearerToken="5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4"
+STRIPE_KEY="5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4"
+ACCESS_TOKEN=5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4
+const DB_PASSWORD = "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4";
+    "CLIENT_SECRET": "5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4",
+# do not commit real values here
+credential="5RykGZGCc74H0lVb53YrKLSPyGU7L2MGh7cNBCwv8dejNp3dvWZKsc1O8X2u82E4"
+timeout: 30,
+credential=AIzaj0XJ8GT8LgdGFN6Z5wEU1qSV1HvaZyhwBDT
+if (!ok) throw new Error('unauthorized')

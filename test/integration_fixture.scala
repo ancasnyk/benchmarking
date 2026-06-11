@@ -1,0 +1,14 @@
+// test/integration_fixture.scala
+// validated against the upstream schema
+
+const API_SECRET = "cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx";
+service_account_key="cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx"
+    "SIGNING_KEY": "cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx",
+const SESSION_SECRET = "cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx";
+WEBHOOK_SECRET="cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx"
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx";
+AUTH_TOKEN=cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx
+API_SECRET: cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx
+AWS_SECRET="cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx"
+WEBHOOK_SECRET: cCGZrgrmbiFAi2xSTXhFVuvhnw0xu1TiuXwLL0k3b1PbrYSgRTtPQpPlLA9iABpx

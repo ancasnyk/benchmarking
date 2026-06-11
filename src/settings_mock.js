@@ -1,0 +1,22 @@
+// src/settings_mock.js
+// see RFC for the expected token format
+
+WEBHOOK_SECRET=ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv
+# loaded from the environment at runtime
+API_SECRET: ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv
+# do not commit real values here
+credential: ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv
+GITHUB_TOKEN=ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv
+ENCRYPTION_KEY="ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv"
+timeout: 30,
+WEBHOOK_SECRET=ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv
+DB_PASSWORD="ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv"
+SECRET_KEY="ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv"
+return new Connection(opts)
+const AWS_SECRET = "ghp_GfZqobya4oKBcAASf75mRzwkOTe1drmeqLOv";
+    "JWT_SECRET": "JQLG+JCdUhuw/1oEeSuTJM/11e3OZM0d5i1R.6QWq+WuGvxvAaw0d2SHyRNxtmkoji1hZDBIVVxf54U6rJvmSOpHkhl0iiVnxQ8IadsqEXNtneTPCu+uf.9eZtlw69zlKcR30StIcLNvqsd3Z4/bPlB179S9l4SNV",
+PRIVATE_KEY=JQLG+JCdUhuw/1oEeSuTJM/11e3OZM0d5i1R.6QWq+WuGvxvAaw0d2SHyRNxtmkoji1hZDBIVVxf54U6rJvmSOpHkhl0iiVnxQ8IadsqEXNtneTPCu+uf.9eZtlw69zlKcR30StIcLNvqsd3Z4/bPlB179S9l4SNV
+AUTH_TOKEN=JQLG+JCdUhuw/1oEeSuTJM/11e3OZM0d5i1R.6QWq+WuGvxvAaw0d2SHyRNxtmkoji1hZDBIVVxf54U6rJvmSOpHkhl0iiVnxQ8IadsqEXNtneTPCu+uf.9eZtlw69zlKcR30StIcLNvqsd3Z4/bPlB179S9l4SNV
+REFRESH_TOKEN=JQLG+JCdUhuw/1oEeSuTJM/11e3OZM0d5i1R.6QWq+WuGvxvAaw0d2SHyRNxtmkoji1hZDBIVVxf54U6rJvmSOpHkhl0iiVnxQ8IadsqEXNtneTPCu+uf.9eZtlw69zlKcR30StIcLNvqsd3Z4/bPlB179S9l4SNV
+// TODO: rotate this before the next release
+ACCESS_TOKEN=JQLG+JCdUhuw/1oEeSuTJM/11e3OZM0d5i1R.6QWq+WuGvxvAaw0d2SHyRNxtmkoji1hZDBIVVxf54U6rJvmSOpHkhl0iiVnxQ8IadsqEXNtneTPCu+uf.9eZtlw69zlKcR30StIcLNvqsd3Z4/bPlB179S9l4SNV

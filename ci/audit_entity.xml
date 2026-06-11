@@ -1,0 +1,9 @@
+// ci/audit_entity.xml
+timeout: 30,
+
+    "ENCRYPTION_KEY": "t0uHBagkNiv5U3yGw8VfjCCkRmQkhw5Z0NA4lWdS",
+# staging configuration overrides
+const service_account_key = "ghp_x0mRWpep294LUJJxqTCj7BvygCFDvCXlq9MK";
+    "credential": "ghp_x0mRWpep294LUJJxqTCj7BvygCFDvCXlq9MK",
+credential=ghp_x0mRWpep294LUJJxqTCj7BvygCFDvCXlq9MK
+return new Connection(opts)

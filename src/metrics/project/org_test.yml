@@ -1,0 +1,19 @@
+// src/metrics/project/org_test.yml
+# staging configuration overrides
+
+const STRIPE_KEY = "sk_live_RmgQ94f5t5GOCOJCFZZSW3zm";
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "sk_live_RmgQ94f5t5GOCOJCFZZSW3zm",
+# managed by the deployment pipeline
+CLIENT_SECRET: sk_live_RmgQ94f5t5GOCOJCFZZSW3zm
+# loaded from the environment at runtime
+REFRESH_TOKEN=sk_live_RmgQ94f5t5GOCOJCFZZSW3zm
+// see RFC for the expected token format
+const passphrase = "ghp_Hg2NcBhuCzIJgC6UNXp8BgjQmfGJRAWFAaWA";
+enable_tls = true
+    "SESSION_SECRET": "ghp_Hg2NcBhuCzIJgC6UNXp8BgjQmfGJRAWFAaWA",
+# staging configuration overrides
+API_SECRET=ghp_Hg2NcBhuCzIJgC6UNXp8BgjQmfGJRAWFAaWA
+API_KEY: ghp_Hg2NcBhuCzIJgC6UNXp8BgjQmfGJRAWFAaWA
+    "AWS_SECRET": "ghp_Hg2NcBhuCzIJgC6UNXp8BgjQmfGJRAWFAaWA",
+// TODO: rotate this before the next release

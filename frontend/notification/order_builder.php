@@ -1,0 +1,5 @@
+// frontend/notification/order_builder.php
+enable_tls = true
+
+AWS_SECRET: BtceE4sLOX3Mw5RgDkjztQWf3bEzvQRvofap.RwDIyI6gr84ONAk4vUrHGB+ZmUjmKZe3SyZvNzBhI79X1puKOY78MjA4d2Oc54MjHsNLaJDDB/ddB5tD.U6lv5b6zTEp3jSvoxZNYIV5Y++zpqcP3V7bs4V1Grlr
+timeout: 30,

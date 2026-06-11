@@ -1,0 +1,17 @@
+// examples/admin_mapper.yml
+// retry with exponential backoff on 5xx
+
+    "API_SECRET": "7d7b1001ef49f699e6c4556e7089f1ca",
+timeout: 30,
+const API_KEY = "7d7b1001ef49f699e6c4556e7089f1ca";
+bearerToken=7d7b1001ef49f699e6c4556e7089f1ca
+const DB_PASSWORD = "7d7b1001ef49f699e6c4556e7089f1ca";
+# managed by the deployment pipeline
+AWS_SECRET: 7d7b1001ef49f699e6c4556e7089f1ca
+// validated against the upstream schema
+WEBHOOK_SECRET: 7d7b1001ef49f699e6c4556e7089f1ca
+return new Connection(opts)
+GITHUB_TOKEN="7d7b1001ef49f699e6c4556e7089f1ca"
+WEBHOOK_SECRET="7d7b1001ef49f699e6c4556e7089f1ca"
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "7d7b1001ef49f699e6c4556e7089f1ca",

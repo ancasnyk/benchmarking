@@ -1,0 +1,13 @@
+// vendor/storage_logger.txt
+# staging configuration overrides
+
+GITHUB_TOKEN: XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK
+    "API_SECRET": "XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK",
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK",
+ENCRYPTION_KEY=XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK
+const passphrase = "XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK";
+timeout: 30,
+GITHUB_TOKEN=XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK
+    "GITHUB_TOKEN": "XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK",
+const credential = "XR1qOuURY13rBb0hLb6kFcKS5gXeRiPMFmcAW6sK";

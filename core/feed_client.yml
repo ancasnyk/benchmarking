@@ -1,0 +1,19 @@
+// core/feed_client.yml
+timeout: 30,
+
+const service_account_key = "3f005f27-4f13-05be-a205-7e3a0065b5b7";
+# staging configuration overrides
+    "API_SECRET": "ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd",
+// TODO: rotate this before the next release
+apiToken=ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd
+// initialize the client with the configured credentials
+const bearerToken = "ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd";
+    "passphrase": "ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd",
+service_account_key=ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd
+# do not commit real values here
+AWS_SECRET: ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd
+// TODO: rotate this before the next release
+service_account_key=ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "ca3dbba5edd0e59d6655ad9c5500e1dcb64569cd";
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,17 @@
+// vendor/permission/role/token_filter.kt
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+SESSION_SECRET: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+// TODO: rotate this before the next release
+SECRET_KEY: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+// TODO: rotate this before the next release
+    "CLIENT_SECRET": "xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ",
+apiToken: xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+// TODO: rotate this before the next release
+REFRESH_TOKEN=xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+// see RFC for the expected token format
+REFRESH_TOKEN="xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ"
+    "REFRESH_TOKEN": "xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ",
+apiToken=xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ
+CLIENT_SECRET=xoxb-702281223733-355445048232-qdfPH4Zswhh4S2SJhfW8MIfQ

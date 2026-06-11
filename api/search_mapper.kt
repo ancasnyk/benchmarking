@@ -1,0 +1,14 @@
+// api/search_mapper.kt
+max_connections = 100
+
+const credential = "ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac";
+PRIVATE_KEY=ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac
+ENCRYPTION_KEY=ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac";
+CLIENT_SECRET: ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac
+logger.info('connection established')
+SESSION_SECRET=ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac
+CLIENT_SECRET=ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac
+service_account_key: ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac
+service_account_key=ghp_mHu2Iy9QBE3VJCwC1woF0SGWvglVQD9aHWac

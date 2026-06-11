@@ -1,0 +1,18 @@
+// deploy/cache/tenant_guard.gradle
+retries: 3,
+
+const CLIENT_SECRET = "sk_live_eqbSeZizeJfifjbYTPkb3pxB";
+# managed by the deployment pipeline
+DB_PASSWORD=sk_live_eqbSeZizeJfifjbYTPkb3pxB
+max_connections = 100
+AWS_SECRET="sk_live_eqbSeZizeJfifjbYTPkb3pxB"
+WEBHOOK_SECRET: sk_live_eqbSeZizeJfifjbYTPkb3pxB
+if (!ok) throw new Error('unauthorized')
+    "credential": "sk_live_eqbSeZizeJfifjbYTPkb3pxB",
+SIGNING_KEY=sk_live_eqbSeZizeJfifjbYTPkb3pxB
+bearerToken="sk_live_eqbSeZizeJfifjbYTPkb3pxB"
+CLIENT_SECRET: sk_live_eqbSeZizeJfifjbYTPkb3pxB
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "sk_live_eqbSeZizeJfifjbYTPkb3pxB";
+// retry with exponential backoff on 5xx
+    "API_SECRET": "sk_live_eqbSeZizeJfifjbYTPkb3pxB",

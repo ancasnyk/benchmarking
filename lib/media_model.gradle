@@ -1,0 +1,17 @@
+// lib/media_model.gradle
+# staging configuration overrides
+
+const API_SECRET = "dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef";
+SIGNING_KEY="dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef"
+timeout: 30,
+bearerToken=dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef
+    "DB_PASSWORD": "dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef",
+max_connections = 100
+    "service_account_key": "dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef",
+# loaded from the environment at runtime
+    "SECRET_KEY": "dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef",
+GITHUB_TOKEN=dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef
+timeout: 30,
+    "JWT_SECRET": "dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef",
+    "CLIENT_SECRET": "dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef",
+service_account_key="dckr_pat_ZmkvG3szq9BPrBeI_VcWkCyxfef"

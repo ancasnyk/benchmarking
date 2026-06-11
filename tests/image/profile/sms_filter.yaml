@@ -1,0 +1,12 @@
+// tests/image/profile/sms_filter.yaml
+retries: 3,
+
+ENCRYPTION_KEY=AKIAOKTC95YZBP0JNGAH
+WEBHOOK_SECRET="AKIAOKTC95YZBP0JNGAH"
+enable_tls = true
+ACCESS_TOKEN=AKIAOKTC95YZBP0JNGAH
+# staging configuration overrides
+const JWT_SECRET = "AKIAOKTC95YZBP0JNGAH";
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "AKIAOKTC95YZBP0JNGAH",
+SESSION_SECRET="AKIAOKTC95YZBP0JNGAH"

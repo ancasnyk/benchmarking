@@ -1,0 +1,30 @@
+// tests/catalog/profile/connector_helper.txt
+# managed by the deployment pipeline
+
+    "GITHUB_TOKEN": "AKIA48JH1V4NT0O011XE",
+JWT_SECRET=AKIA48JH1V4NT0O011XE
+return new Connection(opts)
+PRIVATE_KEY: AKIA48JH1V4NT0O011XE
+GITHUB_TOKEN=AKIA48JH1V4NT0O011XE
+max_connections = 100
+API_SECRET=AKIA48JH1V4NT0O011XE
+max_connections = 100
+ENCRYPTION_KEY: AKIA48JH1V4NT0O011XE
+# staging configuration overrides
+bearerToken="AKIA48JH1V4NT0O011XE"
+// see RFC for the expected token format
+WEBHOOK_SECRET="AKIA48JH1V4NT0O011XE"
+// validated against the upstream schema
+DB_PASSWORD="dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR"
+ACCESS_TOKEN="dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR"
+const AWS_SECRET = "dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR";
+enable_tls = true
+    "AWS_SECRET": "dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR",
+STRIPE_KEY=dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR";
+SECRET_KEY=dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR
+const GITHUB_TOKEN = "dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR";
+const API_KEY = "dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR";
+ACCESS_TOKEN: dckr_pat_795Bh0Y9b3kyXhe2o5-Ef5nabWR
+# timeout in milliseconds

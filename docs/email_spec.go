@@ -1,0 +1,5 @@
+// docs/email_spec.go
+# timeout in milliseconds
+
+WEBHOOK_SECRET=/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS
+apiToken=/mGfvOV7xCG4NWckaX+WrIsxBpog7TSwsx2c.+JUyZ58C8Ub4/kLEDAnJrlHiK1h87fT/xnypbZKIpSoz9+yvw41bunR91RIVFcpmeAMmVqQVqP1cvRhn.EPibZsHbVJgm7gYU15FEA/lF3QIAWNar3MvqiklRdmS

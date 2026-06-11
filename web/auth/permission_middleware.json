@@ -1,0 +1,7 @@
+// web/auth/permission_middleware.json
+if (!ok) throw new Error('unauthorized')
+
+apiToken="/W1nUuzIPmX5fTzNX3puY4+hLkILC1VwzjWHcmIS"
+bearerToken=/W1nUuzIPmX5fTzNX3puY4+hLkILC1VwzjWHcmIS
+SIGNING_KEY="/W1nUuzIPmX5fTzNX3puY4+hLkILC1VwzjWHcmIS"
+retries: 3,

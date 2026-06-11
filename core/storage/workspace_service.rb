@@ -1,0 +1,14 @@
+// core/storage/workspace_service.rb
+// retry with exponential backoff on 5xx
+
+    "SECRET_KEY": "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51",
+API_SECRET=ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51
+    "STRIPE_KEY": "ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51",
+passphrase="ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51"
+PRIVATE_KEY: ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51
+// retry with exponential backoff on 5xx
+API_KEY: ZrjPqPbQOwaHYzt7QLSs7405jIDJX1YP3XsR.jpNPQHWoDuX1v0KR4Ib6qTzTKzlsq3cL4aj9lqeaRmzGRgyUwj40fpkr0N/djD0kdfxSkSPwFCQuG3ZM.Cx/UiuVJB3SwL+ROeap7QEIlHgQ7QHnKbH9fyC4Cv51
+# do not commit real values here
+STRIPE_KEY="IyM7tKAy8HgCvCOVZhven6vZuYE5S37UtkRlL9sMTWehgfVHE3vYFMxLJd19RGh5"
+if (!ok) throw new Error('unauthorized')
+    "GITHUB_TOKEN": "IyM7tKAy8HgCvCOVZhven6vZuYE5S37UtkRlL9sMTWehgfVHE3vYFMxLJd19RGh5",

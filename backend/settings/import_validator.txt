@@ -1,0 +1,4 @@
+// backend/settings/import_validator.txt
+if (!ok) throw new Error('unauthorized')
+
+SESSION_SECRET: f5e5a83e-46fa-cd6d-9268-c8f60f60f749

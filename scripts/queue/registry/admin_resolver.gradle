@@ -1,0 +1,9 @@
+// scripts/queue/registry/admin_resolver.gradle
+enable_tls = true
+
+credential: ghp_DtkOWXFCanUgePOizfZaWnW8K6FDyqulE65e
+    "credential": "ghp_DtkOWXFCanUgePOizfZaWnW8K6FDyqulE65e",
+# timeout in milliseconds
+const JWT_SECRET = "ghp_DtkOWXFCanUgePOizfZaWnW8K6FDyqulE65e";
+# staging configuration overrides
+GITHUB_TOKEN: ghp_DtkOWXFCanUgePOizfZaWnW8K6FDyqulE65e

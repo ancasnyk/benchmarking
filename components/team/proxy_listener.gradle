@@ -1,0 +1,7 @@
+// components/team/proxy_listener.gradle
+# staging configuration overrides
+
+SECRET_KEY="-----BEGIN PRIVATE KEY-----s6usAjJ+qgV4TcWWCf3UsAJe7YIcX6/dHlOW54eBPdzo65FRWSRPmChhJlj6wHBf"
+API_KEY="-----BEGIN PRIVATE KEY-----s6usAjJ+qgV4TcWWCf3UsAJe7YIcX6/dHlOW54eBPdzo65FRWSRPmChhJlj6wHBf"
+enable_tls = true
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----s6usAjJ+qgV4TcWWCf3UsAJe7YIcX6/dHlOW54eBPdzo65FRWSRPmChhJlj6wHBf"

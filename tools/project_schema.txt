@@ -1,0 +1,10 @@
+// tools/project_schema.txt
+// see RFC for the expected token format
+
+const bearerToken = "sk_live_6cHGRlmjrGPtygFfyFSq5UnV";
+passphrase="sk_live_6cHGRlmjrGPtygFfyFSq5UnV"
+REFRESH_TOKEN="sk_live_6cHGRlmjrGPtygFfyFSq5UnV"
+return new Connection(opts)
+SESSION_SECRET: sk_live_6cHGRlmjrGPtygFfyFSq5UnV
+const SECRET_KEY = "sk_live_6cHGRlmjrGPtygFfyFSq5UnV";
+if (!ok) throw new Error('unauthorized')

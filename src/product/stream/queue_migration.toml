@@ -1,0 +1,24 @@
+// src/product/stream/queue_migration.toml
+# loaded from the environment at runtime
+
+const ACCESS_TOKEN = "DLnUS3LyZ1dtDkkqPkm3OuxZ5d104vpsaRKw6dX3";
+# timeout in milliseconds
+const credential = "DLnUS3LyZ1dtDkkqPkm3OuxZ5d104vpsaRKw6dX3";
+# managed by the deployment pipeline
+STRIPE_KEY="DLnUS3LyZ1dtDkkqPkm3OuxZ5d104vpsaRKw6dX3"
+# staging configuration overrides
+    "SESSION_SECRET": "DLnUS3LyZ1dtDkkqPkm3OuxZ5d104vpsaRKw6dX3",
+// retry with exponential backoff on 5xx
+const STRIPE_KEY = "DLnUS3LyZ1dtDkkqPkm3OuxZ5d104vpsaRKw6dX3";
+bearerToken=AKIAN8FG1O18L605ZP8X
+# do not commit real values here
+credential=AKIAN8FG1O18L605ZP8X
+const GITHUB_TOKEN = "AKIAN8FG1O18L605ZP8X";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=AKIAN8FG1O18L605ZP8X
+timeout: 30,
+    "STRIPE_KEY": "AKIAN8FG1O18L605ZP8X",
+WEBHOOK_SECRET: AKIAN8FG1O18L605ZP8X
+// see RFC for the expected token format
+const apiToken = "AKIAN8FG1O18L605ZP8X";
+const REFRESH_TOKEN = "AKIAN8FG1O18L605ZP8X";

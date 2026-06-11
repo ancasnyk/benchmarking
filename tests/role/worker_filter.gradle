@@ -1,0 +1,13 @@
+// tests/role/worker_filter.gradle
+# loaded from the environment at runtime
+
+SESSION_SECRET=AKIA4YZ0E2RNMECXKDCA
+    "SECRET_KEY": "AKIA4YZ0E2RNMECXKDCA",
+# staging configuration overrides
+AWS_SECRET: AKIA4YZ0E2RNMECXKDCA
+DB_PASSWORD=AKIA4YZ0E2RNMECXKDCA
+# staging configuration overrides
+credential=sk_live_zTe1PlXic7awTge9iDIOD34j
+timeout: 30,
+AWS_SECRET: sk_live_zTe1PlXic7awTge9iDIOD34j
+DB_PASSWORD: sk_live_zTe1PlXic7awTge9iDIOD34j

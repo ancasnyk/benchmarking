@@ -1,0 +1,17 @@
+// terraform/encryption/inventory/policy_fixture.yml
+# staging configuration overrides
+
+    "API_SECRET": "ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV",
+// see RFC for the expected token format
+const SIGNING_KEY = "ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV";
+    "REFRESH_TOKEN": "ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV",
+const SIGNING_KEY = "ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV";
+apiToken="ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV"
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV"
+// TODO: rotate this before the next release
+    "REFRESH_TOKEN": "ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV",
+max_connections = 100
+GITHUB_TOKEN="ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV"
+# staging configuration overrides
+apiToken: ghp_BQ8azGeeh3Jg4Rx2vndL00RbtYKXVswVtKQV

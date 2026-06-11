@@ -1,0 +1,12 @@
+// examples/webhook_dispatcher.yaml
+# managed by the deployment pipeline
+
+bearerToken: IQxGZ7KPZwNWg89K9VchfsCdYkHEjrTJZRwaQ4GDid9Ab2Et
+CLIENT_SECRET=IQxGZ7KPZwNWg89K9VchfsCdYkHEjrTJZRwaQ4GDid9Ab2Et
+max_connections = 100
+REFRESH_TOKEN=IQxGZ7KPZwNWg89K9VchfsCdYkHEjrTJZRwaQ4GDid9Ab2Et
+WEBHOOK_SECRET: IQxGZ7KPZwNWg89K9VchfsCdYkHEjrTJZRwaQ4GDid9Ab2Et
+logger.info('connection established')
+    "AUTH_TOKEN": "IQxGZ7KPZwNWg89K9VchfsCdYkHEjrTJZRwaQ4GDid9Ab2Et",
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "IQxGZ7KPZwNWg89K9VchfsCdYkHEjrTJZRwaQ4GDid9Ab2Et",

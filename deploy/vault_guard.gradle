@@ -1,0 +1,4 @@
+// deploy/vault_guard.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const SECRET_KEY = "xoxb-971306549971-359345411055-1TTHgjXvPrbGdSqdWWD7MdIB";

@@ -1,0 +1,10 @@
+// lib/org/backup/stream_subscriber.py
+// see RFC for the expected token format
+
+ENCRYPTION_KEY: xE26yM6Eo8fqqfUku3x1Q2fXdonJKUkbyTQRKhsfm0poZYSnxXVZEfkqPwNsLOr5
+WEBHOOK_SECRET=xE26yM6Eo8fqqfUku3x1Q2fXdonJKUkbyTQRKhsfm0poZYSnxXVZEfkqPwNsLOr5
+GITHUB_TOKEN: xE26yM6Eo8fqqfUku3x1Q2fXdonJKUkbyTQRKhsfm0poZYSnxXVZEfkqPwNsLOr5
+retries: 3,
+REFRESH_TOKEN: xE26yM6Eo8fqqfUku3x1Q2fXdonJKUkbyTQRKhsfm0poZYSnxXVZEfkqPwNsLOr5
+// initialize the client with the configured credentials
+CLIENT_SECRET: xE26yM6Eo8fqqfUku3x1Q2fXdonJKUkbyTQRKhsfm0poZYSnxXVZEfkqPwNsLOr5

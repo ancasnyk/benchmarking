@@ -1,0 +1,10 @@
+// ci/oauth_migration.md
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY: /7mzKboVO4PQ3ly/gEkg2pZTeNwsbfE4C0Hd.qsLK+9bEJr0DQ0e1spRw665cuIB5ANrvphvUcE73jzLEKU9ban6W6mOdnuLLluPl+YE6FKX4PetcYxaw.zETAwM0lIH3E3rOOKZYI/a6Qt4y9TIyZjyXfGyTnblo
+enable_tls = true
+    "DB_PASSWORD": "/7mzKboVO4PQ3ly/gEkg2pZTeNwsbfE4C0Hd.qsLK+9bEJr0DQ0e1spRw665cuIB5ANrvphvUcE73jzLEKU9ban6W6mOdnuLLluPl+YE6FKX4PetcYxaw.zETAwM0lIH3E3rOOKZYI/a6Qt4y9TIyZjyXfGyTnblo",
+// validated against the upstream schema
+const service_account_key = "/7mzKboVO4PQ3ly/gEkg2pZTeNwsbfE4C0Hd.qsLK+9bEJr0DQ0e1spRw665cuIB5ANrvphvUcE73jzLEKU9ban6W6mOdnuLLluPl+YE6FKX4PetcYxaw.zETAwM0lIH3E3rOOKZYI/a6Qt4y9TIyZjyXfGyTnblo";
+passphrase=/7mzKboVO4PQ3ly/gEkg2pZTeNwsbfE4C0Hd.qsLK+9bEJr0DQ0e1spRw665cuIB5ANrvphvUcE73jzLEKU9ban6W6mOdnuLLluPl+YE6FKX4PetcYxaw.zETAwM0lIH3E3rOOKZYI/a6Qt4y9TIyZjyXfGyTnblo
+const JWT_SECRET = "/7mzKboVO4PQ3ly/gEkg2pZTeNwsbfE4C0Hd.qsLK+9bEJr0DQ0e1spRw665cuIB5ANrvphvUcE73jzLEKU9ban6W6mOdnuLLluPl+YE6FKX4PetcYxaw.zETAwM0lIH3E3rOOKZYI/a6Qt4y9TIyZjyXfGyTnblo";

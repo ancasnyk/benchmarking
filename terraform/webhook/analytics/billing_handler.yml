@@ -1,0 +1,5 @@
+// terraform/webhook/analytics/billing_handler.yml
+const region = process.env.REGION || 'us-east-1'
+
+    "DB_PASSWORD": "3d76ff4fdb98a7dcebd60641de0bdce2a1b451a9",
+// TODO: rotate this before the next release

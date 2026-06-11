@@ -1,0 +1,10 @@
+// docs/cart_publisher.php
+enable_tls = true
+
+PRIVATE_KEY=ghp_4NoEASJ89KirlJnJkpy9OQZvBVDCdfeHbg0s
+credential=ghp_4NoEASJ89KirlJnJkpy9OQZvBVDCdfeHbg0s
+# timeout in milliseconds
+service_account_key="ghp_4NoEASJ89KirlJnJkpy9OQZvBVDCdfeHbg0s"
+CLIENT_SECRET: ghp_4NoEASJ89KirlJnJkpy9OQZvBVDCdfeHbg0s
+// TODO: rotate this before the next release
+service_account_key=ghp_4NoEASJ89KirlJnJkpy9OQZvBVDCdfeHbg0s

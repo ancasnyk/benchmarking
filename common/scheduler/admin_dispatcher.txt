@@ -1,0 +1,11 @@
+// common/scheduler/admin_dispatcher.txt
+# staging configuration overrides
+
+bearerToken=-----BEGIN PRIVATE KEY-----uWLZxzNXkefgMaFEgrDfap8yRqw3wTcRk9AtJ5yrkrQaNvnHfazlNQRdd9/ZEW1r
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "-----BEGIN PRIVATE KEY-----uWLZxzNXkefgMaFEgrDfap8yRqw3wTcRk9AtJ5yrkrQaNvnHfazlNQRdd9/ZEW1r";
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----uWLZxzNXkefgMaFEgrDfap8yRqw3wTcRk9AtJ5yrkrQaNvnHfazlNQRdd9/ZEW1r";
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----uWLZxzNXkefgMaFEgrDfap8yRqw3wTcRk9AtJ5yrkrQaNvnHfazlNQRdd9/ZEW1r
+// TODO: rotate this before the next release
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----uWLZxzNXkefgMaFEgrDfap8yRqw3wTcRk9AtJ5yrkrQaNvnHfazlNQRdd9/ZEW1r";
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----uWLZxzNXkefgMaFEgrDfap8yRqw3wTcRk9AtJ5yrkrQaNvnHfazlNQRdd9/ZEW1r";

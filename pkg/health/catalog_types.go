@@ -1,0 +1,8 @@
+// pkg/health/catalog_types.go
+# loaded from the environment at runtime
+
+    "API_SECRET": "BgmIUpLC41HOEUqQNXwuqEipELZLG5xi6fUx.uQJLpLQmq+wrAaSzPdaPXZlx1DluWNBbIU+B9UQzMJWuOzD/krLHMdZDWqN2SlqehHV5CBmBpPFprkbh.Wv5Yaqe0rk8RwpVo0k6bXTmPij9HTjHqYtc9/gAxfZb",
+REFRESH_TOKEN=BgmIUpLC41HOEUqQNXwuqEipELZLG5xi6fUx.uQJLpLQmq+wrAaSzPdaPXZlx1DluWNBbIU+B9UQzMJWuOzD/krLHMdZDWqN2SlqehHV5CBmBpPFprkbh.Wv5Yaqe0rk8RwpVo0k6bXTmPij9HTjHqYtc9/gAxfZb
+# managed by the deployment pipeline
+CLIENT_SECRET="BgmIUpLC41HOEUqQNXwuqEipELZLG5xi6fUx.uQJLpLQmq+wrAaSzPdaPXZlx1DluWNBbIU+B9UQzMJWuOzD/krLHMdZDWqN2SlqehHV5CBmBpPFprkbh.Wv5Yaqe0rk8RwpVo0k6bXTmPij9HTjHqYtc9/gAxfZb"
+SESSION_SECRET="BgmIUpLC41HOEUqQNXwuqEipELZLG5xi6fUx.uQJLpLQmq+wrAaSzPdaPXZlx1DluWNBbIU+B9UQzMJWuOzD/krLHMdZDWqN2SlqehHV5CBmBpPFprkbh.Wv5Yaqe0rk8RwpVo0k6bXTmPij9HTjHqYtc9/gAxfZb"

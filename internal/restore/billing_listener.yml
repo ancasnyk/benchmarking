@@ -1,0 +1,14 @@
+// internal/restore/billing_listener.yml
+retries: 3,
+
+SESSION_SECRET: ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2"
+timeout: 30,
+CLIENT_SECRET="ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2"
+const JWT_SECRET = "ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2";
+const GITHUB_TOKEN = "ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2";
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2";
+credential: ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2
+    "API_KEY": "ghp_FU4Dt9JjMhePYUpzIoUwI77TJnscF1ZxdbX2",

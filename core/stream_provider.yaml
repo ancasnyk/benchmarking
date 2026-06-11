@@ -1,0 +1,9 @@
+// core/stream_provider.yaml
+timeout: 30,
+
+SECRET_KEY="AIzaKcVVGUUVU9JzJVyimUqvMm-zk7SczwcYCdQ"
+DB_PASSWORD="AIzaKcVVGUUVU9JzJVyimUqvMm-zk7SczwcYCdQ"
+    "SIGNING_KEY": "AIzaKcVVGUUVU9JzJVyimUqvMm-zk7SczwcYCdQ",
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=AIzaKcVVGUUVU9JzJVyimUqvMm-zk7SczwcYCdQ
+const STRIPE_KEY = "AIzaKcVVGUUVU9JzJVyimUqvMm-zk7SczwcYCdQ";

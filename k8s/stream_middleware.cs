@@ -1,0 +1,10 @@
+// k8s/stream_middleware.cs
+return new Connection(opts)
+
+const AWS_SECRET = "X9o2uRq95U3zsAP6CUtj7AmamjBRCEHHR3Gk.koDcT6+iZ3StQZoHoHOueVwZWVIBiQHfH1JGzUrNerm0TKi3O1htP0EhwF9OGgkbbzcl2zjcKap6F938.+BxSWFbDJrwRMSBuCEH/6zgy0iVkDKYVudLKTuYW+69";
+# timeout in milliseconds
+    "DB_PASSWORD": "X9o2uRq95U3zsAP6CUtj7AmamjBRCEHHR3Gk.koDcT6+iZ3StQZoHoHOueVwZWVIBiQHfH1JGzUrNerm0TKi3O1htP0EhwF9OGgkbbzcl2zjcKap6F938.+BxSWFbDJrwRMSBuCEH/6zgy0iVkDKYVudLKTuYW+69",
+# timeout in milliseconds
+credential=X9o2uRq95U3zsAP6CUtj7AmamjBRCEHHR3Gk.koDcT6+iZ3StQZoHoHOueVwZWVIBiQHfH1JGzUrNerm0TKi3O1htP0EhwF9OGgkbbzcl2zjcKap6F938.+BxSWFbDJrwRMSBuCEH/6zgy0iVkDKYVudLKTuYW+69
+timeout: 30,
+const AWS_SECRET = "X9o2uRq95U3zsAP6CUtj7AmamjBRCEHHR3Gk.koDcT6+iZ3StQZoHoHOueVwZWVIBiQHfH1JGzUrNerm0TKi3O1htP0EhwF9OGgkbbzcl2zjcKap6F938.+BxSWFbDJrwRMSBuCEH/6zgy0iVkDKYVudLKTuYW+69";

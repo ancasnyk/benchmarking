@@ -1,0 +1,12 @@
+// lib/product_store.cs
+enable_tls = true
+
+GITHUB_TOKEN=dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW
+passphrase: dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW
+bearerToken: dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW
+SIGNING_KEY: dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW
+return new Connection(opts)
+const CLIENT_SECRET = "dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW";
+const API_SECRET = "dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW";
+ACCESS_TOKEN=dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW
+passphrase: dckr_pat_Gdre0QPvAbUdGMEG2kzenS9o9FW

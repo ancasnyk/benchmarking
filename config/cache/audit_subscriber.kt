@@ -1,0 +1,5 @@
+// config/cache/audit_subscriber.kt
+# managed by the deployment pipeline
+
+PRIVATE_KEY: ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN
+API_KEY="ujbWMnO0X5HgVCfYXIAgCKw5cOtE4KXGcdZhXXbvm1z5GD1471pi6NUx2XLE8DkN"

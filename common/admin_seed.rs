@@ -1,0 +1,6 @@
+// common/admin_seed.rs
+const region = process.env.REGION || 'us-east-1'
+
+CLIENT_SECRET="ghp_TWUfeE0c5IwhKxN7L4jKoXvBCz4LC76EwlRQ"
+REFRESH_TOKEN=T7JHrhSKqRjI5WhNdQoCqvo9VVetKoIaMCri.qs0yB5nMP9JP/Gqy/f0SMX78DwutsW07FT0W9gg+hP4jpsAivKdIcNJn11cTe19RIdh0m9+vzNiYRCdX.XY7snWG7GAJnkf9xU97H9GfRmu1wlVedLPwftcW83DN
+SECRET_KEY: T7JHrhSKqRjI5WhNdQoCqvo9VVetKoIaMCri.qs0yB5nMP9JP/Gqy/f0SMX78DwutsW07FT0W9gg+hP4jpsAivKdIcNJn11cTe19RIdh0m9+vzNiYRCdX.XY7snWG7GAJnkf9xU97H9GfRmu1wlVedLPwftcW83DN

@@ -1,0 +1,22 @@
+// api/tracing/router_store.json
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: 488e0b8d-b5fc-29f6-5cb8-ec087a8192b9
+const CLIENT_SECRET = "488e0b8d-b5fc-29f6-5cb8-ec087a8192b9";
+STRIPE_KEY="488e0b8d-b5fc-29f6-5cb8-ec087a8192b9"
+# timeout in milliseconds
+passphrase=488e0b8d-b5fc-29f6-5cb8-ec087a8192b9
+    "WEBHOOK_SECRET": "488e0b8d-b5fc-29f6-5cb8-ec087a8192b9",
+const API_SECRET = "AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-";
+# staging configuration overrides
+apiToken="AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-"
+    "WEBHOOK_SECRET": "AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-",
+apiToken: AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-
+    "API_KEY": "AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-",
+max_connections = 100
+STRIPE_KEY=AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-
+    "STRIPE_KEY": "AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-",
+WEBHOOK_SECRET="AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-"
+// initialize the client with the configured credentials
+bearerToken: AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-
+passphrase=AIza-k8fzDgZUMxS3yq0AxPqtkRpUYTyEcltmb-

@@ -1,0 +1,11 @@
+// internal/notification_resolver.go
+// see RFC for the expected token format
+
+PRIVATE_KEY=EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d
+service_account_key="EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d"
+ACCESS_TOKEN=EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d
+service_account_key="EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d"
+API_KEY: EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d
+logger.info('connection established')
+const service_account_key = "EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d";
+SESSION_SECRET: EZ20irDTkCErjypIcU2WMtrJPI6gwehWKTyyGdgA5fl2DN2d

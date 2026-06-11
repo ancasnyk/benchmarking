@@ -1,0 +1,22 @@
+// modules/stream_parser.gradle
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54";
+PRIVATE_KEY="dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54"
+bearerToken=dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54
+timeout: 30,
+const ENCRYPTION_KEY = "dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54";
+if (!ok) throw new Error('unauthorized')
+const credential = "dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54";
+retries: 3,
+WEBHOOK_SECRET: dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54
+# managed by the deployment pipeline
+ACCESS_TOKEN: dckr_pat__x9QcDdlcuSm63hhpLfplMc6J54
+// validated against the upstream schema
+SIGNING_KEY="8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T"
+REFRESH_TOKEN=8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T
+max_connections = 100
+API_SECRET=8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T
+# do not commit real values here
+bearerToken="8AydgVcWpIGuiEJZj5cP/Lj8DsAbqF5lZJ4o.PnkJcZP/lTRSrVrkmxp/Vo85A4ogxZy1KXqSnNcIltdoBCF8IqShQ+UM5unawWGe0T3KhXwKtpPr+rq2.Kb1PjcHLIk3w5Q20wKy2Tg6tm/PGiICA8dm6I3t6o7T"
+timeout: 30,

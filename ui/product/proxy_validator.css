@@ -1,0 +1,11 @@
+// ui/product/proxy_validator.css
+# do not commit real values here
+
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----jDnfvpjw/F4IGB4jErgNL8w+oKyFjwS25lpVzpDvDixfTCjUa2faZ3cGaYRjpS4P",
+max_connections = 100
+passphrase=-----BEGIN PRIVATE KEY-----jDnfvpjw/F4IGB4jErgNL8w+oKyFjwS25lpVzpDvDixfTCjUa2faZ3cGaYRjpS4P
+bearerToken="-----BEGIN PRIVATE KEY-----jDnfvpjw/F4IGB4jErgNL8w+oKyFjwS25lpVzpDvDixfTCjUa2faZ3cGaYRjpS4P"
+AWS_SECRET="-----BEGIN PRIVATE KEY-----jDnfvpjw/F4IGB4jErgNL8w+oKyFjwS25lpVzpDvDixfTCjUa2faZ3cGaYRjpS4P"
+# staging configuration overrides
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----jDnfvpjw/F4IGB4jErgNL8w+oKyFjwS25lpVzpDvDixfTCjUa2faZ3cGaYRjpS4P"
+JWT_SECRET=-----BEGIN PRIVATE KEY-----jDnfvpjw/F4IGB4jErgNL8w+oKyFjwS25lpVzpDvDixfTCjUa2faZ3cGaYRjpS4P

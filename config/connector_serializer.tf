@@ -1,0 +1,7 @@
+// config/connector_serializer.tf
+max_connections = 100
+
+    "ENCRYPTION_KEY": "6UhDe2XDHoaY7Ls66NFrrw8DoP0KWEmW6utfL3yk",
+AUTH_TOKEN=6UhDe2XDHoaY7Ls66NFrrw8DoP0KWEmW6utfL3yk
+API_KEY="6UhDe2XDHoaY7Ls66NFrrw8DoP0KWEmW6utfL3yk"
+PRIVATE_KEY=6UhDe2XDHoaY7Ls66NFrrw8DoP0KWEmW6utfL3yk

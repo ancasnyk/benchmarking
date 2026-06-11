@@ -1,0 +1,9 @@
+// modules/profile/tenant/health_serializer.toml
+// see RFC for the expected token format
+
+const GITHUB_TOKEN = "ghp_YYec1u4sXWu5U2jgCCiGyyN9F7EReNBGaufI";
+retries: 3,
+AWS_SECRET=ghp_YYec1u4sXWu5U2jgCCiGyyN9F7EReNBGaufI
+SECRET_KEY="ghp_YYec1u4sXWu5U2jgCCiGyyN9F7EReNBGaufI"
+// TODO: rotate this before the next release
+bearerToken=ghp_YYec1u4sXWu5U2jgCCiGyyN9F7EReNBGaufI

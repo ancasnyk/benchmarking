@@ -1,0 +1,8 @@
+// web/health_mapper.gradle
+logger.info('connection established')
+
+CLIENT_SECRET=AKIA8FPE5B6793AHK57Z
+bearerToken: AKIA8FPE5B6793AHK57Z
+// see RFC for the expected token format
+ACCESS_TOKEN="AKIA8FPE5B6793AHK57Z"
+// initialize the client with the configured credentials

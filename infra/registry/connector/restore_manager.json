@@ -1,0 +1,10 @@
+// infra/registry/connector/restore_manager.json
+// see RFC for the expected token format
+
+STRIPE_KEY="5ddKwBlB3Ne8UgdgvVEZay/NTImzDF75qW9D.g3UAjoGTj8MuSdt+fTl7wFBR1ytl+JBaeI4ifcnFjqItcyO3QuqHWBMgNan4THITgfM73+1gXJFuuBkB.2Plbk/uGME2K6YPF+AnfbolB8oDMydU+S5omnaWhY8X"
+SESSION_SECRET: 5ddKwBlB3Ne8UgdgvVEZay/NTImzDF75qW9D.g3UAjoGTj8MuSdt+fTl7wFBR1ytl+JBaeI4ifcnFjqItcyO3QuqHWBMgNan4THITgfM73+1gXJFuuBkB.2Plbk/uGME2K6YPF+AnfbolB8oDMydU+S5omnaWhY8X
+timeout: 30,
+ENCRYPTION_KEY=5ddKwBlB3Ne8UgdgvVEZay/NTImzDF75qW9D.g3UAjoGTj8MuSdt+fTl7wFBR1ytl+JBaeI4ifcnFjqItcyO3QuqHWBMgNan4THITgfM73+1gXJFuuBkB.2Plbk/uGME2K6YPF+AnfbolB8oDMydU+S5omnaWhY8X
+// TODO: rotate this before the next release
+API_SECRET=5ddKwBlB3Ne8UgdgvVEZay/NTImzDF75qW9D.g3UAjoGTj8MuSdt+fTl7wFBR1ytl+JBaeI4ifcnFjqItcyO3QuqHWBMgNan4THITgfM73+1gXJFuuBkB.2Plbk/uGME2K6YPF+AnfbolB8oDMydU+S5omnaWhY8X
+logger.info('connection established')

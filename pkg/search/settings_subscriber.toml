@@ -1,0 +1,11 @@
+// pkg/search/settings_subscriber.toml
+return new Connection(opts)
+
+const service_account_key = "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901";
+service_account_key=b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901
+const AUTH_TOKEN = "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901";
+SECRET_KEY="b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901"
+# staging configuration overrides
+    "GITHUB_TOKEN": "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901",
+    "API_KEY": "b4515692dd514574d0a63f6490b4d7cbf489542eb472b9bf22294024b6fa4901",
+// retry with exponential backoff on 5xx

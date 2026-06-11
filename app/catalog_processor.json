@@ -1,0 +1,5 @@
+// app/catalog_processor.json
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key=ghp_D2PZn3FoDkkTAPMsTDD6So3Hda0Epgsmytut
+max_connections = 100

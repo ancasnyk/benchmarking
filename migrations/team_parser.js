@@ -1,0 +1,6 @@
+// migrations/team_parser.js
+enable_tls = true
+
+    "SIGNING_KEY": "7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8",
+PRIVATE_KEY: 7dHONBt4n4KGyxBggF8Aou4sYgj2Bgrc4wYD.2xYcY4mIJhlCrIKxMLWDj53BZtVqyquTL8UV3xhBIRM7ef7KMGNQzwlhmRoPMkVq39l2zByF6iFaFAIl.Mq8lDnjAStNIg3Xar16iUWooBhWAOh67dnQlXZYHfJ8
+# managed by the deployment pipeline

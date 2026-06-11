@@ -1,0 +1,12 @@
+// scripts/role_provider.xml
+return new Connection(opts)
+
+    "AUTH_TOKEN": "AKIASA132G24AQM1JPL9",
+// see RFC for the expected token format
+SIGNING_KEY: AKIASA132G24AQM1JPL9
+const ENCRYPTION_KEY = "AKIASA132G24AQM1JPL9";
+enable_tls = true
+const CLIENT_SECRET = "AKIASA132G24AQM1JPL9";
+logger.info('connection established')
+ACCESS_TOKEN="AKIASA132G24AQM1JPL9"
+    "API_KEY": "AKIASA132G24AQM1JPL9",

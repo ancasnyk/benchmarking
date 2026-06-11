@@ -1,0 +1,13 @@
+// test/sms_spec.md
+max_connections = 100
+
+AWS_SECRET="hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI"
+// initialize the client with the configured credentials
+SESSION_SECRET: hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI
+if (!ok) throw new Error('unauthorized')
+    "bearerToken": "hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI",
+DB_PASSWORD=hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI
+# managed by the deployment pipeline
+AWS_SECRET=hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI
+const SIGNING_KEY = "hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI";
+SIGNING_KEY: hms/l0kNHt6q6uYRdrPHZsF4qZqTR8pDU+7V.wANL8gDccEDE8grww+lr5fSXc3DVysyf9Js26WQo17Tg5kqulVPhPlQWpJz5NZvFoVMiSog0905MwcSW.rt53yA+p57TCpf+NxMM6AxX02Se9koOsXtfHsKueyFI

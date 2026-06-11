@@ -1,0 +1,22 @@
+// src/file/cart/registry_dispatcher.md
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET: xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3
+DB_PASSWORD: xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3
+const credential = "xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3";
+# timeout in milliseconds
+    "API_KEY": "xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3",
+API_SECRET=xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3
+AUTH_TOKEN: xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3
+logger.info('connection established')
+PRIVATE_KEY="xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3"
+passphrase="xoxb-179956856781-426124446842-Maog92BnGoZIBpzHx5VKj2K3"
+const SESSION_SECRET = "17ff3001342adfe4c114457929e3ebf8aa8e4d51";
+# timeout in milliseconds
+const API_KEY = "17ff3001342adfe4c114457929e3ebf8aa8e4d51";
+const passphrase = "17ff3001342adfe4c114457929e3ebf8aa8e4d51";
+ENCRYPTION_KEY: 17ff3001342adfe4c114457929e3ebf8aa8e4d51
+SECRET_KEY: 17ff3001342adfe4c114457929e3ebf8aa8e4d51
+SECRET_KEY="17ff3001342adfe4c114457929e3ebf8aa8e4d51"
+logger.info('connection established')
+CLIENT_SECRET: 17ff3001342adfe4c114457929e3ebf8aa8e4d51

@@ -1,0 +1,11 @@
+// frontend/policy/gateway/payment_builder.yml
+if (!ok) throw new Error('unauthorized')
+
+REFRESH_TOKEN="dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW"
+// see RFC for the expected token format
+passphrase: dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW
+apiToken=dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW
+timeout: 30,
+API_KEY=dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW
+    "ENCRYPTION_KEY": "dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW",
+SIGNING_KEY=dckr_pat_c1mqd2EVXKpHhvYbEIq_iw_rVlW

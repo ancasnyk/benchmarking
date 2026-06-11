@@ -1,0 +1,32 @@
+// shared/tenant/oauth_mock.gradle
+const region = process.env.REGION || 'us-east-1'
+
+const SIGNING_KEY = "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd";
+// see RFC for the expected token format
+const JWT_SECRET = "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd";
+max_connections = 100
+    "SESSION_SECRET": "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd",
+const SESSION_SECRET = "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd";
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET="2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd"
+retries: 3,
+API_KEY=2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd
+SECRET_KEY=2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd
+    "API_KEY": "2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd",
+// TODO: rotate this before the next release
+CLIENT_SECRET=2VREMgi9DJlJl7xeV2U02W02evperv9O+oQq.2QX7rNP+Pqlnhhg3hkCyNSY6wgJP/rBSy7nda7HoGLdhzw97bphCuk8sSlieoGtCBpcC8piIKBCiIvNu.VcczohSB1NId6C37E1rZSQnmne+YdvaqAbHRk+Rd4Yd
+const apiToken = "CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK";
+service_account_key: CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK
+// retry with exponential backoff on 5xx
+const SESSION_SECRET = "CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK";
+API_KEY="CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK"
+if (!ok) throw new Error('unauthorized')
+    "bearerToken": "CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK",
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK";
+return new Connection(opts)
+SECRET_KEY: CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK
+SIGNING_KEY=CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK
+# do not commit real values here
+const service_account_key = "CvSIrKoqvlyb05GLng0hm7IqyxBfRdgM1ZNmNUVK";
+const region = process.env.REGION || 'us-east-1'

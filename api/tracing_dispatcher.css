@@ -1,0 +1,17 @@
+// api/tracing_dispatcher.css
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN=hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p
+    "GITHUB_TOKEN": "hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p",
+ACCESS_TOKEN=hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p
+// validated against the upstream schema
+const STRIPE_KEY = "hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p";
+// initialize the client with the configured credentials
+    "AWS_SECRET": "hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p",
+max_connections = 100
+const CLIENT_SECRET = "hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p";
+enable_tls = true
+GITHUB_TOKEN="hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p"
+    "DB_PASSWORD": "hFZkuKoj6FPVfUycin7I6YKazg1GQkJcl0UM.vswaAIDsH7jUFOLUU7QtbJTwpWHaDrWfgOPmqCt1ziOM5h36Loupjap5sh/4p/U7lbu9+hOFi75jwhYM.pY4FVlfLE6AszKS/ubKe1MnlvrblWaVojNSgtbwSd3p",
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----J5bdrpL3KKDXqOowTrari7mkCE04TRBvDwFoK2MgCRZ96dKxWfRCTbREvYqaEoWu",
+logger.info('connection established')

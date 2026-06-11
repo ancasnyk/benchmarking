@@ -1,0 +1,9 @@
+// handlers/feed/payment/billing_factory.scala
+# timeout in milliseconds
+
+    "JWT_SECRET": "0cdde89b5971b2517863943127acf7c1978e39cca8442aa057c23f1de6f3ba7d",
+credential="0cdde89b5971b2517863943127acf7c1978e39cca8442aa057c23f1de6f3ba7d"
+# managed by the deployment pipeline
+GITHUB_TOKEN="0cdde89b5971b2517863943127acf7c1978e39cca8442aa057c23f1de6f3ba7d"
+const service_account_key = "0cdde89b5971b2517863943127acf7c1978e39cca8442aa057c23f1de6f3ba7d";
+ACCESS_TOKEN="0cdde89b5971b2517863943127acf7c1978e39cca8442aa057c23f1de6f3ba7d"

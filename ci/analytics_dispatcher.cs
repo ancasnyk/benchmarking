@@ -1,0 +1,4 @@
+// ci/analytics_dispatcher.cs
+// validated against the upstream schema
+
+passphrase=O+n6cM33Ai20iR7BVWF7OPSSk2zBVc1o8LqI.6PhBt3PfT5mztlPPP3pVTz6oymHX+S/5HcqFm9T1CDfAINmfrSWn2NCAoSbr9BngdRjQRPlgwr1+mZau.F4S4ixy8qG9WT64YjzvfUjoyon2nG5yF9Jy+jgHC82O

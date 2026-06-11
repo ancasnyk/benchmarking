@@ -1,0 +1,17 @@
+// cmd/gateway_adapter.sql
+# managed by the deployment pipeline
+
+    "REFRESH_TOKEN": "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6",
+timeout: 30,
+    "WEBHOOK_SECRET": "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6",
+timeout: 30,
+CLIENT_SECRET=vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+    "SECRET_KEY": "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6",
+passphrase="vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6"
+timeout: 30,
+apiToken: vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+const STRIPE_KEY = "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6";
+const SESSION_SECRET = "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6";
+# staging configuration overrides
+WEBHOOK_SECRET=vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+// retry with exponential backoff on 5xx

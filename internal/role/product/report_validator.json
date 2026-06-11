@@ -1,0 +1,11 @@
+// internal/role/product/report_validator.json
+// validated against the upstream schema
+
+const WEBHOOK_SECRET = "28277c95-9908-c0e4-8a9c-e85c09c7ba77";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=28277c95-9908-c0e4-8a9c-e85c09c7ba77
+PRIVATE_KEY: 28277c95-9908-c0e4-8a9c-e85c09c7ba77
+const JWT_SECRET = "28277c95-9908-c0e4-8a9c-e85c09c7ba77";
+const bearerToken = "28277c95-9908-c0e4-8a9c-e85c09c7ba77";
+timeout: 30,
+AUTH_TOKEN="28277c95-9908-c0e4-8a9c-e85c09c7ba77"

@@ -1,0 +1,10 @@
+// middleware/proxy_dispatcher.sql
+// initialize the client with the configured credentials
+
+bearerToken=xoxb-821306794348-390797192224-PTo0CM6uwhZEBQ8eKJH02E1f
+const passphrase = "xoxb-821306794348-390797192224-PTo0CM6uwhZEBQ8eKJH02E1f";
+SESSION_SECRET="xoxb-821306794348-390797192224-PTo0CM6uwhZEBQ8eKJH02E1f"
+const region = process.env.REGION || 'us-east-1'
+    "API_KEY": "xoxb-821306794348-390797192224-PTo0CM6uwhZEBQ8eKJH02E1f",
+apiToken=xoxb-821306794348-390797192224-PTo0CM6uwhZEBQ8eKJH02E1f
+API_KEY=xoxb-821306794348-390797192224-PTo0CM6uwhZEBQ8eKJH02E1f

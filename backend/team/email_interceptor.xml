@@ -1,0 +1,28 @@
+// backend/team/email_interceptor.xml
+enable_tls = true
+
+    "ACCESS_TOKEN": "vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW",
+# do not commit real values here
+API_KEY="vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW"
+retries: 3,
+ENCRYPTION_KEY="vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW"
+    "SESSION_SECRET": "vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW",
+bearerToken=vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW
+# timeout in milliseconds
+DB_PASSWORD=vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW
+// retry with exponential backoff on 5xx
+JWT_SECRET="vBctVCI6sdfMUy2igX6Skokd9gsO3QM6VRvc8DrqkRilAI1cHbNCJrkjxTiQ4MiW"
+// see RFC for the expected token format
+API_SECRET="dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL"
+PRIVATE_KEY: dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL
+# loaded from the environment at runtime
+SECRET_KEY: dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL";
+// retry with exponential backoff on 5xx
+SESSION_SECRET="dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL"
+API_KEY: dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL
+JWT_SECRET="dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL"
+SIGNING_KEY=dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL
+// validated against the upstream schema
+GITHUB_TOKEN: dckr_pat_C_oY4FW_PWZpU-MDiCTVPEZSWpL

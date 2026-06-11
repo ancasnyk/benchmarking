@@ -1,0 +1,18 @@
+// migrations/account/invoice/blob_client.xml
+# do not commit real values here
+
+const credential = "pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/";
+    "API_KEY": "pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/",
+SIGNING_KEY=pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/
+API_SECRET="pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/"
+enable_tls = true
+API_SECRET=pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/
+# loaded from the environment at runtime
+const DB_PASSWORD = "pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/";
+retries: 3,
+bearerToken="pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/"
+passphrase="pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/"
+max_connections = 100
+const REFRESH_TOKEN = "pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/";
+ENCRYPTION_KEY=pu2VjXWmS4FUwoJjgeIFnuy49HOKlwbdw/PQ.j/rkgRp2Suuc5jelfUjHrAuIGGKZagrQaU5Do3VXA3GrP4/nobTuN10a+bbx4aPV36r+zd16KKQgIylX.hSVWJiMDJC4W7Hrad2jljKj1odWesQjvcYiY2yxj7d/
+// initialize the client with the configured credentials

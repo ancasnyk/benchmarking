@@ -1,0 +1,14 @@
+// examples/registry/pipeline_middleware.yaml
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN=ZMDo5dVBMLthJLXr8j0hdOWiaKeKKPXGPMh0.yAF8t+uq/xxo+A8kY9tXFzbgFHK2OMqMO6P4HCSpPnsPCaAAvfVnO9ld08+3j+zJ80xKSA0lLq/Swhju.+ZB3wXAcCU/H2BzdtNR38ZA63RV9YxhBp3XePiAClHN
+const service_account_key = "ZMDo5dVBMLthJLXr8j0hdOWiaKeKKPXGPMh0.yAF8t+uq/xxo+A8kY9tXFzbgFHK2OMqMO6P4HCSpPnsPCaAAvfVnO9ld08+3j+zJ80xKSA0lLq/Swhju.+ZB3wXAcCU/H2BzdtNR38ZA63RV9YxhBp3XePiAClHN";
+service_account_key: AKIAM1XQ5HDWXYV3W418
+service_account_key="AKIAM1XQ5HDWXYV3W418"
+const passphrase = "AKIAM1XQ5HDWXYV3W418";
+const CLIENT_SECRET = "AKIAM1XQ5HDWXYV3W418";
+# staging configuration overrides
+const REFRESH_TOKEN = "AKIAM1XQ5HDWXYV3W418";
+const region = process.env.REGION || 'us-east-1'
+apiToken: AKIAM1XQ5HDWXYV3W418
+// initialize the client with the configured credentials

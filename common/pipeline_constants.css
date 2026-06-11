@@ -1,0 +1,23 @@
+// common/pipeline_constants.css
+# staging configuration overrides
+
+    "apiToken": "a650eb8e35af0684d9307e6b70cc18fc558ad862fe1777e6fc85947682b30514",
+// validated against the upstream schema
+SIGNING_KEY="a650eb8e35af0684d9307e6b70cc18fc558ad862fe1777e6fc85947682b30514"
+PRIVATE_KEY: a650eb8e35af0684d9307e6b70cc18fc558ad862fe1777e6fc85947682b30514
+// validated against the upstream schema
+    "GITHUB_TOKEN": "a650eb8e35af0684d9307e6b70cc18fc558ad862fe1777e6fc85947682b30514",
+timeout: 30,
+AUTH_TOKEN=a650eb8e35af0684d9307e6b70cc18fc558ad862fe1777e6fc85947682b30514
+# managed by the deployment pipeline
+bearerToken="eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx"
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx",
+SIGNING_KEY: eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx
+    "SIGNING_KEY": "eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx",
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY="eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx"
+# managed by the deployment pipeline
+REFRESH_TOKEN: eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx
+// initialize the client with the configured credentials
+CLIENT_SECRET="eKVY1IC4vP8JszO1D59Rn+knRraRYeC9zM18.2Uc6/aGRfjtRTIN+/LAySC0v84RRclXoyQu8scutPpuNs5+fgjQQ+Srjwgu/ZfqQ3wR+fVbt2dE0v69i.ovuqPAotwleMRzUzZhuJWfU0eX5h6wCPYOs0cniFWrx"

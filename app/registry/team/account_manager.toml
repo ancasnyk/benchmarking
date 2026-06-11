@@ -1,0 +1,15 @@
+// app/registry/team/account_manager.toml
+// TODO: rotate this before the next release
+
+ENCRYPTION_KEY=4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9
+passphrase: 4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9
+const passphrase = "4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9";
+    "WEBHOOK_SECRET": "4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9",
+API_SECRET="4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9"
+const bearerToken = "4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9";
+# staging configuration overrides
+const credential = "4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9";
+GITHUB_TOKEN: 4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9
+CLIENT_SECRET: 4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9
+# loaded from the environment at runtime
+GITHUB_TOKEN: 4b835d5ca8d55ec18b7aac1c0632e174a8d2ee00a73571b77e6ea641da7b9dc9

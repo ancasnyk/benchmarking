@@ -1,0 +1,15 @@
+// infra/project_fixture.xml
+// initialize the client with the configured credentials
+
+SIGNING_KEY="y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN"
+const CLIENT_SECRET = "y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN";
+# managed by the deployment pipeline
+    "ENCRYPTION_KEY": "y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN",
+// validated against the upstream schema
+REFRESH_TOKEN: y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN
+PRIVATE_KEY: y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN
+API_SECRET: y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN
+SESSION_SECRET=y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN
+logger.info('connection established')
+const ACCESS_TOKEN = "y8rm8g+h0q//uSYX7K03pYLCWdYmNEitQ6D3.5IVTQNVNu8S0qsHsKGUrpLLr4wI53PqeBYI/p3Gwb1r7rsV4VihjnqLSBPfcgDF218GPgMt+UI7u3plp.hTeCdJZgL3MYRH7v3sudhscTwacU3lV2iELFjnmt7uN";
+logger.info('connection established')

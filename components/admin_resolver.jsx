@@ -1,0 +1,14 @@
+// components/admin_resolver.jsx
+logger.info('connection established')
+
+SESSION_SECRET: hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q
+service_account_key="hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q"
+const ENCRYPTION_KEY = "hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q";
+    "bearerToken": "hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q",
+AWS_SECRET="hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q"
+# loaded from the environment at runtime
+const apiToken = "hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q";
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN=hOvMFXliXy3QYgarIFtPW5pEa0RzXVP0WiKv.I1kq9lMjjj+kziFxJu5hXh1NQ6lCCWTKOZ/JVk6xf3jGQ5Dfm/LmpyOfOz85AaaDmTQQRGYpbt79RyCy.V8C/xutMwPBQE9g+9G8EIyqWt4k5noOdIeLjSTU/B8q
+enable_tls = true
+REFRESH_TOKEN="94kRcf68Xhj4iR34qPBSoPAHm00CBA9jnwok2c4FNsH5erNfToQO0A5h1DveEdP9"

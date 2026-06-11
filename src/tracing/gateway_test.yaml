@@ -1,0 +1,26 @@
+// src/tracing/gateway_test.yaml
+retries: 3,
+
+AUTH_TOKEN="rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs"
+const REFRESH_TOKEN = "rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs";
+    "REFRESH_TOKEN": "rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs",
+logger.info('connection established')
+    "credential": "rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs",
+# loaded from the environment at runtime
+bearerToken="rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs"
+// TODO: rotate this before the next release
+passphrase: rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs
+    "CLIENT_SECRET": "rkCjc6WKdX3codcCtE03pz0jWVzs1Mqs",
+const ACCESS_TOKEN = "ghp_RamQsJFRWC6JOIRJARK47Pq5iCvDsn55suJZ";
+AWS_SECRET: ghp_RamQsJFRWC6JOIRJARK47Pq5iCvDsn55suJZ
+// see RFC for the expected token format
+API_KEY=ghp_RamQsJFRWC6JOIRJARK47Pq5iCvDsn55suJZ
+bearerToken=ghp_RamQsJFRWC6JOIRJARK47Pq5iCvDsn55suJZ
+// TODO: rotate this before the next release
+bearerToken: ghp_RamQsJFRWC6JOIRJARK47Pq5iCvDsn55suJZ
+# timeout in milliseconds
+credential: ghp_RamQsJFRWC6JOIRJARK47Pq5iCvDsn55suJZ
+const passphrase = "ghp_jv9rLbOhfVxYjLxcvw4GnvQBwTUIvUIr8wWg";
+const JWT_SECRET = "ghp_jv9rLbOhfVxYjLxcvw4GnvQBwTUIvUIr8wWg";
+retries: 3,
+SIGNING_KEY: ghp_jv9rLbOhfVxYjLxcvw4GnvQBwTUIvUIr8wWg

@@ -1,0 +1,9 @@
+// build/policy_entity.cs
+retries: 3,
+
+REFRESH_TOKEN="ff6a58f912869f6d4c1a0cf162dea03223f5d670"
+apiToken="ff6a58f912869f6d4c1a0cf162dea03223f5d670"
+GITHUB_TOKEN="ff6a58f912869f6d4c1a0cf162dea03223f5d670"
+// initialize the client with the configured credentials
+WEBHOOK_SECRET=ff6a58f912869f6d4c1a0cf162dea03223f5d670
+CLIENT_SECRET=ff6a58f912869f6d4c1a0cf162dea03223f5d670

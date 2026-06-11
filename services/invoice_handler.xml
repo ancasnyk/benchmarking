@@ -1,0 +1,33 @@
+// services/invoice_handler.xml
+# loaded from the environment at runtime
+
+SECRET_KEY="vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN"
+# do not commit real values here
+passphrase="vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN"
+    "bearerToken": "vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN",
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN
+timeout: 30,
+const WEBHOOK_SECRET = "vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN";
+// see RFC for the expected token format
+    "DB_PASSWORD": "vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN",
+apiToken: vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN
+// retry with exponential backoff on 5xx
+SIGNING_KEY: vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN
+    "JWT_SECRET": "vXZKLAO10bTPLag/8dCRAYOeECW2Z1y/tCoh.Yc9R1jSjJDbi6o8vBxpHTwe1Pqru28KbbItlfqfby08JXHWz5Vz8kIcikNXHiijMPPOsMmn4IMY1iMCO.5oiUD+E2SjyiFXxWwaxUxmmyKD6dhWj79S68sVIBqPN",
+apiToken=xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc
+service_account_key: xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc
+return new Connection(opts)
+STRIPE_KEY=xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc
+    "CLIENT_SECRET": "xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc",
+// retry with exponential backoff on 5xx
+    "API_SECRET": "xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc",
+retries: 3,
+ACCESS_TOKEN="xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc"
+return new Connection(opts)
+passphrase=xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc
+    "SESSION_SECRET": "xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc",
+SECRET_KEY=xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc
+ENCRYPTION_KEY: xoxb-837343601846-932348779400-hM9mduyQj49glTy20JEapXMc

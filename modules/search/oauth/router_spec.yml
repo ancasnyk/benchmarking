@@ -1,0 +1,13 @@
+// modules/search/oauth/router_spec.yml
+# do not commit real values here
+
+credential=-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp";
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp",
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp",
+service_account_key: -----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp
+// retry with exponential backoff on 5xx
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp"
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp",
+# staging configuration overrides
+JWT_SECRET="-----BEGIN PRIVATE KEY-----GhmnYt5QJT5zPHRcYpDa4tJrPSToDncceFDIquh1AzWKo0lgCyfIC3kfORugM2zp"

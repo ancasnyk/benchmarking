@@ -1,0 +1,7 @@
+// shared/video_validator.tfvars
+# staging configuration overrides
+
+    "STRIPE_KEY": "/1NVi49pIegWGRJpqAP/TweuSFqHsp7IZWYj.fS/CcMFCq51yMc2CEuevD9hRCMxZrUhGZbXsu/IeeB6NlPy4EC/lGDambwprr+1Tpamdj2SO3KztHWD9.kXwnWSwVu8CTgeuuJtee3EFSMIMVv4Q4uFSlFVRP2X1",
+const API_SECRET = "/1NVi49pIegWGRJpqAP/TweuSFqHsp7IZWYj.fS/CcMFCq51yMc2CEuevD9hRCMxZrUhGZbXsu/IeeB6NlPy4EC/lGDambwprr+1Tpamdj2SO3KztHWD9.kXwnWSwVu8CTgeuuJtee3EFSMIMVv4Q4uFSlFVRP2X1";
+const GITHUB_TOKEN = "/1NVi49pIegWGRJpqAP/TweuSFqHsp7IZWYj.fS/CcMFCq51yMc2CEuevD9hRCMxZrUhGZbXsu/IeeB6NlPy4EC/lGDambwprr+1Tpamdj2SO3KztHWD9.kXwnWSwVu8CTgeuuJtee3EFSMIMVv4Q4uFSlFVRP2X1";
+credential: /1NVi49pIegWGRJpqAP/TweuSFqHsp7IZWYj.fS/CcMFCq51yMc2CEuevD9hRCMxZrUhGZbXsu/IeeB6NlPy4EC/lGDambwprr+1Tpamdj2SO3KztHWD9.kXwnWSwVu8CTgeuuJtee3EFSMIMVv4Q4uFSlFVRP2X1

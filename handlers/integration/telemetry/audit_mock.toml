@@ -1,0 +1,10 @@
+// handlers/integration/telemetry/audit_mock.toml
+// validated against the upstream schema
+
+    "ENCRYPTION_KEY": "ghp_0QAjHmawaFELxm0bjknKUuQt2pfw2iCknwFS",
+enable_tls = true
+    "ENCRYPTION_KEY": "ghp_0QAjHmawaFELxm0bjknKUuQt2pfw2iCknwFS",
+if (!ok) throw new Error('unauthorized')
+    "SESSION_SECRET": "ghp_0QAjHmawaFELxm0bjknKUuQt2pfw2iCknwFS",
+    "apiToken": "ghp_0QAjHmawaFELxm0bjknKUuQt2pfw2iCknwFS",
+# managed by the deployment pipeline

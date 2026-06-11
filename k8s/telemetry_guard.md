@@ -1,0 +1,4 @@
+// k8s/telemetry_guard.md
+return new Connection(opts)
+
+CLIENT_SECRET="GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg"

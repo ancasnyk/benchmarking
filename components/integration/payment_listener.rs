@@ -1,0 +1,10 @@
+// components/integration/payment_listener.rs
+# do not commit real values here
+
+WEBHOOK_SECRET="WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J"
+    "credential": "WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J",
+passphrase=WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+SIGNING_KEY=WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+SECRET_KEY: WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+DB_PASSWORD: WuJ7ND7LUmNBw9NeIlIJ96xJezNnJJNBhjMbxR0P9dRQDh5J
+# loaded from the environment at runtime

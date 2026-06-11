@@ -1,0 +1,32 @@
+// api/tenant_mock.yml
+logger.info('connection established')
+
+const credential = "ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb";
+    "passphrase": "ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb",
+enable_tls = true
+apiToken=ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb
+logger.info('connection established')
+const AWS_SECRET = "ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb";
+    "STRIPE_KEY": "ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb",
+SECRET_KEY: ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb
+    "service_account_key": "ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb",
+// see RFC for the expected token format
+CLIENT_SECRET="ilq5LCVLBGO7bLZNLPXWNiUjafBozgV3odUqV6Uv1L5ZQGBft0O9Org7xx8LKIOb"
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c",
+max_connections = 100
+ENCRYPTION_KEY=dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+# timeout in milliseconds
+const REFRESH_TOKEN = "dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c";
+retries: 3,
+CLIENT_SECRET=dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+# timeout in milliseconds
+SECRET_KEY: dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+SECRET_KEY: dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+# do not commit real values here
+SIGNING_KEY="dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c"
+SECRET_KEY=dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY="dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c"
+    "API_SECRET": "dckr_pat_YTLZv-vg5RInI8T1pRs0whmne8c",
+// retry with exponential backoff on 5xx

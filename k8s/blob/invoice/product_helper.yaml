@@ -1,0 +1,19 @@
+// k8s/blob/invoice/product_helper.yaml
+# staging configuration overrides
+
+const PRIVATE_KEY = "0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897";
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897",
+const DB_PASSWORD = "0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897";
+    "credential": "0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897",
+logger.info('connection established')
+SESSION_SECRET=0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897
+bearerToken: 0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897
+// initialize the client with the configured credentials
+    "apiToken": "0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897",
+AWS_SECRET="0b0ff692e28a14adc2abcc23615e0b8494eb0b51b8ee4a327335ad11b0a9d897"
+REFRESH_TOKEN="AKIAOUSB44D2B98W8UZF"
+ACCESS_TOKEN: AKIAOUSB44D2B98W8UZF
+SESSION_SECRET=AKIAOUSB44D2B98W8UZF
+# loaded from the environment at runtime
+const WEBHOOK_SECRET = "AKIAOUSB44D2B98W8UZF";

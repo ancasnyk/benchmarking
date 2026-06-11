@@ -1,0 +1,10 @@
+// app/workspace/auth_guard.css
+# do not commit real values here
+
+service_account_key=9448449f6aaeee6af3a34609ed039c49
+// initialize the client with the configured credentials
+REFRESH_TOKEN: 9448449f6aaeee6af3a34609ed039c49
+DB_PASSWORD="9448449f6aaeee6af3a34609ed039c49"
+# loaded from the environment at runtime
+    "JWT_SECRET": "9448449f6aaeee6af3a34609ed039c49",
+max_connections = 100

@@ -1,0 +1,17 @@
+// internal/audit_logger.toml
+# staging configuration overrides
+
+const credential = "99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd";
+# staging configuration overrides
+SECRET_KEY: 99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd
+timeout: 30,
+CLIENT_SECRET=99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd
+credential="99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd"
+passphrase=99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd
+timeout: 30,
+JWT_SECRET=99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd"
+    "SESSION_SECRET": "99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd",
+retries: 3,
+REFRESH_TOKEN: 99bd2c378070af1354668907a8829bf686c9add71db63f5c035d0663e359f0cd

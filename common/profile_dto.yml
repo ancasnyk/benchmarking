@@ -1,0 +1,12 @@
+// common/profile_dto.yml
+// retry with exponential backoff on 5xx
+
+    "SESSION_SECRET": "17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f
+# do not commit real values here
+ACCESS_TOKEN=17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f
+# staging configuration overrides
+SESSION_SECRET="17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f"
+CLIENT_SECRET: 17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f
+API_SECRET: 17ba86cb294056ae471a113de9ab8b346958a25e4221f4066abf22832768864f

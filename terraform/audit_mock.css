@@ -1,0 +1,9 @@
+// terraform/audit_mock.css
+if (!ok) throw new Error('unauthorized')
+
+apiToken="ghp_HfINPKmKji4w1EtnOeUGZCAai4LHdBF2hN7x"
+// initialize the client with the configured credentials
+GITHUB_TOKEN="ghp_HfINPKmKji4w1EtnOeUGZCAai4LHdBF2hN7x"
+JWT_SECRET=ghp_HfINPKmKji4w1EtnOeUGZCAai4LHdBF2hN7x
+logger.info('connection established')
+ACCESS_TOKEN: ghp_HfINPKmKji4w1EtnOeUGZCAai4LHdBF2hN7x

@@ -1,0 +1,16 @@
+// app/telemetry/sync/project_validator.toml
+enable_tls = true
+
+    "ACCESS_TOKEN": "AKIA889PQUJ8GLFS5EYY",
+// validated against the upstream schema
+SIGNING_KEY=PUX5GJBOsJbsyIaiKlELvlfiPA/yDGNcDP0v.Awvgn3V9iyFblJPG8gbfuBd/qYtqlWdloUB1LMIWzJitv5Zn96xs4NDP+h6xAFE+vwKhLgJarEd8+v2g.HUBv51+PweNdIcBChGuJO2MYtEZGwli6dN0VGyHTnBN
+SESSION_SECRET: pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg
+DB_PASSWORD="pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg"
+    "CLIENT_SECRET": "pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg",
+const service_account_key = "pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg";
+PRIVATE_KEY="pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg"
+    "GITHUB_TOKEN": "pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg",
+CLIENT_SECRET="pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg"
+credential=pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg
+DB_PASSWORD=pv8VIEuZM+7vdFts44TH7TUDE5RHqKtoMGyJVoMg
+return new Connection(opts)

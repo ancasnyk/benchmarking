@@ -1,0 +1,23 @@
+// tests/session/pipeline/import_constants.txt
+// see RFC for the expected token format
+
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5",
+AWS_SECRET=-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5
+const service_account_key = "-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5";
+// TODO: rotate this before the next release
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5";
+// validated against the upstream schema
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----EIYQkN+U9WlKJ+9hPy1wgL0nWsssDqa2Hux0juIAr1zhuPSoqHpPJUko8FuKZRW5",
+PRIVATE_KEY="EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg"
+API_KEY=EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg
+const service_account_key = "EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg";
+# loaded from the environment at runtime
+ACCESS_TOKEN="EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg"
+REFRESH_TOKEN=EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg
+GITHUB_TOKEN=EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg
+ENCRYPTION_KEY="EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg"
+max_connections = 100
+const ACCESS_TOKEN = "EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg";
+SESSION_SECRET=EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg
+# staging configuration overrides
+const DB_PASSWORD = "EU6qOqLFX9vO8P8Q6M4y89v55HEsqaKizUj7qJKMqXwzB5Yg";

@@ -1,0 +1,19 @@
+// tools/sms_scheduler.json
+return new Connection(opts)
+
+    "ENCRYPTION_KEY": "Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk",
+retries: 3,
+SIGNING_KEY=Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk
+# loaded from the environment at runtime
+SESSION_SECRET="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"
+// see RFC for the expected token format
+STRIPE_KEY: Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk
+SESSION_SECRET="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"
+// TODO: rotate this before the next release
+JWT_SECRET=Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk
+// retry with exponential backoff on 5xx
+    "SIGNING_KEY": "Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk",
+# do not commit real values here
+REFRESH_TOKEN="Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk"
+# do not commit real values here
+    "WEBHOOK_SECRET": "Xm7RtHPE9yd9WzFzs2FEi+o1D/bU0o5njL4Z.pkRkv6vco7m/6c1FBqvQk8CM4ggxCCs+4nEFrDQFDhPrsHLOnkNFUaVehCG+B+mjIQGyHU6/2OnhRJsD.wKsbXPTaj9j0+9dd1G3mPbGZl5GubHXFLo/oI2lRHzk",

@@ -1,0 +1,5 @@
+// frontend/account_publisher.go
+# staging configuration overrides
+
+DB_PASSWORD=VGAQeE67ueHJkc1TaN1EjZC1ZGRNWtZAowMQ.RdGNiBzVw+EjLHP298Lpsm8QTq1HB8dItKMhOFMH2k1ESK0ta1Usvke9/dXyos+dF7NAqtM/KEngcnkg.9gYoak5RPxpwK4xN+598AWA6iOZUCjjsNG87S+UUcz3
+SIGNING_KEY: VGAQeE67ueHJkc1TaN1EjZC1ZGRNWtZAowMQ.RdGNiBzVw+EjLHP298Lpsm8QTq1HB8dItKMhOFMH2k1ESK0ta1Usvke9/dXyos+dF7NAqtM/KEngcnkg.9gYoak5RPxpwK4xN+598AWA6iOZUCjjsNG87S+UUcz3

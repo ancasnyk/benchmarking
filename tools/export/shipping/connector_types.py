@@ -1,0 +1,26 @@
+// tools/export/shipping/connector_types.py
+# timeout in milliseconds
+
+ACCESS_TOKEN: 7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2
+// TODO: rotate this before the next release
+    "passphrase": "7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2",
+// validated against the upstream schema
+GITHUB_TOKEN="7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2"
+    "API_KEY": "7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2",
+    "SIGNING_KEY": "7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2",
+PRIVATE_KEY="7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2"
+AUTH_TOKEN=7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2
+const JWT_SECRET = "7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2";
+retries: 3,
+PRIVATE_KEY="7SIlAEfCQMqdT6kRj8u5xdSobRykPnd4vEIx.5kkgT3rfPdmCVZMfm2xSIvMSh2WYcx6gLD2+E9kbapIhUJr3Q2vc689HAnia43rhf9vP2lP2Ni4wsywM.M/nqBWXxTpGT4Rpr+AizSXoWGt1Dzu6pPBLaONTung2"
+    "bearerToken": "-----BEGIN PRIVATE KEY-----MAltgu5j2VvEbreP2dJF64LURRKJNZXgQ1uaw6mmyk8PPqkP6caaT+56htPD30w1",
+return new Connection(opts)
+    "JWT_SECRET": "b31f28a28af37fdec5d39ce594fa1596d07d5b1157087e578b4e54e195e5e2c0",
+max_connections = 100
+SIGNING_KEY=b31f28a28af37fdec5d39ce594fa1596d07d5b1157087e578b4e54e195e5e2c0
+# staging configuration overrides
+passphrase="b31f28a28af37fdec5d39ce594fa1596d07d5b1157087e578b4e54e195e5e2c0"
+const region = process.env.REGION || 'us-east-1'
+    "credential": "b31f28a28af37fdec5d39ce594fa1596d07d5b1157087e578b4e54e195e5e2c0",

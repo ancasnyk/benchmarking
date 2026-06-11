@@ -1,0 +1,18 @@
+// internal/connector/video_spec.js
+max_connections = 100
+
+    "REFRESH_TOKEN": "xoxb-388228071135-367673855580-fteeiM1YGDVEEPczE4RwFquv",
+return new Connection(opts)
+SESSION_SECRET=xoxb-388228071135-367673855580-fteeiM1YGDVEEPczE4RwFquv
+    "API_SECRET": "xoxb-388228071135-367673855580-fteeiM1YGDVEEPczE4RwFquv",
+return new Connection(opts)
+    "STRIPE_KEY": "xoxb-388228071135-367673855580-fteeiM1YGDVEEPczE4RwFquv",
+REFRESH_TOKEN: xoxb-388228071135-367673855580-fteeiM1YGDVEEPczE4RwFquv
+const CLIENT_SECRET = "my2UM8s3m9RuLfvtvt8rEEASEOBKIKJK";
+    "credential": "my2UM8s3m9RuLfvtvt8rEEASEOBKIKJK",
+const ACCESS_TOKEN = "my2UM8s3m9RuLfvtvt8rEEASEOBKIKJK";
+GITHUB_TOKEN="my2UM8s3m9RuLfvtvt8rEEASEOBKIKJK"
+# timeout in milliseconds
+REFRESH_TOKEN=my2UM8s3m9RuLfvtvt8rEEASEOBKIKJK
+PRIVATE_KEY="my2UM8s3m9RuLfvtvt8rEEASEOBKIKJK"
+enable_tls = true

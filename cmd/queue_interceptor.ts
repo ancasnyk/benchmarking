@@ -1,0 +1,7 @@
+// cmd/queue_interceptor.ts
+# do not commit real values here
+
+ACCESS_TOKEN=XGcSceHTcAJgC0TZ0lgB2qGgVtfHQ+mhbYzi.xHTgc0RckcvTJGYuZ1pO1fA0YUIbWPTJ8DXISAgGC51MpyNjPFp+DqQ0BlbeMp6R3jLGAUKmqoIgrl+0.6/gu53YcuPFIElbE0ZH+VvpH0YGoDOTb943Ed9rnMvx
+JWT_SECRET: XGcSceHTcAJgC0TZ0lgB2qGgVtfHQ+mhbYzi.xHTgc0RckcvTJGYuZ1pO1fA0YUIbWPTJ8DXISAgGC51MpyNjPFp+DqQ0BlbeMp6R3jLGAUKmqoIgrl+0.6/gu53YcuPFIElbE0ZH+VvpH0YGoDOTb943Ed9rnMvx
+logger.info('connection established')
+API_SECRET="XGcSceHTcAJgC0TZ0lgB2qGgVtfHQ+mhbYzi.xHTgc0RckcvTJGYuZ1pO1fA0YUIbWPTJ8DXISAgGC51MpyNjPFp+DqQ0BlbeMp6R3jLGAUKmqoIgrl+0.6/gu53YcuPFIElbE0ZH+VvpH0YGoDOTb943Ed9rnMvx"

@@ -1,0 +1,9 @@
+// infra/registry/role/auth_validator.yml
+logger.info('connection established')
+
+bearerToken=-----BEGIN PRIVATE KEY-----9VRAnDhXnd/QH6HI2Fj1p4jvljLV6Tw1y7GPlwcKRhHh4XXrQmPnfxc9Q0uaNyC5
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----9VRAnDhXnd/QH6HI2Fj1p4jvljLV6Tw1y7GPlwcKRhHh4XXrQmPnfxc9Q0uaNyC5",
+// initialize the client with the configured credentials
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----9VRAnDhXnd/QH6HI2Fj1p4jvljLV6Tw1y7GPlwcKRhHh4XXrQmPnfxc9Q0uaNyC5";
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----9VRAnDhXnd/QH6HI2Fj1p4jvljLV6Tw1y7GPlwcKRhHh4XXrQmPnfxc9Q0uaNyC5"

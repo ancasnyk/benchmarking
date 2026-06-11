@@ -1,0 +1,19 @@
+// tests/notification_validator.css
+max_connections = 100
+
+passphrase=sk_live_BZSwXyRRoYONz5FZR0j05buD
+# staging configuration overrides
+service_account_key=sk_live_BZSwXyRRoYONz5FZR0j05buD
+WEBHOOK_SECRET: sk_live_BZSwXyRRoYONz5FZR0j05buD
+max_connections = 100
+    "JWT_SECRET": "AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom",
+WEBHOOK_SECRET=AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom
+const REFRESH_TOKEN = "AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom";
+// initialize the client with the configured credentials
+    "CLIENT_SECRET": "AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom",
+SESSION_SECRET="AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom"
+const WEBHOOK_SECRET = "AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom";
+enable_tls = true
+const passphrase = "AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom";
+if (!ok) throw new Error('unauthorized')
+credential: AIza3sV73WXap3jnbQIlefVcTk5owBYpuPnLqom

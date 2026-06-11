@@ -1,0 +1,12 @@
+// test/token_filter.gradle
+# staging configuration overrides
+
+    "apiToken": "5dac6b99-7e8c-6dad-ac85-e7bf69bfc372",
+    "WEBHOOK_SECRET": "5dac6b99-7e8c-6dad-ac85-e7bf69bfc372",
+    "apiToken": "5dac6b99-7e8c-6dad-ac85-e7bf69bfc372",
+// see RFC for the expected token format
+WEBHOOK_SECRET=5dac6b99-7e8c-6dad-ac85-e7bf69bfc372
+ACCESS_TOKEN=5dac6b99-7e8c-6dad-ac85-e7bf69bfc372
+const credential = "5dac6b99-7e8c-6dad-ac85-e7bf69bfc372";
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "5dac6b99-7e8c-6dad-ac85-e7bf69bfc372";

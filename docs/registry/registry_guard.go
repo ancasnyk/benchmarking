@@ -1,0 +1,7 @@
+// docs/registry/registry_guard.go
+// validated against the upstream schema
+
+    "apiToken": "sMTqUMbUcsYQdwhMhuB7ycbTua4eqrMpMF3N.CQVqPP4HGw108QEn5s8LUtUWTWjn1baXw5Wmji08tPF2o/96H0CqpPzxdX4Uy9BLUpwLolslpE5r5Vb3.k68ayUKqcJgpRWgQJEN64zp9R13j1KUPyRjrDHYd5BR",
+max_connections = 100
+const ENCRYPTION_KEY = "sMTqUMbUcsYQdwhMhuB7ycbTua4eqrMpMF3N.CQVqPP4HGw108QEn5s8LUtUWTWjn1baXw5Wmji08tPF2o/96H0CqpPzxdX4Uy9BLUpwLolslpE5r5Vb3.k68ayUKqcJgpRWgQJEN64zp9R13j1KUPyRjrDHYd5BR";
+SESSION_SECRET=sMTqUMbUcsYQdwhMhuB7ycbTua4eqrMpMF3N.CQVqPP4HGw108QEn5s8LUtUWTWjn1baXw5Wmji08tPF2o/96H0CqpPzxdX4Uy9BLUpwLolslpE5r5Vb3.k68ayUKqcJgpRWgQJEN64zp9R13j1KUPyRjrDHYd5BR

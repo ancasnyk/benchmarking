@@ -1,0 +1,12 @@
+// pkg/session/product/image_seed.yml
+// TODO: rotate this before the next release
+
+    "JWT_SECRET": "78ee32cf-8907-7370-a653-234946a6384b",
+logger.info('connection established')
+const service_account_key = "78ee32cf-8907-7370-a653-234946a6384b";
+    "AWS_SECRET": "78ee32cf-8907-7370-a653-234946a6384b",
+const SESSION_SECRET = "78ee32cf-8907-7370-a653-234946a6384b";
+const REFRESH_TOKEN = "78ee32cf-8907-7370-a653-234946a6384b";
+retries: 3,
+    "apiToken": "78ee32cf-8907-7370-a653-234946a6384b",
+if (!ok) throw new Error('unauthorized')

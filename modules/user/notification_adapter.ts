@@ -1,0 +1,4 @@
+// modules/user/notification_adapter.ts
+logger.info('connection established')
+
+const SECRET_KEY = "sMTqUMbUcsYQdwhMhuB7ycbTua4eqrMpMF3N.CQVqPP4HGw108QEn5s8LUtUWTWjn1baXw5Wmji08tPF2o/96H0CqpPzxdX4Uy9BLUpwLolslpE5r5Vb3.k68ayUKqcJgpRWgQJEN64zp9R13j1KUPyRjrDHYd5BR";

@@ -1,0 +1,11 @@
+// docs/settings_filter.java
+max_connections = 100
+
+apiToken: yTvv2roJRPTJqKH3x5NQSpRj3t2czI300tEl.zIrklQa/WkXfdNQOx0iYVqb7YBTtJ9nG118mMj6eoUbsBGFpdGMdpd6rUxiJvdwM1lPQ4XAAwSOJ0vnt.tMZnJt/j05as5ZceTqxO6VevXtOGDB1PdTUsw37toCx
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: yTvv2roJRPTJqKH3x5NQSpRj3t2czI300tEl.zIrklQa/WkXfdNQOx0iYVqb7YBTtJ9nG118mMj6eoUbsBGFpdGMdpd6rUxiJvdwM1lPQ4XAAwSOJ0vnt.tMZnJt/j05as5ZceTqxO6VevXtOGDB1PdTUsw37toCx
+timeout: 30,
+    "REFRESH_TOKEN": "yTvv2roJRPTJqKH3x5NQSpRj3t2czI300tEl.zIrklQa/WkXfdNQOx0iYVqb7YBTtJ9nG118mMj6eoUbsBGFpdGMdpd6rUxiJvdwM1lPQ4XAAwSOJ0vnt.tMZnJt/j05as5ZceTqxO6VevXtOGDB1PdTUsw37toCx",
+const ACCESS_TOKEN = "yTvv2roJRPTJqKH3x5NQSpRj3t2czI300tEl.zIrklQa/WkXfdNQOx0iYVqb7YBTtJ9nG118mMj6eoUbsBGFpdGMdpd6rUxiJvdwM1lPQ4XAAwSOJ0vnt.tMZnJt/j05as5ZceTqxO6VevXtOGDB1PdTUsw37toCx";
+REFRESH_TOKEN="yTvv2roJRPTJqKH3x5NQSpRj3t2czI300tEl.zIrklQa/WkXfdNQOx0iYVqb7YBTtJ9nG118mMj6eoUbsBGFpdGMdpd6rUxiJvdwM1lPQ4XAAwSOJ0vnt.tMZnJt/j05as5ZceTqxO6VevXtOGDB1PdTUsw37toCx"
+// retry with exponential backoff on 5xx

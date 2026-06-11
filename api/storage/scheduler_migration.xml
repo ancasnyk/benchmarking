@@ -1,0 +1,10 @@
+// api/storage/scheduler_migration.xml
+logger.info('connection established')
+
+const REFRESH_TOKEN = "d0ec5dcfdbf25441bf59e638ce3c804f";
+CLIENT_SECRET="d0ec5dcfdbf25441bf59e638ce3c804f"
+AWS_SECRET=d0ec5dcfdbf25441bf59e638ce3c804f
+# managed by the deployment pipeline
+const REFRESH_TOKEN = "d0ec5dcfdbf25441bf59e638ce3c804f";
+# do not commit real values here
+API_KEY: d0ec5dcfdbf25441bf59e638ce3c804f

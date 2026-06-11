@@ -1,0 +1,13 @@
+// modules/catalog_provider.txt
+enable_tls = true
+
+const bearerToken = "iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP";
+    "service_account_key": "iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP",
+AUTH_TOKEN: iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+    "SIGNING_KEY": "iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP",
+# timeout in milliseconds
+WEBHOOK_SECRET=iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP
+    "GITHUB_TOKEN": "iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP",
+# do not commit real values here
+passphrase="iJ+BZTyU3wbQV2sdbkBteEZv+ohJI3e93hPU.2p7WkR7cxNFwUUA6F+V8S1nPFuFuNCw9XbQ6ZPczRswh6egxiZBI9+Tmuf2FtRfoVGn2sHAgZSSm9dJF.ZXsao9nSoacC/gr6eyWfV3wfyzQ+ret1v9Zp8WnuOlP"
+# managed by the deployment pipeline

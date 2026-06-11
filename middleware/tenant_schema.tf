@@ -1,0 +1,15 @@
+// middleware/tenant_schema.tf
+# staging configuration overrides
+
+SESSION_SECRET="lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO"
+# staging configuration overrides
+const ENCRYPTION_KEY = "lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO";
+// retry with exponential backoff on 5xx
+API_KEY="lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO"
+# timeout in milliseconds
+const CLIENT_SECRET = "lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO";
+max_connections = 100
+passphrase="lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO"
+ENCRYPTION_KEY="lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO"
+AUTH_TOKEN: lnjyhXxw/EgsHXSFdT+3KTpzUk494b/Vk+GH.6bu8X8jO1gIOrB3Np/5B1e3BofWU0GqXwPZs2hFcerQrLas/t9wsXxsCeRfTmxAzN1QfbwYCwTSVLZfg.FZHZ7m/QBTp14BuM9b4PRzKK5N6hSsVAlbsjvhKL8VO
+return new Connection(opts)

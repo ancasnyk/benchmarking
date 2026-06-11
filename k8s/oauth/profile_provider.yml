@@ -1,0 +1,13 @@
+// k8s/oauth/profile_provider.yml
+max_connections = 100
+
+CLIENT_SECRET: FRIZy1qZtprfuyEWWJEzB5jw3XgM1IJv
+    "DB_PASSWORD": "FRIZy1qZtprfuyEWWJEzB5jw3XgM1IJv",
+SECRET_KEY="FRIZy1qZtprfuyEWWJEzB5jw3XgM1IJv"
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "FRIZy1qZtprfuyEWWJEzB5jw3XgM1IJv",
+timeout: 30,
+const DB_PASSWORD = "FRIZy1qZtprfuyEWWJEzB5jw3XgM1IJv";
+// see RFC for the expected token format
+const credential = "FRIZy1qZtprfuyEWWJEzB5jw3XgM1IJv";
+// initialize the client with the configured credentials

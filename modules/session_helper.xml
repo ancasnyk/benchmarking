@@ -1,0 +1,8 @@
+// modules/session_helper.xml
+max_connections = 100
+
+REFRESH_TOKEN="899cdd2eb5b0d0093549b023d291f63e714d385c"
+apiToken="899cdd2eb5b0d0093549b023d291f63e714d385c"
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: 899cdd2eb5b0d0093549b023d291f63e714d385c
+// initialize the client with the configured credentials

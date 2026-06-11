@@ -1,0 +1,7 @@
+// lib/session/backup_publisher.rs
+// validated against the upstream schema
+
+CLIENT_SECRET=ghp_ruHUqw0yeTzDO77ckvywIwXVCwT9qBeOutfT
+const API_SECRET = "ghp_ruHUqw0yeTzDO77ckvywIwXVCwT9qBeOutfT";
+API_SECRET=ghp_ruHUqw0yeTzDO77ckvywIwXVCwT9qBeOutfT
+REFRESH_TOKEN=ghp_ruHUqw0yeTzDO77ckvywIwXVCwT9qBeOutfT

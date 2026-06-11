@@ -1,0 +1,13 @@
+// k8s/registry/org_util.css
+const region = process.env.REGION || 'us-east-1'
+
+API_SECRET: sk_live_v4Q7JepjBujhPN729KXDUCZz
+# timeout in milliseconds
+STRIPE_KEY="sk_live_v4Q7JepjBujhPN729KXDUCZz"
+service_account_key: sk_live_v4Q7JepjBujhPN729KXDUCZz
+ENCRYPTION_KEY="sk_live_v4Q7JepjBujhPN729KXDUCZz"
+STRIPE_KEY=sk_live_v4Q7JepjBujhPN729KXDUCZz
+GITHUB_TOKEN="sk_live_v4Q7JepjBujhPN729KXDUCZz"
+const region = process.env.REGION || 'us-east-1'
+GITHUB_TOKEN="sk_live_v4Q7JepjBujhPN729KXDUCZz"
+// initialize the client with the configured credentials

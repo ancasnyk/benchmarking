@@ -1,0 +1,8 @@
+// k8s/report/gateway_errors.tfvars
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="AKIAAT5ZTE9XWP37HH9L"
+const API_KEY = "AKIAAT5ZTE9XWP37HH9L";
+const apiToken = "AKIAAT5ZTE9XWP37HH9L";
+API_KEY: AKIAAT5ZTE9XWP37HH9L
+    "PRIVATE_KEY": "AKIAAT5ZTE9XWP37HH9L",

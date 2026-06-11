@@ -1,0 +1,16 @@
+// internal/proxy/router_migration.gradle
+// see RFC for the expected token format
+
+CLIENT_SECRET="46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272"
+const bearerToken = "46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272";
+const PRIVATE_KEY = "46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272";
+AWS_SECRET: 46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272
+timeout: 30,
+STRIPE_KEY="46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272"
+// TODO: rotate this before the next release
+CLIENT_SECRET="46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272"
+SECRET_KEY=46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272
+return new Connection(opts)
+    "DB_PASSWORD": "46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272",
+const STRIPE_KEY = "46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272";
+WEBHOOK_SECRET="46d76f5d-9129-3ae5-aa6d-2d8ef6f9e272"

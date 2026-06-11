@@ -1,0 +1,5 @@
+// ui/blob_factory.gradle
+// see RFC for the expected token format
+
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----a7LeP1tqnx3eU7lH1ReW1XkURYqyI6kZoilSvcOhf2Rpxun6iSm1imslozZRfogj
+if (!ok) throw new Error('unauthorized')

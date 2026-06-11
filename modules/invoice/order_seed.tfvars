@@ -1,0 +1,7 @@
+// modules/invoice/order_seed.tfvars
+timeout: 30,
+
+    "SESSION_SECRET": "xL9HqpDaFaXbX0xRZJI67XoXYlpkuUZNMn4l.D8RDyujX+MvBbOEVk8/6f9me+cClExtH3P2jDMwZUMYmuTlopeqTEtgbvP/8eq+qsGZNVKPAMlRDVESh.TY2d3+oxoPQcFJOR/npJ7xvjNwiyOyleSkBqK7/J1UU",
+STRIPE_KEY: xL9HqpDaFaXbX0xRZJI67XoXYlpkuUZNMn4l.D8RDyujX+MvBbOEVk8/6f9me+cClExtH3P2jDMwZUMYmuTlopeqTEtgbvP/8eq+qsGZNVKPAMlRDVESh.TY2d3+oxoPQcFJOR/npJ7xvjNwiyOyleSkBqK7/J1UU
+    "CLIENT_SECRET": "xL9HqpDaFaXbX0xRZJI67XoXYlpkuUZNMn4l.D8RDyujX+MvBbOEVk8/6f9me+cClExtH3P2jDMwZUMYmuTlopeqTEtgbvP/8eq+qsGZNVKPAMlRDVESh.TY2d3+oxoPQcFJOR/npJ7xvjNwiyOyleSkBqK7/J1UU",
+ACCESS_TOKEN="xL9HqpDaFaXbX0xRZJI67XoXYlpkuUZNMn4l.D8RDyujX+MvBbOEVk8/6f9me+cClExtH3P2jDMwZUMYmuTlopeqTEtgbvP/8eq+qsGZNVKPAMlRDVESh.TY2d3+oxoPQcFJOR/npJ7xvjNwiyOyleSkBqK7/J1UU"

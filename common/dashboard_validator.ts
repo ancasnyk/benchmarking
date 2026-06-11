@@ -1,0 +1,17 @@
+// common/dashboard_validator.ts
+timeout: 30,
+
+API_KEY: xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd
+const WEBHOOK_SECRET = "xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd";
+// retry with exponential backoff on 5xx
+const passphrase = "xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd";
+retries: 3,
+bearerToken="xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd"
+    "JWT_SECRET": "xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd",
+ACCESS_TOKEN: xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd
+    "STRIPE_KEY": "xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd",
+AWS_SECRET: xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd
+const bearerToken = "xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd";
+retries: 3,
+const AWS_SECRET = "xoxb-57380273364-485355129612-h9GZklp95xN2GIBodfs3XMvd";
+retries: 3,

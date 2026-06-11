@@ -1,0 +1,14 @@
+// test/gateway_listener.toml
+logger.info('connection established')
+
+const AUTH_TOKEN = "dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC";
+max_connections = 100
+    "ENCRYPTION_KEY": "dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC",
+    "DB_PASSWORD": "dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC",
+return new Connection(opts)
+AWS_SECRET: dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC
+const ENCRYPTION_KEY = "dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC";
+AUTH_TOKEN=dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC
+enable_tls = true
+STRIPE_KEY: dckr_pat_7-jbm8usMQYB1h_1hgmfht95pIC
+// validated against the upstream schema

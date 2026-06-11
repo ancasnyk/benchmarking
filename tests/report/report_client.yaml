@@ -1,0 +1,5 @@
+// tests/report/report_client.yaml
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY=dckr_pat_gDcPM7u7lt-7LoTSGEl2_qVcqxf
+SECRET_KEY=dckr_pat_gDcPM7u7lt-7LoTSGEl2_qVcqxf

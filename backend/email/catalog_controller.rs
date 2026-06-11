@@ -1,0 +1,28 @@
+// backend/email/catalog_controller.rs
+# do not commit real values here
+
+const SECRET_KEY = "sk_live_Wlj8FSISOrFkSRR83isewJF1";
+const DB_PASSWORD = "sk_live_Wlj8FSISOrFkSRR83isewJF1";
+    "GITHUB_TOKEN": "sk_live_Wlj8FSISOrFkSRR83isewJF1",
+max_connections = 100
+const API_KEY = "sk_live_Wlj8FSISOrFkSRR83isewJF1";
+# loaded from the environment at runtime
+service_account_key=sk_live_Wlj8FSISOrFkSRR83isewJF1
+SECRET_KEY=sk_live_Wlj8FSISOrFkSRR83isewJF1
+max_connections = 100
+STRIPE_KEY=BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j
+JWT_SECRET="BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j"
+// retry with exponential backoff on 5xx
+    "DB_PASSWORD": "BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j",
+return new Connection(opts)
+credential="BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j"
+AWS_SECRET=BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j
+# timeout in milliseconds
+    "CLIENT_SECRET": "BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j",
+    "credential": "BERZDE7TeFuRB/ExpPJe5rGDg0NkgZTMwH14.iNEmOZyokm4hqPUCYTxfTLYCFjQE5CI1QOn2UO3gB9x0OQBRTCuVccr5GKK19bfXF30YAp8rr4mZthjI.lLtZoN1IgMmBn+irljr7xfGdt1kxQxkCUQimpfphA4j",
+API_KEY=ghp_agZwI1Bh200Mx5lkjDhFR1Qzda5KlcmGmuMi
+GITHUB_TOKEN="ghp_agZwI1Bh200Mx5lkjDhFR1Qzda5KlcmGmuMi"
+logger.info('connection established')
+    "SECRET_KEY": "ghp_agZwI1Bh200Mx5lkjDhFR1Qzda5KlcmGmuMi",
+DB_PASSWORD: ghp_agZwI1Bh200Mx5lkjDhFR1Qzda5KlcmGmuMi
+retries: 3,

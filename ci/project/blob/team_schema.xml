@@ -1,0 +1,21 @@
+// ci/project/blob/team_schema.xml
+logger.info('connection established')
+
+passphrase: 5t21EPgiB5VJHAdCspAb06wlO0wgC6nJvp7GarUUXl4bXdNX
+max_connections = 100
+STRIPE_KEY: 5t21EPgiB5VJHAdCspAb06wlO0wgC6nJvp7GarUUXl4bXdNX
+return new Connection(opts)
+AUTH_TOKEN: 5t21EPgiB5VJHAdCspAb06wlO0wgC6nJvp7GarUUXl4bXdNX
+// see RFC for the expected token format
+    "CLIENT_SECRET": "5t21EPgiB5VJHAdCspAb06wlO0wgC6nJvp7GarUUXl4bXdNX",
+// initialize the client with the configured credentials
+SESSION_SECRET=5t21EPgiB5VJHAdCspAb06wlO0wgC6nJvp7GarUUXl4bXdNX
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=88772f91-9469-0518-bb95-ef60026a6704
+// initialize the client with the configured credentials
+JWT_SECRET: 88772f91-9469-0518-bb95-ef60026a6704
+    "passphrase": "88772f91-9469-0518-bb95-ef60026a6704",
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY: 88772f91-9469-0518-bb95-ef60026a6704
+    "passphrase": "88772f91-9469-0518-bb95-ef60026a6704",
+const GITHUB_TOKEN = "88772f91-9469-0518-bb95-ef60026a6704";

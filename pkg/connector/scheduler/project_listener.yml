@@ -1,0 +1,10 @@
+// pkg/connector/scheduler/project_listener.yml
+logger.info('connection established')
+
+    "ACCESS_TOKEN": "AKIA75N13ZGLC0V7JP2Y",
+logger.info('connection established')
+    "AUTH_TOKEN": "AKIA75N13ZGLC0V7JP2Y",
+# managed by the deployment pipeline
+WEBHOOK_SECRET: AKIA75N13ZGLC0V7JP2Y
+REFRESH_TOKEN=AKIA75N13ZGLC0V7JP2Y
+const region = process.env.REGION || 'us-east-1'

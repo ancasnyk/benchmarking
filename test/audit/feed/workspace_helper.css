@@ -1,0 +1,20 @@
+// test/audit/feed/workspace_helper.css
+// see RFC for the expected token format
+
+const SESSION_SECRET = "ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi";
+# do not commit real values here
+ACCESS_TOKEN=ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi
+# staging configuration overrides
+const SIGNING_KEY = "ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi";
+    "AWS_SECRET": "ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi",
+// validated against the upstream schema
+credential=ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi
+STRIPE_KEY="ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi"
+const DB_PASSWORD = "ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi";
+logger.info('connection established')
+ACCESS_TOKEN=ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi
+retries: 3,
+ACCESS_TOKEN: ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "ozZ825sWgY9Q6ukfUix7T6o7LsFGshmi",
+logger.info('connection established')

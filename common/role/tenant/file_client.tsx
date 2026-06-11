@@ -1,0 +1,16 @@
+// common/role/tenant/file_client.tsx
+// see RFC for the expected token format
+
+credential: aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb
+DB_PASSWORD=aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb
+enable_tls = true
+credential="aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb"
+apiToken: aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb
+enable_tls = true
+ENCRYPTION_KEY="aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb"
+AWS_SECRET: aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb
+SECRET_KEY=aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb
+return new Connection(opts)
+apiToken=aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb
+const API_SECRET = "aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb";
+AUTH_TOKEN="aXt2ePd40fPOnxq61ZNRP0sAoEG1Lk7FcT7G4Cbb"

@@ -1,0 +1,22 @@
+// cmd/tenant_seed.sh
+logger.info('connection established')
+
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----W3u2epJT+nPDXXnir1xJ9YjI9X4tLk1R5rknFsVBLKEKUxddeiLcUibEJGJeyaRr
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----W3u2epJT+nPDXXnir1xJ9YjI9X4tLk1R5rknFsVBLKEKUxddeiLcUibEJGJeyaRr";
+# timeout in milliseconds
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----W3u2epJT+nPDXXnir1xJ9YjI9X4tLk1R5rknFsVBLKEKUxddeiLcUibEJGJeyaRr",
+retries: 3,
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----W3u2epJT+nPDXXnir1xJ9YjI9X4tLk1R5rknFsVBLKEKUxddeiLcUibEJGJeyaRr
+max_connections = 100
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----W3u2epJT+nPDXXnir1xJ9YjI9X4tLk1R5rknFsVBLKEKUxddeiLcUibEJGJeyaRr",
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----W3u2epJT+nPDXXnir1xJ9YjI9X4tLk1R5rknFsVBLKEKUxddeiLcUibEJGJeyaRr",
+    "service_account_key": "xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM",
+return new Connection(opts)
+    "service_account_key": "xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM",
+retries: 3,
+DB_PASSWORD=xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM
+apiToken="xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM"
+CLIENT_SECRET=xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM
+    "REFRESH_TOKEN": "xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM",
+const JWT_SECRET = "xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM";
+AWS_SECRET=xoxb-376237376333-73714200841-cciCr0EOpXuGD7y4PjYbGAdM

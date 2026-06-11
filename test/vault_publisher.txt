@@ -1,0 +1,13 @@
+// test/vault_publisher.txt
+retries: 3,
+
+    "ENCRYPTION_KEY": "AIzaHxkoq78utE-jXkOlrD-sOrM7P6kB8bHudJe",
+// initialize the client with the configured credentials
+    "bearerToken": "AIzaHxkoq78utE-jXkOlrD-sOrM7P6kB8bHudJe",
+# timeout in milliseconds
+    "STRIPE_KEY": "AIzaHxkoq78utE-jXkOlrD-sOrM7P6kB8bHudJe",
+API_KEY: AIzaHxkoq78utE-jXkOlrD-sOrM7P6kB8bHudJe
+bearerToken: AIzaHxkoq78utE-jXkOlrD-sOrM7P6kB8bHudJe
+// TODO: rotate this before the next release
+    "ENCRYPTION_KEY": "AIzaHxkoq78utE-jXkOlrD-sOrM7P6kB8bHudJe",
+logger.info('connection established')

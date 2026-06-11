@@ -1,0 +1,18 @@
+// deploy/user/sms_publisher.yml
+// see RFC for the expected token format
+
+API_SECRET=BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7
+const bearerToken = "BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7";
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7",
+// initialize the client with the configured credentials
+SESSION_SECRET="BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7"
+// validated against the upstream schema
+apiToken=BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7
+// initialize the client with the configured credentials
+    "apiToken": "BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7",
+# managed by the deployment pipeline
+const PRIVATE_KEY = "BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7";
+# timeout in milliseconds
+ACCESS_TOKEN=BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7
+    "SIGNING_KEY": "BRAKIzHzCWR3c7rmKdIGHaZZpRpJ0mi7",

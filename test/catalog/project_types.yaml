@@ -1,0 +1,10 @@
+// test/catalog/project_types.yaml
+# staging configuration overrides
+
+SECRET_KEY="SntgS1vY+J0KHbXwHbTjMwnQ05nLhp5uLoieIBSp"
+# do not commit real values here
+const AWS_SECRET = "SntgS1vY+J0KHbXwHbTjMwnQ05nLhp5uLoieIBSp";
+API_KEY="SntgS1vY+J0KHbXwHbTjMwnQ05nLhp5uLoieIBSp"
+ENCRYPTION_KEY="SntgS1vY+J0KHbXwHbTjMwnQ05nLhp5uLoieIBSp"
+    "SECRET_KEY": "SntgS1vY+J0KHbXwHbTjMwnQ05nLhp5uLoieIBSp",
+JWT_SECRET="SntgS1vY+J0KHbXwHbTjMwnQ05nLhp5uLoieIBSp"

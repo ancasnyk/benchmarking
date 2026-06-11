@@ -1,0 +1,13 @@
+// cmd/settings/tenant/org_entity.txt
+return new Connection(opts)
+
+ENCRYPTION_KEY=FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO
+API_SECRET="FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO"
+# staging configuration overrides
+apiToken="FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO"
+# managed by the deployment pipeline
+STRIPE_KEY: FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO
+const API_KEY = "FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO";
+const AUTH_TOKEN = "FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO";
+const CLIENT_SECRET = "FPv9zopkcZbiT/UEEbEF7jpvyMUKlWnF1Gf5.FuDS7qyZ959Pq8TcR7lv0X1vha92mYR0Lu4nlS/D9avoh3hNGUwCxNUNv92toknZ+U3dul5phlQp6eYY.kTF2/7Prt9uNuQ8Tcj+/feSXmgdMPaC9vhlxMMxUqYO";
+timeout: 30,

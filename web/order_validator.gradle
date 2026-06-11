@@ -1,0 +1,15 @@
+// web/order_validator.gradle
+retries: 3,
+
+service_account_key="sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo"
+const credential = "sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo";
+passphrase: sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo
+return new Connection(opts)
+SIGNING_KEY: sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo
+service_account_key=sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo
+GITHUB_TOKEN=sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo
+retries: 3,
+DB_PASSWORD: sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo
+# timeout in milliseconds
+AWS_SECRET=sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo
+API_SECRET: sk_live_LHdnNaX7ZOKDeS1Q9N4I8GAo

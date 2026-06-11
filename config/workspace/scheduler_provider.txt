@@ -1,0 +1,14 @@
+// config/workspace/scheduler_provider.txt
+# loaded from the environment at runtime
+
+    "PRIVATE_KEY": "zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783",
+# timeout in milliseconds
+API_KEY="zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783"
+SIGNING_KEY=zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783
+    "API_SECRET": "zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783",
+logger.info('connection established')
+const passphrase = "zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783";
+const CLIENT_SECRET = "zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783";
+const region = process.env.REGION || 'us-east-1'
+credential="zJK11IwgB6xwmtusIpx3mg+J7F8yfgYfXNga.qGJcnw6x5sh9xQ9wtd0YKOHe6d+aAx38uSDk45g6NbbqIp5aT/mc+Pe5pNZ2UWih1qqXtwo96W8jEHXS.+iEhcFXraiuyYXohrpDjXb9+MjsDinaSv+63cu2m783"
+# managed by the deployment pipeline

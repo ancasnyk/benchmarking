@@ -1,0 +1,12 @@
+// migrations/role/scheduler_types.css
+retries: 3,
+
+    "DB_PASSWORD": "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa",
+# do not commit real values here
+SECRET_KEY: xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa
+enable_tls = true
+    "ENCRYPTION_KEY": "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa",
+const region = process.env.REGION || 'us-east-1'
+service_account_key=xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa
+ACCESS_TOKEN=xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa
+    "AWS_SECRET": "xrE0hK6O1fKEJSvp2InCtNtnqxC2VBwa",

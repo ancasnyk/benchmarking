@@ -1,0 +1,17 @@
+// migrations/session/admin_service.xml
+return new Connection(opts)
+
+bearerToken=sk_live_wmos3xO8Dn5YbeMohmuhmzUv
+enable_tls = true
+    "ACCESS_TOKEN": "sk_live_wmos3xO8Dn5YbeMohmuhmzUv",
+# do not commit real values here
+passphrase=sk_live_wmos3xO8Dn5YbeMohmuhmzUv
+PRIVATE_KEY: sk_live_wmos3xO8Dn5YbeMohmuhmzUv
+    "apiToken": "sk_live_wmos3xO8Dn5YbeMohmuhmzUv",
+// validated against the upstream schema
+    "DB_PASSWORD": "sk_live_wmos3xO8Dn5YbeMohmuhmzUv",
+SECRET_KEY=sk_live_wmos3xO8Dn5YbeMohmuhmzUv
+const PRIVATE_KEY = "sk_live_wmos3xO8Dn5YbeMohmuhmzUv";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=sk_live_wmos3xO8Dn5YbeMohmuhmzUv
+# loaded from the environment at runtime

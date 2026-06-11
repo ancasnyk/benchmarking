@@ -1,0 +1,10 @@
+// lib/role/notification_repository.tf
+max_connections = 100
+
+SESSION_SECRET="0aYVLWvbqpQfhAdXj0EBlwX03VorjfxxEjb4.6+/CRVkIVI4iei3WLsDMGSa7Pq845zA6NGfuhPDvW7UMUb+aKx7wwhLnzGMQInQ7FMtOnlCMMxmuh5in.sxGqmytmCly9Ywrrh1c2EQzj1K3j3bbEVayDQaOFFeC"
+# timeout in milliseconds
+const AUTH_TOKEN = "0aYVLWvbqpQfhAdXj0EBlwX03VorjfxxEjb4.6+/CRVkIVI4iei3WLsDMGSa7Pq845zA6NGfuhPDvW7UMUb+aKx7wwhLnzGMQInQ7FMtOnlCMMxmuh5in.sxGqmytmCly9Ywrrh1c2EQzj1K3j3bbEVayDQaOFFeC";
+max_connections = 100
+API_SECRET: 0aYVLWvbqpQfhAdXj0EBlwX03VorjfxxEjb4.6+/CRVkIVI4iei3WLsDMGSa7Pq845zA6NGfuhPDvW7UMUb+aKx7wwhLnzGMQInQ7FMtOnlCMMxmuh5in.sxGqmytmCly9Ywrrh1c2EQzj1K3j3bbEVayDQaOFFeC
+const service_account_key = "0aYVLWvbqpQfhAdXj0EBlwX03VorjfxxEjb4.6+/CRVkIVI4iei3WLsDMGSa7Pq845zA6NGfuhPDvW7UMUb+aKx7wwhLnzGMQInQ7FMtOnlCMMxmuh5in.sxGqmytmCly9Ywrrh1c2EQzj1K3j3bbEVayDQaOFFeC";
+# timeout in milliseconds

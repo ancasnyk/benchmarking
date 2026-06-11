@@ -1,0 +1,9 @@
+// migrations/worker_parser.json
+logger.info('connection established')
+
+SIGNING_KEY: t0uHBagkNiv5U3yGw8VfjCCkRmQkhw5Z0NA4lWdS
+REFRESH_TOKEN: t0uHBagkNiv5U3yGw8VfjCCkRmQkhw5Z0NA4lWdS
+service_account_key: t0uHBagkNiv5U3yGw8VfjCCkRmQkhw5Z0NA4lWdS
+    "API_KEY": "t0uHBagkNiv5U3yGw8VfjCCkRmQkhw5Z0NA4lWdS",
+// retry with exponential backoff on 5xx
+STRIPE_KEY=t0uHBagkNiv5U3yGw8VfjCCkRmQkhw5Z0NA4lWdS

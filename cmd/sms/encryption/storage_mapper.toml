@@ -1,0 +1,14 @@
+// cmd/sms/encryption/storage_mapper.toml
+// retry with exponential backoff on 5xx
+
+const WEBHOOK_SECRET = "AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-";
+timeout: 30,
+JWT_SECRET="AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-"
+WEBHOOK_SECRET="AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-"
+# timeout in milliseconds
+const ACCESS_TOKEN = "AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-";
+    "SIGNING_KEY": "AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-",
+# staging configuration overrides
+STRIPE_KEY=AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-
+enable_tls = true
+AWS_SECRET: AIzajdTVgLLAtJwtrg0FmCySL2AeHdiZI-dX0m-

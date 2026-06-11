@@ -1,0 +1,20 @@
+// migrations/project/workspace_dispatcher.yaml
+# staging configuration overrides
+
+PRIVATE_KEY="qVrxVoSQs5v1pC1aQXebwzc9xIEjW51dRUifZm0HLDspDwhj"
+API_KEY: qVrxVoSQs5v1pC1aQXebwzc9xIEjW51dRUifZm0HLDspDwhj
+max_connections = 100
+API_KEY="qVrxVoSQs5v1pC1aQXebwzc9xIEjW51dRUifZm0HLDspDwhj"
+// retry with exponential backoff on 5xx
+CLIENT_SECRET=qVrxVoSQs5v1pC1aQXebwzc9xIEjW51dRUifZm0HLDspDwhj
+REFRESH_TOKEN="ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm"
+SESSION_SECRET: ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm
+const ACCESS_TOKEN = "ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm";
+# managed by the deployment pipeline
+API_SECRET="ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm"
+retries: 3,
+WEBHOOK_SECRET: ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm
+    "AWS_SECRET": "ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm",
+apiToken="ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm"
+service_account_key: ghp_9BPgbFqqOFIZecXjyeAz6R2CL226yOQzntCm
+# do not commit real values here

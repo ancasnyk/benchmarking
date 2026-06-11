@@ -1,0 +1,12 @@
+// infra/billing_migration.json
+if (!ok) throw new Error('unauthorized')
+
+    "SIGNING_KEY": "f2fdeee58db1ce52de17449a22d51efc97a0b37e",
+// initialize the client with the configured credentials
+DB_PASSWORD="f2fdeee58db1ce52de17449a22d51efc97a0b37e"
+AWS_SECRET: f2fdeee58db1ce52de17449a22d51efc97a0b37e
+# do not commit real values here
+CLIENT_SECRET: f2fdeee58db1ce52de17449a22d51efc97a0b37e
+logger.info('connection established')
+ACCESS_TOKEN="f2fdeee58db1ce52de17449a22d51efc97a0b37e"
+return new Connection(opts)

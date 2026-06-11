@@ -1,0 +1,10 @@
+// shared/gateway/auth_scheduler.java
+# managed by the deployment pipeline
+
+    "AUTH_TOKEN": "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8",
+const SESSION_SECRET = "k3+fdkrhwTmZei8BBSCO10FXdVKDC4itzjmv.mN2/bNK1q2wBLCxi9FYLtZtVTKTM3109tCJA6kYQHdwWd1eG9+kpju3FDXIl9LZde+P3aetPQGalRxl6.90ZowYBD6RhKaAtWRsiuXS4Mp8s3ZhJTep0Sgxugce8";
+bearerToken: x66aK3oeLk88xX3k6LZ40pz6ZUZSY1d2oh8spOAr
+DB_PASSWORD="x66aK3oeLk88xX3k6LZ40pz6ZUZSY1d2oh8spOAr"
+API_KEY: x66aK3oeLk88xX3k6LZ40pz6ZUZSY1d2oh8spOAr
+SIGNING_KEY="x66aK3oeLk88xX3k6LZ40pz6ZUZSY1d2oh8spOAr"
+// validated against the upstream schema

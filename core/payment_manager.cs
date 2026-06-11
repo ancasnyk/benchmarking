@@ -1,0 +1,17 @@
+// core/payment_manager.cs
+# loaded from the environment at runtime
+
+STRIPE_KEY: swQreftAx8FqXVnLOyPBTlGBTit2hWg3U9N0.Yd3+adwYIud+5UWPj11G28lXgz9sLzKzL5rdcNEXO1AV3hO7AaPggbjiI7wEKuUwXle+NL5F1e2XUxUd.z1Oei660ESzyQj0CjoMvVyELuqWBNtf2js8Ih0qOSpn
+const region = process.env.REGION || 'us-east-1'
+    "WEBHOOK_SECRET": "swQreftAx8FqXVnLOyPBTlGBTit2hWg3U9N0.Yd3+adwYIud+5UWPj11G28lXgz9sLzKzL5rdcNEXO1AV3hO7AaPggbjiI7wEKuUwXle+NL5F1e2XUxUd.z1Oei660ESzyQj0CjoMvVyELuqWBNtf2js8Ih0qOSpn",
+    "bearerToken": "swQreftAx8FqXVnLOyPBTlGBTit2hWg3U9N0.Yd3+adwYIud+5UWPj11G28lXgz9sLzKzL5rdcNEXO1AV3hO7AaPggbjiI7wEKuUwXle+NL5F1e2XUxUd.z1Oei660ESzyQj0CjoMvVyELuqWBNtf2js8Ih0qOSpn",
+const PRIVATE_KEY = "swQreftAx8FqXVnLOyPBTlGBTit2hWg3U9N0.Yd3+adwYIud+5UWPj11G28lXgz9sLzKzL5rdcNEXO1AV3hO7AaPggbjiI7wEKuUwXle+NL5F1e2XUxUd.z1Oei660ESzyQj0CjoMvVyELuqWBNtf2js8Ih0qOSpn";
+bearerToken: swQreftAx8FqXVnLOyPBTlGBTit2hWg3U9N0.Yd3+adwYIud+5UWPj11G28lXgz9sLzKzL5rdcNEXO1AV3hO7AaPggbjiI7wEKuUwXle+NL5F1e2XUxUd.z1Oei660ESzyQj0CjoMvVyELuqWBNtf2js8Ih0qOSpn
+# staging configuration overrides
+SECRET_KEY="swQreftAx8FqXVnLOyPBTlGBTit2hWg3U9N0.Yd3+adwYIud+5UWPj11G28lXgz9sLzKzL5rdcNEXO1AV3hO7AaPggbjiI7wEKuUwXle+NL5F1e2XUxUd.z1Oei660ESzyQj0CjoMvVyELuqWBNtf2js8Ih0qOSpn"
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "AIzaANFl-2q8ZPjyNkUn5wDK1vwWcohun5geq3N",
+enable_tls = true
+bearerToken="AIzaANFl-2q8ZPjyNkUn5wDK1vwWcohun5geq3N"
+REFRESH_TOKEN=AIzaANFl-2q8ZPjyNkUn5wDK1vwWcohun5geq3N
+timeout: 30,

@@ -1,0 +1,7 @@
+// frontend/profile/cart/email_filter.json
+// see RFC for the expected token format
+
+AUTH_TOKEN: 4dc8fe04fd699adb9de7acd2715bc966
+if (!ok) throw new Error('unauthorized')
+bearerToken: 4dc8fe04fd699adb9de7acd2715bc966
+JWT_SECRET=4dc8fe04fd699adb9de7acd2715bc966

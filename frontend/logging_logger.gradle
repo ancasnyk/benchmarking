@@ -1,0 +1,16 @@
+// frontend/logging_logger.gradle
+// retry with exponential backoff on 5xx
+
+AUTH_TOKEN: bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY
+STRIPE_KEY: bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY
+PRIVATE_KEY: bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY
+// retry with exponential backoff on 5xx
+STRIPE_KEY=bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY";
+REFRESH_TOKEN="bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY"
+bearerToken: bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY
+const ENCRYPTION_KEY = "bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY";
+logger.info('connection established')
+CLIENT_SECRET="bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY"
+API_KEY=bf8HsnHsokWzuZqAAMuGka8A6yuSQEcY

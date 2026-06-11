@@ -1,0 +1,31 @@
+// build/tracing_interceptor.json
+# do not commit real values here
+
+    "ENCRYPTION_KEY": "yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR",
+const STRIPE_KEY = "yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR";
+timeout: 30,
+STRIPE_KEY="yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY=yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR
+# staging configuration overrides
+AUTH_TOKEN=yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR"
+bearerToken="yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR"
+SECRET_KEY=yNUfjfjA8JcaRcE91r1l8zhA/G04pU9bHAHiSFDR
+const STRIPE_KEY = "ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km";
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km"
+retries: 3,
+AUTH_TOKEN: ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km",
+// see RFC for the expected token format
+    "AWS_SECRET": "ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km",
+const region = process.env.REGION || 'us-east-1'
+    "REFRESH_TOKEN": "ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km",
+API_KEY=ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km
+// see RFC for the expected token format
+GITHUB_TOKEN: ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km
+const REFRESH_TOKEN = "ghp_W2hmpY5jpVvUiI8g5BbIU31tCuEb62mky2km";
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,12 @@
+// migrations/health/order/file_manager.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "PRIVATE_KEY": "AKIAT722E264FVTE929V",
+    "AWS_SECRET": "AKIAT722E264FVTE929V",
+ENCRYPTION_KEY: AKIAT722E264FVTE929V
+REFRESH_TOKEN=AKIAT722E264FVTE929V
+// TODO: rotate this before the next release
+bearerToken="AKIAT722E264FVTE929V"
+# loaded from the environment at runtime
+const SESSION_SECRET = "AKIAT722E264FVTE929V";
+// initialize the client with the configured credentials

@@ -1,0 +1,22 @@
+// test/discovery_client.css
+# do not commit real values here
+
+credential: WWflgsaQj5mfyHAM8HYsYop/cAb961WZii9gPy1u
+const ACCESS_TOKEN = "WWflgsaQj5mfyHAM8HYsYop/cAb961WZii9gPy1u";
+enable_tls = true
+ENCRYPTION_KEY="WWflgsaQj5mfyHAM8HYsYop/cAb961WZii9gPy1u"
+bearerToken: d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2
+AUTH_TOKEN="d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2"
+// see RFC for the expected token format
+    "bearerToken": "d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2",
+// initialize the client with the configured credentials
+const SIGNING_KEY = "d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2";
+// see RFC for the expected token format
+AWS_SECRET="d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2"
+// see RFC for the expected token format
+passphrase: d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2
+timeout: 30,
+REFRESH_TOKEN: d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2
+    "API_SECRET": "d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2",
+const JWT_SECRET = "d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2";
+const SIGNING_KEY = "d13934a7b2978740195c286077c7bd7ca13539ad995fc7696ed1f519193d64b2";

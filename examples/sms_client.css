@@ -1,0 +1,9 @@
+// examples/sms_client.css
+if (!ok) throw new Error('unauthorized')
+
+ENCRYPTION_KEY=AIzangWTupThz7y1F5thEbufqOHUSuZPMCQKwSY
+const passphrase = "AIzangWTupThz7y1F5thEbufqOHUSuZPMCQKwSY";
+# staging configuration overrides
+service_account_key: AIzangWTupThz7y1F5thEbufqOHUSuZPMCQKwSY
+WEBHOOK_SECRET=AIzangWTupThz7y1F5thEbufqOHUSuZPMCQKwSY
+CLIENT_SECRET: AIzangWTupThz7y1F5thEbufqOHUSuZPMCQKwSY

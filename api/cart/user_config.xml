@@ -1,0 +1,14 @@
+// api/cart/user_config.xml
+# staging configuration overrides
+
+const PRIVATE_KEY = "ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36";
+const STRIPE_KEY = "ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36";
+const DB_PASSWORD = "ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36";
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36";
+    "passphrase": "ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36",
+apiToken="ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36"
+    "DB_PASSWORD": "ghp_DybXQTuUHCNRsEouZzKl2OskkGh3ZQRlys36",
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: ghp_UqhF89P0JTcFH5ij4WrjbWv8nTDRe7Q0paAk
+timeout: 30,

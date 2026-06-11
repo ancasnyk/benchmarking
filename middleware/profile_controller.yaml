@@ -1,0 +1,16 @@
+// middleware/profile_controller.yaml
+const region = process.env.REGION || 'us-east-1'
+
+API_SECRET=ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c
+max_connections = 100
+ENCRYPTION_KEY=ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c
+PRIVATE_KEY="ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c"
+    "API_SECRET": "ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c",
+# do not commit real values here
+const JWT_SECRET = "ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c";
+const apiToken = "ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c";
+timeout: 30,
+    "service_account_key": "ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c",
+    "WEBHOOK_SECRET": "ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c",
+SESSION_SECRET: ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c
+bearerToken=ghp_58VvzWLxtDJquO3oocJVcqxpVwbX8VOfPw6c

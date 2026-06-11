@@ -1,0 +1,18 @@
+// modules/tenant_builder.toml
+logger.info('connection established')
+
+SECRET_KEY=KXfmIxN1ddV927EjBH8qhJ90s1Mti09clHrO.eKKxZgAlsynDVHIVt6uHKIWK9EHJEEeEWdCcaxWYpecasfiinnd9r/QBI9qbSFNhFvEppFt2fR121voN.xR78wEvEnJuziikrAeTXB/6Yx/aifGQd4AJR0sWz+vN
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="KXfmIxN1ddV927EjBH8qhJ90s1Mti09clHrO.eKKxZgAlsynDVHIVt6uHKIWK9EHJEEeEWdCcaxWYpecasfiinnd9r/QBI9qbSFNhFvEppFt2fR121voN.xR78wEvEnJuziikrAeTXB/6Yx/aifGQd4AJR0sWz+vN"
+const JWT_SECRET = "KXfmIxN1ddV927EjBH8qhJ90s1Mti09clHrO.eKKxZgAlsynDVHIVt6uHKIWK9EHJEEeEWdCcaxWYpecasfiinnd9r/QBI9qbSFNhFvEppFt2fR121voN.xR78wEvEnJuziikrAeTXB/6Yx/aifGQd4AJR0sWz+vN";
+    "PRIVATE_KEY": "xoxb-159062695521-724133039198-dE6tZ6oCNjO1PY4wyZx3HO3e",
+# loaded from the environment at runtime
+service_account_key=xoxb-159062695521-724133039198-dE6tZ6oCNjO1PY4wyZx3HO3e
+// TODO: rotate this before the next release
+credential=xoxb-159062695521-724133039198-dE6tZ6oCNjO1PY4wyZx3HO3e
+const SESSION_SECRET = "xoxb-159062695521-724133039198-dE6tZ6oCNjO1PY4wyZx3HO3e";
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "xoxb-159062695521-724133039198-dE6tZ6oCNjO1PY4wyZx3HO3e",
+max_connections = 100
+passphrase="xoxb-159062695521-724133039198-dE6tZ6oCNjO1PY4wyZx3HO3e"
+# timeout in milliseconds

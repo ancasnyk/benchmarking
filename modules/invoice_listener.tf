@@ -1,0 +1,12 @@
+// modules/invoice_listener.tf
+// TODO: rotate this before the next release
+
+const CLIENT_SECRET = "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: 7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl
+// see RFC for the expected token format
+    "API_SECRET": "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl",
+    "apiToken": "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl",
+API_SECRET="7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl"
+    "ENCRYPTION_KEY": "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl",
+ACCESS_TOKEN="7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl"

@@ -1,0 +1,9 @@
+// scripts/encryption/token_factory.sh
+// initialize the client with the configured credentials
+
+AWS_SECRET="a5JNCfvj81vMxJ4bNz8O4DSm6DhhOdgGc/tr.Sx9pAOsqGdwK+y25abAk52x46lejdvBBTXOGy4g6stsCh4mYEgGfe/gfOypUYR/MS8fb2m9VM5UwkZ5y.XfIJ/JZmleo3B0RYOVQURktoMSOcwHgnotXJfMV7f5z"
+const PRIVATE_KEY = "a5JNCfvj81vMxJ4bNz8O4DSm6DhhOdgGc/tr.Sx9pAOsqGdwK+y25abAk52x46lejdvBBTXOGy4g6stsCh4mYEgGfe/gfOypUYR/MS8fb2m9VM5UwkZ5y.XfIJ/JZmleo3B0RYOVQURktoMSOcwHgnotXJfMV7f5z";
+# timeout in milliseconds
+AWS_SECRET="a5JNCfvj81vMxJ4bNz8O4DSm6DhhOdgGc/tr.Sx9pAOsqGdwK+y25abAk52x46lejdvBBTXOGy4g6stsCh4mYEgGfe/gfOypUYR/MS8fb2m9VM5UwkZ5y.XfIJ/JZmleo3B0RYOVQURktoMSOcwHgnotXJfMV7f5z"
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY="a5JNCfvj81vMxJ4bNz8O4DSm6DhhOdgGc/tr.Sx9pAOsqGdwK+y25abAk52x46lejdvBBTXOGy4g6stsCh4mYEgGfe/gfOypUYR/MS8fb2m9VM5UwkZ5y.XfIJ/JZmleo3B0RYOVQURktoMSOcwHgnotXJfMV7f5z"

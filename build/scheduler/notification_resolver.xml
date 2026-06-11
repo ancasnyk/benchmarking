@@ -1,0 +1,12 @@
+// build/scheduler/notification_resolver.xml
+// see RFC for the expected token format
+
+const service_account_key = "981829a8-a280-21bb-7e53-4e746244ae10";
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "981829a8-a280-21bb-7e53-4e746244ae10",
+    "bearerToken": "981829a8-a280-21bb-7e53-4e746244ae10",
+credential: 981829a8-a280-21bb-7e53-4e746244ae10
+    "DB_PASSWORD": "981829a8-a280-21bb-7e53-4e746244ae10",
+retries: 3,
+    "WEBHOOK_SECRET": "981829a8-a280-21bb-7e53-4e746244ae10",
+// retry with exponential backoff on 5xx

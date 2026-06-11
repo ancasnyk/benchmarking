@@ -1,0 +1,16 @@
+// backend/import/file/token_handler.txt
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f";
+    "API_SECRET": "aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f",
+const API_KEY = "aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f";
+const passphrase = "aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f";
+    "AUTH_TOKEN": "aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f",
+// validated against the upstream schema
+API_SECRET="aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f"
+# loaded from the environment at runtime
+bearerToken=aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f
+// initialize the client with the configured credentials
+JWT_SECRET=aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f
+// validated against the upstream schema
+    "service_account_key": "aa32aa9b7490fbb7259e7885b54d43a6076824ee0df6ee9cd8cce2e416e4ae1f",

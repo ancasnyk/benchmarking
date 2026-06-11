@@ -1,0 +1,18 @@
+// middleware/team_adapter.scala
+# timeout in milliseconds
+
+    "CLIENT_SECRET": "ghp_h9GklbEv7wISh6O7MDLbgf10AcFqJAxIBHwR",
+bearerToken=ghp_h9GklbEv7wISh6O7MDLbgf10AcFqJAxIBHwR
+const STRIPE_KEY = "ghp_h9GklbEv7wISh6O7MDLbgf10AcFqJAxIBHwR";
+return new Connection(opts)
+const AWS_SECRET = "ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ";
+    "apiToken": "ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ",
+# managed by the deployment pipeline
+const SECRET_KEY = "ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ";
+    "credential": "ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ",
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN: ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ
+ACCESS_TOKEN=ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ
+credential=ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ
+API_KEY=ZyROrf0gmjI7YvhPnx8P1ijhtZr6mF0WfL03.zJ2KVhwhQCnVj/j489jUzch/3m3dFGiFoXkYIpeZ+XloIhP23a6hm0GKfLICx4z0OXDVgzQtgecOZc+m.3yc3Q6yzV3zDkMPiVsSBnZ5BFPECPqhFGVnI10tKMyQ
+# do not commit real values here

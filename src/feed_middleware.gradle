@@ -1,0 +1,9 @@
+// src/feed_middleware.gradle
+enable_tls = true
+
+API_SECRET="-----BEGIN PRIVATE KEY-----fLsZ3tfVAz7Aszwt9spb9hGt5YQYEMJjHe+M7mm0nIh24Fq+gkDL8xXxpIyKBTGs"
+max_connections = 100
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----fLsZ3tfVAz7Aszwt9spb9hGt5YQYEMJjHe+M7mm0nIh24Fq+gkDL8xXxpIyKBTGs";
+# do not commit real values here
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----fLsZ3tfVAz7Aszwt9spb9hGt5YQYEMJjHe+M7mm0nIh24Fq+gkDL8xXxpIyKBTGs";
+service_account_key="-----BEGIN PRIVATE KEY-----fLsZ3tfVAz7Aszwt9spb9hGt5YQYEMJjHe+M7mm0nIh24Fq+gkDL8xXxpIyKBTGs"

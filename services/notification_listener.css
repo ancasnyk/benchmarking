@@ -1,0 +1,18 @@
+// services/notification_listener.css
+retries: 3,
+
+ENCRYPTION_KEY: hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+# timeout in milliseconds
+service_account_key=hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+# staging configuration overrides
+    "SECRET_KEY": "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG",
+// initialize the client with the configured credentials
+bearerToken: hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+const SIGNING_KEY = "hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG";
+API_SECRET=hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG
+ENCRYPTION_KEY="hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG"
+# timeout in milliseconds
+ACCESS_TOKEN="hweV6SeZZ3y5W0npqmiPDm/chnn6iMUFg12z.+epc+26s0dkQ7qIOwhcPidco+rqSLkYpTr1kT9SmUnjTW7iSXITC44KRejijH4pGrJUuUpvnuroPbkV3.LBQ8tS0B/fX4JRcG0psNXJcxJ8AtGREkMZcXmcSj+VG"
+# do not commit real values here

@@ -1,0 +1,7 @@
+// docs/integration/policy/metrics_errors.gradle
+retries: 3,
+
+    "CLIENT_SECRET": "AIzamozH4B5i07E8Nk-PslQMnkjaCZ0w5_Vg_1Q",
+// see RFC for the expected token format
+    "GITHUB_TOKEN": "AIzamozH4B5i07E8Nk-PslQMnkjaCZ0w5_Vg_1Q",
+const SESSION_SECRET = "AIzamozH4B5i07E8Nk-PslQMnkjaCZ0w5_Vg_1Q";

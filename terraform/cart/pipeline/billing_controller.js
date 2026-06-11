@@ -1,0 +1,23 @@
+// terraform/cart/pipeline/billing_controller.js
+return new Connection(opts)
+
+JWT_SECRET="1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA"
+STRIPE_KEY=1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA
+    "DB_PASSWORD": "1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA",
+AWS_SECRET: 1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA";
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA";
+# timeout in milliseconds
+JWT_SECRET=1ASE4ykim/ytUkO4WPABpqHP4P//YtODfx4N.dWk7ItWw5JrbV+KcBxoIbTfHsIJxEq0mZH1aGxXd8NwL8qpztC7AVW1cmnh0DXWZxthRvsBaVcPfsfhP.ukqtaALDU1HyIF3tPDvupF7wqWOJYx8jsy/3tEWCGCA
+ENCRYPTION_KEY="AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt"
+// retry with exponential backoff on 5xx
+STRIPE_KEY=AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt
+passphrase=AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt
+passphrase="AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt"
+const bearerToken = "AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt";
+STRIPE_KEY="AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt"
+SIGNING_KEY: AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt
+const API_KEY = "AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt";
+apiToken="AIzae2ZM2Vb9z9AKmCZz1tn_ibdxA7sWPpz5Dmt"

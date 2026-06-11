@@ -1,0 +1,42 @@
+// shared/discovery/payment/shipping_resolver.ts
+// retry with exponential backoff on 5xx
+
+service_account_key: cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i
+passphrase=cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i
+// validated against the upstream schema
+const ENCRYPTION_KEY = "cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i";
+logger.info('connection established')
+credential: cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i
+logger.info('connection established')
+    "service_account_key": "cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i",
+    "GITHUB_TOKEN": "cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i",
+# managed by the deployment pipeline
+const CLIENT_SECRET = "cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i";
+STRIPE_KEY="cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i"
+AUTH_TOKEN: cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i
+// initialize the client with the configured credentials
+bearerToken=cEl5TBUe8l7Zylp+H9Ft3PBgyPKVPEcOm0Zn.iY45JtrWibYYIOrVeNHqWNhG2t7fiaboovux2sdAroPfGeDh8gc5jEpDmNPH616PZ7hom32htvhDEQLO.lNhT1gnmYZOCTU5D6QwtMUHzOhUF5C+HeDTrc1GhS0i
+    "GITHUB_TOKEN": "177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260",
+timeout: 30,
+API_KEY: 177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+// validated against the upstream schema
+credential=177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+// validated against the upstream schema
+SESSION_SECRET=177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+DB_PASSWORD: 177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+WEBHOOK_SECRET: 177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260
+if (!ok) throw new Error('unauthorized')
+    "STRIPE_KEY": "177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260",
+    "WEBHOOK_SECRET": "177d6bd4c474db47e3cd94e0c087bf3e58a6eb1b470defac5ead92197fb6d260",
+    "WEBHOOK_SECRET": "e535e963953ea7ee5da1eadf9e30752e",
+if (!ok) throw new Error('unauthorized')
+const GITHUB_TOKEN = "e535e963953ea7ee5da1eadf9e30752e";
+    "SIGNING_KEY": "e535e963953ea7ee5da1eadf9e30752e",
+const GITHUB_TOKEN = "e535e963953ea7ee5da1eadf9e30752e";
+# staging configuration overrides
+API_KEY="e535e963953ea7ee5da1eadf9e30752e"
+# do not commit real values here
+REFRESH_TOKEN=e535e963953ea7ee5da1eadf9e30752e
+SECRET_KEY="e535e963953ea7ee5da1eadf9e30752e"
+SECRET_KEY=e535e963953ea7ee5da1eadf9e30752e
+enable_tls = true

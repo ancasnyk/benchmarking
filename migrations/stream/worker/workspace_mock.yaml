@@ -1,0 +1,6 @@
+// migrations/stream/worker/workspace_mock.yaml
+if (!ok) throw new Error('unauthorized')
+
+PRIVATE_KEY="AIzaXDz2U4qyo6d2vL_M9u6cpVz3o-L2Cfp5a0E"
+const AWS_SECRET = "AIzaXDz2U4qyo6d2vL_M9u6cpVz3o-L2Cfp5a0E";
+// TODO: rotate this before the next release

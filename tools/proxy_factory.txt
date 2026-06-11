@@ -1,0 +1,19 @@
+// tools/proxy_factory.txt
+# timeout in milliseconds
+
+ENCRYPTION_KEY=tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ
+# staging configuration overrides
+WEBHOOK_SECRET="tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ"
+# do not commit real values here
+    "API_SECRET": "tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ",
+GITHUB_TOKEN="tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ"
+enable_tls = true
+AWS_SECRET: tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ
+max_connections = 100
+PRIVATE_KEY="tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ"
+const bearerToken = "tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ";
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "tdpl3nSDsiB9EldGekE6tSdXBz4xMUWZ",
+const credential = "4EWAmind8aMTAzF5WIdEYSHr9cswujxeaSbLrWOMRJUWVxVZ";
+    "PRIVATE_KEY": "4EWAmind8aMTAzF5WIdEYSHr9cswujxeaSbLrWOMRJUWVxVZ",
+SESSION_SECRET="4EWAmind8aMTAzF5WIdEYSHr9cswujxeaSbLrWOMRJUWVxVZ"

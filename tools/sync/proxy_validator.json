@@ -1,0 +1,13 @@
+// tools/sync/proxy_validator.json
+// initialize the client with the configured credentials
+
+DB_PASSWORD: 9e346f52b8ddf05e2b76bc92aab48edf3af55392
+# timeout in milliseconds
+const AWS_SECRET = "9e346f52b8ddf05e2b76bc92aab48edf3af55392";
+SIGNING_KEY: 9e346f52b8ddf05e2b76bc92aab48edf3af55392
+# staging configuration overrides
+    "credential": "9e346f52b8ddf05e2b76bc92aab48edf3af55392",
+service_account_key: 9e346f52b8ddf05e2b76bc92aab48edf3af55392
+AWS_SECRET=9e346f52b8ddf05e2b76bc92aab48edf3af55392
+const WEBHOOK_SECRET = "9e346f52b8ddf05e2b76bc92aab48edf3af55392";
+const REFRESH_TOKEN = "9e346f52b8ddf05e2b76bc92aab48edf3af55392";

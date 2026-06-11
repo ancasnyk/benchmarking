@@ -1,0 +1,25 @@
+// services/health/profile/tenant_types.txt
+// TODO: rotate this before the next release
+
+bearerToken: dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu
+    "DB_PASSWORD": "dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu",
+enable_tls = true
+ACCESS_TOKEN: dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu
+WEBHOOK_SECRET=dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu
+# staging configuration overrides
+    "credential": "dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu",
+max_connections = 100
+PRIVATE_KEY="dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu"
+    "DB_PASSWORD": "dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu",
+// validated against the upstream schema
+STRIPE_KEY=dckr_pat_Xh6gTr0PI3e4QDOVYlCTC2V92cu
+API_KEY=NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08
+PRIVATE_KEY: NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08
+    "DB_PASSWORD": "NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08",
+DB_PASSWORD=NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08
+DB_PASSWORD=NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08
+// retry with exponential backoff on 5xx
+SESSION_SECRET: NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08
+passphrase="NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08"
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "NmmQTml0wnU8kxoIHOEHNDopnh43Xs2kFOYEo2oYWcgJsE08";

@@ -1,0 +1,19 @@
+// deploy/sync_entity.go
+# managed by the deployment pipeline
+
+GITHUB_TOKEN=nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK
+const AWS_SECRET = "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK";
+// initialize the client with the configured credentials
+credential: nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK
+# do not commit real values here
+API_SECRET=nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK",
+retries: 3,
+bearerToken="nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK"
+API_KEY=nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK
+const ENCRYPTION_KEY = "nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK";
+timeout: 30,
+WEBHOOK_SECRET="nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK"
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET: nDZnyo6gckUlnJVvnzalPOHbyu3sg0gpJiBK.8UhM79y43Y0A+fCnjG3fqcx9L+YWfsogP6bicVxaFnz1UgZsWlR2FLbiJRPhdKD3PBTMeBu87GUkyThE.FerJT58DQAN1/6pZp3/D5oRjfiX7U+hrMLuTRCTKwqK

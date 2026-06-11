@@ -1,0 +1,7 @@
+// lib/secret/integration_util.kt
+# managed by the deployment pipeline
+
+passphrase="AIzaZlmlCLnHnWLFlvqBMjZ73K3LX3H0rptUJNL"
+bearerToken=AIzaZlmlCLnHnWLFlvqBMjZ73K3LX3H0rptUJNL
+API_SECRET=AIzaZlmlCLnHnWLFlvqBMjZ73K3LX3H0rptUJNL
+JWT_SECRET="AIzaZlmlCLnHnWLFlvqBMjZ73K3LX3H0rptUJNL"

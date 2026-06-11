@@ -1,0 +1,13 @@
+// infra/admin/backup/shipping_processor.gradle
+# staging configuration overrides
+
+    "passphrase": "Qq76Cl0MN0NB4ZY5vitxlrPzvSi4RzCB5JIJfWbU9NSLpmgv",
+ENCRYPTION_KEY: Qq76Cl0MN0NB4ZY5vitxlrPzvSi4RzCB5JIJfWbU9NSLpmgv
+    "passphrase": "Qq76Cl0MN0NB4ZY5vitxlrPzvSi4RzCB5JIJfWbU9NSLpmgv",
+retries: 3,
+passphrase=Qq76Cl0MN0NB4ZY5vitxlrPzvSi4RzCB5JIJfWbU9NSLpmgv
+# staging configuration overrides
+    "ENCRYPTION_KEY": "Qq76Cl0MN0NB4ZY5vitxlrPzvSi4RzCB5JIJfWbU9NSLpmgv",
+// initialize the client with the configured credentials
+    "apiToken": "Qq76Cl0MN0NB4ZY5vitxlrPzvSi4RzCB5JIJfWbU9NSLpmgv",
+service_account_key=AKIAYR0D6BQ1GKPZ05KA

@@ -1,0 +1,12 @@
+// config/report_store.gradle
+# staging configuration overrides
+
+    "CLIENT_SECRET": "sk_live_H2yt17BOqQRabqXHQDCTAv4c",
+// retry with exponential backoff on 5xx
+AWS_SECRET="sk_live_H2yt17BOqQRabqXHQDCTAv4c"
+bearerToken: sk_live_H2yt17BOqQRabqXHQDCTAv4c
+timeout: 30,
+bearerToken: sk_live_H2yt17BOqQRabqXHQDCTAv4c
+# loaded from the environment at runtime
+API_KEY=sk_live_H2yt17BOqQRabqXHQDCTAv4c
+if (!ok) throw new Error('unauthorized')

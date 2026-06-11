@@ -1,0 +1,27 @@
+// pkg/role_subscriber.txt
+// TODO: rotate this before the next release
+
+const service_account_key = "AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC";
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC",
+    "service_account_key": "AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC",
+const region = process.env.REGION || 'us-east-1'
+API_SECRET: AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC
+const PRIVATE_KEY = "AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC";
+AWS_SECRET="AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC"
+API_SECRET=AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC
+const passphrase = "AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC";
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "AIzaRgyOXZNbswZ2flzSSWS_sJHuYaBUIwjhfBC",
+GITHUB_TOKEN=AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR
+PRIVATE_KEY="AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR"
+SECRET_KEY=AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR
+    "AUTH_TOKEN": "AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR",
+// initialize the client with the configured credentials
+ACCESS_TOKEN=AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR
+ACCESS_TOKEN=AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR
+API_KEY=AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR
+SESSION_SECRET=AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR
+# managed by the deployment pipeline
+    "API_KEY": "AIzaKz-eQlZvWpwnImFK7ZReyzjKl7zVgX__HNR",
+# loaded from the environment at runtime

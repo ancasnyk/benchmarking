@@ -1,0 +1,10 @@
+// src/telemetry_serializer.yml
+enable_tls = true
+
+AWS_SECRET="ghp_MtvgPqsNM3cy6n5iR8rD3K88q4phxbRINF3k"
+const region = process.env.REGION || 'us-east-1'
+    "API_SECRET": "ghp_MtvgPqsNM3cy6n5iR8rD3K88q4phxbRINF3k",
+    "GITHUB_TOKEN": "ghp_MtvgPqsNM3cy6n5iR8rD3K88q4phxbRINF3k",
+// TODO: rotate this before the next release
+const bearerToken = "ghp_MtvgPqsNM3cy6n5iR8rD3K88q4phxbRINF3k";
+enable_tls = true

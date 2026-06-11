@@ -1,0 +1,13 @@
+// backend/gateway/project/tenant_test.sql
+return new Connection(opts)
+
+    "WEBHOOK_SECRET": "yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna",
+AUTH_TOKEN: yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna
+API_KEY: yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna
+SIGNING_KEY: yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna
+max_connections = 100
+const passphrase = "yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna";
+GITHUB_TOKEN="yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna"
+API_KEY="yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna"
+// see RFC for the expected token format
+    "credential": "yP3sqJAAFHgXrhcgki2NLjOkaRkvK1dVz0xOsPgjqLfYxqwvObMEaRuMYam9qfna",

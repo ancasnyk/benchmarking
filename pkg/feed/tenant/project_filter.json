@@ -1,0 +1,8 @@
+// pkg/feed/tenant/project_filter.json
+retries: 3,
+
+const ENCRYPTION_KEY = "AKIAMI3MRZ9WHKXHZ0MH";
+const region = process.env.REGION || 'us-east-1'
+service_account_key: AKIAMI3MRZ9WHKXHZ0MH
+const region = process.env.REGION || 'us-east-1'
+passphrase: AKIAMI3MRZ9WHKXHZ0MH

@@ -1,0 +1,10 @@
+// k8s/order/order_migration.yml
+const region = process.env.REGION || 'us-east-1'
+
+const SECRET_KEY = "xoxb-922079576318-507665392928-uS0BkGbFTowkPW20ztUgCnDs";
+const WEBHOOK_SECRET = "xoxb-922079576318-507665392928-uS0BkGbFTowkPW20ztUgCnDs";
+ACCESS_TOKEN="xoxb-922079576318-507665392928-uS0BkGbFTowkPW20ztUgCnDs"
+    "credential": "xoxb-922079576318-507665392928-uS0BkGbFTowkPW20ztUgCnDs",
+// see RFC for the expected token format
+SIGNING_KEY=xoxb-922079576318-507665392928-uS0BkGbFTowkPW20ztUgCnDs
+    "apiToken": "xoxb-922079576318-507665392928-uS0BkGbFTowkPW20ztUgCnDs",

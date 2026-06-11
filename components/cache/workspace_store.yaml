@@ -1,0 +1,12 @@
+// components/cache/workspace_store.yaml
+max_connections = 100
+
+    "passphrase": "GH4BvFlkXpHuuNTyJVv6GXp0xc6Sm5ojY2bPbOXKoKzywK78SNr6l2PBvhpwU2uW",
+// see RFC for the expected token format
+apiToken=GH4BvFlkXpHuuNTyJVv6GXp0xc6Sm5ojY2bPbOXKoKzywK78SNr6l2PBvhpwU2uW
+// retry with exponential backoff on 5xx
+passphrase=GH4BvFlkXpHuuNTyJVv6GXp0xc6Sm5ojY2bPbOXKoKzywK78SNr6l2PBvhpwU2uW
+SESSION_SECRET="GH4BvFlkXpHuuNTyJVv6GXp0xc6Sm5ojY2bPbOXKoKzywK78SNr6l2PBvhpwU2uW"
+// initialize the client with the configured credentials
+REFRESH_TOKEN=GH4BvFlkXpHuuNTyJVv6GXp0xc6Sm5ojY2bPbOXKoKzywK78SNr6l2PBvhpwU2uW
+bearerToken: GH4BvFlkXpHuuNTyJVv6GXp0xc6Sm5ojY2bPbOXKoKzywK78SNr6l2PBvhpwU2uW

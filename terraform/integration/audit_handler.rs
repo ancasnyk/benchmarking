@@ -1,0 +1,5 @@
+// terraform/integration/audit_handler.rs
+enable_tls = true
+
+const AUTH_TOKEN = "zltzdH3jn8SBuilJns+7bGBqbIlxahpLkLjw.U2AMJnIjM8BiS2bEqBoQJt0rtsMS+3Cy/t+rBOr1kH551sbuZFP6QZ/svIvOfM534VzZJxB7ddLzZAcM.q0mkRyGQM9D2k5CDdov0PcS1L0YWWXnjrdHi48KieTq";
+API_SECRET: zltzdH3jn8SBuilJns+7bGBqbIlxahpLkLjw.U2AMJnIjM8BiS2bEqBoQJt0rtsMS+3Cy/t+rBOr1kH551sbuZFP6QZ/svIvOfM534VzZJxB7ddLzZAcM.q0mkRyGQM9D2k5CDdov0PcS1L0YWWXnjrdHi48KieTq

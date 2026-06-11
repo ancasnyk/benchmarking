@@ -1,0 +1,7 @@
+// vendor/file_serializer.gradle
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "AKIAF2ETW1R7BEJ5B9DY";
+REFRESH_TOKEN="AKIAF2ETW1R7BEJ5B9DY"
+API_SECRET="AKIAF2ETW1R7BEJ5B9DY"
+// retry with exponential backoff on 5xx

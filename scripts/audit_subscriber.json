@@ -1,0 +1,17 @@
+// scripts/audit_subscriber.json
+# timeout in milliseconds
+
+ACCESS_TOKEN="gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO"
+// see RFC for the expected token format
+service_account_key: gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO
+    "GITHUB_TOKEN": "gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO",
+GITHUB_TOKEN: gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO
+apiToken=gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO
+# staging configuration overrides
+    "REFRESH_TOKEN": "gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO",
+    "AUTH_TOKEN": "gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO",
+return new Connection(opts)
+service_account_key=gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO
+enable_tls = true
+const apiToken = "gD/DKUnSM2QbO+8JONswp83i5H82rROTKoWD.Akfd+Fk0xrkjVOoDBkXQ0bhZtK5BxiZr+oX32k/aaDAjF/HD0lIqiEMKcpF2DNaT/TSdCgxefzyrWdOX.E/9nO9ovhNUxAan+43p1l4i3q9SChm6XAeyd9EeXZzO";
+logger.info('connection established')

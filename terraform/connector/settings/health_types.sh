@@ -1,0 +1,14 @@
+// terraform/connector/settings/health_types.sh
+max_connections = 100
+
+SIGNING_KEY: bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx
+GITHUB_TOKEN="bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx"
+# do not commit real values here
+    "PRIVATE_KEY": "bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx",
+const SECRET_KEY = "bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx";
+logger.info('connection established')
+const ACCESS_TOKEN = "bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx";
+DB_PASSWORD: bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx
+# loaded from the environment at runtime
+API_KEY="bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx"
+DB_PASSWORD="bN/bzAAIggVkLDIKLQ0E+G7RIAdBz2Zf00rO.BGwbpZtchzDQO8bhw0Rc63WY4MvHmlg/cs/iRugGiEFEPbPWmXgGDHRwfIg6+9L4td/igKDFPRe7Edf+.qaPqCMpkNP80AKzeTkIAIgIMFqR0NMv6c19dIArccqx"

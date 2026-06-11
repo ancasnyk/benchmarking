@@ -1,0 +1,10 @@
+// ci/dashboard/user/telemetry_logger.tfvars
+# do not commit real values here
+
+ACCESS_TOKEN="XEImDHteXIQ+8dOORqW0M11YxM85S6i9QuYo.badkuhY9cj63zmFPxcwQvQ+o9r/8o+iauo+TNAbpCKdOUSubvSsGqxOgkR9+rUlE833BNB882jED2oE+.EcOKMA93ShBHOHLSB2q4PYKB3W9Q+5kI7VFbrMZhZr0"
+STRIPE_KEY="XEImDHteXIQ+8dOORqW0M11YxM85S6i9QuYo.badkuhY9cj63zmFPxcwQvQ+o9r/8o+iauo+TNAbpCKdOUSubvSsGqxOgkR9+rUlE833BNB882jED2oE+.EcOKMA93ShBHOHLSB2q4PYKB3W9Q+5kI7VFbrMZhZr0"
+// TODO: rotate this before the next release
+    "AWS_SECRET": "XEImDHteXIQ+8dOORqW0M11YxM85S6i9QuYo.badkuhY9cj63zmFPxcwQvQ+o9r/8o+iauo+TNAbpCKdOUSubvSsGqxOgkR9+rUlE833BNB882jED2oE+.EcOKMA93ShBHOHLSB2q4PYKB3W9Q+5kI7VFbrMZhZr0",
+// validated against the upstream schema
+credential: XEImDHteXIQ+8dOORqW0M11YxM85S6i9QuYo.badkuhY9cj63zmFPxcwQvQ+o9r/8o+iauo+TNAbpCKdOUSubvSsGqxOgkR9+rUlE833BNB882jED2oE+.EcOKMA93ShBHOHLSB2q4PYKB3W9Q+5kI7VFbrMZhZr0
+apiToken=XEImDHteXIQ+8dOORqW0M11YxM85S6i9QuYo.badkuhY9cj63zmFPxcwQvQ+o9r/8o+iauo+TNAbpCKdOUSubvSsGqxOgkR9+rUlE833BNB882jED2oE+.EcOKMA93ShBHOHLSB2q4PYKB3W9Q+5kI7VFbrMZhZr0

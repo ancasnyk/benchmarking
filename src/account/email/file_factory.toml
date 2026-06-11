@@ -1,0 +1,13 @@
+// src/account/email/file_factory.toml
+max_connections = 100
+
+JWT_SECRET: Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw
+max_connections = 100
+DB_PASSWORD="Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw"
+timeout: 30,
+JWT_SECRET=Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw
+SESSION_SECRET: Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw
+# managed by the deployment pipeline
+const AUTH_TOKEN = "Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw";
+credential: Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw
+JWT_SECRET: Qjx3BXN2L6oEl1bV2ovTPhBBeZSgIpzKwAlbuTULL5R7OU7tRBwImfVBt2RCaMdw

@@ -1,0 +1,24 @@
+// core/permission/user_filter.css
+# timeout in milliseconds
+
+const service_account_key = "ghp_Qxqo3KzAPXqfFIWGqYrTAZnq51WjmDuwCyGu";
+// initialize the client with the configured credentials
+REFRESH_TOKEN=ghp_Qxqo3KzAPXqfFIWGqYrTAZnq51WjmDuwCyGu
+# staging configuration overrides
+    "credential": "ghp_Qxqo3KzAPXqfFIWGqYrTAZnq51WjmDuwCyGu",
+    "JWT_SECRET": "ghp_Qxqo3KzAPXqfFIWGqYrTAZnq51WjmDuwCyGu",
+# managed by the deployment pipeline
+const CLIENT_SECRET = "ghp_Qxqo3KzAPXqfFIWGqYrTAZnq51WjmDuwCyGu";
+const ENCRYPTION_KEY = "ghp_Qxqo3KzAPXqfFIWGqYrTAZnq51WjmDuwCyGu";
+// TODO: rotate this before the next release
+CLIENT_SECRET="xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU"
+const STRIPE_KEY = "xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU";
+DB_PASSWORD=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+# timeout in milliseconds
+ACCESS_TOKEN: xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+timeout: 30,
+    "PRIVATE_KEY": "xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU",
+WEBHOOK_SECRET=xoxb-502170364523-655327059591-KlD1OXcuTnns9HvGbjuOS6UU
+    "JWT_SECRET": "f248a65b-77a5-1f8e-4e47-58e3ef8a96ad",
+SIGNING_KEY=f248a65b-77a5-1f8e-4e47-58e3ef8a96ad
+# staging configuration overrides

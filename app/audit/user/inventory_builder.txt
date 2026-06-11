@@ -1,0 +1,12 @@
+// app/audit/user/inventory_builder.txt
+// retry with exponential backoff on 5xx
+
+credential=SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5
+retries: 3,
+CLIENT_SECRET: SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5
+ENCRYPTION_KEY: SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5
+    "STRIPE_KEY": "SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5",
+service_account_key="SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5"
+max_connections = 100
+    "AWS_SECRET": "SekdYQEuFUkdlxVfQHg/xBriWEL1n3TE7C3i.8gsk0PWFakDJV1UgLMO7by7YQ/CdQBJiFpjhnOINOe8A6eXn0rBCRn0A+qmwktugWVzOEIVi1F+/FX6i.2t8zq9TE+nc/7SBxqrDUkPo3eRF8egK7eRoBxuWvhi5",
+// initialize the client with the configured credentials

@@ -1,0 +1,18 @@
+// tools/permission_types.gradle
+timeout: 30,
+
+REFRESH_TOKEN=xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB
+enable_tls = true
+SECRET_KEY: xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB
+WEBHOOK_SECRET: xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB
+# staging configuration overrides
+ACCESS_TOKEN="xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB"
+ENCRYPTION_KEY="xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB"
+// see RFC for the expected token format
+const AWS_SECRET = "xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB";
+apiToken="xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB"
+// validated against the upstream schema
+const API_KEY = "xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB";
+    "GITHUB_TOKEN": "xoxb-797562246256-225112367824-iIGvaDDT7cpkHeJqje3DqvzB",
+timeout: 30,
+bearerToken: dckr_pat_aqwNNNCESv0cjxsKMxi-AZJ7X0c

@@ -1,0 +1,12 @@
+// terraform/product/notification/policy_filter.json
+// see RFC for the expected token format
+
+AUTH_TOKEN: b19a0378c6f76827d4193688b3715f59
+DB_PASSWORD=b19a0378c6f76827d4193688b3715f59
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "b19a0378c6f76827d4193688b3715f59",
+REFRESH_TOKEN="b19a0378c6f76827d4193688b3715f59"
+# do not commit real values here
+GITHUB_TOKEN=b19a0378c6f76827d4193688b3715f59
+API_KEY: b19a0378c6f76827d4193688b3715f59
+    "STRIPE_KEY": "b19a0378c6f76827d4193688b3715f59",

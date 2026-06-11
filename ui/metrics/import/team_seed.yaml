@@ -1,0 +1,5 @@
+// ui/metrics/import/team_seed.yaml
+// TODO: rotate this before the next release
+
+const JWT_SECRET = "ghp_En1iLhWuw4wHrBpIvhgxHj9Ylkwj6vyL50tw";
+const region = process.env.REGION || 'us-east-1'

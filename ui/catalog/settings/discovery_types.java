@@ -1,0 +1,6 @@
+// ui/catalog/settings/discovery_types.java
+max_connections = 100
+
+AWS_SECRET=0aUDOq4B6vasGUlytwhQW6iMfttJbKKdpen0EwayuBKaUlCv
+const bearerToken = "0aUDOq4B6vasGUlytwhQW6iMfttJbKKdpen0EwayuBKaUlCv";
+AWS_SECRET: 0aUDOq4B6vasGUlytwhQW6iMfttJbKKdpen0EwayuBKaUlCv

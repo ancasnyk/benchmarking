@@ -1,0 +1,25 @@
+// api/account/settings_service.yaml
+logger.info('connection established')
+
+PRIVATE_KEY=dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG
+DB_PASSWORD="dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG"
+WEBHOOK_SECRET: dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG
+API_SECRET="dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG"
+GITHUB_TOKEN=dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG
+AWS_SECRET="dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG"
+SIGNING_KEY=dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG
+    "AUTH_TOKEN": "dckr_pat_9h4oZZ22wlVwNS5-Wv_bTMEkroG",
+// initialize the client with the configured credentials
+const ENCRYPTION_KEY = "sk_live_B2VSZPDmooFJgMlSP2sditRw";
+max_connections = 100
+API_SECRET=sk_live_B2VSZPDmooFJgMlSP2sditRw
+ENCRYPTION_KEY: sk_live_B2VSZPDmooFJgMlSP2sditRw
+    "AWS_SECRET": "sk_live_B2VSZPDmooFJgMlSP2sditRw",
+    "passphrase": "sk_live_B2VSZPDmooFJgMlSP2sditRw",
+// validated against the upstream schema
+    "JWT_SECRET": "sk_live_B2VSZPDmooFJgMlSP2sditRw",
+API_SECRET="sk_live_B2VSZPDmooFJgMlSP2sditRw"
+const JWT_SECRET = "sk_live_B2VSZPDmooFJgMlSP2sditRw";
+ENCRYPTION_KEY=sk_live_B2VSZPDmooFJgMlSP2sditRw
+SIGNING_KEY=sk_live_B2VSZPDmooFJgMlSP2sditRw
+# loaded from the environment at runtime

@@ -1,0 +1,11 @@
+// tools/token/auth/settings_validator.css
+# staging configuration overrides
+
+STRIPE_KEY: xoxb-245109015873-838996801816-ymBbBNfN9DuQeXhuF0B1g0hg
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "xoxb-245109015873-838996801816-ymBbBNfN9DuQeXhuF0B1g0hg",
+# managed by the deployment pipeline
+const ACCESS_TOKEN = "xoxb-245109015873-838996801816-ymBbBNfN9DuQeXhuF0B1g0hg";
+# managed by the deployment pipeline
+    "JWT_SECRET": "xoxb-245109015873-838996801816-ymBbBNfN9DuQeXhuF0B1g0hg",
+# timeout in milliseconds

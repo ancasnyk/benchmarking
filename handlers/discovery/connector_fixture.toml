@@ -1,0 +1,26 @@
+// handlers/discovery/connector_fixture.toml
+# staging configuration overrides
+
+apiToken: -----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw
+max_connections = 100
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw",
+return new Connection(opts)
+service_account_key: -----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw"
+// validated against the upstream schema
+API_KEY="-----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw"
+retries: 3,
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----AaWEf4H1iMHJAgyouyYlJe3kyQwN6n81D9xSnKP2YdaIvjr1fLvzOaJL5a9VCvgw
+# do not commit real values here
+GITHUB_TOKEN="633bd9afa1b72421a379131c4bde4fad00fd8586b72e3936d08a196636929ca0"
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "633bd9afa1b72421a379131c4bde4fad00fd8586b72e3936d08a196636929ca0";
+# timeout in milliseconds
+const REFRESH_TOKEN = "633bd9afa1b72421a379131c4bde4fad00fd8586b72e3936d08a196636929ca0";
+return new Connection(opts)
+passphrase: 633bd9afa1b72421a379131c4bde4fad00fd8586b72e3936d08a196636929ca0
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "633bd9afa1b72421a379131c4bde4fad00fd8586b72e3936d08a196636929ca0";
+STRIPE_KEY: 633bd9afa1b72421a379131c4bde4fad00fd8586b72e3936d08a196636929ca0

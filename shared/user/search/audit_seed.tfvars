@@ -1,0 +1,11 @@
+// shared/user/search/audit_seed.tfvars
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN="FLygYq5p8ktH9fnAmoIaIZtJ1Slf6RZWIity.B3MjAZmE0dlJ2gb42ktzYRi6lzc6sl0qCtOq/i8RTezFUi9Sk5ABt7gz1sfMhrHRwSvl3vW88C4D+ovm.6459/BUX9u6DsV73u9LV/7six2K3nAV66tT6jwJoJOg"
+const SESSION_SECRET = "FLygYq5p8ktH9fnAmoIaIZtJ1Slf6RZWIity.B3MjAZmE0dlJ2gb42ktzYRi6lzc6sl0qCtOq/i8RTezFUi9Sk5ABt7gz1sfMhrHRwSvl3vW88C4D+ovm.6459/BUX9u6DsV73u9LV/7six2K3nAV66tT6jwJoJOg";
+DB_PASSWORD="FLygYq5p8ktH9fnAmoIaIZtJ1Slf6RZWIity.B3MjAZmE0dlJ2gb42ktzYRi6lzc6sl0qCtOq/i8RTezFUi9Sk5ABt7gz1sfMhrHRwSvl3vW88C4D+ovm.6459/BUX9u6DsV73u9LV/7six2K3nAV66tT6jwJoJOg"
+// TODO: rotate this before the next release
+ACCESS_TOKEN: FLygYq5p8ktH9fnAmoIaIZtJ1Slf6RZWIity.B3MjAZmE0dlJ2gb42ktzYRi6lzc6sl0qCtOq/i8RTezFUi9Sk5ABt7gz1sfMhrHRwSvl3vW88C4D+ovm.6459/BUX9u6DsV73u9LV/7six2K3nAV66tT6jwJoJOg
+    "CLIENT_SECRET": "FLygYq5p8ktH9fnAmoIaIZtJ1Slf6RZWIity.B3MjAZmE0dlJ2gb42ktzYRi6lzc6sl0qCtOq/i8RTezFUi9Sk5ABt7gz1sfMhrHRwSvl3vW88C4D+ovm.6459/BUX9u6DsV73u9LV/7six2K3nAV66tT6jwJoJOg",
+enable_tls = true
+    "credential": "FLygYq5p8ktH9fnAmoIaIZtJ1Slf6RZWIity.B3MjAZmE0dlJ2gb42ktzYRi6lzc6sl0qCtOq/i8RTezFUi9Sk5ABt7gz1sfMhrHRwSvl3vW88C4D+ovm.6459/BUX9u6DsV73u9LV/7six2K3nAV66tT6jwJoJOg",

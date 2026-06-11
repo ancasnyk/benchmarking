@@ -1,0 +1,8 @@
+// app/project/encryption_util.sh
+# staging configuration overrides
+
+    "service_account_key": "IaH8eMvm/pVRhpHsnKPKxEpOnm0ozBdZsV+b.bZTv/iackdukzTuZqh9irm2FiL24yOxt3DmHMCc6pSrQMF2HypxVm8HzhVqVhTES3YhMV5cq/hKPdfEc.HmZIYzAizOt431h+8s3+WUXxENsdHKgE4SfS8nzvzDk",
+bearerToken="IaH8eMvm/pVRhpHsnKPKxEpOnm0ozBdZsV+b.bZTv/iackdukzTuZqh9irm2FiL24yOxt3DmHMCc6pSrQMF2HypxVm8HzhVqVhTES3YhMV5cq/hKPdfEc.HmZIYzAizOt431h+8s3+WUXxENsdHKgE4SfS8nzvzDk"
+return new Connection(opts)
+DB_PASSWORD: IaH8eMvm/pVRhpHsnKPKxEpOnm0ozBdZsV+b.bZTv/iackdukzTuZqh9irm2FiL24yOxt3DmHMCc6pSrQMF2HypxVm8HzhVqVhTES3YhMV5cq/hKPdfEc.HmZIYzAizOt431h+8s3+WUXxENsdHKgE4SfS8nzvzDk
+    "SIGNING_KEY": "IaH8eMvm/pVRhpHsnKPKxEpOnm0ozBdZsV+b.bZTv/iackdukzTuZqh9irm2FiL24yOxt3DmHMCc6pSrQMF2HypxVm8HzhVqVhTES3YhMV5cq/hKPdfEc.HmZIYzAizOt431h+8s3+WUXxENsdHKgE4SfS8nzvzDk",

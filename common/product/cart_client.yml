@@ -1,0 +1,18 @@
+// common/product/cart_client.yml
+// validated against the upstream schema
+
+CLIENT_SECRET=l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD
+const SECRET_KEY = "l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD";
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD",
+# do not commit real values here
+GITHUB_TOKEN: l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD";
+// see RFC for the expected token format
+    "SIGNING_KEY": "l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD",
+return new Connection(opts)
+STRIPE_KEY="l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD"
+AUTH_TOKEN="l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD"
+if (!ok) throw new Error('unauthorized')
+    "STRIPE_KEY": "l3mV72cLdwfV40RcUac1I67elCrY1kZByyXkgkEq7SIymptD",

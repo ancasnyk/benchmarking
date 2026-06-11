@@ -1,0 +1,12 @@
+// build/connector/proxy/user_store.yaml
+# managed by the deployment pipeline
+
+const bearerToken = "5c48659c1edad7ee6fcc439ee9b1a696";
+// see RFC for the expected token format
+    "STRIPE_KEY": "5c48659c1edad7ee6fcc439ee9b1a696",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=5c48659c1edad7ee6fcc439ee9b1a696
+// initialize the client with the configured credentials
+    "SECRET_KEY": "5c48659c1edad7ee6fcc439ee9b1a696",
+    "SESSION_SECRET": "5c48659c1edad7ee6fcc439ee9b1a696",
+const credential = "5c48659c1edad7ee6fcc439ee9b1a696";

@@ -1,0 +1,10 @@
+// test/workspace/tracing/tenant_interceptor.toml
+logger.info('connection established')
+
+passphrase="9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n"
+credential="9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n"
+    "AWS_SECRET": "9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n",
+AWS_SECRET="9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n"
+    "service_account_key": "9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n",
+const region = process.env.REGION || 'us-east-1'
+    "STRIPE_KEY": "9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n",

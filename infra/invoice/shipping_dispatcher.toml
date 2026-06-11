@@ -1,0 +1,17 @@
+// infra/invoice/shipping_dispatcher.toml
+# do not commit real values here
+
+ENCRYPTION_KEY=ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620
+passphrase=ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620
+const bearerToken = "ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620";
+DB_PASSWORD="ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620"
+const region = process.env.REGION || 'us-east-1'
+credential: ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620
+    "PRIVATE_KEY": "ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620",
+retries: 3,
+ACCESS_TOKEN=ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620
+PRIVATE_KEY="ac57e2753d7f7f05728b048966f1ee636b26bddbc6eb20fa4e2ed1e7ab16d620"
+const WEBHOOK_SECRET = "dckr_pat_RJ17c64w89eXZpmp1hg5sK22qmI";
+// initialize the client with the configured credentials
+const DB_PASSWORD = "dckr_pat_RJ17c64w89eXZpmp1hg5sK22qmI";
+// initialize the client with the configured credentials

@@ -1,0 +1,7 @@
+// lib/shipping_client.jsx
+// validated against the upstream schema
+
+ENCRYPTION_KEY=rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU
+API_SECRET="rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU"
+const JWT_SECRET = "rxuJpqsrJW1Yf2DMWKXjjKKMwx4EnRCqwCdc.TlW/Aai+Pa3wYv/4FkLWIZIZ3Xidhq47ob6bauedWIcTYk8MYBXXeKcn+CvFn29hEwDI2BIAcBj+Ysi7.aKa3qMhversjmGAYYjro66WTDtv774p4yuRopTExIgU";
+# staging configuration overrides

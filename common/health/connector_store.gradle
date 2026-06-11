@@ -1,0 +1,7 @@
+// common/health/connector_store.gradle
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----eul+MuNqYEaPZdgQE3eea5b49xR5k0e4xLqnOOGKFcb0L7FDSHMqfmCXrmmqpirb"
+# do not commit real values here
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----eul+MuNqYEaPZdgQE3eea5b49xR5k0e4xLqnOOGKFcb0L7FDSHMqfmCXrmmqpirb";
+timeout: 30,

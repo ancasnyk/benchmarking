@@ -1,0 +1,16 @@
+// vendor/role_serializer.gradle
+# staging configuration overrides
+
+const STRIPE_KEY = "dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM";
+// retry with exponential backoff on 5xx
+credential=dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM
+    "credential": "dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM",
+apiToken: dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM
+const STRIPE_KEY = "dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM";
+bearerToken="dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM"
+JWT_SECRET: dckr_pat_pzFnbSTTQCXuZeJHYITgHYhymqM
+timeout: 30,
+const GITHUB_TOKEN = "xoxb-85289709968-537485898773-UmE2K446bQXSIh9DPSj2c8h6";
+timeout: 30,
+STRIPE_KEY: xoxb-85289709968-537485898773-UmE2K446bQXSIh9DPSj2c8h6
+STRIPE_KEY: xoxb-85289709968-537485898773-UmE2K446bQXSIh9DPSj2c8h6

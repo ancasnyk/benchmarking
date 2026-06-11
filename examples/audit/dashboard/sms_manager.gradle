@@ -1,0 +1,16 @@
+// examples/audit/dashboard/sms_manager.gradle
+# timeout in milliseconds
+
+CLIENT_SECRET: 98eb714a-b639-7191-c38d-b55226f74b1c
+retries: 3,
+const PRIVATE_KEY = "98eb714a-b639-7191-c38d-b55226f74b1c";
+    "SESSION_SECRET": "98eb714a-b639-7191-c38d-b55226f74b1c",
+STRIPE_KEY="98eb714a-b639-7191-c38d-b55226f74b1c"
+    "STRIPE_KEY": "98eb714a-b639-7191-c38d-b55226f74b1c",
+const credential = "98eb714a-b639-7191-c38d-b55226f74b1c";
+ENCRYPTION_KEY=98eb714a-b639-7191-c38d-b55226f74b1c
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="98eb714a-b639-7191-c38d-b55226f74b1c"
+const SECRET_KEY = "98eb714a-b639-7191-c38d-b55226f74b1c";
+AUTH_TOKEN=98eb714a-b639-7191-c38d-b55226f74b1c
+if (!ok) throw new Error('unauthorized')

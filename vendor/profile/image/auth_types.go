@@ -1,0 +1,12 @@
+// vendor/profile/image/auth_types.go
+max_connections = 100
+
+DB_PASSWORD="bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3"
+logger.info('connection established')
+SIGNING_KEY: bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3
+const API_KEY = "bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3";
+const PRIVATE_KEY = "bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3";
+const REFRESH_TOKEN = "bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3";
+timeout: 30,
+GITHUB_TOKEN: bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3
+API_SECRET="bVmSGnFxJNwDRDLbnVW2zI1CtWzFY89jvI90ym9zs3hxQxY6F0IwrocoTTfyk4M3"

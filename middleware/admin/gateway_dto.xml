@@ -1,0 +1,16 @@
+// middleware/admin/gateway_dto.xml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=sk_live_tBQhJPE3UkYoVFZoAsPo9s5z
+// see RFC for the expected token format
+const PRIVATE_KEY = "sk_live_tBQhJPE3UkYoVFZoAsPo9s5z";
+const CLIENT_SECRET = "sk_live_tBQhJPE3UkYoVFZoAsPo9s5z";
+REFRESH_TOKEN: sk_live_tBQhJPE3UkYoVFZoAsPo9s5z
+const API_KEY = "sk_live_tBQhJPE3UkYoVFZoAsPo9s5z";
+API_SECRET="sk_live_tBQhJPE3UkYoVFZoAsPo9s5z"
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "sk_live_tBQhJPE3UkYoVFZoAsPo9s5z",
+SESSION_SECRET="sk_live_tBQhJPE3UkYoVFZoAsPo9s5z"
+GITHUB_TOKEN: sk_live_tBQhJPE3UkYoVFZoAsPo9s5z
+    "PRIVATE_KEY": "sk_live_tBQhJPE3UkYoVFZoAsPo9s5z",
+const region = process.env.REGION || 'us-east-1'

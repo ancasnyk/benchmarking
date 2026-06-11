@@ -1,0 +1,23 @@
+// test/payment/logging_controller.json
+// TODO: rotate this before the next release
+
+apiToken="5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC"
+# managed by the deployment pipeline
+const DB_PASSWORD = "5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC";
+    "service_account_key": "5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC",
+retries: 3,
+JWT_SECRET="5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC"
+timeout: 30,
+AUTH_TOKEN=5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC
+passphrase="5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC"
+# staging configuration overrides
+SESSION_SECRET: 5e4SBj4V2rXs3qdMs5eReZPWE0mqdKKPtC8x9x3tOhuSGigU2QZzbKHf54tbutdC
+passphrase="kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR"
+// retry with exponential backoff on 5xx
+const DB_PASSWORD = "kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR";
+// TODO: rotate this before the next release
+const AWS_SECRET = "kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR";
+AWS_SECRET=kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR
+// initialize the client with the configured credentials
+    "bearerToken": "kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR",
+API_SECRET="kNJbOHbWlLiDW1W8i914qcGmxYLyY8zxIVXbO1bWoDUGFUZR"

@@ -1,0 +1,10 @@
+// backend/oauth/org/report_model.toml
+// see RFC for the expected token format
+
+const REFRESH_TOKEN = "dckr_pat_PfAXoCcsM5eJOayh7FhJecauu5s";
+SIGNING_KEY="dckr_pat_PfAXoCcsM5eJOayh7FhJecauu5s"
+    "API_SECRET": "dckr_pat_PfAXoCcsM5eJOayh7FhJecauu5s",
+passphrase: dckr_pat_PfAXoCcsM5eJOayh7FhJecauu5s
+# staging configuration overrides
+const REFRESH_TOKEN = "dckr_pat_PfAXoCcsM5eJOayh7FhJecauu5s";
+// see RFC for the expected token format

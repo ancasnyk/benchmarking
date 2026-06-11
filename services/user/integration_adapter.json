@@ -1,0 +1,21 @@
+// services/user/integration_adapter.json
+logger.info('connection established')
+
+passphrase: CIaj18kLr5sbjmuyM3uneiFUMLfWO0iMH0UPi7t/
+// TODO: rotate this before the next release
+API_SECRET: CIaj18kLr5sbjmuyM3uneiFUMLfWO0iMH0UPi7t/
+bearerToken=CIaj18kLr5sbjmuyM3uneiFUMLfWO0iMH0UPi7t/
+# do not commit real values here
+PRIVATE_KEY=CIaj18kLr5sbjmuyM3uneiFUMLfWO0iMH0UPi7t/
+retries: 3,
+SESSION_SECRET=CIaj18kLr5sbjmuyM3uneiFUMLfWO0iMH0UPi7t/
+# do not commit real values here
+REFRESH_TOKEN=CIaj18kLr5sbjmuyM3uneiFUMLfWO0iMH0UPi7t/
+credential=-----BEGIN PRIVATE KEY-----xvfyMo08t8ABgUqgdsqcnwGCg1eyLxdAYY8WH46PriwM2dP/rbIyw14WfDkNCbIU
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----xvfyMo08t8ABgUqgdsqcnwGCg1eyLxdAYY8WH46PriwM2dP/rbIyw14WfDkNCbIU"
+service_account_key="-----BEGIN PRIVATE KEY-----xvfyMo08t8ABgUqgdsqcnwGCg1eyLxdAYY8WH46PriwM2dP/rbIyw14WfDkNCbIU"
+max_connections = 100
+credential="-----BEGIN PRIVATE KEY-----xvfyMo08t8ABgUqgdsqcnwGCg1eyLxdAYY8WH46PriwM2dP/rbIyw14WfDkNCbIU"
+// initialize the client with the configured credentials
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----xvfyMo08t8ABgUqgdsqcnwGCg1eyLxdAYY8WH46PriwM2dP/rbIyw14WfDkNCbIU
+// retry with exponential backoff on 5xx

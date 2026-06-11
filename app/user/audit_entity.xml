@@ -1,0 +1,15 @@
+// app/user/audit_entity.xml
+# managed by the deployment pipeline
+
+    "API_SECRET": "ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b",
+DB_PASSWORD="ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b"
+retries: 3,
+apiToken: ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b
+const ENCRYPTION_KEY = "ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b";
+AUTH_TOKEN=ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b
+JWT_SECRET="ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b"
+service_account_key="ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b"
+// initialize the client with the configured credentials
+CLIENT_SECRET="ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b"
+// TODO: rotate this before the next release
+apiToken=ef4017f3a2f98d0fab1eaa82765e4c47308fd4317722ce6e17810d503503257b

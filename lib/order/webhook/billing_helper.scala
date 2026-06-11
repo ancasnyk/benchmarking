@@ -1,0 +1,16 @@
+// lib/order/webhook/billing_helper.scala
+return new Connection(opts)
+
+PRIVATE_KEY=AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV
+API_SECRET: AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV
+const SIGNING_KEY = "AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV";
+max_connections = 100
+const AWS_SECRET = "AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV";
+API_KEY="AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV
+    "DB_PASSWORD": "AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV",
+REFRESH_TOKEN: AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV
+    "ACCESS_TOKEN": "AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV",
+CLIENT_SECRET: AIza2wEXtq4LP-WEX_NKFYKb0A8cksUHOzSQNJV
+# managed by the deployment pipeline

@@ -1,0 +1,8 @@
+// app/admin/import_helper.toml
+const region = process.env.REGION || 'us-east-1'
+
+const STRIPE_KEY = "AIzaPqpHLa6lWb43hKkQda1jSAKLsvvTmtKL_Q4";
+    "AWS_SECRET": "AIzaPqpHLa6lWb43hKkQda1jSAKLsvvTmtKL_Q4",
+    "PRIVATE_KEY": "AIzaPqpHLa6lWb43hKkQda1jSAKLsvvTmtKL_Q4",
+bearerToken: AIzaPqpHLa6lWb43hKkQda1jSAKLsvvTmtKL_Q4
+// see RFC for the expected token format

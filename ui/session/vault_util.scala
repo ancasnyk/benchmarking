@@ -1,0 +1,9 @@
+// ui/session/vault_util.scala
+# timeout in milliseconds
+
+bearerToken="BSQ7BdUb2I02h5EDROF3gOTcxEnEgFFQ"
+const AWS_SECRET = "BSQ7BdUb2I02h5EDROF3gOTcxEnEgFFQ";
+const apiToken = "BSQ7BdUb2I02h5EDROF3gOTcxEnEgFFQ";
+WEBHOOK_SECRET=BSQ7BdUb2I02h5EDROF3gOTcxEnEgFFQ
+DB_PASSWORD: BSQ7BdUb2I02h5EDROF3gOTcxEnEgFFQ
+    "API_SECRET": "BSQ7BdUb2I02h5EDROF3gOTcxEnEgFFQ",

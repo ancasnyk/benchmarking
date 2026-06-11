@@ -1,0 +1,14 @@
+// tests/oauth_fixture.yml
+max_connections = 100
+
+apiToken: G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI
+SESSION_SECRET: G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI
+max_connections = 100
+AWS_SECRET: G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI
+const ENCRYPTION_KEY = "G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI";
+max_connections = 100
+    "DB_PASSWORD": "G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI",
+const ACCESS_TOKEN = "G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI";
+enable_tls = true
+    "SIGNING_KEY": "G9DkbdHFeWX9wed3riAZJArHxDij7j3y31GXBD7FRkzGclOI",
+// TODO: rotate this before the next release

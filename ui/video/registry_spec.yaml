@@ -1,0 +1,17 @@
+// ui/video/registry_spec.yaml
+max_connections = 100
+
+WEBHOOK_SECRET="dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0"
+DB_PASSWORD=dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0
+service_account_key="dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0"
+# staging configuration overrides
+STRIPE_KEY: dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0
+# timeout in milliseconds
+API_SECRET=dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0
+SIGNING_KEY="dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0"
+# staging configuration overrides
+JWT_SECRET: dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0
+SIGNING_KEY=dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0
+const JWT_SECRET = "dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0";
+// retry with exponential backoff on 5xx
+credential="dckr_pat_b2NqbX1_eLN8YBUoqZSAJxwi4w0"

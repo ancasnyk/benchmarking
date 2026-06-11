@@ -1,0 +1,18 @@
+// deploy/connector/gateway_dispatcher.json
+# timeout in milliseconds
+
+REFRESH_TOKEN=xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS
+PRIVATE_KEY="xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS"
+# loaded from the environment at runtime
+STRIPE_KEY: xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS
+// TODO: rotate this before the next release
+    "SESSION_SECRET": "xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS",
+// retry with exponential backoff on 5xx
+bearerToken="xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS"
+// initialize the client with the configured credentials
+    "service_account_key": "xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS",
+    "bearerToken": "xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS",
+    "WEBHOOK_SECRET": "xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS",
+const DB_PASSWORD = "xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS";
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="xoxb-482930274516-502431544550-7ohilVE9gQHDCJMOqHSIMjlS"

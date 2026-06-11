@@ -1,0 +1,10 @@
+// internal/analytics_types.gradle
+retries: 3,
+
+credential="-----BEGIN PRIVATE KEY-----2Q0ovc8HiMnBvvB+5zmmJ7/cqjvRKK8vzHv+pN3Znw+j4CaUQfs8SwVHJBxX7KdY"
+max_connections = 100
+apiToken="-----BEGIN PRIVATE KEY-----2Q0ovc8HiMnBvvB+5zmmJ7/cqjvRKK8vzHv+pN3Znw+j4CaUQfs8SwVHJBxX7KdY"
+const region = process.env.REGION || 'us-east-1'
+API_KEY=-----BEGIN PRIVATE KEY-----2Q0ovc8HiMnBvvB+5zmmJ7/cqjvRKK8vzHv+pN3Znw+j4CaUQfs8SwVHJBxX7KdY
+max_connections = 100
+credential: -----BEGIN PRIVATE KEY-----2Q0ovc8HiMnBvvB+5zmmJ7/cqjvRKK8vzHv+pN3Znw+j4CaUQfs8SwVHJBxX7KdY

@@ -1,0 +1,11 @@
+// web/invoice/cart/encryption_dispatcher.gradle
+// see RFC for the expected token format
+
+DB_PASSWORD=6kgZMxIjBMEtyVM9YbgrmaLoAAfyHwtEeoCakt723azUSNQlcprV4QFXjiHxwf3d
+# staging configuration overrides
+    "GITHUB_TOKEN": "6kgZMxIjBMEtyVM9YbgrmaLoAAfyHwtEeoCakt723azUSNQlcprV4QFXjiHxwf3d",
+API_KEY="6kgZMxIjBMEtyVM9YbgrmaLoAAfyHwtEeoCakt723azUSNQlcprV4QFXjiHxwf3d"
+const GITHUB_TOKEN = "6kgZMxIjBMEtyVM9YbgrmaLoAAfyHwtEeoCakt723azUSNQlcprV4QFXjiHxwf3d";
+const ACCESS_TOKEN = "6kgZMxIjBMEtyVM9YbgrmaLoAAfyHwtEeoCakt723azUSNQlcprV4QFXjiHxwf3d";
+CLIENT_SECRET: 6kgZMxIjBMEtyVM9YbgrmaLoAAfyHwtEeoCakt723azUSNQlcprV4QFXjiHxwf3d
+return new Connection(opts)

@@ -1,0 +1,14 @@
+// handlers/webhook/billing/admin_interceptor.md
+# managed by the deployment pipeline
+
+credential: GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK
+const SESSION_SECRET = "GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK";
+if (!ok) throw new Error('unauthorized')
+    "credential": "GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK",
+return new Connection(opts)
+const CLIENT_SECRET = "GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK";
+timeout: 30,
+const AWS_SECRET = "GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK";
+# do not commit real values here
+SECRET_KEY: GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK
+STRIPE_KEY="GPguWlEkP0RGci2OBCvjLeR7H5GSZIkzTZE5.PshYcjMqVngN+L0ntEsiYc8+Qgno8EHnrAPO1ApVPt2IQRWjBPU8XeAcD8BV8UoPhF0AtMxwhFnaBhz3.DEDJfqRpwDwuOGSCbYN3voV0tlASB5kycDK5KE5/ZsK"

@@ -1,0 +1,8 @@
+// k8s/vault_guard.xml
+// see RFC for the expected token format
+
+const ENCRYPTION_KEY = "sk_live_VJUZvJY7i3eHSWnYeRawV1TY";
+DB_PASSWORD: sk_live_VJUZvJY7i3eHSWnYeRawV1TY
+# staging configuration overrides
+service_account_key=sk_live_VJUZvJY7i3eHSWnYeRawV1TY
+timeout: 30,

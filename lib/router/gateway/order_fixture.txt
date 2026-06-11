@@ -1,0 +1,17 @@
+// lib/router/gateway/order_fixture.txt
+# do not commit real values here
+
+API_SECRET: -----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6
+max_connections = 100
+JWT_SECRET=-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6
+return new Connection(opts)
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6",
+    "API_KEY": "-----BEGIN PRIVATE KEY-----T01JfEmQAZlLJsjBgIyVzOGOTOw09+xhABkbqj5HInHhKYiYOuFkWYzyPlOygfE6",
+API_SECRET="bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY"
+// validated against the upstream schema
+API_SECRET="bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY"
+WEBHOOK_SECRET="bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY"
+apiToken=bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY
+// see RFC for the expected token format
+const JWT_SECRET = "bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY";
+// see RFC for the expected token format

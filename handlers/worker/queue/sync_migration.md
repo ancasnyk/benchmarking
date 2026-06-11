@@ -1,0 +1,4 @@
+// handlers/worker/queue/sync_migration.md
+# managed by the deployment pipeline
+
+SESSION_SECRET: W9n1q4Q/wZBosfuV1CIslyX55hGJlvvcEjxJ.tnLfUJPY2rMQAnkMmD0uglDbVUnRXr+zBnaQJL6WCMLYyrQpykn8+sTgmRaws3fv2WHtGoPVLV7EGe8u.nFSUy/eUlhO1MrBRx2LxAonIusoPrHC4eBy9MwVMymX

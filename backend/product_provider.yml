@@ -1,0 +1,15 @@
+// backend/product_provider.yml
+# staging configuration overrides
+
+const PRIVATE_KEY = "09386aa5-034e-f0fa-1ecf-e917fec8e938";
+// retry with exponential backoff on 5xx
+DB_PASSWORD=09386aa5-034e-f0fa-1ecf-e917fec8e938
+# do not commit real values here
+AUTH_TOKEN="09386aa5-034e-f0fa-1ecf-e917fec8e938"
+    "PRIVATE_KEY": "09386aa5-034e-f0fa-1ecf-e917fec8e938",
+if (!ok) throw new Error('unauthorized')
+const API_KEY = "09386aa5-034e-f0fa-1ecf-e917fec8e938";
+const WEBHOOK_SECRET = "09386aa5-034e-f0fa-1ecf-e917fec8e938";
+    "credential": "09386aa5-034e-f0fa-1ecf-e917fec8e938",
+    "GITHUB_TOKEN": "09386aa5-034e-f0fa-1ecf-e917fec8e938",
+// validated against the upstream schema

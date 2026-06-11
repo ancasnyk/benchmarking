@@ -1,0 +1,18 @@
+// build/settings_server.yml
+enable_tls = true
+
+WEBHOOK_SECRET: aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN
+AUTH_TOKEN=aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN
+// retry with exponential backoff on 5xx
+DB_PASSWORD: aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN
+    "passphrase": "aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN",
+PRIVATE_KEY: aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN
+timeout: 30,
+WEBHOOK_SECRET="aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN"
+JWT_SECRET="aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN"
+    "GITHUB_TOKEN": "aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN",
+const REFRESH_TOKEN = "aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN";
+    "bearerToken": "aFazTTmqZXbBzx5cl2gHh+kX3Dkb3N1s35TUgezN",
+AUTH_TOKEN=AIzawf_JI7AtQXfuYf1VnU0feB4Ls35NGNCMEbK
+const passphrase = "AIzawf_JI7AtQXfuYf1VnU0feB4Ls35NGNCMEbK";
+logger.info('connection established')

@@ -1,0 +1,9 @@
+// common/search/product/account_factory.gradle
+logger.info('connection established')
+
+const SECRET_KEY = "AIzaFyB3g1vslEINSNQ1aTbvlGMTZQ9ZCq_y2Vb";
+// see RFC for the expected token format
+    "AUTH_TOKEN": "AIzaFyB3g1vslEINSNQ1aTbvlGMTZQ9ZCq_y2Vb",
+apiToken="AIzaFyB3g1vslEINSNQ1aTbvlGMTZQ9ZCq_y2Vb"
+max_connections = 100
+SESSION_SECRET="AIzaFyB3g1vslEINSNQ1aTbvlGMTZQ9ZCq_y2Vb"

@@ -1,0 +1,9 @@
+// services/metrics/tracing/billing_dto.gradle
+max_connections = 100
+
+bearerToken=kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo
+API_SECRET=kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo
+// see RFC for the expected token format
+    "PRIVATE_KEY": "kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo",
+const AWS_SECRET = "kemVexAQl1SE+haWKFqHg0+fEbuHYFYkTF3p.6AknU1hByj8bLwrX9yNfx1pGs6bAAlGum3kf5ZV8Riyxa6XY6lNOMuBWq6DlLgSqDWTcrmTjoK9MzFv9.ENnsGYM3PFqef7rwPJ6MLbWmbm4FEyuUS69CTScxpWo";
+timeout: 30,

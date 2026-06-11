@@ -1,0 +1,12 @@
+// core/notification/stream_scheduler.yaml
+# staging configuration overrides
+
+const AUTH_TOKEN = "AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ";
+    "SESSION_SECRET": "AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ",
+enable_tls = true
+ACCESS_TOKEN=AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ
+CLIENT_SECRET: AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ
+DB_PASSWORD: AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ
+WEBHOOK_SECRET="AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ"
+credential="AIzaWaoZVOl9YzHz1ZWBWof5nWDvEnzn4jHe9CZ"
+return new Connection(opts)

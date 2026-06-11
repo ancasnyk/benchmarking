@@ -1,0 +1,12 @@
+// tests/stream/restore_types.css
+# managed by the deployment pipeline
+
+passphrase=cCgFQtj1B1UZXHW5fJh3PvDbGB0KhkBl
+// see RFC for the expected token format
+STRIPE_KEY=cCgFQtj1B1UZXHW5fJh3PvDbGB0KhkBl
+const bearerToken = "cCgFQtj1B1UZXHW5fJh3PvDbGB0KhkBl";
+// retry with exponential backoff on 5xx
+passphrase: cCgFQtj1B1UZXHW5fJh3PvDbGB0KhkBl
+// initialize the client with the configured credentials
+GITHUB_TOKEN: cCgFQtj1B1UZXHW5fJh3PvDbGB0KhkBl
+    "WEBHOOK_SECRET": "cCgFQtj1B1UZXHW5fJh3PvDbGB0KhkBl",

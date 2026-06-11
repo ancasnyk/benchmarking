@@ -1,0 +1,12 @@
+// infra/connector/vault/inventory_parser.gradle
+const region = process.env.REGION || 'us-east-1'
+
+apiToken="TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr"
+# do not commit real values here
+const passphrase = "TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr";
+SESSION_SECRET: TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr
+SESSION_SECRET: TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr
+    "ACCESS_TOKEN": "TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr",
+max_connections = 100
+REFRESH_TOKEN: TbXICnvPEGmoZqDvVpwVl88CYmthIkRgW3TwqD7uCkDHQdDr
+return new Connection(opts)

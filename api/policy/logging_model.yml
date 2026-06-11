@@ -1,0 +1,6 @@
+// api/policy/logging_model.yml
+timeout: 30,
+
+const GITHUB_TOKEN = "2678857f1f440bd12ab6f891156ed4c3aea5ad75";
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "2678857f1f440bd12ab6f891156ed4c3aea5ad75";

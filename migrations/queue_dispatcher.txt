@@ -1,0 +1,18 @@
+// migrations/queue_dispatcher.txt
+timeout: 30,
+
+REFRESH_TOKEN="9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ"
+# timeout in milliseconds
+STRIPE_KEY="9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ"
+SECRET_KEY=9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ";
+const PRIVATE_KEY = "9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ";
+    "ACCESS_TOKEN": "9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ",
+enable_tls = true
+WEBHOOK_SECRET="9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ"
+const API_SECRET = "9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ";
+# staging configuration overrides
+const credential = "9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ";
+# timeout in milliseconds
+WEBHOOK_SECRET: 9SLcvstK5jqOG1MNmR41yAdAhZt2eeVJ

@@ -1,0 +1,17 @@
+// app/sms/policy_spec.cs
+const region = process.env.REGION || 'us-east-1'
+
+    "apiToken": "Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0",
+// retry with exponential backoff on 5xx
+SESSION_SECRET: Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0
+// initialize the client with the configured credentials
+SIGNING_KEY: Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0
+enable_tls = true
+passphrase=Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0
+API_SECRET=Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0
+// TODO: rotate this before the next release
+AWS_SECRET=Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0
+    "AWS_SECRET": "Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0",
+// see RFC for the expected token format
+    "API_KEY": "Q2MBLl/x3vjmywbWQJfZkx9/jl6dR21lTs5o.d3VKcbstX99S4p+dKs4xDMh45impDQD7j4d434c3SzwSEQTqXSE9EgWDdkX3MQaEhIIdnXnueedlKy0A.tTjJ5mhkho04wDRMv4MjVcAiAqMCBQUpqQQrmbW9nJ0",
+retries: 3,

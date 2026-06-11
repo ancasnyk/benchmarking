@@ -1,0 +1,6 @@
+// api/order_scheduler.jsx
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: xoxb-596930824833-355577964234-PQ4LsoH61aUBgFcEMSavyQsd
+API_KEY="xoxb-596930824833-355577964234-PQ4LsoH61aUBgFcEMSavyQsd"
+DB_PASSWORD="xoxb-596930824833-355577964234-PQ4LsoH61aUBgFcEMSavyQsd"

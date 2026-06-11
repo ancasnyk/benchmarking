@@ -1,0 +1,19 @@
+// shared/import/image/catalog_fixture.gradle
+# timeout in milliseconds
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q";
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q"
+# staging configuration overrides
+JWT_SECRET=-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q
+ACCESS_TOKEN=-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q
+    "credential": "-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q",
+timeout: 30,
+credential: -----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q
+# do not commit real values here
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q",
+// retry with exponential backoff on 5xx
+apiToken="-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q"
+timeout: 30,
+const apiToken = "-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q";
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----6fYBAYXYcgMDqe4iEUDc/fRH6PhFAgQqqjYdJFoWaOxhljWV7IGGZzHp1A/JAk3q
+const region = process.env.REGION || 'us-east-1'

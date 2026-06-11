@@ -1,0 +1,9 @@
+// ci/proxy/encryption/media_migration.yml
+# loaded from the environment at runtime
+
+const JWT_SECRET = "AKIALTM8O62QHMGLN09H";
+STRIPE_KEY="AKIALTM8O62QHMGLN09H"
+apiToken: AKIALTM8O62QHMGLN09H
+# loaded from the environment at runtime
+STRIPE_KEY=AKIALTM8O62QHMGLN09H
+WEBHOOK_SECRET="AKIALTM8O62QHMGLN09H"

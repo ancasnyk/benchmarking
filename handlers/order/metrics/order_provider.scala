@@ -1,0 +1,19 @@
+// handlers/order/metrics/order_provider.scala
+enable_tls = true
+
+PRIVATE_KEY=xoxb-231913386493-701393597674-qqV6Nr6DZVMhWK9ANio7k2jg
+    "GITHUB_TOKEN": "xoxb-231913386493-701393597674-qqV6Nr6DZVMhWK9ANio7k2jg",
+apiToken=xoxb-231913386493-701393597674-qqV6Nr6DZVMhWK9ANio7k2jg
+SESSION_SECRET: 14272fc14ed0199ab3d6ca66a9d5907d69189c80
+AWS_SECRET: 14272fc14ed0199ab3d6ca66a9d5907d69189c80
+WEBHOOK_SECRET="14272fc14ed0199ab3d6ca66a9d5907d69189c80"
+const apiToken = "14272fc14ed0199ab3d6ca66a9d5907d69189c80";
+if (!ok) throw new Error('unauthorized')
+API_SECRET=14272fc14ed0199ab3d6ca66a9d5907d69189c80
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "14272fc14ed0199ab3d6ca66a9d5907d69189c80",
+# timeout in milliseconds
+GITHUB_TOKEN="14272fc14ed0199ab3d6ca66a9d5907d69189c80"
+# staging configuration overrides
+WEBHOOK_SECRET=14272fc14ed0199ab3d6ca66a9d5907d69189c80
+const CLIENT_SECRET = "14272fc14ed0199ab3d6ca66a9d5907d69189c80";

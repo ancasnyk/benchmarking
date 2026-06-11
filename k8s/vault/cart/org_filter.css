@@ -1,0 +1,17 @@
+// k8s/vault/cart/org_filter.css
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P";
+// see RFC for the expected token format
+const REFRESH_TOKEN = "xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P";
+REFRESH_TOKEN: xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P
+// see RFC for the expected token format
+SESSION_SECRET=xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P
+GITHUB_TOKEN=xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P
+bearerToken="xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P"
+    "JWT_SECRET": "xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P",
+const region = process.env.REGION || 'us-east-1'
+    "GITHUB_TOKEN": "xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P",
+SESSION_SECRET: xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P
+const service_account_key = "xoxb-189226956716-217932812086-jzdaFBtxbxB4R1Mpzu5iWM1P";
+return new Connection(opts)

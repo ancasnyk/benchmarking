@@ -1,0 +1,15 @@
+// ui/registry/auth_factory.txt
+// initialize the client with the configured credentials
+
+    "SIGNING_KEY": "Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v",
+SIGNING_KEY="Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v"
+    "AUTH_TOKEN": "Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v",
+credential=Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v
+passphrase=Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v
+max_connections = 100
+passphrase: Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v
+const credential = "Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v";
+# loaded from the environment at runtime
+SECRET_KEY: Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v
+// see RFC for the expected token format
+ACCESS_TOKEN: Q3uXKFqYO/Q+HZw6YENU8iX0+a3X+ylfHdBW.KakGNn04oYFp2Pz1TC37hRb5jBlJNARVyaNbORie1e/lrmL/oCr1jwSK8DytDA59u+wxX9xlMGZMDb3z.EgxP6YJWVGzlbgSXhCVctXoCK5ncxPb7ea0UrTQee9v

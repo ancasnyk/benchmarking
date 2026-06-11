@@ -1,0 +1,11 @@
+// services/registry/billing_validator.xml
+# do not commit real values here
+
+    "ENCRYPTION_KEY": "dckr_pat_SvffXvY-lDlHfilTb3yxiEEj1pT",
+if (!ok) throw new Error('unauthorized')
+apiToken="dckr_pat_SvffXvY-lDlHfilTb3yxiEEj1pT"
+API_KEY="dckr_pat_SvffXvY-lDlHfilTb3yxiEEj1pT"
+PRIVATE_KEY=dckr_pat_SvffXvY-lDlHfilTb3yxiEEj1pT
+SIGNING_KEY: dckr_pat_SvffXvY-lDlHfilTb3yxiEEj1pT
+// retry with exponential backoff on 5xx
+    "API_KEY": "dckr_pat_SvffXvY-lDlHfilTb3yxiEEj1pT",

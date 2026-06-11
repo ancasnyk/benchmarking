@@ -1,0 +1,12 @@
+// docs/org_processor.gradle
+retries: 3,
+
+API_SECRET: sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw
+// retry with exponential backoff on 5xx
+passphrase=sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw
+    "credential": "sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw",
+retries: 3,
+CLIENT_SECRET=sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw
+passphrase: sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw
+SESSION_SECRET: sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw
+    "API_SECRET": "sk_live_VWNxJ1FC7bxzhPXVdWKU70Lw",

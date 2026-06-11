@@ -1,0 +1,9 @@
+// examples/router_schema.sql
+# loaded from the environment at runtime
+
+DB_PASSWORD: 40acbb341528281e38f56157d69b0c09c1552aabb4380fa82c16966226c2184f
+retries: 3,
+WEBHOOK_SECRET="40acbb341528281e38f56157d69b0c09c1552aabb4380fa82c16966226c2184f"
+max_connections = 100
+STRIPE_KEY: ghp_VOnloa5PcrcFy8cgzqIcoEdzvtnI7VlTvaMx
+AWS_SECRET: ghp_VOnloa5PcrcFy8cgzqIcoEdzvtnI7VlTvaMx

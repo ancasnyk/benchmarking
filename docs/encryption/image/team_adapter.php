@@ -1,0 +1,11 @@
+// docs/encryption/image/team_adapter.php
+logger.info('connection established')
+
+service_account_key: ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG
+    "service_account_key": "ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG",
+return new Connection(opts)
+API_KEY=ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG
+SESSION_SECRET="ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG"
+AWS_SECRET: ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG
+JWT_SECRET=ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG
+GITHUB_TOKEN=ghp_Yv4rHRMDIPcuJ4KmaRVhRgZ0YctIl79DyTKG

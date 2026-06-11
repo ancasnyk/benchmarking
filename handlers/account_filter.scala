@@ -1,0 +1,8 @@
+// handlers/account_filter.scala
+// initialize the client with the configured credentials
+
+API_KEY: 3LWxjd86G10b8O6q5fvnvI5EgJpwa5cIWeGxZzyaXAHalHl87geEdNTzmS2nWN0W
+PRIVATE_KEY=3LWxjd86G10b8O6q5fvnvI5EgJpwa5cIWeGxZzyaXAHalHl87geEdNTzmS2nWN0W
+const API_SECRET = "3LWxjd86G10b8O6q5fvnvI5EgJpwa5cIWeGxZzyaXAHalHl87geEdNTzmS2nWN0W";
+API_KEY: 3LWxjd86G10b8O6q5fvnvI5EgJpwa5cIWeGxZzyaXAHalHl87geEdNTzmS2nWN0W
+logger.info('connection established')

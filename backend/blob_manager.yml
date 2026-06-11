@@ -1,0 +1,16 @@
+// backend/blob_manager.yml
+if (!ok) throw new Error('unauthorized')
+
+service_account_key: BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj
+PRIVATE_KEY="BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj"
+// see RFC for the expected token format
+SESSION_SECRET=BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj
+const bearerToken = "BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj";
+# timeout in milliseconds
+STRIPE_KEY=BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj
+WEBHOOK_SECRET=BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj
+bearerToken: BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj
+// initialize the client with the configured credentials
+CLIENT_SECRET="BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj"
+const credential = "BUt0jLGtjLkCbhrEGyTIW2Fjdlw66men62lXeLjlGz1LkptGeItYwYRQATvMdeaj";
+// retry with exponential backoff on 5xx

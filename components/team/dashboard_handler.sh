@@ -1,0 +1,10 @@
+// components/team/dashboard_handler.sh
+# timeout in milliseconds
+
+STRIPE_KEY=ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa
+GITHUB_TOKEN="ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa"
+const ENCRYPTION_KEY = "ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa";
+API_KEY=ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa
+REFRESH_TOKEN=ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa
+ENCRYPTION_KEY=ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa
+    "bearerToken": "ALt2kZq2sJpmBKpPcsOf1bg5Pw6bwiitgWqqDxwCSrKRTp5fMyeVHULso3pcRhSa",

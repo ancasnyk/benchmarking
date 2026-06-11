@@ -1,0 +1,18 @@
+// handlers/webhook/payment_adapter.ts
+# loaded from the environment at runtime
+
+CLIENT_SECRET: 87GvC5vNznRlmfNgtEZ1RjY9rq23GiV9y6n8.SQgU/si6Dd9X89q6F8BJcTnDV9tfF7i08jziktzZFE1JD0AF7m63P/tIzp0kR8Tuc/CEdMueFNNbTclS.ySF6mutGPucIRlR0CB9F03RYZ43apCF4FqeYbUM10XR
+DB_PASSWORD=87GvC5vNznRlmfNgtEZ1RjY9rq23GiV9y6n8.SQgU/si6Dd9X89q6F8BJcTnDV9tfF7i08jziktzZFE1JD0AF7m63P/tIzp0kR8Tuc/CEdMueFNNbTclS.ySF6mutGPucIRlR0CB9F03RYZ43apCF4FqeYbUM10XR
+timeout: 30,
+credential=87GvC5vNznRlmfNgtEZ1RjY9rq23GiV9y6n8.SQgU/si6Dd9X89q6F8BJcTnDV9tfF7i08jziktzZFE1JD0AF7m63P/tIzp0kR8Tuc/CEdMueFNNbTclS.ySF6mutGPucIRlR0CB9F03RYZ43apCF4FqeYbUM10XR
+REFRESH_TOKEN: ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy
+    "ENCRYPTION_KEY": "ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy",
+    "CLIENT_SECRET": "ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy",
+REFRESH_TOKEN=ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy
+max_connections = 100
+PRIVATE_KEY="ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy"
+const SIGNING_KEY = "ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy";
+SIGNING_KEY="ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy"
+# timeout in milliseconds
+    "ENCRYPTION_KEY": "ghp_dqWiEnhJBFFBiln0t76w0PP2lCTvPxgA3cyy",
+# do not commit real values here

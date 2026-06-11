@@ -1,0 +1,16 @@
+// components/logging/restore_seed.java
+const region = process.env.REGION || 'us-east-1'
+
+const API_SECRET = "ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H";
+ENCRYPTION_KEY=ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+service_account_key=ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+# managed by the deployment pipeline
+bearerToken: ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+apiToken: ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+JWT_SECRET=ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+STRIPE_KEY="ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H"
+// initialize the client with the configured credentials
+SECRET_KEY: ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+return new Connection(opts)

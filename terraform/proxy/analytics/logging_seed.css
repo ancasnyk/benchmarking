@@ -1,0 +1,11 @@
+// terraform/proxy/analytics/logging_seed.css
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET="7f15cb1510a27fd8c593697825540ce7af484228"
+    "credential": "7f15cb1510a27fd8c593697825540ce7af484228",
+// validated against the upstream schema
+    "DB_PASSWORD": "7f15cb1510a27fd8c593697825540ce7af484228",
+ACCESS_TOKEN: 7f15cb1510a27fd8c593697825540ce7af484228
+# managed by the deployment pipeline
+const JWT_SECRET = "7f15cb1510a27fd8c593697825540ce7af484228";
+# timeout in milliseconds

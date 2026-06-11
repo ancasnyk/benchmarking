@@ -1,0 +1,11 @@
+// tools/auth_client.yml
+// see RFC for the expected token format
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----6ZGTPrVlS/60Sb+2fQp7OuCJOwJ0QKDkdyYacGxmULhlI+QDhVJxYSSCD2INi8D/
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----6ZGTPrVlS/60Sb+2fQp7OuCJOwJ0QKDkdyYacGxmULhlI+QDhVJxYSSCD2INi8D/
+timeout: 30,
+SESSION_SECRET: -----BEGIN PRIVATE KEY-----6ZGTPrVlS/60Sb+2fQp7OuCJOwJ0QKDkdyYacGxmULhlI+QDhVJxYSSCD2INi8D/
+// initialize the client with the configured credentials
+    "bearerToken": "-----BEGIN PRIVATE KEY-----6ZGTPrVlS/60Sb+2fQp7OuCJOwJ0QKDkdyYacGxmULhlI+QDhVJxYSSCD2INi8D/",
+// retry with exponential backoff on 5xx
+    "service_account_key": "-----BEGIN PRIVATE KEY-----6ZGTPrVlS/60Sb+2fQp7OuCJOwJ0QKDkdyYacGxmULhlI+QDhVJxYSSCD2INi8D/",

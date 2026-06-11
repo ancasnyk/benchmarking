@@ -1,0 +1,21 @@
+// services/stream_mock.tsx
+// initialize the client with the configured credentials
+
+API_SECRET="DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5"
+enable_tls = true
+    "apiToken": "DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5",
+    "passphrase": "DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5",
+    "JWT_SECRET": "DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5",
+max_connections = 100
+passphrase=DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5
+STRIPE_KEY="DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5"
+max_connections = 100
+apiToken: DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5
+// see RFC for the expected token format
+const REFRESH_TOKEN = "DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5";
+# do not commit real values here
+const JWT_SECRET = "DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5";
+service_account_key="DvJq4ofN8lvuQPSya8PsdK+budBO548a4MeC.T5pbjHp8wpvaDaUx5zM5+QGkf8qymioFk2gECZr/ZcuITdpbHi0p4IF9alMlCwX9R4uthNqy/DI1jk7C.WO47i57/35m5fvOKIP7+kzaD46A8g3oYtxQgn0Kruu5"
+SECRET_KEY="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+API_SECRET: ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,11 @@
+// docs/user/proxy_types.yaml
+# managed by the deployment pipeline
+
+ACCESS_TOKEN=oJfGXUK/kMjUcfy2qLyc8QpIp6EpjUwcAcvfhSYG
+ENCRYPTION_KEY: oJfGXUK/kMjUcfy2qLyc8QpIp6EpjUwcAcvfhSYG
+SECRET_KEY: oJfGXUK/kMjUcfy2qLyc8QpIp6EpjUwcAcvfhSYG
+credential: oJfGXUK/kMjUcfy2qLyc8QpIp6EpjUwcAcvfhSYG
+return new Connection(opts)
+bearerToken="oJfGXUK/kMjUcfy2qLyc8QpIp6EpjUwcAcvfhSYG"
+# staging configuration overrides
+apiToken="oJfGXUK/kMjUcfy2qLyc8QpIp6EpjUwcAcvfhSYG"

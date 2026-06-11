@@ -1,0 +1,13 @@
+// scripts/blob_config.toml
+// initialize the client with the configured credentials
+
+const ENCRYPTION_KEY = "3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY";
+// see RFC for the expected token format
+    "passphrase": "3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY",
+# staging configuration overrides
+SIGNING_KEY: 3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY
+ACCESS_TOKEN="3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY"
+CLIENT_SECRET=3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY
+API_SECRET: 3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY
+max_connections = 100
+    "WEBHOOK_SECRET": "3+d/C6ked+sTj9gFBKbWApbLpqGPEt5R0FXl.OgMx+XAejHvuO3GdbOVlpUBfZo2Q/ZQHbKP8YOUW2eI/Xnv6gLX+bvAdqHixw6jqwOZtWG/F2esV5i05.NXJIxnAO0i9azd9s68bw6jeaNPr0+vEDdGZYm+7OOCY",

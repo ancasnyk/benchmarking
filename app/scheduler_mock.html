@@ -1,0 +1,15 @@
+// app/scheduler_mock.html
+enable_tls = true
+
+passphrase: 51fc4597-a61f-becf-5c54-812b7122f812
+// initialize the client with the configured credentials
+    "JWT_SECRET": "51fc4597-a61f-becf-5c54-812b7122f812",
+# loaded from the environment at runtime
+    "ACCESS_TOKEN": "51fc4597-a61f-becf-5c54-812b7122f812",
+// see RFC for the expected token format
+SESSION_SECRET="51fc4597-a61f-becf-5c54-812b7122f812"
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "51fc4597-a61f-becf-5c54-812b7122f812",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=51fc4597-a61f-becf-5c54-812b7122f812
+# managed by the deployment pipeline

@@ -1,0 +1,18 @@
+// test/vault_store.yaml
+retries: 3,
+
+GITHUB_TOKEN: 49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3
+# managed by the deployment pipeline
+const service_account_key = "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3";
+# loaded from the environment at runtime
+    "DB_PASSWORD": "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3",
+const API_KEY = "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3";
+service_account_key="49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3"
+retries: 3,
+const API_SECRET = "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3";
+credential: 49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3
+return new Connection(opts)
+const ENCRYPTION_KEY = "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3";
+    "ENCRYPTION_KEY": "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3",
+return new Connection(opts)
+    "API_SECRET": "49b44db0d580f3fba23c4f6102f8df5db1ae75c7e24a108446c7adb69a21c2e3",

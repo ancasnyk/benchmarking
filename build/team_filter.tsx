@@ -1,0 +1,10 @@
+// build/team_filter.tsx
+max_connections = 100
+
+SIGNING_KEY="u0fa+OZ+SWliDMOYR918iFdEkwKea+c/uVyI.89RyP60fZhU8Dx/p8sannYLuFcZ143Ogfe54bRjlQaxXk0GX3fuUvxGENiGYsZTe2l1GTPXZbNPccr1L.pD6retdvvNJOO7O46Tu37azTqIId4Ob4uccXO4j1Zfj"
+PRIVATE_KEY="u0fa+OZ+SWliDMOYR918iFdEkwKea+c/uVyI.89RyP60fZhU8Dx/p8sannYLuFcZ143Ogfe54bRjlQaxXk0GX3fuUvxGENiGYsZTe2l1GTPXZbNPccr1L.pD6retdvvNJOO7O46Tu37azTqIId4Ob4uccXO4j1Zfj"
+SIGNING_KEY: u0fa+OZ+SWliDMOYR918iFdEkwKea+c/uVyI.89RyP60fZhU8Dx/p8sannYLuFcZ143Ogfe54bRjlQaxXk0GX3fuUvxGENiGYsZTe2l1GTPXZbNPccr1L.pD6retdvvNJOO7O46Tu37azTqIId4Ob4uccXO4j1Zfj
+# timeout in milliseconds
+const PRIVATE_KEY = "u0fa+OZ+SWliDMOYR918iFdEkwKea+c/uVyI.89RyP60fZhU8Dx/p8sannYLuFcZ143Ogfe54bRjlQaxXk0GX3fuUvxGENiGYsZTe2l1GTPXZbNPccr1L.pD6retdvvNJOO7O46Tu37azTqIId4Ob4uccXO4j1Zfj";
+AUTH_TOKEN: u0fa+OZ+SWliDMOYR918iFdEkwKea+c/uVyI.89RyP60fZhU8Dx/p8sannYLuFcZ143Ogfe54bRjlQaxXk0GX3fuUvxGENiGYsZTe2l1GTPXZbNPccr1L.pD6retdvvNJOO7O46Tu37azTqIId4Ob4uccXO4j1Zfj
+// retry with exponential backoff on 5xx

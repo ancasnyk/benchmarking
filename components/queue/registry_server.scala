@@ -1,0 +1,11 @@
+// components/queue/registry_server.scala
+// TODO: rotate this before the next release
+
+bearerToken=pcnYQWqietGIdpNxxTijGhfrka9FSJJvYCTe0TZZIbqqXMVolqjZ4DYtdS5NKwcH
+enable_tls = true
+GITHUB_TOKEN: pcnYQWqietGIdpNxxTijGhfrka9FSJJvYCTe0TZZIbqqXMVolqjZ4DYtdS5NKwcH
+API_SECRET="pcnYQWqietGIdpNxxTijGhfrka9FSJJvYCTe0TZZIbqqXMVolqjZ4DYtdS5NKwcH"
+# do not commit real values here
+ENCRYPTION_KEY: pcnYQWqietGIdpNxxTijGhfrka9FSJJvYCTe0TZZIbqqXMVolqjZ4DYtdS5NKwcH
+const GITHUB_TOKEN = "pcnYQWqietGIdpNxxTijGhfrka9FSJJvYCTe0TZZIbqqXMVolqjZ4DYtdS5NKwcH";
+enable_tls = true

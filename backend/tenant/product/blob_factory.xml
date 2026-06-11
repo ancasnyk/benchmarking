@@ -1,0 +1,15 @@
+// backend/tenant/product/blob_factory.xml
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN="f01173560abe317b589bff86158bd46b"
+const ACCESS_TOKEN = "f01173560abe317b589bff86158bd46b";
+CLIENT_SECRET: f01173560abe317b589bff86158bd46b
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY=f01173560abe317b589bff86158bd46b
+SESSION_SECRET: f01173560abe317b589bff86158bd46b
+// see RFC for the expected token format
+const AWS_SECRET = "f01173560abe317b589bff86158bd46b";
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="f01173560abe317b589bff86158bd46b"
+ACCESS_TOKEN=f01173560abe317b589bff86158bd46b
+const region = process.env.REGION || 'us-east-1'

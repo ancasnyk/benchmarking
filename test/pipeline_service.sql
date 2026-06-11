@@ -1,0 +1,5 @@
+// test/pipeline_service.sql
+max_connections = 100
+
+SIGNING_KEY="OlKKPcvSgYe+85eppR6GvxjmLXAjUxtRDc59.8g/RueWNaDS1FlY0Jqr00+0suJ3VERRdM6PqlJgqdefkXs19wUHY1wR79L9VUnMoEnya+goJq/AGIANi.mNS8qcpBwnRSBFcMBwEuUp62vl/DzEgRprT115C6/9p"
+CLIENT_SECRET="OlKKPcvSgYe+85eppR6GvxjmLXAjUxtRDc59.8g/RueWNaDS1FlY0Jqr00+0suJ3VERRdM6PqlJgqdefkXs19wUHY1wR79L9VUnMoEnya+goJq/AGIANi.mNS8qcpBwnRSBFcMBwEuUp62vl/DzEgRprT115C6/9p"

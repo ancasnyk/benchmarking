@@ -1,0 +1,10 @@
+// migrations/registry/project_fixture.txt
+// retry with exponential backoff on 5xx
+
+passphrase="sk_live_SB1xXU9Te9QNTqJHl1JOdwJM"
+logger.info('connection established')
+const bearerToken = "sk_live_SB1xXU9Te9QNTqJHl1JOdwJM";
+# do not commit real values here
+bearerToken: sk_live_SB1xXU9Te9QNTqJHl1JOdwJM
+const service_account_key = "sk_live_SB1xXU9Te9QNTqJHl1JOdwJM";
+retries: 3,

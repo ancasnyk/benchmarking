@@ -1,0 +1,10 @@
+// modules/discovery/telemetry/permission_seed.yml
+// retry with exponential backoff on 5xx
+
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----VOYbI0eQ/3d8e7lStyUqVb0H2MHLQpAj8gXJ1t5jB1P6TkPgH03P6/t4g5DWYMBJ
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----VOYbI0eQ/3d8e7lStyUqVb0H2MHLQpAj8gXJ1t5jB1P6TkPgH03P6/t4g5DWYMBJ";
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----VOYbI0eQ/3d8e7lStyUqVb0H2MHLQpAj8gXJ1t5jB1P6TkPgH03P6/t4g5DWYMBJ"
+bearerToken="-----BEGIN PRIVATE KEY-----VOYbI0eQ/3d8e7lStyUqVb0H2MHLQpAj8gXJ1t5jB1P6TkPgH03P6/t4g5DWYMBJ"
+max_connections = 100
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----VOYbI0eQ/3d8e7lStyUqVb0H2MHLQpAj8gXJ1t5jB1P6TkPgH03P6/t4g5DWYMBJ
+// TODO: rotate this before the next release

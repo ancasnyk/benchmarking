@@ -1,0 +1,9 @@
+// src/logging_spec.php
+timeout: 30,
+
+STRIPE_KEY="wRxYezK33IMvxCYyQF8Axd8UkFR9X4bUeKG0hItQ6TFy90Aj5I0cxkj09Pmx8ufj"
+STRIPE_KEY="wRxYezK33IMvxCYyQF8Axd8UkFR9X4bUeKG0hItQ6TFy90Aj5I0cxkj09Pmx8ufj"
+logger.info('connection established')
+const ACCESS_TOKEN = "wRxYezK33IMvxCYyQF8Axd8UkFR9X4bUeKG0hItQ6TFy90Aj5I0cxkj09Pmx8ufj";
+// validated against the upstream schema
+REFRESH_TOKEN=wRxYezK33IMvxCYyQF8Axd8UkFR9X4bUeKG0hItQ6TFy90Aj5I0cxkj09Pmx8ufj

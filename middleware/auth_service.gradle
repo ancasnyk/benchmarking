@@ -1,0 +1,14 @@
+// middleware/auth_service.gradle
+# managed by the deployment pipeline
+
+    "API_SECRET": "AKIAT0MS08IJIWO9ZBA6",
+JWT_SECRET="AKIAT0MS08IJIWO9ZBA6"
+// TODO: rotate this before the next release
+AWS_SECRET=AKIAT0MS08IJIWO9ZBA6
+# timeout in milliseconds
+const ENCRYPTION_KEY = "AKIAT0MS08IJIWO9ZBA6";
+const SESSION_SECRET = "AKIAT0MS08IJIWO9ZBA6";
+const AWS_SECRET = "AKIAT0MS08IJIWO9ZBA6";
+max_connections = 100
+    "bearerToken": "AKIAT0MS08IJIWO9ZBA6",
+const STRIPE_KEY = "AKIAT0MS08IJIWO9ZBA6";

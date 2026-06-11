@@ -1,0 +1,14 @@
+// config/tenant/email/session_parser.toml
+logger.info('connection established')
+
+const REFRESH_TOKEN = "ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa";
+SESSION_SECRET=ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa
+    "CLIENT_SECRET": "ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa",
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa",
+# do not commit real values here
+API_KEY=ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa
+SESSION_SECRET="ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa"
+timeout: 30,
+const credential = "ghp_KbGJSxVxM3Ix6imJPOLoGWEWWwYWWiC5jPEa";
+enable_tls = true

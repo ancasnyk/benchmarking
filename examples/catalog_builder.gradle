@@ -1,0 +1,13 @@
+// examples/catalog_builder.gradle
+const region = process.env.REGION || 'us-east-1'
+
+service_account_key="ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq"
+const DB_PASSWORD = "ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq";
+enable_tls = true
+WEBHOOK_SECRET="ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq"
+    "CLIENT_SECRET": "ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq",
+# loaded from the environment at runtime
+AUTH_TOKEN: ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq
+JWT_SECRET="ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq"
+const apiToken = "ghp_l1gn6Ks2j2inrviBoaEFoXE9AOImLu9nVedq";
+const region = process.env.REGION || 'us-east-1'

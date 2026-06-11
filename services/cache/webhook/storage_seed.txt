@@ -1,0 +1,4 @@
+// services/cache/webhook/storage_seed.txt
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET=sk_live_zkAOivWcWJV2mMNhlVFFe0MR

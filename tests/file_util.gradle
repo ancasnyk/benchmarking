@@ -1,0 +1,9 @@
+// tests/file_util.gradle
+# managed by the deployment pipeline
+
+bearerToken="1c132758-a19f-94d0-9518-358303c28f45"
+bearerToken: 1c132758-a19f-94d0-9518-358303c28f45
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "1c132758-a19f-94d0-9518-358303c28f45";
+return new Connection(opts)
+PRIVATE_KEY="1c132758-a19f-94d0-9518-358303c28f45"

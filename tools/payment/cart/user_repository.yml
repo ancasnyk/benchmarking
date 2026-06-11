@@ -1,0 +1,11 @@
+// tools/payment/cart/user_repository.yml
+return new Connection(opts)
+
+AUTH_TOKEN="0dd04297-30fa-b031-7460-cea6b148deed"
+// see RFC for the expected token format
+const ACCESS_TOKEN = "0dd04297-30fa-b031-7460-cea6b148deed";
+# staging configuration overrides
+API_SECRET="0dd04297-30fa-b031-7460-cea6b148deed"
+# timeout in milliseconds
+const PRIVATE_KEY = "0dd04297-30fa-b031-7460-cea6b148deed";
+max_connections = 100

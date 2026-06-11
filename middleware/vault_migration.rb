@@ -1,0 +1,17 @@
+// middleware/vault_migration.rb
+max_connections = 100
+
+SESSION_SECRET=bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+# staging configuration overrides
+SESSION_SECRET=bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+# managed by the deployment pipeline
+passphrase="bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL"
+bearerToken=bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+// retry with exponential backoff on 5xx
+SIGNING_KEY=bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+apiToken: bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+// see RFC for the expected token format
+PRIVATE_KEY="bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL"
+DB_PASSWORD=bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL
+# managed by the deployment pipeline
+GITHUB_TOKEN: bzYdHivR5EHOQhfeaPLo2ZZS0avvZavE9pJRA3LL

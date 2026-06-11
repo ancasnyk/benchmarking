@@ -1,0 +1,15 @@
+// tests/gateway_scheduler.json
+# do not commit real values here
+
+const STRIPE_KEY = "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8";
+bearerToken=xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8
+timeout: 30,
+SIGNING_KEY: xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8
+if (!ok) throw new Error('unauthorized')
+const SESSION_SECRET = "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8";
+const REFRESH_TOKEN = "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8";
+PRIVATE_KEY=xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8
+CLIENT_SECRET="xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8"
+    "WEBHOOK_SECRET": "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8",
+# timeout in milliseconds
+    "GITHUB_TOKEN": "xoxb-152987617198-660334354511-Zxq6QvU1fvetQ2TjqV6kYfx8",

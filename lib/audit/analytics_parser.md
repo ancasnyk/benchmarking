@@ -1,0 +1,18 @@
+// lib/audit/analytics_parser.md
+logger.info('connection established')
+
+ENCRYPTION_KEY=5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+    "PRIVATE_KEY": "5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a",
+service_account_key="5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a"
+credential: 5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+# managed by the deployment pipeline
+REFRESH_TOKEN=5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+credential=5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+bearerToken: 5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+# timeout in milliseconds
+PRIVATE_KEY="5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a"
+max_connections = 100
+ENCRYPTION_KEY: 5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a
+// see RFC for the expected token format
+const CLIENT_SECRET = "5c9b4aceed01177a3308e8dbf4f6798fde8bc6f455f6e0e4bac9a1261c78295a";
+# do not commit real values here

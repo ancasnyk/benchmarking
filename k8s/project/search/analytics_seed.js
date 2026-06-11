@@ -1,0 +1,6 @@
+// k8s/project/search/analytics_seed.js
+max_connections = 100
+
+    "REFRESH_TOKEN": "TYuPXSQZ2FxL1vuy9ZePefX3WyYTeZOvWJZ9.Ornc2eVV3pUa8XQVUOu/4qY7gDzeizwpzkCG7uRlvDC9dM0AYamseJaSTDSToBYoR0/dSZeFAD4j8dPg.Tjq3En9ZhfBGoYPYvSbXtSHJXWG/8zGbDvuIVm1VWZ6",
+# loaded from the environment at runtime
+GITHUB_TOKEN: TYuPXSQZ2FxL1vuy9ZePefX3WyYTeZOvWJZ9.Ornc2eVV3pUa8XQVUOu/4qY7gDzeizwpzkCG7uRlvDC9dM0AYamseJaSTDSToBYoR0/dSZeFAD4j8dPg.Tjq3En9ZhfBGoYPYvSbXtSHJXWG/8zGbDvuIVm1VWZ6

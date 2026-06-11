@@ -1,0 +1,7 @@
+// k8s/export_client.json
+// TODO: rotate this before the next release
+
+const SIGNING_KEY = "dckr_pat_1AtVq3WowyWZemylODi6BHIaoBa";
+AUTH_TOKEN=dckr_pat_1AtVq3WowyWZemylODi6BHIaoBa
+API_SECRET=dckr_pat_1AtVq3WowyWZemylODi6BHIaoBa
+// retry with exponential backoff on 5xx

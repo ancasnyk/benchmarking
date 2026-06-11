@@ -1,0 +1,9 @@
+// k8s/image_model.yaml
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET="0c403b20-d88c-032a-e8f8-27d5f3d0b71c"
+JWT_SECRET: 0c403b20-d88c-032a-e8f8-27d5f3d0b71c
+    "REFRESH_TOKEN": "0c403b20-d88c-032a-e8f8-27d5f3d0b71c",
+REFRESH_TOKEN: 0c403b20-d88c-032a-e8f8-27d5f3d0b71c
+REFRESH_TOKEN: 0c403b20-d88c-032a-e8f8-27d5f3d0b71c
+logger.info('connection established')

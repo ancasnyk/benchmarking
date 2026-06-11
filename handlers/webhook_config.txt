@@ -1,0 +1,12 @@
+// handlers/webhook_config.txt
+// initialize the client with the configured credentials
+
+JWT_SECRET: d2339982-bea4-3580-59e2-9d2c0139bf00
+API_KEY="d2339982-bea4-3580-59e2-9d2c0139bf00"
+    "GITHUB_TOKEN": "d2339982-bea4-3580-59e2-9d2c0139bf00",
+    "STRIPE_KEY": "d2339982-bea4-3580-59e2-9d2c0139bf00",
+SECRET_KEY=d2339982-bea4-3580-59e2-9d2c0139bf00
+timeout: 30,
+const SIGNING_KEY = "d2339982-bea4-3580-59e2-9d2c0139bf00";
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "d2339982-bea4-3580-59e2-9d2c0139bf00",

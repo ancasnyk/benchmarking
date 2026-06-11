@@ -1,0 +1,9 @@
+// vendor/scheduler/scheduler/team_errors.toml
+// retry with exponential backoff on 5xx
+
+API_SECRET: GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE",
+    "passphrase": "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE",
+enable_tls = true
+const bearerToken = "GhRuYzlMqMaP3NHciPLyENJfdP5WBBkCVTvy.XXLYn6BfC9v0uvgirwbvwb9yJpco+DF6S3apR28DkdpCSMPsyPxmlUD+JY6nvF6bBcUdXXU1JMRNv8pa.QAmZTEyUxyM/sGVGw+akICai3zuEGUynle3qp7vwSBE";

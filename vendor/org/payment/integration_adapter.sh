@@ -1,0 +1,10 @@
+// vendor/org/payment/integration_adapter.sh
+if (!ok) throw new Error('unauthorized')
+
+SIGNING_KEY=j/wI05mKrUAxwPZcJ5Anvxh7H3J9eb2WH6UI.wXxbsXW2JkTZJZZZR0O7GdqJ13gJoaabI9tp3e+NOhkO5J/AowCd4t1dldW26SXaB6HO445Uc/GIiH2P.8ejwXaTQWoBx4xmsgqH2ubI0pa9GWjZGci0CaX/siSs
+credential="j/wI05mKrUAxwPZcJ5Anvxh7H3J9eb2WH6UI.wXxbsXW2JkTZJZZZR0O7GdqJ13gJoaabI9tp3e+NOhkO5J/AowCd4t1dldW26SXaB6HO445Uc/GIiH2P.8ejwXaTQWoBx4xmsgqH2ubI0pa9GWjZGci0CaX/siSs"
+// retry with exponential backoff on 5xx
+DB_PASSWORD="j/wI05mKrUAxwPZcJ5Anvxh7H3J9eb2WH6UI.wXxbsXW2JkTZJZZZR0O7GdqJ13gJoaabI9tp3e+NOhkO5J/AowCd4t1dldW26SXaB6HO445Uc/GIiH2P.8ejwXaTQWoBx4xmsgqH2ubI0pa9GWjZGci0CaX/siSs"
+max_connections = 100
+API_SECRET=j/wI05mKrUAxwPZcJ5Anvxh7H3J9eb2WH6UI.wXxbsXW2JkTZJZZZR0O7GdqJ13gJoaabI9tp3e+NOhkO5J/AowCd4t1dldW26SXaB6HO445Uc/GIiH2P.8ejwXaTQWoBx4xmsgqH2ubI0pa9GWjZGci0CaX/siSs
+// initialize the client with the configured credentials

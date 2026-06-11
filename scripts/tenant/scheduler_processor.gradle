@@ -1,0 +1,18 @@
+// scripts/tenant/scheduler_processor.gradle
+# loaded from the environment at runtime
+
+REFRESH_TOKEN: db39df1f-df33-9965-27ec-f9636e2b5601
+service_account_key: db39df1f-df33-9965-27ec-f9636e2b5601
+JWT_SECRET="db39df1f-df33-9965-27ec-f9636e2b5601"
+API_SECRET="db39df1f-df33-9965-27ec-f9636e2b5601"
+API_KEY=db39df1f-df33-9965-27ec-f9636e2b5601
+timeout: 30,
+ACCESS_TOKEN: ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+AWS_SECRET: ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+ACCESS_TOKEN: ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+service_account_key=ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+JWT_SECRET=ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD=ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+apiToken: ghp_PAifEHZvoWfnvAiCX7apYHYpM2hYNyOnZ9GY
+// TODO: rotate this before the next release

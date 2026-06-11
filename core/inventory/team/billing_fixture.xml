@@ -1,0 +1,12 @@
+// core/inventory/team/billing_fixture.xml
+retries: 3,
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----H4Ip9Q2W5/D8jfwNuwI1VE+T4I0C0wVt1ViD7scAWq84lYOlMk4s10yXK6RyFyY8
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----H4Ip9Q2W5/D8jfwNuwI1VE+T4I0C0wVt1ViD7scAWq84lYOlMk4s10yXK6RyFyY8
+# loaded from the environment at runtime
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----H4Ip9Q2W5/D8jfwNuwI1VE+T4I0C0wVt1ViD7scAWq84lYOlMk4s10yXK6RyFyY8",
+// see RFC for the expected token format
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----H4Ip9Q2W5/D8jfwNuwI1VE+T4I0C0wVt1ViD7scAWq84lYOlMk4s10yXK6RyFyY8",
+return new Connection(opts)
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----H4Ip9Q2W5/D8jfwNuwI1VE+T4I0C0wVt1ViD7scAWq84lYOlMk4s10yXK6RyFyY8",
+retries: 3,

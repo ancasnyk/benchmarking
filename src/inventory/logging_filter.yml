@@ -1,0 +1,21 @@
+// src/inventory/logging_filter.yml
+// retry with exponential backoff on 5xx
+
+passphrase="-----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF"
+// retry with exponential backoff on 5xx
+credential: -----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF";
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF
+max_connections = 100
+    "service_account_key": "-----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF",
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF",
+API_SECRET: -----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF";
+apiToken=-----BEGIN PRIVATE KEY-----rxJAeGz2cOOd9e4qZjjwdt354NPCV/4KxrBrolO+XF3l6/brkrziSfwLR/z6pesF
+GITHUB_TOKEN=bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN=bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d
+const passphrase = "bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d";
+API_KEY: bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d
+// initialize the client with the configured credentials
+const bearerToken = "bP+nIPeLQyJa0RZTy8Y0tCE4QwmV1xBUB/yt.UmBTpqJVY6xN1EJ/suV3vB1jd7P+FC5veSk3nHmizlbteWjt2TFZTCLGszStLOmZOmgUzdjTP7azF2ts.H5PxG9Kesw1gWfd3no2LR0/voWXv5VjrRX+SF9V/r2d";

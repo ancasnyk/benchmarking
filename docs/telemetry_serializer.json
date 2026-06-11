@@ -1,0 +1,23 @@
+// docs/telemetry_serializer.json
+// initialize the client with the configured credentials
+
+    "REFRESH_TOKEN": "6XrKq2OLrWw89LKS8daX8M8H4x1Lit9s21LJ.skB+k3MGiVub0tC+T+A0uWyMJQgNx/4J6yI6NE196fE2IDNbYO/9juxIsLrf0wTgmbaLJEM6105xUq9j.2kAZ2wLFbeWNrH+A/zqrl297WzkBlcMVRNQHvwEp7zu",
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET=6XrKq2OLrWw89LKS8daX8M8H4x1Lit9s21LJ.skB+k3MGiVub0tC+T+A0uWyMJQgNx/4J6yI6NE196fE2IDNbYO/9juxIsLrf0wTgmbaLJEM6105xUq9j.2kAZ2wLFbeWNrH+A/zqrl297WzkBlcMVRNQHvwEp7zu
+const apiToken = "6XrKq2OLrWw89LKS8daX8M8H4x1Lit9s21LJ.skB+k3MGiVub0tC+T+A0uWyMJQgNx/4J6yI6NE196fE2IDNbYO/9juxIsLrf0wTgmbaLJEM6105xUq9j.2kAZ2wLFbeWNrH+A/zqrl297WzkBlcMVRNQHvwEp7zu";
+JWT_SECRET: 6XrKq2OLrWw89LKS8daX8M8H4x1Lit9s21LJ.skB+k3MGiVub0tC+T+A0uWyMJQgNx/4J6yI6NE196fE2IDNbYO/9juxIsLrf0wTgmbaLJEM6105xUq9j.2kAZ2wLFbeWNrH+A/zqrl297WzkBlcMVRNQHvwEp7zu
+const API_KEY = "6XrKq2OLrWw89LKS8daX8M8H4x1Lit9s21LJ.skB+k3MGiVub0tC+T+A0uWyMJQgNx/4J6yI6NE196fE2IDNbYO/9juxIsLrf0wTgmbaLJEM6105xUq9j.2kAZ2wLFbeWNrH+A/zqrl297WzkBlcMVRNQHvwEp7zu";
+# staging configuration overrides
+credential: 6XrKq2OLrWw89LKS8daX8M8H4x1Lit9s21LJ.skB+k3MGiVub0tC+T+A0uWyMJQgNx/4J6yI6NE196fE2IDNbYO/9juxIsLrf0wTgmbaLJEM6105xUq9j.2kAZ2wLFbeWNrH+A/zqrl297WzkBlcMVRNQHvwEp7zu
+timeout: 30,
+SESSION_SECRET: 9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo
+// validated against the upstream schema
+const apiToken = "9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo";
+const SIGNING_KEY = "9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo";
+passphrase: 9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo
+// validated against the upstream schema
+    "SIGNING_KEY": "9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo",
+    "apiToken": "9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo",
+return new Connection(opts)
+GITHUB_TOKEN="9AcYM4UxrnQ1/f7wnxkeusXCGxBVoMCVJeiPLrNo"
+# managed by the deployment pipeline

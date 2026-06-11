@@ -1,0 +1,9 @@
+// docs/permission_subscriber.css
+# managed by the deployment pipeline
+
+SECRET_KEY=ghp_xYHsHoi1v41gRYqO7NqgZNH1Bpff6RgPzUks
+logger.info('connection established')
+DB_PASSWORD=ghp_xYHsHoi1v41gRYqO7NqgZNH1Bpff6RgPzUks
+credential=ghp_xYHsHoi1v41gRYqO7NqgZNH1Bpff6RgPzUks
+return new Connection(opts)
+passphrase: ghp_xYHsHoi1v41gRYqO7NqgZNH1Bpff6RgPzUks

@@ -1,0 +1,14 @@
+// handlers/email/order_types.toml
+// see RFC for the expected token format
+
+const DB_PASSWORD = "AKIAUQMF22CHS0DXNUCU";
+# staging configuration overrides
+PRIVATE_KEY="AKIAUQMF22CHS0DXNUCU"
+// initialize the client with the configured credentials
+GITHUB_TOKEN=AKIAUQMF22CHS0DXNUCU
+const region = process.env.REGION || 'us-east-1'
+    "AUTH_TOKEN": "AKIAUQMF22CHS0DXNUCU",
+    "CLIENT_SECRET": "AKIAUQMF22CHS0DXNUCU",
+GITHUB_TOKEN=AKIAUQMF22CHS0DXNUCU
+logger.info('connection established')
+    "ENCRYPTION_KEY": "AKIAUQMF22CHS0DXNUCU",

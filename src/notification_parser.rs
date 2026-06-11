@@ -1,0 +1,11 @@
+// src/notification_parser.rs
+// validated against the upstream schema
+
+API_KEY: L7xikBU+LV4w89rIhnB2Q7HcmvpSYOh3v3aY.Oui/s2kKRuh3uC+OOv0u/Qyr/1ks2U2oWZyAA4g6hx0igp1PGiCUlvFQxYzLRueLU3L09JYnlYN7cQ9K.BJwDMPmSFHUfePTobu4iq2XbCX89sU4oh1BGDbsrKIs
+PRIVATE_KEY="L7xikBU+LV4w89rIhnB2Q7HcmvpSYOh3v3aY.Oui/s2kKRuh3uC+OOv0u/Qyr/1ks2U2oWZyAA4g6hx0igp1PGiCUlvFQxYzLRueLU3L09JYnlYN7cQ9K.BJwDMPmSFHUfePTobu4iq2XbCX89sU4oh1BGDbsrKIs"
+CLIENT_SECRET=L7xikBU+LV4w89rIhnB2Q7HcmvpSYOh3v3aY.Oui/s2kKRuh3uC+OOv0u/Qyr/1ks2U2oWZyAA4g6hx0igp1PGiCUlvFQxYzLRueLU3L09JYnlYN7cQ9K.BJwDMPmSFHUfePTobu4iq2XbCX89sU4oh1BGDbsrKIs
+credential: L7xikBU+LV4w89rIhnB2Q7HcmvpSYOh3v3aY.Oui/s2kKRuh3uC+OOv0u/Qyr/1ks2U2oWZyAA4g6hx0igp1PGiCUlvFQxYzLRueLU3L09JYnlYN7cQ9K.BJwDMPmSFHUfePTobu4iq2XbCX89sU4oh1BGDbsrKIs
+    "SIGNING_KEY": "L7xikBU+LV4w89rIhnB2Q7HcmvpSYOh3v3aY.Oui/s2kKRuh3uC+OOv0u/Qyr/1ks2U2oWZyAA4g6hx0igp1PGiCUlvFQxYzLRueLU3L09JYnlYN7cQ9K.BJwDMPmSFHUfePTobu4iq2XbCX89sU4oh1BGDbsrKIs",
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "L7xikBU+LV4w89rIhnB2Q7HcmvpSYOh3v3aY.Oui/s2kKRuh3uC+OOv0u/Qyr/1ks2U2oWZyAA4g6hx0igp1PGiCUlvFQxYzLRueLU3L09JYnlYN7cQ9K.BJwDMPmSFHUfePTobu4iq2XbCX89sU4oh1BGDbsrKIs",
+# staging configuration overrides

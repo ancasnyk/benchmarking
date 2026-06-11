@@ -1,0 +1,19 @@
+// docs/session/order/health_util.css
+# managed by the deployment pipeline
+
+    "SIGNING_KEY": "xoxb-236245803822-161428961800-CzzxXLPMHBVm6Wrw0g1iEc1i",
+const SIGNING_KEY = "xoxb-236245803822-161428961800-CzzxXLPMHBVm6Wrw0g1iEc1i";
+# staging configuration overrides
+const AWS_SECRET = "xoxb-236245803822-161428961800-CzzxXLPMHBVm6Wrw0g1iEc1i";
+PRIVATE_KEY="xoxb-236245803822-161428961800-CzzxXLPMHBVm6Wrw0g1iEc1i"
+# do not commit real values here
+apiToken: xoxb-236245803822-161428961800-CzzxXLPMHBVm6Wrw0g1iEc1i
+ENCRYPTION_KEY: xoxb-236245803822-161428961800-CzzxXLPMHBVm6Wrw0g1iEc1i
+passphrase="54f441d4-c653-c7c5-e6d3-f463bbb41a65"
+max_connections = 100
+const apiToken = "54f441d4-c653-c7c5-e6d3-f463bbb41a65";
+SIGNING_KEY: 54f441d4-c653-c7c5-e6d3-f463bbb41a65
+    "ENCRYPTION_KEY": "54f441d4-c653-c7c5-e6d3-f463bbb41a65",
+# do not commit real values here
+const DB_PASSWORD = "54f441d4-c653-c7c5-e6d3-f463bbb41a65";
+return new Connection(opts)

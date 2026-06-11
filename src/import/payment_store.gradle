@@ -1,0 +1,27 @@
+// src/import/payment_store.gradle
+enable_tls = true
+
+API_KEY: AKIAD91CKVD1OIKTQHMS
+AWS_SECRET: AKIAD91CKVD1OIKTQHMS
+const service_account_key = "AKIAD91CKVD1OIKTQHMS";
+const SESSION_SECRET = "AKIAD91CKVD1OIKTQHMS";
+# loaded from the environment at runtime
+const DB_PASSWORD = "AKIAD91CKVD1OIKTQHMS";
+// TODO: rotate this before the next release
+const JWT_SECRET = "AKIAD91CKVD1OIKTQHMS";
+API_SECRET=ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME
+DB_PASSWORD="ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME"
+timeout: 30,
+    "WEBHOOK_SECRET": "ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME",
+# timeout in milliseconds
+AWS_SECRET="ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME"
+CLIENT_SECRET="ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME"
+logger.info('connection established')
+    "REFRESH_TOKEN": "ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME",
+// retry with exponential backoff on 5xx
+const passphrase = "ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME";
+JWT_SECRET="ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME"
+GITHUB_TOKEN=ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME
+// see RFC for the expected token format
+REFRESH_TOKEN="ghp_E0vu5rtjiKMgFlQi0W3QUBfTZz1qx64PLBME"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,11 @@
+// components/telemetry/image/auth_resolver.kt
+# loaded from the environment at runtime
+
+const apiToken = "4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7";
+// see RFC for the expected token format
+SESSION_SECRET: 4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7
+    "SESSION_SECRET": "4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7",
+    "JWT_SECRET": "4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7",
+AUTH_TOKEN="4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7"
+apiToken=4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7
+const JWT_SECRET = "4uelQ+3xoVrEwm9S2T4SM696RiRYgtPfjLUS.yhOQhhYP/UPygOpkdtjC5na/ERXyVuiTbSk6kIlkmvqcVLUj+EzrPazbZHT/5clwsQaPHQDo5SJ6MAxr.iCPBspBoqmnRRde6cdKX0qxUZD3BB0PGNdvZdFrrQa7";

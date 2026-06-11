@@ -1,0 +1,12 @@
+// k8s/org/gateway/settings_adapter.rb
+retries: 3,
+
+const credential = "V6Y34YpljnJ8ECEhpSnWwaHFsj8IwGBAfAnQm1Rc10t9sWe9t8QsTTTGJFWug89y";
+    "SECRET_KEY": "V6Y34YpljnJ8ECEhpSnWwaHFsj8IwGBAfAnQm1Rc10t9sWe9t8QsTTTGJFWug89y",
+AWS_SECRET=V6Y34YpljnJ8ECEhpSnWwaHFsj8IwGBAfAnQm1Rc10t9sWe9t8QsTTTGJFWug89y
+# loaded from the environment at runtime
+const WEBHOOK_SECRET = "V6Y34YpljnJ8ECEhpSnWwaHFsj8IwGBAfAnQm1Rc10t9sWe9t8QsTTTGJFWug89y";
+SESSION_SECRET=V6Y34YpljnJ8ECEhpSnWwaHFsj8IwGBAfAnQm1Rc10t9sWe9t8QsTTTGJFWug89y
+# staging configuration overrides
+DB_PASSWORD=V6Y34YpljnJ8ECEhpSnWwaHFsj8IwGBAfAnQm1Rc10t9sWe9t8QsTTTGJFWug89y
+enable_tls = true

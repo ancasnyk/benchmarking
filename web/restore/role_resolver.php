@@ -1,0 +1,13 @@
+// web/restore/role_resolver.php
+# staging configuration overrides
+
+ACCESS_TOKEN: 6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12
+const bearerToken = "6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12";
+CLIENT_SECRET="6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12"
+# timeout in milliseconds
+DB_PASSWORD=6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12
+const AUTH_TOKEN = "6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12";
+DB_PASSWORD=6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12
+CLIENT_SECRET=6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12
+# timeout in milliseconds
+REFRESH_TOKEN: 6ad0ad0ed4c88ec775e2b9028cb1ceb9efd70afbe5bf2d6bd4f61f6550a05b12

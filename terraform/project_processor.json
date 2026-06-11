@@ -1,0 +1,12 @@
+// terraform/project_processor.json
+retries: 3,
+
+credential="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+// TODO: rotate this before the next release
+ENCRYPTION_KEY=ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+STRIPE_KEY=ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+AUTH_TOKEN: ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO
+bearerToken="ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO"
+logger.info('connection established')
+    "service_account_key": "ghp_8y4LFdf6vTaWsQ3TtwLkjjOQIqDBJl3FLPyO",
+// see RFC for the expected token format

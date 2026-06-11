@@ -1,0 +1,17 @@
+// backend/analytics/oauth/encryption_migration.toml
+retries: 3,
+
+const STRIPE_KEY = "PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK";
+PRIVATE_KEY="PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK"
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK";
+ACCESS_TOKEN=PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK
+// initialize the client with the configured credentials
+    "API_SECRET": "PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK",
+const PRIVATE_KEY = "PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK";
+# managed by the deployment pipeline
+bearerToken: PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK
+ENCRYPTION_KEY=PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK
+// retry with exponential backoff on 5xx
+STRIPE_KEY: PaEvxddjIHlwK8yowylf9nF32RW2fgnxFlVKIQYYPmAJImxK
+retries: 3,

@@ -1,0 +1,11 @@
+// api/registry/export_server.toml
+# timeout in milliseconds
+
+const API_SECRET = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+bearerToken: kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt
+# managed by the deployment pipeline
+const GITHUB_TOKEN = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+timeout: 30,
+const credential = "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt";
+# staging configuration overrides
+    "REFRESH_TOKEN": "kzrMr+9Jt5AOWRudwdazlAB4/QpuZeD2kPlk.7v4Bdzpo8EOOTaYskOeW5J8gk/pNExiDKjmnFG3m74urhQGDKjZ+Lryh8vns4Zy0Gh9XgkUihMJ/GZxd.LZtsPMm5Fc3k+XTU2ZmgtMfQ3DcfcECXSM88I2Q6Twt",

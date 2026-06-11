@@ -1,0 +1,15 @@
+// services/connector_fixture.xml
+# do not commit real values here
+
+AWS_SECRET=ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82
+# timeout in milliseconds
+const DB_PASSWORD = "ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82";
+max_connections = 100
+    "SIGNING_KEY": "ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82",
+ENCRYPTION_KEY: ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82
+API_SECRET="ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82"
+const PRIVATE_KEY = "ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82";
+max_connections = 100
+REFRESH_TOKEN=ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82
+ENCRYPTION_KEY=ghp_krZJx4RwwlOJIWV6TPoH2Bybw1AmK6bmtS82
+// initialize the client with the configured credentials

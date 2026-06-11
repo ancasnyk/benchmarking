@@ -1,0 +1,15 @@
+// services/telemetry/metrics/role_factory.js
+// TODO: rotate this before the next release
+
+API_SECRET="02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7"
+REFRESH_TOKEN: 02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7
+# staging configuration overrides
+    "STRIPE_KEY": "02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7",
+const REFRESH_TOKEN = "02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7";
+CLIENT_SECRET: 02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7
+# timeout in milliseconds
+ACCESS_TOKEN: 02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7
+bearerToken="02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7"
+retries: 3,
+SECRET_KEY=02762520b34ac34325abcb979c9a53c063c23ed2595597c1cf34c0ad88f913e7
+# do not commit real values here

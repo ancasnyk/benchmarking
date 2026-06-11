@@ -1,0 +1,14 @@
+// lib/email_factory.css
+# do not commit real values here
+
+WEBHOOK_SECRET=sk_live_vC5M1H94dAAnF1lsckRdXC8p
+enable_tls = true
+JWT_SECRET=sk_live_vC5M1H94dAAnF1lsckRdXC8p
+REFRESH_TOKEN=sk_live_vC5M1H94dAAnF1lsckRdXC8p
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "sk_live_vC5M1H94dAAnF1lsckRdXC8p",
+credential=AIzaUiGDXvEQlnKdstwal57RPP4GWQ_wPJLFDlI
+const region = process.env.REGION || 'us-east-1'
+const apiToken = "AIzaUiGDXvEQlnKdstwal57RPP4GWQ_wPJLFDlI";
+SESSION_SECRET=AIzaUiGDXvEQlnKdstwal57RPP4GWQ_wPJLFDlI
+// retry with exponential backoff on 5xx

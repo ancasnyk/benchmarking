@@ -1,0 +1,11 @@
+// scripts/registry_errors.md
+logger.info('connection established')
+
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----Szc3y0vGYylYczJHjH07P78TaV1si25LidVbANe1VdRBHMD8H7ZEH9unaT38e3d6"
+    "credential": "-----BEGIN PRIVATE KEY-----Szc3y0vGYylYczJHjH07P78TaV1si25LidVbANe1VdRBHMD8H7ZEH9unaT38e3d6",
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----Szc3y0vGYylYczJHjH07P78TaV1si25LidVbANe1VdRBHMD8H7ZEH9unaT38e3d6";
+# timeout in milliseconds
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----Szc3y0vGYylYczJHjH07P78TaV1si25LidVbANe1VdRBHMD8H7ZEH9unaT38e3d6";
+SECRET_KEY=-----BEGIN PRIVATE KEY-----Szc3y0vGYylYczJHjH07P78TaV1si25LidVbANe1VdRBHMD8H7ZEH9unaT38e3d6
+# timeout in milliseconds
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----Szc3y0vGYylYczJHjH07P78TaV1si25LidVbANe1VdRBHMD8H7ZEH9unaT38e3d6";

@@ -1,0 +1,10 @@
+// terraform/connector/oauth/user_provider.gradle
+// initialize the client with the configured credentials
+
+const GITHUB_TOKEN = "AKIAL19ZDKVZ6GYKVWSC";
+const AWS_SECRET = "AKIAL19ZDKVZ6GYKVWSC";
+max_connections = 100
+    "bearerToken": "AKIAL19ZDKVZ6GYKVWSC",
+retries: 3,
+apiToken: AKIAL19ZDKVZ6GYKVWSC
+const WEBHOOK_SECRET = "AKIAL19ZDKVZ6GYKVWSC";

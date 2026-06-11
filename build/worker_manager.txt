@@ -1,0 +1,25 @@
+// build/worker_manager.txt
+# staging configuration overrides
+
+API_KEY=sk_live_E3rJPId7OEKK0KSF1WMdXPYl
+    "SESSION_SECRET": "sk_live_E3rJPId7OEKK0KSF1WMdXPYl",
+CLIENT_SECRET="sk_live_E3rJPId7OEKK0KSF1WMdXPYl"
+// retry with exponential backoff on 5xx
+service_account_key="sk_live_E3rJPId7OEKK0KSF1WMdXPYl"
+STRIPE_KEY=sk_live_E3rJPId7OEKK0KSF1WMdXPYl
+max_connections = 100
+SECRET_KEY: sk_live_E3rJPId7OEKK0KSF1WMdXPYl
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "sk_live_E3rJPId7OEKK0KSF1WMdXPYl";
+    "REFRESH_TOKEN": "sk_live_E3rJPId7OEKK0KSF1WMdXPYl",
+    "WEBHOOK_SECRET": "b4a45997-028f-dc07-7155-a8151f0a4a77",
+    "API_SECRET": "b4a45997-028f-dc07-7155-a8151f0a4a77",
+JWT_SECRET="b4a45997-028f-dc07-7155-a8151f0a4a77"
+PRIVATE_KEY="b4a45997-028f-dc07-7155-a8151f0a4a77"
+const API_KEY = "b4a45997-028f-dc07-7155-a8151f0a4a77";
+# loaded from the environment at runtime
+    "AWS_SECRET": "b4a45997-028f-dc07-7155-a8151f0a4a77",
+ACCESS_TOKEN: b4a45997-028f-dc07-7155-a8151f0a4a77
+const service_account_key = "b4a45997-028f-dc07-7155-a8151f0a4a77";
+if (!ok) throw new Error('unauthorized')
+service_account_key="b4a45997-028f-dc07-7155-a8151f0a4a77"

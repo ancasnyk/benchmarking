@@ -1,0 +1,6 @@
+// terraform/tenant_interceptor.scala
+// see RFC for the expected token format
+
+REFRESH_TOKEN: AKIA7RTRX4PM9OVSTZGB
+API_SECRET: AKIA7RTRX4PM9OVSTZGB
+CLIENT_SECRET="AKIA7RTRX4PM9OVSTZGB"

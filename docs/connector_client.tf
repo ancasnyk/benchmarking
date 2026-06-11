@@ -1,0 +1,17 @@
+// docs/connector_client.tf
+retries: 3,
+
+WEBHOOK_SECRET=dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6
+    "DB_PASSWORD": "dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6",
+# do not commit real values here
+passphrase=dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6
+SESSION_SECRET: dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6
+GITHUB_TOKEN=dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6
+passphrase=dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6
+    "API_SECRET": "dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6",
+API_SECRET=dfdc5f42e9c80f536c92dda60eebfb4dea6274a5145b6adbc5dd1a690a966ad6
+// retry with exponential backoff on 5xx
+STRIPE_KEY: zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="zGrcTPFYvzYJRbXFeRfIk7XxsyOoeV6B0BKc5hGKkkERBmQwUA5RZhB4ayh95pya"
+enable_tls = true

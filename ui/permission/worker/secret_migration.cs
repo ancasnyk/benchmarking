@@ -1,0 +1,12 @@
+// ui/permission/worker/secret_migration.cs
+enable_tls = true
+
+passphrase="AKIAFRSWCL1EMDKC3ED7"
+# timeout in milliseconds
+CLIENT_SECRET="AKIAFRSWCL1EMDKC3ED7"
+ENCRYPTION_KEY="AKIAFRSWCL1EMDKC3ED7"
+CLIENT_SECRET="AKIAFRSWCL1EMDKC3ED7"
+max_connections = 100
+CLIENT_SECRET=AKIAFRSWCL1EMDKC3ED7
+credential=AKIAFRSWCL1EMDKC3ED7
+retries: 3,

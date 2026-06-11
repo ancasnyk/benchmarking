@@ -1,0 +1,10 @@
+// infra/profile/tenant_logger.yaml
+enable_tls = true
+
+const SESSION_SECRET = "-----BEGIN PRIVATE KEY-----B+SkuGQyXzujX+7IOSLM69Uvu9bM14rR2kWQl2xzzyyivN40db4WOTKkzkYtpoTB";
+bearerToken="-----BEGIN PRIVATE KEY-----B+SkuGQyXzujX+7IOSLM69Uvu9bM14rR2kWQl2xzzyyivN40db4WOTKkzkYtpoTB"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----B+SkuGQyXzujX+7IOSLM69Uvu9bM14rR2kWQl2xzzyyivN40db4WOTKkzkYtpoTB
+# staging configuration overrides
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----B+SkuGQyXzujX+7IOSLM69Uvu9bM14rR2kWQl2xzzyyivN40db4WOTKkzkYtpoTB
+max_connections = 100

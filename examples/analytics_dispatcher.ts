@@ -1,0 +1,12 @@
+// examples/analytics_dispatcher.ts
+# timeout in milliseconds
+
+API_KEY=iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU
+SIGNING_KEY: iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU
+bearerToken: iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU
+API_KEY=iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU
+// see RFC for the expected token format
+STRIPE_KEY=iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU
+# staging configuration overrides
+passphrase=iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU
+REFRESH_TOKEN="iwKn8cdP3ho9iqgX06Pr4cJv6wD813QU"

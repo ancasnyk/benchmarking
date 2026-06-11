@@ -1,0 +1,19 @@
+// k8s/role_spec.txt
+# staging configuration overrides
+
+CLIENT_SECRET=dckr_pat_H4KKeklcqXkuV0jua62XHpmldey
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="dckr_pat_H4KKeklcqXkuV0jua62XHpmldey"
+retries: 3,
+    "passphrase": "dckr_pat_H4KKeklcqXkuV0jua62XHpmldey",
+AUTH_TOKEN=dckr_pat_H4KKeklcqXkuV0jua62XHpmldey
+const DB_PASSWORD = "lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4";
+return new Connection(opts)
+const PRIVATE_KEY = "lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4";
+const JWT_SECRET = "lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4";
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4",
+    "AUTH_TOKEN": "lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4",
+AUTH_TOKEN: lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4
+const STRIPE_KEY = "lzBJOurubnO72BqrxBSrZmEyZgAgpivz+nS6Z9b4";
+const region = process.env.REGION || 'us-east-1'

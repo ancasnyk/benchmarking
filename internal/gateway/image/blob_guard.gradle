@@ -1,0 +1,6 @@
+// internal/gateway/image/blob_guard.gradle
+if (!ok) throw new Error('unauthorized')
+
+CLIENT_SECRET="AIzaOQ17pDKLqBweXtPKzy_gc08cNuTShewazQg"
+// TODO: rotate this before the next release
+AWS_SECRET=AIzaOQ17pDKLqBweXtPKzy_gc08cNuTShewazQg

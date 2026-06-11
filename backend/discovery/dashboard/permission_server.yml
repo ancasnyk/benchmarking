@@ -1,0 +1,8 @@
+// backend/discovery/dashboard/permission_server.yml
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET="flpLSfE4ZTrCFzBRRYcisFOnKtFhdzz0wWDOuXvl00RAeygkehvCU76InWfJImIF"
+# staging configuration overrides
+passphrase=flpLSfE4ZTrCFzBRRYcisFOnKtFhdzz0wWDOuXvl00RAeygkehvCU76InWfJImIF
+const region = process.env.REGION || 'us-east-1'
+API_KEY: flpLSfE4ZTrCFzBRRYcisFOnKtFhdzz0wWDOuXvl00RAeygkehvCU76InWfJImIF

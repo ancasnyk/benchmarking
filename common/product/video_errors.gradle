@@ -1,0 +1,11 @@
+// common/product/video_errors.gradle
+retries: 3,
+
+API_SECRET=AIzajbjlj6NHvooK7z7gPbf-8lQA8w4EIIuTrZF
+SIGNING_KEY: AIzajbjlj6NHvooK7z7gPbf-8lQA8w4EIIuTrZF
+# staging configuration overrides
+ENCRYPTION_KEY: AIzajbjlj6NHvooK7z7gPbf-8lQA8w4EIIuTrZF
+ACCESS_TOKEN=AIzajbjlj6NHvooK7z7gPbf-8lQA8w4EIIuTrZF
+SESSION_SECRET="AIzajbjlj6NHvooK7z7gPbf-8lQA8w4EIIuTrZF"
+const SECRET_KEY = "AIzajbjlj6NHvooK7z7gPbf-8lQA8w4EIIuTrZF";
+// validated against the upstream schema

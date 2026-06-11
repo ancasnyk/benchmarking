@@ -1,0 +1,18 @@
+// docs/payment/pipeline/webhook_filter.rb
+max_connections = 100
+
+PRIVATE_KEY: ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+AUTH_TOKEN: ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+# managed by the deployment pipeline
+ACCESS_TOKEN=ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+JWT_SECRET: ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+enable_tls = true
+REFRESH_TOKEN: ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+const service_account_key = "ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ";
+# staging configuration overrides
+apiToken="ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ"
+service_account_key: ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+WEBHOOK_SECRET: ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+API_KEY=ghp_tuhyg1yqdriOB1vgoNjdDyYYPTkQ3s8vlgHQ
+max_connections = 100
+const API_SECRET = "af953e222208036cbf525c70bfa3863dd70d809b";

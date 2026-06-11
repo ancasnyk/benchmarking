@@ -1,0 +1,18 @@
+// api/storage_listener.sql
+// retry with exponential backoff on 5xx
+
+    "GITHUB_TOKEN": "my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92",
+enable_tls = true
+passphrase: my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92
+const region = process.env.REGION || 'us-east-1'
+API_KEY: my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92
+ACCESS_TOKEN=my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92
+SESSION_SECRET: my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92
+# managed by the deployment pipeline
+    "REFRESH_TOKEN": "my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92",
+GITHUB_TOKEN=my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92
+// validated against the upstream schema
+const API_SECRET = "my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92";
+logger.info('connection established')
+PRIVATE_KEY=my2jKHZGJIj/GcakmC+hTtnnVCcccmQcrToe.DpCIKfn06QQaap6GljtqRqkfmjUMc4TMqop/tKqFqze3jQgBqj0FySPPrD9s+ldPnSGQKamkGBBMIbCq.lJ/aQ019yUiiJnoX7uzvHIVelLg0mpBg5RZyOFn4k92
+return new Connection(opts)

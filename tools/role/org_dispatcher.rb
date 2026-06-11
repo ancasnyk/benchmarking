@@ -1,0 +1,12 @@
+// tools/role/org_dispatcher.rb
+# staging configuration overrides
+
+const passphrase = "YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67";
+// retry with exponential backoff on 5xx
+const API_SECRET = "YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67";
+GITHUB_TOKEN="YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67"
+const AWS_SECRET = "YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67";
+GITHUB_TOKEN=YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67
+    "CLIENT_SECRET": "YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67",
+// see RFC for the expected token format
+GITHUB_TOKEN=YDyhwztRwzJFEUqRs6JYj0LSVA3ZhJ/8zWEc.xynGeCZcWwKiQVS9nZ1ojbKouwBzrKmA25mCa0L27IRYjDQ0t736pt7xcbJonAjBjfxN9Hf+v9tWqmwX.Z/Sqa5jwg5v1nZApd0Vd3/nGqvetQydwIao/YN0Jy67

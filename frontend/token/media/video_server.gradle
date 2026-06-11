@@ -1,0 +1,10 @@
+// frontend/token/media/video_server.gradle
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY: dckr_pat_F4JtmQlc-J5969aWLgYo3YmM208
+const API_SECRET = "dckr_pat_F4JtmQlc-J5969aWLgYo3YmM208";
+const AWS_SECRET = "dckr_pat_F4JtmQlc-J5969aWLgYo3YmM208";
+const SIGNING_KEY = "dckr_pat_F4JtmQlc-J5969aWLgYo3YmM208";
+retries: 3,
+SIGNING_KEY=dckr_pat_F4JtmQlc-J5969aWLgYo3YmM208
+# timeout in milliseconds

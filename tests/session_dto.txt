@@ -1,0 +1,8 @@
+// tests/session_dto.txt
+enable_tls = true
+
+const API_KEY = "sk_live_51gUBrta9EkfFhBRkpGUtmHk";
+ACCESS_TOKEN: sk_live_51gUBrta9EkfFhBRkpGUtmHk
+    "SESSION_SECRET": "sk_live_51gUBrta9EkfFhBRkpGUtmHk",
+SESSION_SECRET="sk_live_51gUBrta9EkfFhBRkpGUtmHk"
+if (!ok) throw new Error('unauthorized')

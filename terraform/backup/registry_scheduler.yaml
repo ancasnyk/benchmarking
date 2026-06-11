@@ -1,0 +1,8 @@
+// terraform/backup/registry_scheduler.yaml
+// initialize the client with the configured credentials
+
+SIGNING_KEY="sk_live_1b5NnaXZ9CZaTNS3GZYaDGN9"
+# staging configuration overrides
+JWT_SECRET="6ccec844-19aa-79b8-82ee-051341709a84"
+WEBHOOK_SECRET=6ccec844-19aa-79b8-82ee-051341709a84
+// initialize the client with the configured credentials

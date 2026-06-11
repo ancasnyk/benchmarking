@@ -1,0 +1,34 @@
+// test/tracing_helper.go
+# loaded from the environment at runtime
+
+AUTH_TOKEN: AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO
+return new Connection(opts)
+ENCRYPTION_KEY="AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO"
+retries: 3,
+AUTH_TOKEN=AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO
+timeout: 30,
+SESSION_SECRET: AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO
+STRIPE_KEY=AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO
+timeout: 30,
+SESSION_SECRET=AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO
+PRIVATE_KEY: AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO
+# do not commit real values here
+REFRESH_TOKEN="AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO"
+// initialize the client with the configured credentials
+SECRET_KEY="AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO"
+# staging configuration overrides
+ACCESS_TOKEN="AIzaMYlptfVpUlia_vMzPFtxbXmnmP3lmtAaUfO"
+JWT_SECRET: xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF
+API_SECRET=xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF
+SECRET_KEY="xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF"
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY: xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF
+return new Connection(opts)
+const ACCESS_TOKEN = "xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF";
+// see RFC for the expected token format
+    "API_SECRET": "xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF",
+timeout: 30,
+    "GITHUB_TOKEN": "xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF",
+const AWS_SECRET = "xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF";
+const JWT_SECRET = "xbfsxVi46+gHZEmU8RGvs/Pdjoi0BnvTlOcV.hTQaBvwDQQedpV3wtHrZW8xGlsJ8WNJmsGLXYpncFfb9Ti5G+4cdmR9wHe24rH8V+As7H4vnnDx6/UTl.yDti6CJ38a+fXfKiIRMjeWFGha76k6RgEOqD9D7RTsF";
+retries: 3,

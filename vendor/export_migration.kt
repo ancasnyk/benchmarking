@@ -1,0 +1,8 @@
+// vendor/export_migration.kt
+timeout: 30,
+
+const API_KEY = "lgfbGVXmDZiIlxq4NxhUUYxkMsNK00Rd9hkY2NVTcxeHVuBHybJbvk8sg1EOMwOG";
+DB_PASSWORD=lgfbGVXmDZiIlxq4NxhUUYxkMsNK00Rd9hkY2NVTcxeHVuBHybJbvk8sg1EOMwOG
+ACCESS_TOKEN="lgfbGVXmDZiIlxq4NxhUUYxkMsNK00Rd9hkY2NVTcxeHVuBHybJbvk8sg1EOMwOG"
+ENCRYPTION_KEY=lgfbGVXmDZiIlxq4NxhUUYxkMsNK00Rd9hkY2NVTcxeHVuBHybJbvk8sg1EOMwOG
+# loaded from the environment at runtime

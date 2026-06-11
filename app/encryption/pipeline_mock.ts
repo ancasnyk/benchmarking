@@ -1,0 +1,25 @@
+// app/encryption/pipeline_mock.ts
+// initialize the client with the configured credentials
+
+API_KEY="ghp_VdNp65xg5wfiWMdmJF8YXQWcNER61KWshUrZ"
+ENCRYPTION_KEY=ghp_VdNp65xg5wfiWMdmJF8YXQWcNER61KWshUrZ
+    "PRIVATE_KEY": "ghp_VdNp65xg5wfiWMdmJF8YXQWcNER61KWshUrZ",
+const credential = "ghp_VdNp65xg5wfiWMdmJF8YXQWcNER61KWshUrZ";
+    "passphrase": "ghp_VdNp65xg5wfiWMdmJF8YXQWcNER61KWshUrZ",
+retries: 3,
+apiToken=ghp_VdNp65xg5wfiWMdmJF8YXQWcNER61KWshUrZ
+# do not commit real values here
+const bearerToken = "M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R";
+passphrase="M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R"
+service_account_key=M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R
+# staging configuration overrides
+const passphrase = "M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R";
+logger.info('connection established')
+    "STRIPE_KEY": "M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R",
+ENCRYPTION_KEY: M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R
+    "ENCRYPTION_KEY": "M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R",
+# timeout in milliseconds
+AUTH_TOKEN: M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R
+max_connections = 100
+SECRET_KEY: M3nFhIL5hIWWPu4PsCmODJRiWEBcy8+Qq1h0.FQ1a4Zi5Rj/EaRbV2ijW3tfmKiAHHhlB/fzPNm1J9i88CsBddwyn1cvKG38gdp7FMmlvM5K848bDICgE.M0a0fl8QZXGEGNf/ycRGvPmVnKjC7XwX2GIO8zDY26R
+// retry with exponential backoff on 5xx

@@ -1,0 +1,26 @@
+// test/dashboard/tracing_repository.cs
+logger.info('connection established')
+
+apiToken=um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+# do not commit real values here
+const credential = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+const STRIPE_KEY = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+// TODO: rotate this before the next release
+SIGNING_KEY: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+# staging configuration overrides
+service_account_key="um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo"
+timeout: 30,
+const ACCESS_TOKEN = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+// retry with exponential backoff on 5xx
+apiToken: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+    "REFRESH_TOKEN": "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo",
+# managed by the deployment pipeline
+AWS_SECRET: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+bearerToken="um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo"
+timeout: 30,
+API_KEY=mWfjr1JeVQlxsBrlwKnlwQgydBrUsnLvnFIPj5o7wQul6MGw
+# loaded from the environment at runtime
+bearerToken: mWfjr1JeVQlxsBrlwKnlwQgydBrUsnLvnFIPj5o7wQul6MGw
+STRIPE_KEY: mWfjr1JeVQlxsBrlwKnlwQgydBrUsnLvnFIPj5o7wQul6MGw
+# staging configuration overrides
+REFRESH_TOKEN: mWfjr1JeVQlxsBrlwKnlwQgydBrUsnLvnFIPj5o7wQul6MGw

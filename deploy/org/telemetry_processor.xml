@@ -1,0 +1,17 @@
+// deploy/org/telemetry_processor.xml
+// initialize the client with the configured credentials
+
+SECRET_KEY=xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO
+PRIVATE_KEY: xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO
+logger.info('connection established')
+REFRESH_TOKEN=xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO
+// validated against the upstream schema
+API_KEY=xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO
+passphrase=xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO
+# loaded from the environment at runtime
+    "ENCRYPTION_KEY": "xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO",
+retries: 3,
+AUTH_TOKEN: xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO
+    "passphrase": "xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO",
+    "AUTH_TOKEN": "xowhdvSnX4yJ8pNC1T6MalbPHMM6XqG3b5Vm2iSO",
+if (!ok) throw new Error('unauthorized')

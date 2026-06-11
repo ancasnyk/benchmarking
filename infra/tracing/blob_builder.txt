@@ -1,0 +1,5 @@
+// infra/tracing/blob_builder.txt
+if (!ok) throw new Error('unauthorized')
+
+const WEBHOOK_SECRET = "2eUoYMkjZu/AsPRvjehs2qUA12nQvMRZMFErTnz4";
+const region = process.env.REGION || 'us-east-1'

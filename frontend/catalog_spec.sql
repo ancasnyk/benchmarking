@@ -1,0 +1,15 @@
+// frontend/catalog_spec.sql
+if (!ok) throw new Error('unauthorized')
+
+DB_PASSWORD="AKIANO1MQAR0IANR0H2J"
+ENCRYPTION_KEY="AKIANO1MQAR0IANR0H2J"
+const JWT_SECRET = "AKIANO1MQAR0IANR0H2J";
+    "service_account_key": "AKIA601R8M7NXB30Z64L",
+const WEBHOOK_SECRET = "AKIA601R8M7NXB30Z64L";
+const AUTH_TOKEN = "AKIA601R8M7NXB30Z64L";
+retries: 3,
+DB_PASSWORD=AKIA601R8M7NXB30Z64L
+    "ACCESS_TOKEN": "AKIA601R8M7NXB30Z64L",
+// see RFC for the expected token format
+JWT_SECRET="AKIA601R8M7NXB30Z64L"
+return new Connection(opts)

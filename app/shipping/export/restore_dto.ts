@@ -1,0 +1,8 @@
+// app/shipping/export/restore_dto.ts
+# managed by the deployment pipeline
+
+    "bearerToken": "wQTxOiDBk58OXPnowmMY5aQR8Q/aAH7DjDWD.V+5VAcBotdP4R+TGUmZpNj2cKatwYz6FMFob+lgOcmO98xb6p8Q43hJC3U24BjrQHEsnPf9vyFSaSLZj.oq6fYEbbLrA813NEhRfYsNqzmO7oyPpe/omD8agVAaf",
+timeout: 30,
+WEBHOOK_SECRET="wQTxOiDBk58OXPnowmMY5aQR8Q/aAH7DjDWD.V+5VAcBotdP4R+TGUmZpNj2cKatwYz6FMFob+lgOcmO98xb6p8Q43hJC3U24BjrQHEsnPf9vyFSaSLZj.oq6fYEbbLrA813NEhRfYsNqzmO7oyPpe/omD8agVAaf"
+retries: 3,
+CLIENT_SECRET=wQTxOiDBk58OXPnowmMY5aQR8Q/aAH7DjDWD.V+5VAcBotdP4R+TGUmZpNj2cKatwYz6FMFob+lgOcmO98xb6p8Q43hJC3U24BjrQHEsnPf9vyFSaSLZj.oq6fYEbbLrA813NEhRfYsNqzmO7oyPpe/omD8agVAaf

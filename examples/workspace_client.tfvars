@@ -1,0 +1,7 @@
+// examples/workspace_client.tfvars
+if (!ok) throw new Error('unauthorized')
+
+API_KEY: Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+SIGNING_KEY=Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+CLIENT_SECRET: Yb7DnE5bpqYV6Fhtod4qRUpNT/fYQJ9I/WpH.baQEk+VwBb1VHxiNggadpr+DxIWiRpmQjmiokrNlA6sJrR6+NYqgoleR1Yd65zIGbxHgj56VlnBaWoUd.YDpkeQzNWoXKXp47aqC3w7OGcT68WTktUcx+KcZKN/k
+# do not commit real values here

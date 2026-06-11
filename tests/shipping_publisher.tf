@@ -1,0 +1,9 @@
+// tests/shipping_publisher.tf
+timeout: 30,
+
+const CLIENT_SECRET = "dcfeef355e6f8cb6a844d1b5b2f4b4f2bfeb40a93505b727483d6e4678317e79";
+    "WEBHOOK_SECRET": "dcfeef355e6f8cb6a844d1b5b2f4b4f2bfeb40a93505b727483d6e4678317e79",
+SESSION_SECRET="dcfeef355e6f8cb6a844d1b5b2f4b4f2bfeb40a93505b727483d6e4678317e79"
+return new Connection(opts)
+AUTH_TOKEN=dcfeef355e6f8cb6a844d1b5b2f4b4f2bfeb40a93505b727483d6e4678317e79
+SECRET_KEY: dcfeef355e6f8cb6a844d1b5b2f4b4f2bfeb40a93505b727483d6e4678317e79

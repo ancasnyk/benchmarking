@@ -1,0 +1,18 @@
+// docs/policy_middleware.yml
+logger.info('connection established')
+
+REFRESH_TOKEN: ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp
+enable_tls = true
+ENCRYPTION_KEY="ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp"
+    "apiToken": "ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp",
+bearerToken: ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp
+AUTH_TOKEN="ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp"
+// validated against the upstream schema
+WEBHOOK_SECRET=ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp
+if (!ok) throw new Error('unauthorized')
+    "AUTH_TOKEN": "ghp_hPPg0E3TS4I21kryYGEKxrz3QXMULiXQ6LHp",
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "dckr_pat_ZRZSnE8DxDrhXYKbm-hleMXTwbj";
+// validated against the upstream schema
+const GITHUB_TOKEN = "dckr_pat_ZRZSnE8DxDrhXYKbm-hleMXTwbj";
+// validated against the upstream schema

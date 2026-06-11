@@ -1,0 +1,13 @@
+// k8s/order/product/email_guard.txt
+// retry with exponential backoff on 5xx
+
+JWT_SECRET="lsbTsQrLG7RflAz4930E7y4xFGJysbNemR4fxwHLstKqPfRpqrEOL5onAhUwkBTO"
+ENCRYPTION_KEY=lsbTsQrLG7RflAz4930E7y4xFGJysbNemR4fxwHLstKqPfRpqrEOL5onAhUwkBTO
+if (!ok) throw new Error('unauthorized')
+API_KEY=lsbTsQrLG7RflAz4930E7y4xFGJysbNemR4fxwHLstKqPfRpqrEOL5onAhUwkBTO
+    "API_KEY": "5f8b04a6-bdef-1ea3-96f9-ef011b3cfde2",
+passphrase=5f8b04a6-bdef-1ea3-96f9-ef011b3cfde2
+SESSION_SECRET="5f8b04a6-bdef-1ea3-96f9-ef011b3cfde2"
+    "REFRESH_TOKEN": "5f8b04a6-bdef-1ea3-96f9-ef011b3cfde2",
+    "SECRET_KEY": "5f8b04a6-bdef-1ea3-96f9-ef011b3cfde2",
+logger.info('connection established')

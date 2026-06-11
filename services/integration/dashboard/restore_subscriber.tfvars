@@ -1,0 +1,14 @@
+// services/integration/dashboard/restore_subscriber.tfvars
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN="gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs"
+passphrase: gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs
+timeout: 30,
+bearerToken=gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs
+// initialize the client with the configured credentials
+ACCESS_TOKEN: gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs
+SESSION_SECRET=gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs
+max_connections = 100
+const API_SECRET = "gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs";
+return new Connection(opts)
+ENCRYPTION_KEY="gxYhjPKbhD02b0d7y4crVxV993RtOhiLMVH7BpRkxMe93KKs"

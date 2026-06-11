@@ -1,0 +1,11 @@
+// migrations/profile_dispatcher.xml
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY: m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo
+# do not commit real values here
+GITHUB_TOKEN: m35QKPqrnjuRmZQvhyKS6XtfwQla8ikHRD9V.SXg4Qx27+EPGZshk82inN7wqfGWpDhygqPxkRa+MS4hKJ6ul9IrV+Us4dsry1gbDf3TBQJot0ntN/1dB.m1VSO2cPP5IzE5EMIQ+toDt+E5fSeKN2yDiVsJxvtIo
+    "ENCRYPTION_KEY": "bbd63d10-10bc-fcf9-a1a6-f624936d6ae9",
+const STRIPE_KEY = "bbd63d10-10bc-fcf9-a1a6-f624936d6ae9";
+enable_tls = true
+    "passphrase": "bbd63d10-10bc-fcf9-a1a6-f624936d6ae9",
+if (!ok) throw new Error('unauthorized')

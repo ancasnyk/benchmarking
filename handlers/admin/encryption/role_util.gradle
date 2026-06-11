@@ -1,0 +1,12 @@
+// handlers/admin/encryption/role_util.gradle
+timeout: 30,
+
+passphrase="ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh"
+credential="ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh"
+API_SECRET: ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh
+enable_tls = true
+STRIPE_KEY=ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh
+STRIPE_KEY: ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh
+CLIENT_SECRET: ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh
+# managed by the deployment pipeline
+SESSION_SECRET: ghp_HxitZ0j61p031c7MI1R5zwNBQ6qvYgjlKOlh

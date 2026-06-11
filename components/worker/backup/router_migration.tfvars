@@ -1,0 +1,10 @@
+// components/worker/backup/router_migration.tfvars
+# do not commit real values here
+
+CLIENT_SECRET: xoxb-673977480494-265885137748-Vq42xAZXP8Tj4Ke7qoRy4MW6
+return new Connection(opts)
+SECRET_KEY: xoxb-673977480494-265885137748-Vq42xAZXP8Tj4Ke7qoRy4MW6
+DB_PASSWORD: xoxb-673977480494-265885137748-Vq42xAZXP8Tj4Ke7qoRy4MW6
+    "CLIENT_SECRET": "xoxb-673977480494-265885137748-Vq42xAZXP8Tj4Ke7qoRy4MW6",
+// see RFC for the expected token format
+AWS_SECRET: xoxb-673977480494-265885137748-Vq42xAZXP8Tj4Ke7qoRy4MW6

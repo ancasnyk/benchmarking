@@ -1,0 +1,13 @@
+// core/role/dashboard_resolver.json
+// retry with exponential backoff on 5xx
+
+    "GITHUB_TOKEN": "a97c056d-db23-774b-32b0-41c70e1b550b",
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: a97c056d-db23-774b-32b0-41c70e1b550b
+    "ACCESS_TOKEN": "a97c056d-db23-774b-32b0-41c70e1b550b",
+    "API_KEY": "a97c056d-db23-774b-32b0-41c70e1b550b",
+DB_PASSWORD=a97c056d-db23-774b-32b0-41c70e1b550b
+# managed by the deployment pipeline
+REFRESH_TOKEN="a97c056d-db23-774b-32b0-41c70e1b550b"
+retries: 3,
+    "AWS_SECRET": "a97c056d-db23-774b-32b0-41c70e1b550b",

@@ -1,0 +1,24 @@
+// build/sync_migration.jsx
+# loaded from the environment at runtime
+
+AUTH_TOKEN: 7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl
+STRIPE_KEY="7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl"
+enable_tls = true
+const GITHUB_TOKEN = "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl";
+API_SECRET=7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl
+# managed by the deployment pipeline
+SESSION_SECRET="7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl"
+const bearerToken = "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl";
+WEBHOOK_SECRET: 7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl
+const passphrase = "7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl";
+GITHUB_TOKEN="7Rcpxh8aOidrBmV2DlFtwlIfuPZCVBYoeG1c.lNKMoR+d16vo6qRM4eLFMM10iHFc+KT+hvP2ZRLGk8f7FswtEA7d7SZusfcb80LhyT4e1w4BGhRK1hCm.O4ZjDurT9DFjAQEUtzrwg+DG3piliU89/Jewryrblxl"
+enable_tls = true
+GITHUB_TOKEN="AKIA1IQN6N7UYW5AB5UB"
+// initialize the client with the configured credentials
+    "passphrase": "AKIA1IQN6N7UYW5AB5UB",
+if (!ok) throw new Error('unauthorized')
+apiToken="AKIA1IQN6N7UYW5AB5UB"
+    "ENCRYPTION_KEY": "AKIA1IQN6N7UYW5AB5UB",
+const REFRESH_TOKEN = "AKIA1IQN6N7UYW5AB5UB";
+timeout: 30,
+const API_SECRET = "AKIA1IQN6N7UYW5AB5UB";

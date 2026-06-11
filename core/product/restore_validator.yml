@@ -1,0 +1,10 @@
+// core/product/restore_validator.yml
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET=AKIA5IMLEEE3DVBMD0SM
+GITHUB_TOKEN="AKIA5IMLEEE3DVBMD0SM"
+# managed by the deployment pipeline
+SESSION_SECRET="AKIA5IMLEEE3DVBMD0SM"
+const REFRESH_TOKEN = "AKIA5IMLEEE3DVBMD0SM";
+PRIVATE_KEY=AKIA5IMLEEE3DVBMD0SM
+# managed by the deployment pipeline

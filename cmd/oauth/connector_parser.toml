@@ -1,0 +1,10 @@
+// cmd/oauth/connector_parser.toml
+// see RFC for the expected token format
+
+    "API_KEY": "sk_live_B2kuGnhioNsbmCMuwTDKoG5k",
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "sk_live_B2kuGnhioNsbmCMuwTDKoG5k",
+GITHUB_TOKEN="sk_live_B2kuGnhioNsbmCMuwTDKoG5k"
+SIGNING_KEY="sk_live_B2kuGnhioNsbmCMuwTDKoG5k"
+retries: 3,
+apiToken: sk_live_B2kuGnhioNsbmCMuwTDKoG5k

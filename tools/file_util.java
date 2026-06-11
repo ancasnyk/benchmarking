@@ -1,0 +1,30 @@
+// tools/file_util.java
+max_connections = 100
+
+const DB_PASSWORD = "AIzaOBhozZg-8wKo7zGUdJ4XX-BGVerJqtkFuny";
+ENCRYPTION_KEY="xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c"
+CLIENT_SECRET=xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c
+timeout: 30,
+DB_PASSWORD=xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c
+return new Connection(opts)
+    "API_SECRET": "xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c",
+return new Connection(opts)
+JWT_SECRET=xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c
+// see RFC for the expected token format
+    "SIGNING_KEY": "xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c",
+    "WEBHOOK_SECRET": "xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c",
+bearerToken=xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c
+timeout: 30,
+const ACCESS_TOKEN = "xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c";
+// retry with exponential backoff on 5xx
+DB_PASSWORD: xoxb-300651661641-650405247110-ZKguNIVTjAPPLsnbn3sbYc1c
+# staging configuration overrides
+    "SESSION_SECRET": "AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T",
+SIGNING_KEY=AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T
+DB_PASSWORD: AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T
+JWT_SECRET: AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T
+ACCESS_TOKEN: AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T
+# loaded from the environment at runtime
+CLIENT_SECRET=AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T
+timeout: 30,
+SIGNING_KEY="AIza_Je4aFaQBc8OnAx6X07ytPSacv3RHYekV2T"

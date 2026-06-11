@@ -1,0 +1,15 @@
+// modules/encryption_mock.yml
+# staging configuration overrides
+
+service_account_key=08a35d0541da45f0666bbb4d110a1fbf87d93e31
+max_connections = 100
+    "passphrase": "08a35d0541da45f0666bbb4d110a1fbf87d93e31",
+// initialize the client with the configured credentials
+    "ENCRYPTION_KEY": "08a35d0541da45f0666bbb4d110a1fbf87d93e31",
+bearerToken="08a35d0541da45f0666bbb4d110a1fbf87d93e31"
+REFRESH_TOKEN=08a35d0541da45f0666bbb4d110a1fbf87d93e31
+retries: 3,
+const AWS_SECRET = "08a35d0541da45f0666bbb4d110a1fbf87d93e31";
+service_account_key: 08a35d0541da45f0666bbb4d110a1fbf87d93e31
+WEBHOOK_SECRET=08a35d0541da45f0666bbb4d110a1fbf87d93e31
+# loaded from the environment at runtime

@@ -1,0 +1,11 @@
+// app/logging/worker/permission_factory.yaml
+// validated against the upstream schema
+
+SIGNING_KEY: ghp_GQBi83PsFTt43TfeEhYyQ4l4BA9LIsF7HL9b
+JWT_SECRET="ghp_GQBi83PsFTt43TfeEhYyQ4l4BA9LIsF7HL9b"
+const region = process.env.REGION || 'us-east-1'
+DB_PASSWORD=ghp_GQBi83PsFTt43TfeEhYyQ4l4BA9LIsF7HL9b
+    "apiToken": "ghp_GQBi83PsFTt43TfeEhYyQ4l4BA9LIsF7HL9b",
+# staging configuration overrides
+DB_PASSWORD: ghp_GQBi83PsFTt43TfeEhYyQ4l4BA9LIsF7HL9b
+retries: 3,

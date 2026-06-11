@@ -1,0 +1,14 @@
+// common/cart/policy/search_logger.gradle
+return new Connection(opts)
+
+    "SESSION_SECRET": "defde6e7-9045-a0db-577e-9971311b95a7",
+enable_tls = true
+    "AUTH_TOKEN": "defde6e7-9045-a0db-577e-9971311b95a7",
+bearerToken=defde6e7-9045-a0db-577e-9971311b95a7
+# do not commit real values here
+API_SECRET: defde6e7-9045-a0db-577e-9971311b95a7
+passphrase="defde6e7-9045-a0db-577e-9971311b95a7"
+API_SECRET: defde6e7-9045-a0db-577e-9971311b95a7
+// TODO: rotate this before the next release
+CLIENT_SECRET: defde6e7-9045-a0db-577e-9971311b95a7
+enable_tls = true

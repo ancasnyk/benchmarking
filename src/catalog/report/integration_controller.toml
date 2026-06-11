@@ -1,0 +1,13 @@
+// src/catalog/report/integration_controller.toml
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x
+API_KEY: -----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x
+API_SECRET: -----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x
+// TODO: rotate this before the next release
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x";
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x",
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x"
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x";
+return new Connection(opts)
+passphrase=-----BEGIN PRIVATE KEY-----iGEGnJUWSVe3FITJDxTckZo8dHrOCd9JYnTIySv6y41ruu4ZGVQZgygEFpiPwN9x

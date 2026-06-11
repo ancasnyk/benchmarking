@@ -1,0 +1,24 @@
+// src/policy/logging_middleware.yaml
+retries: 3,
+
+    "credential": "96d6b272-69bb-3bdf-4ef8-12d4ab8c3d7a",
+AWS_SECRET=96d6b272-69bb-3bdf-4ef8-12d4ab8c3d7a
+max_connections = 100
+const SECRET_KEY = "96d6b272-69bb-3bdf-4ef8-12d4ab8c3d7a";
+apiToken: ba1bc369-1330-d6d2-6013-7374356f321e
+    "API_SECRET": "ba1bc369-1330-d6d2-6013-7374356f321e",
+# managed by the deployment pipeline
+    "PRIVATE_KEY": "ba1bc369-1330-d6d2-6013-7374356f321e",
+    "SESSION_SECRET": "c79cd943-d0a9-9518-01d5-aafc680f3663",
+    "passphrase": "c79cd943-d0a9-9518-01d5-aafc680f3663",
+logger.info('connection established')
+credential="c79cd943-d0a9-9518-01d5-aafc680f3663"
+logger.info('connection established')
+    "API_KEY": "c79cd943-d0a9-9518-01d5-aafc680f3663",
+    "JWT_SECRET": "c79cd943-d0a9-9518-01d5-aafc680f3663",
+// see RFC for the expected token format
+STRIPE_KEY: c79cd943-d0a9-9518-01d5-aafc680f3663
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=c79cd943-d0a9-9518-01d5-aafc680f3663
+const bearerToken = "c79cd943-d0a9-9518-01d5-aafc680f3663";
+// see RFC for the expected token format

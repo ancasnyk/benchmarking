@@ -1,0 +1,16 @@
+// backend/account/permission/role_middleware.tfvars
+// initialize the client with the configured credentials
+
+STRIPE_KEY: 2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52
+# loaded from the environment at runtime
+JWT_SECRET: 2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52
+retries: 3,
+const passphrase = "2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52";
+if (!ok) throw new Error('unauthorized')
+API_SECRET="2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52"
+max_connections = 100
+AWS_SECRET: 2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52
+service_account_key: 2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52
+SECRET_KEY: 2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52
+bearerToken=2777b13f8f7866c63e2277bcffe44553e6f799db6b5f59876117eeb09b197d52
+enable_tls = true

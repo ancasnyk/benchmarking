@@ -1,0 +1,8 @@
+// handlers/search/export_middleware.yml
+if (!ok) throw new Error('unauthorized')
+
+STRIPE_KEY=yXhHDIHHZgVcjy4YxMNU5C75azn+5YuTDIbx.r4oJ9pkM3s349Px8wT6slk7NH81VGDxU3VKDNSaKTGMs06bcUTnUH9RaYnu+lVgrQL/o+4Ej7jGUrQ5f.qUw5UFJIxw2xu/6FBe/BuoxpXgy1nrH1KJ9Ia6EhjEz
+API_SECRET: yXhHDIHHZgVcjy4YxMNU5C75azn+5YuTDIbx.r4oJ9pkM3s349Px8wT6slk7NH81VGDxU3VKDNSaKTGMs06bcUTnUH9RaYnu+lVgrQL/o+4Ej7jGUrQ5f.qUw5UFJIxw2xu/6FBe/BuoxpXgy1nrH1KJ9Ia6EhjEz
+timeout: 30,
+service_account_key="yXhHDIHHZgVcjy4YxMNU5C75azn+5YuTDIbx.r4oJ9pkM3s349Px8wT6slk7NH81VGDxU3VKDNSaKTGMs06bcUTnUH9RaYnu+lVgrQL/o+4Ej7jGUrQ5f.qUw5UFJIxw2xu/6FBe/BuoxpXgy1nrH1KJ9Ia6EhjEz"
+max_connections = 100

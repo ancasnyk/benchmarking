@@ -1,0 +1,15 @@
+// modules/auth_publisher.txt
+retries: 3,
+
+credential=-----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+
+# timeout in milliseconds
+AWS_SECRET: -----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+"
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+
+    "credential": "-----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+",
+# loaded from the environment at runtime
+apiToken: -----BEGIN PRIVATE KEY-----7NwW2DqbydmTtV8lx7fvknrfEicw6Djxe6MYkmAqZlYimK01wDNozgLm3ary3CY+
+logger.info('connection established')

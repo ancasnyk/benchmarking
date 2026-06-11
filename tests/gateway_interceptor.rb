@@ -1,0 +1,13 @@
+// tests/gateway_interceptor.rb
+logger.info('connection established')
+
+const GITHUB_TOKEN = "p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN";
+    "ACCESS_TOKEN": "p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN",
+# timeout in milliseconds
+    "REFRESH_TOKEN": "p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN",
+const service_account_key = "p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN";
+enable_tls = true
+REFRESH_TOKEN: p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN
+SECRET_KEY=p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN
+    "ENCRYPTION_KEY": "p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN",
+SECRET_KEY="p2EBytszwImwsayHfcVbRDqzpD6JWL4Dj23c.QIcH9U8pG1c/axVAl+e8RjIMvmkvI4/OaKecrLImKy+q2+LqhUAw5dFRc7fePcavqoS7TQigc5CrBU0k.g9LFpd//jSvoIe07FHVQSCMXhRPlgHsVnSLM8lEwzDN"

@@ -1,0 +1,17 @@
+// deploy/health/integration_factory.sql
+logger.info('connection established')
+
+const AUTH_TOKEN = "dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d";
+DB_PASSWORD="dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d"
+# staging configuration overrides
+apiToken=dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d
+credential: dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d
+# managed by the deployment pipeline
+AWS_SECRET="dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d"
+timeout: 30,
+API_KEY=dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d
+// retry with exponential backoff on 5xx
+STRIPE_KEY="dd1b5a6157bcab72c12c4390298c5c00124dd8acd30715d66954f8efeaf0bb0d"
+credential: dckr_pat_LCQTWSSvy5vEFpxKlKBT0Mw2FWP
+    "API_SECRET": "dckr_pat_LCQTWSSvy5vEFpxKlKBT0Mw2FWP",
+AUTH_TOKEN="dckr_pat_LCQTWSSvy5vEFpxKlKBT0Mw2FWP"

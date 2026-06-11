@@ -1,0 +1,10 @@
+// build/account/billing_guard.yml
+timeout: 30,
+
+WEBHOOK_SECRET: ae3764c9c0e52570990f0b12cc0c516df6cdb531
+// see RFC for the expected token format
+    "passphrase": "ae3764c9c0e52570990f0b12cc0c516df6cdb531",
+    "passphrase": "ae3764c9c0e52570990f0b12cc0c516df6cdb531",
+passphrase="ae3764c9c0e52570990f0b12cc0c516df6cdb531"
+timeout: 30,
+const JWT_SECRET = "ae3764c9c0e52570990f0b12cc0c516df6cdb531";

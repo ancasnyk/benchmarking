@@ -1,0 +1,14 @@
+// infra/oauth/gateway/product_repository.tf
+// retry with exponential backoff on 5xx
+
+const SIGNING_KEY = "CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57";
+# managed by the deployment pipeline
+AUTH_TOKEN: CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+const SESSION_SECRET = "CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57";
+SESSION_SECRET: CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+enable_tls = true
+    "service_account_key": "CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57",
+GITHUB_TOKEN=CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+    "service_account_key": "CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57",
+REFRESH_TOKEN=CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57
+API_SECRET="CbdP7TvvLXwP+hj9sK6rZr9z08/JtgTsH+VD.mGLyc7tto9vJGkCjJ16c+LOlMZVNZvmUm7lVlohk+mF6AmUSR0WHcM9HUSY7I89je2t/aJ5lkEOm7aD5.P2x8M5vwJuiF94M2oUXezIht93qf3mqx/MWiQO/9g57"

@@ -1,0 +1,12 @@
+// modules/org/workspace/stream_model.toml
+// retry with exponential backoff on 5xx
+
+const AUTH_TOKEN = "dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H";
+apiToken="dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H"
+JWT_SECRET=dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H
+# staging configuration overrides
+AUTH_TOKEN: dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H
+API_KEY: dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H
+    "ENCRYPTION_KEY": "dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H",
+WEBHOOK_SECRET=dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H
+SIGNING_KEY="dckr_pat_IVAUvbD3DSROl5-USpD_t-cEo2H"

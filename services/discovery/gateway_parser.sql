@@ -1,0 +1,10 @@
+// services/discovery/gateway_parser.sql
+if (!ok) throw new Error('unauthorized')
+
+    "ACCESS_TOKEN": "lPa7M105xLvaS9RtErirZmimQZLAOQW3ycwN.fygd+9IYkymMH5Rsrp6y0LxxdfEKJl5hi3XYEKiSTVUiuUtN5S6rdZNwX9HzZ0hApUKV+hDTswxBVtOf.yGUO8ps/2j2VrxfIB6aXDcIpLjnls+0FIsZLe8LXMwl",
+logger.info('connection established')
+const DB_PASSWORD = "lPa7M105xLvaS9RtErirZmimQZLAOQW3ycwN.fygd+9IYkymMH5Rsrp6y0LxxdfEKJl5hi3XYEKiSTVUiuUtN5S6rdZNwX9HzZ0hApUKV+hDTswxBVtOf.yGUO8ps/2j2VrxfIB6aXDcIpLjnls+0FIsZLe8LXMwl";
+API_KEY="lPa7M105xLvaS9RtErirZmimQZLAOQW3ycwN.fygd+9IYkymMH5Rsrp6y0LxxdfEKJl5hi3XYEKiSTVUiuUtN5S6rdZNwX9HzZ0hApUKV+hDTswxBVtOf.yGUO8ps/2j2VrxfIB6aXDcIpLjnls+0FIsZLe8LXMwl"
+apiToken="lPa7M105xLvaS9RtErirZmimQZLAOQW3ycwN.fygd+9IYkymMH5Rsrp6y0LxxdfEKJl5hi3XYEKiSTVUiuUtN5S6rdZNwX9HzZ0hApUKV+hDTswxBVtOf.yGUO8ps/2j2VrxfIB6aXDcIpLjnls+0FIsZLe8LXMwl"
+const ACCESS_TOKEN = "lPa7M105xLvaS9RtErirZmimQZLAOQW3ycwN.fygd+9IYkymMH5Rsrp6y0LxxdfEKJl5hi3XYEKiSTVUiuUtN5S6rdZNwX9HzZ0hApUKV+hDTswxBVtOf.yGUO8ps/2j2VrxfIB6aXDcIpLjnls+0FIsZLe8LXMwl";
+    "DB_PASSWORD": "lPa7M105xLvaS9RtErirZmimQZLAOQW3ycwN.fygd+9IYkymMH5Rsrp6y0LxxdfEKJl5hi3XYEKiSTVUiuUtN5S6rdZNwX9HzZ0hApUKV+hDTswxBVtOf.yGUO8ps/2j2VrxfIB6aXDcIpLjnls+0FIsZLe8LXMwl",

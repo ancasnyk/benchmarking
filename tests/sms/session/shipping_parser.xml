@@ -1,0 +1,9 @@
+// tests/sms/session/shipping_parser.xml
+# staging configuration overrides
+
+ENCRYPTION_KEY="xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L"
+// initialize the client with the configured credentials
+    "STRIPE_KEY": "xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L",
+REFRESH_TOKEN="xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L"
+# managed by the deployment pipeline
+PRIVATE_KEY=xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L

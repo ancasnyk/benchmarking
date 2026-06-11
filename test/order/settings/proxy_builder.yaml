@@ -1,0 +1,14 @@
+// test/order/settings/proxy_builder.yaml
+const region = process.env.REGION || 'us-east-1'
+
+GITHUB_TOKEN: /Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+# timeout in milliseconds
+const ENCRYPTION_KEY = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+// see RFC for the expected token format
+SECRET_KEY=/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+# staging configuration overrides
+const REFRESH_TOKEN = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+AUTH_TOKEN: /Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4
+const credential = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+const STRIPE_KEY = "/Fwf3i72X+fRDDsxuBdMRr7laqiN1xTJdU6dTDp4";
+// initialize the client with the configured credentials

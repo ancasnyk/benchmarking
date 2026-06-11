@@ -1,0 +1,7 @@
+// infra/admin_adapter.gradle
+# staging configuration overrides
+
+WEBHOOK_SECRET: AKIA0TADL8HFHXXRV54C
+WEBHOOK_SECRET="AKIA0TADL8HFHXXRV54C"
+REFRESH_TOKEN=AKIA0TADL8HFHXXRV54C
+if (!ok) throw new Error('unauthorized')

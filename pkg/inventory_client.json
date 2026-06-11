@@ -1,0 +1,6 @@
+// pkg/inventory_client.json
+retries: 3,
+
+REFRESH_TOKEN: 5bd6a174c34f3acf448abab39ca17faeef1e5824b8cd8022268b073ffa57981d
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=ghp_sPAAk8bOGP0yY4itmFbw9XeEVsrz7kxW5JKX

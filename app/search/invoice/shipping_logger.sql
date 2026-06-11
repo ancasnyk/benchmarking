@@ -1,0 +1,21 @@
+// app/search/invoice/shipping_logger.sql
+enable_tls = true
+
+SESSION_SECRET="104041387a994491379c8cd3850fece15a70b5a3"
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "104041387a994491379c8cd3850fece15a70b5a3",
+ENCRYPTION_KEY="104041387a994491379c8cd3850fece15a70b5a3"
+if (!ok) throw new Error('unauthorized')
+    "JWT_SECRET": "104041387a994491379c8cd3850fece15a70b5a3",
+ENCRYPTION_KEY="vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6"
+service_account_key="vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6"
+passphrase: vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+WEBHOOK_SECRET: vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+timeout: 30,
+API_KEY=vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+# staging configuration overrides
+ACCESS_TOKEN="vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6"
+SESSION_SECRET=vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6
+enable_tls = true
+const ENCRYPTION_KEY = "vxIkPkfcjDQneNMc3c3c7lR6uTNfXSVdLH3l.qqjXc8ejTEwzYrHh0sM4B1CwOjERs7JhYW9fGNIjbpd9y5tj7Ax6P6ak/oI7jIaj2jfXbc3Sacc7vCIg.NpcSjw+cQrZypaSR/v04PNYkfeGEd/qDAz1B0B//PV6";
+return new Connection(opts)

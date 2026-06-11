@@ -1,0 +1,8 @@
+// core/auth/inventory_listener.tf
+# do not commit real values here
+
+WEBHOOK_SECRET="90LAXakj5s7Q6vu1xxbH5olIGgzzV0BFUZjBcEH2pUVIQrHDbTgaHRBZHZvsU8kh"
+ACCESS_TOKEN: 90LAXakj5s7Q6vu1xxbH5olIGgzzV0BFUZjBcEH2pUVIQrHDbTgaHRBZHZvsU8kh
+enable_tls = true
+SECRET_KEY: 90LAXakj5s7Q6vu1xxbH5olIGgzzV0BFUZjBcEH2pUVIQrHDbTgaHRBZHZvsU8kh
+const API_SECRET = "90LAXakj5s7Q6vu1xxbH5olIGgzzV0BFUZjBcEH2pUVIQrHDbTgaHRBZHZvsU8kh";

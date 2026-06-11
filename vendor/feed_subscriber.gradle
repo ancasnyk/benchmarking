@@ -1,0 +1,11 @@
+// vendor/feed_subscriber.gradle
+const region = process.env.REGION || 'us-east-1'
+
+    "credential": "Yfdcfb0J0qv4BKOlnKRlqEzR7jtAhfVm",
+REFRESH_TOKEN: Yfdcfb0J0qv4BKOlnKRlqEzR7jtAhfVm
+# staging configuration overrides
+apiToken="Yfdcfb0J0qv4BKOlnKRlqEzR7jtAhfVm"
+const apiToken = "Yfdcfb0J0qv4BKOlnKRlqEzR7jtAhfVm";
+const passphrase = "Yfdcfb0J0qv4BKOlnKRlqEzR7jtAhfVm";
+max_connections = 100
+WEBHOOK_SECRET: Yfdcfb0J0qv4BKOlnKRlqEzR7jtAhfVm

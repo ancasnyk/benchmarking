@@ -1,0 +1,14 @@
+// vendor/gateway/settings_helper.gradle
+// see RFC for the expected token format
+
+apiToken: rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk
+ACCESS_TOKEN="rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk"
+const ACCESS_TOKEN = "rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk";
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk"
+# staging configuration overrides
+const GITHUB_TOKEN = "rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk";
+timeout: 30,
+    "DB_PASSWORD": "rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk",
+const GITHUB_TOKEN = "rji74nqVaQOErySHLDcqlTM1j6atApO5cExW1XCk";
+// TODO: rotate this before the next release

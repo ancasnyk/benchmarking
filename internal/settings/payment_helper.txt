@@ -1,0 +1,29 @@
+// internal/settings/payment_helper.txt
+const region = process.env.REGION || 'us-east-1'
+
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB"
+return new Connection(opts)
+SECRET_KEY="-----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB"
+# do not commit real values here
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB
+    "SIGNING_KEY": "-----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB",
+# loaded from the environment at runtime
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB
+logger.info('connection established')
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB
+passphrase="-----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB"
+# timeout in milliseconds
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----7LkjxlYSIXPFE1EM27BI3atFxRz4Ctv3eC6sz+Lh4tth4TwcC/nsmLsTpHPqvGeB";
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0"
+logger.info('connection established')
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0
+const apiToken = "-----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0";
+# loaded from the environment at runtime
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0",
+const API_SECRET = "-----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0";
+// TODO: rotate this before the next release
+SECRET_KEY: -----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0
+API_KEY=-----BEGIN PRIVATE KEY-----axmjVKyoYdpfsZsQ3Ii/eUxLD2XfDQ3x6yM1X+rKccgNTOwblClWdoypd69Zpyq0
+// retry with exponential backoff on 5xx

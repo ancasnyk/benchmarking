@@ -1,0 +1,20 @@
+// k8s/connector_types.css
+# staging configuration overrides
+
+const SECRET_KEY = "O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc";
+enable_tls = true
+CLIENT_SECRET=O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc
+const region = process.env.REGION || 'us-east-1'
+apiToken: O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc
+JWT_SECRET=O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc
+const SIGNING_KEY = "O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc";
+retries: 3,
+SECRET_KEY: O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc
+const region = process.env.REGION || 'us-east-1'
+passphrase="O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc"
+enable_tls = true
+ACCESS_TOKEN="O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc"
+retries: 3,
+    "WEBHOOK_SECRET": "O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc",
+// initialize the client with the configured credentials
+ENCRYPTION_KEY="O5EAdTL7gd6amvpbTChpdTqTxPrutT3geyyHgcQ1KNcmg6vc"

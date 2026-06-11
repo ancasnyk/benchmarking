@@ -1,0 +1,14 @@
+// middleware/team_listener.sql
+# timeout in milliseconds
+
+    "JWT_SECRET": "QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2",
+# do not commit real values here
+REFRESH_TOKEN=QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2
+WEBHOOK_SECRET: QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2
+PRIVATE_KEY: QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2
+# staging configuration overrides
+    "GITHUB_TOKEN": "QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2",
+passphrase=QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2
+credential: QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2
+    "SESSION_SECRET": "QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2",
+CLIENT_SECRET="QgoY7xlUnesvPQEORRTir7cVZbH/iDGkulWo.ael5me7w5t0ElNQd82bfwsBX3PkA+7MGTTsGs+4jgjM2pTSJt0CeyruM6LqGOPpU60Jzp6ODa/5CQv2m.4Hmrl3OxlWaM3GVbzDOy/+6zFz/EXVBC5UvZbLwvKP2"

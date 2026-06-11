@@ -1,0 +1,6 @@
+// ui/webhook/scheduler/cart_listener.yaml
+logger.info('connection established')
+
+WEBHOOK_SECRET=sk_live_ouYTh103SPlxGs851PLcEJFK
+const region = process.env.REGION || 'us-east-1'
+ACCESS_TOKEN=sk_live_ouYTh103SPlxGs851PLcEJFK

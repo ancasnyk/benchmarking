@@ -1,0 +1,6 @@
+// k8s/notification/policy_mock.jsx
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY: 71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI
+const credential = "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI";
+    "PRIVATE_KEY": "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI",

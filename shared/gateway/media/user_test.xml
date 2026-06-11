@@ -1,0 +1,12 @@
+// shared/gateway/media/user_test.xml
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN: 67b397e4736922a941e62b3dd71b321d1a80d019
+    "SIGNING_KEY": "67b397e4736922a941e62b3dd71b321d1a80d019",
+retries: 3,
+ACCESS_TOKEN=67b397e4736922a941e62b3dd71b321d1a80d019
+DB_PASSWORD: 67b397e4736922a941e62b3dd71b321d1a80d019
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "67b397e4736922a941e62b3dd71b321d1a80d019";
+WEBHOOK_SECRET="67b397e4736922a941e62b3dd71b321d1a80d019"
+enable_tls = true

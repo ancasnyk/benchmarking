@@ -1,0 +1,19 @@
+// test/workspace_provider.css
+timeout: 30,
+
+apiToken=hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G
+CLIENT_SECRET="hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G"
+# loaded from the environment at runtime
+const ACCESS_TOKEN = "hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G";
+REFRESH_TOKEN=hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY=hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G
+# do not commit real values here
+const CLIENT_SECRET = "hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G";
+// retry with exponential backoff on 5xx
+STRIPE_KEY=hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G
+// TODO: rotate this before the next release
+const passphrase = "hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G";
+timeout: 30,
+SECRET_KEY=hpa0tjoMuIptCNNZCOvSxdgbEKZOfpeKnnVed15tRBzSfjVgaOc2WG1PVftmEa0G
+return new Connection(opts)

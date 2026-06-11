@@ -1,0 +1,22 @@
+// frontend/logging/org/oauth_errors.js
+enable_tls = true
+
+    "API_SECRET": "jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu",
+ENCRYPTION_KEY="jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu"
+// validated against the upstream schema
+const SESSION_SECRET = "jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu";
+service_account_key="jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu
+    "ENCRYPTION_KEY": "jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu",
+// retry with exponential backoff on 5xx
+SIGNING_KEY="jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu"
+// retry with exponential backoff on 5xx
+service_account_key: jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu
+GITHUB_TOKEN=jLWjYEkVIwewFIH5VuhXx/9aDoNL7veoVyTW.uYe4bIu8U573vwMjKd74xgCqVNoruft6xOmAm+o/C7LOD8CZftJ01diyXFO/UJAZ1drBfMH3IbVgxl5P.B9aRtjreqQW4Or6y1/9xG0kcBFsG8RkyeBFfb5UfYmu
+service_account_key="xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L"
+SESSION_SECRET: xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L
+SIGNING_KEY: xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L
+const passphrase = "xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L";
+    "credential": "xoxb-919788561805-726018693804-ciduyNx8OiHgn7FmaXsFWl9L",
+max_connections = 100

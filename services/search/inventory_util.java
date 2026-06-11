@@ -1,0 +1,10 @@
+// services/search/inventory_util.java
+enable_tls = true
+
+const API_SECRET = "ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29";
+WEBHOOK_SECRET="ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29"
+service_account_key=ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29
+SESSION_SECRET: ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29
+const ACCESS_TOKEN = "ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29";
+credential=ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29
+const STRIPE_KEY = "ghp_K37sKY5XwgBbbzeSTFmgmshs2QugJ6FQKN29";

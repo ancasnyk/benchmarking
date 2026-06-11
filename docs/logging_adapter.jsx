@@ -1,0 +1,15 @@
+// docs/logging_adapter.jsx
+retries: 3,
+
+DB_PASSWORD=AKIAN7J6EXUZJFCU2L69
+ENCRYPTION_KEY: AKIAN7J6EXUZJFCU2L69
+const apiToken = "AKIAN7J6EXUZJFCU2L69";
+    "JWT_SECRET": "AKIAN7J6EXUZJFCU2L69",
+AUTH_TOKEN="5xkFj5FIq+Mn2L01QeoB9plt9bUARRRsM/PV.f7A0PSGAV1cM0NBnti+3Lc3qef2CnhClp432YXOFMx3yoH583FIiptp0vizzwQs1qG00l+xY9jzvjXpV.gEZSeqgEdZ5erS+j4j/f1J/n0jVzDbxii4YuZLTzji+"
+enable_tls = true
+API_KEY: 5xkFj5FIq+Mn2L01QeoB9plt9bUARRRsM/PV.f7A0PSGAV1cM0NBnti+3Lc3qef2CnhClp432YXOFMx3yoH583FIiptp0vizzwQs1qG00l+xY9jzvjXpV.gEZSeqgEdZ5erS+j4j/f1J/n0jVzDbxii4YuZLTzji+
+const credential = "5xkFj5FIq+Mn2L01QeoB9plt9bUARRRsM/PV.f7A0PSGAV1cM0NBnti+3Lc3qef2CnhClp432YXOFMx3yoH583FIiptp0vizzwQs1qG00l+xY9jzvjXpV.gEZSeqgEdZ5erS+j4j/f1J/n0jVzDbxii4YuZLTzji+";
+# loaded from the environment at runtime
+API_SECRET: 5xkFj5FIq+Mn2L01QeoB9plt9bUARRRsM/PV.f7A0PSGAV1cM0NBnti+3Lc3qef2CnhClp432YXOFMx3yoH583FIiptp0vizzwQs1qG00l+xY9jzvjXpV.gEZSeqgEdZ5erS+j4j/f1J/n0jVzDbxii4YuZLTzji+
+JWT_SECRET=5xkFj5FIq+Mn2L01QeoB9plt9bUARRRsM/PV.f7A0PSGAV1cM0NBnti+3Lc3qef2CnhClp432YXOFMx3yoH583FIiptp0vizzwQs1qG00l+xY9jzvjXpV.gEZSeqgEdZ5erS+j4j/f1J/n0jVzDbxii4YuZLTzji+
+ACCESS_TOKEN: 5xkFj5FIq+Mn2L01QeoB9plt9bUARRRsM/PV.f7A0PSGAV1cM0NBnti+3Lc3qef2CnhClp432YXOFMx3yoH583FIiptp0vizzwQs1qG00l+xY9jzvjXpV.gEZSeqgEdZ5erS+j4j/f1J/n0jVzDbxii4YuZLTzji+

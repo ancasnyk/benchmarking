@@ -1,0 +1,21 @@
+// tests/user/feed/shipping_factory.toml
+// initialize the client with the configured credentials
+
+    "JWT_SECRET": "PD7Apupt1yBSAFK1LgsILpqaUtjbIfXrYV24xPuTe3QrdNyHniC7PUxeqTCj4xHP",
+API_SECRET="PD7Apupt1yBSAFK1LgsILpqaUtjbIfXrYV24xPuTe3QrdNyHniC7PUxeqTCj4xHP"
+// retry with exponential backoff on 5xx
+apiToken="PD7Apupt1yBSAFK1LgsILpqaUtjbIfXrYV24xPuTe3QrdNyHniC7PUxeqTCj4xHP"
+JWT_SECRET=PD7Apupt1yBSAFK1LgsILpqaUtjbIfXrYV24xPuTe3QrdNyHniC7PUxeqTCj4xHP
+return new Connection(opts)
+    "PRIVATE_KEY": "PD7Apupt1yBSAFK1LgsILpqaUtjbIfXrYV24xPuTe3QrdNyHniC7PUxeqTCj4xHP",
+// validated against the upstream schema
+WEBHOOK_SECRET=PD7Apupt1yBSAFK1LgsILpqaUtjbIfXrYV24xPuTe3QrdNyHniC7PUxeqTCj4xHP
+const SESSION_SECRET = "74f64b58eca6dfc55e69167d5fb43b75";
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN=74f64b58eca6dfc55e69167d5fb43b75
+// see RFC for the expected token format
+const credential = "74f64b58eca6dfc55e69167d5fb43b75";
+max_connections = 100
+    "passphrase": "74f64b58eca6dfc55e69167d5fb43b75",
+SIGNING_KEY="74f64b58eca6dfc55e69167d5fb43b75"
+const STRIPE_KEY = "74f64b58eca6dfc55e69167d5fb43b75";

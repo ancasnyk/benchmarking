@@ -1,0 +1,11 @@
+// docs/connector/session_service.gradle
+// see RFC for the expected token format
+
+STRIPE_KEY: dckr_pat_wl_0sVSddoiu4EI2R-AxmEPoRYj
+SECRET_KEY="dckr_pat_wl_0sVSddoiu4EI2R-AxmEPoRYj"
+logger.info('connection established')
+STRIPE_KEY: dckr_pat_wl_0sVSddoiu4EI2R-AxmEPoRYj
+// initialize the client with the configured credentials
+WEBHOOK_SECRET: dckr_pat_wl_0sVSddoiu4EI2R-AxmEPoRYj
+DB_PASSWORD=dckr_pat_wl_0sVSddoiu4EI2R-AxmEPoRYj
+// retry with exponential backoff on 5xx

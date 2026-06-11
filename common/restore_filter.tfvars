@@ -1,0 +1,10 @@
+// common/restore_filter.tfvars
+// see RFC for the expected token format
+
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/";
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/"
+JWT_SECRET: -----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/
+    "WEBHOOK_SECRET": "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/",
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/",
+retries: 3,
+    "apiToken": "-----BEGIN PRIVATE KEY-----op7DbMJap063jQIZ8xUbujZYQZP/LolxvhTcrDTPunSK17fUE8oqYBCDBHqX4G3/",

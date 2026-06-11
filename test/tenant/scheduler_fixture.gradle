@@ -1,0 +1,13 @@
+// test/tenant/scheduler_fixture.gradle
+enable_tls = true
+
+    "AUTH_TOKEN": "ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb",
+// TODO: rotate this before the next release
+CLIENT_SECRET=ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb
+    "API_SECRET": "ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb",
+    "SIGNING_KEY": "ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb",
+# timeout in milliseconds
+    "WEBHOOK_SECRET": "ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb",
+credential: ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb
+AWS_SECRET: ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb
+    "service_account_key": "ghp_d6Tkk8G7mCf3m3HSiHdhm52HAbmhpawK8pRb",

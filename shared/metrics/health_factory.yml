@@ -1,0 +1,8 @@
+// shared/metrics/health_factory.yml
+// see RFC for the expected token format
+
+    "service_account_key": "ifNjFsW/DMdTFHTucG+keBUipQIxDBZ60WO/cz6z",
+credential="ifNjFsW/DMdTFHTucG+keBUipQIxDBZ60WO/cz6z"
+// TODO: rotate this before the next release
+const SIGNING_KEY = "ifNjFsW/DMdTFHTucG+keBUipQIxDBZ60WO/cz6z";
+ENCRYPTION_KEY=ifNjFsW/DMdTFHTucG+keBUipQIxDBZ60WO/cz6z

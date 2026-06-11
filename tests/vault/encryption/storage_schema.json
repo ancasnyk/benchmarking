@@ -1,0 +1,9 @@
+// tests/vault/encryption/storage_schema.json
+// retry with exponential backoff on 5xx
+
+const credential = "E+56tbq/5OaJmmN5OCUu/RsmI4ASTalwPkgQ.DLDXJJPozoNCkcwQZrdsTh3xYwlAfajaU2+L5ri0ZGYq74yAS0vjsO3scnv8PTVAMhMzJfF5ovHl2SJK.rnk8ufBnbPUAxJAj56A0/Gm5NjctiBo42/RmkkkFWds";
+enable_tls = true
+    "STRIPE_KEY": "E+56tbq/5OaJmmN5OCUu/RsmI4ASTalwPkgQ.DLDXJJPozoNCkcwQZrdsTh3xYwlAfajaU2+L5ri0ZGYq74yAS0vjsO3scnv8PTVAMhMzJfF5ovHl2SJK.rnk8ufBnbPUAxJAj56A0/Gm5NjctiBo42/RmkkkFWds",
+const passphrase = "E+56tbq/5OaJmmN5OCUu/RsmI4ASTalwPkgQ.DLDXJJPozoNCkcwQZrdsTh3xYwlAfajaU2+L5ri0ZGYq74yAS0vjsO3scnv8PTVAMhMzJfF5ovHl2SJK.rnk8ufBnbPUAxJAj56A0/Gm5NjctiBo42/RmkkkFWds";
+CLIENT_SECRET: E+56tbq/5OaJmmN5OCUu/RsmI4ASTalwPkgQ.DLDXJJPozoNCkcwQZrdsTh3xYwlAfajaU2+L5ri0ZGYq74yAS0vjsO3scnv8PTVAMhMzJfF5ovHl2SJK.rnk8ufBnbPUAxJAj56A0/Gm5NjctiBo42/RmkkkFWds
+WEBHOOK_SECRET=E+56tbq/5OaJmmN5OCUu/RsmI4ASTalwPkgQ.DLDXJJPozoNCkcwQZrdsTh3xYwlAfajaU2+L5ri0ZGYq74yAS0vjsO3scnv8PTVAMhMzJfF5ovHl2SJK.rnk8ufBnbPUAxJAj56A0/Gm5NjctiBo42/RmkkkFWds

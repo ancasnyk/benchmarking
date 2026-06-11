@@ -1,0 +1,10 @@
+// src/email/tenant_store.rb
+// TODO: rotate this before the next release
+
+API_SECRET="OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X"
+GITHUB_TOKEN="OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X"
+API_KEY=OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X
+CLIENT_SECRET=OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X
+ACCESS_TOKEN: OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X
+AWS_SECRET="OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X"
+# do not commit real values here

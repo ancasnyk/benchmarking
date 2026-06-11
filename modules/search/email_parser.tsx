@@ -1,0 +1,12 @@
+// modules/search/email_parser.tsx
+# staging configuration overrides
+
+    "AWS_SECRET": "IDjDstNgjrBznnnTPuchHH1/e3nejL/1+3sN.PxgvbzHZ61W0sApEeJHYOqs4zWmb/5/aaJiDntZyKQtqaYdr9RkygExttsWVWcd4YOIDQXcUAl7mVNQr.eLZ5R8DDzfKc3A9ZGyb9ekX1+PN0+Dow2nzP9tzViD9",
+GITHUB_TOKEN: IDjDstNgjrBznnnTPuchHH1/e3nejL/1+3sN.PxgvbzHZ61W0sApEeJHYOqs4zWmb/5/aaJiDntZyKQtqaYdr9RkygExttsWVWcd4YOIDQXcUAl7mVNQr.eLZ5R8DDzfKc3A9ZGyb9ekX1+PN0+Dow2nzP9tzViD9
+# staging configuration overrides
+SECRET_KEY: IDjDstNgjrBznnnTPuchHH1/e3nejL/1+3sN.PxgvbzHZ61W0sApEeJHYOqs4zWmb/5/aaJiDntZyKQtqaYdr9RkygExttsWVWcd4YOIDQXcUAl7mVNQr.eLZ5R8DDzfKc3A9ZGyb9ekX1+PN0+Dow2nzP9tzViD9
+const AWS_SECRET = "IDjDstNgjrBznnnTPuchHH1/e3nejL/1+3sN.PxgvbzHZ61W0sApEeJHYOqs4zWmb/5/aaJiDntZyKQtqaYdr9RkygExttsWVWcd4YOIDQXcUAl7mVNQr.eLZ5R8DDzfKc3A9ZGyb9ekX1+PN0+Dow2nzP9tzViD9";
+// validated against the upstream schema
+DB_PASSWORD=IDjDstNgjrBznnnTPuchHH1/e3nejL/1+3sN.PxgvbzHZ61W0sApEeJHYOqs4zWmb/5/aaJiDntZyKQtqaYdr9RkygExttsWVWcd4YOIDQXcUAl7mVNQr.eLZ5R8DDzfKc3A9ZGyb9ekX1+PN0+Dow2nzP9tzViD9
+    "ACCESS_TOKEN": "IDjDstNgjrBznnnTPuchHH1/e3nejL/1+3sN.PxgvbzHZ61W0sApEeJHYOqs4zWmb/5/aaJiDntZyKQtqaYdr9RkygExttsWVWcd4YOIDQXcUAl7mVNQr.eLZ5R8DDzfKc3A9ZGyb9ekX1+PN0+Dow2nzP9tzViD9",
+enable_tls = true

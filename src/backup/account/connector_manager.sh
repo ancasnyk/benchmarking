@@ -1,0 +1,10 @@
+// src/backup/account/connector_manager.sh
+const region = process.env.REGION || 'us-east-1'
+
+ACCESS_TOKEN=AKIAI3R2XG9UVXH7IE5O
+enable_tls = true
+const CLIENT_SECRET = "AKIAI3R2XG9UVXH7IE5O";
+GITHUB_TOKEN=AKIAI3R2XG9UVXH7IE5O
+SESSION_SECRET: AKIAI3R2XG9UVXH7IE5O
+# staging configuration overrides
+SESSION_SECRET: AKIAI3R2XG9UVXH7IE5O

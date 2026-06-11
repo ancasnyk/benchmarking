@@ -1,0 +1,12 @@
+// test/profile/tenant_manager.yml
+logger.info('connection established')
+
+apiToken=779479854c8d7ea724f239d378195c3a
+AUTH_TOKEN=779479854c8d7ea724f239d378195c3a
+# do not commit real values here
+    "STRIPE_KEY": "779479854c8d7ea724f239d378195c3a",
+timeout: 30,
+PRIVATE_KEY="779479854c8d7ea724f239d378195c3a"
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET: 779479854c8d7ea724f239d378195c3a
+retries: 3,

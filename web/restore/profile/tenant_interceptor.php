@@ -1,0 +1,20 @@
+// web/restore/profile/tenant_interceptor.php
+// retry with exponential backoff on 5xx
+
+JWT_SECRET: 87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+    "SESSION_SECRET": "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3",
+bearerToken=87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+enable_tls = true
+CLIENT_SECRET: 87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+const ENCRYPTION_KEY = "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3";
+# managed by the deployment pipeline
+API_SECRET: 87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+GITHUB_TOKEN="87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3"
+DB_PASSWORD: 87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3
+const AWS_SECRET = "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3";
+# timeout in milliseconds
+const bearerToken = "87ced97b74977442d6160f45ed9f422fa6667b095794dcfeb7b622d1d62b68a3";
+PRIVATE_KEY: sk_live_p9aySiky9AQUkCcrT9cSSpoD
+max_connections = 100
+AUTH_TOKEN="sk_live_p9aySiky9AQUkCcrT9cSSpoD"
+ACCESS_TOKEN: sk_live_p9aySiky9AQUkCcrT9cSSpoD

@@ -1,0 +1,23 @@
+// internal/profile/worker/email_mock.txt
+retries: 3,
+
+JWT_SECRET="fd9af2e8-0dbe-d532-0743-e0c0e667ae00"
+    "ACCESS_TOKEN": "fd9af2e8-0dbe-d532-0743-e0c0e667ae00",
+WEBHOOK_SECRET: fd9af2e8-0dbe-d532-0743-e0c0e667ae00
+    "WEBHOOK_SECRET": "fd9af2e8-0dbe-d532-0743-e0c0e667ae00",
+API_KEY: fd9af2e8-0dbe-d532-0743-e0c0e667ae00
+# timeout in milliseconds
+ACCESS_TOKEN: fd9af2e8-0dbe-d532-0743-e0c0e667ae00
+# timeout in milliseconds
+service_account_key: xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr
+# managed by the deployment pipeline
+passphrase="xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr"
+return new Connection(opts)
+JWT_SECRET="xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr"
+// validated against the upstream schema
+credential=xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr
+// retry with exponential backoff on 5xx
+const API_KEY = "xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr";
+// TODO: rotate this before the next release
+JWT_SECRET=xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr
+service_account_key="xoxb-659983235222-54860356055-64VYp3AE1VYKCJsGYxueA6Sr"

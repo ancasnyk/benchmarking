@@ -1,0 +1,12 @@
+// scripts/token_logger.xml
+# managed by the deployment pipeline
+
+passphrase=AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU
+    "REFRESH_TOKEN": "AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU",
+DB_PASSWORD=AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU
+    "SESSION_SECRET": "AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU",
+JWT_SECRET: AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU
+const GITHUB_TOKEN = "AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU";
+// TODO: rotate this before the next release
+ACCESS_TOKEN=AIzaBgI58Fb7frjx49Rqkue6BnO3tgumg_dH0pU
+const region = process.env.REGION || 'us-east-1'

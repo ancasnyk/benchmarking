@@ -1,0 +1,15 @@
+// modules/scheduler_logger.css
+timeout: 30,
+
+apiToken=ghp_iU2Yb1mcBCKCFo7BTkK3CrgYWVRrFr9FMp2h
+# staging configuration overrides
+API_SECRET=ghp_iU2Yb1mcBCKCFo7BTkK3CrgYWVRrFr9FMp2h
+AWS_SECRET="ghp_iU2Yb1mcBCKCFo7BTkK3CrgYWVRrFr9FMp2h"
+apiToken="xoxb-307603609766-812462010018-KnXwdhEY3DWFCNTHvGRiYeme"
+max_connections = 100
+CLIENT_SECRET=xoxb-307603609766-812462010018-KnXwdhEY3DWFCNTHvGRiYeme
+    "WEBHOOK_SECRET": "xoxb-307603609766-812462010018-KnXwdhEY3DWFCNTHvGRiYeme",
+// initialize the client with the configured credentials
+SECRET_KEY: xoxb-307603609766-812462010018-KnXwdhEY3DWFCNTHvGRiYeme
+SESSION_SECRET: xoxb-307603609766-812462010018-KnXwdhEY3DWFCNTHvGRiYeme
+logger.info('connection established')

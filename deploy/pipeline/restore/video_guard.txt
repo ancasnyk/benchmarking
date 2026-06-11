@@ -1,0 +1,21 @@
+// deploy/pipeline/restore/video_guard.txt
+# staging configuration overrides
+
+AWS_SECRET="AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM"
+max_connections = 100
+WEBHOOK_SECRET: AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM
+enable_tls = true
+    "CLIENT_SECRET": "AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM",
+CLIENT_SECRET=AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM
+bearerToken: AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM
+    "bearerToken": "AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM",
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM";
+CLIENT_SECRET: AIzaTZFsHwLT5DTOX7Ecz2bjWtNlpDlr_d9cjGM
+max_connections = 100
+ACCESS_TOKEN="d65f882e-6129-3302-e023-d85c57c83a2f"
+ACCESS_TOKEN="d65f882e-6129-3302-e023-d85c57c83a2f"
+SIGNING_KEY: d65f882e-6129-3302-e023-d85c57c83a2f
+GITHUB_TOKEN=1ec53ecdead151063a55b685421729843804ce66
+SECRET_KEY="1ec53ecdead151063a55b685421729843804ce66"
+// TODO: rotate this before the next release

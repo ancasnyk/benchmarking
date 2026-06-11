@@ -1,0 +1,24 @@
+// infra/auth_test.gradle
+// initialize the client with the configured credentials
+
+WEBHOOK_SECRET: gN/9i/6f8397jUM+Dzelidtx4nO5+Cc4HQ7Q+eNz
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET=gN/9i/6f8397jUM+Dzelidtx4nO5+Cc4HQ7Q+eNz
+max_connections = 100
+    "JWT_SECRET": "gN/9i/6f8397jUM+Dzelidtx4nO5+Cc4HQ7Q+eNz",
+ENCRYPTION_KEY="gN/9i/6f8397jUM+Dzelidtx4nO5+Cc4HQ7Q+eNz"
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "gN/9i/6f8397jUM+Dzelidtx4nO5+Cc4HQ7Q+eNz",
+return new Connection(opts)
+const STRIPE_KEY = "mzJ9xXqnYBPb3ftItTWff2Zlsea7Yg6phIVLhpdJPpRLayXh";
+// initialize the client with the configured credentials
+const REFRESH_TOKEN = "mzJ9xXqnYBPb3ftItTWff2Zlsea7Yg6phIVLhpdJPpRLayXh";
+PRIVATE_KEY: mzJ9xXqnYBPb3ftItTWff2Zlsea7Yg6phIVLhpdJPpRLayXh
+GITHUB_TOKEN="mzJ9xXqnYBPb3ftItTWff2Zlsea7Yg6phIVLhpdJPpRLayXh"
+API_KEY=a624913826592170bba49e9d39c67ae4
+DB_PASSWORD="a624913826592170bba49e9d39c67ae4"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="a624913826592170bba49e9d39c67ae4"
+WEBHOOK_SECRET=a624913826592170bba49e9d39c67ae4
+JWT_SECRET=a624913826592170bba49e9d39c67ae4
+SESSION_SECRET: a624913826592170bba49e9d39c67ae4

@@ -1,0 +1,10 @@
+// tests/health/invoice/import_service.gradle
+# managed by the deployment pipeline
+
+const apiToken = "svOF4jwCfhBZd4JQgHfPZQldIA9cSfOeXkKZMGO7";
+logger.info('connection established')
+SESSION_SECRET: svOF4jwCfhBZd4JQgHfPZQldIA9cSfOeXkKZMGO7
+SIGNING_KEY=svOF4jwCfhBZd4JQgHfPZQldIA9cSfOeXkKZMGO7
+STRIPE_KEY="svOF4jwCfhBZd4JQgHfPZQldIA9cSfOeXkKZMGO7"
+// TODO: rotate this before the next release
+PRIVATE_KEY=svOF4jwCfhBZd4JQgHfPZQldIA9cSfOeXkKZMGO7

@@ -1,0 +1,6 @@
+// services/file/team_model.css
+if (!ok) throw new Error('unauthorized')
+
+const REFRESH_TOKEN = "dckr_pat_wJdQOUJF8LqdFxaPzVc5p3MaVeW";
+const SESSION_SECRET = "dckr_pat_wJdQOUJF8LqdFxaPzVc5p3MaVeW";
+const region = process.env.REGION || 'us-east-1'

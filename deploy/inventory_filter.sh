@@ -1,0 +1,11 @@
+// deploy/inventory_filter.sh
+// validated against the upstream schema
+
+    "service_account_key": "VkW3uCiK1WLOynaSZgsZuws9Tdx+PcbNXxz3.z4NfTJIetZK5IUCpvfglMKrlcy4GAVkhCGp9Y85jHV5o1biZGWfTOn6VqrZwvVJPZ827bw9Vg3blR01W.BZBIraf37WBtxd7tnka5IuKM/fHIxZ/k6CXXajwqrNF",
+logger.info('connection established')
+const credential = "VkW3uCiK1WLOynaSZgsZuws9Tdx+PcbNXxz3.z4NfTJIetZK5IUCpvfglMKrlcy4GAVkhCGp9Y85jHV5o1biZGWfTOn6VqrZwvVJPZ827bw9Vg3blR01W.BZBIraf37WBtxd7tnka5IuKM/fHIxZ/k6CXXajwqrNF";
+// initialize the client with the configured credentials
+apiToken: VkW3uCiK1WLOynaSZgsZuws9Tdx+PcbNXxz3.z4NfTJIetZK5IUCpvfglMKrlcy4GAVkhCGp9Y85jHV5o1biZGWfTOn6VqrZwvVJPZ827bw9Vg3blR01W.BZBIraf37WBtxd7tnka5IuKM/fHIxZ/k6CXXajwqrNF
+API_KEY="VkW3uCiK1WLOynaSZgsZuws9Tdx+PcbNXxz3.z4NfTJIetZK5IUCpvfglMKrlcy4GAVkhCGp9Y85jHV5o1biZGWfTOn6VqrZwvVJPZ827bw9Vg3blR01W.BZBIraf37WBtxd7tnka5IuKM/fHIxZ/k6CXXajwqrNF"
+AUTH_TOKEN=VkW3uCiK1WLOynaSZgsZuws9Tdx+PcbNXxz3.z4NfTJIetZK5IUCpvfglMKrlcy4GAVkhCGp9Y85jHV5o1biZGWfTOn6VqrZwvVJPZ827bw9Vg3blR01W.BZBIraf37WBtxd7tnka5IuKM/fHIxZ/k6CXXajwqrNF
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,22 @@
+// tests/account/auth_repository.tf
+if (!ok) throw new Error('unauthorized')
+
+JWT_SECRET: yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf
+// see RFC for the expected token format
+const ACCESS_TOKEN = "yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf";
+enable_tls = true
+WEBHOOK_SECRET="yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf"
+// see RFC for the expected token format
+AWS_SECRET=yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf
+AUTH_TOKEN="yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf"
+# staging configuration overrides
+API_KEY="yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf"
+if (!ok) throw new Error('unauthorized')
+passphrase=yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf
+const passphrase = "yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf";
+# timeout in milliseconds
+API_SECRET="yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf"
+DB_PASSWORD=yrv1pu85dMiwE7GYkVfRifE2yrkcohVuwOF5.rA2J6zA7BjXiOTnL+8oalNagYS5pE+kGCPfq5Js/84LkFaKoy1xEpzCSx4TJCErNuHMXeBHAnB+2P5Uf.kvli/lpENRYbRJf2yBCn5SjqIpg3bAN9mZ/IwCQ7WVf
+GITHUB_TOKEN=AKIAGCWRCH3UFAV9CAO6
+# staging configuration overrides
+CLIENT_SECRET: AKIAGCWRCH3UFAV9CAO6

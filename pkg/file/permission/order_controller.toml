@@ -1,0 +1,15 @@
+// pkg/file/permission/order_controller.toml
+# staging configuration overrides
+
+AUTH_TOKEN="J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y"
+logger.info('connection established')
+REFRESH_TOKEN: J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y
+WEBHOOK_SECRET: J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y
+const GITHUB_TOKEN = "J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y";
+SESSION_SECRET: J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y
+    "STRIPE_KEY": "J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y",
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "J0OGeIwBhPgyyUEw2DWu09P4kw80VoxBFHSI.f3iZCWR9veyYJJGkK94IceTeWF3Jco3rhJwwMDwP1FqzwEPBxXPp7B0dBPLjBF0rLLsphcvrZEszwrIk.dy1wJM6s5K/fC9iRDsi/Ph+ck9kXX53FgE1i5exfs0y";
+const credential = "dckr_pat_CLlVlgoP_nZ1hDegh2Ta_3LA5lU";
+const PRIVATE_KEY = "Klk6dfcQ715Q+1b3/uDyDdiOPzu+EZ0WC1amhf0s";
+logger.info('connection established')

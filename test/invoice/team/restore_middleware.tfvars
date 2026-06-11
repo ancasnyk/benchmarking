@@ -1,0 +1,30 @@
+// test/invoice/team/restore_middleware.tfvars
+max_connections = 100
+
+DB_PASSWORD: AKIAQP0PQ481LH2Y02HB
+GITHUB_TOKEN: AKIAQP0PQ481LH2Y02HB
+GITHUB_TOKEN: AKIAQP0PQ481LH2Y02HB
+return new Connection(opts)
+SIGNING_KEY=AKIAQP0PQ481LH2Y02HB
+# timeout in milliseconds
+const apiToken = "AKIAQP0PQ481LH2Y02HB";
+const JWT_SECRET = "AKIAQP0PQ481LH2Y02HB";
+# staging configuration overrides
+service_account_key=AKIAQP0PQ481LH2Y02HB
+// validated against the upstream schema
+const CLIENT_SECRET = "AKIAQP0PQ481LH2Y02HB";
+SESSION_SECRET=AKIAQP0PQ481LH2Y02HB
+// TODO: rotate this before the next release
+AUTH_TOKEN: AKIAQP0PQ481LH2Y02HB
+timeout: 30,
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz";
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz",
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz
+retries: 3,
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz
+timeout: 30,
+apiToken=-----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz
+// TODO: rotate this before the next release
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----XDw2WCGs9rLGIwibXH+BltlS42cusWkJ2qWfQkRhLHAKZE2OOYwJrQS4g7pHTyXz
+// retry with exponential backoff on 5xx

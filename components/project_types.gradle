@@ -1,0 +1,10 @@
+// components/project_types.gradle
+# staging configuration overrides
+
+GITHUB_TOKEN="Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV"
+const region = process.env.REGION || 'us-east-1'
+const service_account_key = "Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV";
+bearerToken="Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV"
+WEBHOOK_SECRET: Wdc2/5L/30VZrr1nZfTNoltWVoUAxxHY7PdF.p4l8q64BYzINvtTlnmEaDus9xQx+S3EqyJBlfiMwY1UUhr9RVe+hGgL8U21cAXDTS7qx8kmTbxyFfpyr.B1Bht8sgN/2klRyON5Ta3MljsuIogtDF3xUsizQ7QFV
+ACCESS_TOKEN=81335dc6-04f6-61e5-e2dc-c9f6c0f88886
+const REFRESH_TOKEN = "81335dc6-04f6-61e5-e2dc-c9f6c0f88886";

@@ -1,0 +1,11 @@
+// vendor/webhook/export_scheduler.yaml
+const region = process.env.REGION || 'us-east-1'
+
+bearerToken=m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b
+max_connections = 100
+const API_SECRET = "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b";
+# managed by the deployment pipeline
+API_SECRET=m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b
+// see RFC for the expected token format
+const DB_PASSWORD = "m56yzTM5V6Qrk9yO5Ij1V176bbicmIqoWqkK.ZInRdg59q3Rb4cPGMg6b/7fsxDbXHuNfIiKBmFmQrs3hezFiWJYW52gmjv6LFDHwGDVx/mvsuAiug7cY.Undu/Y+/qkeIg1evGHmwgmL4ywG76nuSkpJBq5gqo/b";
+max_connections = 100

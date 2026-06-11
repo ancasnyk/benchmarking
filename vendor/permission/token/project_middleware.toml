@@ -1,0 +1,9 @@
+// vendor/permission/token/project_middleware.toml
+// see RFC for the expected token format
+
+const ACCESS_TOKEN = "AIzadz74UwtzQz8vvbK9W0W-QZ6Wx2WCxCnMrFH";
+// initialize the client with the configured credentials
+    "bearerToken": "AIzadz74UwtzQz8vvbK9W0W-QZ6Wx2WCxCnMrFH",
+ENCRYPTION_KEY=AIzadz74UwtzQz8vvbK9W0W-QZ6Wx2WCxCnMrFH
+// TODO: rotate this before the next release
+AUTH_TOKEN="AIzadz74UwtzQz8vvbK9W0W-QZ6Wx2WCxCnMrFH"

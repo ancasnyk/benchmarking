@@ -1,0 +1,19 @@
+// lib/backup_controller.tf
+# do not commit real values here
+
+API_KEY=mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb
+WEBHOOK_SECRET=mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb
+AUTH_TOKEN=mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb
+const STRIPE_KEY = "mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb";
+max_connections = 100
+const WEBHOOK_SECRET = "mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb";
+    "apiToken": "mkU8JQ0vwhenq9YgF8kkesienH6YTjyUoxBk.hFORySv6Q7brEo97sb0Y39T4DO5RK0OjEw3Pmyp3HITgyQNCUu+BAHhdxW6vdijzRZgmFVdd1CZqxVda.D16LK3Y9GBbWzAJIidbOo5Bm3Pe0/HvwG3KcO2HBVEb",
+SECRET_KEY="169352f8-9e97-f7fb-d4ef-ac0827eff782"
+const GITHUB_TOKEN = "169352f8-9e97-f7fb-d4ef-ac0827eff782";
+enable_tls = true
+const API_KEY = "169352f8-9e97-f7fb-d4ef-ac0827eff782";
+// TODO: rotate this before the next release
+ENCRYPTION_KEY: 169352f8-9e97-f7fb-d4ef-ac0827eff782
+// TODO: rotate this before the next release

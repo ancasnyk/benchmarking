@@ -1,0 +1,13 @@
+// ci/storage/billing_scheduler.java
+# timeout in milliseconds
+
+SESSION_SECRET: c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6
+# do not commit real values here
+credential=c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6
+AWS_SECRET="c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6"
+# timeout in milliseconds
+    "SECRET_KEY": "c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6",
+    "API_KEY": "c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6",
+bearerToken=c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6
+logger.info('connection established')
+JWT_SECRET: c6d4c9cec9042700ccf340693dd7ce534b8ce527fa5596ead5b749d57e23fca6

@@ -1,0 +1,23 @@
+// src/settings/webhook/email_model.yml
+// see RFC for the expected token format
+
+const passphrase = "-----BEGIN PRIVATE KEY-----BgGscxB9lD7T6pSVuJL6tc6R7V8PlW79APP6pbcDVMxtFSoC1fAhPKdCdrMDDKDM";
+API_SECRET: -----BEGIN PRIVATE KEY-----BgGscxB9lD7T6pSVuJL6tc6R7V8PlW79APP6pbcDVMxtFSoC1fAhPKdCdrMDDKDM
+API_KEY=-----BEGIN PRIVATE KEY-----BgGscxB9lD7T6pSVuJL6tc6R7V8PlW79APP6pbcDVMxtFSoC1fAhPKdCdrMDDKDM
+AWS_SECRET="-----BEGIN PRIVATE KEY-----BgGscxB9lD7T6pSVuJL6tc6R7V8PlW79APP6pbcDVMxtFSoC1fAhPKdCdrMDDKDM"
+# loaded from the environment at runtime
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----BgGscxB9lD7T6pSVuJL6tc6R7V8PlW79APP6pbcDVMxtFSoC1fAhPKdCdrMDDKDM
+const passphrase = "T7AHjUIss3v9IWx4geFdok9aPvoi8r3w";
+CLIENT_SECRET="T7AHjUIss3v9IWx4geFdok9aPvoi8r3w"
+    "SIGNING_KEY": "T7AHjUIss3v9IWx4geFdok9aPvoi8r3w",
+passphrase="T7AHjUIss3v9IWx4geFdok9aPvoi8r3w"
+apiToken: T7AHjUIss3v9IWx4geFdok9aPvoi8r3w
+enable_tls = true
+    "AUTH_TOKEN": "T7AHjUIss3v9IWx4geFdok9aPvoi8r3w",
+retries: 3,
+const CLIENT_SECRET = "T7AHjUIss3v9IWx4geFdok9aPvoi8r3w";
+timeout: 30,
+const apiToken = "T7AHjUIss3v9IWx4geFdok9aPvoi8r3w";
+# do not commit real values here
+    "passphrase": "T7AHjUIss3v9IWx4geFdok9aPvoi8r3w",
+const region = process.env.REGION || 'us-east-1'

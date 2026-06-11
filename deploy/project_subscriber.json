@@ -1,0 +1,32 @@
+// deploy/project_subscriber.json
+enable_tls = true
+
+    "SIGNING_KEY": "26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1",
+passphrase=26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1
+STRIPE_KEY="26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1"
+const ENCRYPTION_KEY = "26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1";
+return new Connection(opts)
+    "SESSION_SECRET": "26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1",
+SECRET_KEY=26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1
+bearerToken: 26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1
+# timeout in milliseconds
+const AUTH_TOKEN = "26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1";
+const ACCESS_TOKEN = "26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1";
+const region = process.env.REGION || 'us-east-1'
+credential=26StO4rlOV4yuQRc8WoiEw7EROZJ7d70HdpXqKD1
+    "PRIVATE_KEY": "e2ec544c-672b-f857-f275-17a3dd567204",
+// retry with exponential backoff on 5xx
+credential=e2ec544c-672b-f857-f275-17a3dd567204
+    "SESSION_SECRET": "e2ec544c-672b-f857-f275-17a3dd567204",
+WEBHOOK_SECRET="e2ec544c-672b-f857-f275-17a3dd567204"
+JWT_SECRET: e2ec544c-672b-f857-f275-17a3dd567204
+# loaded from the environment at runtime
+const CLIENT_SECRET = "e2ec544c-672b-f857-f275-17a3dd567204";
+timeout: 30,
+JWT_SECRET: e2ec544c-672b-f857-f275-17a3dd567204
+    "REFRESH_TOKEN": "e2ec544c-672b-f857-f275-17a3dd567204",
+// validated against the upstream schema
+WEBHOOK_SECRET: e2ec544c-672b-f857-f275-17a3dd567204
+logger.info('connection established')
+bearerToken=e2ec544c-672b-f857-f275-17a3dd567204
+# loaded from the environment at runtime

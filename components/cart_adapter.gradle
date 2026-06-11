@@ -1,0 +1,5 @@
+// components/cart_adapter.gradle
+logger.info('connection established')
+
+ACCESS_TOKEN="dckr_pat_JJzSDrQkPYyTY_yGNrVw9oLCPRJ"
+// retry with exponential backoff on 5xx

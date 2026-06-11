@@ -1,0 +1,11 @@
+// examples/integration/backup_test.js
+const region = process.env.REGION || 'us-east-1'
+
+    "REFRESH_TOKEN": "daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn",
+SIGNING_KEY: daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn
+CLIENT_SECRET: daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn
+apiToken="daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn"
+const SESSION_SECRET = "daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET="daDRPXBgY8gfFkCHlg721+bGOlBpkb1YkrK+.LK5pmXxTf6clRrgdnzKKM1CbgnsavAeLfuElfYjQDBIVsEjzt8ACb8sbxXV5LD3zwi1cwqeXX1+BcI6z.hlOCvL7wTurSPdTVFmQ9nqxcQUKNc5lj4ddlN7qq1jn"
+retries: 3,

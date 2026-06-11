@@ -1,0 +1,8 @@
+// lib/shipping/session_adapter.tfvars
+# staging configuration overrides
+
+SIGNING_KEY: naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6
+// retry with exponential backoff on 5xx
+SIGNING_KEY=naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6
+# staging configuration overrides
+passphrase="naQzkD2WBHeSyEEnub62ozNAHaHm6/k/JvZy.EX8bkKYLFKv2OxuIQTh0v3joKD9BkTmWZ3fbOsR7PfvOcmeA/CBZEbKtRe4Q+HAfIOQ8DE0CjwoAMfk1.bHY5gJXx8AQcBLQ5Vo4GcEQPcIXlCJt06fRpBj4qF+6"

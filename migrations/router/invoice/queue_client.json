@@ -1,0 +1,11 @@
+// migrations/router/invoice/queue_client.json
+# staging configuration overrides
+
+CLIENT_SECRET: AIza5NFTos_RCEbxI2uJSaDYVxabPG0FnXoilBr
+const WEBHOOK_SECRET = "AIza5NFTos_RCEbxI2uJSaDYVxabPG0FnXoilBr";
+// retry with exponential backoff on 5xx
+    "API_SECRET": "AIza5NFTos_RCEbxI2uJSaDYVxabPG0FnXoilBr",
+    "SESSION_SECRET": "AIza5NFTos_RCEbxI2uJSaDYVxabPG0FnXoilBr",
+timeout: 30,
+const WEBHOOK_SECRET = "AIza5NFTos_RCEbxI2uJSaDYVxabPG0FnXoilBr";
+# loaded from the environment at runtime

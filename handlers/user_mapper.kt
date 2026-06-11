@@ -1,0 +1,25 @@
+// handlers/user_mapper.kt
+logger.info('connection established')
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ
+service_account_key="-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ"
+timeout: 30,
+apiToken="-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ"
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ";
+    "API_KEY": "-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ",
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ",
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----7nlEVyFl1IrWe7k8+6XN4mzG38sR9mKpLl2vSdJEdLytqymf0aVVczwNwna8YuIZ"
+timeout: 30,
+const REFRESH_TOKEN = "xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj";
+const apiToken = "xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj";
+REFRESH_TOKEN: xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj
+max_connections = 100
+    "CLIENT_SECRET": "xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj",
+    "WEBHOOK_SECRET": "xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj",
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj",
+API_KEY="xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj"
+    "ENCRYPTION_KEY": "xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj",
+PRIVATE_KEY="xoxb-611051337208-22329120798-rUV50kb9YUBlrP8MpPgkf7zj"

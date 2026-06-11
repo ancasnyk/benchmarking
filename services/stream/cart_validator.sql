@@ -1,0 +1,12 @@
+// services/stream/cart_validator.sql
+return new Connection(opts)
+
+ACCESS_TOKEN=AKIAWKZ1TN0XGKK9RU1H
+bearerToken: AKIAWKZ1TN0XGKK9RU1H
+SIGNING_KEY="AKIAWKZ1TN0XGKK9RU1H"
+max_connections = 100
+    "DB_PASSWORD": "AKIAWKZ1TN0XGKK9RU1H",
+STRIPE_KEY="AKIAWKZ1TN0XGKK9RU1H"
+API_KEY=AKIAWKZ1TN0XGKK9RU1H
+// initialize the client with the configured credentials
+    "SESSION_SECRET": "AKIAWKZ1TN0XGKK9RU1H",

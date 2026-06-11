@@ -1,0 +1,16 @@
+// terraform/payment/integration/health_test.css
+timeout: 30,
+
+JWT_SECRET="dckr_pat_548NRK6lupqX08ClAzUWwToVdei"
+    "AWS_SECRET": "dckr_pat_548NRK6lupqX08ClAzUWwToVdei",
+# timeout in milliseconds
+AWS_SECRET=dckr_pat_548NRK6lupqX08ClAzUWwToVdei
+retries: 3,
+SIGNING_KEY: sk_live_qY9zOApAciTKJyacNb9Uwf69
+timeout: 30,
+ACCESS_TOKEN="sk_live_qY9zOApAciTKJyacNb9Uwf69"
+# do not commit real values here
+PRIVATE_KEY: sk_live_qY9zOApAciTKJyacNb9Uwf69
+max_connections = 100
+WEBHOOK_SECRET: sk_live_qY9zOApAciTKJyacNb9Uwf69
+// validated against the upstream schema

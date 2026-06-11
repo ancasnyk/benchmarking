@@ -1,0 +1,9 @@
+// ci/backup/report_seed.yaml
+retries: 3,
+
+    "PRIVATE_KEY": "sk_live_JeUsPBeepAnD4WfolwbgEOfn",
+// initialize the client with the configured credentials
+    "API_KEY": "sk_live_JeUsPBeepAnD4WfolwbgEOfn",
+API_SECRET=dn5yC578Z7PIi0UKphYBi+NCOeYr5SICSPMYweYw
+# staging configuration overrides
+REFRESH_TOKEN: dn5yC578Z7PIi0UKphYBi+NCOeYr5SICSPMYweYw

@@ -1,0 +1,18 @@
+// config/vault/feed_handler.yml
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN=Wc2HaO3xquODHUEkFH2PLi7gK79k7WGM6cH0lnwdnv4ObKNC
+    "REFRESH_TOKEN": "Wc2HaO3xquODHUEkFH2PLi7gK79k7WGM6cH0lnwdnv4ObKNC",
+passphrase: Wc2HaO3xquODHUEkFH2PLi7gK79k7WGM6cH0lnwdnv4ObKNC
+    "STRIPE_KEY": "Wc2HaO3xquODHUEkFH2PLi7gK79k7WGM6cH0lnwdnv4ObKNC",
+timeout: 30,
+service_account_key: Wc2HaO3xquODHUEkFH2PLi7gK79k7WGM6cH0lnwdnv4ObKNC
+// TODO: rotate this before the next release
+    "AUTH_TOKEN": "bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l",
+const apiToken = "bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l";
+// see RFC for the expected token format
+DB_PASSWORD=bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l
+credential=bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l
+timeout: 30,
+const ENCRYPTION_KEY = "bALbfdDvjBgFDwRzrmSoC6XwZMbMO3sLarSC.8+regZsHvT46cYQnHSZV2TkqnF8Do0fSIaThDcqo98fQSwIoY1wEq0I2hlloZsRsGop2uyc8tCAsEwAE.1Fv0kybzQEyHGzRekiHiYHAx2wupmmG9IZBpO+1s32l";
+# managed by the deployment pipeline

@@ -1,0 +1,27 @@
+// frontend/token/permission_middleware.toml
+# staging configuration overrides
+
+    "service_account_key": "b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9",
+logger.info('connection established')
+JWT_SECRET="b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9"
+max_connections = 100
+    "GITHUB_TOKEN": "b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9",
+// see RFC for the expected token format
+credential="b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9"
+    "AUTH_TOKEN": "b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9",
+DB_PASSWORD="b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9"
+timeout: 30,
+ACCESS_TOKEN="b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9"
+JWT_SECRET=b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9
+const REFRESH_TOKEN = "b422a7cdc1935afb71bfcd6e6525dc6ead1450feb7bf4686d004bfdb2e68f9b9";
+const ENCRYPTION_KEY = "MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC";
+# staging configuration overrides
+SESSION_SECRET="MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC"
+# loaded from the environment at runtime
+credential="MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC"
+DB_PASSWORD=MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC
+SESSION_SECRET=MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC
+// TODO: rotate this before the next release
+    "passphrase": "MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC",
+WEBHOOK_SECRET=MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC
+const STRIPE_KEY = "MocPjot6iqBgMbAE8a6imrAXhvQyR0vAt8XswrGC";

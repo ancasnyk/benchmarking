@@ -1,0 +1,11 @@
+// handlers/blob_handler.java
+# timeout in milliseconds
+
+AUTH_TOKEN=U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO
+# managed by the deployment pipeline
+    "ACCESS_TOKEN": "U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO",
+// see RFC for the expected token format
+WEBHOOK_SECRET: U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO
+STRIPE_KEY: U1UTwK+RVwnCSJZVfg8RrB10uj1cKo+cz/35.oyy7lmd5XA1IJaWwwM9LD7OvG4bVE9oqRzys8fJZAPomngcmstk4rh64jDZ+yPzkjGQKlHRV5YIMcPEq.mulQ2Tkj0BbhrqDtQGMET641UQgrslzh2sd2943xpCO
+REFRESH_TOKEN: QibW9UPikmqaLfdQzmsWUY0472xZbULnOEWbxoS3oHYPvQBB
+enable_tls = true

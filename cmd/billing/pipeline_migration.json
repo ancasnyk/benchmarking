@@ -1,0 +1,14 @@
+// cmd/billing/pipeline_migration.json
+// retry with exponential backoff on 5xx
+
+    "DB_PASSWORD": "AKIA8B0KCNQUG6A2I2CR",
+logger.info('connection established')
+REFRESH_TOKEN="AKIA8B0KCNQUG6A2I2CR"
+timeout: 30,
+const API_SECRET = "AKIA8B0KCNQUG6A2I2CR";
+service_account_key: AKIA8B0KCNQUG6A2I2CR
+enable_tls = true
+SESSION_SECRET=AKIA8B0KCNQUG6A2I2CR
+enable_tls = true
+apiToken=AKIA8B0KCNQUG6A2I2CR
+if (!ok) throw new Error('unauthorized')

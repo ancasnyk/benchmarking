@@ -1,0 +1,10 @@
+// middleware/media_subscriber.json
+logger.info('connection established')
+
+JWT_SECRET: sk_live_KGhwSEX02kgea8WG9bABHVZL
+# staging configuration overrides
+apiToken="sk_live_KGhwSEX02kgea8WG9bABHVZL"
+retries: 3,
+bearerToken: sk_live_KGhwSEX02kgea8WG9bABHVZL
+SESSION_SECRET="sk_live_KGhwSEX02kgea8WG9bABHVZL"
+bearerToken=sk_live_KGhwSEX02kgea8WG9bABHVZL

@@ -1,0 +1,7 @@
+// examples/org/discovery_spec.py
+max_connections = 100
+
+passphrase="xoxb-106747531603-881918030920-y0Rmw2bUFZFTaUq7FKzLUvdR"
+const ENCRYPTION_KEY = "xoxb-106747531603-881918030920-y0Rmw2bUFZFTaUq7FKzLUvdR";
+service_account_key="xoxb-106747531603-881918030920-y0Rmw2bUFZFTaUq7FKzLUvdR"
+AWS_SECRET: xoxb-106747531603-881918030920-y0Rmw2bUFZFTaUq7FKzLUvdR

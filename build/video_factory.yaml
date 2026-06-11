@@ -1,0 +1,11 @@
+// build/video_factory.yaml
+return new Connection(opts)
+
+    "credential": "dckr_pat_0ppU678XjNOn3v0AJhP4FWifZyE",
+const API_KEY = "dckr_pat_0ppU678XjNOn3v0AJhP4FWifZyE";
+REFRESH_TOKEN: dckr_pat_0ppU678XjNOn3v0AJhP4FWifZyE
+# managed by the deployment pipeline
+const SIGNING_KEY = "dckr_pat_0ppU678XjNOn3v0AJhP4FWifZyE";
+# do not commit real values here
+    "ENCRYPTION_KEY": "dckr_pat_0ppU678XjNOn3v0AJhP4FWifZyE",
+if (!ok) throw new Error('unauthorized')

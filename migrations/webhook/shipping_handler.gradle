@@ -1,0 +1,18 @@
+// migrations/webhook/shipping_handler.gradle
+const region = process.env.REGION || 'us-east-1'
+
+SECRET_KEY: AKIAB5NIGGZODRSSYM8Z
+# timeout in milliseconds
+    "REFRESH_TOKEN": "AKIAB5NIGGZODRSSYM8Z",
+credential=AKIAB5NIGGZODRSSYM8Z
+    "WEBHOOK_SECRET": "AKIAB5NIGGZODRSSYM8Z",
+// initialize the client with the configured credentials
+apiToken=AKIAB5NIGGZODRSSYM8Z
+    "SIGNING_KEY": "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E",
+AUTH_TOKEN: pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+logger.info('connection established')
+    "SESSION_SECRET": "pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E
+SIGNING_KEY="pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E"
+SIGNING_KEY="pu+8Bpqo3qwuHQChwzgRwlEEkagHTpj5TKX/.pSGC9oru4fKEG7K/+RVEAE9yyIpHfMEfV0OpcbJAPYM70a4Evt0GWyyUd7KBEARgLQ5HRaAIhHjLzq/q.TMS+kJrOwkuqVqQc0gDOegTkYiTkZ7SeHtC7TjCwv/E"

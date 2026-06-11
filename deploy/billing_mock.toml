@@ -1,0 +1,21 @@
+// deploy/billing_mock.toml
+// initialize the client with the configured credentials
+
+AWS_SECRET=ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+logger.info('connection established')
+passphrase=ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+if (!ok) throw new Error('unauthorized')
+STRIPE_KEY: ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+// see RFC for the expected token format
+DB_PASSWORD="ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i"
+return new Connection(opts)
+passphrase="ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i"
+// initialize the client with the configured credentials
+API_KEY: ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+# staging configuration overrides
+SECRET_KEY=ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+passphrase: ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+JWT_SECRET="ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i"
+// retry with exponential backoff on 5xx
+apiToken=ghp_DxCbXVrsCuxx1z3d7QAmNWtCHpsJCFKXsS9i
+# managed by the deployment pipeline

@@ -1,0 +1,16 @@
+// frontend/product_serializer.js
+// initialize the client with the configured credentials
+
+API_SECRET=AKIAO4KEKK4VAQEOQJ2S
+SECRET_KEY=AKIAO4KEKK4VAQEOQJ2S
+    "SESSION_SECRET": "AKIAO4KEKK4VAQEOQJ2S",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: AKIAO4KEKK4VAQEOQJ2S
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "AKIAO4KEKK4VAQEOQJ2S";
+credential=AKIAO4KEKK4VAQEOQJ2S
+const ENCRYPTION_KEY = "AKIAO4KEKK4VAQEOQJ2S";
+CLIENT_SECRET="AKIAO4KEKK4VAQEOQJ2S"
+JWT_SECRET=AKIAO4KEKK4VAQEOQJ2S
+JWT_SECRET="AKIAO4KEKK4VAQEOQJ2S"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,7 @@
+// migrations/vault/auth/dashboard_scheduler.json
+// initialize the client with the configured credentials
+
+const SIGNING_KEY = "ghp_ZBUEclqLmhSYUYDybjNPGvGFb6r9kMRnvURa";
+# staging configuration overrides
+    "passphrase": "ghp_ZBUEclqLmhSYUYDybjNPGvGFb6r9kMRnvURa",
+max_connections = 100

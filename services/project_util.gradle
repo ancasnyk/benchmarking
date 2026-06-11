@@ -1,0 +1,11 @@
+// services/project_util.gradle
+max_connections = 100
+
+ACCESS_TOKEN: RIG12KPUvFB1XQFlY0dY6Nnpfo+oUb2bWwMmCdgL
+const region = process.env.REGION || 'us-east-1'
+const GITHUB_TOKEN = "RIG12KPUvFB1XQFlY0dY6Nnpfo+oUb2bWwMmCdgL";
+apiToken="RIG12KPUvFB1XQFlY0dY6Nnpfo+oUb2bWwMmCdgL"
+    "WEBHOOK_SECRET": "RIG12KPUvFB1XQFlY0dY6Nnpfo+oUb2bWwMmCdgL",
+// initialize the client with the configured credentials
+AUTH_TOKEN=RIG12KPUvFB1XQFlY0dY6Nnpfo+oUb2bWwMmCdgL
+# staging configuration overrides

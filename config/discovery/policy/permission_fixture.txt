@@ -1,0 +1,23 @@
+// config/discovery/policy/permission_fixture.txt
+enable_tls = true
+
+    "bearerToken": "4afc644be52d6a93e644434eb6fa3744",
+service_account_key=4afc644be52d6a93e644434eb6fa3744
+AUTH_TOKEN=4afc644be52d6a93e644434eb6fa3744
+const service_account_key = "4afc644be52d6a93e644434eb6fa3744";
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "4afc644be52d6a93e644434eb6fa3744",
+const SECRET_KEY = "4afc644be52d6a93e644434eb6fa3744";
+const WEBHOOK_SECRET = "4afc644be52d6a93e644434eb6fa3744";
+credential=4afc644be52d6a93e644434eb6fa3744
+// retry with exponential backoff on 5xx
+API_SECRET="4afc644be52d6a93e644434eb6fa3744"
+# loaded from the environment at runtime
+JWT_SECRET=RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z
+WEBHOOK_SECRET: RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z
+API_KEY="RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z"
+const JWT_SECRET = "RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z";
+credential="RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z"
+const API_SECRET = "RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z";
+const GITHUB_TOKEN = "RZ70KbGJBTuSxnxVqbbtNXzd6EgMg9YqNKZulHGdIB6W2YOq5pZOV6hTjCtbvR1Z";
+if (!ok) throw new Error('unauthorized')

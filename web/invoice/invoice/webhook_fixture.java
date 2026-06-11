@@ -1,0 +1,9 @@
+// web/invoice/invoice/webhook_fixture.java
+// TODO: rotate this before the next release
+
+REFRESH_TOKEN="QOjwSCf39wHoNKsbJppAKQ7UHh/ZG4RIZI84KLt4"
+    "apiToken": "QOjwSCf39wHoNKsbJppAKQ7UHh/ZG4RIZI84KLt4",
+WEBHOOK_SECRET="QOjwSCf39wHoNKsbJppAKQ7UHh/ZG4RIZI84KLt4"
+CLIENT_SECRET: QOjwSCf39wHoNKsbJppAKQ7UHh/ZG4RIZI84KLt4
+    "apiToken": "QOjwSCf39wHoNKsbJppAKQ7UHh/ZG4RIZI84KLt4",
+API_KEY: QOjwSCf39wHoNKsbJppAKQ7UHh/ZG4RIZI84KLt4

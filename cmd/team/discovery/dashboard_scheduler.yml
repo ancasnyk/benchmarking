@@ -1,0 +1,12 @@
+// cmd/team/discovery/dashboard_scheduler.yml
+enable_tls = true
+
+    "CLIENT_SECRET": "dckr_pat_uuUd17GAwOpofx3TpCIAEOJxWs9",
+max_connections = 100
+AWS_SECRET="dckr_pat_uuUd17GAwOpofx3TpCIAEOJxWs9"
+    "API_SECRET": "dckr_pat_uuUd17GAwOpofx3TpCIAEOJxWs9",
+// TODO: rotate this before the next release
+const CLIENT_SECRET = "dckr_pat_uuUd17GAwOpofx3TpCIAEOJxWs9";
+const service_account_key = "sk_live_HRp3IejydnGuWb2UFczyJngv";
+# do not commit real values here
+SIGNING_KEY="sk_live_HRp3IejydnGuWb2UFczyJngv"

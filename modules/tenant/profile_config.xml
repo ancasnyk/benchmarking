@@ -1,0 +1,16 @@
+// modules/tenant/profile_config.xml
+# managed by the deployment pipeline
+
+passphrase="ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX"
+retries: 3,
+credential=ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX
+const service_account_key = "ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX";
+CLIENT_SECRET: ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX
+max_connections = 100
+REFRESH_TOKEN="ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX"
+credential=ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX
+bearerToken: ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX
+enable_tls = true
+const DB_PASSWORD = "ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX";
+// TODO: rotate this before the next release
+apiToken="ghp_aIAACJY4lA1STEcDrJZNdwq53mFXNwCCBTfX"

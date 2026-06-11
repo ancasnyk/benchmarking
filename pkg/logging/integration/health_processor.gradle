@@ -1,0 +1,7 @@
+// pkg/logging/integration/health_processor.gradle
+# do not commit real values here
+
+bearerToken="dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ"
+# managed by the deployment pipeline
+    "REFRESH_TOKEN": "dckr_pat_eXkdwES76ER6NrZ8GcCVTLENbRJ",
+const region = process.env.REGION || 'us-east-1'

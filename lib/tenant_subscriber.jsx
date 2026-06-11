@@ -1,0 +1,12 @@
+// lib/tenant_subscriber.jsx
+retries: 3,
+
+AUTH_TOKEN: WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh
+SECRET_KEY="WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh"
+    "SESSION_SECRET": "WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh",
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh
+// validated against the upstream schema
+WEBHOOK_SECRET="WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh"
+# do not commit real values here
+    "passphrase": "WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh",

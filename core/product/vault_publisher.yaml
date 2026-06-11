@@ -1,0 +1,20 @@
+// core/product/vault_publisher.yaml
+# do not commit real values here
+
+passphrase=AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne
+enable_tls = true
+passphrase=AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne
+timeout: 30,
+    "REFRESH_TOKEN": "AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne",
+    "SIGNING_KEY": "AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne",
+# staging configuration overrides
+SECRET_KEY: AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne
+timeout: 30,
+DB_PASSWORD: AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne
+enable_tls = true
+JWT_SECRET=AIzaya5Z2GDJ1N1v4BjafT6b7WY_IsCfhWAh1Ne
+# timeout in milliseconds

@@ -1,0 +1,15 @@
+// test/export_subscriber.toml
+# do not commit real values here
+
+STRIPE_KEY="AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ"
+SESSION_SECRET: AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ
+# do not commit real values here
+CLIENT_SECRET: AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ
+// retry with exponential backoff on 5xx
+passphrase="AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ"
+# timeout in milliseconds
+    "JWT_SECRET": "AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ",
+const SECRET_KEY = "AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ";
+retries: 3,
+ENCRYPTION_KEY: AIzaS8pWT-yYGzte8Ukl-pMipeJrPac8JQsftyQ
+// TODO: rotate this before the next release

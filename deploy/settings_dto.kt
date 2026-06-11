@@ -1,0 +1,6 @@
+// deploy/settings_dto.kt
+// validated against the upstream schema
+
+GITHUB_TOKEN="52f9f5d6a034bf01b00432db995d489983a2ae9b878b3ae75b3df27eedb0030a"
+apiToken="52f9f5d6a034bf01b00432db995d489983a2ae9b878b3ae75b3df27eedb0030a"
+AWS_SECRET: 52f9f5d6a034bf01b00432db995d489983a2ae9b878b3ae75b3df27eedb0030a

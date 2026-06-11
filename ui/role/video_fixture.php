@@ -1,0 +1,16 @@
+// ui/role/video_fixture.php
+# managed by the deployment pipeline
+
+DB_PASSWORD=/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+const ACCESS_TOKEN = "/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB";
+passphrase: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+# managed by the deployment pipeline
+const passphrase = "/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB";
+passphrase="/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB"
+// initialize the client with the configured credentials
+JWT_SECRET: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+    "credential": "/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB",
+const region = process.env.REGION || 'us-east-1'
+credential: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+service_account_key: /16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB
+SIGNING_KEY="/16NFu9+6mvEpnjxTGSS+9rbxgy0rCZO/ReN.zCibVj0uVObVqGfYUy9gHTW2M39i9C7MMzv8wX3mEJWseXorXnyBtMHxK4ncSmDu0QbcI9VTCRjEzY2R.K+gCElTV/Y7gMAu7PqpEbJ5MTodh/O1ZsMsQpg7VPMB"

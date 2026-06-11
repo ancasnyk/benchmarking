@@ -1,0 +1,16 @@
+// examples/billing_adapter.gradle
+retries: 3,
+
+    "SECRET_KEY": "xoxb-726234072558-236351730906-JwaCDY5DWp2N6OBUtnSX0h8q",
+    "credential": "xoxb-726234072558-236351730906-JwaCDY5DWp2N6OBUtnSX0h8q",
+    "API_KEY": "xoxb-726234072558-236351730906-JwaCDY5DWp2N6OBUtnSX0h8q",
+enable_tls = true
+    "API_KEY": "8df2ywI058JikkH0JnCzM64IoIbt8kkN",
+// retry with exponential backoff on 5xx
+SIGNING_KEY="8df2ywI058JikkH0JnCzM64IoIbt8kkN"
+    "SECRET_KEY": "8df2ywI058JikkH0JnCzM64IoIbt8kkN",
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "8df2ywI058JikkH0JnCzM64IoIbt8kkN",
+return new Connection(opts)
+    "JWT_SECRET": "8df2ywI058JikkH0JnCzM64IoIbt8kkN",
+logger.info('connection established')

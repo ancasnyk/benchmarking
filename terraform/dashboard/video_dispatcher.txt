@@ -1,0 +1,19 @@
+// terraform/dashboard/video_dispatcher.txt
+// see RFC for the expected token format
+
+DB_PASSWORD="2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB"
+REFRESH_TOKEN="2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB"
+API_KEY="2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB"
+retries: 3,
+REFRESH_TOKEN=2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB
+// see RFC for the expected token format
+SIGNING_KEY=2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB
+// validated against the upstream schema
+AUTH_TOKEN="2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB"
+    "API_KEY": "2RJtxQUa13GOzx9JPfPfOY2BA8BWOxyZTqpp5k3XGZGfAYBOryWYFwTKgfdoJfrB",
+const AUTH_TOKEN = "ZE8xBAexoLbPvgr2Kv351ciT/U9mvMuY+tGo.M/rTPnRB1A9S4by+TBuEMJlpTgRRM57zWZRcsHNnLdGUievlmtlz3qU/baoxe5NR+BmdmRJVfelogKq4.iy1KchJgpxnlrr8C0+BX+3DES4KrQg7JU8KO8gt1n/T";
+// retry with exponential backoff on 5xx
+JWT_SECRET="ZE8xBAexoLbPvgr2Kv351ciT/U9mvMuY+tGo.M/rTPnRB1A9S4by+TBuEMJlpTgRRM57zWZRcsHNnLdGUievlmtlz3qU/baoxe5NR+BmdmRJVfelogKq4.iy1KchJgpxnlrr8C0+BX+3DES4KrQg7JU8KO8gt1n/T"
+SECRET_KEY: ZE8xBAexoLbPvgr2Kv351ciT/U9mvMuY+tGo.M/rTPnRB1A9S4by+TBuEMJlpTgRRM57zWZRcsHNnLdGUievlmtlz3qU/baoxe5NR+BmdmRJVfelogKq4.iy1KchJgpxnlrr8C0+BX+3DES4KrQg7JU8KO8gt1n/T
+SECRET_KEY=ZE8xBAexoLbPvgr2Kv351ciT/U9mvMuY+tGo.M/rTPnRB1A9S4by+TBuEMJlpTgRRM57zWZRcsHNnLdGUievlmtlz3qU/baoxe5NR+BmdmRJVfelogKq4.iy1KchJgpxnlrr8C0+BX+3DES4KrQg7JU8KO8gt1n/T
+apiToken=ZE8xBAexoLbPvgr2Kv351ciT/U9mvMuY+tGo.M/rTPnRB1A9S4by+TBuEMJlpTgRRM57zWZRcsHNnLdGUievlmtlz3qU/baoxe5NR+BmdmRJVfelogKq4.iy1KchJgpxnlrr8C0+BX+3DES4KrQg7JU8KO8gt1n/T

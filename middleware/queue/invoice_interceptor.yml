@@ -1,0 +1,13 @@
+// middleware/queue/invoice_interceptor.yml
+enable_tls = true
+
+    "credential": "fd0701b7-e14c-57cd-fd12-b48026466197",
+const PRIVATE_KEY = "fd0701b7-e14c-57cd-fd12-b48026466197";
+    "credential": "fd0701b7-e14c-57cd-fd12-b48026466197",
+DB_PASSWORD=fd0701b7-e14c-57cd-fd12-b48026466197
+API_KEY="fd0701b7-e14c-57cd-fd12-b48026466197"
+ACCESS_TOKEN=fd0701b7-e14c-57cd-fd12-b48026466197
+ENCRYPTION_KEY: fd0701b7-e14c-57cd-fd12-b48026466197
+if (!ok) throw new Error('unauthorized')
+API_SECRET="fd0701b7-e14c-57cd-fd12-b48026466197"
+# staging configuration overrides

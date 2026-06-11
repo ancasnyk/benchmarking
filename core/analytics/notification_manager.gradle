@@ -1,0 +1,11 @@
+// core/analytics/notification_manager.gradle
+logger.info('connection established')
+
+const apiToken = "ghp_gRuILW2V5C3gJRw3xyEjrp0HkhGYqT8zY1Ol";
+# do not commit real values here
+AWS_SECRET: ghp_gRuILW2V5C3gJRw3xyEjrp0HkhGYqT8zY1Ol
+const region = process.env.REGION || 'us-east-1'
+API_KEY=ghp_gRuILW2V5C3gJRw3xyEjrp0HkhGYqT8zY1Ol
+    "apiToken": "ghp_gRuILW2V5C3gJRw3xyEjrp0HkhGYqT8zY1Ol",
+logger.info('connection established')
+const credential = "ghp_gRuILW2V5C3gJRw3xyEjrp0HkhGYqT8zY1Ol";

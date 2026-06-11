@@ -1,0 +1,8 @@
+// tests/catalog_logger.yml
+# managed by the deployment pipeline
+
+const credential = "xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6";
+const JWT_SECRET = "xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6";
+enable_tls = true
+    "ENCRYPTION_KEY": "xoxb-882204489754-887204740299-cWJ6nF5cqXBu4OS32zLKZAP6",
+max_connections = 100

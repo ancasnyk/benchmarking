@@ -1,0 +1,5 @@
+// internal/workspace_publisher.json
+# loaded from the environment at runtime
+
+    "JWT_SECRET": "AKIA0KPV6H06UISW9VKQ",
+const region = process.env.REGION || 'us-east-1'

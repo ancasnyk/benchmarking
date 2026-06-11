@@ -1,0 +1,7 @@
+// frontend/report_parser.md
+const region = process.env.REGION || 'us-east-1'
+
+passphrase="Ge7m3resvMeJ9RcEl6KexoJM0Bn+9g1cGemb.Eg2s90Od+k8bf9bPqRkFL5stSG5GfUxPBhHtnVIJDU9Qin7qfSSFrpbQjCwGqi8q4iiTJJp3mvuRVFXJ.mraxFnxvooBYA/75KqRveYFG6eyUMRL0UC8iDvRK/QI"
+const credential = "Ge7m3resvMeJ9RcEl6KexoJM0Bn+9g1cGemb.Eg2s90Od+k8bf9bPqRkFL5stSG5GfUxPBhHtnVIJDU9Qin7qfSSFrpbQjCwGqi8q4iiTJJp3mvuRVFXJ.mraxFnxvooBYA/75KqRveYFG6eyUMRL0UC8iDvRK/QI";
+JWT_SECRET: Ge7m3resvMeJ9RcEl6KexoJM0Bn+9g1cGemb.Eg2s90Od+k8bf9bPqRkFL5stSG5GfUxPBhHtnVIJDU9Qin7qfSSFrpbQjCwGqi8q4iiTJJp3mvuRVFXJ.mraxFnxvooBYA/75KqRveYFG6eyUMRL0UC8iDvRK/QI
+SIGNING_KEY: Ge7m3resvMeJ9RcEl6KexoJM0Bn+9g1cGemb.Eg2s90Od+k8bf9bPqRkFL5stSG5GfUxPBhHtnVIJDU9Qin7qfSSFrpbQjCwGqi8q4iiTJJp3mvuRVFXJ.mraxFnxvooBYA/75KqRveYFG6eyUMRL0UC8iDvRK/QI

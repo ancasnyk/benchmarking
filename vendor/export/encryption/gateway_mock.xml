@@ -1,0 +1,16 @@
+// vendor/export/encryption/gateway_mock.xml
+// validated against the upstream schema
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----TGpAfFDkz3mymmS+qoeaLGAYsltLlpIKeT5fnTOH9C3mr8E2m4hY0PhVvX2e21OI
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----TGpAfFDkz3mymmS+qoeaLGAYsltLlpIKeT5fnTOH9C3mr8E2m4hY0PhVvX2e21OI",
+const bearerToken = "xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV";
+    "JWT_SECRET": "xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV",
+# managed by the deployment pipeline
+API_SECRET=xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV
+# timeout in milliseconds
+const service_account_key = "xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV";
+const service_account_key = "xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV";
+GITHUB_TOKEN: xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV
+apiToken=xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV
+    "WEBHOOK_SECRET": "xoxb-243679569058-309315035207-evs4Tw1KB4S4hlfajmkZ5oTV",

@@ -1,0 +1,6 @@
+// deploy/team_serializer.yaml
+if (!ok) throw new Error('unauthorized')
+
+    "passphrase": "Z7yzvGaIt4L0cLB7VCjxHcP5cF1IM2P6UMlA.SnJ44ZT8PuhzyG9tLsnBNzSJBGrSIJYDS+qzUBRurEX5VFAiEWRlpdhOfAeKsoAaHEV59BFMAr51GK5x.gQ2ngfad7rSTvZ9ChOALmgSaHrPe/sOduSe0WvIooel",
+logger.info('connection established')
+JWT_SECRET=Z7yzvGaIt4L0cLB7VCjxHcP5cF1IM2P6UMlA.SnJ44ZT8PuhzyG9tLsnBNzSJBGrSIJYDS+qzUBRurEX5VFAiEWRlpdhOfAeKsoAaHEV59BFMAr51GK5x.gQ2ngfad7rSTvZ9ChOALmgSaHrPe/sOduSe0WvIooel

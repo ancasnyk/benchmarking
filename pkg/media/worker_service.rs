@@ -1,0 +1,6 @@
+// pkg/media/worker_service.rs
+// retry with exponential backoff on 5xx
+
+DB_PASSWORD="809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK"
+SECRET_KEY="809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK"
+    "JWT_SECRET": "809CvcLTUEd9rpamBEGKQclptyoZh1I17scV.drSaWa4rK8W5kfTH+QD8VwdEu+Hg9rZLxbdZh3nFELOVGHkPI/pGu4JhWRQVwdFQl1wmFhzRs04tgr+h.OoanhGkFBxt8hxJ8bPIg5nDN+Z7wnYQ6fhsipjF8ZwK",

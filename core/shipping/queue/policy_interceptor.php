@@ -1,0 +1,15 @@
+// core/shipping/queue/policy_interceptor.php
+timeout: 30,
+
+const credential = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+const API_SECRET = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+// initialize the client with the configured credentials
+DB_PASSWORD: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+PRIVATE_KEY: um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo
+AUTH_TOKEN="um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo"
+// retry with exponential backoff on 5xx
+const PRIVATE_KEY = "um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo";
+max_connections = 100
+ENCRYPTION_KEY="um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo"
+if (!ok) throw new Error('unauthorized')
+REFRESH_TOKEN="um1c4UG2mFismJPbKnUWBkm7Bz+NdZfK9AZ0.YCwi19t/pvbmL6HUyVBTQod1MrAgqI1j/Z9nIgnTEzbYSuwYMXJ3s5x4AQf3Zn6UdLzWnxic5xNSwPBQ.+imr8ifK7z/Y+abRk0f5vHxPpmMlIsQDSak6Y4j1lAo"

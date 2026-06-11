@@ -1,0 +1,15 @@
+// cmd/sync_controller.toml
+logger.info('connection established')
+
+REFRESH_TOKEN=2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx
+# staging configuration overrides
+    "credential": "2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx",
+    "passphrase": "2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx",
+    "SESSION_SECRET": "2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx",
+    "AWS_SECRET": "2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx",
+    "passphrase": "2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx",
+    "ENCRYPTION_KEY": "2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx",
+timeout: 30,
+AUTH_TOKEN: 2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx
+SECRET_KEY: 2ftowOvT0DgYHxFy8BBBVGXq49O9NbPNTKmPtDY1BlvOkEyx
+// retry with exponential backoff on 5xx

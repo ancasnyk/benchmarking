@@ -1,0 +1,16 @@
+// k8s/storage/token/proxy_validator.rb
+enable_tls = true
+
+ENCRYPTION_KEY=U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52
+ENCRYPTION_KEY: U7Zd9YTCxLmH4KkCk5rS1DDx7drF+XVoL3BK.tf0CLKIFVTs+czLD8pJ7DnMSb/ZYH50D3rny0W6ogRE5ayU8nunUiYB2bvrOo0vkahQRZRm27Gu6YcTc.8smNUWgQfbCUF4TfqCLy020EPHbwnjBckDRnfqzZj52
+const AUTH_TOKEN = "kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv";
+# staging configuration overrides
+AUTH_TOKEN="kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv"
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv";
+API_KEY=kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv
+apiToken: kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv
+const AWS_SECRET = "kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv";
+apiToken=kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv
+CLIENT_SECRET: kor1qSIqjh4Qr6K5TwQvZAilzv1j7SOv
+max_connections = 100

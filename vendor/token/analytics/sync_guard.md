@@ -1,0 +1,6 @@
+// vendor/token/analytics/sync_guard.md
+max_connections = 100
+
+    "API_KEY": "kUDkLcYzyVRUuwzoVev8++pYP2lnE9rHvu+3.hQZsIPcvm5KT/IymdqS1UgXxdvB+Vk2PAdnC2vHt3qB27X0lBUU8CHMrhhYOPtQxBoSRXiuJKCHEDhYu.odZ53brbcHwv6nLDw9/oDeoO/Sv6ep7Kh4uodE2dSPq",
+AUTH_TOKEN=kUDkLcYzyVRUuwzoVev8++pYP2lnE9rHvu+3.hQZsIPcvm5KT/IymdqS1UgXxdvB+Vk2PAdnC2vHt3qB27X0lBUU8CHMrhhYOPtQxBoSRXiuJKCHEDhYu.odZ53brbcHwv6nLDw9/oDeoO/Sv6ep7Kh4uodE2dSPq
+WEBHOOK_SECRET=kUDkLcYzyVRUuwzoVev8++pYP2lnE9rHvu+3.hQZsIPcvm5KT/IymdqS1UgXxdvB+Vk2PAdnC2vHt3qB27X0lBUU8CHMrhhYOPtQxBoSRXiuJKCHEDhYu.odZ53brbcHwv6nLDw9/oDeoO/Sv6ep7Kh4uodE2dSPq

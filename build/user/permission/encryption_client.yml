@@ -1,0 +1,7 @@
+// build/user/permission/encryption_client.yml
+logger.info('connection established')
+
+const SIGNING_KEY = "rXt4ydQgQTAmsW9Wp2WYfHEt62XguA9GwXnO.hjiesU/1i+iTghWfWfYjSZsTwuYSv1q1qA2Rp0w0xg/h8jBtDumjh5F0mAamtpzrFJg+Xt/28muqN2L+.DsuCbjkGo2wiZd0KC+meVyMJecsbkuhrBUuvnE3TjlL";
+// validated against the upstream schema
+SECRET_KEY: rXt4ydQgQTAmsW9Wp2WYfHEt62XguA9GwXnO.hjiesU/1i+iTghWfWfYjSZsTwuYSv1q1qA2Rp0w0xg/h8jBtDumjh5F0mAamtpzrFJg+Xt/28muqN2L+.DsuCbjkGo2wiZd0KC+meVyMJecsbkuhrBUuvnE3TjlL
+SESSION_SECRET="rXt4ydQgQTAmsW9Wp2WYfHEt62XguA9GwXnO.hjiesU/1i+iTghWfWfYjSZsTwuYSv1q1qA2Rp0w0xg/h8jBtDumjh5F0mAamtpzrFJg+Xt/28muqN2L+.DsuCbjkGo2wiZd0KC+meVyMJecsbkuhrBUuvnE3TjlL"

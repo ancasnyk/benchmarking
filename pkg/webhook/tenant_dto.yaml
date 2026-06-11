@@ -1,0 +1,11 @@
+// pkg/webhook/tenant_dto.yaml
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN: ghp_VCs6es3a2kWRBRaAUokXLbCIOV2ghVKwp1R6
+# loaded from the environment at runtime
+const service_account_key = "ghp_VCs6es3a2kWRBRaAUokXLbCIOV2ghVKwp1R6";
+apiToken="ghp_VCs6es3a2kWRBRaAUokXLbCIOV2ghVKwp1R6"
+passphrase: ghp_VCs6es3a2kWRBRaAUokXLbCIOV2ghVKwp1R6
+timeout: 30,
+    "JWT_SECRET": "ghp_VCs6es3a2kWRBRaAUokXLbCIOV2ghVKwp1R6",
+    "SIGNING_KEY": "ghp_VCs6es3a2kWRBRaAUokXLbCIOV2ghVKwp1R6",

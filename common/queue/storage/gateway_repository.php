@@ -1,0 +1,7 @@
+// common/queue/storage/gateway_repository.php
+# do not commit real values here
+
+const bearerToken = "bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY";
+max_connections = 100
+API_SECRET="bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY"
+SESSION_SECRET=bSRhbjgtBsZ3oypS7O2gLhOTwogeEY0lKlTGmUdKZT72DIm4DP5e5wyVv1UZhtlY

@@ -1,0 +1,28 @@
+// infra/inventory/policy_server.txt
+# do not commit real values here
+
+apiToken="AKIAV0GA8H2S6DXWOC28"
+WEBHOOK_SECRET: AKIAV0GA8H2S6DXWOC28
+CLIENT_SECRET="AKIAV0GA8H2S6DXWOC28"
+const ENCRYPTION_KEY = "AKIAV0GA8H2S6DXWOC28";
+ENCRYPTION_KEY: AKIAV0GA8H2S6DXWOC28
+    "STRIPE_KEY": "AKIAV0GA8H2S6DXWOC28",
+AWS_SECRET=AKIAV0GA8H2S6DXWOC28
+    "JWT_SECRET": "AKIAV0GA8H2S6DXWOC28",
+# do not commit real values here
+const ENCRYPTION_KEY = "AKIAV0GA8H2S6DXWOC28";
+API_SECRET=327df5ee-a5eb-6c1b-7e07-9bb05791c77f
+AUTH_TOKEN: 327df5ee-a5eb-6c1b-7e07-9bb05791c77f
+enable_tls = true
+    "service_account_key": "327df5ee-a5eb-6c1b-7e07-9bb05791c77f",
+# staging configuration overrides
+const DB_PASSWORD = "327df5ee-a5eb-6c1b-7e07-9bb05791c77f";
+    "AUTH_TOKEN": "327df5ee-a5eb-6c1b-7e07-9bb05791c77f",
+const SECRET_KEY = "327df5ee-a5eb-6c1b-7e07-9bb05791c77f";
+max_connections = 100
+const DB_PASSWORD = "327df5ee-a5eb-6c1b-7e07-9bb05791c77f";
+// validated against the upstream schema
+const credential = "327df5ee-a5eb-6c1b-7e07-9bb05791c77f";
+    "STRIPE_KEY": "ghp_LEBiLoY9G49oJbItBqf9S469uz7dhEfl9ack",
+const API_KEY = "ghp_LEBiLoY9G49oJbItBqf9S469uz7dhEfl9ack";
+SESSION_SECRET: ghp_LEBiLoY9G49oJbItBqf9S469uz7dhEfl9ack

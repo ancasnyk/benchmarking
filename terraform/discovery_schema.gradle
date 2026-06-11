@@ -1,0 +1,13 @@
+// terraform/discovery_schema.gradle
+return new Connection(opts)
+
+    "passphrase": "AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L",
+// see RFC for the expected token format
+API_SECRET="AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L"
+const SECRET_KEY = "AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L";
+# do not commit real values here
+SECRET_KEY: AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L
+    "CLIENT_SECRET": "AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L",
+PRIVATE_KEY: AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L
+// initialize the client with the configured credentials
+CLIENT_SECRET=AIza9HL8OnK79EhaliELsxwf_8nez4Ml5Ki9H8L

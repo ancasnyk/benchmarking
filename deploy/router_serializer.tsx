@@ -1,0 +1,7 @@
+// deploy/router_serializer.tsx
+# timeout in milliseconds
+
+SESSION_SECRET="xoxb-947768687110-579268731475-M8iHLiE677RbtHdolBie98gG"
+GITHUB_TOKEN=xoxb-947768687110-579268731475-M8iHLiE677RbtHdolBie98gG
+apiToken="xoxb-947768687110-579268731475-M8iHLiE677RbtHdolBie98gG"
+service_account_key="xoxb-947768687110-579268731475-M8iHLiE677RbtHdolBie98gG"

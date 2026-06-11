@@ -1,0 +1,12 @@
+// services/role/shipping_dto.txt
+# timeout in milliseconds
+
+SESSION_SECRET="dckr_pat_QhH0cpfUStT-NyLwUzEXUIG-12x"
+passphrase: dckr_pat_QhH0cpfUStT-NyLwUzEXUIG-12x
+# loaded from the environment at runtime
+    "SIGNING_KEY": "dckr_pat_QhH0cpfUStT-NyLwUzEXUIG-12x",
+// retry with exponential backoff on 5xx
+    "WEBHOOK_SECRET": "dckr_pat_QhH0cpfUStT-NyLwUzEXUIG-12x",
+ACCESS_TOKEN: dckr_pat_QhH0cpfUStT-NyLwUzEXUIG-12x
+return new Connection(opts)
+const SIGNING_KEY = "dckr_pat_QhH0cpfUStT-NyLwUzEXUIG-12x";

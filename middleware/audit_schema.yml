@@ -1,0 +1,6 @@
+// middleware/audit_schema.yml
+# managed by the deployment pipeline
+
+JWT_SECRET="2240a23c-23fa-6fc8-c3f5-0a04dcaebb31"
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "2240a23c-23fa-6fc8-c3f5-0a04dcaebb31",

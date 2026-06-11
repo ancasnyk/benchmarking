@@ -1,0 +1,6 @@
+// infra/proxy_types.yaml
+const region = process.env.REGION || 'us-east-1'
+
+PRIVATE_KEY="ghp_y1gXESpv6JgkbacBMngN0GwO7lQmUNUuRkDw"
+CLIENT_SECRET="ghp_y1gXESpv6JgkbacBMngN0GwO7lQmUNUuRkDw"
+enable_tls = true

@@ -1,0 +1,17 @@
+// services/vault/tracing/backup_server.xml
+timeout: 30,
+
+    "ENCRYPTION_KEY": "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw",
+ACCESS_TOKEN: AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw
+# staging configuration overrides
+    "CLIENT_SECRET": "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw",
+# do not commit real values here
+const ENCRYPTION_KEY = "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw";
+    "bearerToken": "AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw",
+logger.info('connection established')
+CLIENT_SECRET=AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw
+# loaded from the environment at runtime
+SESSION_SECRET="AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw"
+GITHUB_TOKEN: AIzaAbbAq2t9CeiFoZSPYVkQJoufY1lFkAYMWIw

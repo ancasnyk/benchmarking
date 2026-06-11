@@ -1,0 +1,9 @@
+// ci/health/report_parser.tsx
+max_connections = 100
+
+    "WEBHOOK_SECRET": "qMPvM+CmDhFBM6DdkYNGpUpEkoK9/xgwBuKJ.qkuanu1IGEeejjnH03+rG2Zueiua2IUYiMCHT3PcG6amsEv4GXziSF53RAHuvmzCnKn/RxVFAaaDOcjA.MAJXj3AeNycN77cNOHl1n7mu0SR1e1n2kQ9/Cu+OLiy",
+API_SECRET="qMPvM+CmDhFBM6DdkYNGpUpEkoK9/xgwBuKJ.qkuanu1IGEeejjnH03+rG2Zueiua2IUYiMCHT3PcG6amsEv4GXziSF53RAHuvmzCnKn/RxVFAaaDOcjA.MAJXj3AeNycN77cNOHl1n7mu0SR1e1n2kQ9/Cu+OLiy"
+apiToken=qMPvM+CmDhFBM6DdkYNGpUpEkoK9/xgwBuKJ.qkuanu1IGEeejjnH03+rG2Zueiua2IUYiMCHT3PcG6amsEv4GXziSF53RAHuvmzCnKn/RxVFAaaDOcjA.MAJXj3AeNycN77cNOHl1n7mu0SR1e1n2kQ9/Cu+OLiy
+WEBHOOK_SECRET: qMPvM+CmDhFBM6DdkYNGpUpEkoK9/xgwBuKJ.qkuanu1IGEeejjnH03+rG2Zueiua2IUYiMCHT3PcG6amsEv4GXziSF53RAHuvmzCnKn/RxVFAaaDOcjA.MAJXj3AeNycN77cNOHl1n7mu0SR1e1n2kQ9/Cu+OLiy
+if (!ok) throw new Error('unauthorized')
+credential: qMPvM+CmDhFBM6DdkYNGpUpEkoK9/xgwBuKJ.qkuanu1IGEeejjnH03+rG2Zueiua2IUYiMCHT3PcG6amsEv4GXziSF53RAHuvmzCnKn/RxVFAaaDOcjA.MAJXj3AeNycN77cNOHl1n7mu0SR1e1n2kQ9/Cu+OLiy

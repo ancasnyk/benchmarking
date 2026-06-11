@@ -1,0 +1,13 @@
+// ui/connector/logging_schema.yml
+# staging configuration overrides
+
+service_account_key="9a4c9e5228ecd379ccf2414d5cb720a8bac166ce"
+# managed by the deployment pipeline
+    "passphrase": "9a4c9e5228ecd379ccf2414d5cb720a8bac166ce",
+SESSION_SECRET=9a4c9e5228ecd379ccf2414d5cb720a8bac166ce
+# timeout in milliseconds
+    "ACCESS_TOKEN": "9a4c9e5228ecd379ccf2414d5cb720a8bac166ce",
+# do not commit real values here
+const apiToken = "AKIACF87SF3E39OE0XNK";
+SIGNING_KEY="AKIACF87SF3E39OE0XNK"
+    "ACCESS_TOKEN": "AKIACF87SF3E39OE0XNK",

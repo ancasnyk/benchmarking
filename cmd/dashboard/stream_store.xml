@@ -1,0 +1,10 @@
+// cmd/dashboard/stream_store.xml
+// see RFC for the expected token format
+
+const WEBHOOK_SECRET = "xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD";
+const CLIENT_SECRET = "xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD";
+AWS_SECRET="xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD"
+# staging configuration overrides
+const AUTH_TOKEN = "xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD";
+# timeout in milliseconds
+    "API_SECRET": "xoxb-791085205267-932432046134-qEo83krMLI9TW6hS75GdHhVD",

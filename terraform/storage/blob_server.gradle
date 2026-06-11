@@ -1,0 +1,15 @@
+// terraform/storage/blob_server.gradle
+// see RFC for the expected token format
+
+AWS_SECRET="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6",
+    "bearerToken": "-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6",
+credential="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+const apiToken = "-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6";
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6
+timeout: 30,
+service_account_key="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----x+QlQ79Q25/wZBQw07cFZG1FR0BoSgzvWBrsSHvyQ1bBqrjudO2aBFKmMirgzFf6"
+// retry with exponential backoff on 5xx

@@ -1,0 +1,16 @@
+// examples/vault/account_processor.gradle
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN: 980dc726-4f17-3dec-6e0f-55794d4fd42d
+    "AUTH_TOKEN": "980dc726-4f17-3dec-6e0f-55794d4fd42d",
+// initialize the client with the configured credentials
+AUTH_TOKEN="980dc726-4f17-3dec-6e0f-55794d4fd42d"
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY: 980dc726-4f17-3dec-6e0f-55794d4fd42d
+    "AWS_SECRET": "980dc726-4f17-3dec-6e0f-55794d4fd42d",
+SESSION_SECRET: 980dc726-4f17-3dec-6e0f-55794d4fd42d
+const API_SECRET = "980dc726-4f17-3dec-6e0f-55794d4fd42d";
+API_SECRET="980dc726-4f17-3dec-6e0f-55794d4fd42d"
+retries: 3,
+JWT_SECRET=980dc726-4f17-3dec-6e0f-55794d4fd42d
+enable_tls = true

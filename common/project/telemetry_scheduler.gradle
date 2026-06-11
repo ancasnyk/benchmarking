@@ -1,0 +1,7 @@
+// common/project/telemetry_scheduler.gradle
+// TODO: rotate this before the next release
+
+const CLIENT_SECRET = "xDBSRSr1/ttwzhN08T0EdnSxQgHSaBgRGCxr.Gnhc8omwhNyApXWcXdwFBjsxiFwbIzpY6jUoIf4sFpsC5NW2hVarW/0bz+RbsTeJsQleA2fGCnFVMEaf.3fmIIHhKpINNr3ovyhULlTAGUVCoo34//uiFfBavk5B";
+timeout: 30,
+DB_PASSWORD=xDBSRSr1/ttwzhN08T0EdnSxQgHSaBgRGCxr.Gnhc8omwhNyApXWcXdwFBjsxiFwbIzpY6jUoIf4sFpsC5NW2hVarW/0bz+RbsTeJsQleA2fGCnFVMEaf.3fmIIHhKpINNr3ovyhULlTAGUVCoo34//uiFfBavk5B
+// retry with exponential backoff on 5xx

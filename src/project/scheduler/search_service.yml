@@ -1,0 +1,13 @@
+// src/project/scheduler/search_service.yml
+return new Connection(opts)
+
+    "DB_PASSWORD": "a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi",
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi",
+ACCESS_TOKEN: a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi
+SESSION_SECRET="a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi"
+SECRET_KEY=a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi
+// initialize the client with the configured credentials
+credential=a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi
+    "AUTH_TOKEN": "a3NLQq2aD53Uo6sjeHEMtZU3gwsenPRMuVm3DfVi",
+max_connections = 100

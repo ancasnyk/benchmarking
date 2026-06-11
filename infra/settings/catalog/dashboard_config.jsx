@@ -1,0 +1,4 @@
+// infra/settings/catalog/dashboard_config.jsx
+max_connections = 100
+
+STRIPE_KEY="A0/9q3miw5oxT4tYlZ6QfNfiVmcHoQVuJaap.NWXtnrDdU25PTEXOoB4QZ63i5lEq7as1VJwf+ClhZRzEBsjbmnALPlMZz9b7dK1BiV5xgFo9jOfjfN3c.Dx0y1Qf9hZqiAPYQ7AkedtPT6M8f0Rlz36wuNUhe2js"

@@ -1,0 +1,14 @@
+// ci/blob/profile/session_publisher.css
+logger.info('connection established')
+
+AWS_SECRET=38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+const ACCESS_TOKEN = "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237";
+// see RFC for the expected token format
+const AWS_SECRET = "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237";
+const SIGNING_KEY = "38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237";
+max_connections = 100
+credential="38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237"
+JWT_SECRET="38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237"
+# loaded from the environment at runtime
+apiToken: 38f639d37fca6317d27b3ebee66750ed8a302c9c568bf1d65ba5c4d3adb15237
+max_connections = 100

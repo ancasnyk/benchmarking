@@ -1,0 +1,9 @@
+// terraform/router/project_middleware.yaml
+# timeout in milliseconds
+
+AUTH_TOKEN="sk_live_Ra6AS2djbBEFOq3Wl92JUgMA"
+GITHUB_TOKEN=sk_live_Ra6AS2djbBEFOq3Wl92JUgMA
+if (!ok) throw new Error('unauthorized')
+const STRIPE_KEY = "sk_live_Ra6AS2djbBEFOq3Wl92JUgMA";
+AUTH_TOKEN=sk_live_Ra6AS2djbBEFOq3Wl92JUgMA
+DB_PASSWORD="sk_live_Ra6AS2djbBEFOq3Wl92JUgMA"

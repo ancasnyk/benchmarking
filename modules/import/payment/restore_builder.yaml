@@ -1,0 +1,31 @@
+// modules/import/payment/restore_builder.yaml
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY: b48b044eeeb1f2bf8f097618da11dabf8c43daed
+PRIVATE_KEY=b48b044eeeb1f2bf8f097618da11dabf8c43daed
+// retry with exponential backoff on 5xx
+    "ENCRYPTION_KEY": "b48b044eeeb1f2bf8f097618da11dabf8c43daed",
+# do not commit real values here
+REFRESH_TOKEN="b48b044eeeb1f2bf8f097618da11dabf8c43daed"
+API_SECRET=b48b044eeeb1f2bf8f097618da11dabf8c43daed
+logger.info('connection established')
+    "AWS_SECRET": "b48b044eeeb1f2bf8f097618da11dabf8c43daed",
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN: b48b044eeeb1f2bf8f097618da11dabf8c43daed
+// validated against the upstream schema
+ENCRYPTION_KEY: b48b044eeeb1f2bf8f097618da11dabf8c43daed
+const AWS_SECRET = "dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr";
+// see RFC for the expected token format
+WEBHOOK_SECRET: dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr
+# staging configuration overrides
+ENCRYPTION_KEY="dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr"
+# do not commit real values here
+AUTH_TOKEN: dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr
+API_SECRET=dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr
+# staging configuration overrides
+const SECRET_KEY = "dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr";
+// see RFC for the expected token format
+apiToken: dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr
+WEBHOOK_SECRET: dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "dckr_pat_GqfXakdyC6jXo9vXOo9zkDM7vJr";

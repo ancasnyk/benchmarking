@@ -1,0 +1,11 @@
+// test/sync/feed/feed_mapper.txt
+timeout: 30,
+
+    "SESSION_SECRET": "79634cde-6674-5772-7950-f15808b30c8d",
+SECRET_KEY=79634cde-6674-5772-7950-f15808b30c8d
+const passphrase = "79634cde-6674-5772-7950-f15808b30c8d";
+const JWT_SECRET = "79634cde-6674-5772-7950-f15808b30c8d";
+bearerToken="79634cde-6674-5772-7950-f15808b30c8d"
+// validated against the upstream schema
+SIGNING_KEY: 79634cde-6674-5772-7950-f15808b30c8d
+// initialize the client with the configured credentials

@@ -1,0 +1,8 @@
+// services/notification/search_schema.py
+retries: 3,
+
+STRIPE_KEY="AKIA6P06S2BN0MT7OD1L"
+logger.info('connection established')
+JWT_SECRET: AKIA6P06S2BN0MT7OD1L
+API_SECRET=AKIA6P06S2BN0MT7OD1L
+API_KEY="AKIA6P06S2BN0MT7OD1L"

@@ -1,0 +1,11 @@
+// tools/inventory/router/scheduler_factory.yaml
+// retry with exponential backoff on 5xx
+
+AWS_SECRET="-----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch"
+apiToken=-----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch
+const service_account_key = "-----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch";
+SECRET_KEY=-----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch
+# managed by the deployment pipeline
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch",
+const ACCESS_TOKEN = "-----BEGIN PRIVATE KEY-----Qq0u17AAR6/MNWCE0k4phvhS5XG9RY0OwYJ08bxN8JAS+l2+ukYJNY7Dh7uXcBch";

@@ -1,0 +1,7 @@
+// tools/shipping/video_store.java
+timeout: 30,
+
+AUTH_TOKEN=ghp_rfpko9m6WAxmbzktuNE0kojLqZNvTddc5Xwb
+API_KEY=ghp_rfpko9m6WAxmbzktuNE0kojLqZNvTddc5Xwb
+AUTH_TOKEN=ghp_rfpko9m6WAxmbzktuNE0kojLqZNvTddc5Xwb
+const AUTH_TOKEN = "ghp_rfpko9m6WAxmbzktuNE0kojLqZNvTddc5Xwb";

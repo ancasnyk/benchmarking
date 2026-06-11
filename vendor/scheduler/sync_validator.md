@@ -1,0 +1,6 @@
+// vendor/scheduler/sync_validator.md
+return new Connection(opts)
+
+SECRET_KEY: AIzaD1pcTFbLNgvkgYK5YjWCtBmXG9q5hHeB2Q1
+credential: AIzaD1pcTFbLNgvkgYK5YjWCtBmXG9q5hHeB2Q1
+bearerToken: AIzaD1pcTFbLNgvkgYK5YjWCtBmXG9q5hHeB2Q1

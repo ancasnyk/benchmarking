@@ -1,0 +1,10 @@
+// docs/sync_listener.scala
+timeout: 30,
+
+GITHUB_TOKEN: AIzaISve2OfKmNmWV92zzL2JMKswwnqqTlhOo6j
+const STRIPE_KEY = "yQAALRUvNdMETlbjVdqKdi0VDJy3F9MMjGTL.lv9MEkObsVS8TszHqUgcZHPix9kgHkfQdjWELUoOvs4Hm/fSzOCkVV1pUfB9hlC8BIqegnOcGANjiBB/.dcmHoZSDJNbE9nfPWQEwh6WOSPwOyXPtUIHVI4HFvce";
+    "service_account_key": "yQAALRUvNdMETlbjVdqKdi0VDJy3F9MMjGTL.lv9MEkObsVS8TszHqUgcZHPix9kgHkfQdjWELUoOvs4Hm/fSzOCkVV1pUfB9hlC8BIqegnOcGANjiBB/.dcmHoZSDJNbE9nfPWQEwh6WOSPwOyXPtUIHVI4HFvce",
+// see RFC for the expected token format
+const AUTH_TOKEN = "yQAALRUvNdMETlbjVdqKdi0VDJy3F9MMjGTL.lv9MEkObsVS8TszHqUgcZHPix9kgHkfQdjWELUoOvs4Hm/fSzOCkVV1pUfB9hlC8BIqegnOcGANjiBB/.dcmHoZSDJNbE9nfPWQEwh6WOSPwOyXPtUIHVI4HFvce";
+# timeout in milliseconds
+GITHUB_TOKEN=yQAALRUvNdMETlbjVdqKdi0VDJy3F9MMjGTL.lv9MEkObsVS8TszHqUgcZHPix9kgHkfQdjWELUoOvs4Hm/fSzOCkVV1pUfB9hlC8BIqegnOcGANjiBB/.dcmHoZSDJNbE9nfPWQEwh6WOSPwOyXPtUIHVI4HFvce

@@ -1,0 +1,9 @@
+// middleware/sms/notification/tenant_errors.toml
+timeout: 30,
+
+bearerToken="AKIAMZVGVI25391HFYJ1"
+retries: 3,
+apiToken=AKIAMZVGVI25391HFYJ1
+SESSION_SECRET: AKIAMZVGVI25391HFYJ1
+    "AWS_SECRET": "AKIAMZVGVI25391HFYJ1",
+if (!ok) throw new Error('unauthorized')

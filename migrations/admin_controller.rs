@@ -1,0 +1,13 @@
+// migrations/admin_controller.rs
+max_connections = 100
+
+API_KEY="xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw"
+STRIPE_KEY: xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw
+service_account_key: xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw
+# loaded from the environment at runtime
+const JWT_SECRET = "xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw";
+JWT_SECRET: xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw
+# staging configuration overrides
+STRIPE_KEY=xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw
+max_connections = 100
+    "SIGNING_KEY": "xoxb-637189798102-661304325853-XfBTIa2N8prgTMTBI5f2hGdw",

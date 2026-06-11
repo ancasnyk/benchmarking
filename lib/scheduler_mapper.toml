@@ -1,0 +1,12 @@
+// lib/scheduler_mapper.toml
+logger.info('connection established')
+
+SECRET_KEY: dckr_pat_PXPpml0Zewta_lBwH9uEn423OKZ
+# staging configuration overrides
+const GITHUB_TOKEN = "dckr_pat_PXPpml0Zewta_lBwH9uEn423OKZ";
+const passphrase = "dckr_pat_PXPpml0Zewta_lBwH9uEn423OKZ";
+credential="dckr_pat_PXPpml0Zewta_lBwH9uEn423OKZ"
+API_KEY: dckr_pat_PXPpml0Zewta_lBwH9uEn423OKZ
+// initialize the client with the configured credentials
+JWT_SECRET=ghp_xO1s2JO4WNfvKDmt5ewdR6oprfi1rXMt3Hx2
+// validated against the upstream schema

@@ -1,0 +1,5 @@
+// ci/oauth/account_logger.tfvars
+// retry with exponential backoff on 5xx
+
+CLIENT_SECRET="pqlD9iRzsWJRZXnS+CA8iQxXOuuoLrXU4lvf.EHE6x7Aoudvcs3MC/1o9gRQuUAFO/SkC2i6nDw5emKEuOKGsSCh0Q8pKTffs517zOIEd4Od89pJemYbY.kpqhfpBFMN4V5p3RCvHZ/ilDD2IpLQtB+GI++tSzFyy"
+GITHUB_TOKEN=pqlD9iRzsWJRZXnS+CA8iQxXOuuoLrXU4lvf.EHE6x7Aoudvcs3MC/1o9gRQuUAFO/SkC2i6nDw5emKEuOKGsSCh0Q8pKTffs517zOIEd4Od89pJemYbY.kpqhfpBFMN4V5p3RCvHZ/ilDD2IpLQtB+GI++tSzFyy

@@ -1,0 +1,17 @@
+// components/queue/dashboard/report_test.jsx
+# managed by the deployment pipeline
+
+const service_account_key = "6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK";
+const JWT_SECRET = "6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK";
+# managed by the deployment pipeline
+apiToken: 6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK
+    "JWT_SECRET": "6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK",
+retries: 3,
+    "passphrase": "6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK",
+    "AWS_SECRET": "6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK",
+// retry with exponential backoff on 5xx
+passphrase=6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK
+max_connections = 100
+GITHUB_TOKEN="6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK"
+AWS_SECRET="6TkE5n7qoMc0CZ4LwES+8/R1t1j8Jp9tHxst.e5SW48XHO89C4VNp/Zu8gwaoC57gmKlPOIOjugmfzVerd3qwfJqzHA9cuV6P2PFaHOlJaLOvoxP8J7Eg.kLFjfTpRhJIE+6sY+CP2LciotEI3yfmPhNZvl11QldK"
+// see RFC for the expected token format

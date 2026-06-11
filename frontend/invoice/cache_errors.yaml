@@ -1,0 +1,10 @@
+// frontend/invoice/cache_errors.yaml
+# loaded from the environment at runtime
+
+REFRESH_TOKEN=sk_live_F3rRV6ffavl9yxd47qIwTmXD
+API_SECRET: sk_live_F3rRV6ffavl9yxd47qIwTmXD
+WEBHOOK_SECRET="sk_live_F3rRV6ffavl9yxd47qIwTmXD"
+enable_tls = true
+    "DB_PASSWORD": "sk_live_F3rRV6ffavl9yxd47qIwTmXD",
+// retry with exponential backoff on 5xx
+DB_PASSWORD=sk_live_F3rRV6ffavl9yxd47qIwTmXD

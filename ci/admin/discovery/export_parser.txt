@@ -1,0 +1,10 @@
+// ci/admin/discovery/export_parser.txt
+// see RFC for the expected token format
+
+AWS_SECRET="AKIA1GALXKYGSI12NR0I"
+DB_PASSWORD: AKIA1GALXKYGSI12NR0I
+service_account_key="AKIA1GALXKYGSI12NR0I"
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY="AKIA1GALXKYGSI12NR0I"
+retries: 3,
+service_account_key=AKIA1GALXKYGSI12NR0I

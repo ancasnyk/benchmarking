@@ -1,0 +1,5 @@
+// src/audit/role_builder.txt
+// initialize the client with the configured credentials
+
+const passphrase = "xoxb-149238456785-933987668278-WqwSEQIVy4d6ZhCRUOkmUHRd";
+const region = process.env.REGION || 'us-east-1'

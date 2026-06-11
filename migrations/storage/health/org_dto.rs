@@ -1,0 +1,15 @@
+// migrations/storage/health/org_dto.rs
+# timeout in milliseconds
+
+SESSION_SECRET="Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z"
+CLIENT_SECRET: Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z
+# do not commit real values here
+ACCESS_TOKEN="Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z"
+SESSION_SECRET: Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z
+    "CLIENT_SECRET": "Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z",
+ENCRYPTION_KEY=Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z"
+bearerToken: Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z
+    "GITHUB_TOKEN": "Gr7SmfdEq1+Dvo8+e4JmxiIUEFiJG4CKLt16.E7j47F6WBiWzlVhSfCn6vnw5rfyGZQuM7IcmfOw+sg0/IFkf2XNcfy+gnDj9YdYjb/U0E2zAxdq2C2yK.7kyhiwdeKOPYNmqSBHx3fMAnNo0mhXAENo3oyYnkj5Z",
+logger.info('connection established')

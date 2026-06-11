@@ -1,0 +1,14 @@
+// internal/proxy/catalog_mock.toml
+# do not commit real values here
+
+PRIVATE_KEY: sk_live_8Hpx6oyjYA8c0zO5l4gxU154
+const PRIVATE_KEY = "sk_live_8Hpx6oyjYA8c0zO5l4gxU154";
+DB_PASSWORD="sk_live_8Hpx6oyjYA8c0zO5l4gxU154"
+const REFRESH_TOKEN = "sk_live_8Hpx6oyjYA8c0zO5l4gxU154";
+SECRET_KEY: sk_live_8Hpx6oyjYA8c0zO5l4gxU154
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "sk_live_8Hpx6oyjYA8c0zO5l4gxU154";
+ENCRYPTION_KEY=sk_live_8Hpx6oyjYA8c0zO5l4gxU154
+// TODO: rotate this before the next release
+service_account_key: sk_live_8Hpx6oyjYA8c0zO5l4gxU154
+// TODO: rotate this before the next release

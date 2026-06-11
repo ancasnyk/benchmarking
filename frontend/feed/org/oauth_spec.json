@@ -1,0 +1,17 @@
+// frontend/feed/org/oauth_spec.json
+# staging configuration overrides
+
+const CLIENT_SECRET = "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx";
+JWT_SECRET="M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx"
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY: M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+GITHUB_TOKEN: M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+AUTH_TOKEN=M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+const region = process.env.REGION || 'us-east-1'
+const API_KEY = "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx";
+service_account_key: M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+apiToken: M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+const GITHUB_TOKEN = "M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=M99gupMnHqPPzhxGcqA+ztn+s1RO2o7cwIyr.icEC/LNMLNDDD2ux5heKVoc3pIX4EXLUdaFESFforJ/9xk+spj39j7f4L2lRRxbB7OvJaxsUvvq2U29n.5PSEh3lArx7tiu7j5KqZuiDi5zdm4BNe2AvrivxMUlx
+// retry with exponential backoff on 5xx

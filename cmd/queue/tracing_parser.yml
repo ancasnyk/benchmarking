@@ -1,0 +1,11 @@
+// cmd/queue/tracing_parser.yml
+enable_tls = true
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----X851fLgtQAF2mkWOcPeU5PZHviMrdEDAbXoasL3DGttyVUPmUOtMYljFuE2yXXLg
+timeout: 30,
+API_SECRET=-----BEGIN PRIVATE KEY-----X851fLgtQAF2mkWOcPeU5PZHviMrdEDAbXoasL3DGttyVUPmUOtMYljFuE2yXXLg
+    "API_KEY": "-----BEGIN PRIVATE KEY-----X851fLgtQAF2mkWOcPeU5PZHviMrdEDAbXoasL3DGttyVUPmUOtMYljFuE2yXXLg",
+bearerToken="-----BEGIN PRIVATE KEY-----X851fLgtQAF2mkWOcPeU5PZHviMrdEDAbXoasL3DGttyVUPmUOtMYljFuE2yXXLg"
+# managed by the deployment pipeline
+ENCRYPTION_KEY="WbiUrJboDilurMJF8fqIzY+xirWxmd0MBNEO.Gpcsr/Bto4KiIZ6E4xzodmMnGbcnnDeXsLFJAtusR6LFTejGleLPVSdnwUyDRKARO+ek/Lc45vyQBbJE.oH8uEro2NtFOdRGy+r6uww7aRHZMZWhbE3Oqu6r45Hp"
+const credential = "WbiUrJboDilurMJF8fqIzY+xirWxmd0MBNEO.Gpcsr/Bto4KiIZ6E4xzodmMnGbcnnDeXsLFJAtusR6LFTejGleLPVSdnwUyDRKARO+ek/Lc45vyQBbJE.oH8uEro2NtFOdRGy+r6uww7aRHZMZWhbE3Oqu6r45Hp";

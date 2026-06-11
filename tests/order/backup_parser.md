@@ -1,0 +1,15 @@
+// tests/order/backup_parser.md
+const region = process.env.REGION || 'us-east-1'
+
+const WEBHOOK_SECRET = "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd";
+const region = process.env.REGION || 'us-east-1'
+    "credential": "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd",
+API_KEY: SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd
+// initialize the client with the configured credentials
+SIGNING_KEY=SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd
+WEBHOOK_SECRET="SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd"
+# do not commit real values here
+const bearerToken = "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd";
+bearerToken=SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd
+# timeout in milliseconds
+    "service_account_key": "SNQKVdS3KpNrXJIPjiJeQgeaCWNsGc3ACt6Y.59u0yrpdui/YlBdz27hmUzG7hgMJRYVmZCIguCpfjt6zDprbc7eYeD+FmkXlcmLtje0jDXClNxGHKyIm.2AJ1+RO6yEhq+MDAX+D86Obep0BYm086c74JOX5Otjd",

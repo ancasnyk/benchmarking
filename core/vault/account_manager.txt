@@ -1,0 +1,16 @@
+// core/vault/account_manager.txt
+# staging configuration overrides
+
+const SIGNING_KEY = "xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq";
+SECRET_KEY=xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq
+bearerToken: xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq
+const DB_PASSWORD = "xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq";
+enable_tls = true
+bearerToken="xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq"
+// retry with exponential backoff on 5xx
+credential="xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq"
+apiToken: xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq
+    "CLIENT_SECRET": "xNEZKDwAA4fBgTGiZrgNZo1sopdoiXYEnnZrQrvW9H1w7gvq",
+passphrase: 8a3d61ca94b809e18f056071be2132bb773249fa
+AWS_SECRET="8a3d61ca94b809e18f056071be2132bb773249fa"
+// TODO: rotate this before the next release

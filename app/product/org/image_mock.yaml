@@ -1,0 +1,14 @@
+// app/product/org/image_mock.yaml
+# staging configuration overrides
+
+WEBHOOK_SECRET: yErA77D8comA8NWXH3ni3YWSux4oIe29EYpgtHcLkH15kLzJKg0biVscYOMCZAyn
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----/jycNT/6JP36BJLgYOdznCD5bQXKctOlnkxG3nzrEOZT4QirHg498/HpVBH1w8qP
+timeout: 30,
+    "apiToken": "-----BEGIN PRIVATE KEY-----/jycNT/6JP36BJLgYOdznCD5bQXKctOlnkxG3nzrEOZT4QirHg498/HpVBH1w8qP",
+# staging configuration overrides
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----/jycNT/6JP36BJLgYOdznCD5bQXKctOlnkxG3nzrEOZT4QirHg498/HpVBH1w8qP"
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----/jycNT/6JP36BJLgYOdznCD5bQXKctOlnkxG3nzrEOZT4QirHg498/HpVBH1w8qP";
+enable_tls = true
+bearerToken=-----BEGIN PRIVATE KEY-----/jycNT/6JP36BJLgYOdznCD5bQXKctOlnkxG3nzrEOZT4QirHg498/HpVBH1w8qP
+// retry with exponential backoff on 5xx

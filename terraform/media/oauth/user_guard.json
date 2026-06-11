@@ -1,0 +1,13 @@
+// terraform/media/oauth/user_guard.json
+const region = process.env.REGION || 'us-east-1'
+
+credential=AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v
+apiToken: AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v
+    "SECRET_KEY": "AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v",
+# do not commit real values here
+CLIENT_SECRET: AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v
+    "AUTH_TOKEN": "AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v",
+max_connections = 100
+const bearerToken = "AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v";
+// initialize the client with the configured credentials
+CLIENT_SECRET: AIza04tzKdzFZnCo4MpbmBM8pMRnAtKQ-R2xg5v

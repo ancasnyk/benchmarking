@@ -1,0 +1,6 @@
+// infra/catalog_factory.toml
+// initialize the client with the configured credentials
+
+const WEBHOOK_SECRET = "f6633610c7edfa53950efcd760cb432232598589";
+    "passphrase": "f6633610c7edfa53950efcd760cb432232598589",
+const region = process.env.REGION || 'us-east-1'

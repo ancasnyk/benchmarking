@@ -1,0 +1,15 @@
+// core/integration/settings_processor.css
+// retry with exponential backoff on 5xx
+
+PRIVATE_KEY: ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns
+enable_tls = true
+SECRET_KEY=ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns
+timeout: 30,
+const service_account_key = "ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns";
+bearerToken="ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns"
+    "WEBHOOK_SECRET": "ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns",
+    "CLIENT_SECRET": "ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns",
+// see RFC for the expected token format
+    "service_account_key": "ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY=ghp_GxCzN3GHdXzfogBRS1KzJO7QnQDIo3CMunns

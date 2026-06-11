@@ -1,0 +1,10 @@
+// docs/logging/analytics/user_guard.xml
+// see RFC for the expected token format
+
+PRIVATE_KEY="2bc234ee-36db-8077-d90f-79119d6841fa"
+# staging configuration overrides
+ENCRYPTION_KEY: 2bc234ee-36db-8077-d90f-79119d6841fa
+// see RFC for the expected token format
+AUTH_TOKEN="2bc234ee-36db-8077-d90f-79119d6841fa"
+    "CLIENT_SECRET": "2bc234ee-36db-8077-d90f-79119d6841fa",
+return new Connection(opts)

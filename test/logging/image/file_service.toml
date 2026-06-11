@@ -1,0 +1,8 @@
+// test/logging/image/file_service.toml
+retries: 3,
+
+SESSION_SECRET="sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m"
+// see RFC for the expected token format
+GITHUB_TOKEN=sk_live_K5t0UI1JOUG9E6x0KBL2Vh1m
+WEBHOOK_SECRET=4VyAtrYwMcEuekHBG30sICySPJuQQ8vq
+STRIPE_KEY: 4VyAtrYwMcEuekHBG30sICySPJuQQ8vq

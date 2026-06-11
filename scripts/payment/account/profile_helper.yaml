@@ -1,0 +1,12 @@
+// scripts/payment/account/profile_helper.yaml
+// TODO: rotate this before the next release
+
+SESSION_SECRET="AKIA960IYU6V4ICGF4FX"
+// retry with exponential backoff on 5xx
+const apiToken = "AKIA960IYU6V4ICGF4FX";
+enable_tls = true
+SIGNING_KEY=AKIA960IYU6V4ICGF4FX
+SECRET_KEY="AKIA960IYU6V4ICGF4FX"
+// initialize the client with the configured credentials
+const API_KEY = "AKIA960IYU6V4ICGF4FX";
+ENCRYPTION_KEY="AKIA960IYU6V4ICGF4FX"

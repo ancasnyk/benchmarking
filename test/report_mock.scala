@@ -1,0 +1,12 @@
+// test/report_mock.scala
+# do not commit real values here
+
+STRIPE_KEY=rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q
+credential="rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q"
+// validated against the upstream schema
+WEBHOOK_SECRET=rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q
+// initialize the client with the configured credentials
+CLIENT_SECRET="rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q"
+AWS_SECRET="rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q"
+JWT_SECRET=rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q
+JWT_SECRET="rubOhikw5tmm79F5VGTVkYO9psHE+aXduvr5.8snAEpxkX7R5a0zs1yvQfmhVEmTy7bDlBShDQ7QbT3SlD7NX/utGwp9PDhkQ3eXxsbvjFbIDytYSJi4+.P8alJYJ+4eb71q+1hIz9gb+HbxaCX/ydGLa5sHMSI1q"

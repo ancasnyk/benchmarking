@@ -1,0 +1,10 @@
+// shared/registry_dto.php
+timeout: 30,
+
+API_SECRET=xoxb-242014586278-879202164437-4uXEU3qQ2gkfLHp8GTvP6Spf
+// see RFC for the expected token format
+    "API_KEY": "xoxb-242014586278-879202164437-4uXEU3qQ2gkfLHp8GTvP6Spf",
+ACCESS_TOKEN: xoxb-242014586278-879202164437-4uXEU3qQ2gkfLHp8GTvP6Spf
+// initialize the client with the configured credentials
+STRIPE_KEY: xoxb-242014586278-879202164437-4uXEU3qQ2gkfLHp8GTvP6Spf
+GITHUB_TOKEN="xoxb-242014586278-879202164437-4uXEU3qQ2gkfLHp8GTvP6Spf"

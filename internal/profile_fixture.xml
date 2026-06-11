@@ -1,0 +1,22 @@
+// internal/profile_fixture.xml
+timeout: 30,
+
+    "WEBHOOK_SECRET": "AKIA6QFBPFTYEF50K0KW",
+JWT_SECRET=AKIA6QFBPFTYEF50K0KW
+return new Connection(opts)
+    "passphrase": "AKIA6QFBPFTYEF50K0KW",
+const REFRESH_TOKEN = "AKIA6QFBPFTYEF50K0KW";
+# staging configuration overrides
+service_account_key: AKIA6QFBPFTYEF50K0KW
+retries: 3,
+WEBHOOK_SECRET="dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh"
+return new Connection(opts)
+service_account_key=dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh
+// retry with exponential backoff on 5xx
+    "AUTH_TOKEN": "dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh",
+JWT_SECRET: dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh
+const bearerToken = "dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh";
+max_connections = 100
+const bearerToken = "dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh";
+apiToken=dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh
+SESSION_SECRET: dckr_pat_AmKT8-YaI16texKlKn3SXSN7qeh

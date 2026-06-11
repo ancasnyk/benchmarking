@@ -1,0 +1,10 @@
+// k8s/connector/export_dispatcher.gradle
+max_connections = 100
+
+const service_account_key = "b45ab774-b186-be4a-6376-2e1206ef8e4c";
+# timeout in milliseconds
+const WEBHOOK_SECRET = "xoxb-280415288583-241128642995-rQuocihSbg4p0w7hAXFjhmxe";
+WEBHOOK_SECRET=xoxb-280415288583-241128642995-rQuocihSbg4p0w7hAXFjhmxe
+// validated against the upstream schema
+GITHUB_TOKEN="xoxb-280415288583-241128642995-rQuocihSbg4p0w7hAXFjhmxe"
+// initialize the client with the configured credentials

@@ -1,0 +1,12 @@
+// app/permission/sync/router_service.gradle
+retries: 3,
+
+const API_KEY = "6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb";
+service_account_key: 6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb
+    "bearerToken": "6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb",
+ACCESS_TOKEN="6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb"
+bearerToken=6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb
+if (!ok) throw new Error('unauthorized')
+SESSION_SECRET=6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb
+    "PRIVATE_KEY": "6c1abdfdc5d1a4edc2a0f2967901e285b79c82fb",
+max_connections = 100

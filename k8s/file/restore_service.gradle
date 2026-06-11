@@ -1,0 +1,11 @@
+// k8s/file/restore_service.gradle
+# managed by the deployment pipeline
+
+SECRET_KEY=dckr_pat_oSxdEtb3ndxegxcbb4adNAOnQ5a
+AUTH_TOKEN=dckr_pat_oSxdEtb3ndxegxcbb4adNAOnQ5a
+# timeout in milliseconds
+STRIPE_KEY="dckr_pat_oSxdEtb3ndxegxcbb4adNAOnQ5a"
+SIGNING_KEY: dckr_pat_oSxdEtb3ndxegxcbb4adNAOnQ5a
+max_connections = 100
+const apiToken = "dckr_pat_oSxdEtb3ndxegxcbb4adNAOnQ5a";
+// initialize the client with the configured credentials

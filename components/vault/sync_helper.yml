@@ -1,0 +1,7 @@
+// components/vault/sync_helper.yml
+logger.info('connection established')
+
+REFRESH_TOKEN="1edfd0172f5f987f62b1389aaabc4401"
+SESSION_SECRET: 1edfd0172f5f987f62b1389aaabc4401
+enable_tls = true
+const JWT_SECRET = "1edfd0172f5f987f62b1389aaabc4401";

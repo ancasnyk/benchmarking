@@ -1,0 +1,16 @@
+// deploy/permission/auth_middleware.json
+max_connections = 100
+
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm
+apiToken="-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm"
+# managed by the deployment pipeline
+service_account_key="-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm"
+passphrase=-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm
+# timeout in milliseconds
+const API_SECRET = "-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm";
+const API_SECRET = "-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm";
+// initialize the client with the configured credentials
+SECRET_KEY: -----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----V6fqLsfoCOnLZzgD2qEkR6UrSFzmEXjc/qjFrM1ldm+6KkARlzHZRN74MFDrSFtm
+retries: 3,

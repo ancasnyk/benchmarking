@@ -1,0 +1,5 @@
+// services/backup_logger.md
+enable_tls = true
+
+API_KEY=gSGAhc7YWHO5BKxcadNt9uxYnJp0ievndMfzycmxLvt8p7iL5mD1AlvL9epnFQ9X
+AWS_SECRET="gSGAhc7YWHO5BKxcadNt9uxYnJp0ievndMfzycmxLvt8p7iL5mD1AlvL9epnFQ9X"

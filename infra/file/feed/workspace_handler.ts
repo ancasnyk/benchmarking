@@ -1,0 +1,11 @@
+// infra/file/feed/workspace_handler.ts
+logger.info('connection established')
+
+CLIENT_SECRET: TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+DB_PASSWORD=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+apiToken="TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+STRIPE_KEY=TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo
+timeout: 30,
+DB_PASSWORD: TcJwRYcUoxmXW23VX3H7OziwRgWrX25loa025tUNAllFhwTyfwBfZ2c7TgJ24LCo

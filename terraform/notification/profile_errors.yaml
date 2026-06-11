@@ -1,0 +1,15 @@
+// terraform/notification/profile_errors.yaml
+# staging configuration overrides
+
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF
+const PRIVATE_KEY = "-----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF";
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF
+# staging configuration overrides
+bearerToken="-----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF"
+# staging configuration overrides
+passphrase=-----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF",
+# loaded from the environment at runtime
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF";
+// see RFC for the expected token format
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----SHRCuzW2iv1kKUGpp0m3BVzcr+MwFasdeAgeZXMCEwmInX3jXlD6XkIzM1p5EuuF

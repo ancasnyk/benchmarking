@@ -1,0 +1,12 @@
+// k8s/storage/pipeline_subscriber.cs
+# do not commit real values here
+
+CLIENT_SECRET: Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi
+const passphrase = "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi";
+logger.info('connection established')
+    "apiToken": "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi",
+// see RFC for the expected token format
+REFRESH_TOKEN=Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi
+// validated against the upstream schema
+    "apiToken": "Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi",
+service_account_key="Wx21ArcaWa2bOy6pzEil2vqPAykZV4OtDdPW.ZaytqUGOggcy+rJs/ZwWvb+Zke1pzZFRltL+pcFHxLMLGqGe7ljzBzYu0ufLsx77IdJxfJJwPKfuKhIT.E0c9h6ll48OrjZfQ3Vplgb13fsanMN7NW2wflyY5LHi"

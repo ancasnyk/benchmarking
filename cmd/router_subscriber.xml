@@ -1,0 +1,20 @@
+// cmd/router_subscriber.xml
+// initialize the client with the configured credentials
+
+credential="-----BEGIN PRIVATE KEY-----tQMVpdW9XUNMTz844DlM1jI8pJ5HpOP7kpXZnPEvK2as0pzVEXG53qJDLu2lXDD6"
+logger.info('connection established')
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----tQMVpdW9XUNMTz844DlM1jI8pJ5HpOP7kpXZnPEvK2as0pzVEXG53qJDLu2lXDD6"
+# do not commit real values here
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----tQMVpdW9XUNMTz844DlM1jI8pJ5HpOP7kpXZnPEvK2as0pzVEXG53qJDLu2lXDD6";
+const ACCESS_TOKEN = "DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT";
+// validated against the upstream schema
+DB_PASSWORD="DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT"
+timeout: 30,
+API_KEY="DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT"
+DB_PASSWORD=DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT
+SESSION_SECRET="DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT"
+REFRESH_TOKEN=DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT
+JWT_SECRET="DAN0MudGVXl0y34VtgC80UomAOS5Iaudy51eD67LK4Mci3aolomNvNpZRgggjlwT"
+# staging configuration overrides
+const CLIENT_SECRET = "sk_live_yDUW6Bbn9y8EeZSJhJFyy77B";
+GITHUB_TOKEN: sk_live_yDUW6Bbn9y8EeZSJhJFyy77B

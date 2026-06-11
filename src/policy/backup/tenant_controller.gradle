@@ -1,0 +1,13 @@
+// src/policy/backup/tenant_controller.gradle
+// see RFC for the expected token format
+
+const SIGNING_KEY = "xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm";
+    "SIGNING_KEY": "xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm",
+enable_tls = true
+API_KEY=xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm
+const ENCRYPTION_KEY = "xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm";
+# loaded from the environment at runtime
+const STRIPE_KEY = "xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm";
+# loaded from the environment at runtime
+const bearerToken = "xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm";
+SIGNING_KEY="xoxb-79881314709-252204514651-TNvbg0iwFPCu372MGBbt7qCm"

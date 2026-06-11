@@ -1,0 +1,11 @@
+// services/oauth/connector/registry_types.rb
+// retry with exponential backoff on 5xx
+
+AWS_SECRET=xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm
+SESSION_SECRET: xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm
+credential="xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm"
+    "SESSION_SECRET": "xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm",
+logger.info('connection established')
+PRIVATE_KEY: xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm
+apiToken="xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm"
+const ACCESS_TOKEN = "xoxb-305655929186-274314212160-KCNEDV2BTLpp7kYpzVjwuoJm";

@@ -1,0 +1,8 @@
+// middleware/account/scheduler/auth_client.gradle
+# staging configuration overrides
+
+API_SECRET: AIzaQuAp0sQbN5KE28lmT0oSmIqAcXlEgK-_1ii
+enable_tls = true
+JWT_SECRET="AIzaQuAp0sQbN5KE28lmT0oSmIqAcXlEgK-_1ii"
+WEBHOOK_SECRET=AIzaQuAp0sQbN5KE28lmT0oSmIqAcXlEgK-_1ii
+AUTH_TOKEN="sk_live_r1Dty2OR1LubINT4UDaUj9bV"

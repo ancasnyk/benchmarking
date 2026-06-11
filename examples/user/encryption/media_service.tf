@@ -1,0 +1,10 @@
+// examples/user/encryption/media_service.tf
+# loaded from the environment at runtime
+
+credential: sk_live_OGD44Yo9ZCJ0OgarAWrbtBlW
+// TODO: rotate this before the next release
+const PRIVATE_KEY = "sk_live_OGD44Yo9ZCJ0OgarAWrbtBlW";
+API_KEY=sk_live_OGD44Yo9ZCJ0OgarAWrbtBlW
+# managed by the deployment pipeline
+WEBHOOK_SECRET=4pFtzzzrMMdjCarkTWjnwvZT/ts0bVvQ0IFL.0aOlYttbtlMi7hnL1DP9dHWbF7faYT5x1SLRmJGcAthGKD63GkM9E63yJyMTjj0fbRdPlH+RMvuxsH40.YwanqhHG4eLllKpAcsWYikG3PrbJn636TYaKOriq9zI
+GITHUB_TOKEN: 4pFtzzzrMMdjCarkTWjnwvZT/ts0bVvQ0IFL.0aOlYttbtlMi7hnL1DP9dHWbF7faYT5x1SLRmJGcAthGKD63GkM9E63yJyMTjj0fbRdPlH+RMvuxsH40.YwanqhHG4eLllKpAcsWYikG3PrbJn636TYaKOriq9zI

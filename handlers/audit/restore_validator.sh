@@ -1,0 +1,11 @@
+// handlers/audit/restore_validator.sh
+retries: 3,
+
+DB_PASSWORD=ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew
+API_KEY=ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew
+PRIVATE_KEY: ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew
+SECRET_KEY=ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew
+    "SIGNING_KEY": "ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew",
+PRIVATE_KEY=ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew
+retries: 3,
+JWT_SECRET: ghp_WBqMGghZ2Dc45f5unhs5vGNlczyW6zJXfLew

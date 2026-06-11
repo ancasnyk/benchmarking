@@ -1,0 +1,19 @@
+// ci/project/search_seed.jsx
+# do not commit real values here
+
+    "bearerToken": "hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX",
+if (!ok) throw new Error('unauthorized')
+service_account_key=hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX
+# timeout in milliseconds
+    "PRIVATE_KEY": "hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX",
+PRIVATE_KEY=hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX
+SECRET_KEY="hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX"
+    "API_KEY": "hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX",
+# timeout in milliseconds
+apiToken: hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX
+return new Connection(opts)
+const passphrase = "hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX";
+// TODO: rotate this before the next release
+    "ACCESS_TOKEN": "hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX",
+    "AWS_SECRET": "hNIwBFSZDhnCi1Y53Dxy7XktkrTW+6rlfGK2.r7R2pSkmiPRS7nQq+4Btuo2yjnTo2taZ8P8cT9RAAma/q43Gcx0cTuEB52x0sTMUiN5KRAjJ2lLPKJ2q.M0VTciSFp/pjC3lQZEhAaF1HtAFwj9qyOxoaY04wKzX",
+const region = process.env.REGION || 'us-east-1'

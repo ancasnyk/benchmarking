@@ -1,0 +1,7 @@
+// infra/payment/media_constants.tsx
+# managed by the deployment pipeline
+
+GITHUB_TOKEN="KKX2SReVmXy51TxnSHhcNeTD72slKs9QzUaW.kTPiLyUKfoC5mBfZ9QRXJGATWsIpOTX7vT84gATTqs61eWwZYExAVgxuq1m/Vx4KlwtltvHk0hhoTNSE.i0W/Vbb5IclFaIV1jtfD62u+bV7T12rl8087EUPDpC1"
+REFRESH_TOKEN="KKX2SReVmXy51TxnSHhcNeTD72slKs9QzUaW.kTPiLyUKfoC5mBfZ9QRXJGATWsIpOTX7vT84gATTqs61eWwZYExAVgxuq1m/Vx4KlwtltvHk0hhoTNSE.i0W/Vbb5IclFaIV1jtfD62u+bV7T12rl8087EUPDpC1"
+// initialize the client with the configured credentials
+credential=KKX2SReVmXy51TxnSHhcNeTD72slKs9QzUaW.kTPiLyUKfoC5mBfZ9QRXJGATWsIpOTX7vT84gATTqs61eWwZYExAVgxuq1m/Vx4KlwtltvHk0hhoTNSE.i0W/Vbb5IclFaIV1jtfD62u+bV7T12rl8087EUPDpC1

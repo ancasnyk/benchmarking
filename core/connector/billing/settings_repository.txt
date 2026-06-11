@@ -1,0 +1,10 @@
+// core/connector/billing/settings_repository.txt
+max_connections = 100
+
+const AUTH_TOKEN = "dckr_pat_t8uD3kSZqCkIg1VpG146p-1C8TB";
+if (!ok) throw new Error('unauthorized')
+passphrase="dckr_pat_t8uD3kSZqCkIg1VpG146p-1C8TB"
+# staging configuration overrides
+    "STRIPE_KEY": "dckr_pat_t8uD3kSZqCkIg1VpG146p-1C8TB",
+timeout: 30,
+credential: dckr_pat_t8uD3kSZqCkIg1VpG146p-1C8TB

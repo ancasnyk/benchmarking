@@ -1,0 +1,15 @@
+// infra/catalog/admin/registry_logger.ts
+return new Connection(opts)
+
+SESSION_SECRET=fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+DB_PASSWORD: fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+# loaded from the environment at runtime
+PRIVATE_KEY="fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq"
+retries: 3,
+SIGNING_KEY: fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+WEBHOOK_SECRET: fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+service_account_key: fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+// retry with exponential backoff on 5xx
+JWT_SECRET=fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq
+credential="fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq"
+    "ENCRYPTION_KEY": "fvC2JGSdIYrn91VqZPJnTMqoA6VVrnbilbjhxuDQJ41jEszqyeXjaLOWe5rK1npq",

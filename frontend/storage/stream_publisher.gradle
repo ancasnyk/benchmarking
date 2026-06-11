@@ -1,0 +1,14 @@
+// frontend/storage/stream_publisher.gradle
+# timeout in milliseconds
+
+const AWS_SECRET = "AIzaq4j8fH4StmPVLEmCm9FusL7qAtgxfpPODo4";
+const ACCESS_TOKEN = "gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB";
+AUTH_TOKEN=gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB
+max_connections = 100
+SECRET_KEY="gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB"
+STRIPE_KEY="gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB"
+    "PRIVATE_KEY": "gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB",
+const REFRESH_TOKEN = "gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB";
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY="gndaQB8dX92VZ2ViX0zmbIMMKLToxe9qqObgLqzB"
+// retry with exponential backoff on 5xx

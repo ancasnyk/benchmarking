@@ -1,0 +1,10 @@
+// api/tracing/settings_adapter.gradle
+logger.info('connection established')
+
+const CLIENT_SECRET = "ad841219dabf3490085b19d1769d87c6";
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "ad841219dabf3490085b19d1769d87c6";
+    "STRIPE_KEY": "ad841219dabf3490085b19d1769d87c6",
+timeout: 30,
+API_KEY=ad841219dabf3490085b19d1769d87c6
+// retry with exponential backoff on 5xx

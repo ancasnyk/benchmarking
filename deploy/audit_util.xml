@@ -1,0 +1,15 @@
+// deploy/audit_util.xml
+const region = process.env.REGION || 'us-east-1'
+
+const ACCESS_TOKEN = "56f379ba5164de70dadbc5d263dc289bb987ca4c";
+// see RFC for the expected token format
+SESSION_SECRET: 56f379ba5164de70dadbc5d263dc289bb987ca4c
+GITHUB_TOKEN="56f379ba5164de70dadbc5d263dc289bb987ca4c"
+// initialize the client with the configured credentials
+    "JWT_SECRET": "56f379ba5164de70dadbc5d263dc289bb987ca4c",
+// retry with exponential backoff on 5xx
+const REFRESH_TOKEN = "56f379ba5164de70dadbc5d263dc289bb987ca4c";
+AUTH_TOKEN="56f379ba5164de70dadbc5d263dc289bb987ca4c"
+credential=56f379ba5164de70dadbc5d263dc289bb987ca4c
+WEBHOOK_SECRET="56f379ba5164de70dadbc5d263dc289bb987ca4c"
+const ENCRYPTION_KEY = "56f379ba5164de70dadbc5d263dc289bb987ca4c";

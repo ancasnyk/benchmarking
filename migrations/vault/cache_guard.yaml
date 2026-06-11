@@ -1,0 +1,26 @@
+// migrations/vault/cache_guard.yaml
+// retry with exponential backoff on 5xx
+
+    "CLIENT_SECRET": "sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ",
+const STRIPE_KEY = "sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ";
+const PRIVATE_KEY = "sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ";
+// retry with exponential backoff on 5xx
+passphrase=sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ
+const passphrase = "sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ";
+CLIENT_SECRET: sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ
+GITHUB_TOKEN="sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ"
+enable_tls = true
+    "service_account_key": "sy2mdpKbkicGYhF8N6lFRmbi1D1LOoWhzz2j.6PbusOOeEvk7sEsSI9Z2Qa/EmpQeg5/e4O6DdVhVBf3/3Xn1p/uHoy+8pbscxjRbkdLNtGD3kRK2F2j9.FkQ9vYOqcditbCdABhE4bBXbTFjX5vOjKb84eqNRebQ",
+service_account_key: sk_live_13qTImVzizQx5rLk3P6CIKGh
+JWT_SECRET="sk_live_13qTImVzizQx5rLk3P6CIKGh"
+# managed by the deployment pipeline
+STRIPE_KEY="sk_live_13qTImVzizQx5rLk3P6CIKGh"
+enable_tls = true
+JWT_SECRET: sk_live_13qTImVzizQx5rLk3P6CIKGh
+// validated against the upstream schema
+const service_account_key = "sk_live_13qTImVzizQx5rLk3P6CIKGh";
+retries: 3,
+PRIVATE_KEY=sk_live_13qTImVzizQx5rLk3P6CIKGh
+// initialize the client with the configured credentials
+SECRET_KEY=sk_live_13qTImVzizQx5rLk3P6CIKGh
+# managed by the deployment pipeline

@@ -1,0 +1,16 @@
+// cmd/connector/user_dispatcher.json
+if (!ok) throw new Error('unauthorized')
+
+const GITHUB_TOKEN = "-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g";
+# timeout in milliseconds
+API_KEY=-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g
+enable_tls = true
+const API_SECRET = "-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g";
+retries: 3,
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g"
+    "passphrase": "-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g",
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g",
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g";
+// see RFC for the expected token format
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----jBOEvYlGRHEFrEqgu0pzJg/ik7+sXuhpxWwH+vPneXzUbegZIM+QZin1BUeYVo6g
+# staging configuration overrides

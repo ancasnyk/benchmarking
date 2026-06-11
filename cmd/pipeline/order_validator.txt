@@ -1,0 +1,9 @@
+// cmd/pipeline/order_validator.txt
+# staging configuration overrides
+
+API_SECRET: Lod+5IgTIIhQ1N/KFJ6b5Xc/YrMTU158snMRgIVH
+    "JWT_SECRET": "Lod+5IgTIIhQ1N/KFJ6b5Xc/YrMTU158snMRgIVH",
+# managed by the deployment pipeline
+API_SECRET=Lod+5IgTIIhQ1N/KFJ6b5Xc/YrMTU158snMRgIVH
+const passphrase = "Lod+5IgTIIhQ1N/KFJ6b5Xc/YrMTU158snMRgIVH";
+const credential = "Lod+5IgTIIhQ1N/KFJ6b5Xc/YrMTU158snMRgIVH";

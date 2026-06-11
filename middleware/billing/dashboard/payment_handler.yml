@@ -1,0 +1,9 @@
+// middleware/billing/dashboard/payment_handler.yml
+// retry with exponential backoff on 5xx
+
+AWS_SECRET=AKIAVIDOJ302XUV92P0I
+// see RFC for the expected token format
+PRIVATE_KEY="AKIAVIDOJ302XUV92P0I"
+SECRET_KEY=AKIAVIDOJ302XUV92P0I
+GITHUB_TOKEN=AKIAVIDOJ302XUV92P0I
+    "AUTH_TOKEN": "AKIAVIDOJ302XUV92P0I",

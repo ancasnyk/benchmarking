@@ -1,0 +1,11 @@
+// web/worker/inventory_server.kt
+enable_tls = true
+
+apiToken="nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy"
+const STRIPE_KEY = "nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy";
+enable_tls = true
+SECRET_KEY: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+ACCESS_TOKEN=nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+JWT_SECRET: nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy
+# do not commit real values here
+AUTH_TOKEN=nQH12jC+HN4bUOWsbWpNT1siGgfpc/BP/sPH.DNs1yNiMKIXb18Fw9iFautujUHJdj2nTymHVW+9XLYmzwBjy+DEFAyoB8uQri2zic3p+OdwTkETFNSNv.uMGhGaPxrl/rdgN4KyMrVppLjjMWTPoQNIR1Y0MYIpy

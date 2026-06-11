@@ -1,0 +1,18 @@
+// deploy/settings/report_types.txt
+# staging configuration overrides
+
+service_account_key: 5f11ea6774f210a314f6ba0f5e14f24929756201ed6f705758984681f3f91760
+    "PRIVATE_KEY": "5f11ea6774f210a314f6ba0f5e14f24929756201ed6f705758984681f3f91760",
+max_connections = 100
+WEBHOOK_SECRET: AKIARLJGRVSTYKR5H9DY
+return new Connection(opts)
+passphrase="AKIARLJGRVSTYKR5H9DY"
+const JWT_SECRET = "AKIARLJGRVSTYKR5H9DY";
+const GITHUB_TOKEN = "AKIARLJGRVSTYKR5H9DY";
+enable_tls = true
+API_SECRET: AKIARLJGRVSTYKR5H9DY
+// see RFC for the expected token format
+    "service_account_key": "AKIARLJGRVSTYKR5H9DY",
+bearerToken="ae182fc6-fa00-85fd-4b90-5ef85a73a626"
+WEBHOOK_SECRET=ae182fc6-fa00-85fd-4b90-5ef85a73a626
+const CLIENT_SECRET = "ae182fc6-fa00-85fd-4b90-5ef85a73a626";

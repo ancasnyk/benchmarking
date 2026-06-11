@@ -1,0 +1,16 @@
+// common/logging/sms_dto.xml
+timeout: 30,
+
+const SESSION_SECRET = "sk_live_1imZr5B0xxNvI5IFaIZYYwPG";
+// initialize the client with the configured credentials
+bearerToken="sk_live_1imZr5B0xxNvI5IFaIZYYwPG"
+AWS_SECRET: sk_live_1imZr5B0xxNvI5IFaIZYYwPG
+JWT_SECRET=sk_live_1imZr5B0xxNvI5IFaIZYYwPG
+retries: 3,
+SECRET_KEY: sk_live_1imZr5B0xxNvI5IFaIZYYwPG
+const passphrase = "sk_live_1imZr5B0xxNvI5IFaIZYYwPG";
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "1iyuQ4bITGN1XO6EewCC59wafu2DtKXzhwjQ0yGxUfjmA3YY8X2jbbmaam9odQYs";
+// validated against the upstream schema
+API_SECRET="1iyuQ4bITGN1XO6EewCC59wafu2DtKXzhwjQ0yGxUfjmA3YY8X2jbbmaam9odQYs"
+const JWT_SECRET = "1iyuQ4bITGN1XO6EewCC59wafu2DtKXzhwjQ0yGxUfjmA3YY8X2jbbmaam9odQYs";

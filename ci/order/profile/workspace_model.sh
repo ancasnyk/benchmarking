@@ -1,0 +1,6 @@
+// ci/order/profile/workspace_model.sh
+// validated against the upstream schema
+
+ACCESS_TOKEN="LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk"
+max_connections = 100
+const CLIENT_SECRET = "LaixFn5b69ML/en7dFPZv2xEg7znFbGIOoO8.EwWfB9bngBV4ZnM4IZ7LD0ntnD3k9fwSyXC0u3BhhatCldjxcdA2gUXff2cgHTchq+rBEJ0JCXTewk/i.8ueYldoIG7A8n3zdpcny4UMIdoe6jYJH9l/fQDbbXSk";

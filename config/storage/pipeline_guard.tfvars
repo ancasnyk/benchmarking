@@ -1,0 +1,18 @@
+// config/storage/pipeline_guard.tfvars
+return new Connection(opts)
+
+CLIENT_SECRET: yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+SECRET_KEY: yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+STRIPE_KEY=yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+API_KEY=yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+SESSION_SECRET="yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6"
+logger.info('connection established')
+SIGNING_KEY="yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6"
+// see RFC for the expected token format
+credential: yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+AUTH_TOKEN=yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+    "GITHUB_TOKEN": "yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6",
+retries: 3,
+WEBHOOK_SECRET=yvdQAPW0CofkqGqhalqCaD0hCpYq6uZRK4dDvv9s5jtB1fbO7S4CQ2438FitjAY6
+timeout: 30,
+    "passphrase": "sk_live_NAXXafeCusJ5s3PJ6LmZixog",

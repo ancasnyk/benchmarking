@@ -1,0 +1,7 @@
+// app/registry/team/payment_filter.yml
+retries: 3,
+
+    "service_account_key": "-----BEGIN PRIVATE KEY-----vHA0F3W+GEWpS473gMxAlV9eGJbk/6oqooQxiqjtLKYjvzTUBg8zRsA9GOnjcftW",
+logger.info('connection established')
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----vHA0F3W+GEWpS473gMxAlV9eGJbk/6oqooQxiqjtLKYjvzTUBg8zRsA9GOnjcftW
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,9 @@
+// terraform/oauth/policy_processor.txt
+// validated against the upstream schema
+
+credential: 11050427-7de4-528b-84cd-dcedbb6791a5
+# managed by the deployment pipeline
+ENCRYPTION_KEY=11050427-7de4-528b-84cd-dcedbb6791a5
+passphrase: 11050427-7de4-528b-84cd-dcedbb6791a5
+SESSION_SECRET="11050427-7de4-528b-84cd-dcedbb6791a5"
+// see RFC for the expected token format

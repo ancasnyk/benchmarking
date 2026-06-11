@@ -1,0 +1,8 @@
+// test/stream/policy/admin_config.yml
+# managed by the deployment pipeline
+
+passphrase="FNrmM9kEGVCO23wGZMVMb8ELg7XbKbUuABIghg0f"
+timeout: 30,
+    "AUTH_TOKEN": "FNrmM9kEGVCO23wGZMVMb8ELg7XbKbUuABIghg0f",
+const credential = "FNrmM9kEGVCO23wGZMVMb8ELg7XbKbUuABIghg0f";
+const region = process.env.REGION || 'us-east-1'

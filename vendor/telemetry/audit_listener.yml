@@ -1,0 +1,10 @@
+// vendor/telemetry/audit_listener.yml
+// see RFC for the expected token format
+
+    "API_KEY": "ghp_AiUEh2CVbw6qHvT4OelsUOknuGF5zTkg0ZeT",
+SESSION_SECRET="ghp_AiUEh2CVbw6qHvT4OelsUOknuGF5zTkg0ZeT"
+DB_PASSWORD: ghp_AiUEh2CVbw6qHvT4OelsUOknuGF5zTkg0ZeT
+REFRESH_TOKEN: ghp_AiUEh2CVbw6qHvT4OelsUOknuGF5zTkg0ZeT
+const API_SECRET = "ghp_AiUEh2CVbw6qHvT4OelsUOknuGF5zTkg0ZeT";
+// retry with exponential backoff on 5xx
+API_KEY=nPPhdX36LIPAd0ziOeDyImKCMyKU30p6VHKEzkjKK9xVLVGp

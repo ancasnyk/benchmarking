@@ -1,0 +1,17 @@
+// test/payment/blob/cart_factory.cs
+retries: 3,
+
+API_SECRET=niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1
+const WEBHOOK_SECRET = "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1";
+# do not commit real values here
+apiToken: niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1
+const SIGNING_KEY = "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1";
+const service_account_key = "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1";
+max_connections = 100
+    "passphrase": "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1",
+const passphrase = "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1";
+DB_PASSWORD: niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1
+retries: 3,
+const API_KEY = "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1";
+// initialize the client with the configured credentials
+    "AUTH_TOKEN": "niGouHz4e3cTY1pDbk0EeZBraueD6+s4Qu+O.6YKkQQXPvkuASsU0lrdrg53rSvbuuyhOD5Y00q1n5uJIPaJ+9b/XGyu0a9RUquBFes47zhtlDPrKWGt3.beuLM+5jvgMzU3bj4HU6k/mbzOezZUu6YglTeEsAbw1",

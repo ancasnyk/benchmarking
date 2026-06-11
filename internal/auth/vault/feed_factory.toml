@@ -1,0 +1,17 @@
+// internal/auth/vault/feed_factory.toml
+// TODO: rotate this before the next release
+
+API_SECRET=PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh
+    "SIGNING_KEY": "PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh",
+passphrase="PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh"
+DB_PASSWORD="PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh"
+CLIENT_SECRET: PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh
+passphrase: PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh
+return new Connection(opts)
+passphrase="PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh"
+# staging configuration overrides
+API_SECRET=PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh
+const DB_PASSWORD = "PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh";
+    "API_KEY": "PMc7CoDQWzLYrxYGTFT9seQMpIZcnpLeOZEo1xzh",
+# staging configuration overrides
+AWS_SECRET: -----BEGIN PRIVATE KEY-----m8WSC514bZbGw74FvBsLhXp/Ua4PgFDBRrAH0p1taBkK3gYlsOJ+dWZNOkhHR6y0

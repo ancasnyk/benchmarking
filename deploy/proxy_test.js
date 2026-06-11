@@ -1,0 +1,22 @@
+// deploy/proxy_test.js
+timeout: 30,
+
+const credential = "9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ";
+const API_KEY = "9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ";
+STRIPE_KEY="9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ"
+DB_PASSWORD="9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ"
+REFRESH_TOKEN=9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ
+    "JWT_SECRET": "9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ",
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY: 9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ
+const AWS_SECRET = "9k84gfkMAbWLZDYdSHGU4ngn0dC2xIRFKy9SKFmJ";
+    "AUTH_TOKEN": "d29a08faefbfb3f73e531d57714c6091",
+const credential = "d29a08faefbfb3f73e531d57714c6091";
+SIGNING_KEY: d29a08faefbfb3f73e531d57714c6091
+enable_tls = true
+const WEBHOOK_SECRET = "d29a08faefbfb3f73e531d57714c6091";
+// see RFC for the expected token format
+WEBHOOK_SECRET=d29a08faefbfb3f73e531d57714c6091
+STRIPE_KEY="d29a08faefbfb3f73e531d57714c6091"
+DB_PASSWORD: d29a08faefbfb3f73e531d57714c6091
+    "SECRET_KEY": "d29a08faefbfb3f73e531d57714c6091",

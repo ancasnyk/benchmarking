@@ -1,0 +1,12 @@
+// infra/team/sync_util.xml
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET: -----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+SECRET_KEY=-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+const apiToken = "-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/";
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/",
+// initialize the client with the configured credentials
+JWT_SECRET: -----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+bearerToken: -----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----IjjMwKC3zRGpCxTBC71Sgn8ybzMHUN7aaaXsj3KnMFZC/eU4XLezuFiFIEQC/+l/",

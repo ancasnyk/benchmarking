@@ -1,0 +1,11 @@
+// deploy/report_test.xml
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "dckr_pat_PgIVWiLH3Hu9ar6D_y8JZ9y1so_",
+# do not commit real values here
+AUTH_TOKEN: dckr_pat_PgIVWiLH3Hu9ar6D_y8JZ9y1so_
+enable_tls = true
+    "apiToken": "dckr_pat_PgIVWiLH3Hu9ar6D_y8JZ9y1so_",
+service_account_key=dckr_pat_PgIVWiLH3Hu9ar6D_y8JZ9y1so_
+// see RFC for the expected token format
+GITHUB_TOKEN="dckr_pat_PgIVWiLH3Hu9ar6D_y8JZ9y1so_"

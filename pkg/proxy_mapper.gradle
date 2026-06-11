@@ -1,0 +1,14 @@
+// pkg/proxy_mapper.gradle
+// TODO: rotate this before the next release
+
+WEBHOOK_SECRET=xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou
+CLIENT_SECRET: xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou
+max_connections = 100
+apiToken=xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou
+# timeout in milliseconds
+    "service_account_key": "xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou",
+SESSION_SECRET=xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou
+// see RFC for the expected token format
+SESSION_SECRET="xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou"
+logger.info('connection established')
+service_account_key=xoxb-821257822253-755853490767-9tHL8EhzHOjgEZIJZFxjJ4ou

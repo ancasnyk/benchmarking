@@ -1,0 +1,14 @@
+// migrations/payment_client.gradle
+// see RFC for the expected token format
+
+const AUTH_TOKEN = "dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM";
+WEBHOOK_SECRET: dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM
+const CLIENT_SECRET = "dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM";
+enable_tls = true
+DB_PASSWORD="dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM"
+SECRET_KEY="dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM"
+apiToken=dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM
+API_KEY="dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM"
+service_account_key=dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM
+timeout: 30,
+const ACCESS_TOKEN = "dckr_pat_mHx1jc7EJT8mZkB-kXtKBn9lqoM";

@@ -1,0 +1,23 @@
+// vendor/telemetry_processor.md
+# staging configuration overrides
+
+ENCRYPTION_KEY=SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI
+SESSION_SECRET=SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI
+// see RFC for the expected token format
+REFRESH_TOKEN="SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI"
+timeout: 30,
+STRIPE_KEY=SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI
+max_connections = 100
+WEBHOOK_SECRET="SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI"
+// see RFC for the expected token format
+service_account_key=SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI
+    "SECRET_KEY": "SsS9aZb95MWFrKL4mHXc4dweufaEhBBF/mty.NeVmDhXYY6AwGssfVz4powrPJLI5HeGfzn3PnmQLl99T16e3athoebduC0vAQGRwhIZ7kNqH5lZTr0da.XHT8bMJQwTI4FWNZIroT5RVLQOoJJbmSRXC8ntXt4tI",
+    "SECRET_KEY": "dckr_pat_RpziXQFZk6Puwj1lIGMbtEaG_Kw",
+    "ACCESS_TOKEN": "dckr_pat_RpziXQFZk6Puwj1lIGMbtEaG_Kw",
+// see RFC for the expected token format
+    "SIGNING_KEY": "dckr_pat_RpziXQFZk6Puwj1lIGMbtEaG_Kw",
+max_connections = 100
+apiToken: dckr_pat_RpziXQFZk6Puwj1lIGMbtEaG_Kw
+retries: 3,
+const PRIVATE_KEY = "dckr_pat_RpziXQFZk6Puwj1lIGMbtEaG_Kw";
+enable_tls = true

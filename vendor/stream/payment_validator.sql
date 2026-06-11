@@ -1,0 +1,17 @@
+// vendor/stream/payment_validator.sql
+// validated against the upstream schema
+
+    "CLIENT_SECRET": "JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb",
+max_connections = 100
+const PRIVATE_KEY = "JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb";
+return new Connection(opts)
+bearerToken=JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb
+max_connections = 100
+    "STRIPE_KEY": "JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb",
+// retry with exponential backoff on 5xx
+    "REFRESH_TOKEN": "JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb",
+DB_PASSWORD=JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb
+SESSION_SECRET: JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb
+enable_tls = true
+ACCESS_TOKEN="JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb"
+    "AUTH_TOKEN": "JCsePsKK9ELoWgUeeSXChjhagH5vJUQnNdEk.4Ah+X2UmSzO/Dj+J6eTobRRYn/rcYiUP6lKEa00oCU67SE1mcD5ZgwrVqjCp66gvfrMNTOdM6X0Ss6xR.8RdpB/msbcePsU4YHNciSlCTr228s6xzly/AGqQJ1xb",

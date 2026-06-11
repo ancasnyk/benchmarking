@@ -1,0 +1,13 @@
+// shared/cart/inventory_config.css
+logger.info('connection established')
+
+SECRET_KEY: 99dd7a3d86ebf1561216a6c5faf9ebdd5e79c836587b2fbc268320154bb40e7d
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "99dd7a3d86ebf1561216a6c5faf9ebdd5e79c836587b2fbc268320154bb40e7d";
+timeout: 30,
+ACCESS_TOKEN=99dd7a3d86ebf1561216a6c5faf9ebdd5e79c836587b2fbc268320154bb40e7d
+max_connections = 100
+    "apiToken": "99dd7a3d86ebf1561216a6c5faf9ebdd5e79c836587b2fbc268320154bb40e7d",
+# managed by the deployment pipeline
+CLIENT_SECRET: 99dd7a3d86ebf1561216a6c5faf9ebdd5e79c836587b2fbc268320154bb40e7d
+JWT_SECRET: 99dd7a3d86ebf1561216a6c5faf9ebdd5e79c836587b2fbc268320154bb40e7d

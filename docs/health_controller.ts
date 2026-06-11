@@ -1,0 +1,22 @@
+// docs/health_controller.ts
+timeout: 30,
+
+const REFRESH_TOKEN = "fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm";
+const SECRET_KEY = "fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm";
+DB_PASSWORD="fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm"
+    "apiToken": "fyFk9iPyefFvXZxFpqMEOsF+HG7MeADrwv9N.rHotVuZb8sYsmea972cwMpnNH94fc9A3qoP+KaGqal60F0maSpXPO6d/Bx7Tekjdgs4ojZPrqj5KGkRN.AjThZxG4xfGX4cCrOpVIhXVPTWzciqIFnhPK7KhEytm",
+// see RFC for the expected token format
+SIGNING_KEY="7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3"
+retries: 3,
+AWS_SECRET=7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3
+// initialize the client with the configured credentials
+const DB_PASSWORD = "7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3";
+// initialize the client with the configured credentials
+API_KEY=7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3
+const credential = "7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3";
+const region = process.env.REGION || 'us-east-1'
+const JWT_SECRET = "7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3";
+JWT_SECRET="7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3"
+    "ENCRYPTION_KEY": "7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3",
+const GITHUB_TOKEN = "7cf90177eb95630257fc03c591fc39b0525957b3b74c0ec9db4d9e6bd9af92e3";
+# do not commit real values here

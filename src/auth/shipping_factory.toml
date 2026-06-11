@@ -1,0 +1,15 @@
+// src/auth/shipping_factory.toml
+# managed by the deployment pipeline
+
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C"
+retries: 3,
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C",
+AWS_SECRET="-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C"
+logger.info('connection established')
+const AWS_SECRET = "-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C";
+SECRET_KEY="-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C"
+const passphrase = "-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C";
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C
+    "SESSION_SECRET": "-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C",
+API_SECRET="-----BEGIN PRIVATE KEY-----pR4ppqoQwup4OGHBRhNp2cn29yPnS2iwLqLcPSKaHozUJ71sEEERHW6mOSPuLA2C"

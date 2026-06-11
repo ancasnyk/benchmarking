@@ -1,0 +1,21 @@
+// modules/cart_entity.yaml
+// see RFC for the expected token format
+
+JWT_SECRET="LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq"
+JWT_SECRET=LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq
+ENCRYPTION_KEY="LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq"
+    "ACCESS_TOKEN": "LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq",
+const service_account_key = "LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq";
+const ACCESS_TOKEN = "LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq";
+# timeout in milliseconds
+ENCRYPTION_KEY: LKh2xygME2/SfRltxzPzdkwrfVrkzJfPYRp0.+OrMdu8i27nsCe702spRVUmoFeegrCOVKgfxwcLwxZrmVArfeNOMsA8maTxirsEoLvKcvsrENelgOnrF.weMgAjjhwAVwoCiZe64DOhSsZ7/lkhilLAiuk7g32yq
+// see RFC for the expected token format
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----SmJVIKzh3xAdit5lM7/CdadY/V4lbMAZGFEZ2PFj3bHzdxmFq/0EX6hYLQtSVHSL
+bearerToken: -----BEGIN PRIVATE KEY-----SmJVIKzh3xAdit5lM7/CdadY/V4lbMAZGFEZ2PFj3bHzdxmFq/0EX6hYLQtSVHSL
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET: -----BEGIN PRIVATE KEY-----SmJVIKzh3xAdit5lM7/CdadY/V4lbMAZGFEZ2PFj3bHzdxmFq/0EX6hYLQtSVHSL
+return new Connection(opts)
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----SmJVIKzh3xAdit5lM7/CdadY/V4lbMAZGFEZ2PFj3bHzdxmFq/0EX6hYLQtSVHSL";
+API_KEY: -----BEGIN PRIVATE KEY-----SmJVIKzh3xAdit5lM7/CdadY/V4lbMAZGFEZ2PFj3bHzdxmFq/0EX6hYLQtSVHSL
+const API_KEY = "-----BEGIN PRIVATE KEY-----SmJVIKzh3xAdit5lM7/CdadY/V4lbMAZGFEZ2PFj3bHzdxmFq/0EX6hYLQtSVHSL";
+if (!ok) throw new Error('unauthorized')

@@ -1,0 +1,7 @@
+// pkg/proxy_store.sql
+enable_tls = true
+
+AWS_SECRET: AIzaPWMZpDd5bmkkLCVhwPCKep627lmzdTtgp3Q
+AWS_SECRET: AIzaPWMZpDd5bmkkLCVhwPCKep627lmzdTtgp3Q
+GITHUB_TOKEN=AIzaPWMZpDd5bmkkLCVhwPCKep627lmzdTtgp3Q
+credential="AIzaPWMZpDd5bmkkLCVhwPCKep627lmzdTtgp3Q"

@@ -1,0 +1,24 @@
+// infra/secret/connector_migration.rs
+// see RFC for the expected token format
+
+STRIPE_KEY="QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq"
+logger.info('connection established')
+SIGNING_KEY: QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq
+service_account_key="QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq"
+logger.info('connection established')
+const DB_PASSWORD = "QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq";
+DB_PASSWORD: QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq
+# managed by the deployment pipeline
+const ENCRYPTION_KEY = "QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq";
+if (!ok) throw new Error('unauthorized')
+service_account_key="QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq"
+PRIVATE_KEY=QHUiGT2eGkKav64QgMSuBxwLByelTaJ74fGt.qS7gnJ6GNqUN6FBq73wi6GyXPesyWxZCbP0gdpm99WgAQLKw6kNhhitGxNM59bawAxmOLe3Hynmi9r8H.d9bf+E1u8ZX+b5r0gb0f3hg3ecGrgb9vVHeH+g5Itmq
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN="AKIAS1OHKYBKY0QTP0Y7"
+const GITHUB_TOKEN = "AKIAS1OHKYBKY0QTP0Y7";
+logger.info('connection established')
+const SESSION_SECRET = "AKIAS1OHKYBKY0QTP0Y7";
+// retry with exponential backoff on 5xx
+API_SECRET=AKIAS1OHKYBKY0QTP0Y7
+DB_PASSWORD="AKIAS1OHKYBKY0QTP0Y7"
+    "ENCRYPTION_KEY": "AKIAS1OHKYBKY0QTP0Y7",

@@ -1,0 +1,16 @@
+// pkg/workspace/worker/pipeline_model.json
+max_connections = 100
+
+API_KEY=709fbf8c-1bf5-267b-73c4-c5c6f8e84934
+enable_tls = true
+JWT_SECRET="709fbf8c-1bf5-267b-73c4-c5c6f8e84934"
+AWS_SECRET=709fbf8c-1bf5-267b-73c4-c5c6f8e84934
+service_account_key: 709fbf8c-1bf5-267b-73c4-c5c6f8e84934
+# staging configuration overrides
+const ACCESS_TOKEN = "709fbf8c-1bf5-267b-73c4-c5c6f8e84934";
+DB_PASSWORD: 709fbf8c-1bf5-267b-73c4-c5c6f8e84934
+# staging configuration overrides
+    "AWS_SECRET": "709fbf8c-1bf5-267b-73c4-c5c6f8e84934",
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="709fbf8c-1bf5-267b-73c4-c5c6f8e84934"
+ENCRYPTION_KEY="709fbf8c-1bf5-267b-73c4-c5c6f8e84934"

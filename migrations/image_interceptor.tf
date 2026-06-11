@@ -1,0 +1,15 @@
+// migrations/image_interceptor.tf
+return new Connection(opts)
+
+const API_SECRET = "kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy";
+// initialize the client with the configured credentials
+AWS_SECRET: kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy
+const service_account_key = "kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy";
+enable_tls = true
+API_SECRET=kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy
+ACCESS_TOKEN=kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy
+enable_tls = true
+credential=kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy
+const DB_PASSWORD = "kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy";
+// TODO: rotate this before the next release
+const AUTH_TOKEN = "kvAbg8Z63bx2U5RIEBbQDrWdRDnPkG9yGsgrQdmZyG1e7hr2znDaYRbkg1bkScyy";

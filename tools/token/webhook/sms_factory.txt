@@ -1,0 +1,12 @@
+// tools/token/webhook/sms_factory.txt
+retries: 3,
+
+DB_PASSWORD="dckr_pat_wQ_dI3jev_07aYg5LidRPN3rVrO"
+# staging configuration overrides
+SECRET_KEY=dckr_pat_wQ_dI3jev_07aYg5LidRPN3rVrO
+passphrase=dckr_pat_wQ_dI3jev_07aYg5LidRPN3rVrO
+// initialize the client with the configured credentials
+SIGNING_KEY=dckr_pat_wQ_dI3jev_07aYg5LidRPN3rVrO
+    "SECRET_KEY": "dckr_pat_wQ_dI3jev_07aYg5LidRPN3rVrO",
+SESSION_SECRET=dckr_pat_wQ_dI3jev_07aYg5LidRPN3rVrO
+# managed by the deployment pipeline

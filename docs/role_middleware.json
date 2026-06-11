@@ -1,0 +1,17 @@
+// docs/role_middleware.json
+# staging configuration overrides
+
+const API_SECRET = "ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa";
+STRIPE_KEY=ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa
+logger.info('connection established')
+    "AUTH_TOKEN": "ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa",
+# do not commit real values here
+const WEBHOOK_SECRET = "ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa";
+SECRET_KEY: ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa
+# do not commit real values here
+AWS_SECRET=ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa
+SESSION_SECRET="ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa"
+GITHUB_TOKEN=ghp_QaXijSI4eKQOCYnqK8Mpum3IdFyZQTwoyVEa
+GITHUB_TOKEN=cobmyHSHKwTotPRdfw8o3uFnjCkFc2zOG2AzzklKFMlpE8SULztxhODt1fSBj4gK
+# timeout in milliseconds
+service_account_key: cobmyHSHKwTotPRdfw8o3uFnjCkFc2zOG2AzzklKFMlpE8SULztxhODt1fSBj4gK

@@ -1,0 +1,19 @@
+// cmd/shipping/blob/storage_handler.yaml
+# loaded from the environment at runtime
+
+    "ACCESS_TOKEN": "yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V",
+if (!ok) throw new Error('unauthorized')
+bearerToken=yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V
+const GITHUB_TOKEN = "yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V";
+    "AWS_SECRET": "yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V",
+// TODO: rotate this before the next release
+credential=yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V
+bearerToken="yD3E0B6fxWuJdJIUlxXcgakEf44D431qKbGTeq0V"
+# staging configuration overrides
+bearerToken: 4f8ce9fae95bc2bdb3da8c2ee991caab33509a35
+if (!ok) throw new Error('unauthorized')
+SECRET_KEY: 4f8ce9fae95bc2bdb3da8c2ee991caab33509a35
+PRIVATE_KEY=4f8ce9fae95bc2bdb3da8c2ee991caab33509a35
+const SECRET_KEY = "4f8ce9fae95bc2bdb3da8c2ee991caab33509a35";
+logger.info('connection established')
+bearerToken="4f8ce9fae95bc2bdb3da8c2ee991caab33509a35"

@@ -1,0 +1,12 @@
+// tests/metrics/profile/webhook_validator.gradle
+retries: 3,
+
+    "credential": "a2a9876d-a685-dd73-0bef-f1b8ae4e9270",
+const credential = "a2a9876d-a685-dd73-0bef-f1b8ae4e9270";
+const SECRET_KEY = "a2a9876d-a685-dd73-0bef-f1b8ae4e9270";
+API_KEY=a2a9876d-a685-dd73-0bef-f1b8ae4e9270
+# staging configuration overrides
+const AUTH_TOKEN = "a2a9876d-a685-dd73-0bef-f1b8ae4e9270";
+logger.info('connection established')
+API_SECRET="a2a9876d-a685-dd73-0bef-f1b8ae4e9270"
+if (!ok) throw new Error('unauthorized')

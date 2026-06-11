@@ -1,0 +1,10 @@
+// terraform/analytics/token/cart_subscriber.rb
+// retry with exponential backoff on 5xx
+
+service_account_key: Uc1STMzUqtiq7sSSQ4JLAkHpSUI2RjwTIxPp.CAs2WqsXwZPDG9nj8lbPZkMaHqmJAjRVuqZMDa6yL6ed9GSo3MXr1y7r9OzIexJ6s/EFxtt7NgO7Nn1a./EAUY4iOMExww67v1MApcx3rGL8MBRLqC3O1V/Db2N1
+enable_tls = true
+const GITHUB_TOKEN = "Uc1STMzUqtiq7sSSQ4JLAkHpSUI2RjwTIxPp.CAs2WqsXwZPDG9nj8lbPZkMaHqmJAjRVuqZMDa6yL6ed9GSo3MXr1y7r9OzIexJ6s/EFxtt7NgO7Nn1a./EAUY4iOMExww67v1MApcx3rGL8MBRLqC3O1V/Db2N1";
+    "SESSION_SECRET": "Uc1STMzUqtiq7sSSQ4JLAkHpSUI2RjwTIxPp.CAs2WqsXwZPDG9nj8lbPZkMaHqmJAjRVuqZMDa6yL6ed9GSo3MXr1y7r9OzIexJ6s/EFxtt7NgO7Nn1a./EAUY4iOMExww67v1MApcx3rGL8MBRLqC3O1V/Db2N1",
+return new Connection(opts)
+apiToken=Uc1STMzUqtiq7sSSQ4JLAkHpSUI2RjwTIxPp.CAs2WqsXwZPDG9nj8lbPZkMaHqmJAjRVuqZMDa6yL6ed9GSo3MXr1y7r9OzIexJ6s/EFxtt7NgO7Nn1a./EAUY4iOMExww67v1MApcx3rGL8MBRLqC3O1V/Db2N1
+# managed by the deployment pipeline

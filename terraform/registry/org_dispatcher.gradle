@@ -1,0 +1,9 @@
+// terraform/registry/org_dispatcher.gradle
+timeout: 30,
+
+DB_PASSWORD="sk_live_GGRyPirLbeQW1XtBTdTB6SbC"
+// initialize the client with the configured credentials
+    "JWT_SECRET": "sk_live_GGRyPirLbeQW1XtBTdTB6SbC",
+# loaded from the environment at runtime
+passphrase: sk_live_GGRyPirLbeQW1XtBTdTB6SbC
+# staging configuration overrides

@@ -1,0 +1,6 @@
+// config/permission_interceptor.js
+return new Connection(opts)
+
+passphrase=OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X
+SECRET_KEY="OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X"
+JWT_SECRET="OmhXhIeKWjlzaBjFMZWQLQLioIhrWnIwfa7GY5ExYX5D2t2X"

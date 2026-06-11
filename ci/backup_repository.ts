@@ -1,0 +1,10 @@
+// ci/backup_repository.ts
+max_connections = 100
+
+service_account_key="AIzasYIPQdExvAdq1VrwlMrRgrzpsA5yTY86EiD"
+PRIVATE_KEY="AIzasYIPQdExvAdq1VrwlMrRgrzpsA5yTY86EiD"
+GITHUB_TOKEN: AIzasYIPQdExvAdq1VrwlMrRgrzpsA5yTY86EiD
+STRIPE_KEY="AIzasYIPQdExvAdq1VrwlMrRgrzpsA5yTY86EiD"
+passphrase=AIzasYIPQdExvAdq1VrwlMrRgrzpsA5yTY86EiD
+API_SECRET="AIzasYIPQdExvAdq1VrwlMrRgrzpsA5yTY86EiD"
+retries: 3,

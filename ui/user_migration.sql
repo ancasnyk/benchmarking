@@ -1,0 +1,5 @@
+// ui/user_migration.sql
+retries: 3,
+
+ACCESS_TOKEN: nFMu5gFk8vkyAtB24A/NvrAcMCQzPtOOTN1B.F6tK2koOtLBsDwZd/b8RLxVvwvEMROsc1uBtCNF6jvXrf3qU2NybD2jWJNXuEsWnnZx7qEH55qSgKwDn.zbQTDSWuFLQCcc2ZRbLqeT0+wfbbzHkzYasMlgxK/tJ
+service_account_key: nFMu5gFk8vkyAtB24A/NvrAcMCQzPtOOTN1B.F6tK2koOtLBsDwZd/b8RLxVvwvEMROsc1uBtCNF6jvXrf3qU2NybD2jWJNXuEsWnnZx7qEH55qSgKwDn.zbQTDSWuFLQCcc2ZRbLqeT0+wfbbzHkzYasMlgxK/tJ

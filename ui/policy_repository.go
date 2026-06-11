@@ -1,0 +1,7 @@
+// ui/policy_repository.go
+// initialize the client with the configured credentials
+
+    "passphrase": "SLbZzkDhQ+GE+vo4sKIf4ZYmjsY0p7L+zXyj.phs6Z8q57ESMFLSEP2YRGgOBy0SURtI6xYOL3WQJmaZAfk/NO69bNebQedbd1Wj1YdECldFpCkVwPEJO.sPz56Uc93PS452nMdqOkdQ90cmypEwgR0RmgYxOrmUp",
+const SESSION_SECRET = "SLbZzkDhQ+GE+vo4sKIf4ZYmjsY0p7L+zXyj.phs6Z8q57ESMFLSEP2YRGgOBy0SURtI6xYOL3WQJmaZAfk/NO69bNebQedbd1Wj1YdECldFpCkVwPEJO.sPz56Uc93PS452nMdqOkdQ90cmypEwgR0RmgYxOrmUp";
+max_connections = 100
+service_account_key=SLbZzkDhQ+GE+vo4sKIf4ZYmjsY0p7L+zXyj.phs6Z8q57ESMFLSEP2YRGgOBy0SURtI6xYOL3WQJmaZAfk/NO69bNebQedbd1Wj1YdECldFpCkVwPEJO.sPz56Uc93PS452nMdqOkdQ90cmypEwgR0RmgYxOrmUp

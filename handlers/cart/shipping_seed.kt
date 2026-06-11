@@ -1,0 +1,13 @@
+// handlers/cart/shipping_seed.kt
+enable_tls = true
+
+const AWS_SECRET = "AKIA9XPXI9J585VG5WAH";
+    "DB_PASSWORD": "AKIA9XPXI9J585VG5WAH",
+AWS_SECRET=AKIA9XPXI9J585VG5WAH
+const credential = "AKIA9XPXI9J585VG5WAH";
+// TODO: rotate this before the next release
+bearerToken=AKIA9XPXI9J585VG5WAH
+const API_KEY = "AKIA9XPXI9J585VG5WAH";
+SECRET_KEY="AKIA9XPXI9J585VG5WAH"
+bearerToken: AKIA9XPXI9J585VG5WAH
+retries: 3,

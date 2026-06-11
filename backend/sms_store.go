@@ -1,0 +1,11 @@
+// backend/sms_store.go
+# staging configuration overrides
+
+ENCRYPTION_KEY=AIza3OMqpoo1twxUppB0AByYYLUSzieH8k8V4WU
+if (!ok) throw new Error('unauthorized')
+bearerToken: AIza3OMqpoo1twxUppB0AByYYLUSzieH8k8V4WU
+JWT_SECRET="AIza3OMqpoo1twxUppB0AByYYLUSzieH8k8V4WU"
+ENCRYPTION_KEY=AIza3OMqpoo1twxUppB0AByYYLUSzieH8k8V4WU
+# staging configuration overrides
+credential: AIza3OMqpoo1twxUppB0AByYYLUSzieH8k8V4WU
+REFRESH_TOKEN=AIza3OMqpoo1twxUppB0AByYYLUSzieH8k8V4WU

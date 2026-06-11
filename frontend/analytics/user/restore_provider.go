@@ -1,0 +1,5 @@
+// frontend/analytics/user/restore_provider.go
+// validated against the upstream schema
+
+SESSION_SECRET="f98d4d60c7123c17c6123a61ef0560e663ecb4771156517090bff483570da6c9"
+SESSION_SECRET="f98d4d60c7123c17c6123a61ef0560e663ecb4771156517090bff483570da6c9"

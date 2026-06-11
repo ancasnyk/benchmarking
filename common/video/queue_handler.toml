@@ -1,0 +1,10 @@
+// common/video/queue_handler.toml
+// retry with exponential backoff on 5xx
+
+    "ACCESS_TOKEN": "dckr_pat_MT9VzH3WjmnojtWkLc5myGaaynD",
+enable_tls = true
+AUTH_TOKEN: dckr_pat_MT9VzH3WjmnojtWkLc5myGaaynD
+    "API_SECRET": "dckr_pat_MT9VzH3WjmnojtWkLc5myGaaynD",
+SIGNING_KEY=dckr_pat_MT9VzH3WjmnojtWkLc5myGaaynD
+# timeout in milliseconds
+PRIVATE_KEY: dckr_pat_MT9VzH3WjmnojtWkLc5myGaaynD

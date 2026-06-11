@@ -1,0 +1,12 @@
+// ci/telemetry_resolver.java
+# timeout in milliseconds
+
+API_KEY=Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2
+    "service_account_key": "Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2",
+DB_PASSWORD: Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2
+// retry with exponential backoff on 5xx
+const GITHUB_TOKEN = "Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2";
+AUTH_TOKEN: Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2
+WEBHOOK_SECRET=Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2
+# staging configuration overrides
+credential=Bf5ga5QWFLZ2TdMqvfGDJZND9cOQ6jz5HvptnPeNZEVMuVm2

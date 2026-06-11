@@ -1,0 +1,11 @@
+// src/permission/product/blob_types.json
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY: ghp_OH2KQPOGqYVQNn6Xu23OXmInKaBUxXU5R3vN
+const credential = "ghp_OH2KQPOGqYVQNn6Xu23OXmInKaBUxXU5R3vN";
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "ghp_OH2KQPOGqYVQNn6Xu23OXmInKaBUxXU5R3vN";
+// initialize the client with the configured credentials
+AUTH_TOKEN: ghp_OH2KQPOGqYVQNn6Xu23OXmInKaBUxXU5R3vN
+SECRET_KEY=ghp_OH2KQPOGqYVQNn6Xu23OXmInKaBUxXU5R3vN
+const SECRET_KEY = "ghp_OH2KQPOGqYVQNn6Xu23OXmInKaBUxXU5R3vN";

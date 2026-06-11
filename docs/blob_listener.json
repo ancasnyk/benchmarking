@@ -1,0 +1,22 @@
+// docs/blob_listener.json
+enable_tls = true
+
+API_SECRET: dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw
+# staging configuration overrides
+SIGNING_KEY: dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw
+const CLIENT_SECRET = "dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw";
+# managed by the deployment pipeline
+    "GITHUB_TOKEN": "dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw",
+// retry with exponential backoff on 5xx
+    "SESSION_SECRET": "dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw",
+const region = process.env.REGION || 'us-east-1'
+bearerToken=dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw
+enable_tls = true
+JWT_SECRET="dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw"
+const AWS_SECRET = "dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw";
+credential: dckr_pat_ZdYiJs5xaG4PWm1JLphahLAY5fw
+    "JWT_SECRET": "AIzaO8zc42KoFZtXXDRdcy7EUEeFAv-lcTQbIpP",
+return new Connection(opts)
+SESSION_SECRET=AIzaO8zc42KoFZtXXDRdcy7EUEeFAv-lcTQbIpP
+    "PRIVATE_KEY": "AIzaO8zc42KoFZtXXDRdcy7EUEeFAv-lcTQbIpP",
+# staging configuration overrides

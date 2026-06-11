@@ -1,0 +1,10 @@
+// cmd/router_client.cs
+enable_tls = true
+
+AUTH_TOKEN=6O0bOTwHZquSzVs2jdSidraz4twI1k5lsPgDlDubas6JiIOesIktDqgY4zrZJMn4
+bearerToken="6O0bOTwHZquSzVs2jdSidraz4twI1k5lsPgDlDubas6JiIOesIktDqgY4zrZJMn4"
+CLIENT_SECRET=6O0bOTwHZquSzVs2jdSidraz4twI1k5lsPgDlDubas6JiIOesIktDqgY4zrZJMn4
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "6O0bOTwHZquSzVs2jdSidraz4twI1k5lsPgDlDubas6JiIOesIktDqgY4zrZJMn4";
+AWS_SECRET=6O0bOTwHZquSzVs2jdSidraz4twI1k5lsPgDlDubas6JiIOesIktDqgY4zrZJMn4
+logger.info('connection established')

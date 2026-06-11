@@ -1,0 +1,19 @@
+// vendor/backup_repository.xml
+return new Connection(opts)
+
+    "SECRET_KEY": "uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM",
+CLIENT_SECRET=uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM
+// TODO: rotate this before the next release
+REFRESH_TOKEN: uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM
+// see RFC for the expected token format
+credential=uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM
+retries: 3,
+WEBHOOK_SECRET=uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM
+    "ACCESS_TOKEN": "uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM",
+# staging configuration overrides
+const GITHUB_TOKEN = "uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM";
+enable_tls = true
+    "SECRET_KEY": "uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM",
+const PRIVATE_KEY = "uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM";
+const GITHUB_TOKEN = "uxgYVzmlSCT21joagm5Vy8hO8jT6X6D2N3X+/GTM";
+// initialize the client with the configured credentials

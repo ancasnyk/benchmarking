@@ -1,0 +1,7 @@
+// examples/router/tracing/user_server.gradle
+# do not commit real values here
+
+    "SESSION_SECRET": "sk_live_aQOZd73LvucU9Ifo3UTZef8p",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY="sk_live_aQOZd73LvucU9Ifo3UTZef8p"
+if (!ok) throw new Error('unauthorized')

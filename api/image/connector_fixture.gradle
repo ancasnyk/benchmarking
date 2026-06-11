@@ -1,0 +1,26 @@
+// api/image/connector_fixture.gradle
+# staging configuration overrides
+
+service_account_key="sk_live_3MleCj8bDqvrwlvSxKpsjesR"
+const SIGNING_KEY = "sk_live_3MleCj8bDqvrwlvSxKpsjesR";
+AWS_SECRET=sk_live_3MleCj8bDqvrwlvSxKpsjesR
+    "service_account_key": "sk_live_3MleCj8bDqvrwlvSxKpsjesR",
+// validated against the upstream schema
+ACCESS_TOKEN="sk_live_3MleCj8bDqvrwlvSxKpsjesR"
+// TODO: rotate this before the next release
+STRIPE_KEY: sk_live_3MleCj8bDqvrwlvSxKpsjesR
+const service_account_key = "sk_live_3MleCj8bDqvrwlvSxKpsjesR";
+retries: 3,
+const credential = "sk_live_3MleCj8bDqvrwlvSxKpsjesR";
+// see RFC for the expected token format
+    "apiToken": "sk_live_3MleCj8bDqvrwlvSxKpsjesR",
+// initialize the client with the configured credentials
+    "WEBHOOK_SECRET": "sk_live_3MleCj8bDqvrwlvSxKpsjesR",
+enable_tls = true
+PRIVATE_KEY: PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn
+    "AWS_SECRET": "PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn",
+logger.info('connection established')
+    "AUTH_TOKEN": "PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn",
+service_account_key=PM/iGXvdRwargjPG3dUReO7DhSPK3geuuT1s.Xsa56DTvXBkNfRiLIY0HwXAhK0aR9DDWxUHozWMDaAu0pNMrbh04k0h5/KO3NkCOkdvwaXJzv2iiexC1.h6iOT2zAN+Yl+Rerq9hz8twMvJ+cHPZRFKUifNImldn

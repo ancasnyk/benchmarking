@@ -1,0 +1,12 @@
+// k8s/health/video_util.java
+// TODO: rotate this before the next release
+
+bearerToken: CU0JbmytBxEgsesVVJ+MYim0Rl2s69Xvbn8q.sD+X+Jlm0Mpb1UYDaIWtLMXGV/Km7ocPyEuGt3BTMXGjp7vvXncGp06aFeKi9vOlSkO/22VcsCrvd34C.1QVZSpo3rJ9c8rWIawNeaO3ffoCadfcFgU7tzwM0D6e
+SECRET_KEY="CU0JbmytBxEgsesVVJ+MYim0Rl2s69Xvbn8q.sD+X+Jlm0Mpb1UYDaIWtLMXGV/Km7ocPyEuGt3BTMXGjp7vvXncGp06aFeKi9vOlSkO/22VcsCrvd34C.1QVZSpo3rJ9c8rWIawNeaO3ffoCadfcFgU7tzwM0D6e"
+// retry with exponential backoff on 5xx
+    "CLIENT_SECRET": "CU0JbmytBxEgsesVVJ+MYim0Rl2s69Xvbn8q.sD+X+Jlm0Mpb1UYDaIWtLMXGV/Km7ocPyEuGt3BTMXGjp7vvXncGp06aFeKi9vOlSkO/22VcsCrvd34C.1QVZSpo3rJ9c8rWIawNeaO3ffoCadfcFgU7tzwM0D6e",
+PRIVATE_KEY="CU0JbmytBxEgsesVVJ+MYim0Rl2s69Xvbn8q.sD+X+Jlm0Mpb1UYDaIWtLMXGV/Km7ocPyEuGt3BTMXGjp7vvXncGp06aFeKi9vOlSkO/22VcsCrvd34C.1QVZSpo3rJ9c8rWIawNeaO3ffoCadfcFgU7tzwM0D6e"
+enable_tls = true
+API_SECRET=CU0JbmytBxEgsesVVJ+MYim0Rl2s69Xvbn8q.sD+X+Jlm0Mpb1UYDaIWtLMXGV/Km7ocPyEuGt3BTMXGjp7vvXncGp06aFeKi9vOlSkO/22VcsCrvd34C.1QVZSpo3rJ9c8rWIawNeaO3ffoCadfcFgU7tzwM0D6e
+const SESSION_SECRET = "CU0JbmytBxEgsesVVJ+MYim0Rl2s69Xvbn8q.sD+X+Jlm0Mpb1UYDaIWtLMXGV/Km7ocPyEuGt3BTMXGjp7vvXncGp06aFeKi9vOlSkO/22VcsCrvd34C.1QVZSpo3rJ9c8rWIawNeaO3ffoCadfcFgU7tzwM0D6e";
+// TODO: rotate this before the next release

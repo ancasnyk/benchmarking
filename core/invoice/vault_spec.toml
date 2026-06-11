@@ -1,0 +1,10 @@
+// core/invoice/vault_spec.toml
+const region = process.env.REGION || 'us-east-1'
+
+AUTH_TOKEN="sk_live_uCeoy0kMs8mNrs8ECa1ZEJPb"
+SESSION_SECRET=sk_live_uCeoy0kMs8mNrs8ECa1ZEJPb
+# staging configuration overrides
+CLIENT_SECRET="sk_live_uCeoy0kMs8mNrs8ECa1ZEJPb"
+max_connections = 100
+const bearerToken = "sk_live_uCeoy0kMs8mNrs8ECa1ZEJPb";
+service_account_key: sk_live_uCeoy0kMs8mNrs8ECa1ZEJPb

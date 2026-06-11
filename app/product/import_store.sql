@@ -1,0 +1,8 @@
+// app/product/import_store.sql
+return new Connection(opts)
+
+STRIPE_KEY="UCXvI9BM7W1LBlR4I0jCQKGosnYP1sRBamuWUzlMoEWwzXyjpWCdvbv7gKFFvcJ6"
+ENCRYPTION_KEY: UCXvI9BM7W1LBlR4I0jCQKGosnYP1sRBamuWUzlMoEWwzXyjpWCdvbv7gKFFvcJ6
+retries: 3,
+SECRET_KEY: UCXvI9BM7W1LBlR4I0jCQKGosnYP1sRBamuWUzlMoEWwzXyjpWCdvbv7gKFFvcJ6
+timeout: 30,

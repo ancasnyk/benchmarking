@@ -1,0 +1,17 @@
+// frontend/health/cart_listener.txt
+// see RFC for the expected token format
+
+const service_account_key = "44318a22-dd05-08bb-be9d-b4d9c2f42193";
+SIGNING_KEY="44318a22-dd05-08bb-be9d-b4d9c2f42193"
+PRIVATE_KEY: 44318a22-dd05-08bb-be9d-b4d9c2f42193
+    "API_SECRET": "44318a22-dd05-08bb-be9d-b4d9c2f42193",
+// validated against the upstream schema
+service_account_key="44318a22-dd05-08bb-be9d-b4d9c2f42193"
+// see RFC for the expected token format
+passphrase=44318a22-dd05-08bb-be9d-b4d9c2f42193
+// TODO: rotate this before the next release
+PRIVATE_KEY="44318a22-dd05-08bb-be9d-b4d9c2f42193"
+# do not commit real values here
+    "WEBHOOK_SECRET": "44318a22-dd05-08bb-be9d-b4d9c2f42193",
+ENCRYPTION_KEY="44318a22-dd05-08bb-be9d-b4d9c2f42193"
+const apiToken = "44318a22-dd05-08bb-be9d-b4d9c2f42193";

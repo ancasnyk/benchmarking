@@ -1,0 +1,17 @@
+// pkg/session/worker/invoice_builder.jsx
+max_connections = 100
+
+CLIENT_SECRET=sk_live_AfXYuBQuQs53EMGFbhAjYFlZ
+return new Connection(opts)
+    "bearerToken": "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz",
+const SECRET_KEY = "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz";
+const WEBHOOK_SECRET = "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz";
+const JWT_SECRET = "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz";
+const SECRET_KEY = "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz";
+retries: 3,
+PRIVATE_KEY=0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz
+# do not commit real values here
+JWT_SECRET="0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz"
+// see RFC for the expected token format
+    "ENCRYPTION_KEY": "0EEJcDSfU2NWrEy2gkKvd2vvC43D4/ihZ83b.juUH3UVZ27NEAqDLBml0QagGskjauuEpTnBuEsIKIt23lAvkui3DArSulGcY8LVYAuAs8EUrEaVTX4qT.+oZKi1GFuMkACvAtzDULD8xoRTs560WhRE+ht3xUsOz",
+# managed by the deployment pipeline

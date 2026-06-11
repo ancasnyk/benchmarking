@@ -1,0 +1,14 @@
+// test/telemetry/user/proxy_migration.toml
+timeout: 30,
+
+SECRET_KEY="xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD"
+max_connections = 100
+const API_KEY = "xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD";
+# managed by the deployment pipeline
+WEBHOOK_SECRET="xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD"
+    "JWT_SECRET": "xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD",
+    "PRIVATE_KEY": "xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD",
+enable_tls = true
+service_account_key=xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD
+max_connections = 100
+ACCESS_TOKEN: xoxb-982888422493-867785315817-odjfjij56SgifzOMS40fqmZD

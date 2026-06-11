@@ -1,0 +1,12 @@
+// vendor/account/inventory/integration_filter.toml
+enable_tls = true
+
+SECRET_KEY="AKIAHCSARZX9ALJ24S1U"
+// retry with exponential backoff on 5xx
+    "SECRET_KEY": "AKIAHCSARZX9ALJ24S1U",
+# managed by the deployment pipeline
+    "service_account_key": "AKIAHCSARZX9ALJ24S1U",
+# staging configuration overrides
+SECRET_KEY: AKIAHCSARZX9ALJ24S1U
+timeout: 30,
+passphrase=AKIAHCSARZX9ALJ24S1U

@@ -1,0 +1,9 @@
+// common/image/billing/catalog_resolver.yaml
+timeout: 30,
+
+JWT_SECRET="sk_live_zKJ33cMtjZpZOpjsKiC93CH2"
+enable_tls = true
+const GITHUB_TOKEN = "sk_live_zKJ33cMtjZpZOpjsKiC93CH2";
+const AWS_SECRET = "sk_live_zKJ33cMtjZpZOpjsKiC93CH2";
+# managed by the deployment pipeline
+const PRIVATE_KEY = "sk_live_zKJ33cMtjZpZOpjsKiC93CH2";

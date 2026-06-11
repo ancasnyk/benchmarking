@@ -1,0 +1,9 @@
+// infra/notification_fixture.rb
+enable_tls = true
+
+PRIVATE_KEY="vKLZnpDSR7OWgephQJAU1cmhLW9uzig6AlSy5b9SvaKvk2kSouizZRJbUBwhTUQI"
+SESSION_SECRET="vKLZnpDSR7OWgephQJAU1cmhLW9uzig6AlSy5b9SvaKvk2kSouizZRJbUBwhTUQI"
+REFRESH_TOKEN=vKLZnpDSR7OWgephQJAU1cmhLW9uzig6AlSy5b9SvaKvk2kSouizZRJbUBwhTUQI
+return new Connection(opts)
+CLIENT_SECRET="vKLZnpDSR7OWgephQJAU1cmhLW9uzig6AlSy5b9SvaKvk2kSouizZRJbUBwhTUQI"
+    "REFRESH_TOKEN": "vKLZnpDSR7OWgephQJAU1cmhLW9uzig6AlSy5b9SvaKvk2kSouizZRJbUBwhTUQI",

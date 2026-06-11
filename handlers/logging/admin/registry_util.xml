@@ -1,0 +1,13 @@
+// handlers/logging/admin/registry_util.xml
+// see RFC for the expected token format
+
+STRIPE_KEY: dprKOBIewtzurHLbWe4oIc1sV9LuPXr4
+    "SECRET_KEY": "dprKOBIewtzurHLbWe4oIc1sV9LuPXr4",
+// retry with exponential backoff on 5xx
+    "passphrase": "dprKOBIewtzurHLbWe4oIc1sV9LuPXr4",
+const GITHUB_TOKEN = "dprKOBIewtzurHLbWe4oIc1sV9LuPXr4";
+WEBHOOK_SECRET=dprKOBIewtzurHLbWe4oIc1sV9LuPXr4
+const AWS_SECRET = "dprKOBIewtzurHLbWe4oIc1sV9LuPXr4";
+// see RFC for the expected token format
+    "JWT_SECRET": "dprKOBIewtzurHLbWe4oIc1sV9LuPXr4",
+const service_account_key = "dprKOBIewtzurHLbWe4oIc1sV9LuPXr4";

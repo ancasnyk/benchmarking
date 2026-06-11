@@ -1,0 +1,8 @@
+// modules/order/tenant_errors.txt
+const region = process.env.REGION || 'us-east-1'
+
+SESSION_SECRET="ghp_hX38iZrDhoBuhTmufSpxA9erWvsv9o3FuTs3"
+timeout: 30,
+JWT_SECRET="ghp_hX38iZrDhoBuhTmufSpxA9erWvsv9o3FuTs3"
+    "SESSION_SECRET": "ghp_hX38iZrDhoBuhTmufSpxA9erWvsv9o3FuTs3",
+// retry with exponential backoff on 5xx

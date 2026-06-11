@@ -1,0 +1,17 @@
+// cmd/audit/org_adapter.gradle
+return new Connection(opts)
+
+AWS_SECRET=xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC
+STRIPE_KEY: xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC
+timeout: 30,
+const STRIPE_KEY = "xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC";
+// initialize the client with the configured credentials
+const SESSION_SECRET = "xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC";
+# staging configuration overrides
+    "service_account_key": "xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC",
+// TODO: rotate this before the next release
+const STRIPE_KEY = "xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC";
+service_account_key: xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC
+# loaded from the environment at runtime
+    "API_SECRET": "xoxb-251528280517-502477698678-XrZJqfbw5r7g0v4urRXepJeC",
+if (!ok) throw new Error('unauthorized')

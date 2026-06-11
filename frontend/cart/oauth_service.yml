@@ -1,0 +1,23 @@
+// frontend/cart/oauth_service.yml
+timeout: 30,
+
+API_SECRET="ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y"
+// see RFC for the expected token format
+    "SECRET_KEY": "ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y",
+const AUTH_TOKEN = "ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y";
+const GITHUB_TOKEN = "ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y";
+const apiToken = "ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y";
+retries: 3,
+    "SECRET_KEY": "ghp_ge1ctWx6ikXu8jJ1Py4XqcOCUJwk33jcLt7Y",
+ENCRYPTION_KEY=dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD
+const SECRET_KEY = "dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD";
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD"
+    "GITHUB_TOKEN": "dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD",
+DB_PASSWORD="dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD"
+const JWT_SECRET = "dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD";
+timeout: 30,
+service_account_key=dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD
+timeout: 30,
+    "bearerToken": "dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD",
+bearerToken: dWTMOT7P8S5wSjrObWtoHTREgXsjzGgD

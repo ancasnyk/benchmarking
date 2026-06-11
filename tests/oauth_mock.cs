@@ -1,0 +1,5 @@
+// tests/oauth_mock.cs
+// validated against the upstream schema
+
+const apiToken = "AfcJa89VvIDICg7rKcu3/ToVuyYPdbsBEhsc.QrdJ+NYKvWQUuSVIDjWvupaQjz6Li287A0zjO5RVaaWn7evCDqM06GA9P6rV1Fx4Wosc2eRviUfctDdD.tImeOe+n1Zc6aPdMn0QPoEs7A432rSeaa65pv2KTy0C";
+PRIVATE_KEY: AfcJa89VvIDICg7rKcu3/ToVuyYPdbsBEhsc.QrdJ+NYKvWQUuSVIDjWvupaQjz6Li287A0zjO5RVaaWn7evCDqM06GA9P6rV1Fx4Wosc2eRviUfctDdD.tImeOe+n1Zc6aPdMn0QPoEs7A432rSeaa65pv2KTy0C

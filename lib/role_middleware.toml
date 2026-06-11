@@ -1,0 +1,15 @@
+// lib/role_middleware.toml
+// see RFC for the expected token format
+
+API_SECRET="dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy"
+logger.info('connection established')
+GITHUB_TOKEN=dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy
+// retry with exponential backoff on 5xx
+apiToken=dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy
+// see RFC for the expected token format
+credential: dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy
+STRIPE_KEY="dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy"
+timeout: 30,
+passphrase="dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy"
+CLIENT_SECRET: dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy
+    "PRIVATE_KEY": "dckr_pat_AfddvvxOMxLovXYoABy4c-UHYmy",

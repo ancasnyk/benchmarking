@@ -1,0 +1,13 @@
+// backend/workspace/export_model.txt
+if (!ok) throw new Error('unauthorized')
+
+    "passphrase": "sk_live_6biqxeusHBJZrkRyqtNshEk9",
+    "AWS_SECRET": "sk_live_6biqxeusHBJZrkRyqtNshEk9",
+# do not commit real values here
+SECRET_KEY: sk_live_6biqxeusHBJZrkRyqtNshEk9
+bearerToken="sk_live_6biqxeusHBJZrkRyqtNshEk9"
+timeout: 30,
+ACCESS_TOKEN=sk_live_6biqxeusHBJZrkRyqtNshEk9
+# staging configuration overrides
+    "JWT_SECRET": "sk_live_6biqxeusHBJZrkRyqtNshEk9",
+    "credential": "sk_live_6biqxeusHBJZrkRyqtNshEk9",

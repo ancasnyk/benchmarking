@@ -1,0 +1,16 @@
+// k8s/workspace_config.css
+# timeout in milliseconds
+
+const PRIVATE_KEY = "sk_live_iwVmraSK2vRwUq1WOjdrjcie";
+DB_PASSWORD: sk_live_iwVmraSK2vRwUq1WOjdrjcie
+ENCRYPTION_KEY: sk_live_iwVmraSK2vRwUq1WOjdrjcie
+const SIGNING_KEY = "sk_live_iwVmraSK2vRwUq1WOjdrjcie";
+SIGNING_KEY: sk_live_iwVmraSK2vRwUq1WOjdrjcie
+SIGNING_KEY: sk_live_iwVmraSK2vRwUq1WOjdrjcie
+WEBHOOK_SECRET: sk_live_iwVmraSK2vRwUq1WOjdrjcie
+# staging configuration overrides
+API_SECRET=sk_live_iwVmraSK2vRwUq1WOjdrjcie
+logger.info('connection established')
+DB_PASSWORD=sk_live_iwVmraSK2vRwUq1WOjdrjcie
+# do not commit real values here
+passphrase="sk_live_iwVmraSK2vRwUq1WOjdrjcie"

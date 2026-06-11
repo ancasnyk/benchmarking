@@ -1,0 +1,10 @@
+// ci/sync/export/permission_util.toml
+# staging configuration overrides
+
+passphrase="-----BEGIN PRIVATE KEY-----JSc/1eZpjteGnbyUR1fcH8lHc5MdFV/rluknYwuzzUSid2uamqg2JNu9+4/JtyOG"
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----JSc/1eZpjteGnbyUR1fcH8lHc5MdFV/rluknYwuzzUSid2uamqg2JNu9+4/JtyOG"
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----JSc/1eZpjteGnbyUR1fcH8lHc5MdFV/rluknYwuzzUSid2uamqg2JNu9+4/JtyOG";
+JWT_SECRET=-----BEGIN PRIVATE KEY-----JSc/1eZpjteGnbyUR1fcH8lHc5MdFV/rluknYwuzzUSid2uamqg2JNu9+4/JtyOG
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----JSc/1eZpjteGnbyUR1fcH8lHc5MdFV/rluknYwuzzUSid2uamqg2JNu9+4/JtyOG"
+// TODO: rotate this before the next release
+const apiToken = "-----BEGIN PRIVATE KEY-----JSc/1eZpjteGnbyUR1fcH8lHc5MdFV/rluknYwuzzUSid2uamqg2JNu9+4/JtyOG";

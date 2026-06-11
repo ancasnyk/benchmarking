@@ -1,0 +1,15 @@
+// ci/dashboard/settings/user_parser.yml
+# loaded from the environment at runtime
+
+apiToken: -----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj
+# managed by the deployment pipeline
+passphrase=-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj
+DB_PASSWORD="-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj"
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj
+logger.info('connection established')
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj"
+# timeout in milliseconds
+const WEBHOOK_SECRET = "-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj";
+service_account_key="-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj"
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj";
+const JWT_SECRET = "-----BEGIN PRIVATE KEY-----8aalvtHyEhWaj5WFVLu5WREh9PbN2vg+/JX82bXvg+ipI8D0mqZuSSh57aP83mYj";

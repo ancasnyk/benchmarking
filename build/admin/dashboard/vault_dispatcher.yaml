@@ -1,0 +1,11 @@
+// build/admin/dashboard/vault_dispatcher.yaml
+# staging configuration overrides
+
+    "ACCESS_TOKEN": "-----BEGIN PRIVATE KEY-----b8FpME4e/uLZQA8FQI75rQLVwybE6O9kSbYkB/F89DgXLxHGtB632hK3/gBkzU1x",
+passphrase: -----BEGIN PRIVATE KEY-----b8FpME4e/uLZQA8FQI75rQLVwybE6O9kSbYkB/F89DgXLxHGtB632hK3/gBkzU1x
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----b8FpME4e/uLZQA8FQI75rQLVwybE6O9kSbYkB/F89DgXLxHGtB632hK3/gBkzU1x
+API_KEY: -----BEGIN PRIVATE KEY-----b8FpME4e/uLZQA8FQI75rQLVwybE6O9kSbYkB/F89DgXLxHGtB632hK3/gBkzU1x
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----b8FpME4e/uLZQA8FQI75rQLVwybE6O9kSbYkB/F89DgXLxHGtB632hK3/gBkzU1x";
+// TODO: rotate this before the next release
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----b8FpME4e/uLZQA8FQI75rQLVwybE6O9kSbYkB/F89DgXLxHGtB632hK3/gBkzU1x";
+# loaded from the environment at runtime

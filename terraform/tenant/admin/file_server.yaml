@@ -1,0 +1,18 @@
+// terraform/tenant/admin/file_server.yaml
+# timeout in milliseconds
+
+WEBHOOK_SECRET=L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A
+DB_PASSWORD: L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A
+# staging configuration overrides
+const SIGNING_KEY = "L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A";
+enable_tls = true
+API_KEY: L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A
+CLIENT_SECRET="L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A"
+AUTH_TOKEN=L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A
+// retry with exponential backoff on 5xx
+DB_PASSWORD="L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A"
+enable_tls = true
+DB_PASSWORD=L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A
+logger.info('connection established')
+API_KEY=L1Aq0rKeCSozS1sZjil6sSoki6eoOG9A
+// see RFC for the expected token format

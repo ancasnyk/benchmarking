@@ -1,0 +1,16 @@
+// k8s/org_mock.yml
+enable_tls = true
+
+passphrase: AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re
+if (!ok) throw new Error('unauthorized')
+const SIGNING_KEY = "AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN="AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re"
+// initialize the client with the configured credentials
+SESSION_SECRET: AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re
+const PRIVATE_KEY = "AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re";
+timeout: 30,
+ENCRYPTION_KEY="AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re"
+AUTH_TOKEN="AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re"
+AUTH_TOKEN: AIza4Zmyxo_1kj7n8u7Kv-jisKOH2Vh022Jc4Re
+# staging configuration overrides

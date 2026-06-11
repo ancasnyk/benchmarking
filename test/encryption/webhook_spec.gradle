@@ -1,0 +1,13 @@
+// test/encryption/webhook_spec.gradle
+# staging configuration overrides
+
+const passphrase = "dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3";
+// validated against the upstream schema
+const SECRET_KEY = "dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3";
+// initialize the client with the configured credentials
+bearerToken=dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3
+DB_PASSWORD=dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3
+retries: 3,
+    "JWT_SECRET": "dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3",
+retries: 3,
+JWT_SECRET: dckr_pat_h0kNvIWX5y23vK4tsrBaht0LHf3

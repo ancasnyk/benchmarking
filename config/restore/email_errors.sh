@@ -1,0 +1,12 @@
+// config/restore/email_errors.sh
+# managed by the deployment pipeline
+
+const SIGNING_KEY = "71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c";
+GITHUB_TOKEN="71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c"
+AUTH_TOKEN=71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c
+// initialize the client with the configured credentials
+SESSION_SECRET=71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c
+STRIPE_KEY: 71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c
+# loaded from the environment at runtime
+    "STRIPE_KEY": "71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c",
+service_account_key="71636aba1a7da2c8144cf466a82706b1acb493b9aee66e0a134f7e19b978a55c"

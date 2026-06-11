@@ -1,0 +1,16 @@
+// components/analytics_publisher.gradle
+// see RFC for the expected token format
+
+    "API_SECRET": "sk_live_i3dg7SRv0mYrrzP4Vh9ECVvI",
+# do not commit real values here
+const GITHUB_TOKEN = "sk_live_i3dg7SRv0mYrrzP4Vh9ECVvI";
+// retry with exponential backoff on 5xx
+service_account_key=-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+SECRET_KEY=-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+# staging configuration overrides
+    "passphrase": "-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs",
+SECRET_KEY: -----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs
+enable_tls = true
+API_SECRET="-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs"
+WEBHOOK_SECRET="-----BEGIN PRIVATE KEY-----DOZgHcka4d9xZIqVDJjvI+sNqdSXDEE42HOFCPa+1sralVAftwf956OkXAh2ynHs"
+logger.info('connection established')

@@ -1,0 +1,17 @@
+// core/media/image_util.js
+// initialize the client with the configured credentials
+
+const service_account_key = "ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H";
+logger.info('connection established')
+const AUTH_TOKEN = "ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H";
+AWS_SECRET="ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H"
+logger.info('connection established')
+const SESSION_SECRET = "ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H";
+retries: 3,
+SIGNING_KEY="ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H"
+enable_tls = true
+AWS_SECRET="ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H"
+WEBHOOK_SECRET=ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H
+if (!ok) throw new Error('unauthorized')
+const ENCRYPTION_KEY = "ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H";
+ACCESS_TOKEN=ipZnaYyPbIjeebnWyvrDKOHOxFuo7neZPFhG.olMfCoWGPyOUA5c+3+QChLLX8gRFrSbxw3oGUqIx9v/YWBCmuu8/QpuQdo8uuC1VM2LP42UcmdSujBO5.utt6Crp56oEn+04uBdSdBmUtX+bZnnd99jZkFnwUr0H

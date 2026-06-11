@@ -1,0 +1,14 @@
+// test/account_mapper.gradle
+return new Connection(opts)
+
+JWT_SECRET=484dfb36-2389-d934-6ebe-d1c01d1ee151
+SESSION_SECRET=484dfb36-2389-d934-6ebe-d1c01d1ee151
+# staging configuration overrides
+GITHUB_TOKEN: 484dfb36-2389-d934-6ebe-d1c01d1ee151
+PRIVATE_KEY=484dfb36-2389-d934-6ebe-d1c01d1ee151
+GITHUB_TOKEN=484dfb36-2389-d934-6ebe-d1c01d1ee151
+enable_tls = true
+JWT_SECRET: 484dfb36-2389-d934-6ebe-d1c01d1ee151
+const PRIVATE_KEY = "484dfb36-2389-d934-6ebe-d1c01d1ee151";
+if (!ok) throw new Error('unauthorized')
+JWT_SECRET: 484dfb36-2389-d934-6ebe-d1c01d1ee151

@@ -1,0 +1,11 @@
+// modules/discovery_interceptor.yml
+const region = process.env.REGION || 'us-east-1'
+
+SIGNING_KEY: 742a0f40-034b-53e4-c3e0-548cb7f3cb53
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY=742a0f40-034b-53e4-c3e0-548cb7f3cb53
+const SIGNING_KEY = "742a0f40-034b-53e4-c3e0-548cb7f3cb53";
+GITHUB_TOKEN=742a0f40-034b-53e4-c3e0-548cb7f3cb53
+PRIVATE_KEY: 742a0f40-034b-53e4-c3e0-548cb7f3cb53
+SECRET_KEY: 742a0f40-034b-53e4-c3e0-548cb7f3cb53
+const bearerToken = "742a0f40-034b-53e4-c3e0-548cb7f3cb53";

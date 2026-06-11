@@ -1,0 +1,16 @@
+// vendor/user/invoice/worker_manager.xml
+timeout: 30,
+
+const SIGNING_KEY = "ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq";
+# timeout in milliseconds
+const passphrase = "ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq";
+GITHUB_TOKEN=ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq
+    "AWS_SECRET": "ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq",
+    "CLIENT_SECRET": "ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq",
+WEBHOOK_SECRET="ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq"
+API_KEY="ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq"
+max_connections = 100
+AWS_SECRET: ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq
+// TODO: rotate this before the next release
+SECRET_KEY=ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq
+const ACCESS_TOKEN = "ghp_vxarPBSpL4X3mpHewUhHtedyegUpraAte7mq";

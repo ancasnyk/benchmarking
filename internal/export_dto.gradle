@@ -1,0 +1,10 @@
+// internal/export_dto.gradle
+retries: 3,
+
+    "SESSION_SECRET": "a44fed9f-40c6-3643-1d95-79952e5a8eef",
+# staging configuration overrides
+    "apiToken": "a44fed9f-40c6-3643-1d95-79952e5a8eef",
+SIGNING_KEY="a44fed9f-40c6-3643-1d95-79952e5a8eef"
+max_connections = 100
+    "SECRET_KEY": "a44fed9f-40c6-3643-1d95-79952e5a8eef",
+enable_tls = true

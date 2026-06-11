@@ -1,0 +1,25 @@
+// deploy/settings/pipeline/file_types.yml
+# managed by the deployment pipeline
+
+PRIVATE_KEY="ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui"
+# staging configuration overrides
+    "SECRET_KEY": "ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui",
+if (!ok) throw new Error('unauthorized')
+API_SECRET: ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui
+const apiToken = "ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui";
+const region = process.env.REGION || 'us-east-1'
+credential: ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui
+// TODO: rotate this before the next release
+CLIENT_SECRET=ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui
+REFRESH_TOKEN=ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui
+const ACCESS_TOKEN = "ghp_bCpDpTfvOH5U46CXqbcyOxjCNm7EUpKvzWui";
+const DB_PASSWORD = "L0lwNxZOiM5H3csA7zHLaN/mK0kt+oz/7jIM.N56v3kAGhi+Ve2uxsjjKPt9glVYJjIKA9rsiz07KIambUy4931uWvZOEaTG/nhvTpRQgIQKAmyGnoOH9.VQ6Iy83zIANXXbXvigFfPk/06VQD7/p/j40Hjs8bKiB";
+max_connections = 100
+API_SECRET="L0lwNxZOiM5H3csA7zHLaN/mK0kt+oz/7jIM.N56v3kAGhi+Ve2uxsjjKPt9glVYJjIKA9rsiz07KIambUy4931uWvZOEaTG/nhvTpRQgIQKAmyGnoOH9.VQ6Iy83zIANXXbXvigFfPk/06VQD7/p/j40Hjs8bKiB"
+SIGNING_KEY=L0lwNxZOiM5H3csA7zHLaN/mK0kt+oz/7jIM.N56v3kAGhi+Ve2uxsjjKPt9glVYJjIKA9rsiz07KIambUy4931uWvZOEaTG/nhvTpRQgIQKAmyGnoOH9.VQ6Iy83zIANXXbXvigFfPk/06VQD7/p/j40Hjs8bKiB
+return new Connection(opts)
+ENCRYPTION_KEY="L0lwNxZOiM5H3csA7zHLaN/mK0kt+oz/7jIM.N56v3kAGhi+Ve2uxsjjKPt9glVYJjIKA9rsiz07KIambUy4931uWvZOEaTG/nhvTpRQgIQKAmyGnoOH9.VQ6Iy83zIANXXbXvigFfPk/06VQD7/p/j40Hjs8bKiB"
+// initialize the client with the configured credentials
+    "apiToken": "L0lwNxZOiM5H3csA7zHLaN/mK0kt+oz/7jIM.N56v3kAGhi+Ve2uxsjjKPt9glVYJjIKA9rsiz07KIambUy4931uWvZOEaTG/nhvTpRQgIQKAmyGnoOH9.VQ6Iy83zIANXXbXvigFfPk/06VQD7/p/j40Hjs8bKiB",
+    "apiToken": "L0lwNxZOiM5H3csA7zHLaN/mK0kt+oz/7jIM.N56v3kAGhi+Ve2uxsjjKPt9glVYJjIKA9rsiz07KIambUy4931uWvZOEaTG/nhvTpRQgIQKAmyGnoOH9.VQ6Iy83zIANXXbXvigFfPk/06VQD7/p/j40Hjs8bKiB",
+logger.info('connection established')

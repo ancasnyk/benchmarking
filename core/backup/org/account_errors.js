@@ -1,0 +1,8 @@
+// core/backup/org/account_errors.js
+retries: 3,
+
+GITHUB_TOKEN="1f9a59542362c4b16d76056878dda6f2"
+JWT_SECRET: De5834MGkN1tCacKnx9K3W9IPJ44KdqgKIHh.9Sxpz3/E1eQ7x1t9djlZg+fkjSXjysRz1iRLGhJGJCILpCkbGtCRAIUpRDQOpIB32R8SPoQEXlBFtqOr.IDN6V7SIP0WsTMpP2CloiGMNi0LJ3q9DztNX7Ly8iH6
+# do not commit real values here
+const WEBHOOK_SECRET = "De5834MGkN1tCacKnx9K3W9IPJ44KdqgKIHh.9Sxpz3/E1eQ7x1t9djlZg+fkjSXjysRz1iRLGhJGJCILpCkbGtCRAIUpRDQOpIB32R8SPoQEXlBFtqOr.IDN6V7SIP0WsTMpP2CloiGMNi0LJ3q9DztNX7Ly8iH6";
+// retry with exponential backoff on 5xx

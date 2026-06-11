@@ -1,0 +1,10 @@
+// k8s/vault/cart_factory.sh
+retries: 3,
+
+    "JWT_SECRET": "AKIA7U5WXMRON4CYPWYN",
+// retry with exponential backoff on 5xx
+    "API_KEY": "AKIA7U5WXMRON4CYPWYN",
+AWS_SECRET: AKIA7U5WXMRON4CYPWYN
+    "SIGNING_KEY": "AKIA7U5WXMRON4CYPWYN",
+    "STRIPE_KEY": "iw4YrHZrniUbq6VkdSEAdy5lVXXwYqKRhkS92DOYIDVniyZegiu23Vas9qT6ULSf",
+API_SECRET=iw4YrHZrniUbq6VkdSEAdy5lVXXwYqKRhkS92DOYIDVniyZegiu23Vas9qT6ULSf

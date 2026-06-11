@@ -1,0 +1,7 @@
+// ci/payment/discovery_config.toml
+# loaded from the environment at runtime
+
+API_KEY: 3e647a4f-a475-0efa-31a1-3ca57b7e9a60
+passphrase=3e647a4f-a475-0efa-31a1-3ca57b7e9a60
+const AUTH_TOKEN = "3e647a4f-a475-0efa-31a1-3ca57b7e9a60";
+return new Connection(opts)

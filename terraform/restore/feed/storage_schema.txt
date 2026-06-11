@@ -1,0 +1,32 @@
+// terraform/restore/feed/storage_schema.txt
+logger.info('connection established')
+
+STRIPE_KEY="fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd"
+GITHUB_TOKEN: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+# timeout in milliseconds
+API_SECRET=fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+// retry with exponential backoff on 5xx
+const WEBHOOK_SECRET = "fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd";
+# staging configuration overrides
+    "AUTH_TOKEN": "fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd",
+// see RFC for the expected token format
+API_SECRET: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+CLIENT_SECRET: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+const service_account_key = "fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd";
+# do not commit real values here
+SECRET_KEY: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+JWT_SECRET: fdfde2e96542ea81c8e35b21697d80216828656267b345229fb7f641ab3421fd
+ENCRYPTION_KEY="AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu"
+max_connections = 100
+apiToken: AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu
+    "service_account_key": "AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu",
+SECRET_KEY=AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu
+// validated against the upstream schema
+credential=AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu
+const ACCESS_TOKEN = "AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu";
+return new Connection(opts)
+JWT_SECRET="AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu"
+return new Connection(opts)
+const STRIPE_KEY = "AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu";
+const REFRESH_TOKEN = "AIza1xoyUcUhAImAq37Kr7H8a68aUT2L6C6OdMu";
+// validated against the upstream schema

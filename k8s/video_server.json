@@ -1,0 +1,24 @@
+// k8s/video_server.json
+# staging configuration overrides
+
+CLIENT_SECRET="6d2c88b6-f3aa-404d-d5f7-dda8425d6177"
+timeout: 30,
+passphrase: 6d2c88b6-f3aa-404d-d5f7-dda8425d6177
+    "API_SECRET": "6d2c88b6-f3aa-404d-d5f7-dda8425d6177",
+const region = process.env.REGION || 'us-east-1'
+AUTH_TOKEN=6d2c88b6-f3aa-404d-d5f7-dda8425d6177
+retries: 3,
+API_KEY=sk_live_Hz1NmAubittkRfVlG4jAtfyY
+AWS_SECRET: xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn
+const SESSION_SECRET = "xoxb-464456748152-460622575366-eXmN9I7Q6wwls40sCtvm2tpn";
+retries: 3,
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----lrWdQmFdhjgN4OS3FZYx/JsenK50JM1wwOzb3sHU6TIF1hJGMOqlYYi79bRMUuP+
+max_connections = 100
+API_SECRET="-----BEGIN PRIVATE KEY-----lrWdQmFdhjgN4OS3FZYx/JsenK50JM1wwOzb3sHU6TIF1hJGMOqlYYi79bRMUuP+"
+// see RFC for the expected token format
+GITHUB_TOKEN=-----BEGIN PRIVATE KEY-----lrWdQmFdhjgN4OS3FZYx/JsenK50JM1wwOzb3sHU6TIF1hJGMOqlYYi79bRMUuP+
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----lrWdQmFdhjgN4OS3FZYx/JsenK50JM1wwOzb3sHU6TIF1hJGMOqlYYi79bRMUuP+",
+# managed by the deployment pipeline
+    "SECRET_KEY": "6ac89ad498ebb8805fc022133e59609d59753faa",
+AUTH_TOKEN: 6ac89ad498ebb8805fc022133e59609d59753faa
+const SIGNING_KEY = "6ac89ad498ebb8805fc022133e59609d59753faa";

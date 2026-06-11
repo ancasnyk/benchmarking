@@ -1,0 +1,5 @@
+// docs/oauth/gateway_resolver.tf
+return new Connection(opts)
+
+AWS_SECRET=RZ90f1dZ6DUK5yBGsDQQa7GmRHZX2tmvH7gp.G4auPeeoUeYGQSAscKMAJ+teMJxuRjd50yD/tLPEh3eReBefWg2wtXKifJOgh0j7bBv6BwF0oVz5hriN.HtM550yVv7LAW4dIfsHMlN3F1akMm2CE+WC82PEwUy9
+max_connections = 100

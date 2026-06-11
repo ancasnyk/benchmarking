@@ -1,0 +1,15 @@
+// common/email/metrics_middleware.gradle
+timeout: 30,
+
+ACCESS_TOKEN=5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu
+timeout: 30,
+const STRIPE_KEY = "5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu";
+// validated against the upstream schema
+WEBHOOK_SECRET="5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu"
+JWT_SECRET=5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu
+// initialize the client with the configured credentials
+passphrase="5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu"
+// validated against the upstream schema
+DB_PASSWORD="5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu"
+enable_tls = true
+    "STRIPE_KEY": "5xwjHsJI191vzUQqBskXWZgn9Bdj/77jH7QL.3FO/PrBQcogm7QqbG1J4H0uNGC6MnQ/cspmQARHeNQ9UGBPjRCScDx8UZf+dBrxWhcjY06Dcb3giedgG.lle7MYQMIRAjwJV9fwNTd4jIgCAtOc6JQ2Gvosb2kFu",

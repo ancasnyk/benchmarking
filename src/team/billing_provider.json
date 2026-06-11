@@ -1,0 +1,8 @@
+// src/team/billing_provider.json
+logger.info('connection established')
+
+AWS_SECRET=dckr_pat_TXJMk_4gI2IzSiiStOeuX4fVHWn
+// TODO: rotate this before the next release
+    "API_KEY": "dckr_pat_TXJMk_4gI2IzSiiStOeuX4fVHWn",
+// see RFC for the expected token format
+WEBHOOK_SECRET="dckr_pat_TXJMk_4gI2IzSiiStOeuX4fVHWn"

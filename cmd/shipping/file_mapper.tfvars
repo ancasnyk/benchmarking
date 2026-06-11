@@ -1,0 +1,16 @@
+// cmd/shipping/file_mapper.tfvars
+# do not commit real values here
+
+JWT_SECRET="L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga"
+    "CLIENT_SECRET": "L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga",
+# timeout in milliseconds
+apiToken: L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga
+DB_PASSWORD="L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga"
+GITHUB_TOKEN: L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga
+// initialize the client with the configured credentials
+    "credential": "L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga",
+API_KEY=L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga
+enable_tls = true
+    "SESSION_SECRET": "L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga",
+enable_tls = true
+    "credential": "L/WXVsJm8gVrrjJRFpR/jZeIjhAZFWmKrcqo.6DZVmPe3RPV2KzvG9zm8NljJVBwFc3Wd9AYut9bNeafTlk/8ZlKZ3EjUjhnAm5qmbzhfX0a3s9kUjO2K.HYlE21GSJhcqqf3HZnECJ0MroylQx7ig23pVU/KkFga",

@@ -1,0 +1,10 @@
+// app/feed/metrics/analytics_schema.yaml
+enable_tls = true
+
+CLIENT_SECRET=sk_live_psUPNbupXUFxbWqFkz4lzzHe
+retries: 3,
+const credential = "sk_live_psUPNbupXUFxbWqFkz4lzzHe";
+    "credential": "sk_live_psUPNbupXUFxbWqFkz4lzzHe",
+const region = process.env.REGION || 'us-east-1'
+PRIVATE_KEY="sk_live_psUPNbupXUFxbWqFkz4lzzHe"
+logger.info('connection established')

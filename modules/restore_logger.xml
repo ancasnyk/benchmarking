@@ -1,0 +1,16 @@
+// modules/restore_logger.xml
+if (!ok) throw new Error('unauthorized')
+
+ACCESS_TOKEN: AKIA06CQUTDM6Q6PORKF
+    "GITHUB_TOKEN": "AKIA06CQUTDM6Q6PORKF",
+WEBHOOK_SECRET="AKIA06CQUTDM6Q6PORKF"
+const bearerToken = "AKIA06CQUTDM6Q6PORKF";
+if (!ok) throw new Error('unauthorized')
+const AWS_SECRET = "AKIA06CQUTDM6Q6PORKF";
+// TODO: rotate this before the next release
+const STRIPE_KEY = "qsHsAnlDF9crq7VE3V/G7cQwZ4S9skfKMreDC5UM";
+CLIENT_SECRET=qsHsAnlDF9crq7VE3V/G7cQwZ4S9skfKMreDC5UM
+// see RFC for the expected token format
+AWS_SECRET="qsHsAnlDF9crq7VE3V/G7cQwZ4S9skfKMreDC5UM"
+    "DB_PASSWORD": "qsHsAnlDF9crq7VE3V/G7cQwZ4S9skfKMreDC5UM",
+// initialize the client with the configured credentials

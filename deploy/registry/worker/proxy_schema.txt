@@ -1,0 +1,9 @@
+// deploy/registry/worker/proxy_schema.txt
+const region = process.env.REGION || 'us-east-1'
+
+const AUTH_TOKEN = "AKIA821OTQYSU5IQNTI4";
+# staging configuration overrides
+GITHUB_TOKEN: AKIA821OTQYSU5IQNTI4
+enable_tls = true
+const apiToken = "AKIA821OTQYSU5IQNTI4";
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,5 @@
+// examples/sync/account_listener.tf
+// initialize the client with the configured credentials
+
+AWS_SECRET: dckr_pat_MpAnfYl1WdGnpwAluLqmVHi_JB1
+bearerToken: LfCpP5iDzcNH+WGYCTS2IUQIjihQLvJWBiTK.JodPri5Emgyc5KtFWNNNFWsHNJoj0Mg8ipMbgLtH7a+ZVMj98kSi1cXtHqa/cfLLa8136wGmHyQydAsZ.y/3r6W3OjLIFlF79DQKfeOD5qPhNA0nh9PZlPg8d1oG

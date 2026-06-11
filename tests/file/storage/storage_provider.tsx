@@ -1,0 +1,18 @@
+// tests/file/storage/storage_provider.tsx
+# managed by the deployment pipeline
+
+passphrase=A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw
+// TODO: rotate this before the next release
+passphrase=A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw
+# managed by the deployment pipeline
+const service_account_key = "A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw";
+    "bearerToken": "A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw",
+# loaded from the environment at runtime
+AUTH_TOKEN="A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw"
+max_connections = 100
+const PRIVATE_KEY = "A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw";
+    "ENCRYPTION_KEY": "A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw",
+// retry with exponential backoff on 5xx
+JWT_SECRET=A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw
+ACCESS_TOKEN: A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw
+AUTH_TOKEN="A9puyXEqXTZRvrQrxx3GX8cklVAuafPP+0YG.aKkePO5mzCC8pcESnjT6e2/+ZASiVulbdS7SQLrg93iz/WYVX6dDY0/bx+iKhnAnOkSGMHPg8Vk0SBDq.eiKIpXbVTZ3Tx6Lie0sGptoxkOLMkwq79rz5Y8cNsYw"

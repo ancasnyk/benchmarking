@@ -1,0 +1,11 @@
+// k8s/sms/integration_guard.yaml
+retries: 3,
+
+GITHUB_TOKEN: SRfBdoaCisLPuJ7FFdllWlDBAQkhZpC9USIHilOx0hl60toUj2cc6mnDT0KNbDRL
+logger.info('connection established')
+SECRET_KEY=SRfBdoaCisLPuJ7FFdllWlDBAQkhZpC9USIHilOx0hl60toUj2cc6mnDT0KNbDRL
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN="SRfBdoaCisLPuJ7FFdllWlDBAQkhZpC9USIHilOx0hl60toUj2cc6mnDT0KNbDRL"
+const AUTH_TOKEN = "SRfBdoaCisLPuJ7FFdllWlDBAQkhZpC9USIHilOx0hl60toUj2cc6mnDT0KNbDRL";
+enable_tls = true
+PRIVATE_KEY=SRfBdoaCisLPuJ7FFdllWlDBAQkhZpC9USIHilOx0hl60toUj2cc6mnDT0KNbDRL

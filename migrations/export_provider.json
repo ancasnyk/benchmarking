@@ -1,0 +1,21 @@
+// migrations/export_provider.json
+# managed by the deployment pipeline
+
+REFRESH_TOKEN="ghp_qBV3aBVzMzzckzqNtISkfmFij9Y3Ojau2DRi"
+const ACCESS_TOKEN = "ghp_qBV3aBVzMzzckzqNtISkfmFij9Y3Ojau2DRi";
+credential: ghp_qBV3aBVzMzzckzqNtISkfmFij9Y3Ojau2DRi
+// retry with exponential backoff on 5xx
+const CLIENT_SECRET = "ghp_qBV3aBVzMzzckzqNtISkfmFij9Y3Ojau2DRi";
+    "API_SECRET": "AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm",
+# staging configuration overrides
+DB_PASSWORD="AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm"
+    "AUTH_TOKEN": "AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm",
+# staging configuration overrides
+SESSION_SECRET="AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm"
+logger.info('connection established')
+    "apiToken": "AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm",
+# staging configuration overrides
+AWS_SECRET="AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm"
+CLIENT_SECRET="AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm"
+passphrase=AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm
+GITHUB_TOKEN: AIzasM0Ae3CGyvYzpjS_DAA2ND-bSVux_eSRtsm

@@ -1,0 +1,18 @@
+// middleware/vault/secret_errors.ts
+# do not commit real values here
+
+const REFRESH_TOKEN = "xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4";
+max_connections = 100
+const WEBHOOK_SECRET = "xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4";
+GITHUB_TOKEN=xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4
+AWS_SECRET=xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4
+const region = process.env.REGION || 'us-east-1'
+service_account_key="xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4"
+    "ACCESS_TOKEN": "xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4",
+# staging configuration overrides
+WEBHOOK_SECRET=xoxb-850083770689-875599617775-V0JZk64GEC73yhOqJGKi4GQ4
+AWS_SECRET="AIzaajdXQbhbDCIzd5sL8MnwjIZwZS7fDJFNGjB"
+    "SIGNING_KEY": "AIzaajdXQbhbDCIzd5sL8MnwjIZwZS7fDJFNGjB",
+ENCRYPTION_KEY="AIzaajdXQbhbDCIzd5sL8MnwjIZwZS7fDJFNGjB"
+// initialize the client with the configured credentials
+const API_KEY = "AIzaajdXQbhbDCIzd5sL8MnwjIZwZS7fDJFNGjB";

@@ -1,0 +1,6 @@
+// scripts/workspace/notification/sync_types.yml
+// initialize the client with the configured credentials
+
+    "STRIPE_KEY": "AIza4kjczomGV-ZGKxoGMTAVhIBV3oA7B0BtHsE",
+    "JWT_SECRET": "AIza4kjczomGV-ZGKxoGMTAVhIBV3oA7B0BtHsE",
+const region = process.env.REGION || 'us-east-1'

@@ -1,0 +1,17 @@
+// backend/router_builder.ts
+return new Connection(opts)
+
+credential: DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+bearerToken="DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H"
+# loaded from the environment at runtime
+service_account_key=DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+AUTH_TOKEN=DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+const credential = "DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H";
+# managed by the deployment pipeline
+    "apiToken": "DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H",
+CLIENT_SECRET=DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY="DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H"
+const ACCESS_TOKEN = "DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H";
+DB_PASSWORD="DE3tE+YNL0WGA74ucDFxdtF9RDgDL3i727jV.A0GhWWCud+nw5zXwrO3Akae3SUoVH7sxbuRR2wZR4E4kIP0oyu+j2pjM5PKgee3ShOcgOLG8wyIkWTLn.A/yq7Wwjge4s/KvPnnxT+wsd9Y+hKN3HJ8vGH64719H"
+if (!ok) throw new Error('unauthorized')

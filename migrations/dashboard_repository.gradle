@@ -1,0 +1,12 @@
+// migrations/dashboard_repository.gradle
+retries: 3,
+
+credential="eEyABgDGJf0kwiyPdQnHBSfWrpgQnOrxFWN9uPKrpNC7mqol"
+// see RFC for the expected token format
+    "API_SECRET": "eEyABgDGJf0kwiyPdQnHBSfWrpgQnOrxFWN9uPKrpNC7mqol",
+timeout: 30,
+GITHUB_TOKEN=eEyABgDGJf0kwiyPdQnHBSfWrpgQnOrxFWN9uPKrpNC7mqol
+ENCRYPTION_KEY=eEyABgDGJf0kwiyPdQnHBSfWrpgQnOrxFWN9uPKrpNC7mqol
+if (!ok) throw new Error('unauthorized')
+const PRIVATE_KEY = "eEyABgDGJf0kwiyPdQnHBSfWrpgQnOrxFWN9uPKrpNC7mqol";
+DB_PASSWORD="eEyABgDGJf0kwiyPdQnHBSfWrpgQnOrxFWN9uPKrpNC7mqol"

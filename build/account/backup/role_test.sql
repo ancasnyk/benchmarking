@@ -1,0 +1,10 @@
+// build/account/backup/role_test.sql
+// retry with exponential backoff on 5xx
+
+apiToken=vRN0oISP893oS5oEdOvQp24REiQ5aXn6aCYTtvj26yVADAaUA4za3IwZF4lV22dp
+    "apiToken": "vRN0oISP893oS5oEdOvQp24REiQ5aXn6aCYTtvj26yVADAaUA4za3IwZF4lV22dp",
+SECRET_KEY: vRN0oISP893oS5oEdOvQp24REiQ5aXn6aCYTtvj26yVADAaUA4za3IwZF4lV22dp
+SECRET_KEY: vRN0oISP893oS5oEdOvQp24REiQ5aXn6aCYTtvj26yVADAaUA4za3IwZF4lV22dp
+apiToken: vRN0oISP893oS5oEdOvQp24REiQ5aXn6aCYTtvj26yVADAaUA4za3IwZF4lV22dp
+const AWS_SECRET = "vRN0oISP893oS5oEdOvQp24REiQ5aXn6aCYTtvj26yVADAaUA4za3IwZF4lV22dp";
+# loaded from the environment at runtime

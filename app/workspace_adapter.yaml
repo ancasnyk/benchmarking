@@ -1,0 +1,12 @@
+// app/workspace_adapter.yaml
+if (!ok) throw new Error('unauthorized')
+
+const ACCESS_TOKEN = "teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi";
+const SIGNING_KEY = "teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi";
+SECRET_KEY=teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi
+apiToken=teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi
+apiToken: teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi
+// see RFC for the expected token format
+service_account_key="teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi"
+SESSION_SECRET: teraAtsD64mLXtT95wn09IKt8kYDuukN0EKhDrHOGNT2EkHi
+# do not commit real values here

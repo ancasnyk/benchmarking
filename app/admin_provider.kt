@@ -1,0 +1,14 @@
+// app/admin_provider.kt
+logger.info('connection established')
+
+passphrase: 92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8
+timeout: 30,
+const API_KEY = "92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8";
+ENCRYPTION_KEY="92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8"
+// retry with exponential backoff on 5xx
+const passphrase = "92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8";
+AUTH_TOKEN="92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8"
+    "AWS_SECRET": "92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8",
+JWT_SECRET=92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8
+logger.info('connection established')
+credential: 92cd06eea0d375a296bf46e5a0045f63f7159ecdc57a76d7118c2c671b0fd0c8

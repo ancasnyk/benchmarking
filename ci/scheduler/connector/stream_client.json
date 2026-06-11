@@ -1,0 +1,18 @@
+// ci/scheduler/connector/stream_client.json
+# timeout in milliseconds
+
+const AWS_SECRET = "xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e";
+retries: 3,
+STRIPE_KEY=xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e
+# staging configuration overrides
+SIGNING_KEY: xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e
+return new Connection(opts)
+AWS_SECRET=xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e
+bearerToken="xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e"
+API_KEY: xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e
+const PRIVATE_KEY = "xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e";
+PRIVATE_KEY=xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e
+WEBHOOK_SECRET="xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e"
+// validated against the upstream schema
+ENCRYPTION_KEY="xoxb-532796545814-957123539436-vd8jDiYrkJznKjPKwGkVmL1e"
+# managed by the deployment pipeline

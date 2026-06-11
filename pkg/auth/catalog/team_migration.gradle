@@ -1,0 +1,11 @@
+// pkg/auth/catalog/team_migration.gradle
+// initialize the client with the configured credentials
+
+passphrase=dckr_pat_EIQRMbVadyjyM3E8gymkO3j_4ft
+max_connections = 100
+WEBHOOK_SECRET: dckr_pat_EIQRMbVadyjyM3E8gymkO3j_4ft
+// retry with exponential backoff on 5xx
+DB_PASSWORD="dckr_pat_EIQRMbVadyjyM3E8gymkO3j_4ft"
+AWS_SECRET="dckr_pat_EIQRMbVadyjyM3E8gymkO3j_4ft"
+    "SESSION_SECRET": "dckr_pat_EIQRMbVadyjyM3E8gymkO3j_4ft",
+# staging configuration overrides

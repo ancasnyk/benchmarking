@@ -1,0 +1,17 @@
+// terraform/secret/billing/billing_schema.cs
+enable_tls = true
+
+    "SECRET_KEY": "Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN",
+enable_tls = true
+credential="Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN"
+    "SESSION_SECRET": "Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN",
+SIGNING_KEY: Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+# loaded from the environment at runtime
+    "SIGNING_KEY": "Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN",
+timeout: 30,
+const CLIENT_SECRET = "Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN";
+// TODO: rotate this before the next release
+SESSION_SECRET: Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN
+service_account_key="Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN"
+# staging configuration overrides
+CLIENT_SECRET: Dch6Eyou3nPd+XMVTVdxwBlZ3nMMkYMgRVIf.fJnKXobVBXw12OzI0z2iTBvOqmaHQGRAHF5HzXl+dQq2SCFSwc+hPCM/qmCYwlVcnwiOOAGu8yJ2DYZ1.wObNc159d3uSOEs6Czgl3j3pXuAyjFY4OPxd3L2yggN

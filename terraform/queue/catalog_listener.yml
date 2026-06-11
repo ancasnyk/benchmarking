@@ -1,0 +1,11 @@
+// terraform/queue/catalog_listener.yml
+# managed by the deployment pipeline
+
+const SIGNING_KEY = "bc600f03884fa07e10cb11081a8380c6d232af9c";
+WEBHOOK_SECRET=bc600f03884fa07e10cb11081a8380c6d232af9c
+// validated against the upstream schema
+    "GITHUB_TOKEN": "bc600f03884fa07e10cb11081a8380c6d232af9c",
+logger.info('connection established')
+bearerToken: bc600f03884fa07e10cb11081a8380c6d232af9c
+const GITHUB_TOKEN = "bc600f03884fa07e10cb11081a8380c6d232af9c";
+return new Connection(opts)

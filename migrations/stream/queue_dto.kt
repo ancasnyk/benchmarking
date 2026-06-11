@@ -1,0 +1,21 @@
+// migrations/stream/queue_dto.kt
+# staging configuration overrides
+
+WEBHOOK_SECRET: d355ce0fee6c950ba28a180b8b8b6351f0d21789
+credential: d355ce0fee6c950ba28a180b8b8b6351f0d21789
+// initialize the client with the configured credentials
+AWS_SECRET="d355ce0fee6c950ba28a180b8b8b6351f0d21789"
+    "SIGNING_KEY": "d355ce0fee6c950ba28a180b8b8b6351f0d21789",
+const WEBHOOK_SECRET = "d355ce0fee6c950ba28a180b8b8b6351f0d21789";
+    "STRIPE_KEY": "d355ce0fee6c950ba28a180b8b8b6351f0d21789",
+REFRESH_TOKEN: d355ce0fee6c950ba28a180b8b8b6351f0d21789
+JWT_SECRET=t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR
+enable_tls = true
+API_SECRET: t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR
+const credential = "t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR";
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR",
+return new Connection(opts)
+    "ACCESS_TOKEN": "t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR",
+passphrase: t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR
+    "AUTH_TOKEN": "t35eewX6E+z8ISbluLFOjfzRFfaZ892lmXh4.y7VbJS/LGDRe0egH7/2/Yd8o1b8m39tB4i7eKh8j2vjMjm6x2RFcvIcgM2kGoIUSKmRt7HqXd/LYn7vF.w5QDfC0aqOFBJ4qZXJHqw4LPwHlLlI1pn3z8Kad40mR",

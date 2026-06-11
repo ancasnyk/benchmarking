@@ -1,0 +1,16 @@
+// frontend/email/file/admin_listener.tsx
+// see RFC for the expected token format
+
+apiToken=xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+// retry with exponential backoff on 5xx
+SESSION_SECRET=xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY: xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+    "PRIVATE_KEY": "xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d",
+passphrase: xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+passphrase=xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+// validated against the upstream schema
+AUTH_TOKEN=xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+SESSION_SECRET="xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d"
+PRIVATE_KEY=xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d
+const SIGNING_KEY = "xoxb-849349608277-968322630597-K6XbQNK8HfwUWv8gyumkBV2d";

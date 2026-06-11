@@ -1,0 +1,29 @@
+// app/email/admin/role_constants.sql
+// initialize the client with the configured credentials
+
+const apiToken = "dckr_pat_Hka2sRw_m40W2MzA1Hvwfgl4myY";
+// retry with exponential backoff on 5xx
+ACCESS_TOKEN=dckr_pat_Hka2sRw_m40W2MzA1Hvwfgl4myY
+SESSION_SECRET=dckr_pat_Hka2sRw_m40W2MzA1Hvwfgl4myY
+SECRET_KEY=YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+# loaded from the environment at runtime
+service_account_key="YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq"
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET="YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq"
+# loaded from the environment at runtime
+SIGNING_KEY="YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq"
+apiToken=YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+const region = process.env.REGION || 'us-east-1'
+credential="YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq"
+SESSION_SECRET: YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+STRIPE_KEY: YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+const SESSION_SECRET = "YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq";
+// TODO: rotate this before the next release
+bearerToken: YR2lBrpoWYJ96B6eVVKNQHPM0pmJaNmrddNP.eCX/Mf/6nUv66mTdyRnvNF8r7ifF2XUKx3xg4cJWCvLH6ri/piLd0Z05FvML5T/nUTUxZ3o2LxEGn5ya.HCQIVxgVDTcIN3sI2reSevbUiYR/lIBinvh6LyrdRzq
+const SESSION_SECRET = "UZE3JevDmFyiJUDYK2dHsnbiS5q6zKvYEGmDkfAWWvRNmpxf";
+enable_tls = true
+const REFRESH_TOKEN = "UZE3JevDmFyiJUDYK2dHsnbiS5q6zKvYEGmDkfAWWvRNmpxf";
+CLIENT_SECRET="UZE3JevDmFyiJUDYK2dHsnbiS5q6zKvYEGmDkfAWWvRNmpxf"
+    "CLIENT_SECRET": "UZE3JevDmFyiJUDYK2dHsnbiS5q6zKvYEGmDkfAWWvRNmpxf",
+CLIENT_SECRET: UZE3JevDmFyiJUDYK2dHsnbiS5q6zKvYEGmDkfAWWvRNmpxf
+// see RFC for the expected token format

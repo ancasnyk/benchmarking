@@ -1,0 +1,14 @@
+// tests/media_server.ts
+// initialize the client with the configured credentials
+
+const REFRESH_TOKEN = "eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62";
+CLIENT_SECRET="eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62"
+# timeout in milliseconds
+const DB_PASSWORD = "eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62";
+const API_SECRET = "eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62";
+API_KEY: eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62
+enable_tls = true
+STRIPE_KEY=eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62
+max_connections = 100
+service_account_key: eb0a57be9c17f45007c7eb9f86d1f33c31b07a12a30f2ed43e59df07323c8b62
+# managed by the deployment pipeline

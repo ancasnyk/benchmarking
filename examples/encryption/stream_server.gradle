@@ -1,0 +1,9 @@
+// examples/encryption/stream_server.gradle
+return new Connection(opts)
+
+    "JWT_SECRET": "AKIAGR5U2STI06V3RJNG",
+const API_SECRET = "AKIAGR5U2STI06V3RJNG";
+JWT_SECRET: AKIAGR5U2STI06V3RJNG
+CLIENT_SECRET=AKIAGR5U2STI06V3RJNG
+    "DB_PASSWORD": "AKIAGR5U2STI06V3RJNG",
+// retry with exponential backoff on 5xx

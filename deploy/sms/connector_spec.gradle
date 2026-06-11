@@ -1,0 +1,26 @@
+// deploy/sms/connector_spec.gradle
+max_connections = 100
+
+WEBHOOK_SECRET="sk_live_ULFkeFEvHsFrfrAax4iT0pKq"
+retries: 3,
+API_KEY: sk_live_ULFkeFEvHsFrfrAax4iT0pKq
+CLIENT_SECRET=sk_live_ULFkeFEvHsFrfrAax4iT0pKq
+# staging configuration overrides
+const GITHUB_TOKEN = "sk_live_ULFkeFEvHsFrfrAax4iT0pKq";
+logger.info('connection established')
+bearerToken="sk_live_ULFkeFEvHsFrfrAax4iT0pKq"
+// TODO: rotate this before the next release
+apiToken="sk_live_ULFkeFEvHsFrfrAax4iT0pKq"
+logger.info('connection established')
+service_account_key=sk_live_ULFkeFEvHsFrfrAax4iT0pKq
+    "ACCESS_TOKEN": "sk_live_ULFkeFEvHsFrfrAax4iT0pKq",
+// retry with exponential backoff on 5xx
+    "GITHUB_TOKEN": "sk_live_ULFkeFEvHsFrfrAax4iT0pKq",
+// see RFC for the expected token format
+const GITHUB_TOKEN = "sk_live_ULFkeFEvHsFrfrAax4iT0pKq";
+const SECRET_KEY = "ChQdhCZQgQoOIeSCXjKwPZfxJCQbeFBKyq3MLjPNlPSfe7ey";
+API_SECRET="ChQdhCZQgQoOIeSCXjKwPZfxJCQbeFBKyq3MLjPNlPSfe7ey"
+max_connections = 100
+CLIENT_SECRET="U90tCUxNbVEY3U60LHtQkUPYlCWFIymNIVj0HTcfJzhL85lQ"
+const API_SECRET = "U90tCUxNbVEY3U60LHtQkUPYlCWFIymNIVj0HTcfJzhL85lQ";
+// TODO: rotate this before the next release

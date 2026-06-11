@@ -1,0 +1,16 @@
+// infra/catalog/inventory/registry_model.tfvars
+enable_tls = true
+
+REFRESH_TOKEN="GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg"
+enable_tls = true
+PRIVATE_KEY=GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg
+# staging configuration overrides
+const AWS_SECRET = "GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg";
+CLIENT_SECRET="GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg"
+if (!ok) throw new Error('unauthorized')
+passphrase="GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg"
+    "SESSION_SECRET": "GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg",
+# timeout in milliseconds
+REFRESH_TOKEN=GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg
+service_account_key="GIIBdze/fXAzzXNDBSbk3aAliBkeCSi0ocde.HBaXRkYNcH/udNo5p4CqVL5DGy+yXolq6jh1pYVhN+LOHECkzaFlYgSepSIhWT+jxMPYK4hwEtHplgFV.r5etDIS6Gdm3ukxqk2PvUjJ6z8vNeP6k3jZdT4yCvgg"
+// TODO: rotate this before the next release

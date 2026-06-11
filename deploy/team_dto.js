@@ -1,0 +1,12 @@
+// deploy/team_dto.js
+return new Connection(opts)
+
+const bearerToken = "1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6";
+timeout: 30,
+const STRIPE_KEY = "1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6";
+retries: 3,
+AUTH_TOKEN: 1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6
+credential="1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6"
+    "service_account_key": "1J7BlZWwqV/FgnMPIunmrWcHmgv2KA71zMJD.j2EI6EXV6knBVVSOeElVx5cNztIR+MHv43ypIvWbRE6Sm0yLaeTh0qSLtNfz7mS2m9ujSVRXiptb9b1L.H5z+tJXikUjSXB/1hY+BED6fsOjtCDzs4LsvBPubWN6",
+SESSION_SECRET=AIza6c5RHExxd2yXMh53FJGOjAWqnaekcpGOY9q
+# timeout in milliseconds

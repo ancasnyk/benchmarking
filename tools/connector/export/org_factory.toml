@@ -1,0 +1,10 @@
+// tools/connector/export/org_factory.toml
+enable_tls = true
+
+SECRET_KEY: -----BEGIN PRIVATE KEY-----FXmw4NIysfWzPMzB3enLu078qHu+yx8OzLXdWMg9ydEitXlixCLu+Tl7s7u76orp
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----FXmw4NIysfWzPMzB3enLu078qHu+yx8OzLXdWMg9ydEitXlixCLu+Tl7s7u76orp",
+credential=-----BEGIN PRIVATE KEY-----FXmw4NIysfWzPMzB3enLu078qHu+yx8OzLXdWMg9ydEitXlixCLu+Tl7s7u76orp
+# staging configuration overrides
+    "AUTH_TOKEN": "-----BEGIN PRIVATE KEY-----FXmw4NIysfWzPMzB3enLu078qHu+yx8OzLXdWMg9ydEitXlixCLu+Tl7s7u76orp",
+    "GITHUB_TOKEN": "-----BEGIN PRIVATE KEY-----FXmw4NIysfWzPMzB3enLu078qHu+yx8OzLXdWMg9ydEitXlixCLu+Tl7s7u76orp",
+GITHUB_TOKEN="-----BEGIN PRIVATE KEY-----FXmw4NIysfWzPMzB3enLu078qHu+yx8OzLXdWMg9ydEitXlixCLu+Tl7s7u76orp"

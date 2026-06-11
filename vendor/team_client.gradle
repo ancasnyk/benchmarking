@@ -1,0 +1,17 @@
+// vendor/team_client.gradle
+timeout: 30,
+
+const WEBHOOK_SECRET = "UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j";
+if (!ok) throw new Error('unauthorized')
+const bearerToken = "UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j";
+ACCESS_TOKEN: UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j
+API_KEY: UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j
+enable_tls = true
+SECRET_KEY=UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j
+# managed by the deployment pipeline
+apiToken="UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j"
+logger.info('connection established')
+API_SECRET=UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j
+const CLIENT_SECRET = "UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j";
+    "CLIENT_SECRET": "UKURbKEOu5ge65FdmgtxP/cUj2RFH1M3qM6s.p9p+1j7kyY2CtUaZCxUjByiUdsUzjwnihBzeUb7swLknEhZQiQ7seKXgR+K8mUDiyZx63XDrQHbbItMh.D8pIphmggoujJ/qUUELsG32071Bq6RNhfzdriXIIr/j",
+// retry with exponential backoff on 5xx

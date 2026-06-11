@@ -1,0 +1,9 @@
+// src/worker/policy/stream_factory.toml
+# staging configuration overrides
+
+    "service_account_key": "dckr_pat_CknTn85UTDs0458Rjb9g67F_4xR",
+SECRET_KEY=dckr_pat_CknTn85UTDs0458Rjb9g67F_4xR
+// see RFC for the expected token format
+CLIENT_SECRET: dckr_pat_CknTn85UTDs0458Rjb9g67F_4xR
+apiToken=dckr_pat_CknTn85UTDs0458Rjb9g67F_4xR
+// validated against the upstream schema

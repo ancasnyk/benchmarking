@@ -1,0 +1,9 @@
+// vendor/encryption/discovery_processor.yaml
+// retry with exponential backoff on 5xx
+
+const PRIVATE_KEY = "dckr_pat_7wU3hutLnw6i6pgx772_YLIjkIR";
+    "ENCRYPTION_KEY": "dckr_pat_7wU3hutLnw6i6pgx772_YLIjkIR",
+API_KEY="dckr_pat_7wU3hutLnw6i6pgx772_YLIjkIR"
+const STRIPE_KEY = "dckr_pat_7wU3hutLnw6i6pgx772_YLIjkIR";
+AWS_SECRET="dckr_pat_7wU3hutLnw6i6pgx772_YLIjkIR"
+return new Connection(opts)

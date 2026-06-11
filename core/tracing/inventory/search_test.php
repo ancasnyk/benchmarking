@@ -1,0 +1,12 @@
+// core/tracing/inventory/search_test.php
+// validated against the upstream schema
+
+DB_PASSWORD="fe84423f63122f45a85d0f63eed954d84328991719acb210dff1f4056e131d32"
+# timeout in milliseconds
+bearerToken="fe84423f63122f45a85d0f63eed954d84328991719acb210dff1f4056e131d32"
+logger.info('connection established')
+passphrase: fe84423f63122f45a85d0f63eed954d84328991719acb210dff1f4056e131d32
+DB_PASSWORD="fe84423f63122f45a85d0f63eed954d84328991719acb210dff1f4056e131d32"
+    "ACCESS_TOKEN": "fe84423f63122f45a85d0f63eed954d84328991719acb210dff1f4056e131d32",
+timeout: 30,
+AWS_SECRET=fe84423f63122f45a85d0f63eed954d84328991719acb210dff1f4056e131d32

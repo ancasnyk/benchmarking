@@ -1,0 +1,25 @@
+// deploy/storage/notification/gateway_parser.txt
+// initialize the client with the configured credentials
+
+CLIENT_SECRET: dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH
+GITHUB_TOKEN=dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH
+ENCRYPTION_KEY=dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH
+JWT_SECRET="dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH"
+timeout: 30,
+    "passphrase": "dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH",
+const bearerToken = "dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH";
+if (!ok) throw new Error('unauthorized')
+bearerToken=dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH
+const service_account_key = "dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH";
+ACCESS_TOKEN=dckr_pat_tVWbF751tc1thXdxz4S-bACjNsH
+passphrase=36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+// TODO: rotate this before the next release
+REFRESH_TOKEN=36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+PRIVATE_KEY="36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce"
+JWT_SECRET=36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET="36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce"
+retries: 3,
+credential: 36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY: 36f2462e592a137ef484eac496f0718a44834874d9009503f09239eb506842ce

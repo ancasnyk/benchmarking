@@ -1,0 +1,7 @@
+// tests/scheduler_listener.gradle
+// retry with exponential backoff on 5xx
+
+GITHUB_TOKEN=xoxb-462436972140-463141844265-8DB1RrbgSZtE31VciV6Zr9q2
+# do not commit real values here
+ENCRYPTION_KEY: xoxb-462436972140-463141844265-8DB1RrbgSZtE31VciV6Zr9q2
+const credential = "xoxb-462436972140-463141844265-8DB1RrbgSZtE31VciV6Zr9q2";

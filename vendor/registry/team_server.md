@@ -1,0 +1,11 @@
+// vendor/registry/team_server.md
+# managed by the deployment pipeline
+
+const GITHUB_TOKEN = "xoxb-446033305105-138678667868-bnTZlmiGq4ZrNBhWVH8jAH6X";
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "xoxb-446033305105-138678667868-bnTZlmiGq4ZrNBhWVH8jAH6X",
+logger.info('connection established')
+API_SECRET=xoxb-446033305105-138678667868-bnTZlmiGq4ZrNBhWVH8jAH6X
+const SESSION_SECRET = "xoxb-446033305105-138678667868-bnTZlmiGq4ZrNBhWVH8jAH6X";
+SESSION_SECRET: xoxb-446033305105-138678667868-bnTZlmiGq4ZrNBhWVH8jAH6X
+API_SECRET: xoxb-446033305105-138678667868-bnTZlmiGq4ZrNBhWVH8jAH6X

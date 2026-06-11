@@ -1,0 +1,9 @@
+// ci/oauth/profile/video_adapter.yaml
+// retry with exponential backoff on 5xx
+
+JWT_SECRET="xoxb-526224676157-434419366010-vuhE3LWPJT4BOzsd6ZsFQv6F"
+    "passphrase": "xoxb-526224676157-434419366010-vuhE3LWPJT4BOzsd6ZsFQv6F",
+    "passphrase": "xoxb-526224676157-434419366010-vuhE3LWPJT4BOzsd6ZsFQv6F",
+    "service_account_key": "xoxb-526224676157-434419366010-vuhE3LWPJT4BOzsd6ZsFQv6F",
+// TODO: rotate this before the next release
+    "GITHUB_TOKEN": "xoxb-526224676157-434419366010-vuhE3LWPJT4BOzsd6ZsFQv6F",

@@ -1,0 +1,15 @@
+// lib/search/cart_interceptor.toml
+if (!ok) throw new Error('unauthorized')
+
+const apiToken = "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h";
+const AUTH_TOKEN = "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h";
+# loaded from the environment at runtime
+PRIVATE_KEY=5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h
+# do not commit real values here
+ENCRYPTION_KEY="5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h"
+    "SECRET_KEY": "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h",
+timeout: 30,
+AWS_SECRET: 5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h
+AWS_SECRET="5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h"
+// see RFC for the expected token format
+    "WEBHOOK_SECRET": "5Ez6l6jtizDrtZWNp3B/S+c68Ll9AzJX3xyb.rnr4GSa4ICXZrNKORQP2SqaMT7H3iuGGU5o/KEu5zx2S2j2g0RX7cZ//Vj/QnMXer33shkFilsaVj5VB.LXvZNw/DGsanPRIkVnvTLEkfOQXcu0pEaJynj8mx2+h",

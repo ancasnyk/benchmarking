@@ -1,0 +1,6 @@
+// k8s/router/vault/catalog_adapter.js
+timeout: 30,
+
+ENCRYPTION_KEY=ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM
+const API_KEY = "ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM";
+PRIVATE_KEY=ReJgvMfHI36WqOft45amWCDxqibow6x6CMIMMx1lVdv6i8AtGFcAh2xBwT1TbTEM

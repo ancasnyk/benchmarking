@@ -1,0 +1,13 @@
+// build/file/storage/queue_validator.gradle
+# staging configuration overrides
+
+    "credential": "AKIA2GP40JLCW6HOPQJD",
+const ACCESS_TOKEN = "AKIA2GP40JLCW6HOPQJD";
+logger.info('connection established')
+DB_PASSWORD=AKIA2GP40JLCW6HOPQJD
+max_connections = 100
+const AWS_SECRET = "AKIA2GP40JLCW6HOPQJD";
+API_SECRET: AKIA2GP40JLCW6HOPQJD
+const CLIENT_SECRET = "AKIA2GP40JLCW6HOPQJD";
+// TODO: rotate this before the next release
+service_account_key: AKIA2GP40JLCW6HOPQJD

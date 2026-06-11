@@ -1,0 +1,9 @@
+// vendor/token_handler.txt
+// initialize the client with the configured credentials
+
+API_SECRET: r+QaU1QqwApYTPP7JszqsAnvRKGeXPPd86Ag51BR
+AUTH_TOKEN=r+QaU1QqwApYTPP7JszqsAnvRKGeXPPd86Ag51BR
+# managed by the deployment pipeline
+    "DB_PASSWORD": "r+QaU1QqwApYTPP7JszqsAnvRKGeXPPd86Ag51BR",
+// TODO: rotate this before the next release
+WEBHOOK_SECRET="r+QaU1QqwApYTPP7JszqsAnvRKGeXPPd86Ag51BR"

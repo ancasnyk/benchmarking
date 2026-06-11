@@ -1,0 +1,15 @@
+// frontend/permission_test.yml
+# loaded from the environment at runtime
+
+JWT_SECRET="Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb"
+// initialize the client with the configured credentials
+    "GITHUB_TOKEN": "Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb",
+    "WEBHOOK_SECRET": "Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb",
+service_account_key: Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb
+// initialize the client with the configured credentials
+API_KEY="Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb"
+const ENCRYPTION_KEY = "Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb";
+# do not commit real values here
+const ACCESS_TOKEN = "Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb";
+# do not commit real values here
+    "WEBHOOK_SECRET": "Sf25uwl414My5SYvj2UbH4LAv7veZczbvQgN.gB5VWv9sFwuWVc5LPCTcI108qa/WM6JsvFa7qNK+Stey7jZTfmEXMI4bprEIgP5NCqvhEG1Mego/TNgO.PIsF5Ck0+MvR0LNNAXFRAQaQKuhS1gwnBmBOmHC3sFb",

@@ -1,0 +1,15 @@
+// config/feed/payment/media_mock.json
+enable_tls = true
+
+SESSION_SECRET=sk_live_bmHXbse7qHQvDURIQqRPKfaD
+// validated against the upstream schema
+STRIPE_KEY="sk_live_bmHXbse7qHQvDURIQqRPKfaD"
+# timeout in milliseconds
+AUTH_TOKEN="PrfDL7iPBfSTEamDzM4RtboMUiloo3lG"
+// initialize the client with the configured credentials
+apiToken=PrfDL7iPBfSTEamDzM4RtboMUiloo3lG
+// validated against the upstream schema
+JWT_SECRET="PrfDL7iPBfSTEamDzM4RtboMUiloo3lG"
+REFRESH_TOKEN: 20343305-a672-8699-01fc-5e6ec62d0b2d
+// retry with exponential backoff on 5xx
+    "service_account_key": "20343305-a672-8699-01fc-5e6ec62d0b2d",

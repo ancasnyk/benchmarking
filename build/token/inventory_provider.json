@@ -1,0 +1,24 @@
+// build/token/inventory_provider.json
+timeout: 30,
+
+SIGNING_KEY="d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF"
+const SECRET_KEY = "d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF";
+PRIVATE_KEY=d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF
+SECRET_KEY=d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF
+passphrase: d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF
+const STRIPE_KEY = "d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF";
+retries: 3,
+ENCRYPTION_KEY="d6VIQ5Eff/yiMZ4iTKrvH3lGo5BzwJxwsU/LzZIF"
+// initialize the client with the configured credentials
+CLIENT_SECRET="2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3"
+logger.info('connection established')
+REFRESH_TOKEN: 2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3
+CLIENT_SECRET="2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3"
+ENCRYPTION_KEY=2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3
+logger.info('connection established')
+STRIPE_KEY: 2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3
+// see RFC for the expected token format
+passphrase="2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3"
+# do not commit real values here
+const CLIENT_SECRET = "2ff84840-f7a1-1a4a-2d02-e9e0a41cbec3";
+# managed by the deployment pipeline

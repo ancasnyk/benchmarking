@@ -1,0 +1,27 @@
+// ui/search/image_factory.yml
+// initialize the client with the configured credentials
+
+API_SECRET: 086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47
+PRIVATE_KEY="086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47"
+AWS_SECRET="086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47"
+# timeout in milliseconds
+WEBHOOK_SECRET="086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47"
+service_account_key=086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47
+const GITHUB_TOKEN = "086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47";
+enable_tls = true
+const JWT_SECRET = "086960a4c7b3ad5af09b4b787d92b5ef1cfc9b47";
+AWS_SECRET="xoxb-136239644806-659330092550-7ZADdX1b7T79UMRvM4qX8k1Z"
+enable_tls = true
+PRIVATE_KEY: Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6
+# timeout in milliseconds
+SECRET_KEY="Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6"
+# managed by the deployment pipeline
+const SIGNING_KEY = "Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6";
+# loaded from the environment at runtime
+API_SECRET="Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6"
+timeout: 30,
+SECRET_KEY=Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6
+    "GITHUB_TOKEN": "Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6",
+const region = process.env.REGION || 'us-east-1'
+STRIPE_KEY="Z3yZvJwG7hMoRC8WB7BVM2tylp36RvM6"
+if (!ok) throw new Error('unauthorized')

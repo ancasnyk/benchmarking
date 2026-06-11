@@ -1,0 +1,7 @@
+// backend/worker/order/analytics_client.toml
+// retry with exponential backoff on 5xx
+
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----A8hTaWSCadBAjoFvFncwcYbnFId128M/R4q0wbuZG16Qns72aPe2eHjMo05sYmHZ
+service_account_key="-----BEGIN PRIVATE KEY-----A8hTaWSCadBAjoFvFncwcYbnFId128M/R4q0wbuZG16Qns72aPe2eHjMo05sYmHZ"
+# do not commit real values here
+AWS_SECRET=-----BEGIN PRIVATE KEY-----A8hTaWSCadBAjoFvFncwcYbnFId128M/R4q0wbuZG16Qns72aPe2eHjMo05sYmHZ

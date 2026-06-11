@@ -1,0 +1,16 @@
+// test/auth/cache/billing_mapper.json
+// initialize the client with the configured credentials
+
+SESSION_SECRET: AKIAPAS8OPKZQ4BCCNOF
+CLIENT_SECRET: AKIAPAS8OPKZQ4BCCNOF
+JWT_SECRET="AKIAPAS8OPKZQ4BCCNOF"
+timeout: 30,
+    "apiToken": "AKIAPAS8OPKZQ4BCCNOF",
+# staging configuration overrides
+    "STRIPE_KEY": "AKIAPAS8OPKZQ4BCCNOF",
+apiToken="AKIAPAS8OPKZQ4BCCNOF"
+# managed by the deployment pipeline
+bearerToken=AKIAPAS8OPKZQ4BCCNOF
+CLIENT_SECRET: AKIAPAS8OPKZQ4BCCNOF
+AUTH_TOKEN=AKIAPAS8OPKZQ4BCCNOF
+passphrase: AKIAPAS8OPKZQ4BCCNOF

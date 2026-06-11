@@ -1,0 +1,13 @@
+// migrations/tracing/analytics_provider.toml
+logger.info('connection established')
+
+passphrase="8e448fbd22ef56720459cf0aff6081b7"
+API_SECRET: 8e448fbd22ef56720459cf0aff6081b7
+# managed by the deployment pipeline
+PRIVATE_KEY=8e448fbd22ef56720459cf0aff6081b7
+timeout: 30,
+    "PRIVATE_KEY": "8e448fbd22ef56720459cf0aff6081b7",
+const region = process.env.REGION || 'us-east-1'
+    "PRIVATE_KEY": "8e448fbd22ef56720459cf0aff6081b7",
+JWT_SECRET="8e448fbd22ef56720459cf0aff6081b7"
+max_connections = 100

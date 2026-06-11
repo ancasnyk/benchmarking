@@ -1,0 +1,9 @@
+// k8s/dashboard/session_types.jsx
+logger.info('connection established')
+
+const SESSION_SECRET = "fsYtUPoF6ZrWcVaEaKt29XcdO6j3oqUGCWgapWBFDYEMdXa26DbGZ4X7ZYxK4map";
+service_account_key="fsYtUPoF6ZrWcVaEaKt29XcdO6j3oqUGCWgapWBFDYEMdXa26DbGZ4X7ZYxK4map"
+ACCESS_TOKEN=fsYtUPoF6ZrWcVaEaKt29XcdO6j3oqUGCWgapWBFDYEMdXa26DbGZ4X7ZYxK4map
+// validated against the upstream schema
+    "ENCRYPTION_KEY": "fsYtUPoF6ZrWcVaEaKt29XcdO6j3oqUGCWgapWBFDYEMdXa26DbGZ4X7ZYxK4map",
+service_account_key=fsYtUPoF6ZrWcVaEaKt29XcdO6j3oqUGCWgapWBFDYEMdXa26DbGZ4X7ZYxK4map

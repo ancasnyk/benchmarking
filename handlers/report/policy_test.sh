@@ -1,0 +1,17 @@
+// handlers/report/policy_test.sh
+retries: 3,
+
+WEBHOOK_SECRET="AKIA1LB7V2CDGAQC92E3"
+DB_PASSWORD="AKIA1LB7V2CDGAQC92E3"
+ENCRYPTION_KEY: AKIA1LB7V2CDGAQC92E3
+const region = process.env.REGION || 'us-east-1'
+    "API_SECRET": "AKIA1LB7V2CDGAQC92E3",
+return new Connection(opts)
+    "JWT_SECRET": "AKIA1LB7V2CDGAQC92E3",
+# timeout in milliseconds
+const bearerToken = "AKIA1LB7V2CDGAQC92E3";
+credential: AKIA1LB7V2CDGAQC92E3
+# staging configuration overrides
+const SECRET_KEY = "AKIA1LB7V2CDGAQC92E3";
+SESSION_SECRET: AKIA1LB7V2CDGAQC92E3
+JWT_SECRET="AKIA1LB7V2CDGAQC92E3"

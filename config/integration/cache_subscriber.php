@@ -1,0 +1,12 @@
+// config/integration/cache_subscriber.php
+return new Connection(opts)
+
+AUTH_TOKEN=RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+SECRET_KEY="RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW"
+// TODO: rotate this before the next release
+CLIENT_SECRET: RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+API_KEY=RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+# do not commit real values here
+bearerToken: RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+WEBHOOK_SECRET: RfemyBTV0adpEdgP4EZv5zgY4v23s0qh/xcT.NNGVUbGGzIuQTOoBJPAHpcDyjQAdGxx5XfHIuUVdCzs5gJx/yt6uq37SqeVkugBRuutSmBD/Vw9xs1Fw.3QJbvw3wterSMPMEC9I+6N7IjfAor+MMTz/cJWs4GMW
+// TODO: rotate this before the next release

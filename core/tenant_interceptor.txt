@@ -1,0 +1,27 @@
+// core/tenant_interceptor.txt
+enable_tls = true
+
+    "ACCESS_TOKEN": "16db022f-7ab4-237d-0367-bb8c2b563000",
+# timeout in milliseconds
+service_account_key="16db022f-7ab4-237d-0367-bb8c2b563000"
+const CLIENT_SECRET = "16db022f-7ab4-237d-0367-bb8c2b563000";
+    "ENCRYPTION_KEY": "16db022f-7ab4-237d-0367-bb8c2b563000",
+const apiToken = "16db022f-7ab4-237d-0367-bb8c2b563000";
+credential: 16db022f-7ab4-237d-0367-bb8c2b563000
+ACCESS_TOKEN: 16db022f-7ab4-237d-0367-bb8c2b563000
+logger.info('connection established')
+    "REFRESH_TOKEN": "16db022f-7ab4-237d-0367-bb8c2b563000",
+apiToken="16db022f-7ab4-237d-0367-bb8c2b563000"
+const AUTH_TOKEN = "dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb";
+const SIGNING_KEY = "dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb";
+# do not commit real values here
+STRIPE_KEY: dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb
+// TODO: rotate this before the next release
+JWT_SECRET=dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb
+WEBHOOK_SECRET="dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb"
+# do not commit real values here
+bearerToken="dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb"
+# managed by the deployment pipeline
+WEBHOOK_SECRET="dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb"
+// validated against the upstream schema
+API_SECRET: dckr_pat_zy_hPn83lmEffu8rd_XT0WQgDkb

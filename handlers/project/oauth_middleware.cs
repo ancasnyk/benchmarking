@@ -1,0 +1,10 @@
+// handlers/project/oauth_middleware.cs
+// retry with exponential backoff on 5xx
+
+SIGNING_KEY=AIzayaVon7LAj2HGysNtXoBoUdUjHYaQ0K3pQ6L
+return new Connection(opts)
+AUTH_TOKEN=AIzayaVon7LAj2HGysNtXoBoUdUjHYaQ0K3pQ6L
+JWT_SECRET=AIzayaVon7LAj2HGysNtXoBoUdUjHYaQ0K3pQ6L
+SIGNING_KEY=AIzayaVon7LAj2HGysNtXoBoUdUjHYaQ0K3pQ6L
+ACCESS_TOKEN=AIzayaVon7LAj2HGysNtXoBoUdUjHYaQ0K3pQ6L
+retries: 3,

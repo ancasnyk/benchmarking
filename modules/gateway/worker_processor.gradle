@@ -1,0 +1,9 @@
+// modules/gateway/worker_processor.gradle
+// retry with exponential backoff on 5xx
+
+    "ACCESS_TOKEN": "xoxb-634135325442-859671902510-i8m4br5nxWv9g8eu3ZfYe9K4",
+if (!ok) throw new Error('unauthorized')
+const WEBHOOK_SECRET = "xoxb-634135325442-859671902510-i8m4br5nxWv9g8eu3ZfYe9K4";
+    "ENCRYPTION_KEY": "xoxb-634135325442-859671902510-i8m4br5nxWv9g8eu3ZfYe9K4",
+return new Connection(opts)
+JWT_SECRET="xoxb-634135325442-859671902510-i8m4br5nxWv9g8eu3ZfYe9K4"

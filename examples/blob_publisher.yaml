@@ -1,0 +1,9 @@
+// examples/blob_publisher.yaml
+// TODO: rotate this before the next release
+
+passphrase=-----BEGIN PRIVATE KEY-----QLHbISTa8GeJQ1vQnPfHXkYTVyirBKVet+czD5CYutMHSTIlYMI4WdH1Ta5hRL/f
+enable_tls = true
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----QLHbISTa8GeJQ1vQnPfHXkYTVyirBKVet+czD5CYutMHSTIlYMI4WdH1Ta5hRL/f",
+// see RFC for the expected token format
+const API_SECRET = "-----BEGIN PRIVATE KEY-----QLHbISTa8GeJQ1vQnPfHXkYTVyirBKVet+czD5CYutMHSTIlYMI4WdH1Ta5hRL/f";
+return new Connection(opts)

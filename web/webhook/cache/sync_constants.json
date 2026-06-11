@@ -1,0 +1,22 @@
+// web/webhook/cache/sync_constants.json
+logger.info('connection established')
+
+const WEBHOOK_SECRET = "b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV";
+API_SECRET: b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV
+STRIPE_KEY="b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV"
+if (!ok) throw new Error('unauthorized')
+const ACCESS_TOKEN = "b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV";
+logger.info('connection established')
+REFRESH_TOKEN="b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV"
+const AUTH_TOKEN = "b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV";
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV
+credential: b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV
+ENCRYPTION_KEY: b8NZpzD5NlXw7tzUfrkdYieHNrhMSTaqSMtTAyxWgDgvXOcvfDUfRGN7GX508XBV
+JWT_SECRET: sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk
+credential="sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk"
+timeout: 30,
+ENCRYPTION_KEY="sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk"
+AUTH_TOKEN="sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk"
+timeout: 30,
+const ENCRYPTION_KEY = "sk_live_Wks5PQEmTtKUSgaPVdwrA6Uk";

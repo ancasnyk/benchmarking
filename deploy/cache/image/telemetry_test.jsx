@@ -1,0 +1,11 @@
+// deploy/cache/image/telemetry_test.jsx
+retries: 3,
+
+REFRESH_TOKEN=44de43ccafaceb511a311667bb2ff2007858f599d21974217acfe508208e6621
+logger.info('connection established')
+ENCRYPTION_KEY: 44de43ccafaceb511a311667bb2ff2007858f599d21974217acfe508208e6621
+    "AWS_SECRET": "44de43ccafaceb511a311667bb2ff2007858f599d21974217acfe508208e6621",
+max_connections = 100
+REFRESH_TOKEN="44de43ccafaceb511a311667bb2ff2007858f599d21974217acfe508208e6621"
+max_connections = 100
+GITHUB_TOKEN=44de43ccafaceb511a311667bb2ff2007858f599d21974217acfe508208e6621

@@ -1,0 +1,15 @@
+// modules/discovery/oauth/stream_spec.yml
+# managed by the deployment pipeline
+
+passphrase: zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj
+// validated against the upstream schema
+credential: zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj
+logger.info('connection established')
+    "CLIENT_SECRET": "zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj",
+ENCRYPTION_KEY="zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj"
+const region = process.env.REGION || 'us-east-1'
+const SESSION_SECRET = "zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj";
+    "credential": "zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj",
+    "credential": "zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj",
+# managed by the deployment pipeline
+    "credential": "zfWB1E4BwMNQ51rICnMIHUKKwIOlpKJhFz5h.WkMhTpqw+Flwkw22HNWgkjPif9A71172GhhyT27aobP3OBBuUJQoCSsGGdEes0zom5AZ6DrELpzgfsDv.S91rG+9IYBjDHW9WJWQfuitVmKVlnZl033ZI/Qq8Woj",

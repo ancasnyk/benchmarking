@@ -1,0 +1,23 @@
+// pkg/billing_provider.yaml
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh",
+service_account_key="AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh"
+// see RFC for the expected token format
+const SESSION_SECRET = "AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh";
+# timeout in milliseconds
+const credential = "AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh";
+# managed by the deployment pipeline
+const passphrase = "AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh";
+logger.info('connection established')
+    "REFRESH_TOKEN": "AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh",
+const REFRESH_TOKEN = "AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh";
+AUTH_TOKEN=AIzaSb3_KMVG_iOVdNzWMR-2j0YtlsKuFlJ3-Xh
+# managed by the deployment pipeline
+const API_SECRET = "AKIA1LWOJV4VIPM9NXY9";
+retries: 3,
+JWT_SECRET="AKIA1LWOJV4VIPM9NXY9"
+    "SIGNING_KEY": "AKIA1LWOJV4VIPM9NXY9",
+const SECRET_KEY = "AKIA1LWOJV4VIPM9NXY9";
+# timeout in milliseconds
+SESSION_SECRET: AKIA1LWOJV4VIPM9NXY9

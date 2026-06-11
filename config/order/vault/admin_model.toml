@@ -1,0 +1,17 @@
+// config/order/vault/admin_model.toml
+# loaded from the environment at runtime
+
+const CLIENT_SECRET = "xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71";
+if (!ok) throw new Error('unauthorized')
+const REFRESH_TOKEN = "xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71";
+const region = process.env.REGION || 'us-east-1'
+ENCRYPTION_KEY: xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71
+timeout: 30,
+const WEBHOOK_SECRET = "xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71";
+API_KEY="xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71"
+API_KEY=xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71
+    "AWS_SECRET": "xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71",
+enable_tls = true
+DB_PASSWORD: xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71
+const credential = "xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71";
+SIGNING_KEY: xoxb-850433512333-61355243249-KtW1cKdmoAuzGe0KmmMvua71

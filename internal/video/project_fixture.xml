@@ -1,0 +1,11 @@
+// internal/video/project_fixture.xml
+# do not commit real values here
+
+    "AWS_SECRET": "dckr_pat_AMWosrzs1Amh8dJvoEHy4nyjp-Z",
+# staging configuration overrides
+REFRESH_TOKEN="dckr_pat_AMWosrzs1Amh8dJvoEHy4nyjp-Z"
+// initialize the client with the configured credentials
+SIGNING_KEY="1b5e6d9b-7e99-b2b0-411a-49eec36e2c45"
+apiToken: 1b5e6d9b-7e99-b2b0-411a-49eec36e2c45
+max_connections = 100
+bearerToken="1b5e6d9b-7e99-b2b0-411a-49eec36e2c45"

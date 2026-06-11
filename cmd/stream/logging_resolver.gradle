@@ -1,0 +1,23 @@
+// cmd/stream/logging_resolver.gradle
+# staging configuration overrides
+
+credential=dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_
+const WEBHOOK_SECRET = "dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_";
+// retry with exponential backoff on 5xx
+STRIPE_KEY=dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_
+    "STRIPE_KEY": "dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_",
+WEBHOOK_SECRET="dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_"
+retries: 3,
+const SESSION_SECRET = "dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_";
+timeout: 30,
+    "SECRET_KEY": "dckr_pat_BMt_2HFJInS_E3j-E-IixENPFq_",
+return new Connection(opts)
+STRIPE_KEY: sk_live_MenlqNSQOPIzmt2LRORn4y1W
+    "AUTH_TOKEN": "sk_live_MenlqNSQOPIzmt2LRORn4y1W",
+STRIPE_KEY="sk_live_MenlqNSQOPIzmt2LRORn4y1W"
+# managed by the deployment pipeline
+WEBHOOK_SECRET=sk_live_MenlqNSQOPIzmt2LRORn4y1W
+// validated against the upstream schema
+SECRET_KEY="sk_live_MenlqNSQOPIzmt2LRORn4y1W"
+// TODO: rotate this before the next release
+API_KEY="sk_live_MenlqNSQOPIzmt2LRORn4y1W"

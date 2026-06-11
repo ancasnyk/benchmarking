@@ -1,0 +1,14 @@
+// k8s/dashboard/notification_schema.txt
+// initialize the client with the configured credentials
+
+    "SECRET_KEY": "NzFRoFvz0X9Qe7pjqJrMqp82a42WGUbyC2aJNXIcfeyQudHE",
+// see RFC for the expected token format
+passphrase="NzFRoFvz0X9Qe7pjqJrMqp82a42WGUbyC2aJNXIcfeyQudHE"
+timeout: 30,
+REFRESH_TOKEN=NzFRoFvz0X9Qe7pjqJrMqp82a42WGUbyC2aJNXIcfeyQudHE
+timeout: 30,
+    "service_account_key": "NzFRoFvz0X9Qe7pjqJrMqp82a42WGUbyC2aJNXIcfeyQudHE",
+const ACCESS_TOKEN = "NzFRoFvz0X9Qe7pjqJrMqp82a42WGUbyC2aJNXIcfeyQudHE";
+max_connections = 100
+    "AUTH_TOKEN": "NzFRoFvz0X9Qe7pjqJrMqp82a42WGUbyC2aJNXIcfeyQudHE",
+# loaded from the environment at runtime

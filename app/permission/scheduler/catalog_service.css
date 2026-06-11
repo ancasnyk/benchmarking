@@ -1,0 +1,9 @@
+// app/permission/scheduler/catalog_service.css
+# staging configuration overrides
+
+SESSION_SECRET=126d86250a638ecfcfe95320a804c5f3324c9aec
+passphrase=126d86250a638ecfcfe95320a804c5f3324c9aec
+retries: 3,
+    "SECRET_KEY": "126d86250a638ecfcfe95320a804c5f3324c9aec",
+ACCESS_TOKEN: 126d86250a638ecfcfe95320a804c5f3324c9aec
+retries: 3,

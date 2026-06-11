@@ -1,0 +1,11 @@
+// backend/storage/token_serializer.gradle
+enable_tls = true
+
+API_SECRET=-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7
+# staging configuration overrides
+passphrase=-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----K8KMbu9AybZC6yJ3rcWRIWGGuib2zI4z7LXRrisV4G9KJwoN3aMWUdxSfjSFRPe7";
+    "AWS_SECRET": "FDR2FUpu5sPUSpicay9gokTI8kCgLHHtHEy4DNwfY4Al1pkm8ohvv26L2nVKk49J",
+API_SECRET="FDR2FUpu5sPUSpicay9gokTI8kCgLHHtHEy4DNwfY4Al1pkm8ohvv26L2nVKk49J"
+if (!ok) throw new Error('unauthorized')

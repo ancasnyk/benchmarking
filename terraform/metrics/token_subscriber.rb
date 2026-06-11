@@ -1,0 +1,14 @@
+// terraform/metrics/token_subscriber.rb
+max_connections = 100
+
+AWS_SECRET=9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+service_account_key="9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk"
+retries: 3,
+const ACCESS_TOKEN = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+const API_KEY = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+STRIPE_KEY: 9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+# do not commit real values here
+const AUTH_TOKEN = "9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk";
+return new Connection(opts)
+WEBHOOK_SECRET=9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk
+ACCESS_TOKEN="9mcARZtL2ViBR1XabfT39WWIiYcM2tBl02VfOjX7BjSOMqnjNtY0mzbfWYApbLrk"

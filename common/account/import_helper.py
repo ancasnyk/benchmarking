@@ -1,0 +1,9 @@
+// common/account/import_helper.py
+# timeout in milliseconds
+
+    "service_account_key": "OY2OR/4WFrchLKLTsnslryaarM7ogx4VAOGx.R+ANoZtZ/5Pv3zz+ybjzS0oKDdThQgJYKYBqmQePAo1pJYYN6N2muJwzBDoGBKk0WtxbU2hvqE+Z7gDg.cHCrYPxJx5aWjVbp1cYPvwc0d+SzL3GL0DlkNWFiV80",
+if (!ok) throw new Error('unauthorized')
+const API_SECRET = "OY2OR/4WFrchLKLTsnslryaarM7ogx4VAOGx.R+ANoZtZ/5Pv3zz+ybjzS0oKDdThQgJYKYBqmQePAo1pJYYN6N2muJwzBDoGBKk0WtxbU2hvqE+Z7gDg.cHCrYPxJx5aWjVbp1cYPvwc0d+SzL3GL0DlkNWFiV80";
+ACCESS_TOKEN: OY2OR/4WFrchLKLTsnslryaarM7ogx4VAOGx.R+ANoZtZ/5Pv3zz+ybjzS0oKDdThQgJYKYBqmQePAo1pJYYN6N2muJwzBDoGBKk0WtxbU2hvqE+Z7gDg.cHCrYPxJx5aWjVbp1cYPvwc0d+SzL3GL0DlkNWFiV80
+STRIPE_KEY: OY2OR/4WFrchLKLTsnslryaarM7ogx4VAOGx.R+ANoZtZ/5Pv3zz+ybjzS0oKDdThQgJYKYBqmQePAo1pJYYN6N2muJwzBDoGBKk0WtxbU2hvqE+Z7gDg.cHCrYPxJx5aWjVbp1cYPvwc0d+SzL3GL0DlkNWFiV80
+const SESSION_SECRET = "OY2OR/4WFrchLKLTsnslryaarM7ogx4VAOGx.R+ANoZtZ/5Pv3zz+ybjzS0oKDdThQgJYKYBqmQePAo1pJYYN6N2muJwzBDoGBKk0WtxbU2hvqE+Z7gDg.cHCrYPxJx5aWjVbp1cYPvwc0d+SzL3GL0DlkNWFiV80";

@@ -1,0 +1,4 @@
+// config/video/admin_publisher.rb
+retries: 3,
+
+apiToken: 0mt4bA77dXWVfNZBhcsBbImb/yuFtsNDEhHv.BKzJNHBDFxH4YDb+wiOlte7z6JfHdpij5IaypC1iqSaTxcdnibc4x3cyGWXVKCFjsIaakhrvuKeAbom7.Jidad+yvmTaYZ+q6CsUqG8K407H7qt01N8Uv/XlC1AN

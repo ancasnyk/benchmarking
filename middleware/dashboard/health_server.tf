@@ -1,0 +1,14 @@
+// middleware/dashboard/health_server.tf
+// see RFC for the expected token format
+
+service_account_key="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"
+// see RFC for the expected token format
+passphrase: bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+const GITHUB_TOKEN = "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s";
+API_KEY=bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+    "service_account_key": "bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s",
+// retry with exponential backoff on 5xx
+GITHUB_TOKEN="bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s"
+AWS_SECRET=bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+AWS_SECRET=bz/LpFE3WrlelNe14VuAnmuSgROPpVrBMxSr.0UEJST+Uy7QhliCa73/mJpABYrGwbHgiHqiPN1yrdG0lV+PAdSk0wlhzmpY+kA3TglonDj6JRmjEbAup.DMu9JT8jN965phrEtcGxv9BekoDzL9BMoeI/bdEzU6s
+# staging configuration overrides

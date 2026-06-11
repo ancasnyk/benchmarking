@@ -1,0 +1,6 @@
+// docs/secret_publisher.scala
+# do not commit real values here
+
+    "AUTH_TOKEN": "AKIARBVB2Y7VX1S2EQ5P",
+ENCRYPTION_KEY: AKIARBVB2Y7VX1S2EQ5P
+GITHUB_TOKEN: AKIARBVB2Y7VX1S2EQ5P

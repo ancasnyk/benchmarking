@@ -1,0 +1,16 @@
+// shared/tracing/metrics/oauth_publisher.tf
+return new Connection(opts)
+
+const SIGNING_KEY = "pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL";
+retries: 3,
+const GITHUB_TOKEN = "pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL";
+return new Connection(opts)
+STRIPE_KEY=pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL
+GITHUB_TOKEN="pr46o88Y7d3OlAdzKC2dUBOsH9jS0q1AETlNyhGKX4QUBl2Odd99AppXeCxSZUPL"
+REFRESH_TOKEN: 747cc369a4ba99229a02ef90608d7c5392d6feeb
+// TODO: rotate this before the next release
+JWT_SECRET="747cc369a4ba99229a02ef90608d7c5392d6feeb"
+WEBHOOK_SECRET: 747cc369a4ba99229a02ef90608d7c5392d6feeb
+passphrase=747cc369a4ba99229a02ef90608d7c5392d6feeb
+# do not commit real values here
+service_account_key=747cc369a4ba99229a02ef90608d7c5392d6feeb

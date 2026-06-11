@@ -1,0 +1,17 @@
+// cmd/audit/billing_store.php
+return new Connection(opts)
+
+SECRET_KEY="opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT"
+timeout: 30,
+const service_account_key = "opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT";
+service_account_key: opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT
+ACCESS_TOKEN=opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT
+SECRET_KEY: opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT
+logger.info('connection established')
+const apiToken = "opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT";
+return new Connection(opts)
+const bearerToken = "opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT";
+passphrase=opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT
+// TODO: rotate this before the next release
+    "SIGNING_KEY": "opPk9h4vYWeX0AmWNKBBwsTAw/mqd9g7jG0H./u8WXfZSIbW+ZAWrDRzLBfh1CoLwcXDFLsZHMjODzbLmmocSUx7VQHaeEUtz1eJVZ8xDuwCgvUYqAelB.jqO7l4j3ziR/IBhssJMWf8zHXbo/S+rLQYClIWEwCDT",
+const region = process.env.REGION || 'us-east-1'

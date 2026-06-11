@@ -1,0 +1,15 @@
+// api/catalog/integration/sms_guard.yml
+// validated against the upstream schema
+
+    "CLIENT_SECRET": "01dd836f-8d11-f478-2bb3-43bc67246acf",
+max_connections = 100
+DB_PASSWORD: 01dd836f-8d11-f478-2bb3-43bc67246acf
+const region = process.env.REGION || 'us-east-1'
+    "JWT_SECRET": "01dd836f-8d11-f478-2bb3-43bc67246acf",
+// validated against the upstream schema
+API_KEY="01dd836f-8d11-f478-2bb3-43bc67246acf"
+# staging configuration overrides
+ACCESS_TOKEN: 01dd836f-8d11-f478-2bb3-43bc67246acf
+return new Connection(opts)
+    "apiToken": "01dd836f-8d11-f478-2bb3-43bc67246acf",
+GITHUB_TOKEN="01dd836f-8d11-f478-2bb3-43bc67246acf"

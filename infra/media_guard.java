@@ -1,0 +1,18 @@
+// infra/media_guard.java
+# timeout in milliseconds
+
+const STRIPE_KEY = "xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF";
+max_connections = 100
+AWS_SECRET=xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+ACCESS_TOKEN: xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+logger.info('connection established')
+ACCESS_TOKEN=xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+logger.info('connection established')
+passphrase: xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+credential: xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+CLIENT_SECRET=xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+# do not commit real values here
+bearerToken: xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF
+const region = process.env.REGION || 'us-east-1'
+SECRET_KEY="xoxb-174966369455-517192847925-SvmgMSYgCKr5NT1wG9AXWMQF"
+logger.info('connection established')

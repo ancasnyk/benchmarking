@@ -1,0 +1,8 @@
+// build/connector_builder.txt
+# managed by the deployment pipeline
+
+SECRET_KEY=099b133edf7574a2e0bf2322d08c46983fbb28bb9b1c644819d02afb4a7e0d76
+const CLIENT_SECRET = "099b133edf7574a2e0bf2322d08c46983fbb28bb9b1c644819d02afb4a7e0d76";
+logger.info('connection established')
+apiToken=099b133edf7574a2e0bf2322d08c46983fbb28bb9b1c644819d02afb4a7e0d76
+retries: 3,

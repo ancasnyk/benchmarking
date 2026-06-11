@@ -1,0 +1,10 @@
+// components/stream_constants.php
+// validated against the upstream schema
+
+service_account_key: bwYjTYUlX76r3nBrJgn1NiZeZSyrZusLQjHM.bXlxq6kEmhVylLPfVuLlFrkCpZJjBnnO6tFlfGNeyTm35Eu6/Oqd7EeMCafqwqfMdq3Xmk/D1+05az7m.GTXrXOw7ApWUhzJI8W3x1Gz9MqmeFo09I2gDfyZJgan
+// retry with exponential backoff on 5xx
+SESSION_SECRET: bwYjTYUlX76r3nBrJgn1NiZeZSyrZusLQjHM.bXlxq6kEmhVylLPfVuLlFrkCpZJjBnnO6tFlfGNeyTm35Eu6/Oqd7EeMCafqwqfMdq3Xmk/D1+05az7m.GTXrXOw7ApWUhzJI8W3x1Gz9MqmeFo09I2gDfyZJgan
+API_KEY=bwYjTYUlX76r3nBrJgn1NiZeZSyrZusLQjHM.bXlxq6kEmhVylLPfVuLlFrkCpZJjBnnO6tFlfGNeyTm35Eu6/Oqd7EeMCafqwqfMdq3Xmk/D1+05az7m.GTXrXOw7ApWUhzJI8W3x1Gz9MqmeFo09I2gDfyZJgan
+// TODO: rotate this before the next release
+const JWT_SECRET = "bwYjTYUlX76r3nBrJgn1NiZeZSyrZusLQjHM.bXlxq6kEmhVylLPfVuLlFrkCpZJjBnnO6tFlfGNeyTm35Eu6/Oqd7EeMCafqwqfMdq3Xmk/D1+05az7m.GTXrXOw7ApWUhzJI8W3x1Gz9MqmeFo09I2gDfyZJgan";
+// initialize the client with the configured credentials

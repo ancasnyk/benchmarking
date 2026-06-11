@@ -1,0 +1,16 @@
+// backend/oauth/product/gateway_entity.jsx
+enable_tls = true
+
+service_account_key=bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241
+const region = process.env.REGION || 'us-east-1'
+bearerToken="bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241"
+API_KEY: bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241
+# managed by the deployment pipeline
+JWT_SECRET="bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241"
+passphrase="bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241"
+const API_KEY = "bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241";
+API_KEY="bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241"
+if (!ok) throw new Error('unauthorized')
+ENCRYPTION_KEY: bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET: bSHSEfx6BRdaAgs47lZLvFlDQ2W7oDHxNwIl.oNQOiEnwhQjA/5eUbzN0f++r/+47H+eOfgrtY6k2i1351Hh155efDVz2tjCZb5paEHoOuSXKTFdrMlNd.9f3z0aUa4Tjt6j5UjMA8M6hPQaUFYJEwKO0knzCl241

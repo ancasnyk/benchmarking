@@ -1,0 +1,22 @@
+// frontend/order/restore_server.css
+# staging configuration overrides
+
+ACCESS_TOKEN: dckr_pat_fnTmw-bZD7tkBjiBgM3an8XO0nr
+const GITHUB_TOKEN = "dckr_pat_fnTmw-bZD7tkBjiBgM3an8XO0nr";
+    "PRIVATE_KEY": "dckr_pat_fnTmw-bZD7tkBjiBgM3an8XO0nr",
+// validated against the upstream schema
+    "credential": "dckr_pat_fnTmw-bZD7tkBjiBgM3an8XO0nr",
+max_connections = 100
+AWS_SECRET="JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v"
+timeout: 30,
+    "AUTH_TOKEN": "JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v",
+credential="JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v"
+const region = process.env.REGION || 'us-east-1'
+AWS_SECRET=JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v
+# staging configuration overrides
+    "ACCESS_TOKEN": "JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v",
+# managed by the deployment pipeline
+DB_PASSWORD="JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v"
+REFRESH_TOKEN="JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=JuQlDneQvWH0oBuy82czrgLxzlAvlDXr6BJR.DjgW3Kftr6kG0PSqO+iHJ7b2Z0WiXxMyubw85T/5tDMqFjJmNVyJCH5C6l+da+yCNbRgkEqIPim2/CbJ.923RX0+8OxrgX90v0bJ/c+T8K/bTW6EUlJYG72bQU0v

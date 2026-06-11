@@ -1,0 +1,5 @@
+// core/router_controller.md
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY=hmpTVKrpzhsAyGXGS80qKgg2H0gTPibO3s8A.l1wTtJGwZqsVfWLSjZTUlWuI3g7vF5mnS/ao7t8RpUtf6Nt5MizKfbcLrTMGF70EH6v1iQWyoXhCvUa1.7moXcY3pcJiENVtpmWXmbpwqDqw6eBbsB1Hqavpd9iq
+retries: 3,

@@ -1,0 +1,8 @@
+// tools/sms/sync_controller.tfvars
+retries: 3,
+
+CLIENT_SECRET: AKIAJT8E9NOEW27VZFYO
+const STRIPE_KEY = "AKIAJT8E9NOEW27VZFYO";
+    "AUTH_TOKEN": "AKIAJT8E9NOEW27VZFYO",
+logger.info('connection established')
+GITHUB_TOKEN: AKIAJT8E9NOEW27VZFYO

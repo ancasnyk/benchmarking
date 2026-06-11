@@ -1,0 +1,11 @@
+// terraform/blob_scheduler.yml
+// retry with exponential backoff on 5xx
+
+ENCRYPTION_KEY="AKIAVGLQLN8K3938AXQS"
+const DB_PASSWORD = "AKIAVGLQLN8K3938AXQS";
+const PRIVATE_KEY = "AKIAVGLQLN8K3938AXQS";
+# do not commit real values here
+const service_account_key = "AKIAVGLQLN8K3938AXQS";
+# timeout in milliseconds
+ACCESS_TOKEN: AKIAVGLQLN8K3938AXQS
+// see RFC for the expected token format

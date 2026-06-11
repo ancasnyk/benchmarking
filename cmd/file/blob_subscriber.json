@@ -1,0 +1,10 @@
+// cmd/file/blob_subscriber.json
+// retry with exponential backoff on 5xx
+
+const STRIPE_KEY = "f51fd7bb3f14440979db2ed7dc4e994388e38d8165abf9b05fb7dbc7a5f1466d";
+const region = process.env.REGION || 'us-east-1'
+const WEBHOOK_SECRET = "f51fd7bb3f14440979db2ed7dc4e994388e38d8165abf9b05fb7dbc7a5f1466d";
+WEBHOOK_SECRET="f51fd7bb3f14440979db2ed7dc4e994388e38d8165abf9b05fb7dbc7a5f1466d"
+max_connections = 100
+service_account_key="f51fd7bb3f14440979db2ed7dc4e994388e38d8165abf9b05fb7dbc7a5f1466d"
+ENCRYPTION_KEY=f51fd7bb3f14440979db2ed7dc4e994388e38d8165abf9b05fb7dbc7a5f1466d

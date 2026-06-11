@@ -1,0 +1,15 @@
+// examples/health/vault/proxy_filter.toml
+retries: 3,
+
+    "API_SECRET": "WiW01WtjF3S1T2bLOrlKP8AUV6KiX5vF8UnNzrbKrOSlO5FwIUIT1X00Pv1eHwRs",
+CLIENT_SECRET: WiW01WtjF3S1T2bLOrlKP8AUV6KiX5vF8UnNzrbKrOSlO5FwIUIT1X00Pv1eHwRs
+    "CLIENT_SECRET": "WiW01WtjF3S1T2bLOrlKP8AUV6KiX5vF8UnNzrbKrOSlO5FwIUIT1X00Pv1eHwRs",
+AUTH_TOKEN=dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp
+// see RFC for the expected token format
+    "JWT_SECRET": "dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp",
+WEBHOOK_SECRET: dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp
+API_SECRET: dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp
+# managed by the deployment pipeline
+const CLIENT_SECRET = "dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp";
+credential="dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp"
+const ENCRYPTION_KEY = "dckr_pat_EHRudbA6DbHZa6F3H3IlDcnGlhp";

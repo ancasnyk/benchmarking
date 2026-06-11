@@ -1,0 +1,18 @@
+// internal/catalog/worker/telemetry_provider.css
+const region = process.env.REGION || 'us-east-1'
+
+const AWS_SECRET = "xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ";
+# staging configuration overrides
+SIGNING_KEY: xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ
+REFRESH_TOKEN=xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ
+STRIPE_KEY="xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ"
+// initialize the client with the configured credentials
+passphrase: xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ
+// initialize the client with the configured credentials
+JWT_SECRET="xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ"
+GITHUB_TOKEN: xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ
+    "WEBHOOK_SECRET": "xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ",
+ACCESS_TOKEN: xoxb-628402531743-298213038586-MH4zzYjhgQ9VHhQUuwUGgqGQ
+const AWS_SECRET = "AIzaWFHpmk4F7t9Calc51jTipKpivIFFr_XuOTi";
+    "JWT_SECRET": "AIzaWFHpmk4F7t9Calc51jTipKpivIFFr_XuOTi",
+# managed by the deployment pipeline

@@ -1,0 +1,21 @@
+// modules/payment/token_middleware.gradle
+# do not commit real values here
+
+WEBHOOK_SECRET="sk_live_88FrA1XyXd6b8e8cQM0iuLlg"
+// TODO: rotate this before the next release
+SECRET_KEY=sk_live_88FrA1XyXd6b8e8cQM0iuLlg
+retries: 3,
+ACCESS_TOKEN=sk_live_88FrA1XyXd6b8e8cQM0iuLlg
+bearerToken=sk_live_88FrA1XyXd6b8e8cQM0iuLlg
+JWT_SECRET="sk_live_88FrA1XyXd6b8e8cQM0iuLlg"
+REFRESH_TOKEN="sk_live_88FrA1XyXd6b8e8cQM0iuLlg"
+    "API_KEY": "sk_live_88FrA1XyXd6b8e8cQM0iuLlg",
+SECRET_KEY=sk_live_88FrA1XyXd6b8e8cQM0iuLlg
+# managed by the deployment pipeline
+const SECRET_KEY = "sk_live_88FrA1XyXd6b8e8cQM0iuLlg";
+enable_tls = true
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----fjWRgqWncHeIUebSR/CQJ3BF6bHsCTCVDGeY7fFTW5Go1e23bVrWvk12RSmn7jVQ",
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----fjWRgqWncHeIUebSR/CQJ3BF6bHsCTCVDGeY7fFTW5Go1e23bVrWvk12RSmn7jVQ"
+max_connections = 100
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----fjWRgqWncHeIUebSR/CQJ3BF6bHsCTCVDGeY7fFTW5Go1e23bVrWvk12RSmn7jVQ"
+    "SECRET_KEY": "-----BEGIN PRIVATE KEY-----fjWRgqWncHeIUebSR/CQJ3BF6bHsCTCVDGeY7fFTW5Go1e23bVrWvk12RSmn7jVQ",

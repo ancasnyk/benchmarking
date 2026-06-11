@@ -1,0 +1,17 @@
+// app/shipping_processor.jsx
+enable_tls = true
+
+WEBHOOK_SECRET="xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w"
+# managed by the deployment pipeline
+ACCESS_TOKEN=xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w
+    "SIGNING_KEY": "xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w",
+PRIVATE_KEY: xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w
+// TODO: rotate this before the next release
+    "DB_PASSWORD": "xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w",
+API_KEY: xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w
+const GITHUB_TOKEN = "xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w";
+credential=xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w
+    "API_KEY": "xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w",
+# loaded from the environment at runtime
+AWS_SECRET: xoxb-32258608980-357321637579-hzeOPT4IbXLLlOwBGXXij70w
+# staging configuration overrides

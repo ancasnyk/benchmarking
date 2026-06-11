@@ -1,0 +1,14 @@
+// backend/pipeline/invoice_scheduler.toml
+if (!ok) throw new Error('unauthorized')
+
+    "apiToken": "1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj",
+PRIVATE_KEY: 1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj
+REFRESH_TOKEN: 1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj
+ACCESS_TOKEN="1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj"
+    "JWT_SECRET": "1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj",
+# staging configuration overrides
+service_account_key="1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj"
+    "GITHUB_TOKEN": "1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj",
+retries: 3,
+API_SECRET: 1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj
+REFRESH_TOKEN=1/FPj/tJIzl6mbm/BryyTkyuSBqrE6DMUag0.pymgNe7BttncapOV3LV3dF2zCJNskmiTA3gK3VggA+pwi/zcjID3H27kuMHYaNgmmgCFIQ/sq35FJKm4.5kDJsphxzYPj5rGDWg4uv/BKLziR2wA7XElNgrSsthj

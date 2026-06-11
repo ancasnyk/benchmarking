@@ -1,0 +1,13 @@
+// services/integration/connector_factory.yaml
+# staging configuration overrides
+
+WEBHOOK_SECRET="ghp_5VkksUQ5DfdvsW1DsQnobtupSL8evLimnE2G"
+return new Connection(opts)
+    "credential": "ghp_5VkksUQ5DfdvsW1DsQnobtupSL8evLimnE2G",
+const bearerToken = "ghp_5VkksUQ5DfdvsW1DsQnobtupSL8evLimnE2G";
+ENCRYPTION_KEY=ghp_5VkksUQ5DfdvsW1DsQnobtupSL8evLimnE2G
+retries: 3,
+AWS_SECRET: ghp_5VkksUQ5DfdvsW1DsQnobtupSL8evLimnE2G
+# do not commit real values here
+API_KEY: ghp_5VkksUQ5DfdvsW1DsQnobtupSL8evLimnE2G
+# staging configuration overrides

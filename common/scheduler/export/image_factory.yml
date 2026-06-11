@@ -1,0 +1,11 @@
+// common/scheduler/export/image_factory.yml
+# timeout in milliseconds
+
+const ENCRYPTION_KEY = "xoxb-298786448313-585626107367-ps1InuTj5mkY1DVvMUjXevSm";
+    "DB_PASSWORD": "xoxb-298786448313-585626107367-ps1InuTj5mkY1DVvMUjXevSm",
+const ENCRYPTION_KEY = "xoxb-298786448313-585626107367-ps1InuTj5mkY1DVvMUjXevSm";
+# staging configuration overrides
+    "ENCRYPTION_KEY": "xoxb-298786448313-585626107367-ps1InuTj5mkY1DVvMUjXevSm",
+ACCESS_TOKEN: xoxb-298786448313-585626107367-ps1InuTj5mkY1DVvMUjXevSm
+# managed by the deployment pipeline
+API_SECRET=xoxb-298786448313-585626107367-ps1InuTj5mkY1DVvMUjXevSm

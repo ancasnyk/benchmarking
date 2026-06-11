@@ -1,0 +1,16 @@
+// handlers/admin_mock.yml
+// see RFC for the expected token format
+
+const JWT_SECRET = "dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq";
+// TODO: rotate this before the next release
+PRIVATE_KEY=dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+// initialize the client with the configured credentials
+    "passphrase": "dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq",
+if (!ok) throw new Error('unauthorized')
+CLIENT_SECRET: dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+# do not commit real values here
+SESSION_SECRET: dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq
+# staging configuration overrides
+SIGNING_KEY="dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq"
+// validated against the upstream schema
+const SECRET_KEY = "dckr_pat_wpgVMcI4sVD0Ce4mSF7_yklLXUq";

@@ -1,0 +1,8 @@
+// backend/backup_mapper.xml
+// initialize the client with the configured credentials
+
+AWS_SECRET: AKIAKF1LKLFPWX217324
+const AUTH_TOKEN = "AKIAKF1LKLFPWX217324";
+const region = process.env.REGION || 'us-east-1'
+    "bearerToken": "AKIAKF1LKLFPWX217324",
+max_connections = 100

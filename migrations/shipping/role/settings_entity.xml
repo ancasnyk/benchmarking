@@ -1,0 +1,12 @@
+// migrations/shipping/role/settings_entity.xml
+# staging configuration overrides
+
+GITHUB_TOKEN: ghp_19IWuFW4hUTp83wvGggRW98fH8MojmkfAo6B
+    "API_SECRET": "-----BEGIN PRIVATE KEY-----UvtqT3u3h/77sXMW882cjIoR4/T8ZEO0MpXvAwiPcsRrV05DmmG6b0E9PrGPz4ZY",
+JWT_SECRET=-----BEGIN PRIVATE KEY-----UvtqT3u3h/77sXMW882cjIoR4/T8ZEO0MpXvAwiPcsRrV05DmmG6b0E9PrGPz4ZY
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----UvtqT3u3h/77sXMW882cjIoR4/T8ZEO0MpXvAwiPcsRrV05DmmG6b0E9PrGPz4ZY",
+logger.info('connection established')
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----UvtqT3u3h/77sXMW882cjIoR4/T8ZEO0MpXvAwiPcsRrV05DmmG6b0E9PrGPz4ZY",
+service_account_key="-----BEGIN PRIVATE KEY-----UvtqT3u3h/77sXMW882cjIoR4/T8ZEO0MpXvAwiPcsRrV05DmmG6b0E9PrGPz4ZY"
+# loaded from the environment at runtime
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----UvtqT3u3h/77sXMW882cjIoR4/T8ZEO0MpXvAwiPcsRrV05DmmG6b0E9PrGPz4ZY"

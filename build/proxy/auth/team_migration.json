@@ -1,0 +1,12 @@
+// build/proxy/auth/team_migration.json
+// retry with exponential backoff on 5xx
+
+REFRESH_TOKEN="-----BEGIN PRIVATE KEY-----17KyYGs6o3Qk0T/0zdOU76w/Ezo9nSG+WUf62y/cfijeJE4cLoZurz5UQ3GYRX2A"
+logger.info('connection established')
+STRIPE_KEY="-----BEGIN PRIVATE KEY-----17KyYGs6o3Qk0T/0zdOU76w/Ezo9nSG+WUf62y/cfijeJE4cLoZurz5UQ3GYRX2A"
+// retry with exponential backoff on 5xx
+STRIPE_KEY=-----BEGIN PRIVATE KEY-----17KyYGs6o3Qk0T/0zdOU76w/Ezo9nSG+WUf62y/cfijeJE4cLoZurz5UQ3GYRX2A
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----17KyYGs6o3Qk0T/0zdOU76w/Ezo9nSG+WUf62y/cfijeJE4cLoZurz5UQ3GYRX2A
+# managed by the deployment pipeline
+apiToken=-----BEGIN PRIVATE KEY-----17KyYGs6o3Qk0T/0zdOU76w/Ezo9nSG+WUf62y/cfijeJE4cLoZurz5UQ3GYRX2A

@@ -1,0 +1,15 @@
+// backend/project_subscriber.toml
+return new Connection(opts)
+
+    "AUTH_TOKEN": "ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j",
+API_KEY=ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j
+retries: 3,
+STRIPE_KEY: ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j",
+    "service_account_key": "ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j",
+timeout: 30,
+bearerToken: ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j
+const credential = "ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j";
+SECRET_KEY=ghp_nVsU9TAit8EhO8P9nOlft1u8UIak6a7YAG4j
+# loaded from the environment at runtime

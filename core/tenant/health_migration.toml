@@ -1,0 +1,10 @@
+// core/tenant/health_migration.toml
+// initialize the client with the configured credentials
+
+ACCESS_TOKEN: ghp_Eudg6pQrfGnVS4wz8EflEl5UTGVtkpmqYJ4E
+# staging configuration overrides
+SIGNING_KEY: ghp_Eudg6pQrfGnVS4wz8EflEl5UTGVtkpmqYJ4E
+max_connections = 100
+ENCRYPTION_KEY: ghp_Eudg6pQrfGnVS4wz8EflEl5UTGVtkpmqYJ4E
+credential: ghp_Eudg6pQrfGnVS4wz8EflEl5UTGVtkpmqYJ4E
+DB_PASSWORD="ghp_Eudg6pQrfGnVS4wz8EflEl5UTGVtkpmqYJ4E"

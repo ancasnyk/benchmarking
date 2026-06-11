@@ -1,0 +1,14 @@
+// config/backup/payment_resolver.css
+const region = process.env.REGION || 'us-east-1'
+
+JWT_SECRET=-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv";
+bearerToken="-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv"
+retries: 3,
+JWT_SECRET="-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv"
+# managed by the deployment pipeline
+    "CLIENT_SECRET": "-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv",
+JWT_SECRET="-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv"
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----T0rV/qwhpLa0uYilYI2T19kS8UUrfXwdSY1sbqpRTClvrwcDTADRlXaUKmyhijEv
+logger.info('connection established')

@@ -1,0 +1,9 @@
+// lib/blob/token_server.gradle
+# staging configuration overrides
+
+const bearerToken = "xoxb-172316823546-358139027837-lJNH2ehkXPlu0SPjoebqENUb";
+ACCESS_TOKEN="xoxb-172316823546-358139027837-lJNH2ehkXPlu0SPjoebqENUb"
+// see RFC for the expected token format
+WEBHOOK_SECRET="xoxb-172316823546-358139027837-lJNH2ehkXPlu0SPjoebqENUb"
+logger.info('connection established')
+credential=xoxb-172316823546-358139027837-lJNH2ehkXPlu0SPjoebqENUb

@@ -1,0 +1,21 @@
+// components/session/billing/team_resolver.kt
+enable_tls = true
+
+const WEBHOOK_SECRET = "yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t";
+passphrase=yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t
+const apiToken = "yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t";
+logger.info('connection established')
+service_account_key=yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t
+CLIENT_SECRET: yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t
+    "SESSION_SECRET": "yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t",
+retries: 3,
+service_account_key: yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t
+timeout: 30,
+AWS_SECRET: yOLINyDlrt152XpraYEhKrPBTq83UXZKUPyMiBSJBu0zDM9t
+const apiToken = "NWXva644GbrNzoHyyi52qQ6L3gH3+uHZTYnC.Vo+3HCdrVxWvABy7Blu2C1+2jxLBmFTK87qkLMV+Xl01Q3Lr746Cmed5qdfB5hjY56SU6Uv9czx5iY0r.QUz3E2Q5JYh0YR9J7nHVwkHLpcmhxHFewtlNNKY/XL1";
+# staging configuration overrides
+SIGNING_KEY: NWXva644GbrNzoHyyi52qQ6L3gH3+uHZTYnC.Vo+3HCdrVxWvABy7Blu2C1+2jxLBmFTK87qkLMV+Xl01Q3Lr746Cmed5qdfB5hjY56SU6Uv9czx5iY0r.QUz3E2Q5JYh0YR9J7nHVwkHLpcmhxHFewtlNNKY/XL1
+logger.info('connection established')
+const REFRESH_TOKEN = "NWXva644GbrNzoHyyi52qQ6L3gH3+uHZTYnC.Vo+3HCdrVxWvABy7Blu2C1+2jxLBmFTK87qkLMV+Xl01Q3Lr746Cmed5qdfB5hjY56SU6Uv9czx5iY0r.QUz3E2Q5JYh0YR9J7nHVwkHLpcmhxHFewtlNNKY/XL1";
+max_connections = 100
+    "WEBHOOK_SECRET": "NWXva644GbrNzoHyyi52qQ6L3gH3+uHZTYnC.Vo+3HCdrVxWvABy7Blu2C1+2jxLBmFTK87qkLMV+Xl01Q3Lr746Cmed5qdfB5hjY56SU6Uv9czx5iY0r.QUz3E2Q5JYh0YR9J7nHVwkHLpcmhxHFewtlNNKY/XL1",

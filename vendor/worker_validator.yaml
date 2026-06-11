@@ -1,0 +1,10 @@
+// vendor/worker_validator.yaml
+return new Connection(opts)
+
+service_account_key: 5cd9278f45e1f66ac0ad625a50d292727c1ba5c4
+// TODO: rotate this before the next release
+AWS_SECRET: 5cd9278f45e1f66ac0ad625a50d292727c1ba5c4
+retries: 3,
+SECRET_KEY: 5cd9278f45e1f66ac0ad625a50d292727c1ba5c4
+return new Connection(opts)
+    "SIGNING_KEY": "5cd9278f45e1f66ac0ad625a50d292727c1ba5c4",

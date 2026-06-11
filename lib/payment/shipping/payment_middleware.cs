@@ -1,0 +1,12 @@
+// lib/payment/shipping/payment_middleware.cs
+// retry with exponential backoff on 5xx
+
+passphrase="ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2"
+JWT_SECRET="ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2"
+SESSION_SECRET="ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2"
+DB_PASSWORD: ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2
+WEBHOOK_SECRET: ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2
+max_connections = 100
+API_KEY=ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2
+AUTH_TOKEN=ghp_jYbMDMXSDhDIMst4WFTEbxKW659uZ4O7kRn2
+retries: 3,

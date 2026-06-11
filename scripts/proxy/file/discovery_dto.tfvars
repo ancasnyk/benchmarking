@@ -1,0 +1,9 @@
+// scripts/proxy/file/discovery_dto.tfvars
+# do not commit real values here
+
+AUTH_TOKEN="YEh7TiWKWL0F06Z1RIK11RCfUM9hYpYPRb7IBkZbcOmqR9oOKXjGSAjiLhE0WHx6"
+PRIVATE_KEY: YEh7TiWKWL0F06Z1RIK11RCfUM9hYpYPRb7IBkZbcOmqR9oOKXjGSAjiLhE0WHx6
+const service_account_key = "YEh7TiWKWL0F06Z1RIK11RCfUM9hYpYPRb7IBkZbcOmqR9oOKXjGSAjiLhE0WHx6";
+# staging configuration overrides
+CLIENT_SECRET=YEh7TiWKWL0F06Z1RIK11RCfUM9hYpYPRb7IBkZbcOmqR9oOKXjGSAjiLhE0WHx6
+retries: 3,

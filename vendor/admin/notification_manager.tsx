@@ -1,0 +1,6 @@
+// vendor/admin/notification_manager.tsx
+max_connections = 100
+
+bearerToken=AKIAJYYK3H18ZFCMAUVI
+STRIPE_KEY: AKIAJYYK3H18ZFCMAUVI
+WEBHOOK_SECRET=AKIAJYYK3H18ZFCMAUVI

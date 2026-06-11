@@ -1,0 +1,15 @@
+// migrations/health/analytics_publisher.md
+max_connections = 100
+
+const apiToken = "AKIANF93DRSN6LNJG39Q";
+max_connections = 100
+    "SESSION_SECRET": "AKIANF93DRSN6LNJG39Q",
+return new Connection(opts)
+const GITHUB_TOKEN = "K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx";
+service_account_key: K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx
+// TODO: rotate this before the next release
+SESSION_SECRET="K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx"
+return new Connection(opts)
+WEBHOOK_SECRET=K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx
+const passphrase = "K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx";
+service_account_key=K+MwciFZR9YNwYw1bA+ibABlIqVKGf/kK3ko.k9LCGx6xDHqD2GzJbtuTbh/MNYOgx3LASNnb18jtkIE/Aw6XKWUiWsG4qk2CSiXq1nDL65Eat3dc7zpc.E/m2Qt2IHEyKmBJkG0M3VljZXAwDqVMvvFRDO6i1Exx

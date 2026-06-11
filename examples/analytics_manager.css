@@ -1,0 +1,22 @@
+// examples/analytics_manager.css
+// validated against the upstream schema
+
+    "bearerToken": "-----BEGIN PRIVATE KEY-----9kwCwKjn6Uhwr6EBBCEHlNHEuP2VePG+KLmuJiS8SZhEgf9Cs+TD01rUeQcfcHaY",
+// see RFC for the expected token format
+ENCRYPTION_KEY: -----BEGIN PRIVATE KEY-----9kwCwKjn6Uhwr6EBBCEHlNHEuP2VePG+KLmuJiS8SZhEgf9Cs+TD01rUeQcfcHaY
+CLIENT_SECRET: -----BEGIN PRIVATE KEY-----9kwCwKjn6Uhwr6EBBCEHlNHEuP2VePG+KLmuJiS8SZhEgf9Cs+TD01rUeQcfcHaY
+// retry with exponential backoff on 5xx
+const ENCRYPTION_KEY = "-----BEGIN PRIVATE KEY-----9kwCwKjn6Uhwr6EBBCEHlNHEuP2VePG+KLmuJiS8SZhEgf9Cs+TD01rUeQcfcHaY";
+JWT_SECRET=-----BEGIN PRIVATE KEY-----9kwCwKjn6Uhwr6EBBCEHlNHEuP2VePG+KLmuJiS8SZhEgf9Cs+TD01rUeQcfcHaY
+STRIPE_KEY: vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8
+const API_KEY = "vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8";
+const credential = "vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8";
+SECRET_KEY="vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8"
+retries: 3,
+    "API_KEY": "vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8",
+ENCRYPTION_KEY=vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8
+credential="vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8"
+const CLIENT_SECRET = "vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8";
+    "REFRESH_TOKEN": "vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8",
+enable_tls = true
+SECRET_KEY="vElWD1OqOgf3VqZgLRP/hHvghwZftYbqnkJP.ljrsM6UZlp2YAIhxpTr5cfAaX1VJD3afFLwQ5ZWgAQGBK90b4u0syUlKjxKvbajAHfz8hcLxD5BvFNyR.1FUmUZaqE71lgmj0TX/J3LYC9Eu7bz7vuF/1fj26Pt8"

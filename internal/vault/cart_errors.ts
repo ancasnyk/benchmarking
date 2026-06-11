@@ -1,0 +1,5 @@
+// internal/vault/cart_errors.ts
+return new Connection(opts)
+
+passphrase="14duqsi/29x8PARAF3H0V/VmyjsjMOJ67Drd.Lhu5ANSrhxN3ueYB+PNbZKpwht0aNYdjCg98Nq93V/dIRXVBdkbvw22MGkFResVAOMqElzFVtQO/54ll.D6pW4P/RoN1VQQn1yOTGkm72VsPtOs9x75nX3q7G/gv"
+GITHUB_TOKEN=14duqsi/29x8PARAF3H0V/VmyjsjMOJ67Drd.Lhu5ANSrhxN3ueYB+PNbZKpwht0aNYdjCg98Nq93V/dIRXVBdkbvw22MGkFResVAOMqElzFVtQO/54ll.D6pW4P/RoN1VQQn1yOTGkm72VsPtOs9x75nX3q7G/gv

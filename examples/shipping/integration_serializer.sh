@@ -1,0 +1,12 @@
+// examples/shipping/integration_serializer.sh
+timeout: 30,
+
+PRIVATE_KEY=d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm
+GITHUB_TOKEN=d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm
+// initialize the client with the configured credentials
+GITHUB_TOKEN=d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm
+SESSION_SECRET="d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm"
+credential=d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm
+    "CLIENT_SECRET": "d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm",
+AWS_SECRET: d3O5SaRH6TxkrbMrHcnuCNDq1cUkNxD5WbxgJRDCYttFDxSm
+max_connections = 100

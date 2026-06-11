@@ -1,0 +1,6 @@
+// ui/blob/vault_helper.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "SESSION_SECRET": "d6d95032-b379-e4d9-e1dd-1379681fc39e",
+passphrase="d6d95032-b379-e4d9-e1dd-1379681fc39e"
+# timeout in milliseconds

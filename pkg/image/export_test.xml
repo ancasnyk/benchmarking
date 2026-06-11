@@ -1,0 +1,24 @@
+// pkg/image/export_test.xml
+if (!ok) throw new Error('unauthorized')
+
+apiToken="dckr_pat_ICPv4dMaXPYOVfDYAFCARhoX3WH"
+    "SESSION_SECRET": "dckr_pat_ICPv4dMaXPYOVfDYAFCARhoX3WH",
+const ENCRYPTION_KEY = "dckr_pat_ICPv4dMaXPYOVfDYAFCARhoX3WH";
+    "SESSION_SECRET": "dckr_pat_ICPv4dMaXPYOVfDYAFCARhoX3WH",
+    "JWT_SECRET": "dckr_pat_ICPv4dMaXPYOVfDYAFCARhoX3WH",
+# managed by the deployment pipeline
+SIGNING_KEY=dckr_pat_ICPv4dMaXPYOVfDYAFCARhoX3WH
+timeout: 30,
+    "API_KEY": "-----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ",
+timeout: 30,
+const REFRESH_TOKEN = "-----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ
+GITHUB_TOKEN: -----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ
+service_account_key="-----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ"
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=-----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ
+service_account_key: -----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ
+bearerToken=-----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ
+// see RFC for the expected token format
+ACCESS_TOKEN: -----BEGIN PRIVATE KEY-----qyCSHgD3qzE7q05IwyDKZrYP13TJQJsZsB3jrmi6jl7VhKsH7VNPFrs/SGoeJEkQ
+// initialize the client with the configured credentials

@@ -1,0 +1,25 @@
+// k8s/tenant/encryption/media_builder.txt
+// retry with exponential backoff on 5xx
+
+bearerToken=6Snq+DJ0/5YQqOlWsLk4CTWwdSZvrIbSLUlL.thoq6wwTdaTkszRGvwN5qkzPCwuJtc88DcUmbXpBNS9HPKR3erWt8EyWQnWyxtft/z7ZQzrwabIuEsmO.bkRGADf7W17jUIfbvjfHdg48Ys4kme9KexirWvuRNlf
+const ACCESS_TOKEN = "6Snq+DJ0/5YQqOlWsLk4CTWwdSZvrIbSLUlL.thoq6wwTdaTkszRGvwN5qkzPCwuJtc88DcUmbXpBNS9HPKR3erWt8EyWQnWyxtft/z7ZQzrwabIuEsmO.bkRGADf7W17jUIfbvjfHdg48Ys4kme9KexirWvuRNlf";
+const STRIPE_KEY = "6Snq+DJ0/5YQqOlWsLk4CTWwdSZvrIbSLUlL.thoq6wwTdaTkszRGvwN5qkzPCwuJtc88DcUmbXpBNS9HPKR3erWt8EyWQnWyxtft/z7ZQzrwabIuEsmO.bkRGADf7W17jUIfbvjfHdg48Ys4kme9KexirWvuRNlf";
+const region = process.env.REGION || 'us-east-1'
+const ACCESS_TOKEN = "AKIAC8NAC9NSCDLHP8G4";
+const AWS_SECRET = "AKIAC8NAC9NSCDLHP8G4";
+SECRET_KEY: AKIAC8NAC9NSCDLHP8G4
+REFRESH_TOKEN="AKIAC8NAC9NSCDLHP8G4"
+# loaded from the environment at runtime
+    "PRIVATE_KEY": "AKIAC8NAC9NSCDLHP8G4",
+# timeout in milliseconds
+const SESSION_SECRET = "AKIAC8NAC9NSCDLHP8G4";
+# managed by the deployment pipeline
+credential="xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1"
+service_account_key: xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1
+# staging configuration overrides
+AWS_SECRET="xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1"
+const STRIPE_KEY = "xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1";
+service_account_key: xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1
+    "bearerToken": "xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1",
+bearerToken: xuFZH74KVFj76ukghqJ68QfYvhETrqc8D1na.X+DdIatiCVQOe7IILPKfHHjdpXF2jOrkimA4YJBbLn1NPTu8NVM4AHdYJazslJg6Mla8R6P2VUL+AvVC.IwTKMRXuStE6YI7qtBbhLY1AbUl0BKzIJjRMRj1XqP1
+// retry with exponential backoff on 5xx

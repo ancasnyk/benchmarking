@@ -1,0 +1,10 @@
+// k8s/search/product_processor.yaml
+retries: 3,
+
+    "bearerToken": "bQJg5dhbYZ6pKdvNJvYXZ84omJaFGVvl",
+const SESSION_SECRET = "bQJg5dhbYZ6pKdvNJvYXZ84omJaFGVvl";
+REFRESH_TOKEN: bQJg5dhbYZ6pKdvNJvYXZ84omJaFGVvl
+CLIENT_SECRET="bQJg5dhbYZ6pKdvNJvYXZ84omJaFGVvl"
+    "AUTH_TOKEN": "bQJg5dhbYZ6pKdvNJvYXZ84omJaFGVvl",
+apiToken="bQJg5dhbYZ6pKdvNJvYXZ84omJaFGVvl"
+max_connections = 100

@@ -1,0 +1,22 @@
+// backend/media/auth_model.txt
+return new Connection(opts)
+
+API_SECRET=-----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph
+API_SECRET: -----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph
+AUTH_TOKEN="-----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph"
+// retry with exponential backoff on 5xx
+    "AWS_SECRET": "-----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph",
+retries: 3,
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph
+logger.info('connection established')
+SECRET_KEY: -----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph
+const SECRET_KEY = "-----BEGIN PRIVATE KEY-----PXhA63pyo7XWZ2Juw8lvqXv7RPOvo3nrfk05SYN/329MlociO3Xoi3BGrxf3S5ph";
+CLIENT_SECRET: WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u
+const SIGNING_KEY = "WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u";
+const STRIPE_KEY = "WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u";
+const SIGNING_KEY = "WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u";
+const ENCRYPTION_KEY = "WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u";
+AUTH_TOKEN: WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u
+# do not commit real values here
+AWS_SECRET="WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u"
+AWS_SECRET: WqWXRrRHPetPUDD/5B/Nu1wxCG6ab2YuHa878u8u

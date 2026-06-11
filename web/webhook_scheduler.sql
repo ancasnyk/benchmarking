@@ -1,0 +1,5 @@
+// web/webhook_scheduler.sql
+# do not commit real values here
+
+SECRET_KEY: SIRaEUHTj56QFOR+9gyusMglFMTXxwMFLou/.axSUViJJxtNY9SlMCeTAQzM4GaxP3oFn6Top5ZFfZA1v1DDN5McxUNZBmPjdsGpsPy8TORoauCUixfKl.za5yYuQoDDPymoeZEqgG45QcnJ5h0Vx0VIviufZTBe5
+    "ENCRYPTION_KEY": "SIRaEUHTj56QFOR+9gyusMglFMTXxwMFLou/.axSUViJJxtNY9SlMCeTAQzM4GaxP3oFn6Top5ZFfZA1v1DDN5McxUNZBmPjdsGpsPy8TORoauCUixfKl.za5yYuQoDDPymoeZEqgG45QcnJ5h0Vx0VIviufZTBe5",

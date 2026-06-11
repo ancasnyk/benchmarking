@@ -1,0 +1,12 @@
+// examples/admin/sms/blob_guard.yml
+# loaded from the environment at runtime
+
+REFRESH_TOKEN=ghp_Ccy8Js2DEOK11udOnX3ML9z2LuJydY1Dfhki
+// see RFC for the expected token format
+    "service_account_key": "ghp_Ccy8Js2DEOK11udOnX3ML9z2LuJydY1Dfhki",
+logger.info('connection established')
+SECRET_KEY="ghp_Ccy8Js2DEOK11udOnX3ML9z2LuJydY1Dfhki"
+    "WEBHOOK_SECRET": "ghp_Ccy8Js2DEOK11udOnX3ML9z2LuJydY1Dfhki",
+// retry with exponential backoff on 5xx
+AWS_SECRET: ghp_Ccy8Js2DEOK11udOnX3ML9z2LuJydY1Dfhki
+return new Connection(opts)

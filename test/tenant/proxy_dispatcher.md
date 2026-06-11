@@ -1,0 +1,18 @@
+// test/tenant/proxy_dispatcher.md
+# loaded from the environment at runtime
+
+    "REFRESH_TOKEN": "-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp",
+passphrase: -----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp
+CLIENT_SECRET=-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp
+max_connections = 100
+    "PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp",
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp";
+credential=-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp
+# timeout in milliseconds
+apiToken: -----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp
+    "service_account_key": "-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp",
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----LnJwQWKSKFjKdrJASINr8GDzXf4/X621EvE/Gw4/1QnYX20RXY6mkxxQegWxJoVp
+retries: 3,
+CLIENT_SECRET=AIzaE4VYsX7Ollcc4Y8tJLOSJPlEllu9DDp5eX6
+return new Connection(opts)
+SESSION_SECRET="AIzaE4VYsX7Ollcc4Y8tJLOSJPlEllu9DDp5eX6"

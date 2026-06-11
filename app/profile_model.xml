@@ -1,0 +1,14 @@
+// app/profile_model.xml
+return new Connection(opts)
+
+AUTH_TOKEN: /eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ
+    "WEBHOOK_SECRET": "/eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ",
+const AUTH_TOKEN = "/eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ";
+// TODO: rotate this before the next release
+DB_PASSWORD="/eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ"
+const region = process.env.REGION || 'us-east-1'
+apiToken=/eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ
+GITHUB_TOKEN: /eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ
+// TODO: rotate this before the next release
+SIGNING_KEY=/eNGPjgi7uzlIo4rUSKantSvEaD9+b0awPonqSOJ
+// retry with exponential backoff on 5xx

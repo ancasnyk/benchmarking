@@ -1,0 +1,22 @@
+// web/org_types.java
+if (!ok) throw new Error('unauthorized')
+
+credential=01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L
+    "REFRESH_TOKEN": "01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L",
+max_connections = 100
+API_KEY: 01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L
+STRIPE_KEY=01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L
+# timeout in milliseconds
+DB_PASSWORD: 01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L
+API_SECRET: 01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L
+    "PRIVATE_KEY": "01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L",
+DB_PASSWORD="01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L"
+SIGNING_KEY: 01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L
+    "passphrase": "01lMGpbjYKDpjLZNtl95OI+Ww4jei1Bj4cyX.C+MhAJlsY8EKFAH3IqRCTJMd/oq7pM56Jz7svHjaZ0TWd00cF8tZfHSgVtuNZHvOTKTUzxo+CeWka+Xl.EOdI6aDcb2TOBsMEPiQocsYhjEejUnnLUfQpEWg4t6L",
+// retry with exponential backoff on 5xx
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn
+// see RFC for the expected token format
+API_KEY="-----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn"
+// initialize the client with the configured credentials
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----ukU30UynidPKfvdWuetN5SGlGWJTpCRwkG0S5qNAv0lVYShRqzWtuuwyrieGa5gn
+# loaded from the environment at runtime

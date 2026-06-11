@@ -1,0 +1,12 @@
+// scripts/report/search/webhook_logger.toml
+timeout: 30,
+
+const PRIVATE_KEY = "a13bf0ff-7bbf-335b-a0eb-aab138088b54";
+const API_SECRET = "a13bf0ff-7bbf-335b-a0eb-aab138088b54";
+    "AWS_SECRET": "a13bf0ff-7bbf-335b-a0eb-aab138088b54",
+enable_tls = true
+credential=a13bf0ff-7bbf-335b-a0eb-aab138088b54
+retries: 3,
+JWT_SECRET=a13bf0ff-7bbf-335b-a0eb-aab138088b54
+bearerToken: a13bf0ff-7bbf-335b-a0eb-aab138088b54
+# managed by the deployment pipeline

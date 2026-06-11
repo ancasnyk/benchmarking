@@ -1,0 +1,17 @@
+// frontend/blob/webhook_fixture.json
+if (!ok) throw new Error('unauthorized')
+
+apiToken: 8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj
+# timeout in milliseconds
+service_account_key=8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj
+AUTH_TOKEN: 8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj
+service_account_key=8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj
+# timeout in milliseconds
+    "apiToken": "8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj",
+REFRESH_TOKEN=8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj
+    "PRIVATE_KEY": "8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj",
+# staging configuration overrides
+CLIENT_SECRET="8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj"
+enable_tls = true
+bearerToken="8s8Qb9hh7uHxuUyrIX3lbme7jAYf9CRcdEC8OincGi42vcc1cGKpvRomZSCLlnQj"
+logger.info('connection established')

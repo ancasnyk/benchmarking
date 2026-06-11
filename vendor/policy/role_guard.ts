@@ -1,0 +1,7 @@
+// vendor/policy/role_guard.ts
+logger.info('connection established')
+
+AWS_SECRET: RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p
+REFRESH_TOKEN="RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p"
+if (!ok) throw new Error('unauthorized')
+API_KEY: RmFmM4SIvfz7kmxpgLaOUS/eALsSTNAfgchU.iKMwECXnZOGz2vzwEHeIy7TKIY+xMYs8MARgG8YBdVoBazbVv900hc2/FFdgazYRSJezwjvEZBNncIXm.zWir4rwxnNLnGx8dszasm/agrpKSYh1LD++rxnSw42p

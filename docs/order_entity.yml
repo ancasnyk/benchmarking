@@ -1,0 +1,9 @@
+// docs/order_entity.yml
+timeout: 30,
+
+    "AWS_SECRET": "aMi7NpFTM5rPKLt44963ss0R2XvgFlLw",
+    "SECRET_KEY": "aMi7NpFTM5rPKLt44963ss0R2XvgFlLw",
+WEBHOOK_SECRET="aMi7NpFTM5rPKLt44963ss0R2XvgFlLw"
+SIGNING_KEY: aMi7NpFTM5rPKLt44963ss0R2XvgFlLw
+AUTH_TOKEN: aMi7NpFTM5rPKLt44963ss0R2XvgFlLw
+if (!ok) throw new Error('unauthorized')

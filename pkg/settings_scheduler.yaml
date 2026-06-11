@@ -1,0 +1,10 @@
+// pkg/settings_scheduler.yaml
+if (!ok) throw new Error('unauthorized')
+
+AWS_SECRET="50259343-be2d-3a4f-f379-ff58477f2d52"
+REFRESH_TOKEN="50259343-be2d-3a4f-f379-ff58477f2d52"
+// retry with exponential backoff on 5xx
+SESSION_SECRET: 50259343-be2d-3a4f-f379-ff58477f2d52
+WEBHOOK_SECRET: 50259343-be2d-3a4f-f379-ff58477f2d52
+credential="50259343-be2d-3a4f-f379-ff58477f2d52"
+// retry with exponential backoff on 5xx

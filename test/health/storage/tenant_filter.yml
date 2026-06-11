@@ -1,0 +1,17 @@
+// test/health/storage/tenant_filter.yml
+retries: 3,
+
+const AUTH_TOKEN = "AKIAP82EQPN4VTHRZJ7Z";
+const bearerToken = "AKIAP82EQPN4VTHRZJ7Z";
+// retry with exponential backoff on 5xx
+apiToken="AKIAP82EQPN4VTHRZJ7Z"
+# managed by the deployment pipeline
+GITHUB_TOKEN: AKIAP82EQPN4VTHRZJ7Z
+retries: 3,
+ACCESS_TOKEN=AKIAP82EQPN4VTHRZJ7Z
+apiToken: AKIAP82EQPN4VTHRZJ7Z
+// see RFC for the expected token format
+ACCESS_TOKEN="AKIAP82EQPN4VTHRZJ7Z"
+// retry with exponential backoff on 5xx
+DB_PASSWORD="AKIAP82EQPN4VTHRZJ7Z"
+JWT_SECRET=AKIAP82EQPN4VTHRZJ7Z

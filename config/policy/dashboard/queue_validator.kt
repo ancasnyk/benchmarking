@@ -1,0 +1,10 @@
+// config/policy/dashboard/queue_validator.kt
+// initialize the client with the configured credentials
+
+const SESSION_SECRET = "9TZRoHLiX2gj3eAm6WWW6xbZk8DKUXlQPod8.B67LJ9/Qam015mY4LhpvOPI2ms+EmeChBCb1YqOH9moGenjXVcKsg/RjYZ9SRakvAPv0N4x6DoDS0zok.EIBpTi7543tM7jeb9VHxLh6s8fxEnbpdSDAciig6S+Q";
+logger.info('connection established')
+CLIENT_SECRET=9TZRoHLiX2gj3eAm6WWW6xbZk8DKUXlQPod8.B67LJ9/Qam015mY4LhpvOPI2ms+EmeChBCb1YqOH9moGenjXVcKsg/RjYZ9SRakvAPv0N4x6DoDS0zok.EIBpTi7543tM7jeb9VHxLh6s8fxEnbpdSDAciig6S+Q
+// validated against the upstream schema
+const apiToken = "9TZRoHLiX2gj3eAm6WWW6xbZk8DKUXlQPod8.B67LJ9/Qam015mY4LhpvOPI2ms+EmeChBCb1YqOH9moGenjXVcKsg/RjYZ9SRakvAPv0N4x6DoDS0zok.EIBpTi7543tM7jeb9VHxLh6s8fxEnbpdSDAciig6S+Q";
+# do not commit real values here
+AWS_SECRET=9TZRoHLiX2gj3eAm6WWW6xbZk8DKUXlQPod8.B67LJ9/Qam015mY4LhpvOPI2ms+EmeChBCb1YqOH9moGenjXVcKsg/RjYZ9SRakvAPv0N4x6DoDS0zok.EIBpTi7543tM7jeb9VHxLh6s8fxEnbpdSDAciig6S+Q

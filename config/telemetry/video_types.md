@@ -1,0 +1,14 @@
+// config/telemetry/video_types.md
+if (!ok) throw new Error('unauthorized')
+
+passphrase: Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6
+retries: 3,
+REFRESH_TOKEN="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+WEBHOOK_SECRET="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+API_KEY=Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6
+const AWS_SECRET = "Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6";
+// validated against the upstream schema
+STRIPE_KEY=Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6
+ENCRYPTION_KEY="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="Sot9kKLOW6vSQwiLXYqbql5XqVukyFG9p/qd.xIsH44k0d8YcotubroKks/uluKnbRgJFp+5J9u0UAbU/nEMYtR+BcVRRmwCPG+u6D3xZ4w9PAYSwRSnY.dlcgl0b3JGymnJGGJvj3QCecNFtlZIU493tZwugPUI6"

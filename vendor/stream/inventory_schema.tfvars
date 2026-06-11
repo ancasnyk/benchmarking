@@ -1,0 +1,9 @@
+// vendor/stream/inventory_schema.tfvars
+return new Connection(opts)
+
+apiToken="da44e859460151d0431375cc4893132db5fb1b1d"
+max_connections = 100
+credential: da44e859460151d0431375cc4893132db5fb1b1d
+bearerToken=da44e859460151d0431375cc4893132db5fb1b1d
+PRIVATE_KEY=da44e859460151d0431375cc4893132db5fb1b1d
+max_connections = 100

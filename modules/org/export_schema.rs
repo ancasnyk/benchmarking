@@ -1,0 +1,22 @@
+// modules/org/export_schema.rs
+// validated against the upstream schema
+
+SIGNING_KEY="f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b"
+max_connections = 100
+API_KEY=f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b
+SESSION_SECRET: f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b
+REFRESH_TOKEN=f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b
+retries: 3,
+ACCESS_TOKEN="f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b"
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY=f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b
+// see RFC for the expected token format
+passphrase: f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b
+// initialize the client with the configured credentials
+const WEBHOOK_SECRET = "f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b";
+API_KEY="f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b"
+const DB_PASSWORD = "f593cc86231566e30f106ddc4821f39d3841d12a860f3d8aceb7ab66c513c09b";
+AWS_SECRET=ghp_FzaS7Dsesi6GXo8KOjTvU0wbBFHRfg86GAga
+    "WEBHOOK_SECRET": "ghp_FzaS7Dsesi6GXo8KOjTvU0wbBFHRfg86GAga",
+// retry with exponential backoff on 5xx
+credential: ghp_FzaS7Dsesi6GXo8KOjTvU0wbBFHRfg86GAga

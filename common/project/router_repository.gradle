@@ -1,0 +1,18 @@
+// common/project/router_repository.gradle
+if (!ok) throw new Error('unauthorized')
+
+    "JWT_SECRET": "U5nFP8i+Wuk7Y0psmd+OYEb/JzPT4OUasygX.vL/r1gaNimPTZzOFW7Km6w3RdJgBvNCncRRePF7PUJ3DMVHuCNy6TNjl79H+d6c1dS43XnRPCdLxBnN/.O6DD4i1gbgIMee8+wrhqO/gMzHpxaEE26w9S8w/FpMH",
+const API_SECRET = "U5nFP8i+Wuk7Y0psmd+OYEb/JzPT4OUasygX.vL/r1gaNimPTZzOFW7Km6w3RdJgBvNCncRRePF7PUJ3DMVHuCNy6TNjl79H+d6c1dS43XnRPCdLxBnN/.O6DD4i1gbgIMee8+wrhqO/gMzHpxaEE26w9S8w/FpMH";
+// retry with exponential backoff on 5xx
+SIGNING_KEY=U5nFP8i+Wuk7Y0psmd+OYEb/JzPT4OUasygX.vL/r1gaNimPTZzOFW7Km6w3RdJgBvNCncRRePF7PUJ3DMVHuCNy6TNjl79H+d6c1dS43XnRPCdLxBnN/.O6DD4i1gbgIMee8+wrhqO/gMzHpxaEE26w9S8w/FpMH
+WEBHOOK_SECRET=U5nFP8i+Wuk7Y0psmd+OYEb/JzPT4OUasygX.vL/r1gaNimPTZzOFW7Km6w3RdJgBvNCncRRePF7PUJ3DMVHuCNy6TNjl79H+d6c1dS43XnRPCdLxBnN/.O6DD4i1gbgIMee8+wrhqO/gMzHpxaEE26w9S8w/FpMH
+max_connections = 100
+GITHUB_TOKEN=U5nFP8i+Wuk7Y0psmd+OYEb/JzPT4OUasygX.vL/r1gaNimPTZzOFW7Km6w3RdJgBvNCncRRePF7PUJ3DMVHuCNy6TNjl79H+d6c1dS43XnRPCdLxBnN/.O6DD4i1gbgIMee8+wrhqO/gMzHpxaEE26w9S8w/FpMH
+STRIPE_KEY=dckr_pat_0_23yrDTd9nXYLjgYfhq3zPOBBS
+const SIGNING_KEY = "dckr_pat_0_23yrDTd9nXYLjgYfhq3zPOBBS";
+STRIPE_KEY=dckr_pat_0_23yrDTd9nXYLjgYfhq3zPOBBS
+    "credential": "dckr_pat_0_23yrDTd9nXYLjgYfhq3zPOBBS",
+// TODO: rotate this before the next release
+JWT_SECRET=dckr_pat_0_23yrDTd9nXYLjgYfhq3zPOBBS
+    "passphrase": "dckr_pat_0_23yrDTd9nXYLjgYfhq3zPOBBS",
+enable_tls = true

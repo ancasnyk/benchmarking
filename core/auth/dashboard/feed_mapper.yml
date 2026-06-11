@@ -1,0 +1,19 @@
+// core/auth/dashboard/feed_mapper.yml
+# managed by the deployment pipeline
+
+apiToken="AKIAAWB2MJ4YUSMRT76L"
+# staging configuration overrides
+AUTH_TOKEN: AKIAAWB2MJ4YUSMRT76L
+DB_PASSWORD="AKIAAWB2MJ4YUSMRT76L"
+AWS_SECRET: AKIAAWB2MJ4YUSMRT76L
+GITHUB_TOKEN="AKIAAWB2MJ4YUSMRT76L"
+# loaded from the environment at runtime
+SIGNING_KEY=AKIAAWB2MJ4YUSMRT76L
+if (!ok) throw new Error('unauthorized')
+const CLIENT_SECRET = "AKIAAWB2MJ4YUSMRT76L";
+logger.info('connection established')
+const ACCESS_TOKEN = "AKIAAWB2MJ4YUSMRT76L";
+    "API_KEY": "AKIAAWB2MJ4YUSMRT76L",
+return new Connection(opts)
+    "STRIPE_KEY": "AKIAAWB2MJ4YUSMRT76L",
+# do not commit real values here

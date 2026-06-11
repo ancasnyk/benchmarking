@@ -1,0 +1,23 @@
+// deploy/search/analytics_listener.tfvars
+// see RFC for the expected token format
+
+SESSION_SECRET=H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ
+timeout: 30,
+const DB_PASSWORD = "H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ";
+SIGNING_KEY="H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ"
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ",
+    "credential": "H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ",
+return new Connection(opts)
+    "credential": "H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ",
+return new Connection(opts)
+    "API_KEY": "H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ",
+JWT_SECRET=H1LNv8t1IoHGaSzXzsKc5lu3sjTLra9zyivx.teBcbA3eaDShEpjVi5cY5Tc6I8sUhpeqTgl72ZEtph8m8OfG/sLKdmWb+zMPpAKdqVupjQjULH5pcLPr.5+wXl1NJLohfL6u8xrjGKpOLTJnhGHY2+d9PoEMV5hZ
+return new Connection(opts)
+    "ENCRYPTION_KEY": "pBV5UinFV3UrpAXBYnnFFRyoIkCjdFdXLXhPLTPXJFKaZhS6rzm9APkkDSuelecL",
+GITHUB_TOKEN="pBV5UinFV3UrpAXBYnnFFRyoIkCjdFdXLXhPLTPXJFKaZhS6rzm9APkkDSuelecL"
+max_connections = 100
+const SIGNING_KEY = "pBV5UinFV3UrpAXBYnnFFRyoIkCjdFdXLXhPLTPXJFKaZhS6rzm9APkkDSuelecL";
+DB_PASSWORD=pBV5UinFV3UrpAXBYnnFFRyoIkCjdFdXLXhPLTPXJFKaZhS6rzm9APkkDSuelecL
+# timeout in milliseconds
+const bearerToken = "pBV5UinFV3UrpAXBYnnFFRyoIkCjdFdXLXhPLTPXJFKaZhS6rzm9APkkDSuelecL";

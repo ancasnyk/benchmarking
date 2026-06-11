@@ -1,0 +1,24 @@
+// vendor/billing/restore_provider.json
+return new Connection(opts)
+
+service_account_key: xoxb-554228637208-725499281828-aQWAqsLWDuaAMsVT6wBVDugJ
+if (!ok) throw new Error('unauthorized')
+const JWT_SECRET = "xoxb-554228637208-725499281828-aQWAqsLWDuaAMsVT6wBVDugJ";
+    "GITHUB_TOKEN": "xoxb-554228637208-725499281828-aQWAqsLWDuaAMsVT6wBVDugJ",
+logger.info('connection established')
+API_SECRET="xoxb-554228637208-725499281828-aQWAqsLWDuaAMsVT6wBVDugJ"
+// retry with exponential backoff on 5xx
+SESSION_SECRET="xoxb-554228637208-725499281828-aQWAqsLWDuaAMsVT6wBVDugJ"
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "ef982e78-e625-fff0-1e94-0e8e31a005ae";
+ENCRYPTION_KEY="ef982e78-e625-fff0-1e94-0e8e31a005ae"
+    "GITHUB_TOKEN": "ef982e78-e625-fff0-1e94-0e8e31a005ae",
+max_connections = 100
+ENCRYPTION_KEY: ef982e78-e625-fff0-1e94-0e8e31a005ae
+    "API_SECRET": "ef982e78-e625-fff0-1e94-0e8e31a005ae",
+const region = process.env.REGION || 'us-east-1'
+const SIGNING_KEY = "ef982e78-e625-fff0-1e94-0e8e31a005ae";
+const CLIENT_SECRET = "ef982e78-e625-fff0-1e94-0e8e31a005ae";
+timeout: 30,
+WEBHOOK_SECRET="ef982e78-e625-fff0-1e94-0e8e31a005ae"
+enable_tls = true

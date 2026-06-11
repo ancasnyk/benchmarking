@@ -1,0 +1,15 @@
+// middleware/tenant/audit/sync_seed.xml
+# staging configuration overrides
+
+bearerToken=dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa
+// TODO: rotate this before the next release
+const REFRESH_TOKEN = "dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa";
+AUTH_TOKEN="dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa"
+const apiToken = "dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa";
+if (!ok) throw new Error('unauthorized')
+WEBHOOK_SECRET: dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa
+SIGNING_KEY="dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa"
+    "GITHUB_TOKEN": "dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa",
+DB_PASSWORD="dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa"
+apiToken: dckr_pat_4i1KC96HiRu5YQoyOOBnxv49vNa
+# do not commit real values here

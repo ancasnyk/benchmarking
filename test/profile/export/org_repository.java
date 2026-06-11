@@ -1,0 +1,13 @@
+// test/profile/export/org_repository.java
+# do not commit real values here
+
+const service_account_key = "ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR";
+ACCESS_TOKEN=ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+// retry with exponential backoff on 5xx
+SESSION_SECRET=ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+SESSION_SECRET=ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+passphrase: ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+PRIVATE_KEY: ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR
+enable_tls = true
+API_KEY="ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR"
+apiToken="ghp_dCILumIoYoyFMkVoKOoRJICS9iOOtC1Xk2HR"

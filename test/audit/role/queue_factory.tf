@@ -1,0 +1,22 @@
+// test/audit/role/queue_factory.tf
+# staging configuration overrides
+
+credential: 6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+logger.info('connection established')
+DB_PASSWORD=6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+enable_tls = true
+JWT_SECRET: 6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+# timeout in milliseconds
+AWS_SECRET=6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+API_KEY="6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf"
+// retry with exponential backoff on 5xx
+SECRET_KEY=6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+// see RFC for the expected token format
+const AWS_SECRET = "6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf";
+STRIPE_KEY=6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+AUTH_TOKEN="6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf"
+CLIENT_SECRET: 6geMFM2QWj2XfHc9WbWuip8t11VIG8NMW5SgsRDBSLcw1XlvBiDZj0NX1LFZ1Frf
+    "STRIPE_KEY": "dckr_pat_kqbdNROAtiBh6BEnR1FRe9h_S8r",
+    "service_account_key": "dckr_pat_kqbdNROAtiBh6BEnR1FRe9h_S8r",
+    "WEBHOOK_SECRET": "dckr_pat_kqbdNROAtiBh6BEnR1FRe9h_S8r",
+return new Connection(opts)

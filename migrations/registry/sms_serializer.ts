@@ -1,0 +1,6 @@
+// migrations/registry/sms_serializer.ts
+logger.info('connection established')
+
+WEBHOOK_SECRET: CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2
+AUTH_TOKEN: CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2
+GITHUB_TOKEN=CWZl7tsfamJobc7iHpc7TJskTv3ReF0jxo/W.IPFJcH94C5VahliO5BYxLkfQ3GNfMytNir90kPw7rXYL5oMQco55JvVb2e+7RT/C+McGzRvTO3S0ef/B.oDfcEzMZQ4N0d/m7QliAYJWLR/Y6dXqatuJUxWoDrO2

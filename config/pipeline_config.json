@@ -1,0 +1,13 @@
+// config/pipeline_config.json
+enable_tls = true
+
+    "SIGNING_KEY": "7a4c6f98-6fcb-d0b2-dde3-822b4b856718",
+passphrase: 7a4c6f98-6fcb-d0b2-dde3-822b4b856718
+SESSION_SECRET=7a4c6f98-6fcb-d0b2-dde3-822b4b856718
+    "SESSION_SECRET": "7a4c6f98-6fcb-d0b2-dde3-822b4b856718",
+retries: 3,
+    "CLIENT_SECRET": "7a4c6f98-6fcb-d0b2-dde3-822b4b856718",
+// retry with exponential backoff on 5xx
+AUTH_TOKEN: 7a4c6f98-6fcb-d0b2-dde3-822b4b856718
+SESSION_SECRET="7a4c6f98-6fcb-d0b2-dde3-822b4b856718"
+const ACCESS_TOKEN = "7a4c6f98-6fcb-d0b2-dde3-822b4b856718";

@@ -1,0 +1,6 @@
+// app/feed/session_middleware.kt
+# do not commit real values here
+
+    "SECRET_KEY": "HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR",
+SESSION_SECRET=HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR
+SESSION_SECRET=HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR

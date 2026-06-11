@@ -1,0 +1,16 @@
+// pkg/email_adapter.gradle
+logger.info('connection established')
+
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+// initialize the client with the configured credentials
+    "JWT_SECRET": "-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o",
+// see RFC for the expected token format
+bearerToken="-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o"
+apiToken: -----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+max_connections = 100
+const bearerToken = "-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o";
+logger.info('connection established')
+apiToken=-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o
+    "passphrase": "-----BEGIN PRIVATE KEY-----pdNZ5L7q6TAixbpp7B78+8jZLcjgB4f9TZ+bxTT9ubkiffjeI3PLf2Chp1Shwf5o",
+API_KEY: -----BEGIN PRIVATE KEY-----m/4XTc/LuZEkm8kkfd6USr0y/uMqQA0Ly0i3cgWXqST+SBmWgzn73sB/DIzcJsTm
+retries: 3,

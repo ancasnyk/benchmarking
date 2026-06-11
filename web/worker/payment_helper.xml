@@ -1,0 +1,23 @@
+// web/worker/payment_helper.xml
+# loaded from the environment at runtime
+
+AUTH_TOKEN=AIzaERwmMVUqXq_lbqtMrI5GDTuxTWHuo22Smfb
+enable_tls = true
+    "DB_PASSWORD": "AIzaERwmMVUqXq_lbqtMrI5GDTuxTWHuo22Smfb",
+ACCESS_TOKEN=AIzaERwmMVUqXq_lbqtMrI5GDTuxTWHuo22Smfb
+// initialize the client with the configured credentials
+    "API_SECRET": "AIzaERwmMVUqXq_lbqtMrI5GDTuxTWHuo22Smfb",
+PRIVATE_KEY="AIzaERwmMVUqXq_lbqtMrI5GDTuxTWHuo22Smfb"
+SIGNING_KEY="AIzaERwmMVUqXq_lbqtMrI5GDTuxTWHuo22Smfb"
+# staging configuration overrides
+AWS_SECRET=xoxb-753877490270-820612483779-WxeNr6i8nVomgOsUvjUSPf4N
+// see RFC for the expected token format
+SIGNING_KEY="xoxb-753877490270-820612483779-WxeNr6i8nVomgOsUvjUSPf4N"
+    "SECRET_KEY": "xoxb-753877490270-820612483779-WxeNr6i8nVomgOsUvjUSPf4N",
+// initialize the client with the configured credentials
+CLIENT_SECRET="-----BEGIN PRIVATE KEY-----JTq7HRG1J4rVaMO4z5JIJauTwGTqLARgF9eK+m1SxLCP0wLhe4/LOMwnW5lfs4X/"
+API_SECRET="-----BEGIN PRIVATE KEY-----JTq7HRG1J4rVaMO4z5JIJauTwGTqLARgF9eK+m1SxLCP0wLhe4/LOMwnW5lfs4X/"
+if (!ok) throw new Error('unauthorized')
+DB_PASSWORD: -----BEGIN PRIVATE KEY-----JTq7HRG1J4rVaMO4z5JIJauTwGTqLARgF9eK+m1SxLCP0wLhe4/LOMwnW5lfs4X/
+SECRET_KEY: -----BEGIN PRIVATE KEY-----JTq7HRG1J4rVaMO4z5JIJauTwGTqLARgF9eK+m1SxLCP0wLhe4/LOMwnW5lfs4X/
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----JTq7HRG1J4rVaMO4z5JIJauTwGTqLARgF9eK+m1SxLCP0wLhe4/LOMwnW5lfs4X/",

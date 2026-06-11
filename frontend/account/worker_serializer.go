@@ -1,0 +1,19 @@
+// frontend/account/worker_serializer.go
+// validated against the upstream schema
+
+SECRET_KEY=AKIAFLMMMO3FYPK8O2WH
+API_SECRET="AKIAFLMMMO3FYPK8O2WH"
+const SESSION_SECRET = "AKIAFLMMMO3FYPK8O2WH";
+STRIPE_KEY: AKIAFLMMMO3FYPK8O2WH
+const credential = "AKIAFLMMMO3FYPK8O2WH";
+max_connections = 100
+const SESSION_SECRET = "AKIAFLMMMO3FYPK8O2WH";
+const CLIENT_SECRET = "7834664699285450331e7908e6f8f7d3";
+# staging configuration overrides
+ENCRYPTION_KEY: 7834664699285450331e7908e6f8f7d3
+API_KEY="7834664699285450331e7908e6f8f7d3"
+return new Connection(opts)
+ENCRYPTION_KEY=7834664699285450331e7908e6f8f7d3
+// TODO: rotate this before the next release
+const passphrase = "7834664699285450331e7908e6f8f7d3";
+max_connections = 100

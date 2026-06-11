@@ -1,0 +1,15 @@
+// build/export/pipeline/import_handler.cs
+max_connections = 100
+
+const bearerToken = "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3";
+# staging configuration overrides
+const WEBHOOK_SECRET = "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3";
+credential: CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+# managed by the deployment pipeline
+const CLIENT_SECRET = "CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3";
+service_account_key=CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+logger.info('connection established')
+service_account_key: CQSmHFfRs7KPEhCwYbSZEF0difazYLrpFSx3Tlu8k9A8uEPoFBRdMklTZIRqJml3
+    "PRIVATE_KEY": "AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p",
+passphrase=AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p
+GITHUB_TOKEN: AIzasbfWzyxlEWcNRUyHJ9tnXQECFGM5MELfE4p

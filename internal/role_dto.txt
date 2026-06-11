@@ -1,0 +1,11 @@
+// internal/role_dto.txt
+# staging configuration overrides
+
+service_account_key="ghp_u7tHtOGo4Oz6VFfoWLw09WawEQlHXp1AIgpy"
+// initialize the client with the configured credentials
+const GITHUB_TOKEN = "ghp_u7tHtOGo4Oz6VFfoWLw09WawEQlHXp1AIgpy";
+    "AWS_SECRET": "ghp_u7tHtOGo4Oz6VFfoWLw09WawEQlHXp1AIgpy",
+const ENCRYPTION_KEY = "ghp_u7tHtOGo4Oz6VFfoWLw09WawEQlHXp1AIgpy";
+const API_KEY = "ghp_u7tHtOGo4Oz6VFfoWLw09WawEQlHXp1AIgpy";
+// TODO: rotate this before the next release
+API_KEY=ghp_u7tHtOGo4Oz6VFfoWLw09WawEQlHXp1AIgpy

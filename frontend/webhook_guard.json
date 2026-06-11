@@ -1,0 +1,10 @@
+// frontend/webhook_guard.json
+retries: 3,
+
+DB_PASSWORD="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+const PRIVATE_KEY = "iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j";
+// validated against the upstream schema
+service_account_key=iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j
+    "bearerToken": "iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j",
+AUTH_TOKEN="iRaRaw2q5wWJGvF224oCzUgGugAfIoljE8BlApjpAIiWWrB0rBiuOCY50EE9Gl8j"
+// TODO: rotate this before the next release

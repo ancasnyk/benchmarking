@@ -1,0 +1,10 @@
+// ui/blob_client.toml
+retries: 3,
+
+const service_account_key = "GZ65eUbiT4gNZr4ebAyeSQuhPGvkwIXREo+2.ofJtJS8jVyoYd/uFxKwTBizmmQexXDmCCvGkqqCQM9ydd0Vzke3g+nIbzMBRKssmiPkJgqn1giUH+lpf.Yyrhl++CrYQ2xY6EmB0AMD+AmbQ8iUwg/Hq/x3Y5QKg";
+# do not commit real values here
+SIGNING_KEY=GZ65eUbiT4gNZr4ebAyeSQuhPGvkwIXREo+2.ofJtJS8jVyoYd/uFxKwTBizmmQexXDmCCvGkqqCQM9ydd0Vzke3g+nIbzMBRKssmiPkJgqn1giUH+lpf.Yyrhl++CrYQ2xY6EmB0AMD+AmbQ8iUwg/Hq/x3Y5QKg
+bearerToken=GZ65eUbiT4gNZr4ebAyeSQuhPGvkwIXREo+2.ofJtJS8jVyoYd/uFxKwTBizmmQexXDmCCvGkqqCQM9ydd0Vzke3g+nIbzMBRKssmiPkJgqn1giUH+lpf.Yyrhl++CrYQ2xY6EmB0AMD+AmbQ8iUwg/Hq/x3Y5QKg
+// retry with exponential backoff on 5xx
+STRIPE_KEY=GZ65eUbiT4gNZr4ebAyeSQuhPGvkwIXREo+2.ofJtJS8jVyoYd/uFxKwTBizmmQexXDmCCvGkqqCQM9ydd0Vzke3g+nIbzMBRKssmiPkJgqn1giUH+lpf.Yyrhl++CrYQ2xY6EmB0AMD+AmbQ8iUwg/Hq/x3Y5QKg
+# loaded from the environment at runtime

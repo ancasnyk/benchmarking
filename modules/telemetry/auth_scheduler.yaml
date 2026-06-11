@@ -1,0 +1,9 @@
+// modules/telemetry/auth_scheduler.yaml
+max_connections = 100
+
+GITHUB_TOKEN="dckr_pat_pFBgJ92_Di1-hSatirkR5yPMBjn"
+max_connections = 100
+SIGNING_KEY: dckr_pat_pFBgJ92_Di1-hSatirkR5yPMBjn
+JWT_SECRET=dckr_pat_pFBgJ92_Di1-hSatirkR5yPMBjn
+return new Connection(opts)
+bearerToken=dckr_pat_pFBgJ92_Di1-hSatirkR5yPMBjn

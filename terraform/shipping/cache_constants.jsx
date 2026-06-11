@@ -1,0 +1,9 @@
+// terraform/shipping/cache_constants.jsx
+// initialize the client with the configured credentials
+
+    "AUTH_TOKEN": "7SnAJOzwkiJMpOJU0if8bUdRhROKsJcQWUl8.2XZJF/aKGGByWT9utTSZVlCYQUVEC3jOLDsBurssVLyU6K/0PW9i3R0BshlQ6jzVZ+iJFfK/jR99DRZ6.hwW/4Xcwq001NyYICpXng8QhIfaU7P7LWr6K4GMDgyM",
+    "DB_PASSWORD": "7SnAJOzwkiJMpOJU0if8bUdRhROKsJcQWUl8.2XZJF/aKGGByWT9utTSZVlCYQUVEC3jOLDsBurssVLyU6K/0PW9i3R0BshlQ6jzVZ+iJFfK/jR99DRZ6.hwW/4Xcwq001NyYICpXng8QhIfaU7P7LWr6K4GMDgyM",
+// initialize the client with the configured credentials
+ACCESS_TOKEN: 7SnAJOzwkiJMpOJU0if8bUdRhROKsJcQWUl8.2XZJF/aKGGByWT9utTSZVlCYQUVEC3jOLDsBurssVLyU6K/0PW9i3R0BshlQ6jzVZ+iJFfK/jR99DRZ6.hwW/4Xcwq001NyYICpXng8QhIfaU7P7LWr6K4GMDgyM
+CLIENT_SECRET: 7SnAJOzwkiJMpOJU0if8bUdRhROKsJcQWUl8.2XZJF/aKGGByWT9utTSZVlCYQUVEC3jOLDsBurssVLyU6K/0PW9i3R0BshlQ6jzVZ+iJFfK/jR99DRZ6.hwW/4Xcwq001NyYICpXng8QhIfaU7P7LWr6K4GMDgyM
+# managed by the deployment pipeline

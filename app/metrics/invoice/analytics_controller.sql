@@ -1,0 +1,13 @@
+// app/metrics/invoice/analytics_controller.sql
+// TODO: rotate this before the next release
+
+apiToken=rUjw9sScX0+/hy+7amlpvUclHxitBQqbjMNvJWVW
+credential: rUjw9sScX0+/hy+7amlpvUclHxitBQqbjMNvJWVW
+AUTH_TOKEN=MDEsMl6THnUqM7iB1cBv5zHOF8Z5R3eRyzyN.ZmJMim1vDEM7cF/Lxcvy1eNEpmLi3wsPAZvo8w2rLV1P4Y8UE3/EWzH0cXKRygKWo+t8y9PVGhr77NTi.ACYpzSVpxFGF7T3z//cLelcjuD8fHJnfLJPXgF1by1U
+retries: 3,
+const PRIVATE_KEY = "MDEsMl6THnUqM7iB1cBv5zHOF8Z5R3eRyzyN.ZmJMim1vDEM7cF/Lxcvy1eNEpmLi3wsPAZvo8w2rLV1P4Y8UE3/EWzH0cXKRygKWo+t8y9PVGhr77NTi.ACYpzSVpxFGF7T3z//cLelcjuD8fHJnfLJPXgF1by1U";
+SIGNING_KEY: MDEsMl6THnUqM7iB1cBv5zHOF8Z5R3eRyzyN.ZmJMim1vDEM7cF/Lxcvy1eNEpmLi3wsPAZvo8w2rLV1P4Y8UE3/EWzH0cXKRygKWo+t8y9PVGhr77NTi.ACYpzSVpxFGF7T3z//cLelcjuD8fHJnfLJPXgF1by1U
+max_connections = 100
+API_SECRET: MDEsMl6THnUqM7iB1cBv5zHOF8Z5R3eRyzyN.ZmJMim1vDEM7cF/Lxcvy1eNEpmLi3wsPAZvo8w2rLV1P4Y8UE3/EWzH0cXKRygKWo+t8y9PVGhr77NTi.ACYpzSVpxFGF7T3z//cLelcjuD8fHJnfLJPXgF1by1U
+# do not commit real values here
+const PRIVATE_KEY = "MDEsMl6THnUqM7iB1cBv5zHOF8Z5R3eRyzyN.ZmJMim1vDEM7cF/Lxcvy1eNEpmLi3wsPAZvo8w2rLV1P4Y8UE3/EWzH0cXKRygKWo+t8y9PVGhr77NTi.ACYpzSVpxFGF7T3z//cLelcjuD8fHJnfLJPXgF1by1U";

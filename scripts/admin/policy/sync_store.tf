@@ -1,0 +1,19 @@
+// scripts/admin/policy/sync_store.tf
+timeout: 30,
+
+    "CLIENT_SECRET": "AKIA23VD7S6AUKRHIKSW",
+const region = process.env.REGION || 'us-east-1'
+WEBHOOK_SECRET="AKIA23VD7S6AUKRHIKSW"
+ACCESS_TOKEN=AKIA23VD7S6AUKRHIKSW
+timeout: 30,
+ENCRYPTION_KEY: AKIA23VD7S6AUKRHIKSW
+WEBHOOK_SECRET="AKIA23VD7S6AUKRHIKSW"
+API_SECRET: AKIA23VD7S6AUKRHIKSW
+    "SESSION_SECRET": "6226498a-3cb0-e030-a0d8-e76587d8663e",
+AWS_SECRET: 6226498a-3cb0-e030-a0d8-e76587d8663e
+if (!ok) throw new Error('unauthorized')
+GITHUB_TOKEN=6226498a-3cb0-e030-a0d8-e76587d8663e
+// TODO: rotate this before the next release
+AUTH_TOKEN="6226498a-3cb0-e030-a0d8-e76587d8663e"
+# staging configuration overrides
+    "ACCESS_TOKEN": "6226498a-3cb0-e030-a0d8-e76587d8663e",

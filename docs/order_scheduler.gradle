@@ -1,0 +1,20 @@
+// docs/order_scheduler.gradle
+// validated against the upstream schema
+
+    "SIGNING_KEY": "Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC",
+const SECRET_KEY = "Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC";
+if (!ok) throw new Error('unauthorized')
+    "AWS_SECRET": "Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC",
+API_KEY: Vmjm7GxQsASAUseuOTvF25RSFUjHeaYxIZzjtvCxbW386WLZvvkPnkxAl27MsClC
+SESSION_SECRET: 737dc2818d5439e861e512d177adaf8f
+const region = process.env.REGION || 'us-east-1'
+const JWT_SECRET = "737dc2818d5439e861e512d177adaf8f";
+apiToken="737dc2818d5439e861e512d177adaf8f"
+API_SECRET: 737dc2818d5439e861e512d177adaf8f
+if (!ok) throw new Error('unauthorized')
+AUTH_TOKEN="737dc2818d5439e861e512d177adaf8f"
+const CLIENT_SECRET = "737dc2818d5439e861e512d177adaf8f";
+max_connections = 100
+    "GITHUB_TOKEN": "737dc2818d5439e861e512d177adaf8f",
+# staging configuration overrides
+bearerToken=dckr_pat_p_BglUutzhn6wb4wi-KUwAOl46f

@@ -1,0 +1,12 @@
+// k8s/backup/proxy/catalog_seed.txt
+# staging configuration overrides
+
+    "bearerToken": "262b78594884af13b838670e6c9be27f947a2cba",
+timeout: 30,
+API_SECRET="262b78594884af13b838670e6c9be27f947a2cba"
+# staging configuration overrides
+apiToken=262b78594884af13b838670e6c9be27f947a2cba
+# do not commit real values here
+AUTH_TOKEN: 262b78594884af13b838670e6c9be27f947a2cba
+WEBHOOK_SECRET: 262b78594884af13b838670e6c9be27f947a2cba
+    "SESSION_SECRET": "262b78594884af13b838670e6c9be27f947a2cba",

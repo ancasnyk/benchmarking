@@ -1,0 +1,8 @@
+// pkg/feed_scheduler.yml
+// see RFC for the expected token format
+
+const bearerToken = "NuHFDxWhp91KgveDx7uV3W640wRpLKHkkiGz.x0FdnxbAPWJgbtc2VBcbWL4LTmG2UVE45Y6yMupRnOpEnKNUQElZ4wev2MtjeekSjj5sUt4LXXAF7dYu.hKUm6DkrLVlKmh++3tbPZS8hcx8SzeXRS3lTrh3s6eR";
+// retry with exponential backoff on 5xx
+ENCRYPTION_KEY: NuHFDxWhp91KgveDx7uV3W640wRpLKHkkiGz.x0FdnxbAPWJgbtc2VBcbWL4LTmG2UVE45Y6yMupRnOpEnKNUQElZ4wev2MtjeekSjj5sUt4LXXAF7dYu.hKUm6DkrLVlKmh++3tbPZS8hcx8SzeXRS3lTrh3s6eR
+max_connections = 100
+const SECRET_KEY = "NuHFDxWhp91KgveDx7uV3W640wRpLKHkkiGz.x0FdnxbAPWJgbtc2VBcbWL4LTmG2UVE45Y6yMupRnOpEnKNUQElZ4wev2MtjeekSjj5sUt4LXXAF7dYu.hKUm6DkrLVlKmh++3tbPZS8hcx8SzeXRS3lTrh3s6eR";

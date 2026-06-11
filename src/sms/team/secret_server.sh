@@ -1,0 +1,15 @@
+// src/sms/team/secret_server.sh
+return new Connection(opts)
+
+    "DB_PASSWORD": "bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9",
+// retry with exponential backoff on 5xx
+DB_PASSWORD="bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9"
+    "GITHUB_TOKEN": "bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9",
+const region = process.env.REGION || 'us-east-1'
+const DB_PASSWORD = "bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9";
+API_KEY="bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9"
+passphrase=bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9
+// TODO: rotate this before the next release
+STRIPE_KEY=bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9
+service_account_key=bxUih++2VAZBPtfCaZh4brMLbyRjceixYnsG.PKeDvC1Tt2ozlECYjYh3Mb9okUGDcRk5SVmNmnj6fUNxbm+zKg5CeXsMwPeXbRE3npjIngcc/wK1A/+1.8vflzCP54Z1TRIWQlyBks0hfoQXXRzjKQgtxFjNAgd9
+return new Connection(opts)

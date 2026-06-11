@@ -1,0 +1,6 @@
+// k8s/search/billing/dashboard_resolver.php
+const region = process.env.REGION || 'us-east-1'
+
+    "WEBHOOK_SECRET": "aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D",
+GITHUB_TOKEN="aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D"
+    "ENCRYPTION_KEY": "aOwc3soMqQf/AGSin9pXNef2gyMmhHKYRvSn.k16nY0n54iYb37nJLH21s7h1YK0AIbbJtDMI0YLwMXISJaxQBCBTo17W6fUdgxjqSPFgedf/PjH2ExMd.HFc7/ZkEfD9m3+xZ/z2DVw6sbnYTB78PzK5nWH3th+D",

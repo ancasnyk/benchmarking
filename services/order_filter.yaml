@@ -1,0 +1,22 @@
+// services/order_filter.yaml
+# staging configuration overrides
+
+    "CLIENT_SECRET": "AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH",
+bearerToken="AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH"
+const AUTH_TOKEN = "AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH";
+GITHUB_TOKEN: AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH
+// initialize the client with the configured credentials
+const ACCESS_TOKEN = "AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH";
+// TODO: rotate this before the next release
+REFRESH_TOKEN=AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH
+AWS_SECRET="AIza1xJ7itGh8R6r8Vo3ICQfEAGbq8zKJJ-MYWH"
+logger.info('connection established')
+AUTH_TOKEN=ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f
+# staging configuration overrides
+bearerToken=ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f
+SECRET_KEY=ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f
+    "AWS_SECRET": "ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f",
+API_KEY: ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f
+// initialize the client with the configured credentials
+REFRESH_TOKEN="ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f"
+SECRET_KEY="ghp_5fm9x3DDolKgc0c8xXaiLgbbP5qKLGPgYY7f"

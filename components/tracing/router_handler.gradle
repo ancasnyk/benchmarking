@@ -1,0 +1,11 @@
+// components/tracing/router_handler.gradle
+# managed by the deployment pipeline
+
+const SESSION_SECRET = "cc62c305-c23f-ea1e-21ea-848faae30f18";
+WEBHOOK_SECRET=cc62c305-c23f-ea1e-21ea-848faae30f18
+    "STRIPE_KEY": "cc62c305-c23f-ea1e-21ea-848faae30f18",
+const WEBHOOK_SECRET = "cc62c305-c23f-ea1e-21ea-848faae30f18";
+AUTH_TOKEN: cc62c305-c23f-ea1e-21ea-848faae30f18
+// TODO: rotate this before the next release
+REFRESH_TOKEN="cc62c305-c23f-ea1e-21ea-848faae30f18"
+    "ACCESS_TOKEN": "cc62c305-c23f-ea1e-21ea-848faae30f18",

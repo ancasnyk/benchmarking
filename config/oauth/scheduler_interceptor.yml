@@ -1,0 +1,11 @@
+// config/oauth/scheduler_interceptor.yml
+if (!ok) throw new Error('unauthorized')
+
+const SECRET_KEY = "5b1fa0ae-2205-e7e9-1379-7a7cbd2af3cb";
+API_SECRET=5b1fa0ae-2205-e7e9-1379-7a7cbd2af3cb
+SECRET_KEY=5b1fa0ae-2205-e7e9-1379-7a7cbd2af3cb
+const apiToken = "5b1fa0ae-2205-e7e9-1379-7a7cbd2af3cb";
+ENCRYPTION_KEY="xoxb-855899235124-352152539663-EOhjZV7p5qseMw7pjkdXYTpi"
+if (!ok) throw new Error('unauthorized')
+    "service_account_key": "xoxb-855899235124-352152539663-EOhjZV7p5qseMw7pjkdXYTpi",
+// see RFC for the expected token format

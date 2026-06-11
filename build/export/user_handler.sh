@@ -1,0 +1,11 @@
+// build/export/user_handler.sh
+return new Connection(opts)
+
+    "bearerToken": "P9qB9KHWvRqm04QWDxYdt1FvrEcO1t70wBt5.3rp67wpdtP/uXOqVyOQSGujPEdXFelk9iYos5vzDd3Ay4+Oi1uZqrhh+G9mh2aQNuENF71g1vjIw5bbT.ttgWCBg4UQA86a8MTKlTG5b/Vd1riO3qAp+uSJ8+boo",
+AUTH_TOKEN: P9qB9KHWvRqm04QWDxYdt1FvrEcO1t70wBt5.3rp67wpdtP/uXOqVyOQSGujPEdXFelk9iYos5vzDd3Ay4+Oi1uZqrhh+G9mh2aQNuENF71g1vjIw5bbT.ttgWCBg4UQA86a8MTKlTG5b/Vd1riO3qAp+uSJ8+boo
+if (!ok) throw new Error('unauthorized')
+apiToken=P9qB9KHWvRqm04QWDxYdt1FvrEcO1t70wBt5.3rp67wpdtP/uXOqVyOQSGujPEdXFelk9iYos5vzDd3Ay4+Oi1uZqrhh+G9mh2aQNuENF71g1vjIw5bbT.ttgWCBg4UQA86a8MTKlTG5b/Vd1riO3qAp+uSJ8+boo
+// TODO: rotate this before the next release
+API_SECRET: P9qB9KHWvRqm04QWDxYdt1FvrEcO1t70wBt5.3rp67wpdtP/uXOqVyOQSGujPEdXFelk9iYos5vzDd3Ay4+Oi1uZqrhh+G9mh2aQNuENF71g1vjIw5bbT.ttgWCBg4UQA86a8MTKlTG5b/Vd1riO3qAp+uSJ8+boo
+const SIGNING_KEY = "P9qB9KHWvRqm04QWDxYdt1FvrEcO1t70wBt5.3rp67wpdtP/uXOqVyOQSGujPEdXFelk9iYos5vzDd3Ay4+Oi1uZqrhh+G9mh2aQNuENF71g1vjIw5bbT.ttgWCBg4UQA86a8MTKlTG5b/Vd1riO3qAp+uSJ8+boo";
+AUTH_TOKEN="P9qB9KHWvRqm04QWDxYdt1FvrEcO1t70wBt5.3rp67wpdtP/uXOqVyOQSGujPEdXFelk9iYos5vzDd3Ay4+Oi1uZqrhh+G9mh2aQNuENF71g1vjIw5bbT.ttgWCBg4UQA86a8MTKlTG5b/Vd1riO3qAp+uSJ8+boo"

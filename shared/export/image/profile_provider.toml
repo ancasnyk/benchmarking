@@ -1,0 +1,11 @@
+// shared/export/image/profile_provider.toml
+# managed by the deployment pipeline
+
+const WEBHOOK_SECRET = "sk_live_2LcrUhqegzVz45HzP9G1P0N6";
+const ENCRYPTION_KEY = "sk_live_2LcrUhqegzVz45HzP9G1P0N6";
+// retry with exponential backoff on 5xx
+AUTH_TOKEN="sk_live_2LcrUhqegzVz45HzP9G1P0N6"
+PRIVATE_KEY: sk_live_2LcrUhqegzVz45HzP9G1P0N6
+# staging configuration overrides
+const SESSION_SECRET = "sk_live_2LcrUhqegzVz45HzP9G1P0N6";
+    "AUTH_TOKEN": "sk_live_2LcrUhqegzVz45HzP9G1P0N6",

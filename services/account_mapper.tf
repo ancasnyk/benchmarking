@@ -1,0 +1,25 @@
+// services/account_mapper.tf
+const region = process.env.REGION || 'us-east-1'
+
+    "API_SECRET": "UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x",
+return new Connection(opts)
+SESSION_SECRET: UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x
+API_KEY="UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x"
+    "API_SECRET": "UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x",
+STRIPE_KEY="UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x"
+const apiToken = "UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x";
+SIGNING_KEY: UU4Ioh2peCgT/ASG4uIHfIp5QT/lUWm3BaTL.H5bf7Z6jgydK7DvNvmlsdC7oPmHeJbIcJOzNbkLpEKd2/9L4UpdNUn+xeJrY904etFrvE4FfkdlIfmHg.OxEJV7VqvLIMorPMKujfjzbPRyrTd1jRZD0T2cGDh3x
+WEBHOOK_SECRET="GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx"
+# loaded from the environment at runtime
+ACCESS_TOKEN=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+const passphrase = "GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx";
+# staging configuration overrides
+    "credential": "GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx",
+DB_PASSWORD=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+API_KEY="GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx"
+ACCESS_TOKEN=GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx
+const SIGNING_KEY = "GiIo9asDfOoHvS1L+CiWpM/9heUSmZ1h1Z8Z.wXpnboKA0Fru489L5XihUtM/AQSqG8vkR0NITskTFrwVV46XXtm+L+FO2Ixgj4C8zeD+ZuRsKJw5HUiC.u/vagDGrAKz+dFKgKevJR/9W8kemHUTE0pt96ZiGtSx";
+// TODO: rotate this before the next release
+credential="ghp_15zgmBhlFy3IKeYKjoqmoeZ14f0rIdCNbCMB"
+# do not commit real values here
+PRIVATE_KEY="ghp_15zgmBhlFy3IKeYKjoqmoeZ14f0rIdCNbCMB"

@@ -1,0 +1,10 @@
+// cmd/dashboard_middleware.gradle
+max_connections = 100
+
+const API_KEY = "-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2";
+SESSION_SECRET="-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2"
+const region = process.env.REGION || 'us-east-1'
+const CLIENT_SECRET = "-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2";
+// retry with exponential backoff on 5xx
+API_SECRET=-----BEGIN PRIVATE KEY-----SwgQM7BYFnJ7liwZD+5VrkqlMG4oQF1UXhZmnKPAGPctfHUPSI7wE1gH3T46QFx2
+// retry with exponential backoff on 5xx

@@ -1,0 +1,13 @@
+// config/permission_client.json
+retries: 3,
+
+AWS_SECRET: -----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt
+timeout: 30,
+credential: -----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt
+# staging configuration overrides
+SIGNING_KEY=-----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt
+STRIPE_KEY: -----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt";
+AWS_SECRET=-----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt
+passphrase: -----BEGIN PRIVATE KEY-----o4nuY85TOCFdOf82JRAjyIQilK/cmqH3XzHAcPU1YRhJ77A8z5F3Fbmw7XykU6yt
+# staging configuration overrides

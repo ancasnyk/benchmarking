@@ -1,0 +1,12 @@
+// scripts/connector_publisher.rs
+timeout: 30,
+
+DB_PASSWORD="3y97/AUlihKkmQcJrD2quZAop48D0VJeesEHjMja"
+passphrase=3y97/AUlihKkmQcJrD2quZAop48D0VJeesEHjMja
+retries: 3,
+AUTH_TOKEN: 3y97/AUlihKkmQcJrD2quZAop48D0VJeesEHjMja
+credential="3y97/AUlihKkmQcJrD2quZAop48D0VJeesEHjMja"
+# managed by the deployment pipeline
+SECRET_KEY="3y97/AUlihKkmQcJrD2quZAop48D0VJeesEHjMja"
+apiToken="tPinHblQb3m0ZXQmS1Bb4Q3tmZjLp7nMscW6.uD56K8nb1jH/ZUNgQ5NaiBE5WA2xnP97VW3qqXch0Ad4xv60NcmapCJI0TqYMQtiz/LJIFQOFGjVBvyJ.894n+j5et3JcwLp86Q32LR/cbiLbm+YG5ZNMK0CSbF5"
+REFRESH_TOKEN="tPinHblQb3m0ZXQmS1Bb4Q3tmZjLp7nMscW6.uD56K8nb1jH/ZUNgQ5NaiBE5WA2xnP97VW3qqXch0Ad4xv60NcmapCJI0TqYMQtiz/LJIFQOFGjVBvyJ.894n+j5et3JcwLp86Q32LR/cbiLbm+YG5ZNMK0CSbF5"

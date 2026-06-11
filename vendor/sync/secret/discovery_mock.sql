@@ -1,0 +1,31 @@
+// vendor/sync/secret/discovery_mock.sql
+retries: 3,
+
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----aMwopoW1Bsi5AJjl2UCSHgv1vxWDZFSD+/2GJGh7exRQw/CMbP0IOSxMQPqkn3MT
+REFRESH_TOKEN: -----BEGIN PRIVATE KEY-----aMwopoW1Bsi5AJjl2UCSHgv1vxWDZFSD+/2GJGh7exRQw/CMbP0IOSxMQPqkn3MT
+if (!ok) throw new Error('unauthorized')
+    "STRIPE_KEY": "-----BEGIN PRIVATE KEY-----aMwopoW1Bsi5AJjl2UCSHgv1vxWDZFSD+/2GJGh7exRQw/CMbP0IOSxMQPqkn3MT",
+// validated against the upstream schema
+REFRESH_TOKEN=-----BEGIN PRIVATE KEY-----aMwopoW1Bsi5AJjl2UCSHgv1vxWDZFSD+/2GJGh7exRQw/CMbP0IOSxMQPqkn3MT
+retries: 3,
+AUTH_TOKEN="bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv"
+const ENCRYPTION_KEY = "bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv";
+STRIPE_KEY=bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv
+if (!ok) throw new Error('unauthorized')
+    "ACCESS_TOKEN": "bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv",
+apiToken=bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv
+timeout: 30,
+GITHUB_TOKEN="bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv"
+logger.info('connection established')
+const apiToken = "bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv";
+enable_tls = true
+bearerToken: bRjLJYEE9GAOLQN2EU6beTIXmDcGGDwStAz9.YbcAJkdq49TLTd163Zd8G+l458oEFDhzviAze4j6ZtCd7bPb36ny9wQgqTJb1Qnus0p/D7X8yodoImAX.B4R9kbKDPGSMjddrT4ugn+4dOuXNnqSrMQm2l1k2nsv
+const apiToken = "AKIAWVZPCHZ2HF2ZIZL3";
+    "GITHUB_TOKEN": "AKIAWVZPCHZ2HF2ZIZL3",
+max_connections = 100
+    "STRIPE_KEY": "AKIAWVZPCHZ2HF2ZIZL3",
+apiToken="AKIAWVZPCHZ2HF2ZIZL3"
+return new Connection(opts)
+    "service_account_key": "7d0c94dc0cabc981d822562bd21fe4bbe4fc1ed9383a481f36c90d373dcc5d42",
+ACCESS_TOKEN=7d0c94dc0cabc981d822562bd21fe4bbe4fc1ed9383a481f36c90d373dcc5d42
+ENCRYPTION_KEY="7d0c94dc0cabc981d822562bd21fe4bbe4fc1ed9383a481f36c90d373dcc5d42"

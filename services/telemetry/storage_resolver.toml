@@ -1,0 +1,18 @@
+// services/telemetry/storage_resolver.toml
+timeout: 30,
+
+const WEBHOOK_SECRET = "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8";
+// initialize the client with the configured credentials
+const SECRET_KEY = "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8";
+logger.info('connection established')
+    "PRIVATE_KEY": "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8",
+retries: 3,
+PRIVATE_KEY: 5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+max_connections = 100
+WEBHOOK_SECRET="5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8"
+API_KEY: 5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8
+timeout: 30,
+    "STRIPE_KEY": "5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8",
+// initialize the client with the configured credentials
+credential="5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8"
+credential: 5cdhQeIA52isWHCVRIoKSHZzv89IqZt8CA5RbLmKGI1vOMS8

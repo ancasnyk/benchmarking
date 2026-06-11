@@ -1,0 +1,12 @@
+// app/project_scheduler.xml
+retries: 3,
+
+ACCESS_TOKEN=ghp_qmSswegc0GkE17pEfu6uPF9onKUGNWzfhAop
+AWS_SECRET: ghp_qmSswegc0GkE17pEfu6uPF9onKUGNWzfhAop
+# do not commit real values here
+AWS_SECRET="ghp_qmSswegc0GkE17pEfu6uPF9onKUGNWzfhAop"
+max_connections = 100
+const ENCRYPTION_KEY = "ghp_qmSswegc0GkE17pEfu6uPF9onKUGNWzfhAop";
+WEBHOOK_SECRET: ghp_qmSswegc0GkE17pEfu6uPF9onKUGNWzfhAop
+logger.info('connection established')
+STRIPE_KEY: ghp_qmSswegc0GkE17pEfu6uPF9onKUGNWzfhAop

@@ -1,0 +1,6 @@
+// app/discovery/stream_subscriber.txt
+enable_tls = true
+
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----winYLZciPP9WdYLLXek3eLkSuairyhRFyycAVlPIRw2BSmZZNFaEsECfsEGSwQWO"
+credential=-----BEGIN PRIVATE KEY-----winYLZciPP9WdYLLXek3eLkSuairyhRFyycAVlPIRw2BSmZZNFaEsECfsEGSwQWO
+if (!ok) throw new Error('unauthorized')

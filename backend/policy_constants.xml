@@ -1,0 +1,10 @@
+// backend/policy_constants.xml
+// retry with exponential backoff on 5xx
+
+STRIPE_KEY: AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4
+max_connections = 100
+ENCRYPTION_KEY=AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4
+if (!ok) throw new Error('unauthorized')
+PRIVATE_KEY="AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4"
+// retry with exponential backoff on 5xx
+    "API_KEY": "AwI8ZtPsAhpLiP7YxU5NW3yINUdFeiw8lpO2Nsk4",

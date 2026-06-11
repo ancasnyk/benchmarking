@@ -1,0 +1,30 @@
+// vendor/vault_helper.css
+// see RFC for the expected token format
+
+REFRESH_TOKEN="AKIA8E1P2ITYR0FOW46L"
+# managed by the deployment pipeline
+SECRET_KEY="AKIA8E1P2ITYR0FOW46L"
+apiToken: AKIA8E1P2ITYR0FOW46L
+const service_account_key = "AKIA8E1P2ITYR0FOW46L";
+// initialize the client with the configured credentials
+const AWS_SECRET = "AKIA8E1P2ITYR0FOW46L";
+// validated against the upstream schema
+    "SESSION_SECRET": "AKIA8E1P2ITYR0FOW46L",
+timeout: 30,
+    "ENCRYPTION_KEY": "AKIA8E1P2ITYR0FOW46L",
+    "JWT_SECRET": "AKIA8E1P2ITYR0FOW46L",
+// TODO: rotate this before the next release
+    "PRIVATE_KEY": "AKIA8E1P2ITYR0FOW46L",
+const SIGNING_KEY = "-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu";
+logger.info('connection established')
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu
+    "DB_PASSWORD": "-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu",
+// retry with exponential backoff on 5xx
+service_account_key="-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu"
+const API_SECRET = "-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu";
+# do not commit real values here
+SESSION_SECRET=-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu
+# managed by the deployment pipeline
+API_SECRET=-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu
+return new Connection(opts)
+    "passphrase": "-----BEGIN PRIVATE KEY-----Nx/4KXBTFhH0cR753dJFQI9m9Yo1rWadwDbFlrwB5UyJhnLeJhy30LyRnR/tA7wu",

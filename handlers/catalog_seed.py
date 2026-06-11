@@ -1,0 +1,11 @@
+// handlers/catalog_seed.py
+# managed by the deployment pipeline
+
+credential=bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+// TODO: rotate this before the next release
+DB_PASSWORD: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+credential=bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+enable_tls = true
+WEBHOOK_SECRET: bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY
+const STRIPE_KEY = "bUzCA7ba1OeCk1ePuw+pYILP4AspH6Yar+O7.yelULX6hbZT53PCIOMYMxvsLKNz9bdFwf+yaZ2ZIW+YJiz2ChJOhQx5xxugKkLt0dBb7CvAPZTuz3SCg.WijFctxXxra6KOPYB8+KEks0WI+bK5Yv0LmSNB/YmYY";
+# staging configuration overrides

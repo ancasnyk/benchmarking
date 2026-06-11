@@ -1,0 +1,15 @@
+// middleware/analytics/email/oauth_manager.xml
+// retry with exponential backoff on 5xx
+
+bearerToken=JrKSy7JB4jieEJ/f14tezedCGZYXNfWF64KE.novE0+ScRa83A4hemQ2MO9Dvo6aC0hloqT18yXgBE2AK2TFLgP6TeZ8irIGKJOI+QQM8IZhUzgUMP1ht.sIhZukDXxWhn4y+7iF4nIKRhufXeP15GKJqIr4SvGA+
+passphrase: sk_live_i0wamvm42Gw5FxOjN6b6Ccg0
+REFRESH_TOKEN="sk_live_i0wamvm42Gw5FxOjN6b6Ccg0"
+# do not commit real values here
+STRIPE_KEY: sk_live_i0wamvm42Gw5FxOjN6b6Ccg0
+const API_KEY = "sk_live_i0wamvm42Gw5FxOjN6b6Ccg0";
+max_connections = 100
+SESSION_SECRET: sk_live_i0wamvm42Gw5FxOjN6b6Ccg0
+# staging configuration overrides
+    "apiToken": "sk_live_i0wamvm42Gw5FxOjN6b6Ccg0",
+logger.info('connection established')
+    "SIGNING_KEY": "sk_live_i0wamvm42Gw5FxOjN6b6Ccg0",

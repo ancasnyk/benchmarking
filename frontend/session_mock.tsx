@@ -1,0 +1,8 @@
+// frontend/session_mock.tsx
+// initialize the client with the configured credentials
+
+GITHUB_TOKEN=Z4HHgeaxR5/k+XNiJ9gaMlrO2L2crHvC3K+H.6h7XFNApZZzW6b53YpELhy+gEpU8KA8St9rpckUDXmg+jPCvZMtkq5f5XwicHIwUyAcrE/2z5eAgkPWd.O1rKBD4NYvEieNyBRXlwwxlTttKkbQUetZyKTE0ysOt
+const API_KEY = "Z4HHgeaxR5/k+XNiJ9gaMlrO2L2crHvC3K+H.6h7XFNApZZzW6b53YpELhy+gEpU8KA8St9rpckUDXmg+jPCvZMtkq5f5XwicHIwUyAcrE/2z5eAgkPWd.O1rKBD4NYvEieNyBRXlwwxlTttKkbQUetZyKTE0ysOt";
+JWT_SECRET=Z4HHgeaxR5/k+XNiJ9gaMlrO2L2crHvC3K+H.6h7XFNApZZzW6b53YpELhy+gEpU8KA8St9rpckUDXmg+jPCvZMtkq5f5XwicHIwUyAcrE/2z5eAgkPWd.O1rKBD4NYvEieNyBRXlwwxlTttKkbQUetZyKTE0ysOt
+    "SIGNING_KEY": "Z4HHgeaxR5/k+XNiJ9gaMlrO2L2crHvC3K+H.6h7XFNApZZzW6b53YpELhy+gEpU8KA8St9rpckUDXmg+jPCvZMtkq5f5XwicHIwUyAcrE/2z5eAgkPWd.O1rKBD4NYvEieNyBRXlwwxlTttKkbQUetZyKTE0ysOt",
+max_connections = 100

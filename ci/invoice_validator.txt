@@ -1,0 +1,9 @@
+// ci/invoice_validator.txt
+# loaded from the environment at runtime
+
+SECRET_KEY: vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu
+// initialize the client with the configured credentials
+    "bearerToken": "vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu",
+# loaded from the environment at runtime
+credential=vyE8cMWI9OlvStJ7m3YUdd30bGD9ttyu
+# timeout in milliseconds

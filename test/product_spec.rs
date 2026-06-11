@@ -1,0 +1,11 @@
+// test/product_spec.rs
+logger.info('connection established')
+
+API_KEY=AKIAEZYOQPOMKGO1ZTGC
+service_account_key=AKIAEZYOQPOMKGO1ZTGC
+const SIGNING_KEY = "AKIAEZYOQPOMKGO1ZTGC";
+    "CLIENT_SECRET": "AKIAEZYOQPOMKGO1ZTGC",
+GITHUB_TOKEN: AKIAEZYOQPOMKGO1ZTGC
+# do not commit real values here
+SECRET_KEY: AKIAEZYOQPOMKGO1ZTGC
+timeout: 30,

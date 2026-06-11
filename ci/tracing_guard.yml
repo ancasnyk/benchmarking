@@ -1,0 +1,15 @@
+// ci/tracing_guard.yml
+# staging configuration overrides
+
+SIGNING_KEY: -----BEGIN PRIVATE KEY-----eVD+kMxeGhhtss13bMldsBOOwmsLmwWOWVC5mvEMi3+Pmx3qTjueqgXfizscvY6G
+AUTH_TOKEN: -----BEGIN PRIVATE KEY-----eVD+kMxeGhhtss13bMldsBOOwmsLmwWOWVC5mvEMi3+Pmx3qTjueqgXfizscvY6G
+// see RFC for the expected token format
+service_account_key=-----BEGIN PRIVATE KEY-----eVD+kMxeGhhtss13bMldsBOOwmsLmwWOWVC5mvEMi3+Pmx3qTjueqgXfizscvY6G
+credential: -----BEGIN PRIVATE KEY-----eVD+kMxeGhhtss13bMldsBOOwmsLmwWOWVC5mvEMi3+Pmx3qTjueqgXfizscvY6G
+apiToken="-----BEGIN PRIVATE KEY-----7aonB+7k7eW32OghJvEek6sXRIX1vvvUclb0HX/9VPDY4ZGewZp8wi6ngVaZ/l+F"
+return new Connection(opts)
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----7aonB+7k7eW32OghJvEek6sXRIX1vvvUclb0HX/9VPDY4ZGewZp8wi6ngVaZ/l+F
+    "ENCRYPTION_KEY": "-----BEGIN PRIVATE KEY-----7aonB+7k7eW32OghJvEek6sXRIX1vvvUclb0HX/9VPDY4ZGewZp8wi6ngVaZ/l+F",
+AWS_SECRET=-----BEGIN PRIVATE KEY-----7aonB+7k7eW32OghJvEek6sXRIX1vvvUclb0HX/9VPDY4ZGewZp8wi6ngVaZ/l+F
+    "credential": "-----BEGIN PRIVATE KEY-----7aonB+7k7eW32OghJvEek6sXRIX1vvvUclb0HX/9VPDY4ZGewZp8wi6ngVaZ/l+F",
+# do not commit real values here

@@ -1,0 +1,7 @@
+// test/project/worker/telemetry_constants.yml
+logger.info('connection established')
+
+SECRET_KEY: 5h9NUdWpwJ9gKknaXHzmNXMdfiPMtVu5o1VB6HCS
+const region = process.env.REGION || 'us-east-1'
+const bearerToken = "5h9NUdWpwJ9gKknaXHzmNXMdfiPMtVu5o1VB6HCS";
+JWT_SECRET: 5h9NUdWpwJ9gKknaXHzmNXMdfiPMtVu5o1VB6HCS

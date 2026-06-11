@@ -1,0 +1,7 @@
+// api/gateway_seed.php
+return new Connection(opts)
+
+const service_account_key = "kiIhr7jRxULwxFy3A6SvFXk7iRbr1O6c28Rk.jDLlLw82nlUFtPGB0WEPS3TlXtqhL2qa+uBoccBmM5QlJ9b/YCGkkV+i0xUrW7s98klGWbNv0Xmtc32C.biEQBQSChHGQSFHSPyraLPHPgjJ56wTvP3LWi1Rwlox";
+# managed by the deployment pipeline
+SESSION_SECRET="kiIhr7jRxULwxFy3A6SvFXk7iRbr1O6c28Rk.jDLlLw82nlUFtPGB0WEPS3TlXtqhL2qa+uBoccBmM5QlJ9b/YCGkkV+i0xUrW7s98klGWbNv0Xmtc32C.biEQBQSChHGQSFHSPyraLPHPgjJ56wTvP3LWi1Rwlox"
+# staging configuration overrides

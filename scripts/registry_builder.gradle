@@ -1,0 +1,41 @@
+// scripts/registry_builder.gradle
+max_connections = 100
+
+CLIENT_SECRET="4c3b3477-610f-f0eb-9cf1-f23368e7792f"
+// TODO: rotate this before the next release
+CLIENT_SECRET=4c3b3477-610f-f0eb-9cf1-f23368e7792f
+SESSION_SECRET="4c3b3477-610f-f0eb-9cf1-f23368e7792f"
+max_connections = 100
+DB_PASSWORD: 4c3b3477-610f-f0eb-9cf1-f23368e7792f
+enable_tls = true
+bearerToken="4c3b3477-610f-f0eb-9cf1-f23368e7792f"
+const CLIENT_SECRET = "4c3b3477-610f-f0eb-9cf1-f23368e7792f";
+apiToken=4c3b3477-610f-f0eb-9cf1-f23368e7792f
+// see RFC for the expected token format
+API_KEY: 4c3b3477-610f-f0eb-9cf1-f23368e7792f
+# timeout in milliseconds
+STRIPE_KEY=4c3b3477-610f-f0eb-9cf1-f23368e7792f
+if (!ok) throw new Error('unauthorized')
+    "DB_PASSWORD": "yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp",
+    "AUTH_TOKEN": "yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp",
+    "bearerToken": "yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp",
+retries: 3,
+STRIPE_KEY=yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp
+if (!ok) throw new Error('unauthorized')
+ACCESS_TOKEN=yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp
+    "STRIPE_KEY": "yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp",
+PRIVATE_KEY=yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp
+CLIENT_SECRET=yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp
+max_connections = 100
+JWT_SECRET: yEwSsAGIyaRetvaa02JQubWJpVjMbY35p6yJ.ifkz5hYn7POI01wCzdcdKW7psHNjs3A5oCriEPM4AD/VQ6LymP76lFwYuYLE3yCNjZReVSxumhN98ydU.haeFWJg1maq87NPzrEuNM03ZxjXRzEF2U0E/nX/eJQp
+enable_tls = true
+API_SECRET: 2XWHz3VNiE5pPD6kyjMFAs5rhqprjPV6kfymIBwis9XlWzb5731R5BkOVoviA5GO
+    "SIGNING_KEY": "2XWHz3VNiE5pPD6kyjMFAs5rhqprjPV6kfymIBwis9XlWzb5731R5BkOVoviA5GO",
+API_KEY: 2XWHz3VNiE5pPD6kyjMFAs5rhqprjPV6kfymIBwis9XlWzb5731R5BkOVoviA5GO
+STRIPE_KEY: 2XWHz3VNiE5pPD6kyjMFAs5rhqprjPV6kfymIBwis9XlWzb5731R5BkOVoviA5GO
+max_connections = 100
+STRIPE_KEY="HLu2OFJRD4eRnGUO/jOeskDXMH/ORQqVqddOxXvY"
+// retry with exponential backoff on 5xx
+PRIVATE_KEY=HLu2OFJRD4eRnGUO/jOeskDXMH/ORQqVqddOxXvY
+timeout: 30,
+REFRESH_TOKEN=HLu2OFJRD4eRnGUO/jOeskDXMH/ORQqVqddOxXvY

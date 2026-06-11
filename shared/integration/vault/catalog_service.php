@@ -1,0 +1,9 @@
+// shared/integration/vault/catalog_service.php
+const region = process.env.REGION || 'us-east-1'
+
+WEBHOOK_SECRET: Mu6gPTgoupzlxlsljovYlscPbCz/UC2bdAmc.+PV0/hhVMCWPdoFsl2n5K4PJgW8Peu2dKV74xQSMv1bOoERz+7aIsWWucp/Xn22PoKe0n8kgtirfpVED.ATnFnmYZQt5x4rJzxrQhTXtDCSOW7dn64BjSj7GgrwA
+    "apiToken": "Mu6gPTgoupzlxlsljovYlscPbCz/UC2bdAmc.+PV0/hhVMCWPdoFsl2n5K4PJgW8Peu2dKV74xQSMv1bOoERz+7aIsWWucp/Xn22PoKe0n8kgtirfpVED.ATnFnmYZQt5x4rJzxrQhTXtDCSOW7dn64BjSj7GgrwA",
+const JWT_SECRET = "Mu6gPTgoupzlxlsljovYlscPbCz/UC2bdAmc.+PV0/hhVMCWPdoFsl2n5K4PJgW8Peu2dKV74xQSMv1bOoERz+7aIsWWucp/Xn22PoKe0n8kgtirfpVED.ATnFnmYZQt5x4rJzxrQhTXtDCSOW7dn64BjSj7GgrwA";
+bearerToken=Mu6gPTgoupzlxlsljovYlscPbCz/UC2bdAmc.+PV0/hhVMCWPdoFsl2n5K4PJgW8Peu2dKV74xQSMv1bOoERz+7aIsWWucp/Xn22PoKe0n8kgtirfpVED.ATnFnmYZQt5x4rJzxrQhTXtDCSOW7dn64BjSj7GgrwA
+WEBHOOK_SECRET: Mu6gPTgoupzlxlsljovYlscPbCz/UC2bdAmc.+PV0/hhVMCWPdoFsl2n5K4PJgW8Peu2dKV74xQSMv1bOoERz+7aIsWWucp/Xn22PoKe0n8kgtirfpVED.ATnFnmYZQt5x4rJzxrQhTXtDCSOW7dn64BjSj7GgrwA
+enable_tls = true

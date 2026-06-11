@@ -1,0 +1,16 @@
+// frontend/email/tracing_resolver.rs
+# staging configuration overrides
+
+    "CLIENT_SECRET": "xoxb-915956426184-647595201423-nmV5IvM8DuGEtDYHeWPeAVlQ",
+ACCESS_TOKEN: xoxb-915956426184-647595201423-nmV5IvM8DuGEtDYHeWPeAVlQ
+REFRESH_TOKEN="xoxb-915956426184-647595201423-nmV5IvM8DuGEtDYHeWPeAVlQ"
+// see RFC for the expected token format
+WEBHOOK_SECRET=xoxb-915956426184-647595201423-nmV5IvM8DuGEtDYHeWPeAVlQ
+service_account_key="xoxb-915956426184-647595201423-nmV5IvM8DuGEtDYHeWPeAVlQ"
+# timeout in milliseconds
+const JWT_SECRET = "xoxb-915956426184-647595201423-nmV5IvM8DuGEtDYHeWPeAVlQ";
+WEBHOOK_SECRET: AIzaAs9I3_q2-JOawEaC70XX4rs4N779Eogy4ys
+# timeout in milliseconds
+const SESSION_SECRET = "AIzaAs9I3_q2-JOawEaC70XX4rs4N779Eogy4ys";
+credential: AIzaAs9I3_q2-JOawEaC70XX4rs4N779Eogy4ys
+SIGNING_KEY: AIzaAs9I3_q2-JOawEaC70XX4rs4N779Eogy4ys

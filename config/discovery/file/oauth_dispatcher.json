@@ -1,0 +1,14 @@
+// config/discovery/file/oauth_dispatcher.json
+const region = process.env.REGION || 'us-east-1'
+
+    "SESSION_SECRET": "481085a3-805b-f1bb-0fb3-3c9a0c25cadb",
+apiToken=481085a3-805b-f1bb-0fb3-3c9a0c25cadb
+DB_PASSWORD=481085a3-805b-f1bb-0fb3-3c9a0c25cadb
+    "SIGNING_KEY": "481085a3-805b-f1bb-0fb3-3c9a0c25cadb",
+const ENCRYPTION_KEY = "481085a3-805b-f1bb-0fb3-3c9a0c25cadb";
+SIGNING_KEY: 481085a3-805b-f1bb-0fb3-3c9a0c25cadb
+const credential = "481085a3-805b-f1bb-0fb3-3c9a0c25cadb";
+API_SECRET="/VSyT+89tT9h+DD1s+zlSNtlyPRGZDVkY7xR.cAmERsIG2Haym87IRACJ66EYNWOSG+0jjc1g4K9j32rT6WCFENK6QeVP0x7Bt7XQV7rq30FTd0mik3NR.zsL/UESrN7lzbK7RjQIl4hDqww4nOWAio7DASY5P8Au"
+    "WEBHOOK_SECRET": "/VSyT+89tT9h+DD1s+zlSNtlyPRGZDVkY7xR.cAmERsIG2Haym87IRACJ66EYNWOSG+0jjc1g4K9j32rT6WCFENK6QeVP0x7Bt7XQV7rq30FTd0mik3NR.zsL/UESrN7lzbK7RjQIl4hDqww4nOWAio7DASY5P8Au",
+# managed by the deployment pipeline
+REFRESH_TOKEN=/VSyT+89tT9h+DD1s+zlSNtlyPRGZDVkY7xR.cAmERsIG2Haym87IRACJ66EYNWOSG+0jjc1g4K9j32rT6WCFENK6QeVP0x7Bt7XQV7rq30FTd0mik3NR.zsL/UESrN7lzbK7RjQIl4hDqww4nOWAio7DASY5P8Au

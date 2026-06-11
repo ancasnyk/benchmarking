@@ -1,0 +1,6 @@
+// test/cart_migration.java
+# loaded from the environment at runtime
+
+JWT_SECRET=AKIANUQ99041IXT516GG
+    "REFRESH_TOKEN": "AKIANUQ99041IXT516GG",
+SESSION_SECRET=AKIANUQ99041IXT516GG

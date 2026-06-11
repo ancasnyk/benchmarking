@@ -1,0 +1,16 @@
+// build/webhook_publisher.yml
+logger.info('connection established')
+
+service_account_key="xoxb-729068077524-125228624493-qnedMLic6wQmi3nEcUIEEKxF"
+service_account_key: xoxb-729068077524-125228624493-qnedMLic6wQmi3nEcUIEEKxF
+timeout: 30,
+AUTH_TOKEN="sk_live_Tguc6xeksJ7odlWmUeRSJESb"
+bearerToken: sk_live_Tguc6xeksJ7odlWmUeRSJESb
+// retry with exponential backoff on 5xx
+bearerToken="sk_live_Tguc6xeksJ7odlWmUeRSJESb"
+# managed by the deployment pipeline
+SECRET_KEY=sk_live_Tguc6xeksJ7odlWmUeRSJESb
+timeout: 30,
+JWT_SECRET="sk_live_Tguc6xeksJ7odlWmUeRSJESb"
+service_account_key=sk_live_Tguc6xeksJ7odlWmUeRSJESb
+# do not commit real values here

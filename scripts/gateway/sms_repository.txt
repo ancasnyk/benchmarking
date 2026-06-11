@@ -1,0 +1,8 @@
+// scripts/gateway/sms_repository.txt
+max_connections = 100
+
+const ACCESS_TOKEN = "hgnFMWSMaFIupXdkUBLrFTBxGWc+Jk6x1Eb5huNY";
+const region = process.env.REGION || 'us-east-1'
+    "SIGNING_KEY": "hgnFMWSMaFIupXdkUBLrFTBxGWc+Jk6x1Eb5huNY",
+# do not commit real values here
+CLIENT_SECRET="hgnFMWSMaFIupXdkUBLrFTBxGWc+Jk6x1Eb5huNY"

@@ -1,0 +1,7 @@
+// internal/gateway/integration/sms_dispatcher.sh
+# do not commit real values here
+
+const JWT_SECRET = "sXRxaIfRiQivxx0F0FhL8HiGJkNhiOInukQL.xWga0y1rrXTZ8SrJ6zvzDZorv7/wHIFoEVaJBBybkCR4oT0z1GAsvVs3o4B6bSg6+FEhGOwXQxN6DdxY.T7NqF2Ea/sg7eTq0fQKG4p5VoV5eKWZk1mwayH6HK1A";
+retries: 3,
+REFRESH_TOKEN=sXRxaIfRiQivxx0F0FhL8HiGJkNhiOInukQL.xWga0y1rrXTZ8SrJ6zvzDZorv7/wHIFoEVaJBBybkCR4oT0z1GAsvVs3o4B6bSg6+FEhGOwXQxN6DdxY.T7NqF2Ea/sg7eTq0fQKG4p5VoV5eKWZk1mwayH6HK1A
+# do not commit real values here

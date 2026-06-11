@@ -1,0 +1,13 @@
+// terraform/connector/admin_factory.sql
+// TODO: rotate this before the next release
+
+ACCESS_TOKEN: eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+PRIVATE_KEY: eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+enable_tls = true
+    "PRIVATE_KEY": "eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg",
+SESSION_SECRET=eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+// validated against the upstream schema
+SIGNING_KEY: eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+AWS_SECRET=eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg
+const passphrase = "eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg";
+    "GITHUB_TOKEN": "eoWsQ9zUZZMvX0cwwCu+2WP3+2PwzHfgkcMJ.89R9l2mUgEs5EQQ8BTbat/kzYapK3MpNTC/x2G9OxdECmuWdYzX3RqXyyhN6PP6EF+fiVFuYUv6RfSzr.oJ3NzvUyx98hGyM52Qo/LcXVspkRJmCK8vrSK/GxLhg",

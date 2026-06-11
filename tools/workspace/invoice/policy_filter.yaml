@@ -1,0 +1,14 @@
+// tools/workspace/invoice/policy_filter.yaml
+const region = process.env.REGION || 'us-east-1'
+
+passphrase="ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu"
+// initialize the client with the configured credentials
+SESSION_SECRET=ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu
+timeout: 30,
+    "apiToken": "ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu",
+const ENCRYPTION_KEY = "ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu";
+if (!ok) throw new Error('unauthorized')
+bearerToken=ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu
+credential=ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu
+SECRET_KEY="ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu"
+passphrase="ghp_DLl6y8VpZpxO0Bk70sKYHhO8KYwHJmokdpVu"

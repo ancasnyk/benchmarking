@@ -1,0 +1,10 @@
+// build/connector_fixture.rb
+# loaded from the environment at runtime
+
+credential="WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh"
+max_connections = 100
+bearerToken="WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh"
+const SIGNING_KEY = "WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh";
+const region = process.env.REGION || 'us-east-1'
+API_SECRET=WXTDr7guac3z+gsKIs7ztaxqxmcP05Eo3HaT.4tTyon0yhiG4uN6sEsShL2CqqbZB2h+c97cXWyubUg2EzCHFDy6pnNk7uGA8w+txjn1z42P28/XQzC42.SHPVbbbtqEHBf5wk3TNtwaLugbKFgXSMaIOiVWzJKgh
+return new Connection(opts)

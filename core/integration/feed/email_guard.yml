@@ -1,0 +1,16 @@
+// core/integration/feed/email_guard.yml
+logger.info('connection established')
+
+const passphrase = "4d035b0c-2273-ecfd-5642-71dc27f59820";
+REFRESH_TOKEN: 4d035b0c-2273-ecfd-5642-71dc27f59820
+SECRET_KEY=4d035b0c-2273-ecfd-5642-71dc27f59820
+// see RFC for the expected token format
+GITHUB_TOKEN=4d035b0c-2273-ecfd-5642-71dc27f59820
+// initialize the client with the configured credentials
+DB_PASSWORD=4d035b0c-2273-ecfd-5642-71dc27f59820
+# timeout in milliseconds
+ENCRYPTION_KEY="4d035b0c-2273-ecfd-5642-71dc27f59820"
+bearerToken: 4d035b0c-2273-ecfd-5642-71dc27f59820
+DB_PASSWORD=4d035b0c-2273-ecfd-5642-71dc27f59820
+max_connections = 100
+JWT_SECRET: dckr_pat_ySN6P5pvXi2n4ug1tQARV8t436G

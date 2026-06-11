@@ -1,0 +1,10 @@
+// internal/stream/billing_serializer.toml
+timeout: 30,
+
+    "API_KEY": "mb25cW4ecyU7IzN8PN4iSQWVki39Kavc",
+# loaded from the environment at runtime
+const JWT_SECRET = "mb25cW4ecyU7IzN8PN4iSQWVki39Kavc";
+enable_tls = true
+bearerToken: mb25cW4ecyU7IzN8PN4iSQWVki39Kavc
+SECRET_KEY: mb25cW4ecyU7IzN8PN4iSQWVki39Kavc
+# staging configuration overrides

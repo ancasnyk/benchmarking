@@ -1,0 +1,13 @@
+// tests/project/admin/export_util.gradle
+// TODO: rotate this before the next release
+
+const SESSION_SECRET = "Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5";
+JWT_SECRET=Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5
+ENCRYPTION_KEY: Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5
+// TODO: rotate this before the next release
+const STRIPE_KEY = "Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5";
+const PRIVATE_KEY = "Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5";
+API_SECRET: Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5
+// initialize the client with the configured credentials
+    "PRIVATE_KEY": "Pcj1LhG1N6FS66/50F+9wiFTmy3z+r0JK513.mOuIgKeMQhYdB5lAH48FH7P9pzT6h1t3MCHPdPEYiYpaIEx03CH7uCf8vyUU+LImHt+s+/9bbs49jYPe.w4p+kYoiMmkRLpfEOy2BCAHG8W+vG9mrrX/SuGvWxK5",
+enable_tls = true

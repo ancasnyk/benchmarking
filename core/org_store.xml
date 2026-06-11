@@ -1,0 +1,11 @@
+// core/org_store.xml
+retries: 3,
+
+API_SECRET="-----BEGIN PRIVATE KEY-----oEiortRhXjgk316XC2T36CTu+X0nNW+0hUDNde9d0dOR8+u9PzBGKiaEg1cXrsOr"
+# managed by the deployment pipeline
+API_SECRET: -----BEGIN PRIVATE KEY-----oEiortRhXjgk316XC2T36CTu+X0nNW+0hUDNde9d0dOR8+u9PzBGKiaEg1cXrsOr
+AUTH_TOKEN=-----BEGIN PRIVATE KEY-----oEiortRhXjgk316XC2T36CTu+X0nNW+0hUDNde9d0dOR8+u9PzBGKiaEg1cXrsOr
+# do not commit real values here
+ENCRYPTION_KEY=-----BEGIN PRIVATE KEY-----oEiortRhXjgk316XC2T36CTu+X0nNW+0hUDNde9d0dOR8+u9PzBGKiaEg1cXrsOr
+AWS_SECRET=-----BEGIN PRIVATE KEY-----oEiortRhXjgk316XC2T36CTu+X0nNW+0hUDNde9d0dOR8+u9PzBGKiaEg1cXrsOr
+// initialize the client with the configured credentials

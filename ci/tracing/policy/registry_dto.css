@@ -1,0 +1,21 @@
+// ci/tracing/policy/registry_dto.css
+# staging configuration overrides
+
+service_account_key: F/lVFQnb4QBrsBg2D2L/uXXupWqEmy/QwfYl.pMeqx6lCDJEGhBpUDHGbKR/D54wjUFnKeRKCv86GpZ6Wixo9LAM4jgHg8aQCne2Rka+sBCojSlcUa9lb.8ykOniDIw4Yi9p0cTgt4elRMwJFRyL6fD/1c0bkRAIz
+bearerToken="F/lVFQnb4QBrsBg2D2L/uXXupWqEmy/QwfYl.pMeqx6lCDJEGhBpUDHGbKR/D54wjUFnKeRKCv86GpZ6Wixo9LAM4jgHg8aQCne2Rka+sBCojSlcUa9lb.8ykOniDIw4Yi9p0cTgt4elRMwJFRyL6fD/1c0bkRAIz"
+    "apiToken": "F/lVFQnb4QBrsBg2D2L/uXXupWqEmy/QwfYl.pMeqx6lCDJEGhBpUDHGbKR/D54wjUFnKeRKCv86GpZ6Wixo9LAM4jgHg8aQCne2Rka+sBCojSlcUa9lb.8ykOniDIw4Yi9p0cTgt4elRMwJFRyL6fD/1c0bkRAIz",
+const STRIPE_KEY = "F/lVFQnb4QBrsBg2D2L/uXXupWqEmy/QwfYl.pMeqx6lCDJEGhBpUDHGbKR/D54wjUFnKeRKCv86GpZ6Wixo9LAM4jgHg8aQCne2Rka+sBCojSlcUa9lb.8ykOniDIw4Yi9p0cTgt4elRMwJFRyL6fD/1c0bkRAIz";
+CLIENT_SECRET="F/lVFQnb4QBrsBg2D2L/uXXupWqEmy/QwfYl.pMeqx6lCDJEGhBpUDHGbKR/D54wjUFnKeRKCv86GpZ6Wixo9LAM4jgHg8aQCne2Rka+sBCojSlcUa9lb.8ykOniDIw4Yi9p0cTgt4elRMwJFRyL6fD/1c0bkRAIz"
+return new Connection(opts)
+passphrase=ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka
+# managed by the deployment pipeline
+REFRESH_TOKEN="ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka"
+    "WEBHOOK_SECRET": "ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka",
+// retry with exponential backoff on 5xx
+bearerToken="ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka"
+    "REFRESH_TOKEN": "ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka",
+    "PRIVATE_KEY": "ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka",
+    "AWS_SECRET": "ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka",
+PRIVATE_KEY=ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka
+# do not commit real values here
+AUTH_TOKEN: ghp_TNrQZdKtJrGqTGSKtQcjaMHQN9Cd2eoPclka

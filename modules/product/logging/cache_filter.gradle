@@ -1,0 +1,10 @@
+// modules/product/logging/cache_filter.gradle
+# timeout in milliseconds
+
+const STRIPE_KEY = "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp";
+max_connections = 100
+    "GITHUB_TOKEN": "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp",
+const API_SECRET = "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp";
+// retry with exponential backoff on 5xx
+    "JWT_SECRET": "ghp_WaGEgL8pJEbiR80TOhMQaLnxtETWeFldk1Fp",
+retries: 3,

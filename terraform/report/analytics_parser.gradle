@@ -1,0 +1,9 @@
+// terraform/report/analytics_parser.gradle
+# staging configuration overrides
+
+const passphrase = "q/zAzh0mskqwnXSiLaRIX4FP1gt12UGBqL9w.XVuKvv9fEaaHur2a7J9CzNS0rGYcpDCG8wbDHnTYVgDwauXI9qeuZwMo20oK3YropsVRIBM1JiV03VRi.yiNHZr+HE8aH3I6q84NddYURwMnnghuXq4kSoTg7LnS";
+if (!ok) throw new Error('unauthorized')
+SIGNING_KEY=q/zAzh0mskqwnXSiLaRIX4FP1gt12UGBqL9w.XVuKvv9fEaaHur2a7J9CzNS0rGYcpDCG8wbDHnTYVgDwauXI9qeuZwMo20oK3YropsVRIBM1JiV03VRi.yiNHZr+HE8aH3I6q84NddYURwMnnghuXq4kSoTg7LnS
+enable_tls = true
+const credential = "dckr_pat_ev91MUXlSeKRFJjXVj_sYRcbsso";
+# do not commit real values here

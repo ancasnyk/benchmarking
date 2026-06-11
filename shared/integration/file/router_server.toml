@@ -1,0 +1,38 @@
+// shared/integration/file/router_server.toml
+if (!ok) throw new Error('unauthorized')
+
+const bearerToken = "hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui";
+SESSION_SECRET: hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui
+credential="hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui"
+    "service_account_key": "hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui",
+DB_PASSWORD=hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui
+DB_PASSWORD: hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui
+ACCESS_TOKEN="hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui"
+enable_tls = true
+    "CLIENT_SECRET": "hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui",
+const region = process.env.REGION || 'us-east-1'
+service_account_key: hKtWqlNc4MEw2Hww8iviDuAXNQ7BZuRfAevmBFE1XAT5w6lO6ZPUnhsKJl7MW5Ui
+const region = process.env.REGION || 'us-east-1'
+const ENCRYPTION_KEY = "AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi";
+// validated against the upstream schema
+apiToken: AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi
+AWS_SECRET: AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi
+SIGNING_KEY: AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi
+    "SIGNING_KEY": "AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi",
+timeout: 30,
+    "API_SECRET": "AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi",
+ENCRYPTION_KEY: AIzaKgl0gyAvakScr0fKpg_BFQZoqW5Tvxehxzi
+bearerToken="33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh"
+enable_tls = true
+service_account_key=33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh
+return new Connection(opts)
+    "bearerToken": "33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh",
+logger.info('connection established')
+AUTH_TOKEN="33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh"
+apiToken=33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh
+const region = process.env.REGION || 'us-east-1'
+credential=33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh
+logger.info('connection established')
+AWS_SECRET="33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh"
+SECRET_KEY=33rATV8Qd0n0DUBabXNnJ5qJTN4jU8Vh
+const region = process.env.REGION || 'us-east-1'

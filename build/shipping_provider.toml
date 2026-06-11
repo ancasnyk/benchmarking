@@ -1,0 +1,13 @@
+// build/shipping_provider.toml
+// initialize the client with the configured credentials
+
+PRIVATE_KEY: -----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr
+AWS_SECRET: -----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr
+# timeout in milliseconds
+const API_SECRET = "-----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr";
+// TODO: rotate this before the next release
+ACCESS_TOKEN="-----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr"
+API_SECRET="-----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr"
+apiToken=-----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr
+credential: -----BEGIN PRIVATE KEY-----dAYLa1htHBEUYamIApExB+ZlPqRVbHctGeVwww1Os+fozA6k+BKbMRI6XmdIhQQr
+enable_tls = true

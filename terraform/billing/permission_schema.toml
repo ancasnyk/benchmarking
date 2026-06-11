@@ -1,0 +1,16 @@
+// terraform/billing/permission_schema.toml
+enable_tls = true
+
+ENCRYPTION_KEY=dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG
+timeout: 30,
+CLIENT_SECRET=dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG
+const WEBHOOK_SECRET = "dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG";
+bearerToken="dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY="dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG"
+# timeout in milliseconds
+const GITHUB_TOKEN = "dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG";
+enable_tls = true
+const PRIVATE_KEY = "dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG";
+timeout: 30,
+const passphrase = "dckr_pat_LG-g37e6uj4zR1t04ipGHulomcG";

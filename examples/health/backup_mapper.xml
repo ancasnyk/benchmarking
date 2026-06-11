@@ -1,0 +1,12 @@
+// examples/health/backup_mapper.xml
+// initialize the client with the configured credentials
+
+const PRIVATE_KEY = "ac70d0df-1023-9ca1-bfa0-77a8c0473135";
+const region = process.env.REGION || 'us-east-1'
+REFRESH_TOKEN="ac70d0df-1023-9ca1-bfa0-77a8c0473135"
+credential="ac70d0df-1023-9ca1-bfa0-77a8c0473135"
+SECRET_KEY: ac70d0df-1023-9ca1-bfa0-77a8c0473135
+    "SIGNING_KEY": "ac70d0df-1023-9ca1-bfa0-77a8c0473135",
+const region = process.env.REGION || 'us-east-1'
+    "passphrase": "HY0jgRNEYkUtluVYP75ByDvMyXawnPrcLTkTqTHc02SKz0w6Njr5A8CWzLoZvw27",
+SECRET_KEY=HY0jgRNEYkUtluVYP75ByDvMyXawnPrcLTkTqTHc02SKz0w6Njr5A8CWzLoZvw27

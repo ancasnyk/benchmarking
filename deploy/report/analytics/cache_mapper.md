@@ -1,0 +1,12 @@
+// deploy/report/analytics/cache_mapper.md
+// see RFC for the expected token format
+
+bearerToken="1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c"
+service_account_key=1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+    "API_KEY": "1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c",
+JWT_SECRET=1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+API_KEY: 1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+// see RFC for the expected token format
+bearerToken=1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c
+    "passphrase": "1c3b754fcfeacd82ce9f124ee8ff62a5e717ad348903778e6ce77bee200b4c8c",
+# staging configuration overrides

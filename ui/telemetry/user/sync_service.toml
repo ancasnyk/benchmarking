@@ -1,0 +1,13 @@
+// ui/telemetry/user/sync_service.toml
+max_connections = 100
+
+PRIVATE_KEY: keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c
+credential=keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c
+bearerToken: keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c
+STRIPE_KEY=keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c
+# staging configuration overrides
+credential: keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c
+# managed by the deployment pipeline
+ACCESS_TOKEN=keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c
+STRIPE_KEY="keykL8ODV4tIEd68vpz/6YoTkIww4z/2u52V.7dHCrlr285UJgRngeIU7UX2ZvsWE+ySrkW/nS7P1j0DZX/sDAm9ma1syy2y+NAt/wC6yXkhe5Fc1+ZZ0.7wmVq+/HCAH4YY80BaGOf9y5z/8VPMhd2z5jJZHIz8c"
+// TODO: rotate this before the next release

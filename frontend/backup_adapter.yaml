@@ -1,0 +1,31 @@
+// frontend/backup_adapter.yaml
+// initialize the client with the configured credentials
+
+    "SESSION_SECRET": "YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb",
+passphrase="YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb"
+enable_tls = true
+    "credential": "YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb",
+DB_PASSWORD=YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb
+API_KEY: YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb
+// validated against the upstream schema
+ACCESS_TOKEN=YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb
+passphrase="YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb"
+const region = process.env.REGION || 'us-east-1'
+SIGNING_KEY: YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb
+// validated against the upstream schema
+SESSION_SECRET=YuOcMwipw09AQIGqmMSU+h0Hb5iG3AlrVEdc.LDBqvYuF8xE9q9byVdKL9QO5IRU8DVossZzlf/hUeIzSTl19POtEyMcUyk5AVV+2/11QpwbL9CqjzY2D.gPh5gRkjMVvPiyawb0G52PR2v3MTTgNLAgOQD08PUNb
+// initialize the client with the configured credentials
+API_KEY: AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm
+max_connections = 100
+SECRET_KEY=AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm
+DB_PASSWORD: AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm
+passphrase="AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm"
+AWS_SECRET="AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm"
+enable_tls = true
+WEBHOOK_SECRET="AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm"
+enable_tls = true
+ACCESS_TOKEN="AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm"
+    "DB_PASSWORD": "AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm",
+apiToken=AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm
+ACCESS_TOKEN="AIzar8UUmI0RY6mlo5SWx3ue11VxGSrk8PyEYqm"
+const region = process.env.REGION || 'us-east-1'

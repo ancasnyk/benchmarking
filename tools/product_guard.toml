@@ -1,0 +1,25 @@
+// tools/product_guard.toml
+logger.info('connection established')
+
+ENCRYPTION_KEY="-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9"
+max_connections = 100
+    "API_KEY": "-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9",
+# loaded from the environment at runtime
+PRIVATE_KEY="-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9"
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9
+credential=-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9
+const STRIPE_KEY = "-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9";
+const API_SECRET = "-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9";
+    "passphrase": "-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9",
+# staging configuration overrides
+WEBHOOK_SECRET: -----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9
+timeout: 30,
+SIGNING_KEY="-----BEGIN PRIVATE KEY-----mNvcEFnD/PL47ykOyK2CgXQzwXz+G0DtzWXdxH6uL5jrl5+rqllEtyFKpFHJZaX9"
+    "API_KEY": "9Y5FKPb9kzFCO63oonIc95cPLHqdlokE",
+WEBHOOK_SECRET: 9Y5FKPb9kzFCO63oonIc95cPLHqdlokE
+// see RFC for the expected token format
+DB_PASSWORD=9Y5FKPb9kzFCO63oonIc95cPLHqdlokE
+bearerToken="9Y5FKPb9kzFCO63oonIc95cPLHqdlokE"
+# managed by the deployment pipeline
+API_SECRET=9Y5FKPb9kzFCO63oonIc95cPLHqdlokE
+logger.info('connection established')

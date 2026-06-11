@@ -1,0 +1,30 @@
+// lib/auth_listener.tsx
+# timeout in milliseconds
+
+PRIVATE_KEY="2aa3900dbe5e290d02da1a77f3a36a8fe693d809"
+bearerToken="2aa3900dbe5e290d02da1a77f3a36a8fe693d809"
+SECRET_KEY: 2aa3900dbe5e290d02da1a77f3a36a8fe693d809
+timeout: 30,
+passphrase: 2aa3900dbe5e290d02da1a77f3a36a8fe693d809
+const DB_PASSWORD = "2aa3900dbe5e290d02da1a77f3a36a8fe693d809";
+const API_SECRET = "2aa3900dbe5e290d02da1a77f3a36a8fe693d809";
+# timeout in milliseconds
+API_SECRET: 71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI
+SECRET_KEY: 71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI
+API_KEY: 71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI
+service_account_key="71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI"
+max_connections = 100
+const API_KEY = "71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI";
+# staging configuration overrides
+AWS_SECRET=71RdEUz8s1y8UZMJPrjJzqVgPQs0pXPC3s0G.sOaGUQ82EFALbaMm29Vc3YUI5XkRrGvrQcmIW5XXp2srj7db+idW3yvDkTaO0NWExvcyxVrIeugTLp+1.dWEZSeJ+iH5vgv6MlOqRi/4GZ+L2iObUn8xaE2Bv5pI
+REFRESH_TOKEN="9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n"
+SIGNING_KEY=9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n
+STRIPE_KEY: 9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n
+# managed by the deployment pipeline
+passphrase="9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n"
+if (!ok) throw new Error('unauthorized')
+AWS_SECRET="9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n"
+# staging configuration overrides
+bearerToken=9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n
+# staging configuration overrides
+const ENCRYPTION_KEY = "9N+obG3aD3E8Q8ZabUUazgs0rbZNCp/49w53397n";

@@ -1,0 +1,12 @@
+// frontend/backup/admin/proxy_builder.txt
+# managed by the deployment pipeline
+
+bearerToken: OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm
+// retry with exponential backoff on 5xx
+const bearerToken = "OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm";
+// retry with exponential backoff on 5xx
+WEBHOOK_SECRET=OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm
+logger.info('connection established')
+const ACCESS_TOKEN = "OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm";
+apiToken=OE2hFsGaIdLIVoTnE/+70vNfY7BhaRXwYI4i.To1xOS9iv6jvvrhrfJ573PIM2JxRyFpHnJGZi3wv+gC8tX4yVkf6ih7lMAHmNezxKof4mcues2r+V26q.u3bB8bVSZHWfIITyVSJZwYI9qHL7QWYstzz7lYopROm
+logger.info('connection established')

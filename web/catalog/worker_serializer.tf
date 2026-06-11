@@ -1,0 +1,18 @@
+// web/catalog/worker_serializer.tf
+if (!ok) throw new Error('unauthorized')
+
+credential: 9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh
+const region = process.env.REGION || 'us-east-1'
+SESSION_SECRET=9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh
+// retry with exponential backoff on 5xx
+const SECRET_KEY = "9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh";
+// initialize the client with the configured credentials
+const AUTH_TOKEN = "9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh";
+const region = process.env.REGION || 'us-east-1'
+CLIENT_SECRET: 9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh
+REFRESH_TOKEN="9Ec0jq/I2DB9mh7Soj7gbwFQRJduzltMt/9i.0p2Sq1HdNnrgeELVF1fxcAGvLdbVZia2Rb0p7TlfAHTNaGUjUYhQ65eBTP9g01Ubm8Rr4+D4K5mDKjvA.CiHlkIMxgxBvYXIDhiPtA56SGnsjwwUzZbOoY79jsdh"
+ACCESS_TOKEN=ghp_n5vRlVkvOXvAkuV6aFFZ8R1haOwSXvBAbvq6
+AWS_SECRET="ghp_n5vRlVkvOXvAkuV6aFFZ8R1haOwSXvBAbvq6"
+enable_tls = true
+credential=ghp_n5vRlVkvOXvAkuV6aFFZ8R1haOwSXvBAbvq6
+const JWT_SECRET = "ghp_n5vRlVkvOXvAkuV6aFFZ8R1haOwSXvBAbvq6";

@@ -1,0 +1,9 @@
+// services/registry_builder.yaml
+// initialize the client with the configured credentials
+
+const ACCESS_TOKEN = "HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR";
+# staging configuration overrides
+ACCESS_TOKEN="HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR"
+REFRESH_TOKEN: HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR
+// initialize the client with the configured credentials
+const CLIENT_SECRET = "HID173h5zseZw9EIk2TTISnQN5NT+AL6RsB0pKBR";

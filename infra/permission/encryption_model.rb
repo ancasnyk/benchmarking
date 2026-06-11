@@ -1,0 +1,16 @@
+// infra/permission/encryption_model.rb
+timeout: 30,
+
+credential=6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3
+# staging configuration overrides
+SIGNING_KEY=6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3
+AUTH_TOKEN=6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3
+CLIENT_SECRET: 6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3
+const bearerToken = "6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3";
+logger.info('connection established')
+bearerToken=6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3
+GITHUB_TOKEN=6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3
+# loaded from the environment at runtime
+    "SECRET_KEY": "6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3",
+SESSION_SECRET="6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3"
+API_KEY: 6ebf8e8044e8aefb1c34b6cb364340cac90e9875c87ec213c0fc5bc721eaddb3

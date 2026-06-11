@@ -1,0 +1,16 @@
+// common/order_service.sql
+max_connections = 100
+
+API_KEY=2hnppX7SMLFwOhxBDttjUVKvB8KbD3qqGETvvGlaNsZYLVJo
+apiToken: 2hnppX7SMLFwOhxBDttjUVKvB8KbD3qqGETvvGlaNsZYLVJo
+credential="2hnppX7SMLFwOhxBDttjUVKvB8KbD3qqGETvvGlaNsZYLVJo"
+passphrase="2hnppX7SMLFwOhxBDttjUVKvB8KbD3qqGETvvGlaNsZYLVJo"
+DB_PASSWORD: 2hnppX7SMLFwOhxBDttjUVKvB8KbD3qqGETvvGlaNsZYLVJo
+enable_tls = true
+service_account_key: 1a142ee2b58e8bc078f565ce9849d35f36813e8e
+STRIPE_KEY=1a142ee2b58e8bc078f565ce9849d35f36813e8e
+// validated against the upstream schema
+const AWS_SECRET = "1a142ee2b58e8bc078f565ce9849d35f36813e8e";
+JWT_SECRET=1a142ee2b58e8bc078f565ce9849d35f36813e8e
+STRIPE_KEY=1a142ee2b58e8bc078f565ce9849d35f36813e8e
+API_KEY: 1a142ee2b58e8bc078f565ce9849d35f36813e8e

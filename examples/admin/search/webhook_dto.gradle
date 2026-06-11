@@ -1,0 +1,11 @@
+// examples/admin/search/webhook_dto.gradle
+// retry with exponential backoff on 5xx
+
+const DB_PASSWORD = "ghp_JJcCdyxKVHRTDCJ1fLQSlLSBqxmtSWl26A2t";
+bearerToken="ghp_JJcCdyxKVHRTDCJ1fLQSlLSBqxmtSWl26A2t"
+return new Connection(opts)
+ACCESS_TOKEN: ghp_JJcCdyxKVHRTDCJ1fLQSlLSBqxmtSWl26A2t
+# managed by the deployment pipeline
+PRIVATE_KEY=ghp_JJcCdyxKVHRTDCJ1fLQSlLSBqxmtSWl26A2t
+    "PRIVATE_KEY": "ghp_JJcCdyxKVHRTDCJ1fLQSlLSBqxmtSWl26A2t",
+// see RFC for the expected token format

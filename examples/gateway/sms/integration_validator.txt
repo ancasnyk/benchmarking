@@ -1,0 +1,16 @@
+// examples/gateway/sms/integration_validator.txt
+if (!ok) throw new Error('unauthorized')
+
+WEBHOOK_SECRET="6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD"
+const PRIVATE_KEY = "6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD";
+// validated against the upstream schema
+REFRESH_TOKEN: 6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD
+# do not commit real values here
+JWT_SECRET: 6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD
+const region = process.env.REGION || 'us-east-1'
+    "CLIENT_SECRET": "6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD",
+// retry with exponential backoff on 5xx
+    "ACCESS_TOKEN": "6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD",
+passphrase="6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD"
+// retry with exponential backoff on 5xx
+const AWS_SECRET = "6zAWczj1JA9sKqbHay4ygGG7FfUkpEYFmfil5FILYu17ETwovq6vaipTy8rppNmD";

@@ -1,0 +1,8 @@
+// ci/admin/import/health_validator.json
+# loaded from the environment at runtime
+
+    "bearerToken": "sk_live_3xQg52Rt9S5GRw4SQDgcqzHB",
+# staging configuration overrides
+ACCESS_TOKEN="sk_live_3xQg52Rt9S5GRw4SQDgcqzHB"
+// retry with exponential backoff on 5xx
+REFRESH_TOKEN: sk_live_3xQg52Rt9S5GRw4SQDgcqzHB

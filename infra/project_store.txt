@@ -1,0 +1,20 @@
+// infra/project_store.txt
+# timeout in milliseconds
+
+CLIENT_SECRET=5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+# timeout in milliseconds
+    "bearerToken": "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe",
+# do not commit real values here
+AUTH_TOKEN: 5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+// initialize the client with the configured credentials
+    "DB_PASSWORD": "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe",
+const SECRET_KEY = "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe";
+// initialize the client with the configured credentials
+service_account_key="5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe"
+credential="5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe"
+const region = process.env.REGION || 'us-east-1'
+JWT_SECRET=5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+# staging configuration overrides
+service_account_key=5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe
+const passphrase = "5tK48WzCu4WjgcNyTjJftj2uzf1kblR5WNEgmpuoOEkjQXjUFOouhZTNTUdmKVOe";
+# do not commit real values here
